@@ -1,0 +1,9 @@
+work/
+books/
+*.pdf
+*.docx
+*.zip
+__pycache__/
+*.pyc
+.wrangler/
+node_modules/

@@ -1,0 +1,8 @@
+name = "REPLACE-with-a-new-worker-name"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# After "npx wrangler kv namespace create PROGRESS", paste the NEW id below.
+[[kv_namespaces]]
+binding = "PROGRESS"
+id = "REPLACE"
