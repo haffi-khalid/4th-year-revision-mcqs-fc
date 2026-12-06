@@ -15,7 +15,11 @@
   "answer": "A",
   "explanation": "An eligible couple is a currently married couple with the wife in the reproductive age group (15-45 years in the reference book, 15-49 years in Park). A couple with 2-3 children is a target couple.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -32,7 +36,10 @@
   "answer": "C",
   "explanation": "Pearl index = total accidental pregnancies x 1200 / total months of exposure, giving failures per 100 woman-years. For example, 20 accidental pregnancies over 11,920 months of exposure gives 20 x 1200 / 11,920 = about 2 per 100 woman-years.",
   "key_note": "The source marked D (Number of abortions); correct is C: the Pearl index numerator is accidental pregnancies, as in the reference book.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -49,7 +56,11 @@
   "answer": "D",
   "explanation": "Combined oral pills are the most effective spacing method, almost 100% effective if taken regularly. Condoms fail in about 10-12% and spermicides more often.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -66,7 +77,11 @@
   "answer": "C",
   "explanation": "The copper IUD does not depend on user behaviour, so its typical-use failure is under 1 per 100 women per year. DMPA, pills and the patch fail more often with typical use because doses are missed or late.",
   "key_note": "Not marked in the source paper; answer by reviewer. Stem reworded for clarity.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -83,7 +98,10 @@
   "answer": "C",
   "explanation": "Physical barrier methods include the condom, diaphragm and vaginal sponge, which stop live sperm from reaching the ovum.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -100,7 +118,10 @@
   "answer": "D",
   "explanation": "Implants such as Norplant release levonorgestrel and act hormonally. IUCDs, the diaphragm and condoms act mechanically.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -117,7 +138,11 @@
   "answer": "B",
   "explanation": "The diaphragm is a female vaginal barrier covering the cervix. The male condom is also a non-hormonal barrier, so the stem needs the woman qualifier to have a single answer.",
   "key_note": "Stem clarified by reviewer: the original wording also fits male condoms.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -134,7 +159,11 @@
   "answer": "D",
   "explanation": "Condoms are cheap, available without prescription and give protection against sexually transmitted infections, but their failure rate (10-12%) is higher than hormonal methods.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -152,7 +181,12 @@
   "answer": "D",
   "explanation": "Only barrier methods, mainly condoms, prevent contact with genital secretions; this is the basis of dual protection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -169,7 +203,11 @@
   "answer": "B",
   "explanation": "Leaving a diaphragm (or sponge) in the vagina for a long time allows staphylococcal toxin production, causing toxic shock syndrome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -186,7 +224,10 @@
   "answer": "C",
   "explanation": "Third generation IUCDs (Progestasert, LNG-IUS) release progestogen that makes the endometrium atrophic and thickens cervical mucus. The copper effect is the second generation mechanism.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -203,7 +244,10 @@
   "answer": "B",
   "explanation": "Increased menstrual or intermenstrual bleeding is the commonest side effect and the main reason for IUCD removal; pain is second.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -220,7 +264,10 @@
   "answer": "C",
   "explanation": "First generation devices like the Lippes loop are larger and cause more bleeding and pain, especially in nulliparous women. Copper T devices have fewer side effects and are better tolerated by nullipara.",
   "key_note": "The source marked A (Copper T); correct is C: the reference book states T devices cause less bleeding and suit nulliparous women, whereas the Lippes loop causes more bleeding.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -237,7 +284,10 @@
   "answer": "D",
   "explanation": "A missing thread has several causes, but pain with bleeding points to uterine perforation with the device lying in the abdomen; ultrasound or X-ray locates it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -254,7 +304,10 @@
   "answer": "B",
   "explanation": "If pregnancy occurs with an IUD in place, about half end in spontaneous (often septic) abortion; removing the device if the thread is visible lowers this risk.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -272,7 +325,11 @@
   "answer": "B",
   "explanation": "Absolute contraindications to IUCDs are suspected pregnancy, PID, undiagnosed vaginal bleeding, cancer of the cervix or uterus and previous ectopic pregnancy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -289,7 +346,10 @@
   "answer": "C",
   "explanation": "The oestrogen and progestogen suppress FSH and LH release, so ovulation does not occur. Thickening of cervical mucus is the main action of progestogen-only pills.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -306,7 +366,10 @@
   "answer": "B",
   "explanation": "Combined pills give a regular predictable withdrawal bleed and reduce dysmenorrhoea. Progestin-only pills cause irregular bleeding and copper IUDs heavier periods.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -323,7 +386,10 @@
   "answer": "D",
   "explanation": "If one pill is missed she takes it as soon as she remembers, which means two pills today, then continues the packet. Two missed pills means three pills at once; three missed means stop and start a new cycle.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -340,7 +406,10 @@
   "answer": "B",
   "explanation": "No method is 100% effective, and pregnancy is the commonest cause of amenorrhoea in a woman of reproductive age, so a pregnancy test comes first.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -357,7 +426,10 @@
   "answer": "E",
   "explanation": "Sudden unilateral leg pain in a pill user suggests deep vein thrombosis from the oestrogen component, so the pill must be stopped at once and the patient evaluated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -375,7 +447,11 @@
   "answer": "B",
   "explanation": "Combined pills alter lipid profiles and raise cardiovascular and thrombotic risk, so they need caution in hyperlipidaemia; non-hormonal methods are safe.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -392,7 +468,11 @@
   "answer": "A",
   "explanation": "Combined pills should not be used in women over 40 because cardiovascular and thrombotic risks rise with age. Mild depression is a lesser relative caution and her weight is normal.",
   "key_note": "One paper marked E (Depression) for a 42-year-old version; correct is A: age over 40 is the key caution for combined pills in the reference book.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -409,7 +489,12 @@
   "answer": "B",
   "explanation": "Oestrogen-containing methods (combined pill, patch) are avoided in heavy smokers because of thrombosis and heart attack risk. The copper IUD is non-hormonal and highly effective.",
   "key_note": "One paper marked D (Progestin-only pill); the copper IUD is the best answer, though progestin-only pills and hormonal IUDs are also acceptable in smokers, so the question is loosely set.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -426,7 +511,10 @@
   "answer": "B",
   "explanation": "Progestogen-only implants commonly cause irregular bleeding or spotting, the main reason for removal. Expulsion and PID are IUCD problems.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -443,7 +531,11 @@
   "answer": "B",
   "explanation": "Implants lie under the skin of the arm and need a small incision for removal. A copper IUD is pulled out by its thread, and tubal ligation is not reversible by a minor procedure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -460,7 +552,11 @@
   "answer": "D",
   "explanation": "IUDs work for 5-10 years without user action and are classic LARC methods. Barrier methods and the weekly patch depend on the user.",
   "key_note": "Hormonal implants (E) are also LARC methods, so the question has two correct options; IUD is the paper's intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -477,7 +573,10 @@
   "answer": "C",
   "explanation": "The mini-pill does not reduce milk output and is the oral contraceptive of choice in lactation. Oestrogen in combined pills reduces the quantity of breast milk.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -494,7 +593,12 @@
   "answer": "B",
   "explanation": "The copper IUD is non-hormonal, does not affect lactation and lasts for years. The progestin-only pill is safe in lactation but is a short-term daily method.",
   "key_note": "One paper marked C (Progestin-only pill) though its circle was on B; correct is B because the question asks for a long-term method.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -511,7 +615,10 @@
   "answer": "E",
   "explanation": "Under the lactational amenorrhoea method, exclusive frequent breastfeeding (day and night) with no return of periods protects for up to 6 months, so no other contraception is needed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -528,7 +635,11 @@
   "answer": "A",
   "explanation": "A copper IUD can be inserted within 48 hours of delivery (with a higher expulsion rate) and does not affect breastfeeding; oestrogen pills and the patch are avoided early postpartum.",
   "key_note": "Stem reworded to 'inserted' because condoms can also be used at any time; LNG-IUS may also be inserted postpartum, but the copper IUD is the standard answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -545,7 +656,11 @@
   "answer": "B",
   "explanation": "Previous ectopic pregnancy is an absolute contraindication to IUCDs (all the other options), and anaemia is a relative one. Injectable DMPA suppresses ovulation, protecting against ectopic pregnancy, and reduces menstrual blood loss.",
   "key_note": "Two papers marked C (Progestasert); correct is B: previous ectopic pregnancy contraindicates all IUCDs, and Progestasert is linked to a relatively higher ectopic rate.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -562,7 +677,12 @@
   "answer": "C",
   "explanation": "Oestrogen-containing methods are avoided over 40 with cardiac risk, and the progestogen-only pill has a high failure rate. An IUCD is effective, long-acting and has no systemic effects; previous caesarean sections are not a contraindication.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -579,7 +699,12 @@
   "answer": "D",
   "explanation": "Cervicitis suggests possible infection, so an IUCD is contraindicated; condoms protect against STIs, need no clinic visits and are available from shops.",
   "key_note": "An implant is also defensible because it needs no regular visits; condoms are the paper's answer because of the cervical infection.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -597,7 +722,11 @@
   "answer": "D",
   "explanation": "Hormonal emergency contraception is recommended within 72 hours, and works best the sooner it is taken; levonorgestrel retains some effect up to 120 hours and a copper IUD can be inserted up to 5 days.",
   "key_note": "One paper marked 48 hours; correct is 72 hours, as in the reference book.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -614,7 +743,10 @@
   "answer": "A",
   "explanation": "Vasectomy is a one-time, simple, cheap procedure under local anaesthesia giving permanent contraception, so it is the most cost-effective terminal method.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -631,7 +763,11 @@
   "answer": "A",
   "explanation": "WHO quotes an ectopic rate of about 6 per 10,000 women per year after sterilisation. Tubal occlusion actually lowers the risk of PID and ovarian cancer and does not alter hormones or periods.",
   "key_note": "The source marked D (PID risk increased); correct is A: sterilisation reduces PID risk, and the ectopic rate of 6 per 10,000 per year is the WHO figure.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -649,6 +785,9 @@
   "answer_text": "",
   "explanation": "Contraception primarily prevents unwanted pregnancies; spacing is one use of it, and only sterilisation is permanent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

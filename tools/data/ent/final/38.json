@@ -14,7 +14,13 @@
   "answer": "A",
   "explanation": "The ethmoid air cells are separated from the orbit only by the paper-thin lamina papyracea, with valveless ethmoidal veins, so most orbital complications follow ethmoiditis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +39,14 @@
   "answer": "E",
   "explanation": "Ethmoiditis is the commonest sinusitis in young children and characteristically makes both upper and lower lids puffy on the same side. Maxillary sinusitis mainly swells the lower lid, and cavernous sinus thrombosis is bilateral with chemosis and ophthalmoplegia.",
   "key_note": "In versions that listed pre-septal cellulitis, one key marked it; most keys and Dhingra support acute ethmoiditis, with lid oedema as its early sign.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -50,7 +63,12 @@
   "answer": "A",
   "explanation": "With only lid oedema and normal vision and eye movements there is no post-septal spread, so a plain X-ray showing ethmoid opacity is enough to confirm sinusitis. CT is needed once there are orbital signs such as proptosis, chemosis or restricted movement.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -67,7 +85,13 @@
   "answer": "E",
   "explanation": "Contrast CT of sinuses and orbit distinguishes pre-septal oedema, orbital cellulitis, subperiosteal and orbital abscess, and guides the need for drainage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -83,7 +107,10 @@
   "answer": "C",
   "explanation": "Lid oedema with restricted eye movement and reduced vision in one eye after sinusitis means infection has spread behind the orbital septum: orbital cellulitis. Pre-septal cellulitis spares vision and movement, and cavernous sinus thrombosis is usually bilateral with an abrupt toxic onset.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -99,7 +126,10 @@
   "answer": "C",
   "explanation": "Orbital cellulitis without an abscess is treated first with high-dose intravenous antibiotics and decongestants under close watch of vision. Surgical drainage of the sinus or orbit is added if CT shows an abscess, vision worsens or there is no response in 24 to 48 hours.",
   "key_note": "The paper key marked A (FESS); correct is C, because surgery is indicated only for an abscess or failure of medical treatment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -116,7 +146,11 @@
   "answer": "D",
   "explanation": "Once pus has collected, antibiotics alone cannot relieve pressure on the optic nerve; the abscess must be drained (with the infected sinus) under IV antibiotic cover.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -133,7 +167,13 @@
   "answer": "E",
   "explanation": "Mucoceles occur in order of frequency in the frontal, ethmoidal, maxillary and sphenoid sinuses, usually after obstruction of the frontonasal duct.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -150,7 +190,13 @@
   "answer": "B",
   "explanation": "A frontal mucocele expands through the thin sinus floor into the superomedial orbit, producing a cystic swelling that pushes the globe forwards, downwards and laterally.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -171,7 +217,14 @@
   "answer": "B",
   "explanation": "An acute fluctuant forehead swelling with fever after frontal sinusitis is a subperiosteal abscess from frontal bone osteomyelitis (Pott's puffy tumour). A pyocele is an infected mucocele that typically presents in the superomedial orbit after a long history.",
   "key_note": "The paper key marked A (Pyocele); correct is B, as Dhingra describes frontal osteomyelitis presenting externally as Pott's puffy tumour.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -188,7 +241,10 @@
   "answer": "E",
   "explanation": "If pain or fever persists after 48 hours of medical treatment, the frontal sinus is drained by trephination through its floor below the eyebrow, with irrigation until the frontonasal duct opens.",
   "key_note": "The paper key marked D (Intranasal ethmoidectomy); correct is E, the drainage procedure Dhingra describes for acute frontal sinusitis failing medical treatment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -206,7 +262,12 @@
   "answer": "A",
   "explanation": "The nose lies in the danger area of the face; its veins drain via the valveless facial and ophthalmic veins to the cavernous sinus, so a furuncle can cause life-threatening cavernous sinus thrombosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -225,7 +286,12 @@
   "answer": "A",
   "explanation": "A nasal furuncle spreads through valveless veins to the cavernous sinus; headache, vomiting, blurred vision and loss of sensation in the ophthalmic division of the trigeminal nerve are its features, and it often starts on one side before spreading to the other. Orbital abscess arises from ethmoiditis, not a nasal boil.",
   "key_note": "The paper key marked E (Orbital abscess); correct is A, since a nasal boil with intracranial symptoms and trigeminal sensory loss points to cavernous sinus thrombosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -242,7 +308,12 @@
   "answer": "D",
   "explanation": "Bilateral chemosis and ophthalmoplegia after a nasal boil suggest cavernous sinus thrombosis, which is confirmed by contrast MRI with MR venography showing the thrombosed sinus. Queckenstedt's test is for lateral sinus thrombosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -259,7 +330,11 @@
   "answer": "D",
   "explanation": "Contrast CT differentiates orbital cellulitis from early cavernous sinus thrombosis and shows the source; blood counts and inflammatory markers are non-specific.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -276,7 +351,11 @@
   "answer": "B",
   "explanation": "Altered consciousness and vomiting after sinusitis suggest an intracranial complication such as abscess or meningitis; contrast MRI of brain and sinuses shows intracranial collections best. CT of the sinuses alone would miss brain pathology.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -293,7 +372,10 @@
   "answer": "D",
   "explanation": "Sinusitis can cause orbital, intracranial, bony (Pott's puffy tumour) and rarely toxic shock complications. Post-streptococcal glomerulonephritis follows throat or skin infection, not sinusitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -309,6 +391,9 @@
   "answer": "A",
   "explanation": "Sinogenic brain abscess is in the frontal lobe, next to the frontal sinus. Temporal lobe abscess is typically otogenic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

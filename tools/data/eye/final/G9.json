@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle. The aqueduct of Sylvius joins the third to the fourth ventricle, and the foramina of Luschka (lateral) and Magendie (median) drain the fourth ventricle into the subarachnoid space.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "Craniopharyngioma, a Rathke pouch tumour, is the commonest suprasellar mass in children and calcifies in most cases. It compresses the chiasm from above, typically giving a bitemporal field defect worse inferiorly.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,10 @@
   "answer_text": "",
   "explanation": "Involvement of the V (absent corneal reflex, often the earliest sign), VII and VIII nerves with ipsilateral cerebellar signs localises to the cerebellopontine angle, classically an acoustic neuroma. Full eye movements argue against the cavernous sinus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -69,7 +78,10 @@
   "answer_text": "",
   "explanation": "Leprosy is Hansen disease, caused by Mycobacterium leprae; in the eye it causes lagophthalmos, corneal anaesthesia and chronic iritis. Coats is retinal telangiectasia, Eales is retinal periphlebitis and Devic's is neuromyelitis optica.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -87,6 +99,9 @@
   "answer_text": "",
   "explanation": "Among these options only fasting blood glucose assesses diabetic status; in practice HbA1c and a dilated fundus examination are also done.",
   "key_note": "General medicine item routed here; the paper key (fasting blood sugar) is the only relevant option.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  }
 ]

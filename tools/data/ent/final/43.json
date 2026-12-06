@@ -14,7 +14,10 @@
   "answer": "C",
   "explanation": "The oral cavity extends from the lips to the oropharyngeal isthmus, bounded above by the junction of hard and soft palate and below by the circumvallate papillae. The soft palate and faucial pillars belong to the oropharynx.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -32,7 +35,10 @@
   "answer": "E",
   "explanation": "The retromolar trigone, the mucosa over the ascending ramus behind the last molar, is a subsite of the oral cavity. Base of tongue, lingual tonsil, vallecula, soft palate, uvula and tonsils are all oropharyngeal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -49,7 +55,10 @@
   "answer": "C",
   "explanation": "The oral cavity sites are lips, buccal mucosa, gingivae, retromolar trigone, hard palate, oral tongue and floor of mouth.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -66,7 +75,10 @@
   "answer": "E",
   "explanation": "The posterior one-third (base) of tongue lies behind the circumvallate papillae and belongs to the oropharynx; only the anterior two-thirds is oral tongue.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -83,7 +95,10 @@
   "answer": "E",
   "explanation": "The tip of the tongue drains to the submental and jugulo-omohyoid nodes, the lateral border to the submandibular and deep cervical nodes, and the central part and base bilaterally to deep cervical nodes.",
   "key_note": "The paper key marked A (Submandibular nodes); correct is E: the tip drains to the submental nodes, the lateral border to the submandibular nodes.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -100,7 +115,10 @@
   "answer": "A",
   "explanation": "Herpangina is a coxsackie A viral infection of children with small vesicles and ulcers on the faucial pillars, soft palate and uvula, settling within a week.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -117,7 +135,10 @@
   "answer": "A",
   "explanation": "Primary herpetic gingivostomatitis affects children with clusters of vesicles that rupture into ulcers, plus fever, malaise and lymphadenopathy. Aphthous ulcers spare the hard palate and cause no fever.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -134,7 +155,10 @@
   "answer": "D",
   "explanation": "Thrush is candidiasis, white curd-like patches that wipe off leaving a red base; it occurs in infants and in adults who are immunocompromised, diabetic or on antibiotics or steroids.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -152,7 +176,11 @@
   "answer": "E",
   "explanation": "Recent antibiotics and inhaled or oral steroids for a COPD exacerbation predispose to oral candidiasis, with white deposits that can be wiped off. Leukoplakia is a fixed white patch that cannot be wiped off and does not follow a recent infection.",
   "key_note": "A recall list gave leukoplakia as the answer; correct is E, oral candidiasis. The main source paper was unmarked.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -170,7 +198,10 @@
   "answer": "C",
   "explanation": "This is Vincent infection (acute necrotising ulcerative gingivitis), caused by a fusiform bacillus and a spirochaete; diagnosis is made on a stained smear, as these organisms are not readily cultured.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -189,7 +220,14 @@
   "answer": "D",
   "explanation": "Koplik's spots are small white spots on a red base on the buccal mucosa opposite the molars, appearing in the prodrome of measles before the rash.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -206,7 +244,11 @@
   "answer": "B",
   "explanation": "Recurrent aphthous ulceration is by far the commonest cause of oral ulcers, affecting a large share of the population at some time.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -227,7 +269,15 @@
   "answer": "D",
   "explanation": "Minor aphthous ulcers are recurrent, small (2-10 mm), very painful, involve movable mucosa and heal in about 2 weeks without scarring.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -244,7 +294,10 @@
   "answer": "B",
   "explanation": "Aphthous ulcers are associated with haematinic deficiencies, chiefly vitamin B12, folic acid and iron, so these should be checked in recurrent cases.",
   "key_note": "Paper copies disagree (one marked C, Iron deficiency); B is the textbook answer, though iron and folate deficiency are also associated, so the question is imperfect.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -261,7 +314,10 @@
   "answer": "B",
   "explanation": "Aphthous ulcers involve movable mucosa (lips, cheeks, tongue, floor of mouth, soft palate) and characteristically spare the hard palate and gingivae.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -279,7 +335,11 @@
   "answer": "C",
   "explanation": "Topical steroids are the mainstay of treatment, with silver nitrate cautery, tetracycline mouth rinses and topical lignocaine for pain in severe cases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -297,7 +357,14 @@
   "answer": "B",
   "explanation": "Behcet syndrome is the triad of recurrent oral ulcers, genital ulcers and uveitis, often with joint, skin and CNS involvement. Reiter disease causes urethritis, conjunctivitis and arthritis but not painful scrotal ulcers.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -314,7 +381,12 @@
   "answer": "E",
   "explanation": "Pemphigus vulgaris is an autoimmune blistering disease treated with systemic steroids and cytotoxic (immunosuppressant) drugs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -331,7 +403,10 @@
   "answer": "A",
   "explanation": "Geographical tongue shows red patches devoid of papillae with irregular white keratotic borders that change shape (migratory glossitis); it is acquired and usually asymptomatic.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -348,7 +423,10 @@
   "answer": "B",
   "explanation": "If the tongue cannot be protruded beyond the lower incisors, ankyloglossia (tongue tie) is significant and may cause speech problems; treatment is transverse release and vertical closure of the frenulum.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -366,7 +444,12 @@
   "answer": "D",
   "explanation": "Oral submucous fibrosis is caused by areca (betel) nut chewing; fibrous bands in the soft palate, pillars and buccal mucosa cause progressive trismus and difficulty swallowing. It is premalignant.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -383,7 +466,10 @@
   "answer": "D",
   "explanation": "A ranula is a mucus retention (extravasation) cyst arising from the sublingual gland due to obstruction of its ducts; it is not a neoplasm.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -400,7 +486,11 @@
   "answer": "C",
   "explanation": "Ranula arises from the sublingual salivary gland and presents in the anterior floor of mouth beside the frenulum. It is diagnosed clinically and treated by excision or marsupialisation.",
   "key_note": "Option A reworded by the reviewer, as the source wording (it is a salivary gland cyst) was also true.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -418,7 +508,11 @@
   "answer": "C",
   "explanation": "A translucent bluish cystic swelling on one side of the frenulum is a ranula. A sublingual dermoid looks white and opaque through the mucosa and is usually midline.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -436,7 +530,11 @@
   "answer": "E",
   "explanation": "A ranula is a mucus retention cyst of the sublingual gland, bluish and translucent, and the plunging type extends through the mylohyoid into the neck. It is not a neoplasm.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -453,7 +551,10 @@
   "answer": "E",
   "explanation": "This is a large ranula: small ranulas are excised, while large ones are marsupialised because the thin wall makes complete excision difficult. Incision and drainage alone leads to recurrence.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -470,7 +571,10 @@
   "answer": "A",
   "explanation": "Small ranulas are treated by complete surgical excision (today usually with the sublingual gland to prevent recurrence); marsupialisation is reserved for large ones.",
   "key_note": "Stem specified as small ranula and options D and E rewritten by the reviewer, as the source option 'Excision and marsupialization' was ambiguous.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -487,7 +591,10 @@
   "answer": "C",
   "explanation": "Mucous retention cysts such as mucoceles are treated by surgical excision. Thrush is fungal and treated with antifungals, the parotid duct opens opposite the upper second molar, and Ludwig's angina is usually dental in origin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -504,7 +611,14 @@
   "answer": "E",
   "explanation": "Dhingra names the roots of the upper second premolar and the upper molars (first, and sometimes second and third) as closely related to the floor of the maxillary antrum, so their extraction can leave an oroantral fistula. Of the options given, the upper second premolar is the best answer.",
   "key_note": "Most paper keys marked E (Upper second premolar), which Dhingra supports; the earlier option A (Upper molar) was also correct per Dhingra, so it was replaced with a wrong option by the reviewer to leave one best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2025",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -522,7 +636,13 @@
   "answer": "A",
   "explanation": "Leukoplakia, a white patch that cannot be characterised as any other disease, is the commonest oral premalignant lesion; erythroplakia and submucous fibrosis are others.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -539,7 +659,10 @@
   "answer": "A",
   "explanation": "A persistent white patch with dysplasia on the buccal mucosa is leukoplakia; erythroplakia is a red velvety patch.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -556,7 +679,10 @@
   "answer": "B",
   "explanation": "Buccal mucosa and the oral commissures are the commonest sites of leukoplakia, especially in South Asia; the floor of mouth and ventral tongue are sites of higher malignant risk.",
   "key_note": "A handwritten note on the paper suggested E (Lateral border of tongue); correct is B, as stated in Dhingra.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -573,7 +699,10 @@
   "answer": "B",
   "explanation": "Erythroplakia has a far higher rate of dysplasia and malignant change than leukoplakia, so every erythroplakic patch should be biopsied.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -590,7 +719,10 @@
   "answer": "A",
   "explanation": "Leukoplakia is the commonest oral premalignant lesion and excision is advised when it is dysplastic or speckled. Submucous fibrosis is managed medically rather than by surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -607,7 +739,10 @@
   "answer": "D",
   "explanation": "Plummer-Vinson syndrome (iron deficiency, glossitis, postcricoid web) predisposes to postcricoid carcinoma and is also associated with oral leukoplakia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -627,7 +762,11 @@
   "answer": "C",
   "explanation": "More than 90% of oral cavity cancers are squamous cell carcinomas arising from the lining mucosa; salivary type tumours and lymphomas are uncommon.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -644,7 +783,10 @@
   "answer": "C",
   "explanation": "Smokeless tobacco (naswar) kept in the buccal or labial sulcus is the main cause of buccal mucosa cancer in Pakistan; Dhingra notes the cancer develops at the site where the quid is held. Smoking is a more important cause of cancer of the palate, larynx and lung.",
   "key_note": "The paper key marked D (Cigarette smoking); C is correct: Dhingra states buccal carcinoma arises where the pan or tobacco quid is kept in the vestibule, and naswar is smokeless tobacco held in the sulcus. Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -661,7 +803,10 @@
   "answer": "A",
   "explanation": "Tobacco, pan and betel nut chewing are major causes of tongue cancer in South Asia. Most are squamous cell carcinomas of the lateral border in men aged 50-70, spreading first to neck nodes.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -678,7 +823,10 @@
   "answer": "C",
   "explanation": "Carcinoma of the oral tongue most often arises from the middle of the lateral border or the ventral surface; the tip and dorsum are uncommon sites.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -696,7 +844,11 @@
   "answer": "C",
   "explanation": "A non-healing lateral tongue ulcer in an elderly smoker with weight loss and painless hard neck nodes is squamous cell carcinoma until proved otherwise.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -714,7 +866,12 @@
   "answer": "B",
   "explanation": "Any oral ulcer not healing after 2-3 weeks, especially in a smoker, must be biopsied to exclude carcinoma before further treatment or imaging.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -732,7 +889,11 @@
   "answer": "D",
   "explanation": "A suspected oral cancer is confirmed by incisional biopsy from the edge of the ulcer; excisional biopsy would compromise later definitive resection margins, and FNAC of the node does not diagnose the primary.",
   "key_note": "One paper marked B (Excisional biopsy); correct is D, as a suspected tongue carcinoma needs an incisional biopsy. The other versions marked biopsy of the lesion.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -749,7 +910,12 @@
   "answer": "E",
   "explanation": "A T1N0 tongue cancer gives equal results with radiotherapy or surgery, according to Dhingra; chemotherapy and cryotherapy are not curative alone. Many surgeons today prefer wide local excision.",
   "key_note": "One paper copy may also have marked D; E kept as per paper keys and Dhingra, though surgery is equally valid for T1 tongue cancer, so the question is imperfect.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -766,6 +932,9 @@
   "answer": "B",
   "explanation": "Invasion through cortical bone into the mandible makes a gingival tumour T4a; superficial erosion of bone or tooth socket alone is not sufficient to classify it as T4.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  }
 ]

@@ -14,7 +14,10 @@
   "answer": "C",
   "explanation": "The head mirror is a concave mirror that reflects light from the Bull's eye lamp onto the part examined; its focal length is about 25 cm, so the patient sits at that distance.",
   "key_note": "Fifth option written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,11 @@
   "answer": "B",
   "explanation": "In adults the cartilaginous outer canal runs upward, backward and medially, while the bony part runs forward and downward; pulling the pinna up and back straightens the canal so the drum can be seen.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -48,7 +55,10 @@
   "answer": "A",
   "explanation": "The cone of light is the light reflex from the anteroinferior quadrant of a normal, concave tympanic membrane, with its apex at the umbo. Its loss or distortion suggests retraction or disease of the drum.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -65,7 +75,10 @@
   "answer": "B",
   "explanation": "In the Cottle test the cheek is drawn laterally while the patient breathes quietly; if breathing improves, the obstruction is at the nasal valve area.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -82,7 +95,10 @@
   "answer": "A",
   "explanation": "Only histopathology of a biopsy confirms the nature of a nasal mass. A CT (or MRI) is usually done first to map it and exclude a vascular lesion or encephalocele before biopsy.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -100,7 +116,10 @@
   "answer": "C",
   "explanation": "Moving the larynx from side to side over the prevertebral tissues normally produces a grating sound, laryngeal crepitus. The other options are visual examinations, not palpation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -117,7 +136,10 @@
   "answer": "C",
   "explanation": "Laryngeal crepitus is a normal finding. Its loss suggests a post-cricoid or retrolaryngeal mass separating the larynx from the spine.",
   "key_note": "Source option D contained a hint '(Absent)', removed.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -134,7 +156,11 @@
   "answer": "D",
   "explanation": "A post-cricoid growth lies between the larynx and the vertebral column and abolishes the normal laryngeal crepitus, as noted in Dhingra.",
   "key_note": "Fifth option written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -151,7 +177,10 @@
   "answer": "B",
   "explanation": "Flexible fibreoptic laryngoscopy is done awake under topical anaesthesia, so cord movement during phonation and breathing can be seen dynamically. Direct and microlaryngoscopy need general anaesthesia, which abolishes cord movement.",
   "key_note": "Indirect laryngoscopy also shows movement but is often limited by gag; flexible laryngoscopy is the best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -169,7 +198,11 @@
   "answer": "B",
   "explanation": "This is acute maxillary sinusitis. The occipitomental (Water's, nose-chin) view shows the maxillary sinuses best, with the petrous bones projected below the antra.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -186,7 +219,10 @@
   "answer": "A",
   "explanation": "Water's (occipitomental) view shows the maxillary antra, orbital floors, zygoma and nasal bones, so it is the key plain film for mid-face disease and fractures.",
   "key_note": "Fifth option written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -204,7 +240,11 @@
   "answer": "D",
   "explanation": "Dhingra lists the maxillary sinuses (seen best) and frontal sinuses in Water's view, while the sphenoid sinus is seen only if the film is taken with the mouth open. The ethmoids are shown better in the Caldwell view.",
   "key_note": "Paper keys disagreed: two copies marked C (Ethmoid), another version marked Sphenoid. Sphenoid kept as the standard answer (Dhingra: seen only with the mouth open); the ethmoids are also shown poorly in this view, so the item is imperfect.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -221,7 +261,10 @@
   "answer": "D",
   "explanation": "CT of the paranasal sinuses (coronal and axial) gives the most detail of the maxillary sinus and its drainage, and has replaced plain films. Among plain films, the occipitomental view is best.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -238,6 +281,10 @@
   "answer": "B",
   "explanation": "The lateral soft tissue neck view shows the base of tongue, epiglottis, larynx, trachea, prevertebral soft tissues (pharynx and upper oesophagus) and cervical spine. The maxillary sinus lies outside this field.",
   "key_note": "Stem simplified from 'skull and neck' to the standard lateral neck view.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  }
 ]

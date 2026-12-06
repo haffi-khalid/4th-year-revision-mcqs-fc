@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "The cornea grows rapidly after birth and reaches its adult diameter (about 11.5-12 mm) by about 2 years of age. A larger cornea in an infant should raise suspicion of congenital glaucoma (buphthalmos).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "The five classical layers are epithelium, Bowman's membrane, stroma, Descemet's membrane and endothelium. Dua's (pre-Descemet) layer has been described more recently but standard texts still teach five.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -52,7 +58,10 @@
   "answer_text": "",
   "explanation": "Corneal epithelium is a 5-7 layered non-keratinized stratified squamous epithelium that regenerates rapidly from limbal stem cells, so abrasions heal within days without scarring.",
   "key_note": "Option E added by reviewer; the source paper had only four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -71,7 +80,12 @@
   "answer_text": "",
   "explanation": "Bowman's membrane is the acellular condensed superficial layer of the stroma; it cannot regenerate, so damage heals with a scar. Descemet's membrane, not Bowman's, is the true basement membrane (of the endothelium) and ends at Schwalbe's line.",
   "key_note": "Paper key marked D (It is a basement membrane); correct is A: per Jatoi, Bowman's is acellular condensed stroma that does not regenerate, while Descemet's is the basement membrane. One paper marked D (basement membrane); correct is C, since Bowman's layer is modified stroma, not a basement membrane (Jatoi).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -89,7 +103,10 @@
   "answer_text": "",
   "explanation": "Human corneal endothelial cells do not divide; lost cells are replaced by enlargement and spreading of neighbours, and when the count falls too low the cornea becomes oedematous. Epithelium regenerates from limbal stem cells and keratocytes can repopulate the stroma.",
   "key_note": "Flawed question: Bowman's membrane (A) also does not regenerate; B is kept as the paper key because endothelial loss is the clinically decisive non-regenerating layer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -107,7 +124,10 @@
   "answer_text": "",
   "explanation": "The endothelium is a single layer of hexagonal cells that pumps fluid out of the stroma; it does not regenerate and is easily damaged during intraocular surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -125,7 +145,10 @@
   "answer_text": "",
   "explanation": "The endothelial Na+/K+ ATPase pump keeps the stroma relatively dehydrated (deturgescence), which maintains transparency; endothelial failure causes corneal oedema.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -144,7 +167,13 @@
   "answer_text": "",
   "explanation": "Contact lens wear, especially extended wear and poor lens hygiene, is the most important risk factor for bacterial keratitis in developed settings. Trauma with vegetable matter is the classic risk factor for fungal keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -161,7 +190,10 @@
   "answer_text": "",
   "explanation": "Pseudomonas aeruginosa is the commonest cause of contact lens related bacterial keratitis and can cause a rapidly progressive, melting ulcer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -181,7 +213,12 @@
   "answer_text": "",
   "explanation": "Neisseria gonorrhoeae can invade intact corneal epithelium (as can N. meningitidis, C. diphtheriae, H. aegyptius and Listeria). Pseudomonas and pneumococcus need an epithelial breach.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -200,7 +237,11 @@
   "answer_text": "",
   "explanation": "Pseudomonas aeruginosa needs a break in the epithelium (for example a contact lens abrasion). Neisseria, C. diphtheriae and Haemophilus species can penetrate intact epithelium.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -219,7 +260,10 @@
   "answer_text": "",
   "explanation": "Ulcus serpens, the classical creeping hypopyon ulcer, is typically caused by Streptococcus pneumoniae, often in patients with chronic dacryocystitis. Fungal ulcers also often have hypopyon but are not the classical hypopyon ulcer.",
   "key_note": "Variants disagreed: one compiled key marked C (Fungi) for the 'typical hypopyon ulcer' version; correct is E: the classical hypopyon ulcer (ulcus serpens) is pneumococcal.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -237,7 +281,11 @@
   "answer_text": "",
   "explanation": "A rapidly progressive, suppurative ulcer with hypopyon in a contact lens wearer is classically Pseudomonas, which produces proteases that cause stromal melting within days.",
   "key_note": "One copy of a paper had a handwritten E (Staphylococcus aureus); correct is C: Pseudomonas is the classic aggressive contact lens related ulcer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -255,7 +303,12 @@
   "answer_text": "",
   "explanation": "Scrapings from the base and edge of the ulcer for Gram/Giemsa stain, KOH and culture identify the organism. The hypopyon is usually sterile and conjunctival swabs do not reflect the corneal pathogen.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -274,7 +327,12 @@
   "answer_text": "",
   "explanation": "Fingernail trauma with a small, well-defined, peripheral infiltrate and no hypopyon is a mild bacterial keratitis, treated empirically with topical fluoroquinolone monotherapy after scraping. Fortified duotherapy is reserved for large, central or severe ulcers, and there is no vegetative trauma or feathery margin to suggest fungus.",
   "key_note": "Paper keys disagreed: copies of the same paper marked D (Antibiotic duotherapy), A and B (Antifungal); correct is A: a small, well-defined ulcer without hypopyon after fingernail trauma needs fluoroquinolone monotherapy.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -292,7 +350,10 @@
   "answer_text": "",
   "explanation": "When the stroma sloughs away, the transparent elastic Descemet's membrane herniates forward and looks like a clear area within the ulcer: a descemetocele, which signals impending perforation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -310,7 +371,11 @@
   "answer_text": "",
   "explanation": "A cycloplegic such as atropine 1% is used in all corneal ulcers to relieve ciliary spasm pain, prevent posterior synechiae and reduce exudation from the associated iridocyclitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -328,7 +393,11 @@
   "answer_text": "",
   "explanation": "Steroids are routinely not used in an active infected corneal ulcer because they suppress host defence, delay healing and increase the risk of perforation. Uveitis, adenoviral subepithelial infiltrates and nummular keratitis are steroid-responsive.",
   "key_note": "Imperfect item: steroids are also contraindicated in herpes simplex epithelial (dendritic) keratitis, but option D is non-specific since stromal HSV keratitis is treated with steroids; C kept as the paper key.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -346,7 +415,10 @@
   "answer_text": "",
   "explanation": "Topical steroids enhance viral replication in herpes simplex epithelial keratitis, turning a dendritic ulcer into a large geographic (amoeboid) ulcer with risk of perforation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -366,7 +438,12 @@
   "answer_text": "",
   "explanation": "Corneal trauma with vegetable matter (twigs, crops, thorns), typically in farmers, is the major risk factor for filamentary fungal keratitis. Steroids and immunosuppression predispose mainly to Candida infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -384,7 +461,12 @@
   "answer_text": "",
   "explanation": "Filamentous fungi such as Aspergillus and Fusarium are inoculated by trauma with vegetative matter, so this history is typical of fungal corneal ulcer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -403,7 +485,10 @@
   "answer_text": "",
   "explanation": "Vegetative trauma followed by a corneal ulcer with hypopyon is the classic fungal keratitis picture; fungal hypopyon is often thick and may be present even with a relatively small ulcer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -420,7 +505,10 @@
   "answer_text": "",
   "explanation": "A dry, fluffy, yellow-white infiltrate with feathery margins and satellite lesions after vegetative trauma is characteristic of filamentous fungal keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -439,7 +527,12 @@
   "answer_text": "",
   "explanation": "Vegetative trauma, feathery margins and satellite lesions with hypopyon are the hallmark of fungal keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -458,7 +551,11 @@
   "answer_text": "",
   "explanation": "Satellite lesions (small separate infiltrates around the main ulcer) and feathery margins point to fungal keratitis. Rapid progression, purulent discharge and contact lens history favour bacterial keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -478,7 +575,13 @@
   "answer_text": "",
   "explanation": "Sabouraud dextrose agar is the standard fungal culture medium. Non-nutrient agar seeded with E. coli is used for Acanthamoeba, and chocolate agar for Haemophilus and Neisseria.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -496,7 +599,11 @@
   "answer_text": "",
   "explanation": "Vegetative trauma with multiple (satellite) infiltrates suggests fungal keratitis, so scrapings should be plated on Sabouraud agar.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -514,7 +621,11 @@
   "answer_text": "",
   "explanation": "KOH showing hyphae confirms fungal keratitis, which needs antifungals; of the options only azoles are antifungal. Natamycin 5% (a polyene) is first line for filamentous fungi, with azoles such as voriconazole as alternatives or adjuncts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -531,7 +642,10 @@
   "answer_text": "",
   "explanation": "Vegetative trauma with a fluffy infiltrate and hypopyon is fungal keratitis, so an antifungal is essential. Steroids such as fluorometholone are harmful and an antibiotic alone will not treat the fungus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -550,7 +664,11 @@
   "answer_text": "",
   "explanation": "This is fungal keratitis (vegetative trauma, feathery margins, satellite lesions); natamycin 5% hourly is the first-line treatment for filamentous fungi. Perineural infiltrates suggest Acanthamoeba and a branching ulcer suggests herpes simplex.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -567,7 +685,10 @@
   "answer_text": "",
   "explanation": "Contact lens wear with tap water exposure, pain out of proportion to signs, ring infiltrate and radial perineuritis are classic for Acanthamoeba keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -585,7 +706,13 @@
   "answer_text": "",
   "explanation": "Severe pain in a contact lens wearer with a stromal ring infiltrate and often intact epithelium is typical of Acanthamoeba keratitis.",
   "key_note": "One paper copy had a circle on C (Fungal keratitis) as well as a dot on B; correct is B: a ring infiltrate in a contact lens wearer is Acanthamoeba.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -603,7 +730,10 @@
   "answer_text": "",
   "explanation": "Acanthamoeba trophozoites feed on the E. coli overlay on non-nutrient agar and leave characteristic tracks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -621,7 +751,12 @@
   "answer_text": "",
   "explanation": "Acanthamoeba keratitis is treated with biguanides (chlorhexidine 0.02% or PHMB), often combined with a diamidine such as propamidine, because they kill both trophozoites and cysts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -643,7 +778,12 @@
   "answer_text": "",
   "explanation": "A branching dendritic ulcer with terminal bulbs that stains with fluorescein is the hallmark of herpes simplex epithelial keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -661,7 +801,11 @@
   "answer_text": "",
   "explanation": "A dendritic staining pattern indicates herpes simplex virus epithelial keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -678,7 +822,10 @@
   "answer_text": "",
   "explanation": "Dendritic ulcer with terminal bulbs is pathognomonic of herpes simplex keratitis; a reflex miosis results from the associated ciliary spasm.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -697,7 +844,14 @@
   "answer_text": "",
   "explanation": "Previous herpes labialis (cold sores) with a branching epithelial defect indicates recurrent herpes simplex epithelial (dendritic) keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -717,7 +871,12 @@
   "answer_text": "",
   "explanation": "Herpes simplex (and zoster) damages the corneal nerves, so corneal sensation is reduced, a useful diagnostic sign and a cause of neurotrophic ulceration.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -735,7 +894,11 @@
   "answer_text": "",
   "explanation": "Keratoconus is a non-inflammatory ectasia and corneal sensation is normal (nerves may simply appear more visible). Herpes simplex, herpes zoster, leprosy and neurotrophic keratitis all reduce corneal sensation.",
   "key_note": "One paper copy also had a stray pen mark on C (Leprosy) besides the key D; correct is D: leprosy damages corneal nerves.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -753,7 +916,11 @@
   "answer_text": "",
   "explanation": "Neuroparalytic (neurotrophic) keratitis follows loss of trigeminal sensory supply, so the cornea is anaesthetic and the ulcer is painless despite significant disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -771,7 +938,10 @@
   "answer_text": "",
   "explanation": "A branching (dendritic) ulcer with reduced sensation is herpes simplex keratitis, treated with topical acyclovir 3% ointment (or ganciclovir gel).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -790,7 +960,12 @@
   "answer_text": "",
   "explanation": "A linear branching fluorescein-staining ulcer is a herpes simplex dendritic ulcer; topical acyclovir ointment five times daily is the treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -807,7 +982,10 @@
   "answer_text": "",
   "explanation": "Topical steroids promote viral replication in epithelial herpetic keratitis and can convert a dendritic ulcer into a geographic ulcer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -825,7 +1003,11 @@
   "answer_text": "",
   "explanation": "In herpes zoster ophthalmicus, vesicles on the tip or side of the nose (Hutchinson's sign) show nasociliary nerve involvement and predict ocular involvement. Do not confuse it with Hutchinson's triad (teeth) of congenital syphilis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -843,7 +1025,10 @@
   "answer_text": "",
   "explanation": "The nasociliary nerve supplies the tip of the nose and also the cornea and uvea, so nasal tip vesicles warn of ocular involvement.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -862,7 +1047,10 @@
   "answer_text": "",
   "explanation": "HZO is reactivation of varicella zoster virus in the ophthalmic division of the trigeminal nerve; nasal tip vesicles (Hutchinson's sign) indicate nasociliary involvement. Treatment is oral antivirals, not antibiotics.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -879,7 +1067,10 @@
   "answer_text": "",
   "explanation": "Zoster pseudodendrites are small, plaque-like, stellate lesions without terminal bulbs, unlike the true dendrites with terminal bulbs of herpes simplex; dermatomal rash in an immunocompromised patient confirms HZO.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -898,7 +1089,12 @@
   "answer_text": "",
   "explanation": "Facial rash followed by a keratitis with reduced sensation is herpes zoster ophthalmicus (viral), so antiviral treatment should be started without delay (topical acyclovir ointment with oral antivirals). Scraping for bacterial culture or antibiotics alone do not treat the cause.",
   "key_note": "One copy of a paper marked B (corneal scraping); correct is E: this is viral keratitis after a zoster rash and needs antivirals.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -915,7 +1111,11 @@
   "answer_text": "",
   "explanation": "Herpes zoster ophthalmicus needs systemic antiviral therapy (oral acyclovir 800 mg five times daily for 7-10 days) in addition to topical acyclovir, prophylactic antibiotic and a cycloplegic; oral treatment reduces ocular complications and post-herpetic neuralgia.",
   "key_note": "Paper keys disagreed: one marked B (without oral acyclovir), another D; correct is D: per Jatoi, HZO is treated with oral antivirals plus topical acyclovir, antibiotic and cycloplegic.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -932,7 +1132,10 @@
   "answer_text": "",
   "explanation": "Lagophthalmos from facial nerve palsy leaves the inferior cornea exposed and drying, causing exposure keratopathy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -951,7 +1154,11 @@
   "answer_text": "",
   "explanation": "Lower motor neurone facial (Bell's) palsy causes lagophthalmos and loss of the blink, so the inferior cornea dries and develops exposure keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -969,7 +1176,10 @@
   "answer_text": "",
   "explanation": "Incomplete lid closure leaves the inferior cornea exposed, producing inferior punctate erosions and haze: exposure keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -986,7 +1196,11 @@
   "answer_text": "",
   "explanation": "Without lid closure and without the protective upward roll of the eye (Bell's phenomenon), the cornea dries and develops exposure keratopathy, which reduces vision.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1003,7 +1217,10 @@
   "answer_text": "",
   "explanation": "Facial nerve injury during parotid surgery causes lagophthalmos and exposure keratopathy; fluorescein staining shows the inferior corneal epithelial defects.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1021,7 +1238,12 @@
   "answer_text": "",
   "explanation": "Welding arc ultraviolet light causes bilateral diffuse punctate epithelial keratitis with intense pain and photophobia appearing 6-12 hours after exposure. Foreign bodies would give focal, usually unilateral, staining.",
   "key_note": "One paper copy marked D (Corneal metallic foreign bodies); correct is B: bilateral diffuse staining hours after welding is ultraviolet keratitis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1039,7 +1261,11 @@
   "answer_text": "",
   "explanation": "Pannus is subepithelial vascularization of the cornea accompanied by lymphocytic (inflammatory) infiltration, typically in the upper cornea in trachoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1058,7 +1284,10 @@
   "answer_text": "",
   "explanation": "Interstitial keratitis (for example congenital syphilis) produces deep stromal vessels. Trachoma, pemphigoid and Stevens-Johnson syndrome produce superficial vascularization and pannus.",
   "key_note": "Paper key marked E (All of the above); correct is D: trachoma, pemphigoid and Stevens-Johnson syndrome cause superficial, not deep, vascularization.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1079,7 +1308,13 @@
   "answer_text": "",
   "explanation": "Progressive bilateral myopia with irregular astigmatism, oil droplet reflex and central or paracentral thinning is keratoconus. Pellucid marginal degeneration thins the inferior peripheral cornea.",
   "key_note": "Two sources showed only the answer (keratoconus); options taken from the paper that keyed corneal ectasia.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1096,7 +1331,10 @@
   "answer_text": "",
   "explanation": "Munson sign (V-shaped bulging of the lower lid on down-gaze) and an oil droplet reflex are classic signs of keratoconus, which causes frequently changing, irregular astigmatism.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1114,7 +1352,11 @@
   "answer_text": "",
   "explanation": "Eye rubbing from chronic allergy (vernal or atopic disease) is a risk factor for keratoconus; scissors reflex, oil droplet reflex and Munson sign confirm it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1132,7 +1374,11 @@
   "answer_text": "",
   "explanation": "A rigid gas permeable lens creates a regular optical surface with a tear lens that neutralises irregular astigmatism. PRK is contraindicated in ectasia because it thins the cornea further.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1150,7 +1396,11 @@
   "answer_text": "",
   "explanation": "Central corneal scarring limits vision even with contact lenses, so keratoplasty is required. Cross linking only halts progression and does not clear a scar.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1168,7 +1418,13 @@
   "answer_text": "",
   "explanation": "Advanced keratoconus with apical scarring and failure of rigid contact lenses needs keratoplasty; penetrating keratoplasty is the standard answer when significant scarring is present (DALK is an alternative when Descemet's membrane is healthy).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1187,7 +1443,12 @@
   "answer_text": "",
   "explanation": "Arcus senilis is lipid (cholesterol) deposition in the peripheral stroma, separated from the limbus by a clear zone (lucid interval of Vogt).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1205,7 +1466,10 @@
   "answer_text": "",
   "explanation": "Arcus in a young person (arcus juvenilis) suggests familial hyperlipidaemia and warrants a lipid profile; it does not affect vision.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1223,7 +1487,11 @@
   "answer_text": "",
   "explanation": "Arcus in someone under about 40 years (arcus juvenilis) is associated with hyperlipidaemia and therefore an increased risk of coronary artery disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1241,7 +1509,10 @@
   "answer_text": "",
   "explanation": "Band keratopathy is calcium deposition in Bowman's layer in the interpalpebral zone, appearing chalky white with a clear zone at the limbus. Spheroidal degeneration produces amber, not chalky white, deposits.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1259,7 +1530,12 @@
   "answer_text": "",
   "explanation": "This is band keratopathy (calcium in Bowman's layer); vision-reducing deposits are removed by epithelial debridement and chelation with EDTA 1.5-3%. Cross linking is for keratoconus.",
   "key_note": "One copy of a paper marked A (Corneal cross linkage); correct is C: per Jatoi, band keratopathy is treated with EDTA chelation.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1277,7 +1553,11 @@
   "answer_text": "",
   "explanation": "Chronic anterior uveitis is a major cause of band keratopathy, and juvenile idiopathic (rheumatoid) arthritis classically causes chronic, silent uveitis with band keratopathy and cataract. Reiter's disease and ankylosing spondylitis cause acute recurrent uveitis.",
   "key_note": "Variants disagreed: one compiled key marked A (Reiter's disease); correct is C: band keratopathy is a classic feature of the chronic uveitis of juvenile rheumatoid arthritis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1295,7 +1575,10 @@
   "answer_text": "",
   "explanation": "Rheumatoid arthritis causes peripheral ulcerative keratitis and marginal corneal melting (peripheral thinning). Keratoconus causes central or paracentral thinning.",
   "key_note": "Paper key marked A (Keratoconus), although the source itself annotated that keratoconus causes central or paracentral thinning; correct is D: rheumatoid arthritis causes peripheral corneal thinning.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1313,7 +1596,14 @@
   "answer_text": "",
   "explanation": "The Kayser-Fleischer ring is a golden-brown copper deposit in Descemet's membrane at the corneal periphery. A Fleischer ring is iron in the epithelium at the base of the cone in keratoconus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1331,7 +1621,11 @@
   "answer_text": "",
   "explanation": "Corneal dystrophies are inherited, usually bilateral, slowly progressive, non-inflammatory opacifying disorders without systemic association. Degenerations, by contrast, are acquired and may be unilateral.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1349,7 +1643,10 @@
   "answer_text": "",
   "explanation": "Corneal dystrophies are hereditary, slowly progressive, non-inflammatory and typically bilateral and symmetrical, so 'usually unilateral' is false.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1367,7 +1664,10 @@
   "answer_text": "",
   "explanation": "Corneal dystrophies are classified by the layer involved: epithelial, Bowman's layer, stromal and endothelial (for example Fuchs). Fundus dystrophies are retinal, not corneal.",
   "key_note": "Source asked 'Following are corneal dystrophies' with four correct options (key C); stem reworded by reviewer into a single best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1385,7 +1685,10 @@
   "answer_text": "",
   "explanation": "Recurrent erosion syndrome has two main causes: previous traumatic abrasion (often a fingernail) and epithelial basement membrane (map-dot-fingerprint) dystrophy, in which poor epithelial adhesion causes bilateral spontaneous erosions.",
   "key_note": "Stem lightly reworded by reviewer because fingernail trauma (A) is also a classic cause; key B kept for the bilateral, non-traumatic case.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1403,7 +1706,13 @@
   "answer_text": "",
   "explanation": "Donor corneas are rejected if the donor had transmissible infections such as HIV/AIDS, hepatitis B or C, rabies, prion disease or septicaemia. Death from myocardial infarction does not prevent donation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1421,7 +1730,10 @@
   "answer_text": "",
   "explanation": "A full-thickness central scar needs full-thickness replacement by penetrating keratoplasty. Lamellar keratoplasty and keratectomy only deal with superficial opacities.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1439,7 +1751,10 @@
   "answer_text": "",
   "explanation": "A dense central post-traumatic scar reducing vision to hand movements needs optical penetrating keratoplasty.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1457,7 +1772,10 @@
   "answer_text": "",
   "explanation": "The cornea has five layers: epithelium, Bowman's membrane, stroma, Descemet's membrane and endothelium. The trabecular meshwork lies in the angle of the anterior chamber and drains aqueous.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1475,7 +1793,10 @@
   "answer_text": "",
   "explanation": "Transparency depends on regularly spaced collagen lamellae, avascularity and relative dehydration kept by the endothelial pump; the stroma is sparsely cellular. An increased number of keratocytes (as in healing and scarring) scatters light and reduces transparency.",
   "key_note": "The paper key marked E (decreased number of keratocytes); D is the better answer because sparse keratocytes are part of normal clarity, while increased cellularity reduces it. The item is loosely worded.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1493,7 +1814,10 @@
   "answer_text": "",
   "explanation": "Clarity comes from fine regularly spaced collagen, avascularity and endothelial pump dehydration. The cornea is not acellular: it contains epithelial cells, keratocytes and endothelium.",
   "key_note": "Flawed item: option B is also factually wrong (corneal epithelium is 5-7 cell layers), but the paper key E is kept as the intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1511,7 +1835,10 @@
   "answer_text": "",
   "explanation": "Stromal injury heals by fibrosis with disorganised collagen, leaving a permanent opacity (nebula, macula, leucoma). Epithelium regenerates without a scar; endothelial damage causes oedema rather than scarring.",
   "key_note": "Ambiguous in the source (endothelial loss also clouds the cornea, by oedema); stem clarified and option E added by reviewer; paper key A kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1529,7 +1856,10 @@
   "answer_text": "",
   "explanation": "Prominent corneal nerves are a classic sign of keratoconus, leprosy, neurofibromatosis and lattice (amyloid) dystrophy, as well as MEN type 2b and Refsum disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1547,7 +1877,10 @@
   "answer_text": "",
   "explanation": "Local factors (contact lenses, trauma, ocular surface disease, topical steroids) account for most bacterial keratitis; systemic immunosuppression is a recognised but relatively uncommon predisposing factor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1565,7 +1898,10 @@
   "answer_text": "",
   "explanation": "Corneal ulceration follows epithelial damage or poor surface defence: lens wear, trauma, trichiasis rubbing the cornea and xerophthalmia. Cataract is a lens opacity with no effect on corneal defence.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1583,7 +1919,10 @@
   "answer_text": "",
   "explanation": "Bacterial keratitis is a local infection causing pain, photophobia, watering, discharge and blurred vision; systemic fever is not a feature.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1601,7 +1940,10 @@
   "answer_text": "",
   "explanation": "An ulcer shows an epithelial defect with surrounding infiltrate, stromal exudate and often hypopyon. Trichiasis is a risk factor for ulcer, not a sign of it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1619,7 +1961,10 @@
   "answer_text": "",
   "explanation": "Toxins from a corneal ulcer cause iridocyclitis, which can lead to posterior synechiae, secondary glaucoma and complicated cataract; deep ulcers may perforate. Cotton wool spots are retinal nerve fibre infarcts seen in diabetes and hypertension, unrelated to keratitis.",
   "key_note": "The paper key marked A (posterior synechiae); correct is B: posterior synechiae follow the secondary iridocyclitis of an ulcer, whereas cotton wool spots are a retinal vascular sign.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1637,7 +1982,10 @@
   "answer_text": "",
   "explanation": "A small suppurative ulcer is treated empirically with an intensive broad-spectrum topical fluoroquinolone such as moxifloxacin after scrapings are taken; the other drugs have narrower cover.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -1655,7 +2003,10 @@
   "answer_text": "",
   "explanation": "Bacterial keratitis needs intensive topical antibiotic, and fluoroquinolones such as ciprofloxacin give broad cover. Steroids and NSAIDs do not treat infection, and fluorescein is a diagnostic stain.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1673,7 +2024,10 @@
   "answer_text": "",
   "explanation": "Bacterial ulcers are treated with topical (and sometimes subconjunctival or systemic) antibiotics plus a cycloplegic such as atropine for pain and iritis. Acyclovir is an antiviral for herpes keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1691,7 +2045,10 @@
   "answer_text": "",
   "explanation": "Steroids in active bacterial keratitis suppress defence, encourage spread and risk perforation, so they are avoided initially. Scrapings, debridement, antibiotics and cycloplegics are standard.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1710,7 +2067,10 @@
   "answer_text": "",
   "explanation": "Topical steroids such as dexamethasone enhance microbial replication and collagenolysis in an active ulcer and can lead to perforation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1728,7 +2088,10 @@
   "answer_text": "",
   "explanation": "A non-healing ulcer is helped by protecting the surface: lid closure or tarsorrhaphy, bandage contact lens, conjunctival flap or amniotic membrane. Streptokinase is a fibrinolytic with no role in epithelial healing.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1746,7 +2109,10 @@
   "answer_text": "",
   "explanation": "Fungal keratitis typically follows trauma with vegetable matter in farmers and agricultural workers in hot humid climates.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1764,7 +2130,10 @@
   "answer_text": "",
   "explanation": "Fungal keratitis follows vegetable matter trauma, steroid use, contact lens wear, diabetes and ocular surface disease. Trauma with a metallic object predisposes to bacterial rather than fungal infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1782,7 +2151,10 @@
   "answer_text": "",
   "explanation": "The vegetable foreign body must be removed, and because infiltrates suggest early (possibly fungal) infection, scrapings are sent for smear and culture before starting treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1801,7 +2173,10 @@
   "answer_text": "",
   "explanation": "Vegetable matter trauma suggests filamentous fungal keratitis, for which natamycin 5% is the first-line topical agent. Steroids are contraindicated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1819,7 +2194,10 @@
   "answer_text": "",
   "explanation": "Miconazole is an imidazole antifungal available as eye ointment. Polyfax, chloramphenicol and sulphacetamide are antibacterial; fluorometholone is a steroid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1837,7 +2215,10 @@
   "answer_text": "",
   "explanation": "Tetracyclines (oral doxycycline) inhibit matrix metalloproteinases (collagenases), reducing stromal melting in severe keratitis.",
   "key_note": "Option E added by reviewer; the source paper had only four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1855,7 +2236,10 @@
   "answer_text": "",
   "explanation": "Contact lens wear with severe pain out of proportion and a ring-shaped stromal infiltrate is classic for Acanthamoeba keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1873,7 +2257,11 @@
   "answer_text": "",
   "explanation": "In a contact lens wearer every infiltrate is treated as possibly infective: stop lens wear and give a broad-spectrum topical antibiotic. Small peripheral infiltrates do not need fortified drops, and steroids alone are unsafe until infection is excluded.",
   "key_note": "Paper keys disagree: one marked B (topical steroids), another C; correct is C because infection must be covered first in a contact lens wearer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1892,7 +2280,10 @@
   "answer_text": "",
   "explanation": "The hallmark of HSV epithelial keratitis is a branching dendritic ulcer with terminal bulbs that stains with fluorescein.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1910,7 +2301,10 @@
   "answer_text": "",
   "explanation": "Dendritic or pseudodendritic lesions are seen in HSV, herpes zoster, early Acanthamoeba keratitis and healing epithelial defects. Candida causes a yeast-like suppurative ulcer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1928,7 +2322,10 @@
   "answer_text": "",
   "explanation": "Neurotrophic keratopathy results from loss of trigeminal innervation (herpes infection, fifth nerve surgery), so the cornea is anaesthetic and epithelium breaks down.",
   "key_note": "Options written by reviewer; not in the source paper. The source answer read only 'corneal keratopathy', taken to mean neurotrophic keratopathy.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1946,7 +2343,10 @@
   "answer_text": "",
   "explanation": "Herpes zoster damages the ophthalmic division of the trigeminal nerve and causes the most profound loss of corneal sensation, often leading to neurotrophic ulceration.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1964,7 +2364,10 @@
   "answer_text": "",
   "explanation": "Reduced corneal sensation with an epithelial ulcer points to herpetic keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1982,7 +2385,10 @@
   "answer_text": "",
   "explanation": "Lid vesicles with a dendritic corneal ulcer in a young patient indicate herpes simplex infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2000,7 +2406,10 @@
   "answer_text": "",
   "explanation": "HSV causes epithelial (dendritic, geographic), stromal (disciform, necrotic) keratitis and reduced sensation. Third nerve palsy is not a feature.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2020,7 +2429,11 @@
   "answer_text": "",
   "explanation": "Topical antivirals are the treatment of HSV epithelial (dendritic) keratitis: acyclovir 3% ointment five times a day. Cycloplegics are only adjuncts for comfort, and steroids are contraindicated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -2038,7 +2451,10 @@
   "answer_text": "",
   "explanation": "A branching ulcer is HSV epithelial keratitis treated with acyclovir ointment; with marked pain, a cycloplegic is added for comfort and to relieve ciliary spasm.",
   "key_note": "Option E added by reviewer; the source paper had only four options. Without the pain, acyclovir alone is the treatment of choice.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2056,7 +2472,10 @@
   "answer_text": "",
   "explanation": "This is HSV epithelial keratitis; topical acyclovir is the treatment. Steroids are contraindicated in active dendritic ulcer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2074,7 +2493,10 @@
   "answer_text": "",
   "explanation": "Debridement and antivirals treat epithelial disease, steroids with antiviral cover treat disciform stromal disease, mydriatics relieve pain, and keratoplasty treats scarring. Hard contact lenses are not a treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2092,7 +2514,10 @@
   "answer_text": "",
   "explanation": "Disciform keratitis is an immune endotheliitis, so it is treated with topical steroids under antiviral cover.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2110,7 +2535,10 @@
   "answer_text": "",
   "explanation": "After prodromal neuralgia, HZO declares itself with a vesicular rash in the ophthalmic dermatome; ocular involvement follows.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2128,7 +2556,10 @@
   "answer_text": "",
   "explanation": "HZO is unilateral and painful, and the dermatomal skin rash is almost always present. Zoster pseudodendrites are smaller and less common than in HSV.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2146,7 +2577,10 @@
   "answer_text": "",
   "explanation": "Involvement of the external nasal branch of the nasociliary nerve (Hutchinson sign) predicts eye involvement, and severity rises with age, immunodeficiency and malignancy. The mandibular division does not supply the eye.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2164,7 +2598,10 @@
   "answer_text": "",
   "explanation": "Vesicles on the tip of the nose (Hutchinson sign) followed by a red painful eye indicate herpes zoster ophthalmicus with nasociliary involvement.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2182,7 +2619,10 @@
   "answer_text": "",
   "explanation": "An elderly patient with a painful dermatomal rash and small pseudodendrites has herpes zoster ophthalmicus; HSV dendrites are larger with terminal bulbs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2200,7 +2640,10 @@
   "answer_text": "",
   "explanation": "HZO causes epithelial pseudodendrites, nummular stromal keratitis, disciform keratitis, episcleritis and scleritis, uveitis and occasionally optic neuritis. Papilloedema (raised intracranial pressure) is not a sign.",
   "key_note": "The paper key marked D (stromal keratitis); correct is A: nummular stromal keratitis is a well known HZO sign, whereas papilloedema is not.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2218,7 +2661,10 @@
   "answer_text": "",
   "explanation": "Branch-like epithelial lesions weeks after zoster are delayed zoster pseudodendrites of active viral epithelial disease, treated with topical acyclovir.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2236,7 +2682,10 @@
   "answer_text": "",
   "explanation": "Severe exposure keratopathy needs the cornea covered: a tarsorrhaphy closes the lids; lubricants alone are enough only for mild cases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2255,7 +2704,10 @@
   "answer_text": "",
   "explanation": "Band keratopathy is calcium deposition in Bowman's layer and anterior stroma in the interpalpebral zone, removed with EDTA chelation.",
   "key_note": "Options rebuilt by reviewer from a garbled source line; one paper showed only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2273,7 +2725,10 @@
   "answer_text": "",
   "explanation": "The Kayser-Fleischer ring is copper deposited in Descemet's membrane at the peripheral cornea. The lens may show a separate sunflower cataract.",
   "key_note": "The paper key marked A (iris); correct is B: the Kayser-Fleischer ring lies in Descemet's membrane of the cornea.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2291,7 +2746,10 @@
   "answer_text": "",
   "explanation": "A Kayser-Fleischer ring is a golden brown copper ring in peripheral Descemet's membrane in Wilson's disease (hepatolenticular degeneration).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2309,7 +2767,10 @@
   "answer_text": "",
   "explanation": "The Fleischer ring is iron deposited in the epithelium around the base of the cone in keratoconus. Do not confuse it with the copper Kayser-Fleischer ring of Wilson's disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2327,7 +2788,10 @@
   "answer_text": "",
   "explanation": "Central or paracentral thinning with steep keratometry (over 48-50 D) and progressive myopic astigmatism in the young is keratoconus. Pellucid degeneration thins the inferior peripheral cornea in older adults.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2345,7 +2809,10 @@
   "answer_text": "",
   "explanation": "The cone of keratoconus steepens the cornea irregularly, increasing its refractive power and producing progressive irregular myopic astigmatism.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2363,7 +2830,10 @@
   "answer_text": "",
   "explanation": "Keratoconus causes irregular astigmatism that cannot be fully corrected with spectacles; rigid contact lenses are needed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2381,7 +2851,10 @@
   "answer_text": "",
   "explanation": "Keratoconus produces myopia, but its defining refractive feature is high irregular astigmatism, which increases as the cone advances.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2399,7 +2872,10 @@
   "answer_text": "",
   "explanation": "The steep cone increases corneal power, so keratoconus causes myopia and astigmatism, not hypermetropia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2417,7 +2893,10 @@
   "answer_text": "",
   "explanation": "Haab striae are breaks in Descemet's membrane due to corneal stretching in congenital glaucoma (buphthalmos). Keratoconus shows Vogt striae, oil droplet and scissor reflexes and Munson's sign.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2435,7 +2914,10 @@
   "answer_text": "",
   "explanation": "This is keratoconus. Anterior staphyloma is an ectasia of a scarred cornea with incarcerated iris after perforated ulcer, not a feature of keratoconus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2453,7 +2935,10 @@
   "answer_text": "",
   "explanation": "Munson's sign is V-shaped bulging of the lower lid by the cone on down gaze in advanced keratoconus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2471,7 +2956,10 @@
   "answer_text": "",
   "explanation": "Keratoconus is assessed by keratometry, topography, pachymetry, slit lamp and the oil droplet reflex on distant direct ophthalmoscopy. Fluorescein angiography studies the retinal and choroidal circulation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2489,7 +2977,10 @@
   "answer_text": "",
   "explanation": "Vogt striae and a Fleischer ring indicate keratoconus; corneal topography is the key investigation to confirm, grade and follow it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2507,7 +2998,10 @@
   "answer_text": "",
   "explanation": "PRK removes stromal tissue and further weakens a thin ectatic cornea, so it is contraindicated. Spectacles, rigid lenses, cross-linking, ring segments and keratoplasty are all used.",
   "key_note": "Option E added by reviewer; the source paper had only four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2525,7 +3019,10 @@
   "answer_text": "",
   "explanation": "Riboflavin with UVA cross-linking stiffens corneal collagen and is the only treatment that halts progression of keratoconus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2543,7 +3040,10 @@
   "answer_text": "",
   "explanation": "Progressive keratoconus with a clear cornea is treated with collagen cross-linking to halt the ectasia; keratoplasty is kept for scarred corneas or failure of lenses.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2561,7 +3061,10 @@
   "answer_text": "",
   "explanation": "Frequent changes of glasses show progressive keratoconus; with a clear cornea, cross-linking is used to stop progression before any keratoplasty is considered.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2580,7 +3083,11 @@
   "answer_text": "",
   "explanation": "Advanced keratoconus with scarring or lens intolerance needs keratoplasty (deep anterior lamellar or penetrating). Lenses and glasses suit earlier stages.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -2598,7 +3105,10 @@
   "answer_text": "",
   "explanation": "Arcus senilis is a peripheral lipid ring that never affects vision, so it is never an indication. Keratoplasty is used for keratoconus, scars and non-healing or perforated infective ulcers.",
   "key_note": "Loosely worded: trichiasis and band keratopathy are not direct indications either (they are treated by lid surgery and EDTA), but arcus senilis is the clear intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2616,7 +3126,10 @@
   "answer_text": "",
   "explanation": "The donor button is usually cut 0.25-0.5 mm larger than the recipient bed for watertight closure and to avoid postoperative flattening and glaucoma. Tissue typing is not routine and sutures stay for about a year.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2634,7 +3147,10 @@
   "answer_text": "",
   "explanation": "DALK keeps the host Descemet's membrane and endothelium, removing the risk of endothelial rejection, the commonest cause of graft failure after PK.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2652,7 +3168,10 @@
   "answer_text": "",
   "explanation": "Chemical burns destroy limbal stem cells and vascularise the cornea, so grafts fail; keratoconus has the best prognosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2670,6 +3189,9 @@
   "answer_text": "",
   "explanation": "Pain in bullous keratopathy comes from rupturing epithelial bullae; a bandage contact lens covers the nerve endings and relieves symptoms until definitive keratoplasty.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  }
 ]

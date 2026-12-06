@@ -17,7 +17,15 @@
   "answer": "D",
   "explanation": "The right main bronchus is wider, shorter and more in line with the trachea, so most aspirated foreign bodies (including pins) enter it.",
   "key_note": "One merged version (scarf pin, unmarked) answered by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -34,7 +42,11 @@
   "answer": "C",
   "explanation": "Vegetable foreign bodies such as peanuts are irritant, causing violent 'vegetal bronchitis', and they swell with time, worsening obstruction. Plastic and metal objects are relatively inert.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +63,10 @@
   "answer": "B",
   "explanation": "Obstruction in the trachea and bronchi gives expiratory stridor or an asthmatoid wheeze, with audible slap and palpatory thud if the object moves. Inspiratory stridor and hoarseness point to the larynx.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -71,7 +86,13 @@
   "answer": "B",
   "explanation": "Sudden choking, cough and cyanosis in an afebrile, previously well toddler is foreign body aspiration until proved otherwise. Epiglottitis has high fever and toxicity, and a web is present from birth.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -87,7 +108,10 @@
   "answer": "C",
   "explanation": "Sudden unilateral wheeze with cough after unsupervised play is foreign body inhalation (cough, wheeze and diminished air entry form the triad). Asthma gives bilateral wheeze.",
   "key_note": "The paper key marked A (Bronchial asthma); correct is C: a sudden unilateral wheeze in a toddler is an inhaled foreign body.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -104,7 +128,10 @@
   "answer": "C",
   "explanation": "A foreign body in the right bronchus acting as a check valve causes obstructive emphysema of the right lung, pushing the mediastinum to the left.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -121,7 +148,12 @@
   "answer": "D",
   "explanation": "An initial episode of choking and gagging, unilateral obstructive emphysema (early) and lobar atelectasis (complete obstruction) all point to a bronchial foreign body.",
   "key_note": "The paper keys marked C (unilateral atelectasis); correct is D, as all three are recognised features.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -139,7 +171,12 @@
   "answer": "B",
   "explanation": "Air enters on inspiration but cannot leave, giving unilateral hyperinflation (obstructive emphysema) with mediastinal shift to the opposite (left) side.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -157,7 +194,11 @@
   "answer": "B",
   "explanation": "A clear history of a choking episode followed by persistent cough mandates bronchoscopy even if the X-ray is normal, because a radiolucent foreign body may not show.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -177,7 +218,12 @@
   "answer": "B",
   "explanation": "A choking adult who cannot breathe needs immediate abdominal thrusts (Heimlich manoeuvre) to expel the bolus with residual lung air. Cricothyrotomy is reserved for failure of this manoeuvre.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -194,7 +240,11 @@
   "answer": "A",
   "explanation": "The Heimlich manoeuvre is first aid for a foreign body obstructing the larynx. Tracheal and bronchial foreign bodies are removed by bronchoscopy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -211,7 +261,12 @@
   "answer": "B",
   "explanation": "When the Heimlich manoeuvre fails and there are no facilities, cricothyrotomy through the cricothyroid membrane is the quickest life-saving airway. Intubation and laryngoscopy need equipment, and a laryngeal mask cannot pass a laryngeal bolus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -228,7 +283,10 @@
   "answer": "C",
   "explanation": "A child who is cyanosed from sudden airway obstruction needs the airway secured at once; of these options only cricothyrotomy does that. Imaging and drugs waste vital time.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -245,7 +303,10 @@
   "answer": "D",
   "explanation": "A laryngeal foreign body is seen and removed by direct laryngoscopy, which both diagnoses and treats it. Intubation may push the object further down.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -265,7 +326,10 @@
   "answer": "B",
   "explanation": "By far the commonest site is at or just below the cricopharyngeal sphincter; flat objects like coins are held up at the sphincter itself.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -282,7 +346,10 @@
   "answer": "D",
   "explanation": "Dhingra describes the normal oesophageal constrictions at the cricopharynx (15 cm from the upper incisors), where the arch of aorta and left main bronchus cross (25 cm), and at the diaphragm (40 cm). The left subclavian artery does not constrict the oesophagus.",
   "key_note": "The paper key marked E (cricopharyngeus); correct is D: the cricopharyngeus is the narrowest constriction, while the left subclavian artery is not one.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -299,7 +366,10 @@
   "answer": "A",
   "explanation": "The cricopharyngeal sphincter, the upper end of the oesophagus, is about 15 cm from the upper incisors in adults.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -317,7 +387,10 @@
   "answer": "C",
   "explanation": "Sudden absolute dysphagia after a meal with localised neck pain suggests an impacted bone or bolus; dentures reduce palatal sensation and predispose to this. The other conditions cause gradual dysphagia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -335,7 +408,11 @@
   "answer": "B",
   "explanation": "Pooling of secretions in the pyriform fossa that does not clear on swallowing (Jackson's sign) indicates obstruction at the upper oesophagus.",
   "key_note": "One version asked about a foreign body 'airway'; pooling of saliva is a sign of a foreign body in the food passage, not the airway.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -352,7 +429,10 @@
   "answer": "C",
   "explanation": "PA and lateral X-rays of neck, chest and abdomen show a radio-opaque coin and its level, and decide whether endoscopy is needed; a coin that has reached the stomach usually passes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -369,7 +449,12 @@
   "answer": "A",
   "explanation": "A coin held at the cricopharyngeal sphincter is removed by rigid oesophagoscopy under general anaesthesia. Oesophagotomy is only for impacted objects that cannot be removed endoscopically.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -386,7 +471,10 @@
   "answer": "B",
   "explanation": "Total dysphagia after a choking episode means an oesophageal foreign body; when history strongly suggests it, oesophagoscopy is required even if X-rays are normal. X-rays are usually taken first to localise it but do not replace endoscopy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -403,6 +491,9 @@
   "answer": "D",
   "explanation": "Thoracic oesophageal perforation rapidly causes fatal mediastinitis and needs surgical repair within about 6 hours, so the thoracic surgeons must be involved at once. Barium is avoided; a water-soluble contrast study is used if imaging is needed.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  }
 ]

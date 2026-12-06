@@ -15,7 +15,11 @@
   "answer_text": "",
   "explanation": "The conjunctiva is a mucous membrane made of a non-keratinised epithelium (with goblet cells) over a loose vascular stroma, the substantia propria. It has no endothelium; endothelium belongs to the cornea and blood vessels.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -33,7 +37,11 @@
   "answer_text": "",
   "explanation": "Goblet cells, which secrete the mucin layer of the tear film, are densest in the fornices (and the inferonasal conjunctiva). They are destroyed in cicatrising diseases such as trachoma and chemical burns, causing dry eye.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -51,7 +59,11 @@
   "answer_text": "",
   "explanation": "Itching is the hallmark of allergic conjunctivitis, and spring catarrh (vernal keratoconjunctivitis) is an allergic disease. Infective conjunctivitis causes grittiness and burning rather than itching.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -70,7 +82,12 @@
   "answer_text": "",
   "explanation": "Papillae (hyperplastic epithelium around a central vascular core) are the typical response in allergic conjunctivitis, giant papillae in vernal disease. Viral, chlamydial and topical drug toxicity reactions are typically follicular.",
   "key_note": "One merged paper version replaced Allergic with Bacterial conjunctivitis and was keyed B (Chlamydial); in that version Bacterial is the better answer, as chlamydial conjunctivitis is predominantly follicular.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -88,7 +105,11 @@
   "answer_text": "",
   "explanation": "Spring catarrh produces papillae (cobblestones), not follicles; follicular conjunctivitis is typical of adenovirus, chlamydia (trachoma and inclusion conjunctivitis) and topical drugs.",
   "key_note": "Flawed question: gonococcal conjunctivitis is also papillary and purulent rather than follicular; the paper key (spring catarrh) is kept as the classic intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -106,7 +127,12 @@
   "answer_text": "",
   "explanation": "In bacterial conjunctivitis visual acuity is normal (any blur clears with blinking) and the discharge is mucopurulent. Pain, photophobia and reduced vision suggest keratitis, uveitis or glaucoma, and watery discharge suggests a viral cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -125,7 +151,12 @@
   "answer_text": "",
   "explanation": "Mucopurulent discharge collects overnight, so the patient typically wakes with the lids and lashes stuck together (matting). Itching points to allergy, and decreased vision is not a feature of uncomplicated conjunctivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -144,7 +175,12 @@
   "answer_text": "",
   "explanation": "Conjunctivitis causes superficial conjunctival congestion, maximal in the fornices and fading towards the limbus. Circumcorneal (ciliary) congestion indicates deeper disease such as keratitis, iridocyclitis or acute glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -164,7 +200,11 @@
   "answer_text": "",
   "explanation": "This is acute bacterial (mucopurulent) conjunctivitis, treated with broad-spectrum topical antibiotic drops by day and ointment at night, plus lid hygiene. Steroids are avoided in infective conjunctivitis.",
   "key_note": "One version was not marked in the source paper; answer by reviewer. Option E added from another version.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -183,7 +223,12 @@
   "answer_text": "",
   "explanation": "Sticky, glued lids with purulent discharge indicate bacterial conjunctivitis, so a topical antibiotic such as tobramycin is used. Acyclovir is antiviral, cromoglycate and olopatadine are anti-allergic, and polyvinyl alcohol is a tear substitute.",
   "key_note": "Option D printed as 'Polyvinyl chloride' in the source; corrected to polyvinyl alcohol (artificial tears).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -201,7 +246,10 @@
   "answer_text": "",
   "explanation": "Hyperacute, copious purulent discharge with lid oedema in the first week of life is classic gonococcal ophthalmia neonatorum (Neisseria gonorrhoeae, onset 2-4 days). Chlamydia is commoner overall but gives a milder mucopurulent discharge at 1-3 weeks.",
   "key_note": "Option D printed as 'Trachoma species' in the source; corrected to Chlamydia trachomatis. Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -219,7 +267,10 @@
   "answer_text": "",
   "explanation": "Gonococcal ophthalmia neonatorum can perforate the cornea quickly and spread systemically, so it needs systemic treatment, typically a single dose of intramuscular (or intravenous) ceftriaxone, along with frequent saline irrigation.",
   "key_note": "Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -237,7 +288,11 @@
   "answer_text": "",
   "explanation": "Hyperpurulent discharge that refills immediately after cleaning is gonococcal conjunctivitis; Neisseria gonorrhoeae is a Gram-negative intracellular diplococcus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -256,7 +311,11 @@
   "answer_text": "",
   "explanation": "Ophthalmia neonatorum is conjunctivitis within the first month of life; gonococcal disease starts in the first week (2-4 days) and chlamydial, the commonest, at 1-3 weeks, so onset around the end of the first week is typical. Chemical conjunctivitis appears within hours, and onset after 1 month is by definition not ophthalmia neonatorum.",
   "key_note": "One paper marked both 'end of 1st week' and '2nd week'; the question is loosely worded, and end of the first week is the best answer. Options A and E written by reviewer to replace a duplicated option.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -274,7 +333,11 @@
   "answer_text": "",
   "explanation": "Acute watery discharge with a follicular reaction is typical of viral (adenoviral) conjunctivitis. Chlamydial disease is also follicular but is subacute or chronic with mucopurulent discharge.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -292,7 +355,10 @@
   "answer_text": "",
   "explanation": "Acute follicular conjunctivitis with watery discharge, lid swelling and tender preauricular nodes is the classic picture of adenoviral conjunctivitis. Adult inclusion conjunctivitis is a subacute sexually transmitted chlamydial infection with mucopurulent discharge.",
   "key_note": "Paper key marked D (Inclusion conjunctivitis); correct is C: watery discharge with acute follicles and preauricular nodes is adenoviral, while inclusion conjunctivitis gives mucopurulent discharge.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -311,7 +377,12 @@
   "answer_text": "",
   "explanation": "Pharyngoconjunctival fever is an acute follicular conjunctivitis with pharyngitis and fever, caused by adenovirus types 3, 4 and 7.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -330,7 +401,11 @@
   "answer_text": "",
   "explanation": "Epidemic keratoconjunctivitis (adenovirus types 8 and 19) spreads within families and causes follicular conjunctivitis followed by subepithelial corneal infiltrates. Herpes simplex usually causes unilateral dendritic keratitis rather than nummular infiltrates.",
   "key_note": "Source option E was 'DNA virus', which is also true of adenovirus; replaced by reviewer with Chlamydia trachomatis so that only one answer is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -349,7 +424,15 @@
   "answer_text": "",
   "explanation": "Adenoviral keratoconjunctivitis causes punctate keratitis followed by subepithelial infiltrates in the visual axis about 1-2 weeks after onset, which blur vision and may persist for months.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -370,7 +453,12 @@
   "answer_text": "",
   "explanation": "Chlamydial infection (trachoma) heals by conjunctival scarring (Arlt's line), which causes cicatricial entropion and trichiasis. Ordinary bacterial, viral and allergic conjunctivitis heal without scarring.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -389,7 +477,12 @@
   "answer_text": "",
   "explanation": "Herbert's pits are shallow depressions at the superior limbus left by necrosis and scarring of limbal follicles; they are pathognomonic of trachoma.",
   "key_note": "One paper did not mark an answer; the others marked chlamydial conjunctivitis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -407,7 +500,11 @@
   "answer_text": "",
   "explanation": "Arlt's line is a horizontal linear scar on the upper tarsal conjunctiva about 2 mm from the lid margin, seen in the cicatricial stage of trachoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -425,7 +522,11 @@
   "answer_text": "",
   "explanation": "Arlt's line is the tarsal scar of trachoma, caused by Chlamydia trachomatis, which is a Gram-negative obligate intracellular bacterium; so of these options the answer is bacterial.",
   "key_note": "The intended answer is chlamydial (trachoma); chlamydia are bacteria, so 'Bacterial' is the best option offered.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -444,7 +545,11 @@
   "answer_text": "",
   "explanation": "Trantas dots are white limbal collections of eosinophils seen in vernal keratoconjunctivitis. Herbert's pits, superior pannus, tarsal scarring and entropion are all features of trachoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -463,7 +568,11 @@
   "answer_text": "",
   "explanation": "Follicles with superior pannus and Herbert's pits (healed limbal follicles) are diagnostic of trachoma. Trichiasis is a complication, not the disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -482,7 +591,11 @@
   "answer_text": "",
   "explanation": "Upper tarsal scarring with superior pannus and trichiasis in an older adult is cicatricial trachoma. Stevens-Johnson syndrome and chemical burns also scar the conjunctiva but follow an acute systemic or chemical event and are not typically limited to the upper tarsus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -500,7 +613,12 @@
   "answer_text": "",
   "explanation": "Follicles on the upper tarsus with superior limbal vascularisation indicate chlamydial (trachoma) infection, and a single oral dose of azithromycin 1 g is the treatment of choice. Topical treatment alone needs about 6 weeks, and ciprofloxacin is not reliable against chlamydia.",
   "key_note": "Paper keys disagree: marked E (azithromycin drops) and D (ciprofloxacin); correct is B: Jatoi gives single-dose oral azithromycin 1 g as the treatment of choice for chlamydial conjunctivitis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -518,7 +636,10 @@
   "answer_text": "",
   "explanation": "Trachoma spreads by direct and indirect contact with eye and nose secretions (fingers, towels, clothes); flies act as mechanical carriers, and poor water supply helps only by limiting face washing.",
   "key_note": "Flies also carry infection, but contact spread is the main route, so E is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -537,7 +658,13 @@
   "answer_text": "",
   "explanation": "Trachoma is a disease of poverty, overcrowding and poor hygiene, spread by contact with ocular secretions; the F (face washing) of the SAFE strategy targets this.",
   "key_note": "One paper key marked Chalazion; correct is A: trachoma is the classic disease of poor hygiene.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -555,7 +682,10 @@
   "answer_text": "",
   "explanation": "WHO grade TF means five or more follicles, each over 0.5 mm, on the central upper tarsal conjunctiva. TI is inflammatory thickening obscuring over half of the deep tarsal vessels.",
   "key_note": "Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -573,7 +703,10 @@
   "answer_text": "",
   "explanation": "The WHO simplified grading (FISTO) is TF, TI, TS, TT and CO. Pannus is a clinical feature but is not a grade.",
   "key_note": "Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -593,7 +726,14 @@
   "answer_text": "",
   "explanation": "SAFE is the WHO strategy to eliminate blinding trachoma: Surgery for trichiasis, Antibiotics (azithromycin) for active disease, Facial cleanliness and Environmental improvement (water and sanitation).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -611,7 +751,10 @@
   "answer_text": "",
   "explanation": "SAFE stands for Surgery, Antibiotics, Facial cleanliness and Environmental improvement. Steroids have no role in trachoma control.",
   "key_note": "One paper did not mark an answer; the others marked B.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -629,7 +772,10 @@
   "answer_text": "",
   "explanation": "Trachoma is managed by the SAFE strategy (Surgery, Antibiotics, Face washing, Environment). Miotics are glaucoma drugs and have no role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -648,7 +794,12 @@
   "answer_text": "",
   "explanation": "Itching is the cardinal symptom of allergic conjunctivitis (mast cell histamine release); without itching an allergic diagnosis is unlikely.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -666,7 +817,10 @@
   "answer_text": "",
   "explanation": "Spring catarrh (vernal keratoconjunctivitis) is a hypersensitivity reaction to exogenous allergens such as pollens. Angular conjunctivitis is due to Moraxella, and ophthalmia neonatorum to infection acquired at birth.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -684,7 +838,10 @@
   "answer_text": "",
   "explanation": "VKC involves both type I (IgE mediated, mast cell) and type IV (cell mediated, T lymphocyte and eosinophil) hypersensitivity, which is why it is more chronic and severe than simple seasonal allergic conjunctivitis (type I only).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -706,7 +863,15 @@
   "answer_text": "",
   "explanation": "A boy with recurrent seasonal itching, photophobia and giant (cobblestone) papillae on the upper tarsus has vernal keratoconjunctivitis. Simple allergic conjunctivitis gives only mild papillae, and trachoma and adenovirus cause follicles.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -724,7 +889,11 @@
   "answer_text": "",
   "explanation": "Recurrent itching and photophobia in a young boy, worse in hot weather (spring and summer), is vernal keratoconjunctivitis. Phlyctenular disease presents with a limbal nodule and is not seasonal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -742,7 +911,10 @@
   "answer_text": "",
   "explanation": "Giant papillae with itching in a boy is VKC; although it typically flares in spring and summer, it can become perennial. Bacterial and viral conjunctivitis are acute, and dry eye does not cause giant papillae.",
   "key_note": "Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -760,7 +932,10 @@
   "answer_text": "",
   "explanation": "As the name suggests, vernal keratoconjunctivitis flares with the pollen season in spring and continues into the hot summer months; it improves in winter.",
   "key_note": "Jatoi states VKC is commonest in spring and summer, so Summer is also partly true; the paper key Spring is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -778,7 +953,12 @@
   "answer_text": "",
   "explanation": "Large flat-topped polygonal papillae on the upper tarsus look like cobblestones; this is the typical sign of the palpebral form of VKC.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -796,7 +976,12 @@
   "answer_text": "",
   "explanation": "Cobblestone papillae on the upper tarsal conjunctiva are the hallmark of palpebral VKC. Pannus and Herbert's pits belong to trachoma and Bitot's spots to vitamin A deficiency.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -816,7 +1001,11 @@
   "answer_text": "",
   "explanation": "VKC produces a thick, sticky, ropy mucoid discharge rich in eosinophils, which is characteristic of the disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -835,7 +1024,11 @@
   "answer_text": "",
   "explanation": "Horner-Trantas dots are discrete white spots of eosinophils at the limbus, characteristic of the limbal form of vernal keratoconjunctivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -853,7 +1046,11 @@
   "answer_text": "",
   "explanation": "Long-standing seasonal itching with mucoid discharge is vernal keratoconjunctivitis, and Horner-Trantas dots (limbal eosinophil collections) are its specific sign. Papillae occur in any allergic or bacterial conjunctivitis, while Arlt's line and follicles suggest trachoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -872,7 +1069,11 @@
   "answer_text": "",
   "explanation": "Chronic vernal keratoconjunctivitis is controlled long-term with a mast cell stabiliser or dual-action antihistamine such as ketotifen, which is safe for prolonged use. Steroids such as prednisolone are reserved for short courses in severe flares because of cataract and glaucoma.",
   "key_note": "This paper key marked A (Prednisolone acetate); correct is C: Jatoi uses mast cell stabilisers and combined antihistamines for long-term control and steroids only for severe cases. Another copy of this paper marked C.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -890,7 +1091,11 @@
   "answer_text": "",
   "explanation": "Prolonged topical steroid use causes posterior subcapsular cataract and raised intraocular pressure (steroid glaucoma). Keratoconus is associated with eye rubbing in VKC, but the question points to the long-term steroid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -908,7 +1113,11 @@
   "answer_text": "",
   "explanation": "A pinguecula is a yellowish nodule at the nasal or temporal limbus caused by elastotic degeneration of subconjunctival collagen from chronic ultraviolet exposure. A fibrovascular growth onto the cornea would be a pterygium.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -926,7 +1135,11 @@
   "answer_text": "",
   "explanation": "This is a pinguecula, a harmless degeneration caused by sunlight; he should be reassured and advised to reduce ultraviolet exposure with sunglasses. Excision is only for cosmetic or irritation problems, and steroids are used only for an inflamed pinguecula.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -944,7 +1157,11 @@
   "answer_text": "",
   "explanation": "Chronic exposure to ultraviolet light (sunlight) is the main cause, so pterygium is common in hot, sunny, dusty climates and in outdoor workers.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -962,7 +1179,10 @@
   "answer_text": "",
   "explanation": "A nasal triangular fibrovascular growth onto the cornea is a pterygium, caused mainly by chronic ultraviolet exposure in outdoor workers. Trauma with vegetative matter is a risk factor for fungal keratitis, not pterygium.",
   "key_note": "Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -980,7 +1200,11 @@
   "answer_text": "",
   "explanation": "Pterygium is caused by chronic sunlight (ultraviolet) exposure, so it is strongly associated with outdoor work such as traffic duty, farming and fishing.",
   "key_note": "Flawed options: 'Light exposure' overlaps with the answer; the paper key Outdoor activities is kept because it carries the ultraviolet exposure.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -998,7 +1222,10 @@
   "answer_text": "",
   "explanation": "Pterygium is a degenerative and hyperplastic condition in which subconjunctival tissue undergoes elastotic degeneration and proliferates as fibrovascular tissue onto the cornea. Its definitive treatment is surgical.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1016,7 +1243,10 @@
   "answer_text": "",
   "explanation": "Pterygium is linked to ultraviolet light, dryness of the interpalpebral tear film, heat and dust. Infrared radiation is associated with glassblower's cataract, not pterygium.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1034,7 +1264,10 @@
   "answer_text": "",
   "explanation": "Pterygium is a fleshy triangular fibrovascular growth of conjunctiva onto the cornea. Stocker's line (iron in the corneal epithelium ahead of the head) is a feature, recurrence after bare sclera excision is high, and treatment is surgical.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1059,7 +1292,13 @@
   "answer_text": "",
   "explanation": "A vascular triangular fold of conjunctiva advancing onto the cornea from the nasal side is a pterygium. Bitot's spots are foamy temporal patches of vitamin A deficiency, and a pinguecula does not invade the cornea.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1077,7 +1316,11 @@
   "answer_text": "",
   "explanation": "A pseudopterygium is a fold of conjunctiva stuck to the cornea after an ulcer, burn or injury; it is attached only at its apex so a probe passes under it, and it can occur at any position. A true pterygium is adherent throughout.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1095,7 +1338,11 @@
   "answer_text": "",
   "explanation": "A pterygium encroaching on the cornea is treated surgically, ideally excision with a conjunctival autograft or mitomycin C to reduce recurrence. Medical treatment only relieves irritation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1114,7 +1361,12 @@
   "answer_text": "",
   "explanation": "A pterygium reaching the mid-peripheral cornea threatens vision and causes astigmatism, so it should be excised and the bare sclera covered with a conjunctival flap or autograft, which greatly reduces recurrence compared with bare sclera excision.",
   "key_note": "Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1133,7 +1385,11 @@
   "answer_text": "",
   "explanation": "Recurrent pterygium needs excision with a conjunctival or limbal stem cell autograft, which restores the limbal barrier and has the lowest recurrence rate. Simple bare sclera excision recurs in up to 80%, and beta irradiation is outdated because of scleral necrosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1152,7 +1408,15 @@
   "answer_text": "",
   "explanation": "A recurrent pterygium affecting vision needs re-excision with an adjunct to prevent another recurrence; of these options intraoperative mitomycin C is correct. Simple excision has a very high recurrence rate, and keratoplasty is not indicated.",
   "key_note": "Options combined from two versions of this question.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1170,7 +1434,10 @@
   "answer_text": "",
   "explanation": "Symblepharon is adhesion between the palpebral and bulbar conjunctiva (lid to globe), usually after chemical burns, Stevens-Johnson syndrome or cicatricial pemphigoid. Ankyloblepharon is fusion of the upper and lower lid margins to each other.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1188,7 +1455,10 @@
   "answer_text": "",
   "explanation": "Spontaneous subconjunctival haemorrhage is painless, does not affect vision and absorbs on its own in 1-3 weeks; check blood pressure and bleeding tendency if recurrent.",
   "key_note": "Not marked in the source paper; answer by reviewer. Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1207,7 +1477,11 @@
   "answer_text": "",
   "explanation": "Xerophthalmia covers all the ocular signs of vitamin A deficiency, from night blindness and conjunctival xerosis with Bitot's spots to keratomalacia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1225,7 +1499,10 @@
   "answer_text": "",
   "explanation": "Night blindness (XN) and Bitot's spots (X1B, foamy triangular patches on the temporal bulbar conjunctiva) are signs of vitamin A deficiency, which is needed for rhodopsin and healthy conjunctival epithelium.",
   "key_note": "Option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1243,7 +1520,10 @@
   "answer_text": "",
   "explanation": "Vitamin A (retinol) forms the chromophore of rhodopsin in the rods; deficiency causes night blindness with reduced rod responses on the ERG, which recover with supplementation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1262,7 +1542,12 @@
   "answer_text": "",
   "explanation": "Night blindness (XN) is the earliest symptom of vitamin A deficiency and is the first stage of the WHO xerophthalmia classification, followed by conjunctival xerosis and Bitot's spots.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1280,7 +1565,10 @@
   "answer_text": "",
   "explanation": "Night blindness with dry, lustreless corneas in a malnourished child is xerophthalmia from vitamin A deficiency (corneal xerosis, X2). It can progress rapidly to keratomalacia, so give vitamin A urgently.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1297,7 +1585,10 @@
   "answer": "C",
   "explanation": "The conjunctiva has a rich lymphatic drainage to the preauricular and submandibular nodes, which is why these nodes enlarge in viral and chlamydial conjunctivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1314,7 +1605,10 @@
   "answer": "D",
   "explanation": "Conjunctival epithelium is non-keratinised, a few (up to about five) cell layers deep, with cuboidal basal cells that become flattened polyhedral cells at the surface, and it contains mucin-secreting goblet cells.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1331,7 +1625,10 @@
   "answer": "E",
   "explanation": "Chemosis, membranes, follicles and papillae are the ways the conjunctiva reacts to inflammation; punctal stenosis is a lacrimal drainage problem, not a conjunctival reaction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1348,7 +1645,10 @@
   "answer": "B",
   "explanation": "A follicle is a subepithelial lymphoid germinal centre, so it is made mainly of lymphocytes; eosinophils are typical of allergic (papillary) disease and neutrophils of bacterial infection.",
   "key_note": "One mark on the paper was on E (Neutrophils); the paper key and the correct answer is B: follicles are lymphoid aggregates.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1365,7 +1665,10 @@
   "answer": "E",
   "explanation": "Viral (adenoviral) conjunctivitis typically produces a follicular reaction; papillae are seen in bacterial and allergic conjunctivitis, chronic blepharitis and contact lens wear (giant papillary conjunctivitis).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1382,7 +1685,10 @@
   "answer": "B",
   "explanation": "Conjunctivitis causes discomfort, grittiness, stinging, itching and watering but not headache; headache with a red eye should make you think of acute angle closure glaucoma or uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1399,7 +1705,10 @@
   "answer": "B",
   "explanation": "Conjunctival discharge is classified as watery (viral), mucoid (allergic), mucopurulent (bacterial) or purulent (gonococcal); bleeding in acute haemorrhagic conjunctivitis is subconjunctival, not a type of discharge.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1417,7 +1726,10 @@
   "answer": "A",
   "explanation": "Viral conjunctivitis gives a watery (serous) discharge with follicles and tender preauricular nodes, unlike the mucopurulent discharge of bacterial infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1434,7 +1746,10 @@
   "answer": "C",
   "explanation": "Acute bacterial conjunctivitis typically produces a mucopurulent discharge that sticks the lids together in the morning; frankly purulent hyperacute discharge suggests gonococcus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1451,7 +1766,10 @@
   "answer": "B",
   "explanation": "Allergic conjunctivitis classically produces a mucoid, stringy (thready) discharge, most marked as the ropy secretion of vernal keratoconjunctivitis; mild acute allergy may be mainly watery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1468,7 +1786,10 @@
   "answer": "A",
   "explanation": "Adenoviral keratoconjunctivitis commonly involves the cornea with punctate epithelial keratitis followed by subepithelial infiltrates, whereas simple bacterial conjunctivitis rarely does.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1485,7 +1806,10 @@
   "answer": "A",
   "explanation": "Common causes of bacterial conjunctivitis are Staph aureus, Strep pneumoniae, H. influenzae and, in hyperacute cases, N. gonorrhoeae; Treponema pallidum is not a usual cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1502,7 +1826,10 @@
   "answer": "C",
   "explanation": "Bacterial conjunctivitis is treated with broad-spectrum topical antibiotics such as chloramphenicol, fluoroquinolones, aminoglycosides or tetracycline; metronidazole acts on anaerobes and protozoa and is not used.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1519,7 +1846,10 @@
   "answer": "E",
   "explanation": "Topical chloramphenicol, aminoglycosides, fluoroquinolones and fusidic acid are standard choices; topical penicillin is not used because of poor spectrum and a high risk of allergy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1536,7 +1866,10 @@
   "answer": "B",
   "explanation": "Gonococcal ophthalmia neonatorum is hyperacute, appears within 2 to 5 days of birth, often causes corneal ulceration and perforation, and needs systemic third-generation cephalosporin (ceftriaxone) plus frequent saline irrigation.",
   "key_note": "Paper key marked A (symptoms after the 1st week); correct is B: gonococcal infection appears within the first few days and must be treated systemically. Onset after the first week fits chlamydia.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1554,7 +1887,10 @@
   "answer": "D",
   "explanation": "Ophthalmia neonatorum is conjunctivitis in the first 4 weeks of life, caused by chemicals, bacteria (gonococcus, staphylococcus, streptococcus), Chlamydia trachomatis (commonest) and herpes simplex virus; fungi are not a recognised main cause.",
   "key_note": "Merged with a paper version whose other options were themselves false (onset only after the 1st week, systemic antibiotics for prophylaxis); its key (fungi) matched.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1571,7 +1907,10 @@
   "answer": "D",
   "explanation": "Recognised causes are gonococcus, chlamydia (D-K), staphylococci, streptococci, other bacteria and herpes simplex type 2 acquired from the birth canal; adenovirus is not a standard cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1588,7 +1927,10 @@
   "answer": "D",
   "explanation": "Ophthalmia neonatorum causes lid oedema, a papillary reaction, purulent or mucopurulent discharge and, especially with gonococcus, corneal ulceration; open angle glaucoma is unrelated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1605,7 +1947,10 @@
   "answer": "C",
   "explanation": "Lower lid follicles, tender preauricular nodes and an upper respiratory infection is the picture of adenoviral pharyngoconjunctival fever; trachoma follicles are mainly on the upper tarsus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1622,7 +1967,10 @@
   "answer": "A",
   "explanation": "Adenovirus is the commonest cause of viral conjunctivitis, presenting with a watery red eye, follicles and often photophobia from keratitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1639,7 +1987,10 @@
   "answer": "C",
   "explanation": "An acute watery red eye with lower lid follicles that spreads through a household is highly contagious adenoviral conjunctivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1656,7 +2007,10 @@
   "answer": "B",
   "explanation": "Tender preauricular lymphadenopathy is a classic sign of viral (adenoviral) conjunctivitis; it can also occur in adult chlamydial disease, but viral is the best answer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1673,7 +2027,10 @@
   "answer": "C",
   "explanation": "Adenoviral conjunctivitis is a follicular conjunctivitis, often with lid oedema, pseudomembranes in severe cases and punctate or subepithelial keratitis; a papillary reaction is typical of bacterial and allergic disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1690,7 +2047,10 @@
   "answer": "B",
   "explanation": "Epidemic keratoconjunctivitis is caused by adenovirus types 8, 19 and 37 and is followed by subepithelial corneal infiltrates; enterovirus 70 (Apollo) causes acute haemorrhagic conjunctivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1707,7 +2067,10 @@
   "answer": "C",
   "explanation": "Adenovirus spreads by hand to eye contact, contaminated instruments and respiratory droplets, so the statement that droplets play no role is false.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1724,7 +2087,10 @@
   "answer": "D",
   "explanation": "Adenoviral conjunctivitis is self-limiting; treatment is supportive with cold compresses, artificial tears and hygiene to prevent spread, and antibiotics do not alter the course.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1741,7 +2107,10 @@
   "answer": "E",
   "explanation": "Trachoma (C. trachomatis serotypes A to C) spreads by eye-seeking flies, fingers and fomites in crowded, unhygienic conditions; mosquitoes play no part.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1758,7 +2127,10 @@
   "answer": "D",
   "explanation": "Cicatricial entropion with trichiasis from tarsal scarring is the key blinding complication of trachoma; ptosis can occur but entropion is the classic answer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1775,7 +2147,10 @@
   "answer": "D",
   "explanation": "Tarsal scarring in trachoma turns the lid inwards (cicatricial entropion) with trichiasis, leading to corneal vascularisation and opacity; it does not cause ectropion.",
   "key_note": "Source option D was Ptosis and was keyed as the exception, but Jatoi lists ptosis among trachoma lid complications; option D changed to Ectropion by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1792,7 +2167,10 @@
   "answer": "C",
   "explanation": "Herbert's pits and Arlt's line mean trachoma, which responds to tetracycline or erythromycin ointment for 6 weeks or a single oral dose of azithromycin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1809,7 +2187,10 @@
   "answer": "A",
   "explanation": "A single oral dose of azithromycin, a macrolide, is the treatment of choice and the basis of WHO mass treatment; topical tetracycline is the alternative.",
   "key_note": "Options D and E written by reviewer; the source gave only three options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1826,7 +2207,10 @@
   "answer": "A",
   "explanation": "Follicles with superior pannus indicate active trachoma; oral azithromycin eradicates chlamydia and prevents progression to scarring.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1844,7 +2228,10 @@
   "answer": "C",
   "explanation": "The WHO SAFE strategy for trachoma is Surgery for trichiasis, Antibiotics, Facial cleanliness and Environmental improvement; steroids have no role.",
   "key_note": "One paper key marked D (Lid surgery); correct is C: surgery is the S of SAFE, while corticosteroids are not part of trachoma management.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1861,7 +2248,10 @@
   "answer": "A",
   "explanation": "SAFE stands for Surgery for trichiasis, Antibiotics, Facial cleanliness and Environmental improvement.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1878,7 +2268,10 @@
   "answer": "C",
   "explanation": "Giant papillary conjunctivitis is an allergic reaction of the upper tarsal conjunctiva to deposits on contact lenses (especially soft lenses), ocular prostheses or exposed sutures.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1895,7 +2288,10 @@
   "answer": "D",
   "explanation": "VKC is a bilateral, recurrent allergic disease of boys and young people (about 5 to 20 years), worse in spring and summer, and usually seen in atopic individuals.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1912,7 +2308,10 @@
   "answer": "B",
   "explanation": "VKC is an IgE-mediated and cell-mediated allergy with eosinophils in the conjunctiva and discharge; Trantas dots are collections of degenerated eosinophils.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1930,7 +2329,11 @@
   "answer": "B",
   "explanation": "Large flat-topped papillae in a cobblestone pattern on the upper tarsal conjunctiva are the typical sign of palpebral vernal keratoconjunctivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1947,7 +2350,10 @@
   "answer": "D",
   "explanation": "Intense itching with upper tarsal papillae and limbal inflammation in a young boy is mixed palpebral and limbal vernal keratoconjunctivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1964,7 +2370,10 @@
   "answer": "B",
   "explanation": "Trantas dots are white limbal spots of eosinophils seen in limbal VKC; Herbert's pits, pannus, tarsal scarring and entropion are features of trachoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1982,7 +2391,10 @@
   "answer": "E",
   "explanation": "VKC causes papillary hypertrophy, giant cobblestone papillae, Trantas dots and punctate epithelial erosions leading to shield ulcer; loss of lashes (madarosis) or whitening of lashes (poliosis) is not a feature.",
   "key_note": "One paper version had Poliosis instead of Madarosis as the answer option; both are lash changes not seen in VKC.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2000,7 +2412,10 @@
   "answer": "C",
   "explanation": "VKC is a papillary, not follicular, reaction; it can also cause limbitis with Trantas dots and a shield-shaped corneal ulcer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2017,7 +2432,10 @@
   "answer": "B",
   "explanation": "VKC causes itching, ropy mucoid discharge, cobblestone papillae and shield ulcer but does not scar the conjunctiva enough to form symblepharon, which is seen in chemical burns, Stevens Johnson syndrome and pemphigoid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2034,7 +2452,10 @@
   "answer": "D",
   "explanation": "Sodium cromoglycate is a mast cell stabiliser used for long-term control of vernal and other allergic conjunctivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2053,7 +2474,11 @@
   "answer": "D",
   "explanation": "Topical antihistamines (and mast cell stabilisers) control the itching of vernal keratoconjunctivitis and can be used for long periods without the glaucoma and cataract risk of steroids.",
   "key_note": "Paper keys in two versions marked steroids (topical steroids, steroid ointment); correct is antihistamine drops: Jatoi uses antihistamines and mast cell stabilisers routinely and keeps topical steroids for severe cases because of glaucoma and cataract.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2070,7 +2495,10 @@
   "answer": "D",
   "explanation": "Vernal keratoconjunctivitis is controlled with mast cell stabilisers such as sodium cromoglycate, which can be used for long periods without the side effects of steroids.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2087,7 +2515,10 @@
   "answer": "D",
   "explanation": "Mast cell stabilisers prevent mediator release and are the safe mainstay for long-term prophylaxis of VKC; steroids and supratarsal injection are for severe flares and cyclosporin for steroid-resistant disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2104,7 +2535,10 @@
   "answer": "B",
   "explanation": "Gelatinous limbal papillae in an atopic boy is limbal VKC, and a mast cell stabiliser such as sodium cromoglycate is the safe long-term treatment; fluorometholone is a steroid for short courses only.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2121,7 +2555,10 @@
   "answer": "A",
   "explanation": "Topical steroids rapidly suppress severe VKC but can cause steroid-induced glaucoma and cataract, so they are used in short courses with pressure checks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2138,7 +2575,10 @@
   "answer": "D",
   "explanation": "VKC is treated with mast cell stabilisers, antihistamines and steroids (topical, and systemic in severe cases); miotics are glaucoma drugs with no role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2155,7 +2595,10 @@
   "answer": "D",
   "explanation": "Vitamin A deficiency causes keratinisation and dryness (xerosis) of the conjunctival epithelium, typically beginning in the temporal interpalpebral area.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2172,7 +2615,10 @@
   "answer": "E",
   "explanation": "Bitot's spots are foamy, triangular keratinised patches on the temporal bulbar conjunctiva, stage X1B of vitamin A deficiency.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2189,7 +2635,10 @@
   "answer": "C",
   "explanation": "Foamy conjunctival lesions in a malnourished patient are Bitot's spots of vitamin A deficiency; the cause is treated with oral vitamin A, while lubricants only ease symptoms.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2206,7 +2655,10 @@
   "answer": "D",
   "explanation": "A pinguecula is a yellowish white degenerative nodule on the interpalpebral bulbar conjunctiva near the limbus that does not encroach on the cornea, unlike pterygium.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2226,7 +2678,10 @@
   "answer": "C",
   "explanation": "Pterygium is a wing-shaped fibrovascular degenerative growth of conjunctiva that encroaches onto the cornea, usually nasally, linked to UV exposure.",
   "key_note": "Merged with versions that used other distractors (concretion, basal cell carcinoma, melanoma) or gave only the answer; all keyed pterygium.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2243,7 +2698,10 @@
   "answer": "B",
   "explanation": "A true pterygium is adherent throughout its length so a probe cannot pass beneath its neck; a probe passes under a pseudopterygium, which is attached only at its apex.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2260,7 +2718,10 @@
   "answer": "C",
   "explanation": "Pterygium is a benign elastotic degeneration related to UV exposure, usually nasal, and is excised with a conjunctival autograft to reduce recurrence; it is not a neoplasm.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2277,7 +2738,11 @@
   "answer": "C",
   "explanation": "A small pterygium with normal vision needs no surgery; reducing UV exposure with protective glasses and lubricants is advised, and surgery is kept for visual axis encroachment, astigmatism or cosmesis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2294,7 +2759,11 @@
   "answer": "B",
   "explanation": "Pterygium is excised when it induces astigmatism, threatens or covers the visual axis, restricts movement or is cosmetically unacceptable.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2311,7 +2780,10 @@
   "answer": "E",
   "explanation": "A subconjunctival haemorrhage that tracks forward from the orbit, so that its posterior edge cannot be seen, suggests an orbital roof or skull base fracture after head injury. Spontaneous haemorrhage from hypertension is localised with a visible posterior limit.",
   "key_note": "Source stem read 'Posterior subconjunctival haemorrhages are seen with'; both copies keyed B (Hypertension) and one copy lacked option E. Jatoi lists both head injury and severe hypertension as causes; a haemorrhage with no posterior limit is the classic sign of head injury with orbital or skull base fracture (Khurana), so E is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2328,6 +2800,10 @@
   "answer": "B",
   "explanation": "Spontaneous subconjunctival haemorrhage in an older patient is most often linked to hypertension, so blood pressure must be checked.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  }
 ]

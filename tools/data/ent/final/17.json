@@ -14,7 +14,10 @@
   "answer": "D",
   "explanation": "Squamous cell carcinoma of the sun-exposed pinna presents as a non-healing ulcer with everted edges; a rodent ulcer (basal cell carcinoma) has rolled, beaded edges.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "A",
   "explanation": "Squamous cell carcinoma is the commonest malignancy of the ear canal and middle ear, often on a background of chronic discharge. Malignant otitis externa is an infection, not a tumour.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -48,7 +54,12 @@
   "answer": "A",
   "explanation": "Chronic discharge with new severe pain and granulations in an older patient suggests carcinoma of the middle ear, and definitive diagnosis is made only on biopsy; CT then shows the extent.",
   "key_note": "Paper keys disagreed (CT scan, MRI and biopsy were all marked); correct is biopsy, as Dhingra states the diagnosis of middle ear carcinoma is made only on biopsy.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -67,7 +78,11 @@
   "answer": "B",
   "explanation": "Pulsatile tinnitus with a red mass rising from the floor of the middle ear (rising sun) is a glomus tumour; compressing the carotid reduces the pulsation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -84,7 +99,10 @@
   "answer": "C",
   "explanation": "A painless red mass behind the drum is a glomus tumour; acute otitis media gives a red bulging drum with pain and fever.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -101,7 +119,10 @@
   "answer": "B",
   "explanation": "Glomus tumours are paragangliomas and some secrete catecholamines, raising urinary VMA. The red reflex of otosclerosis (Schwartze sign) does not cause pulsatile tinnitus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -118,7 +139,10 @@
   "answer": "C",
   "explanation": "A pulsatile middle ear mass with an intact jugular bulb on CT is glomus tympanicum; glomus jugulare erodes the jugular bulb area.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -135,7 +159,11 @@
   "answer": "C",
   "explanation": "A glomus tumour is highly vascular; when it erupts through the drum it appears as a pulsating polyp that bleeds profusely on touch.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -152,7 +180,10 @@
   "answer": "A",
   "explanation": "Pulsatile tinnitus with a red mass behind the drum suggests a glomus tumour; CT of the temporal bone shows its extent and jugular bulb erosion (with MRI or angiography as needed).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -169,7 +200,10 @@
   "answer": "D",
   "explanation": "Surgical excision, often after embolisation, is the treatment of choice; radiotherapy is for inoperable or elderly patients.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -186,7 +220,15 @@
   "answer": "D",
   "explanation": "Vestibular schwannoma (acoustic neuroma) is the commonest cerebellopontine angle tumour and presents with unilateral SNHL and tinnitus; the Vth nerve is the next nerve affected, causing facial numbness.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -203,7 +245,13 @@
   "answer": "A",
   "explanation": "The tuning forks show right sensorineural loss; unilateral progressive SNHL with tinnitus and no vertigo attacks must be taken as acoustic neuroma until proved otherwise. Meniere's disease has episodic vertigo and presbycusis is bilateral.",
   "key_note": "One paper key marked D (Meniere's disease); correct is A, as there is no episodic vertigo and the loss is unilateral and progressive.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -222,7 +270,11 @@
   "answer": "B",
   "explanation": "Unilateral SNHL with tinnitus, loss of corneal reflex (Vth nerve) and a widened internal auditory canal indicate acoustic neuroma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -241,7 +293,13 @@
   "answer": "A",
   "explanation": "The trigeminal nerve is the earliest other nerve affected by acoustic neuroma, seen as reduced corneal reflex.",
   "key_note": "One paper version had no marked answer and asked for the 'commonest' nerve with VIIth and VIIIth among the options; the classic question and key is the Vth nerve.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -259,7 +317,11 @@
   "answer": "E",
   "explanation": "Pressure on the sensory fibres of the facial nerve by an acoustic neuroma causes numbness of the posterior meatal wall before any facial weakness.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -276,7 +338,11 @@
   "answer": "B",
   "explanation": "Acoustic neuroma is usually unilateral, causing unilateral SNHL and tinnitus; bilateral tumours occur only in neurofibromatosis type 2.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -293,7 +359,10 @@
   "answer": "B",
   "explanation": "Acoustic neuroma causes retrocochlear sensorineural loss, not conductive loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -310,7 +379,10 @@
   "answer": "E",
   "explanation": "Diagnosis is by gadolinium-enhanced MRI; biopsy of a CP angle tumour is neither needed nor safe.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -327,7 +399,10 @@
   "answer": "B",
   "explanation": "Bilateral vestibular schwannomas are the defining feature of neurofibromatosis type 2 (chromosome 22).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -346,6 +421,11 @@
   "answer": "C",
   "explanation": "Asymmetrical SNHL must be investigated for a retrocochlear lesion, and contrast MRI is the gold standard for acoustic neuroma.",
   "key_note": "Variants differ: one version had no MRI option and marked electrocochleography, another was unmarked; correct is contrast MRI, the gold standard for acoustic neuroma.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  }
 ]

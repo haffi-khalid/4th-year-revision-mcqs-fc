@@ -14,7 +14,10 @@
   "answer": "B",
   "explanation": "Elevated serum (plasma) cholesterol is the risk factor with very high statistical significance for CHD incidence; smoking and hypertension are major risk factors too but cholesterol is the classic answer.",
   "key_note": "Paper key marked E (Cigarette smoking); the reference book lists plasma cholesterol as the risk factor with very high statistical significance for CHD, so B is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "C",
   "explanation": "Serum cholesterol should be kept below 200 mg/dl; values above this carry a clearly rising CHD risk.",
   "key_note": "The reference book quotes a threshold of 220 mg/dl, which is not offered here; 200 mg/dl, the accepted desirable upper limit, is the best available option.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -48,7 +54,10 @@
   "answer": "C",
   "explanation": "A high fibre diet is protective against CHD; oral contraceptives, alcohol abuse, type A personality and diabetes all raise risk.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -65,7 +74,10 @@
   "answer": "B",
   "explanation": "Primordial prevention stops risk factors from emerging at all, so it targets healthy lifestyles from childhood; BP control and screening are primary and secondary prevention.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -82,7 +94,10 @@
   "answer": "E",
   "explanation": "Tertiary prevention (disability limitation and rehabilitation) applies after disease is established, such as CABG; stopping smoking and diet change are primary, finding high risk people is secondary.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -101,7 +116,12 @@
   "answer": "D",
   "explanation": "Fever, migratory joint pains and carditis in a school-age child with a raised ASO titre (evidence of recent streptococcal infection) and acute phase reactants indicate acute rheumatic fever.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -118,7 +138,10 @@
   "answer": "A",
   "explanation": "Carditis is the only manifestation that leaves permanent damage (rheumatic heart disease) and causes death; migratory polyarthritis is the most common but heals completely.",
   "key_note": "Paper key marked C (Migratory polyarthritis), which is the most common manifestation; the most serious is carditis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -135,7 +158,10 @@
   "answer": "D",
   "explanation": "Coxsackie B4 virus has been implicated as a possible co-factor in rheumatic fever; all the other options are bacteria, not viruses.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -152,7 +178,10 @@
   "answer": "D",
   "explanation": "Family history (genetic predisposition) cannot be changed; obesity, inactivity, smoking and weight are modifiable.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -169,7 +198,10 @@
   "answer": "A",
   "explanation": "Female gender is a fixed risk factor for rheumatoid arthritis (about three times commoner in women); weight, cholesterol and activity can be modified.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -186,7 +218,10 @@
   "answer": "B",
   "explanation": "High salt (sodium) intake raises blood pressure; high HDL is protective and a BMI of 25 is only at the upper limit of normal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -203,7 +238,10 @@
   "answer": "B",
   "explanation": "Potassium salt substitutes lower blood pressure, while sodium raises it; replacing sodium chloride with potassium chloride is advised for hypertensives.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -220,7 +258,10 @@
   "answer": "B",
   "explanation": "His BP is in the high normal range, so lifestyle change, especially weight reduction, is the primary preventive step; drugs are not indicated.",
   "key_note": "Source printed B and E with the same text (Reduce weight); option E replaced by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -239,7 +280,11 @@
   "answer": "A",
   "explanation": "Hypertension is the single most important risk factor for both haemorrhagic and ischaemic stroke at any age; diabetes, obesity and smoking contribute less.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -256,7 +301,10 @@
   "answer": "A",
   "explanation": "Lung cancer is the most common cancer worldwide when both sexes are combined and the leading cause of cancer death.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -273,7 +321,10 @@
   "answer": "B",
   "explanation": "Breast cancer is the commonest cancer in women worldwide; cervical cancer is second in many developing countries.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -290,7 +341,10 @@
   "answer": "D",
   "explanation": "Breast cancer is the leading cancer killer of women, and Pakistan has one of the highest breast cancer rates in Asia (about 1 in 9 women).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -307,7 +361,10 @@
   "answer": "B",
   "explanation": "Increasing age (with female sex and family history) is a fixed risk factor for breast cancer; obesity can be modified, and hypertension and cholesterol are not established risk factors.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -324,7 +381,10 @@
   "answer": "A",
   "explanation": "High fat diets are linked with cancers of the breast and colon; oesophagus and oral cavity relate to tobacco and alcohol, liver to hepatitis B/C and aflatoxin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -341,7 +401,10 @@
   "answer": "B",
   "explanation": "Breast self-examination is the simplest first step in awareness, teaching every woman to notice a lump early; the other options are investigations.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -358,7 +421,10 @@
   "answer": "C",
   "explanation": "Mammography is the most sensitive and specific screening method and detects lesions before they are palpable; FNAC is diagnostic, not a screening test.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -375,7 +441,10 @@
   "answer": "B",
   "explanation": "Of the options, mammography is the screening test for breast cancer; blood tests and tumour markers are not used for screening.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -392,7 +461,11 @@
   "answer": "B",
   "explanation": "High risk HPV types (16 and 18) cause almost all cervical cancers; EBV is linked to nasopharyngeal carcinoma and Burkitt lymphoma, hepatitis B to liver cancer.",
   "key_note": "One paper also had a pen circle on C (Hepatitis B); the correct answer is B.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -409,7 +482,10 @@
   "answer": "E",
   "explanation": "Mesothelioma arises from mesothelium, most commonly the pleura, and is strongly linked to asbestos; peritoneal mesothelioma is much rarer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -426,7 +502,10 @@
   "answer": "A",
   "explanation": "Blood sugar testing is used for screening, and fasting blood glucose is simple and reliable; urine sugar has a sensitivity of only 10-50%, and the OGTT is a diagnostic rather than a mass screening test.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -443,7 +522,10 @@
   "answer": "B",
   "explanation": "The oral glucose tolerance test (2-hour value after 75 g glucose) is the gold standard for diagnosing diabetes; a random sugar after a heavy meal is only a pointer.",
   "key_note": "Options B to D were not visible in the source photo and were written by the reviewer; the handwritten key was B.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -460,7 +542,10 @@
   "answer": "C",
   "explanation": "A symptomatic adult without ketosis is managed first with diet (and lifestyle) and early review; drugs are added only if diet fails, and insulin or admission is not needed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -477,7 +562,11 @@
   "answer": "B",
   "explanation": "Obesity, middle age and hyperglycaemia with osmotic symptoms point to type 2 diabetes; type 1 and MODY present young, and diabetes insipidus does not raise blood sugar.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -494,7 +583,11 @@
   "answer": "B",
   "explanation": "A young patient with very high sugar, ketonuria, abdominal pain and coma has diabetic ketoacidosis; hyperosmolar state occurs in older type 2 patients without significant ketosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -512,7 +605,11 @@
   "answer": "A",
   "explanation": "A diabetic on treatment who misses a meal and collapses most likely has hypoglycaemia, so an immediate blood glucose is the first test; HbA1c shows long-term control only.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -529,7 +626,10 @@
   "answer": "C",
   "explanation": "Glycosylated haemoglobin (HbA1c) reflects average blood glucose over the previous 2-3 months; the OGTT is a diagnostic test, not a measure of control.",
   "key_note": "Paper key marked A (Standard oral glucose test); correct is C, HbA1c.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -547,7 +647,11 @@
   "answer": "D",
   "explanation": "Among the acute complications listed, ketoacidosis is the classic killer, especially in type 1 diabetes; overall, most diabetics now die of cardiovascular disease, which is not offered.",
   "key_note": "Flawed question: the commonest cause of death in diabetics overall is cardiovascular disease, which is not an option; ketoacidosis, the paper key, is the accepted answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -564,7 +668,10 @@
   "answer": "B",
   "explanation": "BMI is the body mass index, weight in kg divided by height in metres squared, the standard index for obesity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -581,7 +688,10 @@
   "answer": "D",
   "explanation": "BMI = weight (kg) / height (m) squared = 80 / 4 = 20 kg/m2, which is in the normal range.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -598,7 +708,10 @@
   "answer": "C",
   "explanation": "WHO: BMI below 18.5 is underweight, 18.5-24.9 normal, 25-29.9 pre-obese and 30 or more obese.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -616,7 +729,11 @@
   "answer": "B",
   "explanation": "BMI 25.0-29.9 is pre-obese (overweight); class I obesity starts at 30.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -633,7 +750,10 @@
   "answer": "D",
   "explanation": "In adults of either sex, a BMI of 30 or more defines obesity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -650,7 +770,10 @@
   "answer": "C",
   "explanation": "BMI 30.0-34.9 is obese class I (moderately obese); 35-39.9 is severely obese and 40 or more very severely obese.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -668,7 +791,12 @@
   "answer": "C",
   "explanation": "World No Tobacco Day is observed every year on 31st May.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -685,7 +813,11 @@
   "answer": "D",
   "explanation": "Tobacco smoke contains over 7000 chemicals, of which at least 70 are known carcinogens (WHO).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -702,7 +834,10 @@
   "answer": "C",
   "explanation": "Nicotine is the addictive component of tobacco; tar and nitrosamines are the main carcinogens.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -719,7 +854,10 @@
   "answer": "C",
   "explanation": "WHO states that tobacco kills up to half of its long-term users.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -737,7 +875,12 @@
   "answer": "C",
   "explanation": "Tobacco causes cancers of the lung, oral cavity, pharynx, larynx, oesophagus, bladder and pancreas; the nasal septum is not a recognised site.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -754,7 +897,12 @@
   "answer": "A",
   "explanation": "In South Asia, chewing tobacco (paan, gutka, naswar) is the main cause of oral cancer; smoking and alcohol add to the risk but are less important here.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -771,7 +919,10 @@
   "answer": "C",
   "explanation": "Chronic bronchitis is the commonest smoking related illness, and a chronic cough fits it; lung cancer is the most feared but less common.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -788,7 +939,10 @@
   "answer": "B",
   "explanation": "Primary prevention acts before disease develops, mainly through health education and behaviour change; screening and spirometry are secondary, palliative care tertiary.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -805,7 +959,11 @@
   "answer": "A",
   "explanation": "No cessation method works unless the smoker is motivated; the smoker's own desire to quit is the single most important factor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -822,7 +980,11 @@
   "answer": "D",
   "explanation": "He is already motivated but relapses under stress, so behaviour modification (changing triggers and coping habits) gives long-term abstinence; nicotine gum only relieves withdrawal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -839,7 +1001,11 @@
   "answer": "B",
   "explanation": "Intentional injuries (violence, self-harm, assault, war) involve deliberate use of force; accidents such as falls and road traffic injuries are unintentional.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -857,7 +1023,12 @@
   "answer": "A",
   "explanation": "Violent attacks are deliberate and so intentional; road accidents, falls, burns and CO poisoning are usually unintentional.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -874,7 +1045,11 @@
   "answer": "C",
   "explanation": "Enforcement of traffic laws (speed limits, drink driving, helmets and seat belts) prevents the most accidents; seat belts reduce injury severity rather than preventing the accident.",
   "key_note": "One paper had a circle on B (Provision of seat belts) as well as a handwritten C; correct is C.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -891,7 +1066,10 @@
   "answer": "C",
   "explanation": "Seat belts reduce the severity of injury once a crash happens but do not prevent the crash; speed control, signals, rule observance and education prevent accidents.",
   "key_note": "Source options A and D (over speeding, violation of traffic rules) were causes rather than preventive measures, making the question flawed; reworded lightly, paper key C kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -908,7 +1086,10 @@
   "answer": "E",
   "explanation": "Cobras and kraits (elapids) produce neurotoxic venom causing ptosis and respiratory paralysis; vipers produce haemotoxic venom.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -925,7 +1106,11 @@
   "answer": "B",
   "explanation": "Local swelling, pain and necrosis are caused by cytotoxic (tissue damaging) venom, typical of vipers; neurotoxic venom causes paralysis with little local reaction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -942,7 +1127,10 @@
   "answer": "A",
   "explanation": "Many bites are dry bites, so with no local or systemic signs the patient is reassured, immobilised and observed for 24 hours; anti-venom is given only when envenomation appears.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -959,7 +1147,10 @@
   "answer": "A",
   "explanation": "An accident is an unexpected, unplanned and unintended event causing injury or damage. A disaster is on a scale needing outside help, and terrorism and violence are intentional.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -977,7 +1168,11 @@
   "answer_text": "",
   "explanation": "No envenomation 12 hours after the bite means a dry or non-venomous bite, so reassurance is the management. Antivenom is given only for signs of envenomation, and a tourniquet is harmful.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -995,6 +1190,9 @@
   "answer_text": "",
   "explanation": "Age, sex, genetic factors and family history cannot be changed. Blood pressure, obesity, cholesterol and smoking are modifiable.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

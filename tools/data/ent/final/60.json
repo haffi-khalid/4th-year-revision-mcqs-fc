@@ -14,7 +14,10 @@
   "answer": "C",
   "explanation": "The cadaveric or intermediate position, 3.5 mm from the midline, is the neutral position of the cricoarytenoid joint. It is seen when both recurrent and superior laryngeal nerves are paralysed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "B",
   "explanation": "The posterior cricoarytenoid is the only abductor of the vocal cords. With bilateral recurrent laryngeal nerve injury it is paralysed and the cords stay near the midline, narrowing the airway.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -48,7 +54,10 @@
   "answer": "E",
   "explanation": "Unilateral recurrent laryngeal nerve paralysis changes the voice but usually causes no airway obstruction, as the healthy cord still abducts. About a third of patients are asymptomatic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -65,7 +74,10 @@
   "answer": "E",
   "explanation": "Causes of recurrent laryngeal nerve paralysis include thyroid surgery, neuritis (viral), mediastinal lesions such as bronchogenic carcinoma, aortic aneurysm and nodes, and idiopathic cases.",
   "key_note": "Option D added by reviewer to make five options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -83,7 +95,11 @@
   "answer": "A",
   "explanation": "Surgical trauma, chiefly thyroid surgery, is the commonest cause of vocal cord paralysis in standard teaching. Idiopathic cases are a substantial minority but are not the commonest.",
   "key_note": "One paper key marked D (Idiopathic); correct is A: thyroid surgery is the commonest cause in standard teaching.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -100,7 +116,10 @@
   "answer": "D",
   "explanation": "The left recurrent laryngeal nerve has a longer course, looping under the aortic arch into the mediastinum, so it is exposed to more lesions and is paralysed more often than the right.",
   "key_note": "Source stem said 'after neck trauma'; stem broadened because the longer mediastinal course, not neck trauma, explains the left side predominance.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -117,7 +136,10 @@
   "answer": "C",
   "explanation": "The recurrent laryngeal nerve is at risk near the inferior thyroid artery and the external branch of the superior laryngeal nerve near the superior thyroid pedicle.",
   "key_note": "Option E added by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -139,7 +161,16 @@
   "answer": "C",
   "explanation": "A paramedian immobile cord after thyroidectomy is recurrent laryngeal nerve paralysis; the intact cricothyroid (superior laryngeal nerve) keeps the cord near the midline.",
   "key_note": "Fifth option written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -156,7 +187,13 @@
   "answer": "E",
   "explanation": "A cadaveric cord means all laryngeal muscles on that side are paralysed, i.e. combined recurrent and superior (external) laryngeal nerve injury; Dhingra names thyroid surgery as its commonest cause. Isolated recurrent nerve injury leaves the cord median or paramedian.",
   "key_note": "Most paper keys marked left recurrent laryngeal nerve, which is the best answer only when a combined-injury option is absent; correct here is E per Dhingra.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -173,7 +210,10 @@
   "answer": "A",
   "explanation": "Bilateral recurrent nerve (abductor) paralysis leaves both cords median or paramedian, so the airway is narrow and dyspnoea and stridor worsen on exertion. A single paralysed cord rarely causes respiratory distress.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -190,7 +230,10 @@
   "answer": "E",
   "explanation": "With bilateral recurrent laryngeal nerve paralysis the unopposed cricothyroid keeps both cords in the median or paramedian position, giving a good voice but a poor airway.",
   "key_note": "Paper key marked A (Median); correct is E: Dhingra states the cords lie in median or paramedian position.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -210,7 +253,11 @@
   "answer": "A",
   "explanation": "In bilateral recurrent nerve paralysis both cords meet near the midline, so the voice is good but the airway is inadequate. Bilateral vagal (combined) paralysis gives aphonia and aspiration instead.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -228,7 +275,10 @@
   "answer": "C",
   "explanation": "Unilateral recurrent nerve paralysis leaves the cord paramedian, so the voice is only mildly affected and the airway is adequate. A vagal lesion gives a cadaveric cord with a breathy voice and aspiration.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -245,7 +295,10 @@
   "answer": "D",
   "explanation": "In unilateral recurrent nerve paralysis about a third of patients are asymptomatic, and the voice improves as the healthy cord crosses the midline to compensate. The airway stays adequate.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -262,7 +315,11 @@
   "answer": "D",
   "explanation": "In unilateral paralysis the healthy cord gradually crosses the midline to meet the paralysed one, so the voice improves with time.",
   "key_note": "One copy offered both paramedian and cadaveric unilateral options and marked cadaveric; compensation is best with a paramedian cord, so the version without that split was used.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -280,7 +337,11 @@
   "answer": "D",
   "explanation": "Unilateral paralysis leaves an adequate airway, so tracheostomy is not needed. Bilateral abductor paralysis needs it for the airway and bilateral combined paralysis needs it for aspiration and toilet.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -297,7 +358,10 @@
   "answer": "D",
   "explanation": "Medialisation brings an uncompensated paralysed cord towards the midline so the healthy cord can meet it, improving voice and cough. In bilateral midline cords it would worsen the airway.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -314,7 +378,10 @@
   "answer": "D",
   "explanation": "A denervated cord loses tension and becomes atrophic, so it looks bowed or wavy. Reinke's oedema and haemorrhage make the cord swollen, not bowed.",
   "key_note": "Flawed: presbylarynx (age-related atrophy) also causes bowing per Dhingra; the paper key D is accepted as the intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -331,7 +398,10 @@
   "answer": "B",
   "explanation": "Surgical trauma at thyroidectomy is the most important cause of bilateral abductor paralysis, with neuritis next. Mediastinal tumours usually affect only the left nerve.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -349,7 +419,10 @@
   "answer": "E",
   "explanation": "Stridor straight after extubation with no wound haematoma suggests bilateral recurrent nerve injury, leaving both cords near the midline; it needs reintubation or tracheostomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -368,7 +441,12 @@
   "answer": "B",
   "explanation": "At this early stage the airway must be secured by tracheostomy, as nerve function may still recover. Lateralisation or arytenoidectomy is considered only in long-standing cases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -385,7 +463,10 @@
   "answer": "A",
   "explanation": "The left recurrent laryngeal nerve hooks under the aortic arch in the mediastinum, where hilar and mediastinal spread of lung cancer involves it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -403,6 +484,11 @@
   "answer": "A",
   "explanation": "Bronchogenic carcinoma is an important cause of left recurrent nerve paralysis and must be excluded by chest X-ray, bronchoscopy and biopsy in any unexplained left cord palsy, especially in a smoker with haemoptysis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  }
 ]

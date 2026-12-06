@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Stensen's duct runs forward over the masseter, pierces the buccinator and opens on the buccal mucosa opposite the upper second molar crown. The sublingual papilla is the opening of Wharton's (submandibular) duct.",
   "key_note": "Options D and E written by reviewer; the source paper gave only three options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "The inferior salivatory nucleus sends parasympathetic secretomotor fibres via the glossopharyngeal nerve, tympanic plexus, lesser petrosal nerve and otic ganglion to the parotid. The superior salivatory nucleus belongs to the facial nerve (submandibular and sublingual glands).",
   "key_note": "Option E written by reviewer; the source paper gave four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,10 @@
   "answer_text": "",
   "explanation": "Cerebral palsy causes drooling (sialorrhoea) from poor oral motor control, not a dry mouth. Anticholinergic drugs such as antihistamines, Sjogren's syndrome, uraemia and head and neck irradiation all reduce salivary flow.",
   "key_note": "Option E written by reviewer; the source paper gave four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -70,7 +79,11 @@
   "answer_text": "",
   "explanation": "Mumps (paramyxovirus) causes bilateral painful parotitis with fever, and orchitis is its commonest complication after puberty, usually 1 to 2 weeks after the parotitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -88,7 +101,11 @@
   "answer_text": "",
   "explanation": "Bilateral tender parotid swelling with fever in a child is mumps, caused by a paramyxovirus. Staphylococcus aureus causes unilateral suppurative parotitis, usually in dehydrated or postoperative adults.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -108,7 +125,13 @@
   "answer_text": "",
   "explanation": "Acute suppurative (bacterial) parotitis is usually due to Staphylococcus aureus ascending the duct in dehydrated, postoperative or debilitated patients with poor oral hygiene. Mumps causes viral, non-suppurative parotitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -126,7 +149,10 @@
   "answer_text": "",
   "explanation": "Postoperative dehydration and poor oral hygiene allow ascending bacterial infection of the parotid, giving unilateral painful swelling worse with eating and an inflamed duct opening. Mumps is usually bilateral and not linked to surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -143,7 +169,10 @@
   "answer_text": "",
   "explanation": "Postoperative suppurative parotitis that becomes fluctuant has progressed to a parotid abscess, which needs incision and drainage in addition to antibiotics. Simple sialadenitis would be tender but not fluctuant.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -166,7 +195,11 @@
   "answer_text": "",
   "explanation": "About 90% of salivary stones form in the submandibular gland or Wharton's duct because its saliva is more alkaline and mucoid, richer in calcium, and the duct runs uphill against gravity. Only about 10% occur in the parotid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -186,7 +219,12 @@
   "answer_text": "",
   "explanation": "Swelling and pain provoked by meals (salivary colic) is the hallmark of duct obstruction by a calculus, and the submandibular gland is the commonest site. Tumours are painless and not related to eating.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -204,7 +242,10 @@
   "answer_text": "",
   "explanation": "A slowly growing, painless, globular, non-tender swelling unrelated to meals is a benign tumour (usually pleomorphic adenoma). A duct stone causes pain and swelling with meals, and malignancy grows faster with pain or nerve involvement.",
   "key_note": "Paper key marked C (stone in duct); correct is B: no pain and no relation to food argue against a calculus.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -222,7 +263,11 @@
   "answer_text": "",
   "explanation": "Secondary Sjogren's syndrome is the triad of dry eyes, dry mouth and an autoimmune connective tissue disease, usually rheumatoid arthritis. Primary Sjogren's has only the sicca features without a connective tissue disorder.",
   "key_note": "One paper key marked A (primary Sjogren's); correct is B: an associated connective tissue disorder defines secondary Sjogren's syndrome.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -240,7 +285,10 @@
   "answer_text": "",
   "explanation": "Lower lip biopsy showing focal lymphocytic infiltration of minor salivary glands is the most specific test. Schirmer's test only shows reduced tears, and ANA, rheumatoid factor and ESR are non-specific (anti-Ro/SS-A and anti-La/SS-B support the diagnosis but are not offered here).",
   "key_note": "Paper key marked E (antinuclear antibodies); correct is D: ANA is non-specific, while lip biopsy of minor salivary glands confirms the diagnosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -258,7 +306,10 @@
   "answer_text": "",
   "explanation": "Heerfordt's syndrome is a form of sarcoidosis with parotid enlargement, uveitis, facial palsy and fever; non-caseating granulomas and hilar nodes confirm sarcoid. Tuberculosis gives caseating granulomas.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -277,7 +328,10 @@
   "answer_text": "",
   "explanation": "Haemangioma is the commonest parotid tumour in infants, more common in girls; it is compressible, bluish and enlarges on crying, and often regresses spontaneously. Lymphangioma is soft and transilluminant without bluish skin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -297,7 +351,10 @@
   "answer_text": "",
   "explanation": "Pleomorphic adenoma is the commonest salivary tumour overall and the commonest benign one, usually in the superficial lobe of the parotid. Warthin's tumour is second and typically affects older male smokers.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -318,7 +375,15 @@
   "answer_text": "",
   "explanation": "A slow-growing, mobile, painless parotid lump with a normal facial nerve is a pleomorphic adenoma. Carcinoma ex pleomorphic adenoma would show sudden rapid growth, pain or facial palsy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -336,7 +401,10 @@
   "answer_text": "",
   "explanation": "Pleomorphic adenoma (mixed tumour) contains epithelial and myoepithelial cells in a myxoid, chondroid or mucoid stroma. Its incomplete pseudocapsule with finger-like projections is why enucleation leads to recurrence.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -355,7 +423,11 @@
   "answer_text": "",
   "explanation": "Mucoepidermoid carcinoma is the commonest salivary malignancy in children, and facial palsy indicates a malignant tumour. Pleomorphic adenoma does not paralyse the facial nerve. Mucoepidermoid carcinoma is also the most common malignant tumour of the parotid in adults.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -373,7 +445,10 @@
   "answer_text": "",
   "explanation": "Mucoepidermoid carcinoma, especially low grade, grows slowly but is malignant and can invade the facial nerve. The other options are benign and do not cause facial palsy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -391,7 +466,11 @@
   "answer_text": "",
   "explanation": "Adenoid cystic carcinoma (cylindroma) is notorious for perineural invasion, causing pain and facial palsy and late recurrences along nerves. Pleomorphic adenoma is benign and does not paralyse the facial nerve.",
   "key_note": "Paper keys marked D (pleomorphic adenoma) and B (mucoepidermoid carcinoma); correct is A: perineural spread is the hallmark of adenoid cystic carcinoma.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -409,7 +488,10 @@
   "answer_text": "",
   "explanation": "Fine needle aspiration cytology gives a tissue diagnosis of a parotid mass safely; open or incisional biopsy is avoided because of tumour spillage and risk to the facial nerve. CT or MRI defines extent but does not give the diagnosis.",
   "key_note": "Paper marks conflicted (A biopsy, D MRI circled, B underlined); correct is C: FNAC, as open biopsy of a parotid lump is avoided.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -429,7 +511,15 @@
   "answer_text": "",
   "explanation": "The main trunk of the facial nerve lies about 6 to 8 mm deep to the lower end of the tympanomastoid suture after leaving the stylomastoid foramen. Finding the trunk first allows safe dissection of its branches.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2025",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -447,7 +537,10 @@
   "answer_text": "",
   "explanation": "The trunk lies 6 to 8 mm deep to the tympanomastoid suture, which is the most constant landmark. The tragal pointer and posterior belly of digastric are useful guides but more variable.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -465,6 +558,9 @@
   "answer_text": "",
   "explanation": "In Frey's (auriculotemporal) syndrome, cut parasympathetic secretomotor fibres to the parotid regrow into the sympathetic supply of skin sweat glands, so eating causes gustatory sweating and flushing. Crocodile tears is lacrimation on eating after facial nerve injury.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

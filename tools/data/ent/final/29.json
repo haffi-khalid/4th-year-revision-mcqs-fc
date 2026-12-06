@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Choanal atresia is the commonest congenital anomaly of the nose. Dermoids, gliomas and meningoceles are much rarer midline lesions.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "Choanal atresia is due to persistence of the bucconasal membrane, which normally ruptures so that the nasal cavity opens into the nasopharynx.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,10 @@
   "answer_text": "",
   "explanation": "Choanal atresia is bony in about 90% and membranous in about 10% (Dhingra). Unilateral atresia is more common and may go undiagnosed till adult life; it is bilateral atresia that is an emergency, and treatment is surgical.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -68,7 +77,10 @@
   "answer_text": "",
   "explanation": "Newborns are obligate nose breathers, so bilateral choanal atresia causes respiratory distress and cyanosis at birth.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -87,7 +99,12 @@
   "answer_text": "",
   "explanation": "Cyclical cyanosis relieved by crying (mouth breathing) is classic of bilateral choanal atresia; the obstruction is at the posterior choanae, so the front of the nose looks normal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -105,7 +122,12 @@
   "answer_text": "",
   "explanation": "This is bilateral choanal atresia. An oral airway (for example a feeding nipple with a large hole, McGovern technique) bypasses the nasal block and usually avoids tracheostomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -123,7 +145,10 @@
   "answer_text": "",
   "explanation": "This is bilateral choanal atresia. After an oral airway, the definitive treatment is opening the atretic plate, now usually transnasal endoscopic repair (often with stents); the transpalatal route is the older alternative.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -142,7 +167,12 @@
   "answer_text": "",
   "explanation": "Expansion on crying shows intracranial communication, typical of meningoencephalocele. A glioma is a firm mass with no CSF connection, so it does not enlarge on crying.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -160,7 +190,11 @@
   "answer_text": "",
   "explanation": "A 'polyp' in an infant may be a meningocele, encephalocele or glioma; it should be aspirated and imaged before removal, otherwise CSF leak and meningitis may follow.",
   "key_note": "One paper key marked Hypertrophic turbinate; correct is Meningocele, which Dhingra says must be excluded in any polyp in a child.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -178,7 +212,12 @@
   "answer_text": "",
   "explanation": "Septal perforation does not block the airway (it may cause crusting and whistling). The others are classic causes of unilateral obstruction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -196,7 +235,10 @@
   "answer_text": "",
   "explanation": "An antrochoanal polyp is single and unilateral, so it typically causes unilateral obstruction (only a very large choanal part blocks both sides). Atrophic rhinitis gives a sensation of bilateral blockage despite wide cavities.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -228,7 +270,15 @@
   "answer_text": "",
   "explanation": "In a toddler, a unilateral foul blood-stained discharge is a foreign body until proved otherwise. Rhinolith gives a similar picture but is usually seen in older children and adults.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -246,7 +296,10 @@
   "answer_text": "",
   "explanation": "A persistent unilateral foul discharge in a toddler not settling with medicines needs examination under general anaesthesia to find and remove a foreign body; many foreign bodies are not radio-opaque, so an X-ray may miss them.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -266,7 +319,12 @@
   "answer_text": "",
   "explanation": "A foreign body left for a long time gets encrusted with calcium and magnesium salts to form a rhinolith; the very long history favours rhinolith over a fresh foreign body.",
   "key_note": "Source versions keyed B and C, both being Rhinolith in their own option order.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -286,7 +344,12 @@
   "answer_text": "",
   "explanation": "Button batteries cause rapid liquefactive (alkali) and electrical burns of the septum, so they are removed urgently. Inert objects can be removed electively.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -304,7 +367,10 @@
   "answer_text": "",
   "explanation": "A battery must be removed urgently, and in an uncooperative child this is done under general anaesthesia with a cuffed tube; a rounded object is removed with a blunt hook passed behind it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -322,7 +388,10 @@
   "answer_text": "",
   "explanation": "Dhingra: a rounded foreign body is removed by passing a blunt hook beyond it and dragging it forward along the floor, and a eustachian catheter is a good instrument for this. Forceps tend to push round objects further back.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -340,7 +409,10 @@
   "answer_text": "",
   "explanation": "Most nasal foreign bodies, including hard metallic ones, are removed through the nostril with a blunt hook passed behind them. External approaches are reserved for large impacted rhinoliths.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -357,7 +429,10 @@
   "answer_text": "",
   "explanation": "Nasal myiasis is caused by fly larvae (mainly Chrysomyia). Chloroform water and oil instillation kills or immobilises them, after which they are picked out and the nose cleared by douching or suction.",
   "key_note": "Flawed item: option A is also strictly true; the paper key D is kept as the intended answer because it describes the full treatment (the source said housefly; the usual fly is Chrysomyia).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -375,7 +450,12 @@
   "answer_text": "",
   "explanation": "Most cases of CSF rhinorrhoea follow trauma, accidental (head injury) or surgical (FESS, polypectomy, pituitary surgery).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -392,7 +472,10 @@
   "answer_text": "",
   "explanation": "Unilateral clear watery discharge, especially increasing on bending forward, suggests CSF rhinorrhoea. Viral and allergic rhinitis are bilateral.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -410,7 +493,11 @@
   "answer_text": "",
   "explanation": "CSF drips or gushes when bending forward or straining and cannot be sniffed back; nasal mucus can be sniffed back and stiffens a handkerchief.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -431,7 +518,12 @@
   "answer_text": "",
   "explanation": "Unilateral clear fluid on bending forward after head trauma, without sneezing or blockage, is CSF rhinorrhoea from a skull base fracture.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -449,7 +541,10 @@
   "answer_text": "",
   "explanation": "Polypectomy and endoscopic sinus surgery can breach the cribriform plate or ethmoid roof; new unilateral watery discharge afterwards is CSF rhinorrhoea until proved otherwise.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -467,7 +562,10 @@
   "answer_text": "",
   "explanation": "Rough handling or avulsion of the perpendicular plate of the ethmoid during septal surgery can fracture the attached cribriform plate, causing a CSF leak.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -493,7 +591,14 @@
   "answer_text": "",
   "explanation": "The picture suggests CSF rhinorrhoea; the first step is to confirm that the fluid is CSF with beta-2 transferrin, and only then localise the leak with HRCT or MRI.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -511,7 +616,12 @@
   "answer_text": "",
   "explanation": "Beta-2 transferrin is not offered here. Among these, matching the fluid's biochemistry (especially sugar) with the patient's own CSF from lumbar puncture is most reliable, because CSF sugar itself may be low, for example in meningitis (Dhingra, Table 29.1).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -529,7 +639,10 @@
   "answer_text": "",
   "explanation": "Beta-2 transferrin confirms that fluid is CSF but does not localise it. HRCT with 1-2 mm coronal and axial cuts is the first imaging to show the bony defect; MRI and intrathecal fluorescein are added when needed.",
   "key_note": "Paper marks conflict (A circled, B by red letter); correct is B, as the question asks for the site of the leak, not confirmation of CSF.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -547,6 +660,10 @@
   "answer": "D",
   "explanation": "A rhinolith is a calcified mass built around a foreign body nucleus on the nasal floor; it is stony hard and gritty on probing and causes unilateral foul blood-stained discharge.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  }
 ]

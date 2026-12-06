@@ -14,7 +14,10 @@
   "answer": "C",
   "explanation": "Dhingra defines stridor as noisy respiration produced by turbulent airflow through narrowed air passages. It is a physical sign, not a disease, and history and examination decide which tests are needed.",
   "key_note": "Source split option A across two bullets; options re-lettered. Statement A is also a recognised description, so C is the best single answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "C",
   "explanation": "Stridor can be inspiratory (supraglottis, pharynx), expiratory (thoracic trachea, bronchi) or biphasic (glottis, subglottis, cervical trachea), depending on the site of narrowing.",
   "key_note": "Stem and options reworded for clarity; source options were difficult expiration, difficult inspiration, both, dyspnoea. Fifth option written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -48,7 +54,10 @@
   "answer": "C",
   "explanation": "In infants and children the subglottis, at the level of the complete cricoid ring, is the narrowest part of the airway, so small amounts of oedema or stenosis there cause marked stridor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -65,7 +74,10 @@
   "answer": "D",
   "explanation": "An inhaled foreign body lodged in the larynx or trachea narrows the airway and causes stridor; the nasal conditions cause nasal obstruction, not stridor.",
   "key_note": "Fifth option written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -82,7 +94,10 @@
   "answer": "E",
   "explanation": "Nasopharyngeal carcinoma lies above the airway route through the mouth and presents with neck nodes, epistaxis, nasal block or ear symptoms, not stridor. The other four narrow the laryngeal airway.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -99,7 +114,10 @@
   "answer": "A",
   "explanation": "Vocal nodules are small lesions at the junction of the anterior and middle thirds of the cords that cause hoarseness, not airway obstruction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -116,7 +134,10 @@
   "answer": "A",
   "explanation": "Acute epiglottitis is an acquired, febrile infective cause of stridor (classically Haemophilus influenzae type b). Webs, subglottic stenosis, laryngomalacia and vascular rings are congenital causes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -135,7 +156,14 @@
   "answer": "D",
   "explanation": "Laryngomalacia (congenital laryngeal stridor) is the most common congenital anomaly of the larynx. Congenital vocal cord paralysis is second.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -154,7 +182,13 @@
   "answer": "D",
   "explanation": "Laryngomalacia is the commonest cause of congenital and infant stridor: a flaccid supraglottis is sucked in on inspiration, stridor starts at or soon after birth and usually settles by 2 years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -171,7 +205,10 @@
   "answer": "B",
   "explanation": "In laryngomalacia the epiglottis is elongated and curled on itself (omega shaped), with floppy aryepiglottic folds and prominent arytenoids. The larynx is an exaggerated infantile, not adult, type.",
   "key_note": "Option D lightly corrected from 'glossopharyngeal folds'.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -192,7 +229,15 @@
   "answer": "E",
   "explanation": "In laryngomalacia the long, soft epiglottis is folded longitudinally to form an omega (Ω). Acute epiglottitis gives a swollen cherry-red epiglottis (thumb sign on X-ray).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -210,7 +255,11 @@
   "answer": "C",
   "explanation": "Flexible laryngoscopy in an awake infant shows floppy aryepiglottic folds prolapsing inward on inspiration and an omega-shaped epiglottis. A pinhole subglottis suggests subglottic stenosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -235,7 +284,15 @@
   "answer": "C",
   "explanation": "Stridor of laryngomalacia increases with crying and subsides in the prone position, and the cry is normal. A web or cord paralysis would give a weak or abnormal cry.",
   "key_note": "One copy said 'febrile', taken as a typo for afebrile.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2024",
+   "2025",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -252,7 +309,10 @@
   "answer": "B",
   "explanation": "Laryngomalacia usually resolves by about 2 years of age as the larynx matures. Stridor is inspiratory and is relieved in the prone, not supine, position.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -269,7 +329,11 @@
   "answer": "C",
   "explanation": "Most laryngomalacia is managed conservatively with reassurance and observation, as it resolves by about 2 years. Supraglottoplasty or rarely tracheostomy is kept for severe obstruction or failure to thrive.",
   "key_note": "Source stem also said 'weak cry and hoarseness', which do not fit laryngomalacia (cry is normal); stem reworded so the item is consistent.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -286,7 +350,13 @@
   "answer": "E",
   "explanation": "Biphasic stridor arises from the glottis, subglottis or cervical trachea, so in a young infant congenital subglottic stenosis is most likely. Laryngomalacia is a supraglottic cause of purely inspiratory stridor.",
   "key_note": "One copy omitted 'and expiration' from the stem; restored from other copies.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -303,7 +373,10 @@
   "answer": "D",
   "explanation": "An abnormal, weak or hoarse cry means a lesion at the vocal cords, such as congenital cord paralysis or a web. Cry is normal in laryngomalacia, subglottic stenosis and subglottic haemangioma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -320,7 +393,10 @@
   "answer": "C",
   "explanation": "A laryngo-oesophageal cleft from failed fusion of the cricoid lamina lets feeds enter the airway, giving coughing, choking and cyanosis at feeding and recurrent aspiration.",
   "key_note": "An H-type tracheoesophageal fistula can give similar symptoms, but the question asks for a laryngeal abnormality, so laryngeal cleft is the best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -337,7 +413,10 @@
   "answer": "C",
   "explanation": "A laryngeal (laryngo-oesophageal) cleft is a posterior midline defect between larynx and oesophagus, causing aspiration, choking and cyanosis with feeds.",
   "key_note": "Stem simplified; source also mentioned bifid epiglottis and arytenoid fusion.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -354,6 +433,9 @@
   "answer": "B",
   "explanation": "This is a subglottic haemangioma. Propranolol is now first-line medical treatment; Dhingra describes steroids, tracheostomy and CO2 laser, which remain alternatives.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  }
 ]

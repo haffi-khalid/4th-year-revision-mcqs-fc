@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Otosclerosis is a primary disease of the bony labyrinth (otic capsule) in which foci of spongy vascular bone replace the dense enchondral layer, most often in front of the oval window fixing the stapes footplate.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,11 @@
   "answer_text": "",
   "explanation": "Hearing loss in otosclerosis usually starts between 20 and 30 years of age and is rare before 10 and after 40.",
   "key_note": "Paper keys marked D (30 to 40 years); correct is C: Dhingra gives onset between 20 and 30 years. Option C was garbled in the source as '20 to 10' and has been corrected.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +58,10 @@
   "answer_text": "",
   "explanation": "Females are affected about twice as often as males. The drum is normal, Rinne becomes negative as stapes fixation progresses, and the audiogram shows an air bone gap.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -69,7 +79,12 @@
   "answer_text": "",
   "explanation": "Otosclerosis may be initiated or made worse by pregnancy, so hearing loss and tinnitus typically increase; deafness may also worsen at menopause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -87,7 +102,10 @@
   "answer_text": "",
   "explanation": "In paracusis willisii the patient hears better in noise because people around raise their voices above the background, which a conductively deaf ear filters out.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -107,7 +125,12 @@
   "answer_text": "",
   "explanation": "Paracusis willisii is a classic symptom of otosclerosis, where the conductive loss masks background noise while speakers raise their voices.",
   "key_note": "One source variant listed different distractors (otic syphilis, Meniere's disease, cholesteatoma, acoustic neuroma) with the same answer; merged here.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -124,7 +147,11 @@
   "answer_text": "",
   "explanation": "Schwartze sign is a reddish hue on the promontory seen through a normal drum, indicating an active, vascular otosclerotic focus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -142,7 +169,10 @@
   "answer_text": "",
   "explanation": "The tympanic membrane is normal and mobile in otosclerosis; the loss is conductive, the bone conduction dip (Carhart's notch) is at 2000 Hz and onset is in the twenties.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -160,7 +190,11 @@
   "answer_text": "",
   "explanation": "Bilateral conductive deafness in a young woman, a positive family history and onset or worsening in pregnancy point to otosclerosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -180,7 +214,12 @@
   "answer_text": "",
   "explanation": "Bilateral conductive loss with intact drums, paracusis willisii and autosomal dominant family history is otosclerosis; Weber lateralises to the worse conductive ear.",
   "key_note": "Merged variant: Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -198,7 +237,14 @@
   "answer_text": "",
   "explanation": "A bone conduction dip at 2 kHz (Carhart's notch) with progressive bilateral loss, normal drums and positive family history is diagnostic of otosclerosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -217,7 +263,13 @@
   "answer_text": "",
   "explanation": "Type As (shallow, stiff) tympanogram with conductive loss means a stiff ossicular chain as in otosclerosis; ossicular disruption gives type Ad and effusion gives type B.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -235,7 +287,10 @@
   "answer_text": "",
   "explanation": "Bilateral conductive loss with an intact drum is otosclerosis; tympanometry may be normal in early cases before it becomes type As.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -253,7 +308,10 @@
   "answer_text": "",
   "explanation": "Carhart's notch is a dip in the bone conduction curve, maximum at 2000 Hz, due to stapes fixation; it disappears after successful stapedectomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -271,7 +329,12 @@
   "answer_text": "",
   "explanation": "The bone conduction dip is maximal (about 15 dB) at 2000 Hz; a 4 kHz dip suggests noise-induced hearing loss instead.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -289,7 +352,10 @@
   "answer_text": "",
   "explanation": "Stapes fixation stiffens the chain, giving a normal pressure peak of reduced height (type As); it may be normal very early in the disease.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -307,7 +373,10 @@
   "answer_text": "",
   "explanation": "The double ring (halo) sign is demineralised otospongiotic bone around the cochlea in cochlear otosclerosis; together with type As tympanogram and absent reflexes it confirms otosclerosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -327,7 +396,12 @@
   "answer_text": "",
   "explanation": "A flamingo flush (Schwartze sign) indicates an active otosclerotic focus; sodium fluoride is the drug tried to hasten maturity of the active focus and arrest cochlear loss, though it does not cure the disease.",
   "key_note": "A second source item asked directly for the medical treatment of otosclerosis with the same options and answer; merged here.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -344,7 +418,10 @@
   "answer_text": "",
   "explanation": "Stapedectomy replaces the fixed otosclerotic stapes with a prosthesis; Meniere's disease is actually a contraindication because of the risk of sensorineural loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -367,7 +444,14 @@
   "answer_text": "",
   "explanation": "Progressive conductive loss with a normal drum and a stiff tympanogram is otosclerosis, and stapedectomy or stapedotomy is the treatment of choice; a hearing aid is reserved for those unfit for or refusing surgery.",
   "key_note": "Some paper keys marked B (Hearing aid); correct is D, as marked in other papers: Dhingra gives stapedectomy/stapedotomy as the treatment of choice. Merged variant: One paper key marked C (Sodium fluoride); correct is E, as marked in the other papers: stapes surgery is the treatment of choice.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -385,7 +469,10 @@
   "answer_text": "",
   "explanation": "Conductive loss with Carhart's notch and Schwartze sign is otosclerosis, and the surgical option is stapedotomy; ideally surgery is planned once the active (red) focus has matured.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -403,7 +490,10 @@
   "answer_text": "",
   "explanation": "Chemical labyrinthectomy (intratympanic gentamicin) destroys vestibular function and is used for intractable Meniere's disease, not otosclerosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -421,7 +511,10 @@
   "answer_text": "",
   "explanation": "A good speech discrimination score is a requirement for stapes surgery, not a contraindication. Associated Meniere's disease, young children, the only hearing ear and professions such as pilots and divers are contraindications.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -439,7 +532,10 @@
   "answer_text": "",
   "explanation": "In stapedectomy the stapes superstructure and all or part of the footplate are removed and a prosthesis placed from incus to oval window; in stapedotomy only a small hole is made in the footplate. Fenestrating the lateral canal was the old fenestration operation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -457,7 +553,10 @@
   "answer_text": "",
   "explanation": "The saccule lies closest to the inner surface of the stapes footplate in the vestibule, so an over-long prosthesis impinges on it and causes vertigo.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -476,7 +575,12 @@
   "answer_text": "",
   "explanation": "A leak of perilymph around the prosthesis at the oval window is a late complication of stapedectomy; pressure rises such as sneezing provoke vertigo and fluctuating sensorineural loss, and the fistula test may be positive.",
   "key_note": "A second source item described sudden hearing loss and vertigo after a sneeze with a positive fistula test, same answer; merged here.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -493,6 +597,9 @@
   "answer_text": "",
   "explanation": "Stapedial otosclerosis gives conductive loss, cochlear otosclerosis gives sensorineural loss and the two together give mixed loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

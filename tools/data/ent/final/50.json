@@ -17,7 +17,13 @@
   "answer": "D",
   "explanation": "Group A beta-haemolytic streptococcus (Streptococcus pyogenes) is the commonest bacterial cause of acute tonsillitis. Staphylococci, pneumococci and H. influenzae are less common causes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -34,7 +40,10 @@
   "answer": "E",
   "explanation": "Acute tonsillitis causes painful swallowing with an abrupt high fever and leucocytosis. Gradual low grade fever with a membrane spreading to the soft palate suggests diphtheria, and two attacks a year do not justify tonsillectomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -52,7 +61,10 @@
   "answer": "B",
   "explanation": "Pus spots at the crypt openings on congested tonsils are the hallmark of acute follicular tonsillitis. A confluent membrane would suggest membranous tonsillitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -69,7 +81,10 @@
   "answer": "B",
   "explanation": "Abrupt onset with rigors, 103 F fever, angry congested tonsils and a membrane on the medial tonsil surface is acute (membranous) tonsillitis. Diphtheria starts slowly, fever seldom exceeds 38 C and the membrane spreads beyond the tonsil onto the palate.",
   "key_note": "Paper key marked A (pharyngeal diphtheria); correct is B, since high fever with rigors and a membrane confined to the medial tonsil surface is acute membranous tonsillitis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -86,7 +101,11 @@
   "answer": "B",
   "explanation": "Streptococcal pharyngitis is treated with penicillin, and a single intramuscular dose of benzathine penicillin guarantees eradication and prevents rheumatic fever, which the joint pains raise concern about. Amoxicillin should be avoided in case this is infectious mononucleosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -103,7 +122,13 @@
   "answer": "C",
   "explanation": "Throat swab culture on blood agar is the gold standard and widely available test for group A streptococcal pharyngitis. Rapid antigen tests are quick but less sensitive and need culture backup when negative.",
   "key_note": "Some paper keys marked A (rapid antigen detection test) and some C (throat swab culture); correct is C, as culture is the gold standard while RADT is only a quick screening test.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -120,7 +145,10 @@
   "answer": "C",
   "explanation": "A rapid antigen detection test gives a result within minutes at the bedside, so it is the easiest clinic test. Culture remains the gold standard but takes 24 to 48 hours.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -137,7 +165,10 @@
   "answer": "A",
   "explanation": "A membrane over the tonsils has several causes (pyogenic tonsillitis, diphtheria, Vincent angina), and a throat swab with smear and culture identifies the organism. Monospot is useful only when infectious mononucleosis is suspected.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -157,7 +188,11 @@
   "answer": "A",
   "explanation": "Streptococcal tonsillitis with joint pains suggests post-streptococcal rheumatic fever, and a raised antistreptolysin O titre is the evidence of recent streptococcal infection needed for the diagnosis. ESR and blood count are non-specific.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -175,7 +210,15 @@
   "answer": "B",
   "explanation": "Acute glomerulonephritis and rheumatic fever follow group A beta-haemolytic streptococcal tonsillitis and pharyngitis. These are now rare complications.",
   "key_note": "One paper version listed acute pharyngitis instead of otitis media and keyed it; both pharyngitis and tonsillitis are correct, and tonsillitis is the answer in this version.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -192,7 +235,10 @@
   "answer": "B",
   "explanation": "Bezold abscess is a complication of mastoiditis, where pus breaks through the mastoid tip deep to the sternocleidomastoid. The others are recognised complications of acute tonsillitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -208,7 +254,10 @@
   "answer": "D",
   "explanation": "Dhingra's differential diagnosis of membrane over the tonsil includes membranous tonsillitis, diphtheria, Vincent angina, infectious mononucleosis, agranulocytosis, leukaemia, aphthous ulcer, malignancy, trauma and candidiasis.",
   "key_note": "Paper key marked C (diphtheria); correct is D, since leukaemia and agranulocytosis also produce membranes over the tonsil.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -225,7 +274,10 @@
   "answer": "D",
   "explanation": "Ludwig angina is cellulitis of the submandibular space with a brawny swelling of the floor of mouth; it does not form a pharyngeal membrane. In follicular tonsillitis the pus spots can coalesce into a membrane.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -242,7 +294,10 @@
   "answer": "E",
   "explanation": "Papilloma is a benign exophytic growth on the tonsil or pillars and does not ulcerate. Diphtheria, Behcet syndrome, Vincent angina and agranulocytosis all cause ulceration.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -266,7 +321,13 @@
   "answer": "C",
   "explanation": "An adherent dirty grey membrane spreading beyond the tonsil, which leaves a bleeding surface when removed, is characteristic of diphtheria. Voice change warns of laryngeal spread.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -284,7 +345,14 @@
   "answer": "B",
   "explanation": "A tenacious membrane spreading over the pharynx that bleeds when disturbed is the diphtheritic membrane, caused by Corynebacterium diphtheriae.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -301,7 +369,10 @@
   "answer": "A",
   "explanation": "A diphtheritic membrane spreading down from the pharynx into the larynx causes hoarseness, croupy cough and stridor, which is laryngeal diphtheria.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -318,7 +389,10 @@
   "answer": "C",
   "explanation": "The diphtheritic membrane is a pseudomembrane (false membrane) of fibrin, dead cells and bacilli firmly adherent to the mucosa. Mild fever, toxaemia, tender jugulodigastric nodes and bull neck are all features.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -335,7 +409,10 @@
   "answer": "A",
   "explanation": "The exotoxin of Corynebacterium diphtheriae is absorbed into the blood and damages the heart (myocarditis, arrhythmias) and nerves (palatal, ocular and diaphragmatic paralysis).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -352,7 +429,10 @@
   "answer": "A",
   "explanation": "Circulating exotoxin damages the heart and nerves, causing myocarditis and paralysis of palate, ocular muscles and diaphragm. Antitoxin neutralises only free toxin, so it must be given early.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -369,7 +449,10 @@
   "answer": "C",
   "explanation": "Local spread of the membrane into the larynx can obstruct the airway within the first days. Myocarditis follows in the first two weeks and neurological palsies such as palatal paralysis appear a few weeks later.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -386,7 +469,10 @@
   "answer": "A",
   "explanation": "Antitoxin neutralises free exotoxin still circulating in the blood; it cannot reverse toxin already bound to cells, so it is given on clinical suspicion without waiting for culture. Penicillin kills the bacilli.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -403,7 +489,11 @@
   "answer": "A",
   "explanation": "Diphtheria is treated on clinical suspicion: antitoxin is given at once to neutralise circulating toxin, without waiting for the swab result. Antibiotics are added, and tracheostomy is needed only for airway obstruction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -420,7 +510,11 @@
   "answer": "E",
   "explanation": "Worsening stridor from laryngeal diphtheria means progressive airway obstruction by membrane, so the airway must be secured by tracheostomy. Antitoxin and antibiotics are also given but do not relieve the obstruction quickly.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -437,7 +531,14 @@
   "answer": "E",
   "explanation": "Infectious mononucleosis (EBV) causes membranous tonsillitis in young adults, and ampicillin or amoxicillin characteristically provokes a maculopapular rash. Enlarged tonsils and adenoids explain the snoring.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -454,7 +555,10 @@
   "answer": "D",
   "explanation": "Tonsillitis with lymphadenopathy and hepatosplenomegaly in a young adult suggests infectious mononucleosis, confirmed by the monospot (Paul-Bunnell) test for heterophil antibodies. A blood film supports it by showing atypical lymphocytes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -472,7 +576,12 @@
   "answer": "B",
   "explanation": "Palatal petechiae at the junction of hard and soft palate with membranous tonsillitis and lymphadenopathy in a young adult is the classic picture of infectious mononucleosis. Diphtheria has a slow onset with low grade fever and does not cause palatal petechiae.",
   "key_note": "Paper keys disagree: two marked C (diphtheria) and one marked B (infectious mononucleosis). B is kept because palatal petechiae are the classic clue to glandular fever and the high fever with a membrane confined to the tonsil argues against diphtheria. Dhingra does not mention palatal petechiae, and acute membranous tonsillitis remains possible, so the item is imperfect.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -489,7 +598,12 @@
   "answer": "D",
   "explanation": "This is Vincent angina: insidious onset, little fever, a membrane on one tonsil that peels off easily to reveal an irregular ulcer. The smear shows fusiform bacilli and spirochaetes (Borrelia vincentii).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -506,7 +620,10 @@
   "answer": "B",
   "explanation": "Vincent angina is a fusospirochaetal infection by Fusobacterium with the spirochaete Borrelia vincentii. Borrelia burgdorferi causes Lyme disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -524,7 +641,14 @@
   "answer": "A",
   "explanation": "Agranulocytosis causes ulcerative necrotic lesions on the tonsils and elsewhere in the oropharynx with severe illness and a markedly reduced neutrophil count. Leukaemia usually shows a raised count with blast cells and anaemia.",
   "key_note": "Some paper keys marked leukaemia; correct is agranulocytosis, because the defining finding is severe neutropenia with oropharyngeal ulcers.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2025",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -541,7 +665,11 @@
   "answer": "D",
   "explanation": "Abrupt high fever, congested tonsils, a membrane confined to the tonsil surface and neutrophil leucocytosis indicate pyogenic acute membranous tonsillitis. Diphtheria has a slow onset, fever seldom above 38 C, and a membrane spreading beyond the tonsil.",
   "key_note": "One paper marked B (faucial diphtheria) with a conflicting handwritten D; correct is D, as high fever with leucocytosis and a membrane limited to the tonsil indicates membranous tonsillitis. Another version (WBC 15,000) was keyed acute membranous tonsillitis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -558,7 +686,10 @@
   "answer": "C",
   "explanation": "Immunosuppression from chemotherapy predisposes to oral candidiasis, which forms curd-like white patches on an inflamed base that can be wiped off. A normal blood picture excludes agranulocytosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -574,7 +705,10 @@
   "answer": "D",
   "explanation": "Chronic tonsillitis shows cheesy pus in the crypts, flushing of the anterior pillars, enlarged jugulodigastric nodes and sometimes unequal tonsils. Oedema of the uvula and soft palate is a feature of acute (parenchymatous) tonsillitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -591,7 +725,10 @@
   "answer": "C",
   "explanation": "Crypts are a normal feature of every palatine tonsil, so their mere presence is not a sign of disease. Flushing of the anterior pillars, enlarged jugulodigastric nodes and unequal tonsils are signs of chronic tonsillitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -608,7 +745,10 @@
   "answer": "E",
   "explanation": "Chronic pharyngitis gives discomfort or pain in the throat, a foreign body sensation, irritating cough and easy tiring of the voice. Fever is a feature of acute infection, not chronic pharyngitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -625,7 +765,10 @@
   "answer": "A",
   "explanation": "Persistent irritants cause chronic pharyngitis: smoking, alcohol, reflux, sinus discharge and mouth breathing from nasal obstruction such as a deviated septum. Asthma itself is not a recognised cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -642,7 +785,10 @@
   "answer": "D",
   "explanation": "Globus pharyngeus is a persistent sensation of a lump or something stuck in the throat without true dysphagia, often linked with reflux and anxiety. It is benign and is not premalignant.",
   "key_note": "Options C and D were cut off in the source and were completed by the reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -659,7 +805,10 @@
   "answer": "D",
   "explanation": "Dhingra lists recurrent throat infection as the most common indication: 7 or more episodes in 1 year, 5 a year for 2 years, or 3 a year for 3 years. Sleep apnoea, peritonsillar abscess and suspected malignancy are absolute but less common, and diphtheria carriers are a relative indication.",
   "key_note": "One mark on the paper circled B (obstructive sleep apnoea) while the red key marked D; correct is D, the most common indication.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -677,7 +826,10 @@
   "answer": "C",
   "explanation": "Tonsillar hypertrophy causing airway obstruction and sleep apnoea is an absolute indication. Diphtheria carriers and chronic tonsillitis with halitosis are relative indications, and glossopharyngeal neurectomy is an operation in which tonsillectomy is part of the approach.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -694,7 +846,10 @@
   "answer": "C",
   "explanation": "A unilaterally enlarged tonsil suspicious of lymphoma or carcinoma needs excisional biopsy, an absolute indication. Acute tonsillitis and active diphtheria are contraindications to surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -711,7 +866,10 @@
   "answer": "A",
   "explanation": "Peritonsillar abscess is an absolute indication (in adults after a second attack, in children 4 to 6 weeks after the abscess). Three episodes in 18 months does not meet the recurrence criteria, and cleft palate is a contraindication.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -728,7 +886,10 @@
   "answer": "C",
   "explanation": "His attack frequency meets the criteria for tonsillectomy, but acute infection is a contraindication because bleeding is greater. Treat the acute attack and operate after 4 to 6 weeks when the infection has settled.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -745,7 +906,10 @@
   "answer": "C",
   "explanation": "Primary, reactionary and secondary haemorrhage can all be severe and occasionally fatal. The operation is painful, two attacks are not an indication, and it is not done for poor growth or immunodeficiency.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -763,7 +927,11 @@
   "answer": "C",
   "explanation": "Acute infection of the upper respiratory tract, including acute tonsillitis, is a contraindication because bleeding is greater. Haemoglobin is a contraindication only below 10 g/dl, and previous peritonsillar abscess is an indication.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -781,7 +949,11 @@
   "answer": "D",
   "explanation": "Uncorrected bleeding disorders such as leukaemia, purpura, aplastic anaemia and haemophilia are the absolute contraindication. Acute upper respiratory infection and menstruation only postpone the operation, and quinsy is an indication.",
   "key_note": "Paper key marked B (upper respiratory tract infection); correct is D, because acute infection is a temporary contraindication while bleeding disorders are the absolute one.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -798,7 +970,10 @@
   "answer": "E",
   "explanation": "A careful personal and family history of abnormal bleeding (after dental extraction, cuts, menstruation, earlier surgery) detects most clinically important bleeding disorders and is cheaper than routine coagulation screening, which misses conditions such as von Willebrand disease.",
   "key_note": "Paper key marked A (CBC, platelets and bleeding time). Dhingra lists bleeding disorders as a contraindication but gives no routine pre-operative coagulation screen, and standard teaching is that a careful bleeding history is the most complete and cost-effective screen, so E is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -815,7 +990,10 @@
   "answer": "B",
   "explanation": "Secondary haemorrhage is a delayed complication occurring between the fifth and tenth days from sepsis of the tonsillar fossa. Uvular oedema, aspiration pneumonia, referred earache and anaesthetic problems occur early.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -832,7 +1010,10 @@
   "answer": "A",
   "explanation": "Haemorrhage is the commonest complication, and bleeding at the time of operation (primary haemorrhage) occurs to some degree in every case and is controlled by pressure, ligation or electrocoagulation.",
   "key_note": "Loosely worded question; primary haemorrhage kept as the paper key.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -849,7 +1030,13 @@
   "answer": "C",
   "explanation": "Bleeding at the time of operation mostly comes from vessels injured when dissection leaves the plane of the tonsillar capsule, so faulty surgical technique is the common cause. Undetected bleeding disorders are uncommon and are excluded by a careful history.",
   "key_note": "Paper keys are split between C (poor surgical technique) and D (missed bleeding disorder); correct is C, as bleeding disorders are a rare cause of primary haemorrhage.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -867,7 +1054,10 @@
   "answer": "B",
   "explanation": "Primary haemorrhage occurs at operation, reactionary haemorrhage within 24 hours, and secondary haemorrhage usually between the fifth and tenth postoperative days.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -884,7 +1074,10 @@
   "answer": "C",
   "explanation": "Secondary haemorrhage occurs after the first 24 hours, usually between the fifth and tenth postoperative days, from infection and premature separation of the slough in the tonsillar fossa.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -901,7 +1094,11 @@
   "answer": "D",
   "explanation": "Bleeding within 24 hours of tonsillectomy is reactionary haemorrhage. Swallowed blood from the tonsillar fossa is vomited, which can be mistaken for true haematemesis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -918,7 +1115,10 @@
   "answer": "C",
   "explanation": "Bleeding from a tonsillar remnant left at the lower pole is a common cause of reactionary haemorrhage; a slipped ligature and a rise in blood pressure are others. Wound infection causes secondary haemorrhage.",
   "key_note": "Flawed question: slipped ligature is also a recognised cause; paper key C kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -934,7 +1134,10 @@
   "answer": "A",
   "explanation": "Reactionary haemorrhage in the first 24 hours can be massive and is the major cause of death after adenotonsillectomy, especially in children with small blood volumes; it can also cause airway obstruction from aspirated blood.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -952,7 +1155,11 @@
   "answer": "B",
   "explanation": "This is reactionary haemorrhage with active bleeding. Simple measures help when bleeding has settled, but active bleeding needs return to theatre and ligation or electrocoagulation of the vessel under general anaesthesia. External carotid ligation is a last resort.",
   "key_note": "Paper marks conflict: one mark on D (hydrogen peroxide gargles) and the red key on B; correct is B because there is active bleeding.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -971,7 +1178,13 @@
   "answer": "E",
   "explanation": "Bleeding between the fifth and tenth postoperative days is secondary haemorrhage, caused by infection of the tonsillar fossa and premature separation of the slough.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -989,7 +1202,11 @@
   "answer": "C",
   "explanation": "Secondary haemorrhage results from sepsis of the tonsillar fossa and premature separation of the slough between the fifth and tenth days. A slipped ligature causes reactionary haemorrhage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1005,7 +1222,11 @@
   "answer": "C",
   "explanation": "This is a minor secondary haemorrhage. Simple measures such as removing the clot and applying hydrogen peroxide or dilute adrenaline usually suffice, with systemic antibiotics; electrocoagulation under anaesthesia is kept for profuse bleeding.",
   "key_note": "One version of this question also offered removal of clot and was unmarked; the marked versions without that option keyed hydrogen peroxide gargles.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1023,7 +1244,11 @@
   "answer": "E",
   "explanation": "Secondary haemorrhage is caused by infection, so the child is admitted for systemic antibiotics and simple local measures, with transfusion according to blood loss. Ligation is difficult in friable infected tissue.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1041,6 +1266,10 @@
   "answer_text": "",
   "explanation": "Red swollen tonsils with yellow spots of pus at the crypt openings are acute follicular tonsillitis; there is no trismus, uvular shift or bulge of the palate to suggest quinsy.",
   "key_note": "One paper key marked C (Peritonsillar abscess); correct is A: the findings are of acute follicular tonsillitis with no sign of quinsy.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  }
 ]

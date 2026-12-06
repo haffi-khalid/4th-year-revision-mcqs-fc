@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Endemic means the constant presence of a disease or infectious agent within a given geographic area or population group. Occurrence clearly in excess of normal expectancy defines an epidemic, and a haphazard irregular pattern is sporadic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "Hyperendemic describes a disease that is constantly present at a high incidence and prevalence and affects all age groups equally. Endemic is simply the constant usual presence of a disease, without the high level and uniform age involvement.",
   "key_note": "One paper also had a tick on D (Endemic) beside the handwritten A; correct is A: high, constant occurrence in all age groups is hyperendemic.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,11 @@
   "answer_text": "",
   "explanation": "Sporadic means scattered: cases occur irregularly, haphazardly from time to time and generally infrequently. Sporadic cases may be the starting point of an epidemic if conditions favour spread.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -69,7 +79,12 @@
   "answer_text": "",
   "explanation": "An epizootic is an outbreak (epidemic) of disease in an animal population, as with brucellosis in cattle. Enzootic is an endemic occurring in animals and epornithic is an outbreak in birds.",
   "key_note": "One paper had D (Epidemic) in bold as well as A highlighted; correct is A: an outbreak in animals is an epizootic.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -88,7 +103,10 @@
   "answer_text": "",
   "explanation": "Opportunistic infection is caused by organisms that do not normally cause disease but do so when host defences are impaired, as in AIDS or on immunosuppressive drugs. Nosocomial means hospital acquired and iatrogenic means caused by medical intervention.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -106,7 +124,10 @@
   "answer_text": "",
   "explanation": "Toxoplasma rarely causes serious disease in healthy people but does so when immunity falls, as in AIDS, so it is an opportunistic infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -124,7 +145,11 @@
   "answer_text": "",
   "explanation": "In latent infection the agent lies dormant in the host without symptoms and is not shed, as with Herpes simplex in sensory ganglia. A subclinical case, by contrast, is inapparent but can still shed the agent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -142,7 +167,11 @@
   "answer_text": "",
   "explanation": "Latent (hidden) infection means the agent persists in the host without multiplying or being shed, e.g. Herpes simplex, Brill-Zinsser disease. Subclinical and inapparent infections, by contrast, can still shed the agent and spread infection.",
   "key_note": "One copy had C (Overt illness) in bold as well as A highlighted; correct is A: dormant infection with no shedding is latent infection.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -160,7 +189,12 @@
   "answer_text": "",
   "explanation": "A carrier harbours a specific infectious agent without discernible clinical disease and serves as a potential source of infection for others. The other options describe either no infection or a clinical case.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -178,7 +212,11 @@
   "answer_text": "",
   "explanation": "A reservoir is any person, animal, arthropod, plant or substance in which an infectious agent lives and multiplies and on which it depends for survival, so that it can be transmitted; dogs are the main reservoir of rabies. A carrier is an infected host without disease, which is not the point of the stem.",
   "key_note": "The paper key (typed overlay and pen circle) marked A (Carrier); correct is C: the animal in which the agent lives and multiplies is the reservoir.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -196,7 +234,11 @@
   "answer_text": "",
   "explanation": "Water, food, milk and blood that carry the agent to the host are vehicles of indirect (vehicle-borne) transmission; the reservoir of cholera is man, as cases and carriers. A vector is a living carrier such as an insect.",
   "key_note": "The paper key (typed overlay and pen circle) marked C (Reservoir); correct is E: contaminated water carries cholera vibrios to people, so it is a vehicle, while the reservoir is man.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -215,7 +257,13 @@
   "answer_text": "",
   "explanation": "Droplet nuclei are tiny (1-10 micron) residues of evaporated droplets that stay suspended in air and carry measles, chickenpox and TB. Contact with soil, bites, transplacental and sexual spread are direct modes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -233,7 +281,10 @@
   "answer_text": "",
   "explanation": "The paper key holds that in direct person to person spread each case infects on average about three others, which keeps the chain of transmission and the epidemic going.",
   "key_note": "This figure is not found in the reference book; the paper key C is kept, so check it with your teacher.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -251,7 +302,11 @@
   "answer_text": "",
   "explanation": "Chickenpox is highly infectious: the secondary attack rate among susceptible household contacts is about 90%.",
   "key_note": "In one copy the student pen circle was on D (95%) while the printed key said C; correct is C: household secondary attack rate of chickenpox is about 90%.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -270,7 +325,12 @@
   "answer_text": "",
   "explanation": "Incubation period runs from invasion by the agent to the first sign or symptom. Generation time is from receipt of infection to maximal infectivity, and latent period is the corresponding term for non-infectious diseases.",
   "key_note": "One paper ticked B (Generation time); correct is C: invasion to first sign or symptom is the incubation period.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -288,7 +348,11 @@
   "answer_text": "",
   "explanation": "Generation time is the interval from receipt of infection to maximal infectivity of the host; it is roughly equal to the incubation period but differs because maximal infectivity may come before or after the onset of symptoms.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -306,7 +370,10 @@
   "answer_text": "",
   "explanation": "Serial interval is the gap between onset of the primary case and onset of the secondary case; studying it helps estimate the incubation period when the time of infection is unknown.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -324,7 +391,11 @@
   "answer_text": "",
   "explanation": "Secondary attack rate is the number of exposed susceptible contacts who develop disease within the incubation period after exposure to a primary case, divided by the total exposed susceptible contacts; the primary case is excluded. It measures communicability.",
   "key_note": "One paper marked D (Infection rate) in bold; correct is C: this is the definition of secondary attack rate.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -342,7 +413,10 @@
   "answer_text": "",
   "explanation": "Incidence rate is the number of new cases during a given period divided by the population at risk during that period. Mid-year population is the denominator for crude birth and death rates.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -360,7 +434,12 @@
   "answer_text": "",
   "explanation": "The denominator of an incidence rate is the population at risk, here the children aged 1 to 5 years in that village during that year. Using the whole population or other age groups would dilute the rate.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -378,7 +457,11 @@
   "answer_text": "",
   "explanation": "Point prevalence counts all current cases, old and new, at a given point in time. Incidence counts only new cases over a period.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -396,7 +479,10 @@
   "answer_text": "",
   "explanation": "Prevalence equals incidence multiplied by mean duration (P = I x D), so I = P / D and D = P / I. A disease of long duration builds up a high prevalence even with low incidence.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -415,7 +501,12 @@
   "answer_text": "",
   "explanation": "Since P = I x D, a treatment that prolongs life without cure increases the duration of disease and therefore increases prevalence, while incidence (new infections) is not directly changed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -434,7 +525,11 @@
   "answer_text": "",
   "explanation": "Case fatality rate (deaths from a disease divided by cases of that disease, x 100) measures the killing power of a disease; here it is 140/150 = 93.3%. Crude death rate relates deaths to the whole population and does not reflect severity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -452,7 +547,10 @@
   "answer_text": "",
   "explanation": "Case fatality rate = deaths due to the disease / cases of the disease x 100 = 40/200 x 100 = 20%.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -471,7 +569,11 @@
   "answer_text": "",
   "explanation": "Case fatality rate = 5 deaths / 20 cases x 100 = 25%; the village population is not used. 0.25% is the cause-specific death rate (5/2,000) and 1% is the attack rate (20/2,000).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -489,7 +591,10 @@
   "answer_text": "",
   "explanation": "A contaminated well is a common source to which people are exposed continuously or repeatedly, giving a common source, continuous (multiple) exposure epidemic. A point source epidemic follows a single brief exposure such as one contaminated meal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -507,7 +612,11 @@
   "answer_text": "",
   "explanation": "Hepatitis A, like polio and measles, typically spreads from person to person, producing a propagated epidemic with a gradual rise, multiple peaks and a long tail.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -525,7 +634,11 @@
   "answer_text": "",
   "explanation": "A long tail on an epidemic curve means secondary cases from continued person to person spread to contacts, the feature of a propagated phase. Man is the only reservoir of cholera, so an animal reservoir is wrong.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -543,7 +656,10 @@
   "answer_text": "",
   "explanation": "An epidemic is considered over when no new case has occurred for twice the longest incubation period after the last case.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -565,7 +681,13 @@
   "answer_text": "",
   "explanation": "The first step in investigating an epidemic is verification of the diagnosis, followed by confirmation that an epidemic exists, defining the population at risk, rapid search for cases, data analysis and hypothesis formulation and testing.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -583,7 +705,11 @@
   "answer_text": "",
   "explanation": "Sentinel surveillance is a method for identifying the missing cases and so supplementing the notified cases, to estimate the true burden of disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -601,7 +727,10 @@
   "answer_text": "",
   "explanation": "Quarantine is the limitation of freedom of movement of well persons or animals exposed to a communicable disease, for a period equal to the longest incubation period. Isolation applies to the sick.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -619,7 +748,10 @@
   "answer_text": "",
   "explanation": "John Snow showed in London (1854) that cholera was spread by water from the Broad Street pump, long before the vibrio was identified. Ross linked malaria to mosquitoes, Jenner developed smallpox vaccination and Koch identified the tubercle bacillus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -637,7 +769,11 @@
   "answer_text": "",
   "explanation": "Secular (long term) trends are changes in occurrence of disease over a long period, years or decades, e.g. the rise in coronary heart disease. Cyclic and seasonal trends are recurrent short term fluctuations.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -655,7 +791,10 @@
   "answer_text": "",
   "explanation": "Analytical epidemiology (case control and cohort studies) tests aetiological hypotheses about the causes of disease; descriptive studies only generate hypotheses. Experimental studies are used mainly to confirm causation and evaluate interventions.",
   "key_note": "The paper key ticked C (Experimental); correct is B: Excel's own MCQ key gives analytical for testing aetiological hypotheses.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -674,7 +813,12 @@
   "answer_text": "",
   "explanation": "A case control study is usually the first approach to testing a causal hypothesis, because it is quick, cheap and suits rare diseases; a cohort study follows if the association is confirmed.",
   "key_note": "One copy was not marked; all marked copies give case control study.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -696,7 +840,13 @@
   "answer_text": "",
   "explanation": "A cross-sectional (prevalence) study measures disease and characteristics at one point in time, so it gives prevalence. Cohort studies give incidence.",
   "key_note": "In one paper copy a student had circled Case control; the correct answer is Cross-sectional, because prevalence is measured by a cross-sectional study.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -714,7 +864,11 @@
   "answer_text": "",
   "explanation": "A cohort study follows people forward in time and so shows how disease develops and progresses; this is why longitudinal studies are used to study natural history.",
   "key_note": "One paper marked A (Cross-sectional study) in bold; correct is D: following people over time (cohort, longitudinal) shows natural history, a one-time survey cannot.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -732,7 +886,10 @@
   "answer_text": "",
   "explanation": "Longitudinal studies observe the same people repeatedly over time, so they show the natural history of disease and give incidence and risk factors. They are harder and slower than cross-sectional studies, which give prevalence.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -750,7 +907,10 @@
   "answer_text": "",
   "explanation": "Case control studies are relatively cheap, quick, need fewer subjects and suit rare diseases. They are retrospective and do not give incidence, which needs a cohort.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -768,7 +928,10 @@
   "answer_text": "",
   "explanation": "A case control study starts from disease and looks back at exposure, so it gives quick results without follow up. It is cheap, suits rare diseases and cannot give incidence.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -786,7 +949,10 @@
   "answer_text": "",
   "explanation": "Starting with people who have the disease (cases) and without it (controls) and looking back at past exposures, from effect to cause, is a case control study. Here there are 2 controls per case.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -804,7 +970,11 @@
   "answer_text": "",
   "explanation": "Starting from people with the disease and enquiring backwards about past exposure proceeds from effect to cause, which is the case control approach; Excel's own MCQ key gives case control study for this question.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -824,7 +994,12 @@
   "answer_text": "",
   "explanation": "Lung cancer is a relatively rare disease with a long latency, so a case control study comparing smoking histories of cases and controls is the appropriate first design, as in the classic Doll and Hill study. A clinical trial of smoking would be unethical.",
   "key_note": "Not marked in the source paper (only an unclear pen mark near E); answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -843,7 +1018,12 @@
   "answer_text": "",
   "explanation": "The odds ratio is the measure of association in a case control study, where incidence is unknown. Cohort studies give relative risk.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -861,7 +1041,10 @@
   "answer_text": "",
   "explanation": "In a nested case control study, cases arising in an existing cohort are compared with controls selected from the same cohort, combining the efficiency of case control analysis with cohort data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -879,7 +1062,10 @@
   "answer_text": "",
   "explanation": "Up to 4 controls per case improves the power of a case control study; beyond a ratio of 1:4 there is little further gain, so more controls are not worthwhile.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -897,7 +1083,10 @@
   "answer_text": "",
   "explanation": "Matching, selecting controls similar to cases for variables such as age and sex, is a basic step of a case control study to remove confounding.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -915,7 +1104,11 @@
   "answer_text": "",
   "explanation": "Selecting people by exposure (coffee drinkers) and following them forward to see who develops disease proceeds from cause to effect, which is a cohort study.",
   "key_note": "One copy had Case control in bold as well as Cohort highlighted; correct is cohort: the study starts with exposure and follows forward in time.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -933,7 +1126,10 @@
   "answer_text": "",
   "explanation": "A cohort study proceeds from cause to effect: exposed (obese) and unexposed women are followed to compare the incidence of breast cancer. A case control study proceeds from effect to cause.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -954,7 +1150,12 @@
   "answer_text": "",
   "explanation": "Incidence (new cases over time) can be measured directly only by following a disease-free group forward, i.e. a cohort study.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -972,7 +1173,11 @@
   "answer_text": "",
   "explanation": "Because a cohort study follows disease-free people forward, it gives incidence and relative risk directly. It needs large numbers, suffers loss to follow up (attrition) and is unsuitable for rare diseases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -991,7 +1196,12 @@
   "answer_text": "",
   "explanation": "Relative risk (incidence in exposed divided by incidence in unexposed) is measured in cohort studies, which compare exposed and unexposed groups over time.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1009,7 +1219,11 @@
   "answer_text": "",
   "explanation": "Groups chosen by exposure and followed forward form a cohort study, so incidence in each group is known and relative risk is the measure of association. The odds ratio is used in case control studies.",
   "key_note": "One paper marked C (Odds ratio); correct is A: following exposed and unexposed groups forward is a cohort design, which gives relative risk.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1027,7 +1241,10 @@
   "answer_text": "",
   "explanation": "Relative risk (incidence in exposed / incidence in unexposed) is the direct measure of the strength of association. Risk difference (attributable risk) measures the amount of disease due to the exposure, not the strength.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1045,7 +1262,10 @@
   "answer_text": "",
   "explanation": "Relative risk = incidence in exposed / incidence in non-exposed = 40/10 = 4. The attributable risk would be (40 - 10)/40 = 75%.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1063,7 +1283,10 @@
   "answer_text": "",
   "explanation": "A relative risk above 1 means higher attack rate in those who ate the food, i.e. a possible cause; a value of 1 or less means no excess risk. 0.7 is the only option below 1, so it fits a food that was not responsible.",
   "key_note": "Not marked in the source paper; answer by reviewer. 1.2 is also close to no association, but 0.7 is the only value that shows no excess risk.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1081,7 +1304,10 @@
   "answer_text": "",
   "explanation": "The expected exam answer compares exposed with unexposed cases, 8/2 = 4. Strictly, true relative risk needs incidence in exposed and unexposed groups, so it cannot be calculated from cases alone.",
   "key_note": "Flawed question: with only cases and no comparison group a true relative risk cannot be calculated; the paper key 8/2 is kept as the expected exam answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1102,7 +1328,13 @@
   "answer_text": "",
   "explanation": "Efficacy of a vaccine or drug is established by a randomized controlled trial, in which random allocation makes the groups comparable so that any difference is due to the intervention.",
   "key_note": "One paper with a COVID-19 vaccine version was not marked; all marked copies give RCT.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1121,7 +1353,10 @@
   "answer_text": "",
   "explanation": "Experimental studies (randomized controlled trials) give the strongest evidence for a causal association because the investigator controls the exposure and randomization balances other factors. Among observational designs a cohort study is stronger than a case control study.",
   "key_note": "Not marked in the source paper (only an unclear pen mark near A); answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1140,7 +1375,14 @@
   "answer_text": "",
   "explanation": "The investigators introduced an intervention (boiling water) and then measured its effect, which makes it an interventional (experimental, community trial) study.",
   "key_note": "One copy also had a circle on C (Classic cohort) beside the handwritten E; correct is E: an intervention was applied and its effect measured.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1159,7 +1401,11 @@
   "answer_text": "",
   "explanation": "In double blinding neither the participant nor the investigator knows the allocation. In single blinding only the participant does not know, and in triple blinding the person analysing the data is also unaware.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1177,7 +1423,10 @@
   "answer_text": "",
   "explanation": "In a crossover clinical trial each participant receives one treatment and then, after a washout period, is switched to the other, so each acts as his own control.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1196,7 +1445,11 @@
   "answer_text": "",
   "explanation": "In an experimental study the investigator deliberately gives or withholds an intervention, so ethical problems are greatest; this is why RCTs need informed consent and ethics approval. Observational studies only observe.",
   "key_note": "The paper key ticked C (Cohort); correct is D: deliberate intervention in experimental studies raises the most ethical problems.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1214,7 +1467,11 @@
   "answer_text": "",
   "explanation": "Association is the occurrence of two variables together more often than expected by chance. Association does not by itself prove causation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1232,7 +1489,11 @@
   "answer_text": "",
   "explanation": "This is a spurious (non-causal) association: hospitals receive more high risk deliveries, so the higher death rate reflects the selection of cases, not harm from hospital delivery.",
   "key_note": "One copy was not marked; the marked copy gives spurious association.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1250,7 +1511,10 @@
   "answer_text": "",
   "explanation": "Effect modification (interaction, synergism) means the effect of one factor differs by the level of another: measles is far more deadly in malnourished children than in well nourished ones.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1268,7 +1532,10 @@
   "answer_text": "",
   "explanation": "A confounder is associated with the exposure and independently with the disease, and if unequally distributed between groups it distorts the observed association. Matching and randomization are ways to control it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1288,7 +1555,13 @@
   "answer_text": "",
   "explanation": "Matching controls to cases for confounding variables such as age and sex removes their distorting effect; Excel's own MCQ key also gives matching. Blinding reduces observer bias, not confounding.",
   "key_note": "One paper marked A (Double blinding) in bold; correct is C: matching controls confounding, blinding controls observer bias.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1306,7 +1579,10 @@
   "answer_text": "",
   "explanation": "Matching is done during selection of controls so that cases and controls are comparable for factors such as age and sex; its real aim is to control confounding, and of these options it relates to selection of the study groups.",
   "key_note": "Imperfect question: matching controls confounding, which is not an option; selection bias is the best of the options given.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1325,7 +1601,12 @@
   "answer_text": "",
   "explanation": "Randomization allocates participants to groups by chance, removing selection bias and balancing confounders, and is the best single method to minimise bias when comparing treatments.",
   "key_note": "The source stem called it an observational study, but randomization implies an experimental design; stem reworded so the paper key D fits.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1342,7 +1623,10 @@
   "answer": "C",
   "explanation": "The triad has only three components: agent (Plasmodium), host (man) and environment. The vector is not a separate arm of the triad and is counted as part of the biological environment.",
   "key_note": "Option D (Vector) is tempting but is not one of the three components of the triad; answer per standard teaching is Environment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1359,7 +1643,10 @@
   "answer": "B",
   "explanation": "Agents produced inside the body, such as urea, ketones, bilirubin and serum cholesterol, are endogenous chemical agents. Nutrient agents refer to an excess or deficiency of dietary intake such as PEM or goitre.",
   "key_note": "Stem lightly reworded to say what is being classified.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1376,7 +1663,10 @@
   "answer": "A",
   "explanation": "Housing, water supply, sanitation and waste disposal make up the physical environment; poor housing and sanitation lead to recurrent faeco-oral infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1393,7 +1683,10 @@
   "answer": "B",
   "explanation": "Age, sex and genetic make-up cannot be changed. Smoking, hypertension, obesity and physical inactivity can all be modified.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1410,7 +1703,10 @@
   "answer": "C",
   "explanation": "Virulence measures severity: the proportion of clinical cases that become severe or fatal, and it is closely reflected by the case fatality rate. Pathogenicity is the proportion of infected persons who develop clinical disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1427,7 +1723,10 @@
   "answer": "C",
   "explanation": "Hypertension, diabetes and similar chronic diseases have a large hidden mass of undiagnosed cases beneath the few diagnosed ones. Rabies, tetanus and measles produce almost no subclinical cases, so nearly all cases are visible.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1444,7 +1743,11 @@
   "answer": "E",
   "explanation": "Prognosis is the prediction of the probable outcome of a disease (recovery, disability or death). It covers the course too, but the outcome is what is being forecast, which is why both papers keyed it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1461,7 +1764,10 @@
   "answer": "E",
   "explanation": "An infection caused by a medical procedure (here the IV infusion) is iatrogenic. Cross infection means spread from one patient to another in hospital, which is not the mechanism described.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1478,7 +1784,10 @@
   "answer": "E",
   "explanation": "The three elements of a carrier state are presence of the agent, absence of clinical illness and shedding of the agent. Healthy carriers never had overt disease, so a past history of the disease is not required.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1495,7 +1804,10 @@
   "answer": "C",
   "explanation": "Chronic carriers excrete the agent for indefinite periods, often for years, as in typhoid (gall bladder) and hepatitis B. Typhoid Mary shed Salmonella Typhi for decades.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1512,7 +1824,10 @@
   "answer": "A",
   "explanation": "In chronic typhoid carriers Salmonella Typhi persists in the gall bladder, especially with gallstones or chronic cholecystitis, and is shed in faeces for years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1529,7 +1844,10 @@
   "answer": "B",
   "explanation": "The primary case is the first case actually introduced into the population. The index case is the first case to come to the investigator's attention and is not always the primary case.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1546,7 +1864,10 @@
   "answer": "A",
   "explanation": "The index case is the first case identified or reported to the investigator. The primary case is the first case that actually occurred, which may be identified only later.",
   "key_note": "Stem lightly reworded for clarity.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1563,7 +1884,10 @@
   "answer": "C",
   "explanation": "Secondary cases are those developing from contact with the primary case within the incubation period; they are the basis of the secondary attack rate.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1580,7 +1904,10 @@
   "answer": "D",
   "explanation": "Source of infection is where the agent passes directly to the host. Reservoir is where the agent normally lives and multiplies; the two may be the same (typhoid) or different (tetanus: reservoir soil).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1597,7 +1924,10 @@
   "answer": "A",
   "explanation": "Droplet spray is projected directly onto the conjunctiva, nose or mouth of a contact within about 30-60 cm. Beyond this the large droplets fall to the ground; droplet nuclei that travel further count as airborne (indirect) spread.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1614,7 +1944,10 @@
   "answer": "A",
   "explanation": "Exotic diseases are those imported into a country in which they do not otherwise occur, for example rabies into the UK.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1631,7 +1964,10 @@
   "answer": "C",
   "explanation": "Eradication is permanent reduction of worldwide incidence to zero, achieved so far only for smallpox. Interruption of transmission in a defined area is elimination; wild polio and measles still circulate.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1648,7 +1984,10 @@
   "answer": "B",
   "explanation": "Surveillance is continuous scrutiny of disease occurrence and its determinants, with information fed back for action. Monitoring is the routine checking of performance of an activity against plans.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1665,7 +2004,10 @@
   "answer": "D",
   "explanation": "A ratio compares two separate quantities where the numerator is not part of the denominator, as in the sex ratio. Prevalence and proportions include the numerator in the denominator, and incidence and birth rates are rates.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1682,7 +2024,10 @@
   "answer": "C",
   "explanation": "Incidence is the number of new cases occurring in a defined population during a specified period. Prevalence counts all existing (old plus new) cases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1699,7 +2044,10 @@
   "answer": "B",
   "explanation": "Period prevalence counts existing plus new cases during the period: (5 + 15) / 105 x 100 = 19.0%.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1716,7 +2064,10 @@
   "answer": "E",
   "explanation": "Prevalence = incidence x mean duration. If female incidence is higher but prevalence is equal, the mean duration of disease must be longer in males (shorter in females, whether from faster recovery or higher fatality).",
   "key_note": "Paper key marked A (case fatality higher in females); that is only one possible reason, while E follows directly from P = I x D, so E is the best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1733,7 +2084,10 @@
   "answer": "D",
   "explanation": "Strength of association is measured by relative risk, which is the ratio of incidence rates in exposed and unexposed groups, so incidence is the basic measure behind it. Prevalence is affected by duration and cannot measure risk.",
   "key_note": "Flawed option set: relative risk, the true measure, is not offered; incidence rate is the best available answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1750,7 +2104,10 @@
   "answer": "B",
   "explanation": "Case fatality rate (deaths among cases of the disease) shows the killing power of an acute infection and is used mainly for acute communicable diseases.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1768,7 +2125,10 @@
   "answer": "E",
   "explanation": "Cause specific death rate = deaths from a particular cause / mid-year population x 1000 (or 100,000). Case fatality uses cases as the denominator and proportionate mortality uses total deaths.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1785,7 +2145,10 @@
   "answer": "B",
   "explanation": "SMR = observed deaths / expected deaths x 100 (expected from standard population rates); a value above 100 means excess mortality. It is the classic measure for occupational groups.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1802,7 +2165,10 @@
   "answer": "E",
   "explanation": "Secondary attack rate measures spread of an infectious disease from a primary case to susceptible contacts within one incubation period, so it applies only to communicable diseases like measles.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1819,7 +2185,10 @@
   "answer": "E",
   "explanation": "An epidemic is the occurrence of a disease clearly in excess of normal expectancy in a community or region. A constant presence is endemic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1837,7 +2206,11 @@
   "answer": "C",
   "explanation": "Recurrence of a disease in cycles of days to years (measles every 2-3 years, influenza pandemics every 7-10 years) is a cyclic trend, due to build-up of susceptibles. Secular trend is a progressive change over decades.",
   "key_note": "Paper key marked A (Secular trend); correct is C: the book gives influenza pandemics every 7-10 years as its example of a cyclic trend. Stem start was cut off in the source and completed by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1854,7 +2227,10 @@
   "answer": "D",
   "explanation": "Secular trends are progressive changes in disease occurrence over long periods, years or decades, such as the long decline in tuberculosis mortality.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1871,7 +2247,10 @@
   "answer": "A",
   "explanation": "A single exposure of a group at one time gives cases within one incubation period, so the curve rises and falls sharply with one peak. Propagated epidemics show successive, progressively taller peaks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1888,7 +2267,10 @@
   "answer": "C",
   "explanation": "Bhopal (methyl isocyanate leak, 1984) was a single brief exposure of many people to one source, the classic point source epidemic, like Chernobyl.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1905,7 +2287,10 @@
   "answer": "B",
   "explanation": "Person-to-person spread through successive generations of cases separated by the incubation period gives a propagated epidemic, typical of measles.",
   "key_note": "Stem lightly reworded for clarity.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1922,7 +2307,10 @@
   "answer": "C",
   "explanation": "Person-to-person spread with a progressive rise over several incubation periods indicates a propagated epidemic. A continuous common source gives a plateau and a point source gives one sharp peak.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1939,7 +2327,10 @@
   "answer": "E",
   "explanation": "Analytical (observational) studies include ecological, cross-sectional, case control and cohort (including historical cohort) studies. Experimental studies form a separate category because the investigator intervenes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1956,7 +2347,10 @@
   "answer": "D",
   "explanation": "A case report is a descriptive study of a single patient and tests no hypothesis. Experimental studies are classed separately from observational analytical studies but do test hypotheses, so case report is the best answer.",
   "key_note": "Option set differs from the other version of this question (case report present), so the paper key D is kept; strictly experimental studies are also a separate category.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1973,7 +2367,10 @@
   "answer": "A",
   "explanation": "Describing disease by time, place and person is the primary purpose of descriptive epidemiology.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1990,7 +2387,10 @@
   "answer": "C",
   "explanation": "Descriptive studies describe disease distribution and end by formulating an aetiological hypothesis, which analytical studies then test.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2007,7 +2407,10 @@
   "answer": "A",
   "explanation": "Two peaks suggest the cases come from two different groups or different causal factors (non-homogeneity), as in Hodgkin's disease and leukaemia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2024,7 +2427,10 @@
   "answer": "A",
   "explanation": "An association seen with group (country level) data that does not hold for individuals is the ecological fallacy. Berksonian bias arises from differing hospital admission rates.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2041,7 +2447,10 @@
   "answer": "B",
   "explanation": "A cross-sectional study is a single snapshot that measures prevalence, so it suits chronic diseases of long duration. It gives no incidence, natural history or temporal sequence.",
   "key_note": "Options D and E written by reviewer; the source had three options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2058,7 +2467,10 @@
   "answer": "A",
   "explanation": "Everyone was examined once at a single point in time and the proportion (prevalence) of carriers compared, which is a cross-sectional study. There was no selection by disease status (case control) and no follow-up (cohort).",
   "key_note": "One paper key marked B (Case-control study); correct is A because the whole population was examined once and prevalence compared.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2075,7 +2487,10 @@
   "answer": "D",
   "explanation": "Case control studies are relatively quick, cheap, need few subjects, suit rare diseases and raise few ethical issues; recall bias is a known drawback.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2092,7 +2507,10 @@
   "answer": "A",
   "explanation": "In a case control study both exposure and disease have already occurred; the study proceeds backwards from effect to cause. It is cheap, needs controls and cannot give incidence.",
   "key_note": "Stem lightly reworded into a question.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2109,7 +2527,10 @@
   "answer": "B",
   "explanation": "Case control studies collect exposure history after the disease has occurred, so cases and controls may recall past exposures differently. Cohort and experimental studies record exposure before the outcome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -2126,7 +2547,10 @@
   "answer": "A",
   "explanation": "In an acute outbreak, comparing food histories of ill persons and well controls is quick and efficient. A retrospective cohort can be used when the whole exposed group (for example a party list) is known.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2143,7 +2567,10 @@
   "answer": "C",
   "explanation": "Controls must be free of the disease (or factor) under study but otherwise as similar to cases as possible. Matching and equal numbers are desirable but not essential.",
   "key_note": "Options D and E written by reviewer; the source had three options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2160,7 +2587,10 @@
   "answer": "A",
   "explanation": "The odds ratio is the cross-product ratio ad/bc of the 2 x 2 table. Relative risk (risk ratio) needs incidence, which a case control study cannot give.",
   "key_note": "One source marked B (Relative risk); correct is A: the cross-product ratio is the odds ratio.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2177,7 +2607,10 @@
   "answer": "B",
   "explanation": "Analysis of a case control study compares exposure rates in cases and controls and estimates the disease risk associated with exposure by the odds ratio.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2194,7 +2627,10 @@
   "answer": "E",
   "explanation": "This is a case control study, so incidence (absolute risk) cannot be calculated. Only the odds ratio can: (400 x 400) / (100 x 100) = 16, which is why 16% is a trap.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2211,7 +2647,10 @@
   "answer": "D",
   "explanation": "Cohort study steps: select study subjects and comparison groups, obtain data on exposure, follow up for the outcome, then analyse. Follow-up is the defining step; matching belongs to case control studies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2228,7 +2667,10 @@
   "answer": "C",
   "explanation": "Grouping people by exposure and following them forward for outcomes is a cohort study.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2245,7 +2687,10 @@
   "answer": "B",
   "explanation": "Being observed over a long period may make participants change their behaviour (Hawthorne effect), a known drawback of cohort studies. They are large, long, observational and finding comparable comparison groups is difficult.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2262,7 +2707,10 @@
   "answer": "A",
   "explanation": "The book keys this as retrospective: the study looks back at a group whose births (and exposures) have already occurred, i.e. a historical cohort study.",
   "key_note": "Options D and E written by reviewer; the source had three options. Answer follows the Excel Community Medicine key; a birth cohort could also be argued.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2279,7 +2727,10 @@
   "answer": "B",
   "explanation": "In experimental studies the investigator deliberately intervenes (manipulates exposure) and measures the effect.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2296,7 +2747,10 @@
   "answer": "E",
   "explanation": "Both designs are prospective, large, costly and use comparison groups, but in an experimental study the investigator deliberately applies the intervention.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2313,7 +2767,11 @@
   "answer": "B",
   "explanation": "Randomisation is the heart of a controlled trial: it eliminates selection bias and makes study and control groups comparable for known and unknown factors.",
   "key_note": "One paper key marked Manipulation or intervention; correct is Randomisation, which the book calls the heart of a controlled trial.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2330,7 +2788,10 @@
   "answer": "E",
   "explanation": "Blinding keeps participants, observers or analysts unaware of group allocation so that outcome assessment is not biased.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2347,7 +2808,10 @@
   "answer": "C",
   "explanation": "Measures of effect such as relative risk, odds ratio and attributable risk quantify the strength of the association between exposure and outcome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2364,7 +2828,10 @@
   "answer": "B",
   "explanation": "A relative risk of 4 reflects the strength of association: the larger the relative risk, the stronger the case for causation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2381,7 +2848,10 @@
   "answer": "A",
   "explanation": "Proposing a credible biological mechanism (an agent in water causing cholera, John Snow) is the criterion of biological plausibility.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2398,7 +2868,10 @@
   "answer": "D",
   "explanation": "Attributable risk (incidence in exposed minus incidence in unexposed) shows how much disease is due to the exposure and could be prevented by removing it. Relative risk shows strength of association.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2415,7 +2888,10 @@
   "answer": "C",
   "explanation": "Attributable risk (risk difference) = incidence among exposed minus incidence among non-exposed. Relative risk is their ratio.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2432,7 +2908,10 @@
   "answer": "A",
   "explanation": "A relative risk of 1 means the attack rate is the same in those who ate and did not eat the item, i.e. no association. Any value above 1 (such as 1.7) implies increased risk.",
   "key_note": "Paper key marked B (1.7); correct is A: a relative risk of 1.0 indicates no association.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -2449,7 +2928,10 @@
   "answer": "C",
   "explanation": "Bias is systematic error that pushes results consistently in one direction and reduces accuracy (here measurement bias from a faulty instrument). Random error varies unpredictably.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2467,7 +2949,11 @@
   "answer": "E",
   "explanation": "An indirect association is a statistical association between a factor and a disease produced by a third common factor, the confounder. Spurious association arises from bias, such as selection bias.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2484,7 +2970,10 @@
   "answer": "D",
   "explanation": "Screen time is linked to obesity only through a third, common factor (sedentary behaviour), which is an indirect association.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2501,7 +2990,10 @@
   "answer": "B",
   "explanation": "Smoking is linked both to coffee drinking (exposure) and to heart disease (outcome), so it confounds the apparent coffee-disease association.",
   "key_note": "Not marked in the source paper; answer by reviewer. Stem cut off at the scan edge and completed by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -2519,7 +3011,11 @@
   "answer_text": "",
   "explanation": "Epidemiology measures disease frequency mainly by rates (with ratios and proportions), which relate events to the population at risk.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2537,7 +3033,10 @@
   "answer_text": "",
   "explanation": "Prevalence = cases / population x 1000 = 250 / 10,000 x 1000 = 25 per 1000.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2555,7 +3054,10 @@
   "answer_text": "",
   "explanation": "Snow plotted cholera deaths on a spot map of Soho (1854), which pointed to the Broad Street pump as the source.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2572,7 +3074,10 @@
   "answer": "B",
   "explanation": "Randomisation allocates participants to groups by chance, removing selection bias and balancing known and unknown confounders. Random sampling selects who enters the study; randomisation decides which group they join.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2589,7 +3094,10 @@
   "answer": "C",
   "explanation": "Meta-analysis statistically pools results of several good studies and sits at the top of the evidence hierarchy, above single RCTs and case control studies.",
   "key_note": "Systematic reviews also sit at the top of the hierarchy; meta-analysis is the expected answer as the quantitative pooling of studies.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2606,7 +3114,10 @@
   "answer": "C",
   "explanation": "A case control study compares past exposures of cases and controls and can examine many risk factors at once; it is quick and suits outcomes that cannot ethically be assigned.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2623,7 +3134,10 @@
   "answer": "C",
   "explanation": "Cohort studies follow people forward from exposure to outcome over time, so they are also called longitudinal, prospective or incidence studies. Prevalence studies are cross-sectional.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2640,7 +3154,11 @@
   "answer": "C",
   "explanation": "Single blinding hides allocation from participants, double blinding also from the investigator, and triple blinding also from the person analysing the data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2657,7 +3175,10 @@
   "answer": "C",
   "explanation": "Participants remember past exposures inaccurately or selectively (cases often remember more than controls), which is recall (memory) bias, typical of case control studies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2674,7 +3195,10 @@
   "answer": "D",
   "explanation": "Hospital patients differ from the general population because of different admission rates for different diseases; this hospital-based selection bias is Berksonian (Berkson's) bias.",
   "key_note": "Berkson's bias is a special type of selection bias (C), but D is the more specific expected answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2691,7 +3215,10 @@
   "answer": "B",
   "explanation": "Smoking is associated with coffee drinking and is an independent risk factor for pancreatic cancer, so it can distort the coffee and cancer association; this is the classic confounder example.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -2708,7 +3235,12 @@
   "answer": "D",
   "explanation": "Noman is the primary (and index) case; those who catch the infection from the primary case within one incubation period are secondary cases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2727,7 +3259,10 @@
   "answer_text": "",
   "explanation": "In a proportion the numerator is part of the denominator (educated females out of all females); a ratio compares two separate quantities and a rate includes time.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2745,7 +3280,10 @@
   "answer_text": "",
   "explanation": "Incidence in exposed = 200 / 20,000 = 10 per 1000; in unexposed = 40 / 40,000 = 1 per 1000; RR = 10 / 1 = 10.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2763,7 +3301,10 @@
   "answer_text": "",
   "explanation": "The association is not real: sicker patients both used more inhalers and died more, just as hospital births show higher perinatal mortality than home births because hospitals attract high-risk women.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2781,7 +3322,12 @@
   "answer_text": "",
   "explanation": "Only the participant is blind, so it is single blinding; double blinding also hides allocation from the investigator, and triple blinding from the analyst as well.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2798,7 +3344,10 @@
   "answer": "C",
   "explanation": "A pandemic is an epidemic spreading over a wide area, usually several countries or continents, affecting a large proportion of the population. Acute haemorrhagic conjunctivitis in 1971 and 1981 is a classic textbook example.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2815,7 +3364,10 @@
   "answer": "C",
   "explanation": "The index case is the first case to come to the attention of the investigator. The primary case is the first case of the disease in the community, which may not be the one first detected.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2833,7 +3385,11 @@
   "answer_text": "",
   "explanation": "Framingham is the classic prospective cohort study, following a defined population forward in time to measure incidence of heart disease in relation to risk factors.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2850,6 +3406,9 @@
   "answer": "C",
   "explanation": "Virulence is the ability to cause severe disease or death, measured by case fatality. Pathogenicity is the ability to cause clinical disease at all, and infectivity is the ability to infect.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  }
 ]

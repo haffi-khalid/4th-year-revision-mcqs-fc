@@ -14,7 +14,10 @@
   "answer": "C",
   "explanation": "The dilator pupillae is sympathetic and the sphincter pupillae is parasympathetic (via the third nerve), so third nerve palsy dilates the pupil and uveitis (iris inflammation) constricts it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,11 @@
   "answer": "A",
   "explanation": "Acetylcholine released by parasympathetic short ciliary nerves contracts the sphincter and constricts the pupil; dilatation is noradrenergic via sympathetic fibres that run with the internal carotid through the cavernous sinus and reach the eye in the long ciliary nerves.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -47,7 +54,10 @@
   "answer": "C",
   "explanation": "The optic nerve (CN II) carries the afferent pupillary fibres to the pretectal nucleus; the oculomotor nerve (CN III) is the efferent limb to the sphincter pupillae.",
   "key_note": "Paper key marked A (CN III); correct is C: CN III is the efferent limb, the afferent limb is the optic nerve.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -65,7 +75,11 @@
   "answer": "D",
   "explanation": "Pupillary fibres leave the optic tract before the lateral geniculate body and synapse in the pretectal nucleus, which then projects to both Edinger-Westphal nuclei. The efferent limb is the oculomotor nerve and ciliary ganglion.",
   "key_note": "One copy circled C (relay in lateral geniculate body), and a variant asking where the fibres end was keyed E (optic tract); correct is D: Jatoi shows pupillary fibres leaving the optic tract to end in the pretectal nucleus. Option E duplicated B in the source and was rewritten by the reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -82,7 +96,10 @@
   "answer": "D",
   "explanation": "Because each pretectal nucleus projects to both Edinger-Westphal nuclei, direct and consensual responses are equal. The reflex is polysynaptic, relays in the pretectal nucleus (not the superior colliculus) and appears from about 30 to 32 weeks' gestation; cocaine dilates the pupil without abolishing the reflex.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -99,7 +116,10 @@
   "answer": "B",
   "explanation": "An RAPD (Marcus Gunn pupil), shown by the swinging flashlight test, means asymmetrical afferent input, from unilateral optic nerve disease or extensive retinal disease. Media opacities such as cataract do not cause an RAPD.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -116,7 +136,12 @@
   "answer": "D",
   "explanation": "Unilateral optic neuritis is the classic cause of a Marcus Gunn pupil. Papilloedema is bilateral with preserved early function, so it usually gives no RAPD.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -133,7 +158,10 @@
   "answer": "D",
   "explanation": "An RAPD (Marcus Gunn pupil) results from unilateral optic nerve disease or extensive retinal disease such as a large or total retinal detachment; amblyopia rarely gives more than a trace defect, and corneal, lens and anterior uveal disease do not reduce afferent input.",
   "key_note": "Option C in the source was central retinal artery thrombosis, which also causes an RAPD (Jatoi lists both CRAO and retinal detachment), making two options correct; replaced by reviewer with cataract. Paper key D kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -150,7 +178,11 @@
   "answer": "B",
   "explanation": "Horner's syndrome causes miosis from loss of sympathetic supply to the dilator pupillae. Third nerve palsy and Adie's tonic pupil cause a dilated pupil.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -167,7 +199,11 @@
   "answer": "B",
   "explanation": "Ptosis with ipsilateral facial anhidrosis is Horner's syndrome, caused by a lesion anywhere along the oculosympathetic pathway; facial anhidrosis points to a central or preganglionic lesion, before the sudomotor fibres to the face branch off with the external carotid artery.",
   "key_note": "Superior cervical ganglion (D) is one possible site, but B is the best answer as it covers the whole sympathetic pathway that explains the syndrome.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -184,7 +220,11 @@
   "answer": "E",
   "explanation": "Horner's syndrome gives ptosis, miosis, apparent enophthalmos and anhidrosis. Accommodation is parasympathetic (third nerve) and is unaffected.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -200,7 +240,10 @@
   "answer": "B",
   "explanation": "Horner's syndrome causes apparent enophthalmos, not proptosis, because the narrowed palpebral fissure makes the eye look sunken. Heterochromia occurs in congenital Horner's syndrome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -217,7 +260,10 @@
   "answer": "D",
   "explanation": "Paralysis of the sympathetic Muller's muscle gives a mild (1 to 2 mm) ptosis; the pupil is small (miosis) and sweating is reduced.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -233,7 +279,10 @@
   "answer": "B",
   "explanation": "Adie's tonic pupil, from viral damage to the ciliary ganglion, is a unilateral dilated pupil in a young woman with a slow, tonic near response and impaired accommodation; it constricts with weak pilocarpine from denervation hypersensitivity. Argyll Robertson pupils are small, irregular and bilateral.",
   "key_note": "One paper copy marked A (Argyll Robertson pupil); correct is B: a unilateral dilated pupil after a viral illness in a young woman is Adie's pupil.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -250,6 +299,9 @@
   "answer": "A",
   "explanation": "Migraine can cause episodic unilateral mydriasis. A unilateral optic nerve lesion causes an RAPD but no anisocoria because the consensual reflex keeps the pupils equal, and pilocarpine constricts the pupil.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  }
 ]

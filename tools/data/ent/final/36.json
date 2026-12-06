@@ -14,7 +14,10 @@
   "answer": "A",
   "explanation": "The maxillary sinus is most often involved, followed by ethmoid, frontal and sphenoid. Its ostium lies high on the medial wall, so drainage depends on cilia, and its floor is related to dental roots.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,11 @@
   "answer": "C",
   "explanation": "Anything that obstructs sinus ventilation and drainage at the ostiomeatal complex, such as a deviated septum, hypertrophied turbinates, polyps or packing, is a local predisposing cause. The other options are general factors.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -50,7 +57,10 @@
   "answer": "A",
   "explanation": "Acute sinusitis usually starts as a viral cold followed by bacterial invasion, most often by Streptococcus pneumoniae, then Haemophilus influenzae and Moraxella catarrhalis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -67,7 +77,11 @@
   "answer": "A",
   "explanation": "The classic triad of acute bacterial sinusitis is pneumococcus, H. influenzae and M. catarrhalis, the same organisms as acute otitis media. Anaerobes and mixed flora are seen in chronic and dental sinusitis.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -83,7 +97,10 @@
   "answer": "B",
   "explanation": "Chronic sinusitis typically yields mixed aerobic and anaerobic organisms; foul-smelling discharge points to anaerobes. A single organism such as pneumococcus is the pattern of acute sinusitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -104,7 +121,14 @@
   "answer": "C",
   "explanation": "Cheek pain and tenderness with pus in the middle meatus after a cold is acute maxillary sinusitis. Frontal sinusitis gives tenderness above the medial canthus and ethmoiditis pain at the bridge of the nose.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -122,7 +146,10 @@
   "answer": "C",
   "explanation": "Short history with fever, headache and nasal blockage indicates acute infection. Polyps, turbinate hypertrophy and allergic rhinitis cause obstruction without high fever.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -138,7 +165,10 @@
   "answer": "B",
   "explanation": "Facial pain worse on stooping, because of increased venous pressure in an inflamed, closed sinus, together with postnasal discharge is characteristic of sinusitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -155,7 +185,10 @@
   "answer": "B",
   "explanation": "Swimming is a classic cause of acute maxillary sinusitis, whose pain is aggravated by stooping and whose headache is often frontal, mimicking frontal sinusitis. Frontal sinusitis instead gives a periodic 'office headache' with tenderness above the medial canthus, and the frontal sinus is poorly developed in children.",
   "key_note": "The paper key marked A (Frontal sinusitis); correct is B, as Dhingra describes pain worsened by stooping with forehead headache in maxillary sinusitis, the commonest sinus infection.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -172,7 +205,11 @@
   "answer": "B",
   "explanation": "Pain over the bridge of the nose, medial and deep to the eyes, is the hallmark of acute ethmoiditis, which is the commonest sinusitis in young children. The frontal sinus is still small at 10 years.",
   "key_note": "The paper keys marked A (Acute frontal sinusitis); correct is B, because pain between the eyes in a child localises to the ethmoids per Dhingra.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -190,7 +227,10 @@
   "answer": "A",
   "explanation": "Roots of the upper premolars and molars are separated from the antral floor by thin bone, so dental infection or procedures can cause acute maxillary sinusitis, often fulminant with mixed anaerobes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -207,7 +247,12 @@
   "answer": "B",
   "explanation": "Extraction of an upper premolar or molar can leave a communication between the mouth and the antrum, through which oral bacteria repeatedly enter and cause recurrent sinusitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -224,7 +269,10 @@
   "answer": "C",
   "explanation": "Facial pain with nasal and postnasal discharge indicates sinusitis, and symptoms for less than 12 weeks make it acute; chronic rhinosinusitis requires symptoms for 12 weeks or more.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -241,7 +289,10 @@
   "answer": "C",
   "explanation": "By the classic criteria, two major factors, or one major plus two minor factors, establish a clinical diagnosis of rhinosinusitis. Of the options, only 1 major and 2 minor is the minimum combination.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -258,7 +309,10 @@
   "answer": "D",
   "explanation": "Waters' (occipitomental) view shows opacity or a fluid level in the involved maxillary sinus; CT is preferred today but was not offered. Pain and tenderness are clinical features, and antral lavage is a treatment reserved for failed medical therapy.",
   "key_note": "Stem and options were garbled in the source and have been restored; option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -276,7 +330,13 @@
   "answer": "E",
   "explanation": "Sinusitis, chest infections and malabsorption in a child suggest cystic fibrosis, confirmed by raised sweat chloride. ACE is for sarcoidosis and c-ANCA for granulomatosis with polyangiitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -293,7 +353,10 @@
   "answer": "D",
   "explanation": "Acute sinusitis is treated medically with antibiotics, decongestants and analgesics; surgical drainage (antral lavage, trephination) is only for failure of medical treatment or complications.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -310,7 +373,11 @@
   "answer": "B",
   "explanation": "This is acute bacterial rhinosinusitis, which is diagnosed clinically and treated medically. Imaging and surgery are reserved for failure of treatment, complications or chronic disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -327,7 +394,10 @@
   "answer": "D",
   "explanation": "Nasal endoscopy shows pus, polyps and oedema at the middle meatus, and CT shows mucosal disease and ostiomeatal complex obstruction; together they confirm chronic rhinosinusitis and plan surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -345,7 +415,11 @@
   "answer": "D",
   "explanation": "Long-standing chronic rhinosinusitis with CT-proven disease is best treated by FESS, which restores drainage through the natural ostia at the ostiomeatal complex. Washout and inferior meatal antrostomy do not restore natural mucociliary drainage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -363,7 +437,11 @@
   "answer": "C",
   "explanation": "Mucus is cleared through the natural ostium into the middle meatus, so FESS, which widens that pathway, is the treatment of choice. Caldwell-Luc is an older radical operation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -381,6 +459,12 @@
   "answer": "D",
   "explanation": "In antral lavage (proof puncture) the trocar is passed under the inferior turbinate through the thin lateral wall of the inferior meatus, about 1.5 cm behind its anterior end, directed towards the outer canthus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  }
 ]

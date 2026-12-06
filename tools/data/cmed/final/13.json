@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "The joint ILO/WHO committee defined the aim of occupational health as the promotion and maintenance of the highest degree of physical, mental and social well-being of workers in all occupations. Treatment, compensation and examinations are only tools towards this aim.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "The ILO was founded in 1919 under the Treaty of Versailles, well before the UN (1945) and WHO (1948). The joint ILO/WHO committee on occupational health first met in 1950.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,10 @@
   "answer_text": "",
   "explanation": "The standard categories are physical, chemical, biological, mechanical, ergonomic and psychosocial hazards. Poor nutrition affects workers' health but is not a category of occupational hazard.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -69,7 +78,11 @@
   "answer_text": "",
   "explanation": "Park states that the common physical hazard in industry is heat, causing heat stroke, heat exhaustion, cramps and reduced efficiency. Noise is important but heat is the classic textbook answer.",
   "key_note": "Paper keys disagreed (one ticked B, Noise; one marked A); correct is A: heat is the commonest physical hazard in industry per Park.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -87,7 +100,10 @@
   "answer_text": "",
   "explanation": "Cement contains alkaline calcium oxide and hexavalent chromium, which cause irritant and allergic contact dermatitis. Dermatitis from acids, alkalis and irritants is a chemical hazard.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -105,7 +121,10 @@
   "answer_text": "",
   "explanation": "Ergonomics (Greek ergon, work, and nomos, law) aims at the best mutual adjustment of the worker and his work by designing machines, tools and the workplace layout. Industrial hygiene deals with recognising and controlling workplace hazards.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -125,7 +144,12 @@
   "answer_text": "",
   "explanation": "Ergonomics is defined as fitting the job to the worker: machines, tools and work methods are designed around human capabilities. Fitting the worker to the job is the aim of pre-placement examination instead.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -143,7 +167,10 @@
   "answer_text": "",
   "explanation": "Ergonomics studies the worker in relation to his work and working environment, adapting the job to human capacity. The other options are unrelated sciences.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -161,7 +188,12 @@
   "answer_text": "",
   "explanation": "By fitting the job to the worker, ergonomics improves human efficiency, so output rises and accidents fall. It does not deal with pay or agriculture.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -180,7 +212,11 @@
   "answer_text": "",
   "explanation": "Pre-placement examination at the time of employment aims to put the right man in the right job, matching his health status to the demands and hazards of the work. It also gives a baseline record for later periodic examinations.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -198,7 +234,10 @@
   "answer_text": "",
   "explanation": "Periodic examinations detect early effects of occupational exposure, and their frequency is set by the nature and severity of the hazard. There is no single fixed interval for all industries.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -216,7 +255,10 @@
   "answer_text": "",
   "explanation": "Workers handling irritant chemicals such as dichromates need more frequent checks than routine annual examination, looking for chrome ulcers, dermatitis and nasal septum damage. Frequency is decided by the hazard.",
   "key_note": "Paper key B kept; the reference book does not give a fixed interval for dichromate workers, so learn that frequency depends on the hazard.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -234,7 +276,10 @@
   "answer_text": "",
   "explanation": "Heat stroke is failure of heat regulation: temperature 107-110 F, delirium, convulsions, loss of consciousness and a dry hot skin. Heat hyperpyrexia is impaired (not failed) regulation with temperature around 106 F and no signs of heat stroke.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -252,7 +297,11 @@
   "answer_text": "",
   "explanation": "Heat exhaustion is circulatory failure from salt and water loss through profuse sweating: giddiness, low blood pressure and fainting with a normal temperature. Heat stroke would give a very high temperature with dry skin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -270,7 +319,10 @@
   "answer_text": "",
   "explanation": "People working outdoors in direct summer sun are most at risk of heat stroke, the most serious and potentially fatal effect of heat stress. Dehydration contributes, but heatstroke is the key occupational hazard.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -288,7 +340,10 @@
   "answer_text": "",
   "explanation": "Auditory fatigue appears around 90 dB and is temporary, while permanent deafness follows repeated or continuous exposure to noise around 100 dB. 140 dB is the threshold of pain and above 160 dB the eardrum may rupture.",
   "key_note": "The paper key marked E (140 dB); correct is C: permanent deafness follows continuous exposure to about 100 dB, while 140 dB is the threshold of pain.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -306,7 +361,10 @@
   "answer_text": "",
   "explanation": "Chronic noise exposure causes bilateral sensorineural loss with a typical notch at 4000 Hz. Presbycusis affects the highest frequencies first and acoustic trauma follows a single explosive noise.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -324,7 +382,10 @@
   "answer_text": "",
   "explanation": "100 dB is well above the safe limit of about 85 dB and causes permanent hearing loss, so personal ear protection (ear plugs or muffs) must be used regularly while engineering control is arranged. The other options do not protect hearing.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -342,7 +403,10 @@
   "answer_text": "",
   "explanation": "70 dB is too low to damage hearing, but noise has non-auditory effects such as annoyance, sleep disturbance, irritability and raised blood pressure through autonomic stimulation. Temporary threshold shift needs about 90 dB.",
   "key_note": "One paper mark circled A (temporary threshold shift); correct is B: 70 dB causes non-auditory effects, not threshold shift.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -360,7 +424,10 @@
   "answer_text": "",
   "explanation": "Caisson disease occurs when workers breathing compressed air (divers, caisson and tunnel workers) decompress too fast, so nitrogen comes out of solution as bubbles causing bends and chokes. Treatment is recompression.",
   "key_note": "Question is imperfect: caisson (compressed air) tunnel workers are also affected, but deep-sea diving is the best answer as the commonest current setting.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -378,7 +445,10 @@
   "answer_text": "",
   "explanation": "Glass blower's (heat) cataract is caused by long exposure to infrared radiation from molten glass. Ultraviolet causes photokeratitis rather than this cataract.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -396,7 +466,10 @@
   "answer_text": "",
   "explanation": "Pneumoconiosis is irreversible lung fibrosis from inhaled respirable dust; it includes silicosis, anthracosis (coal), asbestosis, bagassosis, byssinosis and farmer's lung. Psittacosis and aspergillosis are infections, and sarcoidosis is not dust related.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -414,7 +487,10 @@
   "answer_text": "",
   "explanation": "Asbestos is a mineral (inorganic) dust, like silica, coal and iron. Cane fibre (bagassosis), cotton (byssinosis), tobacco (tabacosis) and grain or hay (farmer's lung) are organic dusts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -432,7 +508,10 @@
   "answer_text": "",
   "explanation": "Only respirable particles, mainly 0.5 to 3 microns, reach the alveoli and cause fibrosis; larger particles are trapped in the upper airways. Particle size therefore decides whether pneumoconiosis develops.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -450,7 +529,12 @@
   "answer_text": "",
   "explanation": "Particles of 0.5 to 3 microns reach and settle in the alveoli, so they are most effective in producing pneumoconiosis. Smaller particles tend to be breathed out again and larger ones are caught in the upper airways.",
   "key_note": "Pen marks on some papers circled A or C; correct is E: 0.5 to 3 microns is the most dangerous size range.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -469,7 +553,11 @@
   "answer_text": "",
   "explanation": "Respirable dust is the fraction below 5 microns that can penetrate to the alveoli; within this, 0.5 to 3 microns is most dangerous. Particles above 10 microns are filtered out in the nose and upper airways.",
   "key_note": "One paper with a different option list marked '3 to 3.5 microns'; correct is less than 5 microns per the reference book.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -487,7 +575,10 @@
   "answer_text": "",
   "explanation": "Stone cutting, quarrying, rock drilling and sand blasting release free crystalline silica, which causes silicosis. Silica is the most fibrogenic dust.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -505,7 +596,10 @@
   "answer_text": "",
   "explanation": "Cement and similar mineral industries expose workers to silica, and cough, exertional dyspnoea and chest pain are the classic features of silicosis. Pneumoconiosis is only the group name, so it is not the single best answer.",
   "key_note": "One paper mark circled E (Pneumoconiosis); correct is D: silicosis is the specific disease, pneumoconiosis is only the umbrella term.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -525,7 +619,13 @@
   "answer_text": "",
   "explanation": "Silicosis produces dense nodular opacities throughout the lungs, mainly the upper zones, described as a snow storm appearance. Asbestosis gives a ground glass appearance in the lower two thirds.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -546,7 +646,12 @@
   "answer_text": "",
   "explanation": "Egg-shell calcification of hilar lymph nodes is a distinctive feature of silicosis, though not seen in every patient. Asbestosis instead shows lower zone ground glass shadowing and pleural plaques.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -564,7 +669,10 @@
   "answer_text": "",
   "explanation": "Silica damages alveolar macrophages, so silicotic patients are highly prone to pulmonary tuberculosis (silicotuberculosis). Pottery and ceramics are classic silica-exposed trades.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -582,7 +690,10 @@
   "answer_text": "",
   "explanation": "Sand blasting exposes workers to free silica, causing nodular fibrosis with egg-shell calcification and a strong tendency to tuberculosis. Cotton and sugar cane cause byssinosis and bagassosis, which do not predispose to TB.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -600,7 +711,11 @@
   "answer_text": "",
   "explanation": "Silica exposure greatly increases the risk of tuberculosis and its reactivation (silicotuberculosis), so people with past or active TB should be kept away from silica dust at pre-placement examination.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -621,7 +736,13 @@
   "answer_text": "",
   "explanation": "Silicosis is irreversible and progresses even after exposure stops, so prevention depends on rigorous dust control at source (wet methods, enclosure, exhaust ventilation). Substitution of silica is rarely possible, and examinations only detect disease already present.",
   "key_note": "One paper was unmarked; all marked papers agree on rigorous dust control.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -641,7 +762,12 @@
   "answer_text": "",
   "explanation": "Anthracosis (coal workers' pneumoconiosis) follows prolonged inhalation of coal dust; it may progress to progressive massive fibrosis in the upper lobes and black sputum (melanoptysis).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -663,7 +789,13 @@
   "answer_text": "",
   "explanation": "Brake linings and gaskets contain asbestos, and lower zone ground glass shadowing with honeycombing is asbestosis. Smoking multiplies the asbestos risk of lung cancer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -682,7 +814,12 @@
   "answer_text": "",
   "explanation": "Mesothelioma of the pleura is the signature malignancy of asbestos exposure, blue asbestos (crocidolite) being the most potent. It appears after a long latency of 20 to 40 years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -700,7 +837,10 @@
   "answer_text": "",
   "explanation": "A primary malignant pleural tumour in an asbestos worker is mesothelioma. Bronchogenic carcinoma is also asbestos related but arises in the lung, not the pleura.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -720,7 +860,12 @@
   "answer_text": "",
   "explanation": "Byssinosis is caused by inhaling cotton fibre dust (also flax and hemp) in textile mills. Bagassosis is due to sugarcane dust and siderosis to iron.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -738,7 +883,10 @@
   "answer_text": "",
   "explanation": "Byssinosis typically causes chest tightness worst on the first working day of the week (Monday fever), due to endotoxin in cotton dust. Later it becomes persistent with chronic bronchitis and emphysema.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -756,7 +904,10 @@
   "answer_text": "",
   "explanation": "Bagassosis is a hypersensitivity pneumonitis from mouldy sugarcane bagasse, caused by Thermoactinomyces sacchari. Farmer's lung is the same type of reaction to mouldy hay or grain.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -774,7 +925,11 @@
   "answer_text": "",
   "explanation": "Farmer's lung follows inhalation of mouldy hay or grain dust; repeated attacks lead to pulmonary fibrosis and cor pulmonale. There is no silica exposure in a grain market.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -792,7 +947,10 @@
   "answer_text": "",
   "explanation": "In damp hay or grain, heat favours thermophilic actinomycetes, of which Micropolyspora faeni (Saccharopolyspora rectivirgula) is the main cause of farmer's lung. Thermoactinomyces sacchari causes bagassosis.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -810,7 +968,10 @@
   "answer_text": "",
   "explanation": "Fermenting green fodder in a fresh silo releases nitrogen dioxide, which causes acute pulmonary oedema and later bronchiolitis obliterans. Hydrogen sulphide is the classic sewer gas.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -828,7 +989,10 @@
   "answer_text": "",
   "explanation": "Siderosis is the pneumoconiosis from iron oxide dust or fumes, seen in welders and iron workers. It is relatively benign as iron is only weakly fibrogenic.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -847,7 +1011,12 @@
   "answer_text": "",
   "explanation": "Storage battery manufacture is the classic source of inorganic lead exposure, which causes loss of appetite, abdominal colic and constipation, a blue line on the gums, anaemia and wrist drop.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -865,7 +1034,10 @@
   "answer_text": "",
   "explanation": "Average blood lead is about 25 ug/100 ml; a rise to 70 ug/100 ml is generally associated with clinical symptoms of lead poisoning.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -883,7 +1055,11 @@
   "answer_text": "",
   "explanation": "Park describes coproporphyrin in urine (CPU) as a simple, useful screening test for lead workers, as lead blocks haem synthesis. Blood lead is the most reliable measure of exposure for confirming diagnosis rather than mass screening.",
   "key_note": "Paper keys disagreed (one ticked A, blood lead; one marked C); C is kept as the textbook screening test, while blood lead confirms exposure.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -901,7 +1077,10 @@
   "answer_text": "",
   "explanation": "The safe limit of lead in the working atmosphere is 2.0 mg per 10 cubic metres of air (0.2 mg per cubic metre), enforced by exhaust ventilation and isolation of dusty processes.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -919,7 +1098,10 @@
   "answer_text": "",
   "explanation": "Fluorescent tubes contain mercury; chronic mercury poisoning causes erethism (irritability, shyness), tremor and gingivitis, historically seen in hat makers. Phossy jaw is white phosphorus necrosis and grinder's rot is silicosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -937,7 +1119,10 @@
   "answer_text": "",
   "explanation": "Mee's lines (white transverse nail bands) with stocking-glove neuropathy and skin pigmentation are characteristic of arsenic poisoning. Chronic exposure is measured in hair and nails.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -955,7 +1140,10 @@
   "answer_text": "",
   "explanation": "Hexavalent chromium produces painless, slow healing punched-out chrome ulcers on the skin and perforation of the nasal septum. Chromium is also a lung carcinogen.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -973,7 +1161,10 @@
   "answer_text": "",
   "explanation": "Substitution means replacing the toxic agent with a safer one, for example lead paints are replaced by zinc or iron paints, not the reverse. White phosphorus was replaced by phosphorus sesquisulphide in match making, ending phossy jaw.",
   "key_note": "Original options D 'Benzene by Acetone' and E 'All substitutions are wrong' were lightly reworded by the reviewer; the keyed answer B is unchanged.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -991,7 +1182,10 @@
   "answer_text": "",
   "explanation": "Benzene is a bone marrow poison causing pancytopenia and aplastic anaemia, and in the long term acute myeloid leukaemia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1009,7 +1203,10 @@
   "answer_text": "",
   "explanation": "Dry cleaning and laundry work use organic solvents such as benzene and chlorinated hydrocarbons, which affect the bone marrow, liver and nervous system. Benzidine is a dye industry bladder carcinogen.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1027,7 +1224,10 @@
   "answer_text": "",
   "explanation": "Organophosphates irreversibly inhibit acetylcholinesterase, causing a cholinergic crisis with salivation, miosis and fasciculations; treatment is atropine plus pralidoxime. Carbamates act similarly but are reversible and less typical in this classic question.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1045,7 +1245,10 @@
   "answer_text": "",
   "explanation": "Aluminium phosphide releases phosphine gas with a garlic or fishy odour, causing mitochondrial damage, refractory shock and metabolic acidosis. Organophosphates can also smell of garlic but produce a cholinergic picture.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1063,7 +1266,10 @@
   "answer_text": "",
   "explanation": "Hydrogen sulphide, the sewer gas, is a rapidly acting chemical asphyxiant that paralyses respiration in confined spaces; at high concentration it causes collapse within breaths. Methane is only a slow simple asphyxiant.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1082,7 +1288,11 @@
   "answer_text": "",
   "explanation": "Park and the reference book give skin cancer (from tar, pitch, mineral oils, soot, arsenic and UV) as the most common occupational cancer. WHO data now show lung cancer causes the most occupational cancer deaths, but skin is the expected exam answer.",
   "key_note": "Paper keys disagreed (one marked A, lung cancer; one marked C); C is kept as per the reference book, though lung cancer leads in occupational cancer deaths.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1100,7 +1310,10 @@
   "answer_text": "",
   "explanation": "Aromatic amines such as beta-naphthylamine and benzidine, used in the rubber and dye industries, are potent bladder carcinogens.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1118,7 +1331,10 @@
   "answer_text": "",
   "explanation": "Prolonged wet work macerates the skin and causes irritant contact dermatitis, the commonest occupational skin disease. Chrome ulcers need chromium exposure and chloracne halogenated hydrocarbons.",
   "key_note": "Question is imperfect: a fungal intertrigo would also fit, but contact dermatitis is the best answer among the options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1136,7 +1352,10 @@
   "answer_text": "",
   "explanation": "Median nerve compression at the wrist from repetitive keyboard work causes carpal tunnel syndrome with night pain and a positive Tinel's and Phalen's sign. It is an ergonomic hazard.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1154,7 +1373,10 @@
   "answer_text": "",
   "explanation": "Weaver's bottom is ischial bursitis from prolonged sitting on hard benches. Similar pressure bursitis includes housemaid's knee and miner's beat elbow.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1172,7 +1394,10 @@
   "answer_text": "",
   "explanation": "Lead poisoning is a notifiable occupational disease under the Factories Act, along with silicosis, asbestosis, anthrax and other poisonings. Notification allows preventive action in the workplace.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1190,7 +1415,10 @@
   "answer_text": "",
   "explanation": "Eight diseases are notified under the Mines Act (1952, with later notifications): silicosis, pneumoconiosis, manganese poisoning (nervous type), asbestosis, cancer of the lung, stomach or pleura and peritoneum, noise induced hearing loss, contact dermatitis from chemicals and paints, and disease due to radium or other radioactive substances.",
   "key_note": "Not marked in the source paper; answer by reviewer. The reference book does not cover this; the count of 8 is from the current Indian Mines Act list (Park), as earlier lists were shorter.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1208,7 +1436,10 @@
   "answer_text": "",
   "explanation": "Under the Factories Act a factory is premises with 10 or more workers where power is used, or 20 or more workers without power.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1226,7 +1457,10 @@
   "answer_text": "",
   "explanation": "No child below 14 years may work in a factory; workers below 18 years are regarded as adolescents with restricted hours.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1244,7 +1478,10 @@
   "answer_text": "",
   "explanation": "The standard is 8 hours a day and 48 hours a week with one day off; extra time is overtime paid at double wages.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1262,7 +1499,10 @@
   "answer_text": "",
   "explanation": "Under the Maternity Benefit Ordinance, a woman worker is entitled to 12 weeks of paid maternity leave, 6 weeks before and 6 weeks after delivery. Provincial social security schemes may give longer benefits.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1280,7 +1520,10 @@
   "answer_text": "",
   "explanation": "Widows are granted paid iddat leave of about 4 months (130 days), the Islamic waiting period after a husband's death.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1298,7 +1541,10 @@
   "answer_text": "",
   "explanation": "Fatigue builds up as the shift progresses, reducing attention and reaction time, so accidents peak towards the end of a working shift.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1316,6 +1562,9 @@
   "answer_text": "",
   "explanation": "Anthracosis is due to inhalation of coal dust; inhaled anthrax spores cause woolsorter's disease (pulmonary anthrax). Bagasse (sugarcane fibre) is used to make paper and board, so paper mill workers are at risk of bagassosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

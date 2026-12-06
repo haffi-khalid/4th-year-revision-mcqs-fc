@@ -15,7 +15,11 @@
   "answer_text": "",
   "explanation": "WHO selected a short list of 17 indicators for global monitoring of reproductive health, covering maternal and newborn health, family planning, STIs/HIV and related areas.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -33,7 +37,10 @@
   "answer_text": "",
   "explanation": "The four pillars of safe motherhood are family planning, antenatal care, clean and safe delivery, and essential obstetric care, resting on primary health care and equity for women.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -51,7 +58,10 @@
   "answer_text": "",
   "explanation": "The four pillars are family planning, antenatal care, clean and safe delivery, and essential obstetric care. Female literacy helps reduce maternal mortality but is not one of the pillars.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -69,7 +79,11 @@
   "answer_text": "",
   "explanation": "The expanded safe motherhood model has six pillars: the original four (family planning, antenatal care, clean and safe delivery, essential obstetric care) plus postnatal care and post-abortion care.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -88,7 +102,11 @@
   "answer_text": "",
   "explanation": "Haemorrhage (antepartum and especially postpartum) is the leading direct cause of maternal death, followed by hypertensive disorders (toxaemia) and sepsis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -107,7 +125,11 @@
   "answer_text": "",
   "explanation": "Maternal mortality ratio = maternal deaths per 100,000 live births in the same year. The maternal mortality rate, by contrast, uses women of reproductive age (15-49 years) as the denominator.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -125,7 +147,10 @@
   "answer_text": "",
   "explanation": "The first antenatal visit, ideally before 12 weeks, is primarily to confirm the pregnancy; baseline tests such as haemoglobin, blood group, Rh and urine follow once pregnancy is confirmed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -145,7 +170,12 @@
   "answer_text": "",
   "explanation": "The standard teaching is a minimum of 4 antenatal visits: before 12 weeks, at 24 weeks, at 32-34 weeks and at 36 weeks. WHO's 2016 model now recommends at least 8 contacts, but 4 remains the minimum essential number in the core text.",
   "key_note": "One variant was not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -163,7 +193,10 @@
   "answer_text": "",
   "explanation": "The WHO 2016 antenatal care model recommends a minimum of 8 contacts to reduce perinatal deaths and improve women's experience of care. The older focused antenatal care model, still quoted in local texts, had 4 visits.",
   "key_note": "Stem clarified to specify the 2016 WHO model; if a question asks for the minimum number of essential visits per the local textbook, the answer is 4.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -181,7 +214,11 @@
   "answer_text": "",
   "explanation": "In the minimum 4-visit schedule, the second visit is at 24 weeks, followed by 32-34 weeks and 36 weeks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -200,7 +237,11 @@
   "answer_text": "",
   "explanation": "Blood group and Rh factor do not change, so they are tested once at booking; weight, blood pressure, urine for sugar and albumin, and fetal examination are repeated at every visit.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -219,7 +260,11 @@
   "answer_text": "",
   "explanation": "A healthy woman gains on average 10-12 kg during pregnancy, about 60,000 kcal in total.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -237,7 +282,10 @@
   "answer_text": "",
   "explanation": "The core text gives an average weight gain of 10-12 kg for a normal-weight woman, which falls in the 8-12 kg band. (Newer US IOM guidance gives 11.5-16 kg, but the exam key follows the textbook.)",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -255,7 +303,12 @@
   "answer_text": "",
   "explanation": "An extra 350 kcal/day is recommended during pregnancy (second and third trimesters), compared with about 550-600 kcal/day extra during lactation.",
   "key_note": "Two variants were not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -273,7 +326,11 @@
   "answer_text": "",
   "explanation": "Energy needs barely change in the first trimester; the extra roughly 300 kcal/day is needed in the second and third trimesters when fetal growth is rapid.",
   "key_note": "One paper key had a handwritten D (throughout pregnancy) but circled C; correct is C: extra calories are needed only in the second and third trimesters.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -292,7 +349,11 @@
   "answer_text": "",
   "explanation": "A third pregnancy is not high risk by itself; grand multiparity (more than 5) is. Malpresentation, short stature, elderly primigravida and antepartum haemorrhage are all high-risk conditions.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -310,7 +371,10 @@
   "answer_text": "",
   "explanation": "Short stature (under about 145-150 cm, or under 5 feet) in a primigravida is a high-risk factor because of the risk of cephalopelvic disproportion. Her BP, haemoglobin (above 11 g/dl) and age are normal.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -328,7 +392,11 @@
   "answer_text": "",
   "explanation": "In severe pre-eclampsia, upper abdominal (epigastric) pain is a warning sign of impending eclampsia, HELLP syndrome or abruption and needs urgent attention. Swelling of the feet is common and not by itself alarming.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -346,7 +414,12 @@
   "answer_text": "",
   "explanation": "Rubella in the first trimester carries a very high risk of congenital rubella syndrome (cataract, deafness, heart defects), so termination is offered.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -364,7 +437,10 @@
   "answer_text": "",
   "explanation": "Maternal varicella in early pregnancy can cause congenital varicella syndrome (limb hypoplasia, skin scarring, eye and brain defects); the other infections are not teratogenic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -382,7 +458,10 @@
   "answer_text": "",
   "explanation": "Anti-D immunoglobulin given to an Rh negative mother after delivery of an Rh positive baby destroys fetal red cells before she becomes sensitised, protecting future pregnancies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -400,7 +479,10 @@
   "answer_text": "",
   "explanation": "Anti-D should be given within 72 hours of delivery (or of any sensitising event) to clear fetal Rh positive cells before maternal antibodies form.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -418,7 +500,12 @@
   "answer_text": "",
   "explanation": "Intrapartum (intranatal) care covers labour and delivery, from onset of labour to delivery of the placenta; postpartum care starts after that.",
   "key_note": "One variant was not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -437,7 +524,12 @@
   "answer_text": "",
   "explanation": "Puerperal sepsis is infection of the genital tract after delivery, within the puerperium (6 weeks), and is classed as a postnatal complication, although organisms are often introduced during an unclean delivery.",
   "key_note": "One AI-generated variant (options with both Post natal and Puerperium) marked Intra natal; correct is C: puerperal sepsis is a postnatal complication, by definition occurring in the puerperium.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -455,7 +547,12 @@
   "answer_text": "",
   "explanation": "Puerperal sepsis after abortion or delivery usually develops in the first days to week afterwards, i.e. the early postpartum period, typically from organisms introduced during an unclean procedure.",
   "key_note": "One paper key had a handwritten E (Post-natal) although B was circled; B (early postpartum) is the keyed answer, as sepsis typically sets in within the first week.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -473,7 +570,10 @@
   "answer_text": "",
   "explanation": "An Apgar of 7-10 is good, 4-6 moderately depressed and 0-3 severely depressed; a 5-minute score of 4 means the baby needs prompt resuscitation and close monitoring.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -492,7 +592,11 @@
   "answer_text": "",
   "explanation": "Colour completely pink 2, slow irregular respiration 1, heart rate below 100/min 1, good muscle tone 2, good reflex response 2: total 8.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -510,7 +614,10 @@
   "answer_text": "",
   "explanation": "Rooming-in means keeping the baby's crib beside the mother's bed day and night; it promotes bonding and breastfeeding on demand.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -528,7 +635,10 @@
   "answer_text": "",
   "explanation": "Keeping the baby's crib beside the mother's bed is rooming-in; bonding is a benefit of it, not its name.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -546,7 +656,12 @@
   "answer_text": "",
   "explanation": "A fetal death after 28 weeks is a stillbirth (late fetal death), and perinatal mortality includes late fetal deaths plus early neonatal deaths (first 7 days). Neonatal and infant deaths apply only to live-born babies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -564,7 +679,10 @@
   "answer_text": "",
   "explanation": "The neonatal period is the first 28 days (4 weeks) of life; the first 7 days are the early neonatal period.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -584,7 +702,12 @@
   "answer_text": "",
   "explanation": "IMR is the most sensitive overall indicator of MCH services and community health. Perinatal mortality rate is the more specific index of obstetric and perinatal care, but for MCH services as a whole IMR is the standard answer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -602,7 +725,10 @@
   "answer_text": "",
   "explanation": "Pneumonia (acute respiratory infection) is the leading infectious killer of under-5 children worldwide, followed by diarrhoea.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -620,7 +746,10 @@
   "answer_text": "",
   "explanation": "Preterm means born before 37 completed weeks; term is 37 to under 42 weeks, post-term is 42 weeks or more, and weight below the 10th percentile defines small for date.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -641,7 +770,14 @@
   "answer_text": "",
   "explanation": "WHO defines low birth weight as less than 2500 g regardless of gestational age; very low birth weight is under 1500 g and extremely low under 1000 g.",
   "key_note": "Two variants were not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "2026",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -659,7 +795,12 @@
   "answer_text": "",
   "explanation": "Maternal obesity, especially with gestational diabetes, tends to produce large babies (macrosomia), whereas malnutrition, infections, closely spaced pregnancies and anaemia all cause LBW.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -677,7 +818,10 @@
   "answer_text": "",
   "explanation": "Tobacco smoking in pregnancy causes fetal growth restriction through nicotine-induced vasoconstriction and carbon monoxide hypoxia; a 1.6 kg term baby is small for date, and smoking is the dominant risk here.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -695,7 +839,10 @@
   "answer_text": "",
   "explanation": "Very low birth weight babies are usually extremely premature and lack surfactant, so respiratory distress with atelectasis is the leading cause of death; pulmonary haemorrhage, intracranial bleeding and pneumonia follow.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -713,7 +860,11 @@
   "answer_text": "",
   "explanation": "Kangaroo Mother Care (continuous skin-to-skin contact with exclusive breastfeeding) prevents hypothermia and infection and lowers mortality in stable LBW babies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -731,7 +882,10 @@
   "answer_text": "",
   "explanation": "Birth weight below 2.5 kg is the first criterion of an at-risk infant; a 2 kg baby is low birth weight with higher risk of hypothermia, infection and death. A term birth, a primigravida aged 18-35 with no other risk, and second birth order are not high-risk.",
   "key_note": "The source key marked C (Primigravida with no other obvious risks); correct is A: low birth weight (under 2.5 kg) is the classic at-risk criterion, while a primigravida with no other risk is not.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -752,7 +906,14 @@
   "answer_text": "",
   "explanation": "Weight for age, plotted on the growth chart, is the single best and most sensitive routine measure of growth in infants and under-5 children; height changes too slowly to detect recent faltering.",
   "key_note": "Some variants were not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -771,7 +932,10 @@
   "answer_text": "",
   "explanation": "On the growth chart, green is normal, yellow (between -2 and -3 SD) is moderate malnutrition, and red (below -3 SD) is severe malnutrition needing urgent action.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -789,7 +953,10 @@
   "answer_text": "",
   "explanation": "A weight below 70% of the expected weight for age (second and third degree malnutrition) is one of the criteria for an at-risk child.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -807,7 +974,10 @@
   "answer_text": "",
   "explanation": "Suckling releases oxytocin from the posterior pituitary, which contracts myoepithelial cells to eject milk; prolactin from the anterior pituitary drives milk production.",
   "key_note": "Option E written by reviewer; the source had only four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -827,7 +997,11 @@
   "answer_text": "",
   "explanation": "Colostrum is rich in secretory IgA and other anti-infective factors. Breastfeeding starts within the first hour, continues in maternal TB (with treatment and INH prophylaxis for the baby), and expressed milk is given if the baby cannot suck.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -847,7 +1021,12 @@
   "answer_text": "",
   "explanation": "Colostrum is rich in vitamin A (beta-carotene gives its yellow colour), protein and antibodies. Breast milk is low in vitamin K, which is why newborns are given vitamin K at birth.",
   "key_note": "One variant was not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -867,7 +1046,12 @@
   "answer_text": "",
   "explanation": "The Baby Friendly Hospital Initiative and Pakistan's national breastfeeding policy say the newborn should be put to the breast within 30 minutes of a normal birth; WHO's broader standard is within the first hour.",
   "key_note": "Some variants were not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -886,7 +1070,11 @@
   "answer_text": "",
   "explanation": "WHO recommends early initiation of breastfeeding within the first hour of birth, which improves neonatal survival and ensures the baby receives colostrum.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -905,7 +1093,10 @@
   "answer_text": "",
   "explanation": "WHO recommends exclusive breastfeeding for the first 6 months, then complementary foods with continued breastfeeding up to 2 years or beyond.",
   "key_note": "One variant was not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -924,7 +1115,10 @@
   "answer_text": "",
   "explanation": "Complementary feeding starts at 6 months, when breast milk alone no longer meets the infant's energy, iron and other needs; breastfeeding continues alongside.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -944,7 +1138,12 @@
   "answer_text": "",
   "explanation": "The Baby Friendly Hospital Initiative aims to protect, promote and support breastfeeding through hospital practices such as early initiation, rooming-in and no formula or bottles.",
   "key_note": "Some variants were not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -962,6 +1161,9 @@
   "answer_text": "",
   "explanation": "Caesarean section is no reason to delay or restrict breastfeeding; the baby should be fed on demand, about 8-12 times in 24 hours.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

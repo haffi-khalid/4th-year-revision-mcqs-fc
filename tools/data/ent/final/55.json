@@ -13,7 +13,10 @@
   "answer": "B",
   "explanation": "Snoring comes from vibration of soft tissues in the nose, nasopharynx and oropharynx during sleep, so nasal and nasopharyngeal obstruction (adenoids, angiofibroma, antrochoanal polyp) cause it. Laryngeal papillomatosis presents with hoarseness and stridor rather than snoring.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -30,6 +33,10 @@
   "answer": "E",
   "explanation": "Obesity must be addressed, and the obstruction here is at both the tonsils and the long uvula and soft palate. Uvulopalatopharyngoplasty removes the tonsils and trims the uvula and palate, so it treats both sites, whereas tonsillectomy alone leaves the palatal component.",
   "key_note": "Source option read \"uvulopalatoplasty\"; reworded to UPPP, which is the operation that removes tonsils and trims the uvula and palate.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  }
 ]

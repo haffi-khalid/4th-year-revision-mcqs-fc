@@ -21,7 +21,7 @@ for sec in tax['sections']:
             o = it.get('options') or {}
             data.append({'s': sec['title'], 't': (f'{c}. ' if c[0].isdigit() else '') + name, 'id': it.get('qid') or f'{c}-{i+1}', 'q': it['stem'], 'o': o,
                          'a': it.get('answer') if it.get('answer') in o else None, 'at': it.get('answer_text') or o.get(it.get('answer'), ''),
-                         'e': it.get('explanation', ''), 'k': it.get('key_note', ''), 'n': 1 if it.get('_new') else 0})
+                         'e': it.get('explanation', ''), 'k': it.get('key_note', ''), 'n': 1 if it.get('_new') else 0, 'y': it.get('years', [])})
 tpl = open(os.path.join(KIT, 'templates', 'quiz_template.html'), encoding='utf8').read()
 html = tpl.replace('__TITLE__', TITLE).replace('__KEY__', KEY).replace('__SYNC_API__', site.get('sync_api', '')).replace('/*DATA*/[]', json.dumps(data, ensure_ascii=False))
 os.makedirs(os.path.join(REPO, SLUG), exist_ok=True)

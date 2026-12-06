@@ -16,7 +16,11 @@
   "answer_text": "",
   "explanation": "Angle closure eyes are short hypermetropic eyes with a shallow anterior chamber, small cornea and a relatively anterior iris lens diaphragm, which narrows the angle entrance.",
   "key_note": "One garbled, struck-through source copy marked E (posteriorly placed iris lens diaphragm); correct is D: the iris lens diaphragm is anteriorly placed in angle closure eyes.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -34,7 +38,11 @@
   "answer_text": "",
   "explanation": "Pupillary block occurs in short (small axial length), hypermetropic eyes with a small cornea and a relatively large lens. A long axial length is the myopic eye, which has a deep chamber.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -52,7 +60,11 @@
   "answer_text": "",
   "explanation": "A +5.00 D prescription means high hypermetropia: a short eye with a shallow anterior chamber and narrow angle, the classic set up for primary angle closure. Myopia, by contrast, is linked to open angle glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -71,7 +83,12 @@
   "answer_text": "",
   "explanation": "This is acute angle closure. Short axial length (the hypermetropic eye) is the key anatomical risk factor, crowding the angle; female sex and age add risk but the anatomy is the decisive factor tested here.",
   "key_note": "A merged recall variant had a stray pen mark on Myopia besides its key (short axial length); short axial length is correct, as myopic eyes have deep chambers.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -89,7 +106,10 @@
   "answer_text": "",
   "explanation": "Relative pupillary block (failure of aqueous to pass from posterior to anterior chamber through the pupil) builds pressure behind the iris, causing iris bombe and mechanical closure of the angle. Anterior ciliary processes describe plateau iris, and aqueous misdirection is malignant glaucoma.",
   "key_note": "One paper key marked C (anterior lens subluxation); correct is B: relative pupillary block is the mechanism of primary acute angle closure.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -107,7 +127,10 @@
   "answer_text": "",
   "explanation": "Mydriatics such as sympathomimetics (phenylephrine) dilate the pupil to mid position, increase relative pupil block and crowd the peripheral iris into the angle. Parasympathetic agonists (pilocarpine) constrict the pupil and are used to treat the attack.",
   "key_note": "Paper key marked B (parasympathetic agonist); correct is D: mydriatic drugs such as sympathetic agonists precipitate angle closure, while miotics are part of its treatment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -129,7 +152,12 @@
   "answer_text": "",
   "explanation": "A painful red eye in a hypermetrope with corneal oedema, a shallow chamber and a fixed mid-dilated pupil is acute angle closure glaucoma. Uveitis gives a small pupil and a normal depth chamber.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -147,7 +175,12 @@
   "answer_text": "",
   "explanation": "Severe ocular pain with vomiting and a stony hard eye means a sudden rise in IOP from acute angle closure. The absent red reflex is due to corneal oedema, not a posterior segment problem.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -165,7 +198,14 @@
   "answer_text": "",
   "explanation": "Acute angle closure gives a red eye with conjunctival and circumcorneal congestion, corneal oedema, a shallow chamber and a fixed mid-dilated (not constricted) pupil. The red reflex is usually dull but still present through the oedematous cornea.",
   "key_note": "Some paper keys marked A (absent red reflex); correct is B: congestion is the constant sign of acute angle closure, while the red reflex is only dulled by corneal oedema.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -184,7 +224,11 @@
   "answer_text": "",
   "explanation": "Gonioscopy confirms angle closure by showing the iris in contact with the trabecular meshwork (and later grades the angle for planning iridotomy). Tonometry shows the pressure is high but not why.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -203,7 +247,11 @@
   "answer_text": "",
   "explanation": "In iris bombe the peripheral iris is pushed forward against the trabecular meshwork, so the angle is closed, Shaffer grade 0. Grades III and IV are wide open angles.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -222,7 +270,12 @@
   "answer_text": "",
   "explanation": "Glaukomflecken are grey white anterior subcapsular lens opacities from focal necrosis of lens epithelium caused by a very high IOP during an acute angle closure attack. They are a marker of a previous attack.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -241,7 +294,11 @@
   "answer_text": "",
   "explanation": "The first aim is to lower the very high IOP quickly with systemic agents: intravenous acetazolamide and/or intravenous mannitol. Pilocarpine is added only once the IOP has fallen, because an ischaemic iris sphincter does not respond at very high pressure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -260,7 +317,12 @@
   "answer_text": "",
   "explanation": "Acetazolamide is a systemic carbonic anhydrase inhibitor that cuts aqueous production and is the standard oral (or intravenous) drug for the acute attack.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -277,7 +339,11 @@
   "answer_text": "",
   "explanation": "In acute angle closure a beta blocker reduces aqueous production while pilocarpine constricts the pupil and pulls the iris out of the angle, so they are combined (after systemic agents start lowering the IOP). Cyclopentolate dilates the pupil and would worsen closure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -294,7 +360,10 @@
   "answer_text": "",
   "explanation": "Laser peripheral iridotomy bypasses the pupillary block and is the definitive treatment. It is done in both eyes, because the fellow eye shares the same narrow anatomy and is at high risk of an attack.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -315,7 +384,13 @@
   "answer_text": "",
   "explanation": "Laser peripheral iridotomy makes a hole in the peripheral iris so aqueous bypasses the pupil, preventing further attacks when more than half the angle is open. Trabeculectomy is reserved for eyes with extensive synechial closure.",
   "figure": "",
-  "key_note": ""
+  "key_note": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -332,7 +407,10 @@
   "answer_text": "",
   "explanation": "A peripheral iridectomy (surgical, or more often by laser) relieves relative pupillary block and prevents recurrence. Goniotomy is for congenital glaucoma and drainage implants for refractory glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -352,7 +430,12 @@
   "answer_text": "",
   "explanation": "The fellow eye has the same narrow angle and about half will have an attack within 5 years, so prophylactic laser peripheral iridotomy is done. It is non-invasive, which makes it preferable to surgical iridectomy or lifelong miotics.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -372,7 +455,12 @@
   "answer_text": "",
   "explanation": "Iris bombe results from pupillary block; a peripheral iridectomy creates a direct passage from posterior to anterior chamber, flattening the iris and opening the angle.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -391,7 +479,11 @@
   "answer_text": "",
   "explanation": "The classic diagnostic triad of primary open angle glaucoma is raised IOP, glaucomatous optic disc cupping and characteristic visual field defects, with an open angle on gonioscopy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -408,7 +500,10 @@
   "answer_text": "",
   "explanation": "The triad is raised IOP, optic disc cupping and visual field defects. Without disc and field changes, raised IOP alone is ocular hypertension.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -427,7 +522,11 @@
   "answer_text": "",
   "explanation": "Ocular hypertension is IOP above 21 mmHg with an open angle, a normal disc and normal fields. Glaucoma needs optic nerve damage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -445,7 +544,11 @@
   "answer_text": "",
   "explanation": "Normal tension glaucoma is glaucomatous cupping and field loss with an open angle while the IOP stays within the normal range (21 mmHg or less). Ocular hypertension is the opposite: high IOP without damage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -462,7 +565,10 @@
   "answer_text": "",
   "explanation": "POAG is painless and white, and damage starts in the arcuate nerve fibres, so early field loss is paracentral and peripheral while central acuity is preserved until late.",
   "key_note": "Paper key marked A (central vision loss); correct is B: central vision is spared until the end stage of POAG.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -481,7 +587,11 @@
   "answer_text": "",
   "explanation": "The first significant defect is a small paracentral scotoma in the Bjerrum area; it then extends to a Seidel's (sickle) scotoma, an arcuate scotoma and finally a ring scotoma. A central scotoma is not a feature of early glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -500,7 +610,14 @@
   "answer_text": "",
   "explanation": "Raised IOP with field loss and an open angle (wider than 30 degrees on gonioscopy) is primary open angle glaucoma. Ocular hypertension would have normal fields.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -517,7 +634,10 @@
   "answer_text": "",
   "explanation": "OCT of the retinal nerve fibre layer measures structural glaucomatous damage around the disc and is used for diagnosis and follow up. B-scan, FFA and Pentacam assess other structures.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -535,7 +655,11 @@
   "answer_text": "",
   "explanation": "OCT measures the retinal nerve fibre layer and neuroretinal rim, distinguishing a large physiological cup from true glaucomatous thinning. Tonometry, perimetry and gonioscopy remain part of the full work up.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -554,7 +678,13 @@
   "answer_text": "",
   "explanation": "Prostaglandin analogues such as latanoprost are first line for POAG: the largest IOP fall, once daily dosing and few systemic effects. Iridotomy is for angle closure, and surgery is not first line in early disease.",
   "figure": "",
-  "key_note": ""
+  "key_note": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -571,7 +701,10 @@
   "answer_text": "",
   "explanation": "Latanoprost is first line and has no respiratory effect. Timolol is a non-selective beta blocker that can provoke bronchospasm in asthma, and prednisolone would raise IOP further.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -589,7 +722,10 @@
   "answer_text": "",
   "explanation": "Timolol is avoided in asthma, and latanoprost can permanently darken a light coloured iris, so a topical carbonic anhydrase inhibitor (dorzolamide) is the safest choice. Acetazolamide is systemic and atropine is not an antiglaucoma drug.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -608,7 +744,11 @@
   "answer_text": "",
   "explanation": "A topical carbonic anhydrase inhibitor (dorzolamide or brinzolamide) adds to timolol, and the two are often combined in one bottle. A second beta blocker adds nothing and pilocarpine is rarely used now.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -626,7 +766,11 @@
   "answer_text": "",
   "explanation": "Progression means the target IOP has not been reached, so the IOP must be lowered further, first by adding a second drug such as a beta blocker. Twice daily latanoprost is actually less effective than once daily.",
   "key_note": "Source stem said 'automated tonometry'; corrected to automated perimetry.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -645,7 +789,12 @@
   "answer_text": "",
   "explanation": "Filtration surgery is indicated when IOP stays uncontrolled despite maximal tolerated medical (and laser) treatment, or the patient cannot comply with or tolerate drops.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -667,7 +816,13 @@
   "answer_text": "",
   "explanation": "Beta blockers act on beta receptors of the ciliary epithelium to reduce aqueous secretion. Prostaglandins increase uveoscleral outflow and osmotic agents shrink the vitreous.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -685,7 +840,11 @@
   "answer_text": "",
   "explanation": "Betaxolol is cardioselective (beta 1), so it has much less bronchospastic effect than the non-selective timolol, levobunolol and carteolol, though it is still used cautiously.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -703,7 +862,11 @@
   "answer_text": "",
   "explanation": "Systemic absorption of timolol through the nasolacrimal mucosa causes beta blockade: bronchospasm, bradycardia, heart block and hypotension.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -721,7 +884,10 @@
   "answer_text": "",
   "explanation": "Timolol is a non-selective beta blocker; blocking beta 2 receptors in the bronchi causes bronchospasm, so it is contraindicated in asthma and COPD.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -739,7 +905,10 @@
   "answer_text": "",
   "explanation": "Latanoprost, a prostaglandin F2 alpha analogue, relaxes the ciliary muscle and remodels its extracellular matrix, increasing uveoscleral outflow.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -757,7 +926,10 @@
   "answer_text": "",
   "explanation": "Travoprost is a prostaglandin analogue, and these drugs act mainly by increasing uveoscleral outflow. Pilocarpine increases trabecular outflow, while timolol and dorzolamide reduce production.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -775,7 +947,11 @@
   "answer_text": "",
   "explanation": "Latanoprost darkens the iris by increasing melanin production within existing melanocytes, not by increasing their number. It is an ester prodrug activated by corneal esterases and can cause CME and herpes reactivation.",
   "key_note": "One paper key marked E (reactivation of herpetic keratitis); correct is C: herpes reactivation is a recognised effect, while melanocyte number does not increase.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -792,7 +968,10 @@
   "answer_text": "",
   "explanation": "Prostaglandin analogues cause hypertrichosis: longer, thicker, darker lashes, along with iris darkening and periocular pigmentation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -811,7 +990,11 @@
   "answer_text": "",
   "explanation": "Prostaglandin analogues increase melanin in iris stromal melanocytes, causing permanent iris darkening; unilateral use produces heterochromia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -830,7 +1013,12 @@
   "answer_text": "",
   "explanation": "Pilocarpine contracts the ciliary muscle, which pulls on the scleral spur and opens the trabecular meshwork, increasing trabecular outflow. Miosis is what helps in angle closure, not in open angle glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -848,7 +1036,11 @@
   "answer_text": "",
   "explanation": "Pilocarpine is a muscarinic agonist, so systemic absorption gives cholinergic effects: sweating, salivation, lacrimation, bronchospasm and diarrhoea. The other options are anticholinergic effects.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -866,7 +1058,11 @@
   "answer_text": "",
   "explanation": "Cholinergic stimulation increases gut motility, causing diarrhoea and colic rather than constipation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -884,7 +1080,11 @@
   "answer_text": "",
   "explanation": "Pilocarpine causes ciliary muscle spasm (accommodative spasm), inducing extra myopia and blurred distance vision, most troublesome in young patients. Retinal detachment is a rare risk in myopes but would not be the usual cause of blur.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -901,7 +1101,10 @@
   "answer_text": "",
   "explanation": "Acetazolamide inhibits carbonic anhydrase in the ciliary epithelium, reducing bicarbonate and so aqueous secretion. It is given orally or intravenously.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -919,7 +1122,11 @@
   "answer_text": "",
   "explanation": "Acetazolamide causes paraesthesia with metabolic acidosis and potassium loss; potassium supplements (potassium chloride) are given with it to limit these effects.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -937,7 +1144,12 @@
   "answer_text": "",
   "explanation": "Acetazolamide, dorzolamide and brinzolamide are sulfonamide derivatives and can cause cross-sensitivity reactions, including Stevens Johnson syndrome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -955,7 +1167,11 @@
   "answer_text": "",
   "explanation": "Prostaglandin analogues can worsen intraocular inflammation and cause or aggravate cystoid macular oedema, especially in pseudophakic eyes, so they are avoided here.",
   "key_note": "Miotics are also avoided in active uveitis; prostaglandin analogues are the best answer because of the cystoid macular oedema.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -973,7 +1189,11 @@
   "answer_text": "",
   "explanation": "The IOP rise depends on steroid potency, dose, duration and individual response; potent drops like dexamethasone raise IOP most. It usually appears after 2 to 6 weeks and is usually reversible on stopping.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -994,7 +1214,15 @@
   "answer_text": "",
   "explanation": "Prolonged topical steroid reduces trabecular outflow and causes a secondary open angle glaucoma with field loss. A family history of POAG makes a person a steroid responder, but the steroid is the cause here.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1012,7 +1240,10 @@
   "answer_text": "",
   "explanation": "VKC patients often misuse steroid drops. Raised IOP with disc cupping and field loss is glaucoma, not just ocular hypertension, which would have a normal disc and fields.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1031,7 +1262,11 @@
   "answer_text": "",
   "explanation": "Grey white flakes on the anterior lens capsule and pupil margin are the hallmark of pseudoexfoliation; the material clogs the trabecular meshwork and causes a secondary open angle glaucoma.",
   "figure": "",
-  "key_note": ""
+  "key_note": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1050,7 +1285,12 @@
   "answer_text": "",
   "explanation": "Uveitis causes open angle glaucoma (trabeculitis, cells blocking the meshwork, steroids), angle closure with pupil block (seclusio pupillae) or without it (peripheral anterior synechiae), and chronic inflammation can cause rubeosis. Pseudoexfoliation is an unrelated age related deposition disease.",
   "key_note": "Paper keys were split (some marked A neovascular, one B); correct is D: pseudoexfoliation is not caused by uveitis, whereas chronic inflammation is a recognised cause of rubeosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1068,7 +1308,11 @@
   "answer_text": "",
   "explanation": "Annular posterior synechiae (seclusio pupillae) block aqueous flow through the pupil, causing iris bombe and secondary angle closure. Trabecular blockage by inflammatory cells and peripheral anterior synechiae also occur.",
   "key_note": "Question is imperfect because angle mechanisms (trabeculitis, inflammatory cells, peripheral anterior synechiae) also occur; pupillary block is the classic expected answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1086,7 +1330,11 @@
   "answer_text": "",
   "explanation": "Buphthalmos (congenital glaucoma) has a stretched globe with a characteristically deep anterior chamber. Angle closure, malignant glaucoma and phacomorphic glaucoma all have shallow chambers.",
   "key_note": "Question is imperfect: a Morgagnian (hypermature) cataract also tends to have a deep chamber with phacolytic glaucoma; buphthalmos is the best answer as the classic deep chamber condition.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1104,7 +1352,10 @@
   "answer_text": "",
   "explanation": "A swollen intumescent lens causes phacomorphic angle closure, and a hypermature lens leaks proteins causing phacolytic glaucoma. Early cataract types do not cause glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1122,7 +1373,12 @@
   "answer_text": "",
   "explanation": "A swollen intumescent lens pushes the iris forward, causing secondary angle closure in that eye only. The deep chamber in the other eye distinguishes it from primary angle closure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1140,7 +1396,11 @@
   "answer_text": "",
   "explanation": "This is phacomorphic glaucoma: the swollen lens causes pupil block and iris bombe, closing the angle. Because a lens problem causes it, it is a secondary angle closure glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1158,7 +1418,11 @@
   "answer_text": "",
   "explanation": "An absent red reflex in an elderly patient points to a mature swollen cataract, which pushes the iris forward and causes acute secondary angle closure (phacomorphic glaucoma) with a fixed dilated pupil and a stony hard eye.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1175,7 +1439,10 @@
   "answer_text": "",
   "explanation": "In phacolytic glaucoma lens proteins leak through the intact capsule of a mature or hypermature cataract and, with the macrophages that engulf them, block an open trabecular meshwork. Phacomorphic glaucoma has a closed angle.",
   "key_note": "One copy of this paper marked A (phacomorphic glaucoma); correct is B: an open angle with lens material in the chamber is phacolytic glaucoma.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1193,7 +1460,11 @@
   "answer_text": "",
   "explanation": "Rupture of the lens capsule releases lens proteins, which excite inflammation and block the meshwork with inflammatory cells and lens matter (phacoanaphylactic or phacotoxic glaucoma). Phacolytic glaucoma, by contrast, comes from leakage through an intact capsule.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1211,7 +1482,11 @@
   "answer_text": "",
   "explanation": "Retinal ischaemia in proliferative diabetic retinopathy releases VEGF, causing rubeosis iridis; fibrovascular tissue then covers and closes the angle, giving neovascular glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1228,7 +1503,10 @@
   "answer_text": "",
   "explanation": "Neovascular glaucoma typically develops about 3 months (hence 100 day glaucoma) after an ischaemic central retinal vein occlusion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1247,7 +1525,10 @@
   "answer_text": "",
   "explanation": "In buphthalmos the raised IOP stretches the globe, thinning the sclera so the uvea shows through blue, and corneal oedema makes the large cornea hazy. Megalocornea is large but clear with normal IOP.",
   "key_note": "One source printed the diameter as 24 mm (a misprint); 14 mm is used here.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1265,7 +1546,11 @@
   "answer_text": "",
   "explanation": "Raised IOP in infancy stretches the elastic globe, so the eye and cornea are large and the anterior chamber is deep.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1283,7 +1568,11 @@
   "answer_text": "",
   "explanation": "Enlargement of the corneal diameter is the cardinal sign of congenital glaucoma: more than 12 mm before 1 year is suspicious and 13 mm after 1 year is diagnostic. IOP measured under anaesthesia is unreliable because anaesthetics lower it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1301,7 +1590,11 @@
   "answer_text": "",
   "explanation": "Parents usually notice large or cloudy eyes with watering, photophobia and blepharospasm. Infants cannot report vision loss, and IOP needs measurement.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1319,7 +1612,12 @@
   "answer_text": "",
   "explanation": "These signs suggest congenital glaucoma, so the IOP must be measured, usually by examination under anaesthesia along with corneal diameter, gonioscopy and disc assessment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1337,7 +1635,11 @@
   "answer_text": "",
   "explanation": "Primary congenital glaucoma is due to angle maldevelopment, so treatment is always surgical (goniotomy or trabeculotomy). Drugs only lower IOP temporarily before surgery, and miotics are useless.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1355,7 +1657,11 @@
   "answer_text": "",
   "explanation": "Goniotomy is the procedure of choice only when the cornea is clear, because the angle must be seen through it. With a hazy cornea the angle cannot be visualised, so trabeculotomy (opening Schlemm's canal from outside) is done.",
   "key_note": "Paper keys marked A (goniotomy); correct is C per Jatoi: goniotomy needs a clear cornea, and trabeculotomy is done when the cornea is hazy, as here.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1374,7 +1680,12 @@
   "answer_text": "",
   "explanation": "Alpha 2 agonists such as brimonidine cross the immature blood brain barrier and can cause CNS depression, bradycardia and apnoea in infants, so they are contraindicated under 2 years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1392,7 +1703,10 @@
   "answer_text": "",
   "explanation": "Normal IOP in the population is about 10-21 mmHg (mean around 16 mmHg). A pressure above 21 mmHg is regarded as raised, though not every eye above this develops glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1410,7 +1724,10 @@
   "answer_text": "",
   "explanation": "IOP rises a little with systemic blood pressure but not in proportion to it. IOP is higher lying down than standing, rises with Valsalva, and in Japanese populations it actually falls with age.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1428,7 +1745,10 @@
   "answer_text": "",
   "explanation": "Glaucoma is an optic neuropathy with death of retinal ganglion cells and their axons, seen as thinning of the nerve fibre layer and cupping of the disc. Photoreceptors are spared, unlike in retinitis pigmentosa.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1446,7 +1766,10 @@
   "answer_text": "",
   "explanation": "An arcuate (Bjerrum) scotoma follows the arcuate nerve fibre bundles and is the classic glaucomatous field defect, caused by loss of retinal ganglion cells and their axons. Optic nerve compression gives central or hemianopic defects instead.",
   "key_note": "Source showed a field plot; stem reworded by reviewer to describe the arcuate defect.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -1464,7 +1787,10 @@
   "answer_text": "",
   "explanation": "Glaucoma is defined by characteristic optic disc cupping with matching field loss; raised IOP is the main risk factor but is not essential, as normal tension glaucoma shows. Raised IOP without disc or field damage is ocular hypertension.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1484,7 +1810,10 @@
   "answer_text": "",
   "explanation": "POAG is the most common type of all glaucomas and its prevalence rises steeply with age. Pigmentary glaucoma typically affects young myopic men, and angle recession follows blunt trauma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1502,7 +1831,10 @@
   "answer_text": "",
   "explanation": "In POAG the angle is open but outflow resistance is increased in the trabecular meshwork (loss of trabecular cells and extracellular deposits). The rise in IOP is slow and painless, and the field loss it causes is permanent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1520,7 +1852,10 @@
   "answer_text": "",
   "explanation": "IOP rises in POAG because outflow through the trabecular meshwork is reduced, not because more aqueous is made. Disc cupping, field defects and raised IOP form the classic triad.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1538,7 +1873,10 @@
   "answer_text": "",
   "explanation": "POAG by definition has IOP above 21 mmHg at least in one eye; glaucomatous damage with IOP of 21 mmHg or less is normal tension glaucoma. The other statements describe POAG correctly.",
   "key_note": "Fifth option added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1557,7 +1895,10 @@
   "answer_text": "",
   "explanation": "POAG causes painless, slowly progressive loss of vision of insidious onset, which is why it is called the silent thief of sight. Many patients have no complaint until much field is lost, but when they do present it is with gradual visual deterioration; pain and haloes suggest angle closure.",
   "key_note": "One source paper had four options with 'Floaters haloes' combined; separated here. 'No symptoms' is true of early disease, but Jatoi lists painless gradual visual loss as the presenting symptom, so the paper key B is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1575,7 +1916,10 @@
   "answer_text": "",
   "explanation": "Chronic open angle glaucoma and cataract both produce painless, gradual visual loss in older people, so glaucoma is missed unless IOP, disc and fields are checked. Unlike cataract, glaucomatous loss is irreversible.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1593,7 +1937,10 @@
   "answer_text": "",
   "explanation": "Purulent discharge indicates conjunctivitis or infection, not glaucoma. Raised IOP, disc cupping, scotomas and eventually tunnel vision are all glaucomatous features.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1611,7 +1958,10 @@
   "answer_text": "",
   "explanation": "The arcuate (Bjerrum) scotoma follows the arcuate nerve fibre bundles and is typical of glaucoma. Central and centrocaecal scotomas suggest optic neuritis or toxic neuropathy, and altitudinal defects suggest ischaemic optic neuropathy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1629,7 +1979,10 @@
   "answer_text": "",
   "explanation": "Gonioscopy uses a mirrored contact lens to view the angle and decide whether it is open or closed. Tonometry measures pressure and perimetry assesses function, but neither shows the angle.",
   "key_note": "Fifth option added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1647,7 +2000,11 @@
   "answer_text": "",
   "explanation": "With raised IOP and suspicious cupping, demonstrating a glaucomatous field defect on automated perimetry completes the diagnostic triad and explains his missed road signs. OCT supports the structural assessment, and pachymetry only refines the IOP reading.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1665,7 +2022,10 @@
   "answer_text": "",
   "explanation": "Perimetry maps the functional damage of glaucoma and is the standard way to stage it and follow progression. Central corneal thickness only corrects the IOP reading, and macular OCT is not the main test for glaucomatous damage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1683,7 +2043,10 @@
   "answer_text": "",
   "explanation": "Biometry measures axial length and keratometry for IOL power calculation before cataract surgery and adds nothing to glaucoma assessment. Tonometry, disc examination, pupils (for RAPD) and fields are all needed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1701,7 +2064,10 @@
   "answer_text": "",
   "explanation": "Fluorescein angiography studies retinal and choroidal circulation (for example diabetic retinopathy or CNV) and has no role in confirming POAG. Tonometry, gonioscopy, perimetry and optic nerve head OCT are the core glaucoma work-up.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1719,7 +2085,10 @@
   "answer_text": "",
   "explanation": "Progression is followed by structure (disc photographs, OCT of the nerve fibre layer) and function (perimetry), with tonometry to check the target pressure is maintained. Gonioscopy confirms the angle type but does not track optic nerve damage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1738,7 +2107,10 @@
   "answer_text": "",
   "explanation": "This is POAG (raised IOP, open angles, field loss), and a topical beta blocker such as timolol is a standard first drug when a prostaglandin analogue is not offered. Atropine and tropicamide are mydriatics and Alcaine is only a topical anaesthetic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1756,7 +2128,10 @@
   "answer_text": "",
   "explanation": "Treatment of POAG is lifelong, so it is started after baseline IOP, disc and field assessment, which also sets the target pressure. A single raised IOP reading alone does not mandate treatment, and IV mannitol is for acute angle closure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1774,7 +2149,10 @@
   "answer_text": "",
   "explanation": "Antimetabolites (mitomycin C, 5-fluorouracil) are applied during trabeculectomy to reduce scarring of the bleb; they are not IOP-lowering drugs. Mannitol and acetazolamide can lower IOP in any glaucoma in the short term.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1792,7 +2170,10 @@
   "answer_text": "",
   "explanation": "Carbonic anhydrase inhibitors (acetazolamide, dorzolamide) reduce bicarbonate and hence aqueous secretion by the ciliary epithelium. Miotics increase trabecular outflow, prostaglandins increase uveoscleral outflow, and hyperosmotics dehydrate the vitreous.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1813,7 +2194,11 @@
   "answer_text": "",
   "explanation": "Timolol is a non-selective beta blocker; enough is absorbed systemically from eye drops to cause bronchospasm in asthmatics. Betaxolol is relatively cardioselective and safer, though still used with caution.",
   "key_note": "Some source versions also listed betaxolol, which is relatively safer but not ideal; timolol (non-selective) is the clear contraindication.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1831,7 +2216,10 @@
   "answer_text": "",
   "explanation": "Tingling of the fingers, toes and around the mouth is the commonest early side effect of acetazolamide. Renal stones, hypokalaemia and rarely blood dyscrasias occur with longer use.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1849,7 +2237,10 @@
   "answer_text": "",
   "explanation": "Prostaglandins are vasodilators: they increase vascular permeability, break down the blood aqueous barrier and cause miosis and conjunctival hyperaemia. Increased uveoscleral outflow is the basis of their glaucoma use.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1868,7 +2259,11 @@
   "answer_text": "",
   "explanation": "Pilocarpine is a cholinergic (muscarinic) agonist that contracts the sphincter pupillae, causing miosis, and pulls the peripheral iris away from the angle. It also causes ciliary spasm (accommodation), the opposite of cycloplegia.",
   "figure": "",
-  "key_note": ""
+  "key_note": "",
+  "years": [
+   "2023",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1886,7 +2281,10 @@
   "answer_text": "",
   "explanation": "Pilocarpine constricts the pupil and pulls the iris away from the trabecular meshwork, opening a narrow angle. Phenylephrine, cyclopentolate and atropine dilate the pupil and can precipitate angle closure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1904,7 +2302,10 @@
   "answer_text": "",
   "explanation": "YAG laser iridotomy relieves pupil block in angle closure and does nothing for an open angle. POAG is treated with drugs, laser trabeculoplasty or trabeculectomy.",
   "key_note": "Fifth option added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1924,7 +2325,13 @@
   "answer_text": "",
   "explanation": "Trabeculectomy, a guarded filtration operation draining aqueous to a subconjunctival bleb, is the standard surgery for POAG uncontrolled on medication. Goniotomy and trabeculotomy are operations for congenital glaucoma, and tube shunts are reserved for failed or high-risk cases.",
   "figure": "",
-  "key_note": ""
+  "key_note": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1942,7 +2349,10 @@
   "answer_text": "",
   "explanation": "YAG laser capsulotomy opens a thickened posterior capsule after cataract surgery and has no IOP-lowering role. The other procedures all treat glaucoma.",
   "key_note": "Option E printed as 'Trabeculotomy with antimetabolites' in the source; corrected to trabeculectomy, with which antimetabolites are used.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1960,7 +2370,10 @@
   "answer_text": "",
   "explanation": "Overfiltration drains too much aqueous and makes the anterior chamber shallow, not deep. Bleb leak, shallow chamber, malignant (aqueous misdirection) glaucoma and infection are recognised early complications.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1978,7 +2391,10 @@
   "answer_text": "",
   "explanation": "A shallow anterior chamber (with short axial length and anteriorly placed lens) is the key anatomical predisposition to primary angle closure. A hypermature cataract causes secondary (phacolytic, open angle) glaucoma, not primary angle closure.",
   "key_note": "A blue circle on the paper marked E (Hypermature cataract) while the handwritten key was C; correct is C, as lens-induced glaucoma is secondary, not primary.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1996,7 +2412,10 @@
   "answer_text": "",
   "explanation": "A mid-dilated pupil increases iris-lens contact (pupil block) and bunches the peripheral iris into a narrow angle, closing it. This is why the angle depth is assessed before dilating older hypermetropic patients.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2014,7 +2433,10 @@
   "answer_text": "",
   "explanation": "Ischaemia of the sphincter pupillae leaves the pupil fixed, semi-dilated and vertically oval. A festooned pupil is seen when posterior synechiae of uveitis are partly broken by dilation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2032,7 +2454,10 @@
   "answer_text": "",
   "explanation": "With closed angles, the IOP rise comes from blockage of the meshwork by peripheral iris, synechiae or a membrane; by definition an open angle is not the mechanism. This is the basic distinction between open and closed angle glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2050,7 +2475,10 @@
   "answer_text": "",
   "explanation": "In suspected acute angle closure the urgent test is tonometry, with slit lamp examination; biometry (axial length for IOL power) is a pre-cataract measurement with no role in the emergency. B-scan can help if the fundus cannot be seen.",
   "key_note": "Keratometry is also a pre-cataract IOL measurement with no role in the acute attack; biometry (the paper key) is kept as the best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2068,7 +2496,10 @@
   "answer_text": "",
   "explanation": "Intravenous mannitol raises blood osmolality and draws water out of the vitreous, giving the fastest and largest fall in IOP. Pilocarpine works only after the pressure has started to fall, and atropine would worsen the attack.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2086,7 +2517,11 @@
   "answer_text": "",
   "explanation": "Intravenous acetazolamide is the first-line systemic treatment of acute angle closure. Here mannitol is unsafe because the volume load can precipitate pulmonary oedema in heart failure, and oral glycerine raises blood sugar in diabetes.",
   "key_note": "One paper keyed B (IV mannitol), and one version had topical pilocarpine instead of the IV carbonic anhydrase inhibitor option; correct is C, because hyperosmotics are contraindicated with heart failure and glycerine with diabetes.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2105,7 +2540,10 @@
   "answer_text": "",
   "explanation": "Pilocarpine constricts the pupil and pulls the iris off the angle, and is given alongside systemic acetazolamide in acute angle closure. Atropine and homatropine dilate the pupil and would worsen the block.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2124,7 +2562,10 @@
   "answer_text": "",
   "explanation": "Nd:YAG laser peripheral iridotomy creates the same iris opening as surgical iridectomy without opening the eye, and is now the routine choice. Laser trabeculoplasty is used for open angle glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2143,7 +2584,11 @@
   "answer_text": "",
   "explanation": "Peripheral iridectomy (or laser iridotomy) relieves pupil block, which is the mechanism of primary angle closure. It has no role in open angle or congenital glaucoma, where the problem lies in the meshwork.",
   "figure": "",
-  "key_note": ""
+  "key_note": "",
+  "years": [
+   "2023",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -2161,7 +2606,10 @@
   "answer_text": "",
   "explanation": "Laser peripheral iridotomy relieves pupil block and is the standard definitive treatment after an attack of angle closure with a largely open angle, with the fellow eye treated too. Lens extraction is an option when a significant cataract is present, but early lens changes alone do not require it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2181,7 +2629,11 @@
   "answer_text": "",
   "explanation": "Retinal ischaemia releases VEGF, causing new vessels on the iris and angle with a fibrovascular membrane that closes the angle. Ischaemic CRVO typically causes this at about 3 months (the 100-day glaucoma).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -2200,7 +2652,10 @@
   "answer_text": "",
   "explanation": "Panretinal photocoagulation destroys ischaemic retina, removing the VEGF drive and causing the new vessels to regress. Anti-VEGF injections act quickly but temporarily, and IOP drops only control pressure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2218,7 +2673,10 @@
   "answer_text": "",
   "explanation": "An intumescent cataract swells, shallowing the anterior chamber and closing the angle (phacomorphic glaucoma). Hypermature cataracts instead cause open angle phacolytic glaucoma.",
   "key_note": "Option A printed as 'Intumescent hyper mature'; reworded to intumescent mature cataract.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2237,7 +2695,10 @@
   "answer_text": "",
   "explanation": "Miotics such as pilocarpine increase vascular permeability and inflammation and promote posterior synechiae, so they are avoided in uveitis. Steroids and cycloplegics treat the inflammation, while beta blockers and CAIs lower IOP.",
   "key_note": "One paper keyed D (Topical corticosteroid); correct is B, as topical steroids are the mainstay of treating the inflammation while pilocarpine worsens it.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2258,7 +2719,15 @@
   "answer_text": "",
   "explanation": "The triad of epiphora, photophobia and blepharospasm with enlarged hazy corneas (buphthalmos) is classic primary congenital glaucoma. Nasolacrimal obstruction causes watering without photophobia or corneal enlargement, and CHED gives cloudy corneas of normal size.",
   "key_note": "A merged variant had one paper key on congenital nasolacrimal duct blockage; correct is primary congenital glaucoma: enlarged hazy corneas and globes mean congenital glaucoma.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -2278,7 +2747,11 @@
   "answer_text": "",
   "explanation": "In congenital glaucoma the stretched cornea splits Descemet's membrane; the healed breaks are horizontal or curvilinear Haab's striae. Forceps injury causes vertical or oblique breaks, and keratoconus gives Vogt's striae.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -2296,7 +2769,10 @@
   "answer_text": "",
   "explanation": "Raised pressure in the elastic infant eye stretches the cornea, which enlarges (megalocornea, not microcornea) and tears Descemet's membrane. The globe elongates, so axial length is increased.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2315,7 +2791,10 @@
   "answer_text": "",
   "explanation": "Primary congenital glaucoma is bilateral in about 70% and its treatment is always surgical, goniotomy being the procedure of choice when the cornea is clear. The eyeball enlarges only until about 3 years of age, while the sclera is still elastic.",
   "figure": "",
-  "key_note": ""
+  "key_note": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2334,7 +2813,10 @@
   "answer_text": "",
   "explanation": "Congenital glaucoma is treated surgically, and goniotomy (incising the abnormal angle tissue) is the procedure of choice when the cornea is clear; trabeculotomy is preferred when corneal haze prevents a view. Medical therapy is only temporary.",
   "key_note": "One source version also offered trabeculotomy and medical therapy; goniotomy is the procedure of choice in Jatoi, with trabeculotomy used when the cornea is hazy.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2352,7 +2834,10 @@
   "answer_text": "",
   "explanation": "When goniotomy fails to control pressure, or the enlarging cornea becomes hazy, trabeculotomy (opening Schlemm's canal into the anterior chamber from outside) is the next angle procedure. Drops are only a temporary measure in congenital glaucoma.",
   "key_note": "Some surgeons repeat goniotomy once before moving on; the paper key C (trabeculotomy) is kept as the standard next step.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2370,7 +2855,10 @@
   "answer_text": "",
   "explanation": "Suspected congenital glaucoma is assessed by corneal diameter, IOP, gonioscopy and disc cupping, and the regurgitation test excludes nasolacrimal obstruction. Colour vision cannot be tested reliably in an infant and does not help diagnosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2388,6 +2876,9 @@
   "answer_text": "",
   "explanation": "Strictly unilateral severe periorbital pain waking a man at the same time each night, with tearing and restlessness, in bouts lasting weeks, is cluster headache. Subacute angle closure causes haloes and blurring in dim light, and the eye would show a narrow angle.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  }
 ]

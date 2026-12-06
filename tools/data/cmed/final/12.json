@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Excel gives 0.5 to 2 kg of waste per bed per day in large Pakistani hospitals, of which only 0.1 to 0.5 kg (roughly a quarter) is risk waste; Pakistani hospital surveys usually quote about 1.5 to 2 kg per bed per day.",
   "key_note": "Not marked in the source paper; answer by reviewer. Excel's range (0.5 to 2 kg/bed/day) spans options A to C; C (1.5 to 2 kg) is the usual Pakistani survey figure and the upper large-hospital value, so it is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "Inertization mixes waste (mainly pharmaceutical) with cement and lime before disposal. Most hospital waste (about 75 to 90%) is non-risk and can go with municipal waste, while risk waste must be segregated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,10 @@
   "answer_text": "",
   "explanation": "Under the Pakistan colour coding, small quantities of pharmaceutical waste are crushed and placed in the yellow bag with other risk waste; large quantities are returned to the supplier. Blue is for non-risk waste.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -71,7 +80,12 @@
   "answer_text": "",
   "explanation": "Anatomical (pathological) waste is best destroyed by incineration. Autoclaving, microwave and chemical treatment are inadequate for anatomical waste, and landfill is not acceptable for recognisable body parts.",
   "key_note": "One paper copy marked B (Chemical treatment); correct is D: chemical disinfection is for liquid waste and is unsuitable for anatomical waste.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -89,7 +103,10 @@
   "answer_text": "",
   "explanation": "Incineration (especially rotary kiln) handles infectious, pathological and pharmaceutical waste. Wet and dry thermal methods and microwaves are unsuitable for anatomical and pharmaceutical waste.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -107,7 +124,10 @@
   "answer_text": "",
   "explanation": "A good incinerator burns waste almost completely, is preferably double chambered (pyrolytic) with wet scrubbers, and its emissions must be safe.",
   "key_note": "Question is flawed: option E is also incorrect, since incinerators work at about 800 to 1200 degrees Celsius; A is kept as the paper key.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -125,7 +145,10 @@
   "answer_text": "",
   "explanation": "Burning chlorinated plastics (PVC) releases dioxins and furans, so they must not be incinerated or burnt in the open. They are disinfected by autoclaving or chemicals and then shredded for recycling or disposal.",
   "key_note": "Not marked in the source paper; answer by reviewer. Source typo 'plastic waves' corrected.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -143,7 +166,10 @@
   "answer_text": "",
   "explanation": "Chemical disinfection is most suitable for liquid waste such as blood, urine, stools and hospital sewage; after treatment it can go to the sewer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -160,6 +186,9 @@
   "answer": "E",
   "explanation": "Segregation at source keeps the small hazardous fraction (about 15-20%) apart from general waste, so only that part needs costly special treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

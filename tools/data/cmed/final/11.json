@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Ground water is rain water that has percolated into the ground and is tapped by wells and springs from aquifers. Rivers are surface water.",
   "key_note": "Flawed item: streams (E) are also surface water; rivers (A) is the keyed answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,14 @@
   "answer_text": "",
   "explanation": "A deep well taps the water-bearing stratum below the first impervious layer, so its water is purer and its supply more constant. Shallow wells tap subsoil water above the first impervious layer.",
   "key_note": "One student's pen circle marked B (above the impervious stratum); correct is A, as in the printed keys.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -53,7 +63,10 @@
   "answer_text": "",
   "explanation": "A well should be sited at least 15 m (50 feet) from any source of contamination such as a latrine. Shallow wells tap water above the first impervious layer, are liable to pollution and often dry up in summer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -71,7 +84,10 @@
   "answer_text": "",
   "explanation": "A sanitary well has a lining, a parapet wall about 70-75 cm above ground, a platform sloping outwards to a drain, a cover and a hand pump, and lies at least 15 m from contamination. Private buckets and an open top contaminate the water.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -91,7 +107,13 @@
   "answer_text": "",
   "explanation": "Temporary hardness is due to calcium and magnesium bicarbonates and is removed by boiling or Clark's lime method. Sulphates and chlorides of calcium and magnesium cause permanent hardness.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -110,7 +132,12 @@
   "answer_text": "",
   "explanation": "Calcium bicarbonate causes temporary hardness, removed by boiling. Sulphates and chlorides of calcium and magnesium cause permanent hardness, removed by sodium carbonate or the base exchange (permutit) process.",
   "key_note": "A variant asked which salt causes temporary hardness with these same options; one paper keyed A (magnesium sulphate), correct is D, calcium bicarbonate.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -130,7 +157,12 @@
   "answer_text": "",
   "explanation": "The optimum storage period for river water is 10-14 days. Longer storage allows algae and other plant growth that gives bad taste and odour.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -148,7 +180,10 @@
   "answer_text": "",
   "explanation": "In a rapid sand filter plant alum is added (coagulation), dispersed by rapid mixing, slowly stirred to form floc (flocculation), allowed to settle (sedimentation) and then filtered. Disinfection follows filtration.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -166,7 +201,11 @@
   "answer_text": "",
   "explanation": "Alum (aluminium sulphate) is the usual coagulant; it forms a floc of aluminium hydroxide that traps suspended matter and bacteria. Chlorine is used later for disinfection, not coagulation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -184,7 +223,10 @@
   "answer_text": "",
   "explanation": "The alum dose for coagulation is 5-40 mg/L depending on turbidity. A rapid sand filter needs skilled operation, needs little space, is cleaned by back washing, and has no vital layer, which belongs to the slow sand filter.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -204,7 +246,12 @@
   "answer_text": "",
   "explanation": "The vital layer (Schmutzdecke, zoogleal or biological layer) forms on the sand bed of the slow sand filter within a few days; this is called ripening of the filter.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -223,7 +270,11 @@
   "answer_text": "",
   "explanation": "The zoogleal (vital) layer is the heart of the slow sand filter: it removes organic matter, holds back bacteria and oxidises ammoniacal nitrogen to nitrates. This is why it is called a biological filter.",
   "key_note": "Marked D in one paper; another copy was unmarked.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -242,7 +293,11 @@
   "answer_text": "",
   "explanation": "The vital layer removes organic matter, holds back bacteria and oxidises ammoniacal nitrogen into nitrates. It is a biological straining layer, not a chemical coagulant or disinfectant.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -260,7 +315,10 @@
   "answer_text": "",
   "explanation": "Break point is reached when the chlorine demand of the water is met (ammonia and chloramines destroyed); any chlorine added beyond it appears as free residual chlorine.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -278,7 +336,10 @@
   "answer_text": "",
   "explanation": "Residual chlorine protects water against recontamination during storage and distribution. Chlorine has no effect on spores and little on cysts and ova.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -299,7 +360,12 @@
   "answer_text": "",
   "explanation": "The minimum recommended free residual chlorine is 0.5 mg/L after a contact period of one hour; the correct chlorine dose is the chlorine demand plus this 0.5 mg/L. Higher levels give an unpleasant chlorinous taste.",
   "key_note": "Some papers asked for the 'maximum allowable' level; standard teaching (Excel, Park) is 0.5 mg/L free residual chlorine after 1 hour, as all keyed copies marked. Some copies printed 0.5 mg/L as '5 mg/L' (corrected by hand), and one had 0.05 mg/L circled, which is wrong.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -318,7 +384,13 @@
   "answer_text": "",
   "explanation": "Bleaching powder (about 33% available chlorine) is cheap, easily available and effective for well disinfection. Potassium permanganate is a poor disinfectant and no longer recommended.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -336,7 +408,10 @@
   "answer_text": "",
   "explanation": "First calculate the volume of water in the well, then the bleaching powder needed (Horrock's test), then make a paste and solution of the powder, and finally pour it into the well, allow 1 hour contact and test for residual chlorine.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -354,7 +429,10 @@
   "answer_text": "",
   "explanation": "The double pot chlorinator, filled with bleaching powder and sand and lowered into the well, releases chlorine steadily for about 2-3 weeks. It is used in emergencies and epidemics when continuous chlorination is needed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -372,7 +450,10 @@
   "answer_text": "",
   "explanation": "Boiling for 5-10 minutes is a simple, cheap and reliable household method that kills bacteria, viruses, cysts and ova. Rapid and slow sand filters are large scale methods.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -390,7 +471,10 @@
   "answer_text": "",
   "explanation": "Coliforms are present in very large numbers in the human intestine, so even slight faecal contamination is detectable. They are easy to detect, survive longer than most pathogens, and are not all faecal or pathogenic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -409,7 +493,10 @@
   "answer_text": "",
   "explanation": "Nitrate is converted to nitrite in the infant gut, which oxidises haemoglobin to methaemoglobin (blue baby syndrome). The WHO guideline value for nitrate is 50 mg/L.",
   "key_note": "Source printed the level as 50 mg/ml; corrected to 50 mg/L, the WHO nitrate guideline value.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -427,7 +514,10 @@
   "answer_text": "",
   "explanation": "Run-off from fertilised agricultural land raises nitrates and nitrites in water; nitrites indicate active pollution and can cause methaemoglobinaemia in infants. The other options do not make water unfit at the levels seen from farmland.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -445,7 +535,10 @@
   "answer_text": "",
   "explanation": "Drinking water is the main source of fluoride; endemic fluorosis occurs where water fluoride exceeds about 1.5 mg/L, with skeletal fluorosis at higher levels.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -463,7 +556,11 @@
   "answer_text": "",
   "explanation": "Fluoride at about 0.5-0.8 mg/L in water protects against dental caries; deficiency (below 0.5 mg/L) is associated with high caries rates.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -481,7 +578,10 @@
   "answer_text": "",
   "explanation": "Fluoridation of the public water supply to about 0.5-0.8 mg/L is the community measure for preventing dental caries.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -500,7 +600,13 @@
   "answer_text": "",
   "explanation": "Hepatitis B is a blood-borne and sexually transmitted infection. Polio, amoebiasis, giardiasis and ascariasis spread by the faeco-oral route through contaminated water and food.",
   "key_note": "Papers asked 'which is not water-borne', 'which is blood-borne' or 'which spreads perinatally (modified Bradley classification)' with the same options; the answer is always hepatitis B.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -520,7 +626,13 @@
   "answer_text": "",
   "explanation": "Sewage is waste water containing human excreta (faeces and urine) together with sullage. Sullage is waste water from kitchens and bathrooms without excreta, and sludge is the solids settled during treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -538,7 +650,10 @@
   "answer_text": "",
   "explanation": "A sewer is the underground pipe or conduit that carries sewage. Sewage is the waste water itself.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -556,7 +671,11 @@
   "answer_text": "",
   "explanation": "Sludge is the solid matter that settles at the bottom of a septic tank or sedimentation tank, where it is digested anaerobically. Scum is the floating layer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -575,7 +694,12 @@
   "answer_text": "",
   "explanation": "BOD is the oxygen absorbed by a sewage sample over 5 days at 20 C for aerobic breakdown of organic matter by living organisms (aerobic bacteria). It measures the strength of sewage; chemical oxygen demand measures chemically oxidisable matter.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -593,7 +717,10 @@
   "answer_text": "",
   "explanation": "The aeration tank is the heart of the activated sludge process: sewage mixed with activated sludge is aerated so that aerobic bacteria oxidise the organic matter.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -611,7 +738,12 @@
   "answer_text": "",
   "explanation": "Anaerobic decomposition of organic refuse in a landfill produces biogas (landfill gas), which is mainly methane with carbon dioxide and is combustible.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -629,7 +761,10 @@
   "answer_text": "",
   "explanation": "Dry air is about 78% nitrogen, 21% oxygen and 0.03-0.04% carbon dioxide.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -648,7 +783,11 @@
   "answer_text": "",
   "explanation": "Atmospheric pressure is measured with a barometer (Fortin's mercury or aneroid). A konimeter measures dust in air and a capnometer measures carbon dioxide.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -666,7 +805,10 @@
   "answer_text": "",
   "explanation": "Normal atmospheric pressure at sea level is 760 mmHg (1 atmosphere); it falls with altitude.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -684,7 +826,10 @@
   "answer_text": "",
   "explanation": "Low oxygen pressure at altitude causes fluid loss and stimulates erythropoietin, raising haematocrit (haemoconcentration and polycythaemia). Acute mountain sickness is a disease, not a physiological adaptation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -702,7 +847,10 @@
   "answer_text": "",
   "explanation": "Headache, fatigue, breathlessness and vomiting after rapid ascent above about 2,500 m are typical of acute mountain sickness due to hypoxia. Caisson disease follows rapid decompression in divers.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -720,7 +868,10 @@
   "answer_text": "",
   "explanation": "Carbon monoxide, from incomplete combustion of fuels, is the most common and widely distributed air pollutant; vehicle exhaust contains 4-12% CO. It binds haemoglobin to form carboxyhaemoglobin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -738,7 +889,10 @@
   "answer_text": "",
   "explanation": "Motor vehicle exhaust is the major source of air pollution in towns and cities, releasing carbon monoxide, hydrocarbons, nitrogen oxides and particulates.",
   "key_note": "Keyed A in one paper, unmarked in another; fossil fuel (B) overlaps with A, but automobile exhaust is the standard textbook answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -756,7 +910,10 @@
   "answer_text": "",
   "explanation": "In temperature inversion a warm air layer lies over cooler ground air, trapping smoke and fog near the ground as smog (for example the London smog of 1952). Lack of air movement contributes, but inversion is the key factor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -774,7 +931,10 @@
   "answer_text": "",
   "explanation": "Replacement means substituting a polluting process or fuel with a cleaner one. Containment prevents escape of pollutants at source, and dilution disperses them, for example by tall chimneys or green belts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -794,7 +954,12 @@
   "answer_text": "",
   "explanation": "Chlorofluorocarbons release chlorine in the stratosphere, which destroys ozone; the ozone layer normally filters harmful ultraviolet radiation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -812,7 +977,11 @@
   "answer_text": "",
   "explanation": "Mitigation means tackling the cause: reducing greenhouse gas emissions by clean energy. Urban planning against heat (D) is adaptation, and the UV options relate to ozone depletion, not greenhouse gases.",
   "key_note": "One student's pen circle marked D (urban planning); the paper key is A, which is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -830,7 +999,10 @@
   "answer_text": "",
   "explanation": "Natural ventilation depends on wind, diffusion and inequality of temperature; cross-ventilation through opposite windows and doors is its main form. Exhaust, plenum, balanced ventilation and air conditioning are mechanical methods.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -848,7 +1020,10 @@
   "answer_text": "",
   "explanation": "Windows should be at least one fifth (20%) of the floor area and doors and windows together two fifths (40%) of the floor area.",
   "key_note": "Source marked both A and C; correct is C (2/5 of floor area), as per Excel and Park.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -866,7 +1041,10 @@
   "answer_text": "",
   "explanation": "Housing standards allow two persons per room (one room for 2, two rooms for 3, three rooms for 5 persons); more than this is overcrowding.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -884,7 +1062,10 @@
   "answer_text": "",
   "explanation": "The minimum floor area for one person is about 50 sq ft (Excel gives 50-100 sq ft per person), and 120 sq ft for two persons. Less than 50 sq ft per person is overcrowding.",
   "key_note": "Debatable item: Excel gives 50-100 sq ft per person and Park's overcrowding table counts 70-90 sq ft as one person; the paper key B (minimum standard) is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -902,7 +1083,10 @@
   "answer_text": "",
   "explanation": "Set back is the open space left all around the house for light and ventilation; about one third of the plot may be built in rural areas and two thirds in urban areas.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -920,7 +1104,10 @@
   "answer_text": "",
   "explanation": "Set back is the open space immediately surrounding the house, kept for light and ventilation. Residential environment is the wider WHO term for the house together with its surroundings and community services.",
   "key_note": "Ambiguous wording: 'residential environment' (B) also includes surroundings; the paper key C is kept as the specific term for the open space around the building.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -938,7 +1125,10 @@
   "answer_text": "",
   "explanation": "Rural housing standards include at least two living rooms, a separate kitchen with a paved sink, a sanitary latrine and a sanitary well within a quarter mile. Window area is required to be about one fifth (20%) of floor area, not 30%.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -957,7 +1147,12 @@
   "answer_text": "",
   "explanation": "At 105 dB workers already showing hearing damage need immediate personal protection with earplugs or earmuffs, which cut exposure by 15-30 dB. Audiometry only detects damage, and awareness alone does not reduce exposure.",
   "key_note": "Both paper keys marked D; note that engineering control at source (B) ranks higher in the hierarchy of controls, but D is the accepted exam key for immediate protection.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -976,7 +1171,11 @@
   "answer_text": "",
   "explanation": "Sterilisation destroys all microorganisms including spores. Disinfection kills most pathogens but not necessarily spores.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -995,7 +1194,11 @@
   "answer_text": "",
   "explanation": "An antiseptic is applied to living tissues such as skin or wounds to inhibit or kill microorganisms. Disinfectants are used on inanimate objects.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1013,7 +1216,10 @@
   "answer_text": "",
   "explanation": "Heat-sensitive delicate instruments such as laparoscopes and their optics are sterilised by low temperature methods like ethylene oxide gas. Autoclaving and dry heat can damage them, and alcohol or boiling only disinfect.",
   "key_note": "The paper key marked A (autoclave) with a query; correct is C, low temperature ethylene oxide sterilisation for heat-sensitive instruments.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1030,7 +1236,10 @@
   "answer": "C",
   "explanation": "A shallow well taps water above the first impervious layer, while a deep well goes through the first impervious layer and draws water from the stratum lying between the first and second impervious layers.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1047,7 +1256,13 @@
   "answer": "E",
   "explanation": "Slow sand filtration is a method of large-scale (community) purification. Household methods include boiling, chlorine tablets, bleaching powder, iodine, potassium permanganate and domestic filters.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1064,7 +1279,10 @@
   "answer": "E",
   "explanation": "The biological benefit of storage is a drop of about 90% in total bacterial count in the first 5-7 days, one of its greatest benefits. Oxidation of organic matter during storage is aerobic, not anaerobic, and long storage encourages algae rather than inhibiting it.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1081,7 +1299,10 @@
   "answer": "E",
   "explanation": "Storage acts as natural sedimentation: about 90% of suspended impurities settle by gravity within 24 hours. Storage also reduces bacteria and oxidises organic matter, but nitrates rise rather than fall.",
   "key_note": "Flawed question: A and B also occur during storage; the source key E (physical benefit, settling of suspended impurities) is retained.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1098,7 +1319,10 @@
   "answer": "A",
   "explanation": "Chlorine acts best at about pH 7, so a markedly abnormal pH (here 4.0) is the variable singled out in the stem. Contact time (1 hour), dose and sulphides were all adequate.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1115,7 +1339,10 @@
   "answer": "A",
   "explanation": "A free residual chlorine of 0.5 mg/L after one hour is needed to protect against recontamination; 0.01 mg/L is far too low. pH 6.5 is favourable and the other interfering factors were absent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1132,7 +1359,10 @@
   "answer": "D",
   "explanation": "WHO requires that E. coli (or thermotolerant coliforms) must not be detectable in any 100 ml sample of drinking water. Total coliforms are allowed in a small proportion of distribution samples (not more than 5% of samples in a year), so A is too strict.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1149,7 +1379,10 @@
   "answer": "D",
   "explanation": "Coliform organisms, especially E. coli, are the indicators of faecal contamination of water and point to a water-borne outbreak. Nitrates only suggest past organic pollution.",
   "key_note": "The paper had A (Nitrates) marked with a question mark; correct is D: coliforms indicate faecal contamination.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1166,7 +1399,10 @@
   "answer": "A",
   "explanation": "Free and albuminoid ammonia indicate recent organic pollution, nitrites indicate partly oxidised matter, and nitrates indicate past (old) pollution.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1183,7 +1419,10 @@
   "answer": "D",
   "explanation": "Nitrates are the end product of oxidation of organic matter, so they indicate past (remote) pollution, whereas ammonia indicates recent pollution.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1200,7 +1439,10 @@
   "answer": "C",
   "explanation": "Optimal fluoride is about 0.5-1.0 mg/L (WHO 0.7-1.2 mg/L); below 0.5 mg/L caries increase, and above 1.5 mg/L dental fluorosis appears.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1217,7 +1459,10 @@
   "answer": "A",
   "explanation": "Fluoride above 1.5 mg/L causes dental fluorosis (mottled enamel) and above 3-4 mg/L skeletal fluorosis; defluoridation is by the Nalgonda technique.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1234,7 +1479,10 @@
   "answer": "C",
   "explanation": "Mottled enamel is the sign of dental fluorosis from excess fluoride in water, whereas fluoride deficiency causes dental caries.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1251,7 +1499,11 @@
   "answer": "A",
   "explanation": "Sullage is waste water without human excreta. Sewage contains human excreta, sludge is the settled solid matter and a sewer is the pipe that carries sewage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1268,7 +1520,10 @@
   "answer": "A",
   "explanation": "The biological film sloughed from a trickling filter settles in the secondary sedimentation tank as humus sludge, usually just called humus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1285,7 +1540,10 @@
   "answer": "A",
   "explanation": "Sanitary disposal of sewage prevents contamination of water and soil and so breaks transmission of faeco-oral diseases. The other options are individual medical interventions, not environmental measures.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1302,7 +1560,10 @@
   "answer": "A",
   "explanation": "The 3Rs are Reduce, Reuse and Recycle, in that order of preference, to cut down the amount of waste that needs disposal.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1319,7 +1580,10 @@
   "answer": "A",
   "explanation": "Source reduction (reduce) sits at the top of the waste hierarchy because it prevents waste from being created. Recycling deals with waste already produced, and burning, disposal and dumping are the least preferred.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1336,7 +1600,10 @@
   "answer": "C",
   "explanation": "Breakdown of organic refuse, for example in composting and landfills, is a biological process done by bacteria and fungi.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1354,7 +1621,11 @@
   "answer": "D",
   "explanation": "Landfill gas is roughly half methane and half carbon dioxide, produced by methanogenic bacteria. Methane is flammable, so it can be recovered as energy, and it is a potent greenhouse gas.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1371,7 +1642,10 @@
   "answer": "A",
   "explanation": "Dump sites and landfills release methane, hydrogen sulphide, smoke from burning and particulate matter, which cause respiratory illness. Water contamination by leachate mainly causes gastrointestinal and toxic effects.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1389,7 +1663,11 @@
   "answer": "C",
   "explanation": "Openings placed on opposite walls allow air to flow straight through the room, which is cross ventilation, the most effective form of natural ventilation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1406,7 +1684,10 @@
   "answer": "C",
   "explanation": "In occupied, poorly ventilated rooms oxygen falls and carbon dioxide, temperature, humidity and bacterial count rise while air becomes stagnant. Relative humidity increases, it does not decrease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1423,7 +1704,10 @@
   "answer": "B",
   "explanation": "Green belts dilute polluted air before it reaches residential areas, so they are a dilution measure. Containment prevents escape of pollutants, and replacement substitutes a cleaner process or fuel.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1440,7 +1724,10 @@
   "answer": "B",
   "explanation": "Incomplete burning of coal in a closed room produces carbon monoxide, which binds haemoglobin over 200 times more strongly than oxygen and causes hypoxic confusion, memory loss and coma.",
   "key_note": "The paper had E (Nitrogen dioxide) written; correct is B: coal fires indoors cause carbon monoxide poisoning.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1459,7 +1746,12 @@
   "answer": "A",
   "explanation": "Carbon dioxide is the main man-made greenhouse gas, contributing more than half of the enhanced greenhouse effect, because of the huge amounts released by burning fossil fuels.",
   "key_note": "Strictly, water vapour is the most abundant greenhouse gas, but it is not offered; carbon dioxide is the best answer, as all keys marked.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1476,7 +1768,10 @@
   "answer": "E",
   "explanation": "GWP compares heat trapping per molecule with CO2 (GWP 1): methane is about 25-30, nitrous oxide about 300, and CFCs thousands. CO2 contributes most overall only because of its sheer quantity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1493,7 +1788,10 @@
   "answer": "B",
   "explanation": "The greenhouse effect is the natural trapping of heat by atmospheric gases; the resulting rise in global temperature from increased CO2 is global warming.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1510,7 +1808,10 @@
   "answer": "A",
   "explanation": "Forests are carbon sinks that absorb CO2 by photosynthesis; cutting and burning them reduces uptake and releases stored carbon.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1527,7 +1828,10 @@
   "answer": "B",
   "explanation": "Trees take up CO2 by photosynthesis, so afforestation lessens the greenhouse effect. Ozone depletion is caused by CFCs, which trees do not remove.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1544,7 +1848,10 @@
   "answer": "A",
   "explanation": "Accumulating greenhouse gases cause global warming and climate change, with heat waves, altered rainfall and crop losses. Ozone thinning mainly increases UV-related skin cancer and cataract.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1561,7 +1868,10 @@
   "answer": "A",
   "explanation": "Global warming increases heat waves and heat-related illness such as heat stroke. Skin cancer is linked to ozone depletion, and the others are nutritional problems.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1578,7 +1888,10 @@
   "answer": "A",
   "explanation": "The Kyoto Protocol (1997) set targets for greenhouse gas emissions. Montreal deals with ozone-depleting substances, Basel with hazardous waste movement and Stockholm with persistent organic pollutants.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1595,7 +1908,11 @@
   "answer": "B",
   "explanation": "Ozone is triatomic oxygen (O3); the stratospheric ozone layer absorbs harmful ultraviolet radiation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1612,7 +1929,11 @@
   "answer": "D",
   "explanation": "In heat stroke the heat-regulating mechanism fails and body temperature rises very high (107-110 degree F) with hot dry skin, delirium and coma; in heat hyperpyrexia it is around 106 degree F.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1629,7 +1950,10 @@
   "answer": "B",
   "explanation": "Heat stroke is an emergency of failed heat regulation; the patient must be cooled rapidly in an ice-water bath until rectal temperature falls below about 103 degree F. Antipyretics do not work because the hypothalamic set point is not raised.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1646,7 +1970,10 @@
   "answer": "B",
   "explanation": "The human ear hears 20-20,000 Hz; below 20 Hz is infrasound and above 20,000 Hz is ultrasound. The range narrows with age.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1665,7 +1992,12 @@
   "answer": "C",
   "explanation": "About 85 dB is well tolerated by most people; auditory fatigue appears around 90 dB and permanent hearing loss with repeated exposure around 100 dB.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1682,7 +2014,10 @@
   "answer": "D",
   "explanation": "140 dB is the threshold of pain, at which mechanical damage to the ear begins; noise above 160 dB may rupture the tympanic membrane.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1699,7 +2034,10 @@
   "answer": "C",
   "explanation": "WHO recommends daytime outdoor noise of no more than 55 dB(A) in residential areas to prevent serious annoyance; the night-time limit is lower, about 45 dB.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1716,7 +2054,10 @@
   "answer": "A",
   "explanation": "Chronic traffic noise disturbs sleep and acts as a stressor causing irritability and raised blood pressure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1733,7 +2074,10 @@
   "answer": "B",
   "explanation": "Noise acts as a non-specific stressor releasing catecholamines, so chronic exposure raises blood pressure. Tinnitus and hearing loss are auditory effects.",
   "key_note": "Source had four options; option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1750,7 +2094,10 @@
   "answer": "A",
   "explanation": "Long-term community noise above about 65-70 dB acts as a physiological stressor and is linked with hypertension and ischaemic heart disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1767,7 +2114,11 @@
   "answer": "E",
   "explanation": "Applied to living skin, alcohol acts as an antiseptic. The same agent used on surfaces or instruments is called a disinfectant, and it is not a sterilant because it does not kill spores.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1784,6 +2135,9 @@
   "answer": "C",
   "explanation": "Sanitary excreta disposal breaks the faeco-oral cycle at its source and is the most durable long-term preventive measure; boiling water is a short-term household measure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

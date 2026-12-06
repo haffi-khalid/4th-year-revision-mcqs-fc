@@ -14,7 +14,10 @@
   "answer": "B",
   "explanation": "Photophobia is discomfort or pain on exposure to light, typical of corneal disease and anterior uveitis because light-induced iris movement irritates the inflamed tissues.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -32,7 +35,10 @@
   "answer": "C",
   "explanation": "Ciliary congestion is a violet flush around the limbus from the deep anterior ciliary vessels, seen in iridocyclitis, keratitis and acute angle closure. Conjunctivitis gives superficial congestion maximal at the fornices, and posterior segment inflammation gives a white eye.",
   "key_note": "One version listed bacterial keratitis as well, which also causes ciliary congestion; the cleaner version with a single correct option is used.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -50,7 +56,10 @@
   "answer": "E",
   "explanation": "Ciliary congestion reflects inflammation of the cornea, iris or ciliary body, as in keratitis, corneal ulcer, anterior uveitis and acute angle closure. Nodular scleritis gives a localised, deep, immobile red nodule over the sclera rather than a circumcorneal flush.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -67,7 +76,10 @@
   "answer": "E",
   "explanation": "A macular hole is a posterior segment disease that causes central distortion and loss of vision in a white, quiet eye. The other options all inflame the anterior segment and produce a red eye.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -84,7 +96,10 @@
   "answer": "E",
   "explanation": "Posterior scleritis involves the sclera behind the equator and typically presents with pain and visual loss in an eye that may look white. Posterior blepharitis (meibomitis) inflames the lid margin and conjunctiva, and entropion causes lash rubbing, so both give a red, irritable eye.",
   "key_note": "Paper key marked C (Posterior blepharitis); correct is E, because meibomitis does redden the lid margin and conjunctiva whereas posterior scleritis often has a white eye.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -101,7 +116,10 @@
   "answer": "B",
   "explanation": "Episcleritis causes sectoral redness with discomfort and local tenderness, and is not itchy. Spring catarrh is intensely itchy, and Jatoi lists itching, irritation and lacrimation as the symptoms of phlyctenular conjunctivitis.",
   "key_note": "Paper key marked D (Phlyctenular conjunctivitis); correct is B, since the phlycten is itchy and irritating rather than tender (Jatoi), whereas episcleritis fits painful, tender, non-itchy localised redness.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -119,6 +137,11 @@
   "answer": "C",
   "explanation": "In acute angle closure the pupil is fixed, vertically oval and mid-dilated, while in acute anterior uveitis it is small and irregular from sphincter spasm and posterior synechiae (Jatoi). Ciliary congestion and reduced vision occur in both.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024"
+  ]
  }
 ]

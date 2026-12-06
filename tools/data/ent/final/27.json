@@ -14,7 +14,10 @@
   "answer": "B",
   "explanation": "This is acute viral rhinitis (common cold), caused by viruses such as rhinovirus and adenovirus spread by droplets. Bacteria only invade secondarily, turning the discharge mucopurulent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "D",
   "explanation": "The common cold is usually self-limiting, but secondary bacterial infection can cause sinusitis, otitis media, pharyngitis, tonsillitis and lower respiratory infection. Maxillary sinusitis is the classic nasal complication.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -48,7 +54,10 @@
   "answer": "C",
   "explanation": "The common cold is treated symptomatically with rest, fluids, analgesics, antihistamines, decongestants and steam inhalation. Steroid sprays have no role in this self-limiting viral infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -66,7 +75,13 @@
   "answer": "B",
   "explanation": "Dhingra describes perverted smell with disgusting odours in the recovery phase of post-influenzal anosmia, due to misdirected regeneration of olfactory nerve fibres. Coronavirus can do the same, but influenza is the textbook answer.",
   "key_note": "Some paper marks chose A (Adenovirus); correct is B: post-influenzal olfactory neuritis is the classic cause of persistent parosmia. Coronavirus also causes post-viral parosmia, but influenza is the textbook (Dhingra) answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -85,7 +100,11 @@
   "answer": "E",
   "explanation": "Allergic rhinitis is a type I (IgE-mediated) hypersensitivity of the nasal mucosa to inhaled allergens. Vasomotor rhinitis looks similar clinically but is non-allergic and allergy tests are negative.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -102,7 +121,10 @@
   "answer": "A",
   "explanation": "Allergic rhinitis is a type I immediate hypersensitivity: allergen bridges IgE fixed on mast cells, which degranulate and release histamine and other mediators.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -119,7 +141,10 @@
   "answer": "C",
   "explanation": "Specific IgE binds to receptors on mast cells and blood basophils (sensitisation). On re-exposure the allergen cross-links this IgE, causing mast cell degranulation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -136,7 +161,10 @@
   "answer": "C",
   "explanation": "Allergic rhinitis is a type I IgE-mediated reaction in which mast cell degranulation releases histamine, leukotrienes and prostaglandins. Nasal smear eosinophils, not neutrophils, support the diagnosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -153,7 +181,10 @@
   "answer": "E",
   "explanation": "Topical nasal steroids are among the most effective drugs for allergic rhinitis. It is IgE mediated, commonly coexists with asthma, and the discharge is watery, not purulent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -170,7 +201,10 @@
   "answer": "A",
   "explanation": "Allergic rhinitis is a type I (IgE-mediated) hypersensitivity, not type II. Patients have about four times the risk of developing asthma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -187,7 +221,10 @@
   "answer": "B",
   "explanation": "Perennial allergic rhinitis is caused by allergens present all year, most often house dust mite, followed by animal dander, moulds and cockroaches. Pollens cause seasonal rhinitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -206,7 +243,12 @@
   "answer": "A",
   "explanation": "Symptoms limited to the spring pollen season with nasal and ocular itching point to seasonal allergic rhinitis (hay fever). Perennial allergic rhinitis persists all year.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -223,7 +265,10 @@
   "answer": "B",
   "explanation": "The cardinal and earliest symptom of seasonal nasal allergy is paroxysmal sneezing, often 10-20 sneezes at a time, followed by watery discharge, obstruction and itching.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -240,7 +285,10 @@
   "answer": "C",
   "explanation": "Itching of the nose and eyes, associated asthma and a strong family history of atopy are typical of allergic rhinitis. Vasomotor rhinitis lacks itching and atopic features.",
   "key_note": "Option E added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -257,7 +305,10 @@
   "answer": "C",
   "explanation": "In allergic rhinitis the nasal mucosa is pale and oedematous, often bluish, with swollen turbinates and watery discharge.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -274,7 +325,10 @@
   "answer": "B",
   "explanation": "A pale, oedematous, bluish mucosa is the typical sign of allergic rhinitis. Infective rhinitis gives a red, congested mucosa.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -291,7 +345,10 @@
   "answer": "D",
   "explanation": "Sneezing, rhinorrhoea, obstruction and nasal itching are the cardinal symptoms of allergic rhinitis. Shortness of breath means associated asthma, not rhinitis itself.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -308,7 +365,10 @@
   "answer": "C",
   "explanation": "Allergy can be associated with bilateral ethmoidal polyps, but an antrochoanal polyp is a single unilateral polyp arising from the maxillary sinus and is not a feature of allergy.",
   "key_note": "Option E added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -325,7 +385,11 @@
   "answer": "A",
   "explanation": "Skin prick tests demonstrate type I hypersensitivity to specific allergens and are used in allergic rhinitis. In vasomotor rhinitis all tests of allergy are negative.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -347,7 +411,15 @@
   "answer": "D",
   "explanation": "The skin prick test is the first-line test to confirm allergy and identify the allergen. RAST measures specific IgE in serum and is reserved for when skin testing is unsuitable, such as dermatographism or patients on antihistamines.",
   "key_note": "The paper key marked B (RAST); correct is D: Dhingra describes the skin prick test as the excellent first-line method to demonstrate the allergen. Option E added by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -364,7 +436,12 @@
   "answer": "D",
   "explanation": "RAST is an in vitro test that measures the concentration of allergen-specific IgE in the serum. RIST measures total IgE, and skin tests show the reaction in the skin rather than measuring the antibody.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -381,7 +458,10 @@
   "answer": "B",
   "explanation": "Avoidance of the allergen is the first and best measure in every form of allergic rhinitis, and is most successful when a single allergen is responsible.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -398,7 +478,12 @@
   "answer": "C",
   "explanation": "Encasing the mattress and pillow in impermeable plastic covers is the most effective mite avoidance measure. Dry dusting spreads the allergen into the air.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -417,7 +502,14 @@
   "answer": "D",
   "explanation": "Symptoms that impair work make this moderate to severe allergic rhinitis, for which intranasal corticosteroid is the most effective first-line monotherapy and does not cause sedation. First-generation antihistamines sedate, decongestants cause rebound congestion and systemic steroids have side effects.",
   "key_note": "Paper marks disagreed: some marked A (Second-generation antihistamine), one marked D; D is the best answer as intranasal steroids are first line for moderate to severe allergic rhinitis (ARIA).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -434,7 +526,10 @@
   "answer": "C",
   "explanation": "For severe symptoms, ARIA recommends combining an oral non-sedating antihistamine with an intranasal corticosteroid. Topical decongestants give only short-term relief and cause rebound congestion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -451,7 +546,10 @@
   "answer": "C",
   "explanation": "Sodium cromoglycate stabilises mast cells and prevents degranulation, so it works only if started before allergen exposure, as a prophylactic. It is not the main line of treatment; avoidance and topical steroids are.",
   "key_note": "The paper key marked E (All of the above); correct is C: cromoglycate is a prophylactic drug, not the main or universal treatment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -468,7 +566,11 @@
   "answer": "A",
   "explanation": "Dhingra lists ipratropium bromide among the drugs for allergic rhinitis: it blocks parasympathetic secretion and so controls rhinorrhoea, in both allergic and non-allergic rhinitis.",
   "key_note": "Question is flawed: ipratropium also controls watery rhinorrhoea in vasomotor rhinitis (option D); A is kept as the source key and is listed in Dhingra's allergic rhinitis treatment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -485,7 +587,10 @@
   "answer": "E",
   "explanation": "Immunotherapy needs exact identification of the allergen, repeated injections over about 3 years (costly and demanding), and carries a risk of severe systemic reactions including anaphylaxis.",
   "key_note": "Risk of anaphylaxis (B) is the most serious single problem; the source key E is kept as all listed factors limit its use.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -502,7 +607,10 @@
   "answer": "B",
   "explanation": "Topical (and short courses of systemic) corticosteroids control the hyper-reactive nasal mucosa and asthma in aspirin-sensitive patients. Analgesics such as aspirin and NSAIDs, and beta blockers, can provoke bronchospasm.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -519,7 +627,10 @@
   "answer": "C",
   "explanation": "Vasomotor rhinitis is a non-allergic, non-infective rhinitis due to autonomic imbalance, and all allergy tests are negative. It may be eosinophilic (NARES) or non-eosinophilic.",
   "key_note": "The paper key marked B (allergic process); correct is C: Dhingra defines vasomotor rhinitis as non-allergic rhinitis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -539,7 +650,12 @@
   "answer": "E",
   "explanation": "Symptoms triggered by non-specific stimuli such as temperature change, with congested hypertrophic turbinates, are typical of vasomotor rhinitis. Allergic rhinitis shows a pale, bluish mucosa with itching.",
   "key_note": "Not marked in the source paper; one recall list gave allergic rhinitis, another vasomotor rhinitis; correct is E.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -556,7 +672,10 @@
   "answer": "C",
   "explanation": "In vasomotor rhinitis, troublesome rhinorrhoea not controlled by drugs is relieved by cutting the parasympathetic secretomotor fibres to the nose (vidian neurectomy).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -573,7 +692,12 @@
   "answer": "B",
   "explanation": "Topical decongestants cause rebound congestion; the patient uses more and more drops, producing rhinitis medicamentosa.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -590,7 +714,10 @@
   "answer": "B",
   "explanation": "Topical alpha-agonist decongestants such as xylometazoline and oxymetazoline cause rebound vasodilatation when they wear off, leading to rhinitis medicamentosa.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -607,7 +734,11 @@
   "answer": "A",
   "explanation": "Long-term decongestant use leads to rebound congestion and tolerance, so the spray stops working: rhinitis medicamentosa.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -624,7 +755,10 @@
   "answer": "B",
   "explanation": "Xylometazoline is a topical alpha-agonist decongestant that should not be used for more than 5-7 days; prolonged use causes rebound congestion (rhinitis medicamentosa). Steroid and saline sprays do not.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -641,7 +775,12 @@
   "answer": "A",
   "explanation": "Ephedrine is a sympathomimetic vasoconstrictor; long-term use causes rebound congestion and turbinate hypertrophy (rhinitis medicamentosa).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -658,7 +797,10 @@
   "answer": "B",
   "explanation": "Rhinitis medicamentosa is treated by withdrawing the decongestant drops, with a short course of steroids to help weaning, and turbinate reduction only if hypertrophy persists.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -675,7 +817,10 @@
   "answer": "B",
   "explanation": "In hypertrophic rhinitis the turbinates, especially the inferior, are thickened and fibrosed, so nasal obstruction is the predominant symptom. They shrink little with vasoconstrictors.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -692,7 +837,12 @@
   "answer": "C",
   "explanation": "Hypertrophied turbinates with congested mucosa and obstruction fit hypertrophic rhinitis, which often follows long-standing rhinitis. Allergic rhinitis gives a pale bluish mucosa.",
   "key_note": "Question is imperfect: vasomotor rhinitis (E) can look similar; C is kept as the consistent source key.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -710,7 +860,14 @@
   "answer": "B",
   "explanation": "Primary atrophic rhinitis typically affects young females from puberty, with wide nasal cavities, foul crusts and epistaxis when crusts separate. A foreign body or rhinolith is usually unilateral.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -727,7 +884,11 @@
   "answer": "C",
   "explanation": "In ozaena (atrophic rhinitis) the turbinates atrophy and the bone resorbs, so the nasal cavities become roomy enough to see the posterior nasopharyngeal wall.",
   "key_note": "Option E added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -744,7 +905,13 @@
   "answer": "A",
   "explanation": "Excessive nasal surgery can cause secondary atrophic rhinitis. The foul smell makes the patient a social outcast while she herself has anosmia (merciful anosmia).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -761,7 +928,10 @@
   "answer": "D",
   "explanation": "Primary atrophic rhinitis starts around puberty and is commoner in females, so 'affects males only' is false. Epistaxis, merciful anosmia and foetor are typical.",
   "key_note": "Option E added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -778,7 +948,10 @@
   "answer": "E",
   "explanation": "In atrophic rhinitis the turbinates are atrophic, sometimes reduced to mere ridges, not hypertrophied. Obstruction is due to large crusts despite wide nasal cavities.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -795,7 +968,11 @@
   "answer": "A",
   "explanation": "25% glucose in glycerine inhibits the proteolytic organisms responsible for the foul smell. Alkaline nasal douching is used first to remove the crusts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -814,7 +991,14 @@
   "answer": "B",
   "explanation": "Young's operation closes both nostrils just inside the vestibule; after 6 months or more the mucosa may revert to normal and crusting reduces. Turbinate-reducing procedures would worsen the already wide nasal cavities.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -831,6 +1015,9 @@
   "answer": "C",
   "explanation": "In Young's operation both nostrils are closed completely just within the vestibule by raising flaps and reopened after 6 months or later, when the mucosa may revert to normal. Partial closure describes the modified Young's operation.",
   "key_note": "Source option C read 'complete closure of one nasal cavity'; reworded to match Dhingra, which states both nostrils are closed completely. Paper key C kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

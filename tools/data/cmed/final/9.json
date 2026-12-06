@@ -15,7 +15,11 @@
   "answer_text": "",
   "explanation": "The United States held the first regular national census in 1790 and has repeated it every 10 years since; England's first census was in 1801.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -33,7 +37,10 @@
   "answer_text": "",
   "explanation": "Most countries, including Pakistan, aim to hold a census every 10 years (decennial census).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -51,7 +58,11 @@
   "answer_text": "",
   "explanation": "The sixth census was held in 2017 (the fifth was in 1998); the seventh, Pakistan's first digital census, followed in 2023.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -70,7 +81,12 @@
   "answer_text": "",
   "explanation": "The census counts every person in the country at one time and gives age, sex, residence and social data, so it is the most comprehensive source of demographic data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -89,7 +105,11 @@
   "answer_text": "",
   "explanation": "In a de facto census a person is counted where he is found at the time of the census; a de jure census counts him at his usual (permanent) residence.",
   "key_note": "One paper had the handwritten key De facto but De jure circled in pen; correct is de facto, counting people where they are found.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -107,7 +127,11 @@
   "answer_text": "",
   "explanation": "A de jure census counts each person at his usual place of residence, which is what happened here; de facto counts people wherever they are found on census day.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -125,7 +149,12 @@
   "answer_text": "",
   "explanation": "These are the standard sources of health information that feed a health management information system (HMIS), used for planning and evaluating health services.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -143,7 +172,10 @@
   "answer_text": "",
   "explanation": "Contraceptive prevalence is behavioural information collected by sample surveys such as the Demographic and Health Survey; sex ratio and dependency ratio come from census age-sex counts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -162,7 +194,10 @@
   "answer_text": "",
   "explanation": "A population pyramid shows the population by age group and sex at one point in time, males on one side and females on the other.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -183,7 +218,12 @@
   "answer_text": "",
   "explanation": "Age is continuous grouped data, so the pyramid is a pair of back-to-back histograms with age class intervals on the vertical axis and population on the horizontal axis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -201,7 +241,10 @@
   "answer_text": "",
   "explanation": "By convention males are shown on the left and females on the right; children form the base and the elderly the tip.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -219,7 +262,10 @@
   "answer_text": "",
   "explanation": "Population pyramids are drawn with 5 year age groups (0-4, 5-9, 10-14 and so on).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -238,7 +284,11 @@
   "answer_text": "",
   "explanation": "Pakistan has a broad-based triangular pyramid with a very large young population; these future parents keep the population growing for decades even if fertility falls, which is population momentum.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -257,7 +307,10 @@
   "answer_text": "",
   "explanation": "A pyramid shows only age-sex structure, from which sex ratio and dependency ratio can be calculated and birth, death and longevity trends inferred; contraceptive use is behavioural survey data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -276,7 +329,10 @@
   "answer_text": "",
   "explanation": "A pyramid displays age and sex only; literacy is a social characteristic that has to come from census or survey questions.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -294,7 +350,10 @@
   "answer_text": "",
   "explanation": "Dependency ratio = (population under 15 + population 65 and above) / population 15-64 x 100; it shows the burden on the working-age group.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -312,7 +371,10 @@
   "answer_text": "",
   "explanation": "Both dependent groups, children under 15 and adults 65 and over, form the numerator and the working-age population 15-64 forms the denominator.",
   "key_note": "The paper's handwritten answer is blotted and unreadable; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -330,7 +392,10 @@
   "answer_text": "",
   "explanation": "The numerator is the dependent population, those under 15 plus those 65 and over; the denominator is the 15-64 year working-age group.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -351,7 +416,11 @@
   "answer_text": "",
   "explanation": "The denominator is the economically productive age group, 15-64 years; 0-14 and 65+ together form the numerator.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -370,7 +439,11 @@
   "answer_text": "",
   "explanation": "Sex ratio is usually expressed as males per 100 females; India is the exception, expressing it as females per 1000 males.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -388,7 +461,10 @@
   "answer_text": "",
   "explanation": "Population density is the number of persons per unit area (square kilometre or square mile).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -406,7 +482,10 @@
   "answer_text": "",
   "explanation": "Vital index = live births / deaths x 100; below 100 means deaths exceed births and the population is falling.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -424,7 +503,10 @@
   "answer_text": "",
   "explanation": "Life expectancy at birth summarises mortality at all ages and reflects overall health and socio-economic development; crude death rate is distorted by age structure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -444,7 +526,12 @@
   "answer_text": "",
   "explanation": "Natural increase is births minus deaths only; adding net migration (in-migration minus out-migration) gives the total population growth.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -463,7 +550,12 @@
   "answer_text": "",
   "explanation": "Total population change = (Births - Deaths) + (In-migration - Out-migration); options A and B add the existing population, so they give a population size, not an increase.",
   "key_note": "Paper keys disagree (A on one typed overlay; D handwritten and pen-circled elsewhere) and the question is flawed: no option gives the full balancing equation, and D is the closest intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -482,7 +574,14 @@
   "answer_text": "",
   "explanation": "Net migration = in-migration minus out-migration, the overall effect of people moving in and out; gross migration is their sum and measures turnover only.",
   "key_note": "Some paper keys marked A (Gross migration); correct is B: the combined effect is net migration (IM - OM).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -500,7 +599,11 @@
   "answer_text": "",
   "explanation": "People moving into an area for permanent residence are in-migrants (immigrants); emigration and out-migration describe people leaving.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -519,7 +622,12 @@
   "answer_text": "",
   "explanation": "Growth = (births - deaths) + (in-migration - out-migration); life expectancy is a summary of mortality, not a component of the growth equation.",
   "key_note": "One version listed social mobility (change of social class) as an option, which also has no effect on growth; that version's key was C.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -537,7 +645,10 @@
   "answer_text": "",
   "explanation": "Growth above 2% a year doubles a population in under 35 years and is described as explosive; Pakistan's growth has long been around 2%.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -555,7 +666,10 @@
   "answer_text": "",
   "explanation": "Growth rate = CBR - CDR = 42 - 31 = 11 per 1000 = 1.1% per year (ignoring migration).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -573,7 +687,12 @@
   "answer_text": "",
   "explanation": "Growth rate = CBR - CDR = 36 - 9 = 27 per 1000 = 2.7%. (One paper version used CBR 30, giving 30 - 9 = 21 per 1000 = 2.1%.)",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -593,7 +712,10 @@
   "answer_text": "",
   "explanation": "Doubling time = 70 / annual growth rate (%), the rule of 70; for example 70 / 2 = 35 years. Birth rate minus death rate gives the natural growth rate.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -615,7 +737,14 @@
   "answer_text": "",
   "explanation": "Doubling time = 70 / growth rate = 70 / 2 = 35 years; the starting population size does not matter.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -633,7 +762,10 @@
   "answer_text": "",
   "explanation": "Doubling time = 70 / 0.5 = 140 years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -651,7 +783,10 @@
   "answer_text": "",
   "explanation": "Doubling time = 70 / 0.08 = 875 years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -669,7 +804,10 @@
   "answer_text": "",
   "explanation": "Stage 1, high stationary: high births balanced by high deaths, so the population stays stationary.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -687,7 +825,10 @@
   "answer_text": "",
   "explanation": "In stage 1 both rates are high and cancel each other; low birth and low death rates mark the low stationary stage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -706,7 +847,10 @@
   "answer_text": "",
   "explanation": "In stage 2 public health measures cut the death rate while the birth rate stays high, so the population grows rapidly.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -724,7 +868,10 @@
   "answer_text": "",
   "explanation": "Falling deaths with an unchanged high birth rate define stage II, early expanding; in stage III (late expanding) the birth rate also starts to fall.",
   "key_note": "The original stem said this describes Pakistan; Pakistan is now usually placed in stage III (late expanding), but the rates described fit stage II, which the paper marked.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -742,7 +889,10 @@
   "answer_text": "",
   "explanation": "In stage 3 the death rate declines further and the birth rate also starts to fall, but births still exceed deaths so the population keeps growing.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -764,7 +914,15 @@
   "answer_text": "",
   "explanation": "Both rates falling with births still above deaths defines stage 3, late expanding, which Pakistan has entered.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "2026",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -783,7 +941,10 @@
   "answer_text": "",
   "explanation": "The stages are 1 high stationary, 2 early expanding, 3 late expanding, 4 low stationary, 5 declining.",
   "key_note": "One paper key marked C (Early expanding); correct is D: the 3rd stage is late expanding (early expanding is the 2nd).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -801,7 +962,12 @@
   "answer_text": "",
   "explanation": "CBR = live births in a year / mid-year population x 1000; it is 'crude' because the denominator includes men, children and the elderly who are not at risk of giving birth.",
   "key_note": "One paper key marked D (Specific birth rate); correct is B: births per total population is the crude birth rate.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -819,7 +985,10 @@
   "answer_text": "",
   "explanation": "CBR = 200 / 10,000 x 1000 = 20 per 1000 population.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -837,7 +1006,10 @@
   "answer_text": "",
   "explanation": "Child-woman ratio = children 0-4 years / women 15-44 (or 49) years x 1000, estimated from census data where birth registration is poor; GFR instead uses live births in a year as the numerator.",
   "key_note": "The paper key marked A (General fertility rate); correct is D: children 0-4 per 1000 women of child bearing age is the child-woman ratio.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -855,7 +1027,10 @@
   "answer_text": "",
   "explanation": "TFR = sum of the age-specific fertility rates (x 5 when 5 year age groups are used); it is the average number of children a woman would bear over her reproductive life.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -873,7 +1048,12 @@
   "answer_text": "",
   "explanation": "TFR is free of the age-sex structure of the population and gives the completed family size, so it is the best single measure of fertility; CBR is the crudest.",
   "key_note": "One paper key marked Crude birth rate; correct is Total fertility rate.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -892,7 +1072,11 @@
   "answer_text": "",
   "explanation": "TFR is the average number of children a woman would have by the end of her reproductive years, so it approximates completed family size (about 3.2 in Pakistan).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -910,7 +1094,12 @@
   "answer_text": "",
   "explanation": "NRR counts daughters and allows for mortality; GRR counts daughters assuming no mortality. NRR of 1 corresponds roughly to the two-child norm.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -928,7 +1117,10 @@
   "answer_text": "",
   "explanation": "NRR adjusts for the death of some girls before or during their reproductive years; all the other fertility measures ignore mortality.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -947,7 +1139,14 @@
   "answer_text": "",
   "explanation": "CDR = deaths in a year / mid-year population x 1000; the mid-year population estimates the average population at risk over the year.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -966,7 +1165,10 @@
   "answer_text": "",
   "explanation": "That is the definition of crude death rate; case fatality uses the number of cases and proportional mortality uses total deaths as denominator.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -984,7 +1186,10 @@
   "answer_text": "",
   "explanation": "Deaths from one cause per mid-year population (x 1000 or 100,000) is a cause-specific death rate; crude death rate counts deaths from all causes.",
   "key_note": "The paper key marked A (Crude death rate); correct is C: deaths from a single cause over the mid-year population give a cause-specific death rate.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1002,7 +1207,10 @@
   "answer_text": "",
   "explanation": "Proportional mortality = deaths from a cause / total deaths x 100; a cause-specific death rate would use the mid-year population as denominator.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1020,7 +1228,10 @@
   "answer_text": "",
   "explanation": "Any group's deaths as a percentage of all deaths is a proportional mortality rate; the classic example is Swaroop's index (deaths at 50 years and over).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1038,7 +1249,11 @@
   "answer_text": "",
   "explanation": "Crude rates are distorted by different age structures; age standardization removes this confounding and gives a single comparable rate.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1056,7 +1271,10 @@
   "answer_text": "",
   "explanation": "SMR = observed / expected deaths x 100 = 9 / 7 x 100 = 128.6, about 129; above 100 means the occupation carries excess mortality.",
   "key_note": "The paper key marked D (5); correct is E: 9 / 7 x 100 = 129.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1076,7 +1294,14 @@
   "answer_text": "",
   "explanation": "IMR uses live births in the same year as denominator; live births plus stillbirths is the denominator for perinatal mortality.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1094,7 +1319,10 @@
   "answer_text": "",
   "explanation": "IMR = 200 / 4000 x 1000 = 50 per 1000 live births.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1112,7 +1340,10 @@
   "answer_text": "",
   "explanation": "Neonatal deaths (first 28 days) = 50 + 150 = 200; NMR = 200 / 4000 x 1000 = 50 per 1000 live births.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1130,7 +1361,11 @@
   "answer_text": "",
   "explanation": "The neonatal period is the first 28 days (4 weeks) of life; the first 7 days are the early neonatal period.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1149,7 +1384,12 @@
   "answer_text": "",
   "explanation": "Death within the first 7 days is early neonatal; it is also counted in perinatal and infant mortality, but early neonatal is the most specific category.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1168,7 +1408,11 @@
   "answer_text": "",
   "explanation": "Early neonatal is the first 7 days and late neonatal from day 7 to day 28; post neonatal is from 28 days to 1 year.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1187,7 +1431,11 @@
   "answer_text": "",
   "explanation": "A fetal death after 28 weeks of gestation is a stillbirth, and perinatal mortality includes stillbirths plus early neonatal deaths; neonatal and infant rates count only live-born babies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1205,7 +1453,10 @@
   "answer_text": "",
   "explanation": "The perinatal period runs from 28 weeks of gestation to the first 7 days after birth, so it includes both late fetal deaths and early neonatal deaths.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1224,7 +1475,11 @@
   "answer_text": "",
   "explanation": "MMR = maternal deaths / total live births in the same year x 100,000; 100,000 is the multiplier, not the denominator.",
   "key_note": "The paper key marked D (1000 live births); correct is A: the denominator is total live births, and MMR is expressed per 100,000 live births.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1242,7 +1497,10 @@
   "answer_text": "",
   "explanation": "MMR = maternal deaths / live births x 100,000 = 10 / 1000 x 100,000 = 1000 per 100,000 live births; the 200 infant deaths are irrelevant here.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1259,7 +1517,10 @@
   "answer": "B",
   "explanation": "Crude death rates depend on age structure: developing countries have a large share of infants and young children, who have very high mortality there, which raises the crude rate.",
   "key_note": "Poorly framed item: a young population usually lowers the crude death rate; the paper key B is kept because the point tested is that crude rates reflect age structure.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1276,7 +1537,10 @@
   "answer": "E",
   "explanation": "In the fifth (declining) stage the birth rate falls below the death rate, so the population shrinks, as in some European countries.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1293,6 +1557,9 @@
   "answer": "C",
   "explanation": "Doubling time is about 70 divided by the growth rate in percent: 70 / 3.5 = 20 years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

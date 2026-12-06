@@ -14,7 +14,10 @@
   "answer": "E",
   "explanation": "A foreign body lodged in the sulcus subtarsalis under the upper lid scratches the cornea with every blink, producing a characteristic pattern of vertical linear corneal abrasions. Always evert the upper lid when these are seen.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -32,7 +35,12 @@
   "answer": "B",
   "explanation": "Minor tangential trauma from a towel, fingernail or twig typically causes a corneal epithelial abrasion, which presents with pain, severe watering and photophobia. A lid skin abrasion would not cause severe watering.",
   "key_note": "One paper key marked C (Abrasion of the eyelids); correct is B: severe watering after a brushing injury indicates a corneal epithelial abrasion.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -50,7 +58,10 @@
   "answer": "A",
   "explanation": "Fluorescein stains any area where the corneal epithelium is missing bright green under cobalt blue light, confirming a corneal abrasion. Rose bengal stains devitalised cells, and the other tests assess tear production and drainage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -67,7 +78,10 @@
   "answer": "C",
   "explanation": "A corneal abrasion is treated with a topical antibiotic such as chloramphenicol to prevent infection while the epithelium heals, with a cycloplegic for comfort if needed. Repeated topical anaesthetic (amethocaine) delays healing and must never be prescribed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -84,7 +98,11 @@
   "answer": "A",
   "explanation": "Ultraviolet light from a welding arc causes photokeratitis: bilateral punctate epithelial erosions that appear 6 to 10 hours after exposure with pain, watering and redness. A foreign body would usually be unilateral.",
   "key_note": "Source papers marked two options, A (Corneal erosions) and C (Foreign body); correct is A: bilateral symptoms after welding indicate ultraviolet keratitis with punctate corneal erosions.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -101,7 +119,14 @@
   "answer": "E",
   "explanation": "Ultraviolet light reflected from snow at high altitude causes snow blindness: photokeratitis with punctate epithelial keratitis, ciliary congestion and sunburn-like lid erythema. Dry eye does not cause lid erythema with ciliary congestion in this setting.",
   "key_note": "Most paper keys marked B (Dry eyes); correct is E: lid erythema with punctate keratitis at a snowbound high-altitude post is classic ultraviolet keratitis (snow blindness).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -118,7 +143,10 @@
   "answer": "A",
   "explanation": "Blunt trauma commonly tears the iris root or anterior ciliary body vessels, causing hyphaema. Hypopyon suggests infection, and perforation or a metallic foreign body result from sharp or high-velocity injuries.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -135,7 +163,10 @@
   "answer": "C",
   "explanation": "Blunt trauma can tear the sphincter, detach the iris root (iridodialysis), or rarely tear the whole iris away (traumatic aniridia), and releases pigment. Congenital heterochromia is present from birth and is not caused by injury.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -152,7 +183,10 @@
   "answer": "B",
   "explanation": "Iridodialysis is dehiscence of the iris from the ciliary body at its root, producing a D-shaped pupil and a peripheral black gap. If exposed in the palpebral aperture it causes uniocular diplopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -169,7 +203,11 @@
   "answer": "B",
   "explanation": "Diplopia that persists with the other eye closed (uniocular) comes from inside the eye; an iridodialysis acts as a second pupil and produces it. A blow-out fracture restricts eye movement and causes binocular diplopia.",
   "key_note": "Some paper copies marked C (orbital fracture); correct is B: uniocular diplopia after blunt trauma is due to iridodialysis, whereas orbital fracture gives binocular diplopia.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -185,7 +223,10 @@
   "answer": "B",
   "explanation": "Hyphaema is blood in the anterior chamber, usually from a tear in the iris root or anterior ciliary body after blunt trauma. Hypopyon is pus (inflammatory cells) in the anterior chamber.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -202,7 +243,10 @@
   "answer": "A",
   "explanation": "Hyphaema means blood in the anterior chamber, which settles inferiorly with a fluid level when the patient sits up. Blood in the vitreous is vitreous haemorrhage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -219,7 +263,12 @@
   "answer": "E",
   "explanation": "A small (grade I) hyphaema with a clear cornea is managed conservatively with rest, head elevation, topical steroids, a cycloplegic and pressure-lowering drops if needed; most clear spontaneously. Surgical washout is reserved for uncontrolled IOP or corneal blood staining.",
   "key_note": "One paper key marked D (Topical steroids); correct is E: steroids are part of routine hyphaema treatment, while immediate surgical drainage is not indicated for a small hyphaema.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -236,7 +285,10 @@
   "answer": "C",
   "explanation": "This is a traumatic hyphaema with traumatic iritis (circumlimbal injection and aqueous cells); topical steroids reduce inflammation and the risk of rebleeding. NSAIDs are avoided because they impair platelet function, and paracentesis is only for uncontrolled IOP or corneal staining.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -253,7 +305,10 @@
   "answer": "A",
   "explanation": "Bed rest with the head elevated lets the blood settle inferiorly and reduces the risk of secondary haemorrhage, which is most likely in the first week. Strenuous activity must be avoided.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -270,7 +325,10 @@
   "answer": "A",
   "explanation": "Raised IOP in hyphaema is first treated medically with topical beta blockers and oral or topical carbonic anhydrase inhibitors. Anterior chamber washout is reserved for IOP that stays uncontrolled (for example 50 mmHg or more for over 5 days) or corneal blood staining.",
   "key_note": "Paper key marked D (anterior chamber paracentesis); correct is A: surgery is indicated only when medical treatment fails to control the IOP. Source stem referred to \"this patient\"; reworded to stand alone.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -287,7 +345,11 @@
   "answer": "E",
   "explanation": "Secondary glaucoma from red cells blocking the trabecular meshwork is the key complication, and it is the raised pressure that causes both corneal blood staining and optic nerve damage. Treatment of hyphaema is aimed at controlling this pressure.",
   "key_note": "Paper keys marked D (Blood staining of the cornea); correct is E: corneal blood staining is itself a consequence of the secondary glaucoma, which is the main target of treatment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -306,7 +368,10 @@
   "answer": "B",
   "explanation": "Vossius ring is a circle of iris pigment on the anterior lens capsule after blunt trauma. A golden brown corneal ring is the Kayser-Fleischer ring, and an epithelial iron line is seen in keratoconus (Fleischer ring).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -323,7 +388,10 @@
   "answer": "B",
   "explanation": "Blunt trauma forces the cornea and iris backwards, stamping pupillary pigment onto the anterior lens capsule as a ring. Glaukomflecken, not a Vossius ring, follow acute congestive glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -340,7 +408,10 @@
   "answer": "A",
   "explanation": "Blunt trauma can damage the lens capsule and fibres, producing a traumatic (often rosette-shaped) cataract that appears as leukocoria. Hyphaema looks red, and retinoblastoma is not caused by trauma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -357,7 +428,10 @@
   "answer": "B",
   "explanation": "Berlin's oedema (commotio retinae) is grey-white cloudy swelling of the outer retina from contrecoup injury after blunt trauma. It usually resolves within about 6 weeks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -375,7 +449,11 @@
   "answer": "C",
   "explanation": "Commotio retinae usually resolves spontaneously within weeks, but when severe oral corticosteroids are the expected answer to reduce retinal oedema. Antibiotics have no role in a closed globe injury.",
   "key_note": "One copy was not marked. Commotio retinae usually needs no treatment; oral steroids are the best of the options given and match the paper keys.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -392,7 +470,10 @@
   "answer": "E",
   "explanation": "Blunt trauma causes retinal tears, dialysis at the ora serrata, detachment and vitreous haemorrhage. Pigmentary retinal dystrophy (retinitis pigmentosa) is an inherited disease, not a traumatic one.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -409,7 +490,10 @@
   "answer": "C",
   "explanation": "A relative afferent pupillary defect after trauma indicates traumatic optic neuropathy (or very extensive retinal damage). Media opacities such as vitreous haemorrhage or cataract do not cause an RAPD, and sphincter damage gives an efferent defect.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -426,7 +510,10 @@
   "answer": "B",
   "explanation": "A tear between the longitudinal and circular muscles of the ciliary body (angle recession) can cause chronic glaucoma months or years later, especially when more than half the angle is involved. The other options appear at the time of injury.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -443,7 +530,12 @@
   "answer": "E",
   "explanation": "Severe bilateral visual loss with normal pupillary reactions and a normal eye examination points to cortical blindness from bilateral occipital lobe damage, because the pupillary pathway leaves before the lateral geniculate body. Optic neuropathy would affect the pupils.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -462,7 +554,10 @@
   "answer": "B",
   "explanation": "In severe trauma with opaque media, B-scan ultrasound shows vitreous haemorrhage, retinal detachment and posterior foreign bodies when the fundus cannot be seen. Ophthalmoscopy and angiography need clear media; if an open globe is suspected the probe is applied very gently, and CT is used to localise metallic foreign bodies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -480,7 +575,14 @@
   "answer": "C",
   "explanation": "A soft eye after trauma suggests an open globe, and forcing the lids open can extrude intraocular contents. The eye must be examined safely, under sedation or general anaesthesia, so that any wound can be repaired without delay.",
   "key_note": "One copy had conflicting marks (circle on D, dot on C); correct is C: a suspected open globe in an uncooperative child needs examination under anaesthesia, not waiting.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -498,7 +600,11 @@
   "answer": "D",
   "explanation": "With an open globe the eye is protected by a rigid shield (no pressure patch) and no drops or ointment are put in, because any pressure or medication can enter the eye or cause extrusion of contents. The patient is given systemic antibiotics and taken for primary repair.",
   "key_note": "Paper keys disagreed: some marked A (Blunt ocular trauma) or B (Chemical injuries); correct is D: shielding without topical medication is the rule for penetrating (open globe) injury, whereas chemical injury needs immediate irrigation.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -515,7 +621,11 @@
   "answer": "A",
   "explanation": "Small, self-sealing corneal wounds with a formed anterior chamber can be managed with a bandage contact lens. Larger or leaking wounds with a shallow or flat chamber need suturing.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -532,7 +642,10 @@
   "answer": "D",
   "explanation": "A leaking wound (Seidel positive) with a flat anterior chamber must be closed watertight with fine 10/0 nylon corneal sutures and the chamber reformed. Only small self-sealing wounds with a formed chamber can be left alone or managed with a bandage contact lens.",
   "key_note": "Paper key marked B (leave it alone); correct is D: a collapsed anterior chamber with an actively leaking wound requires primary corneal suturing with 10/0 nylon.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -549,7 +662,10 @@
   "answer": "C",
   "explanation": "Contaminated objects such as stones, soil and vegetable matter carry organisms into the eye and have the highest risk of endophthalmitis. High-velocity metallic fragments are heated and relatively sterile.",
   "key_note": "Paper key marked A (Iron); correct is C: a contaminated stone carries a much higher infection risk than a hot, relatively sterile metallic fragment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -566,7 +682,10 @@
   "answer": "A",
   "explanation": "Hammering metal on metal (chisel and hammer) throws off tiny high-velocity steel fragments that penetrate the eye, often with a very small entry wound. Iron and steel make up about 90% of intraocular foreign bodies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -583,7 +702,10 @@
   "answer": "C",
   "explanation": "Siderosis bulbi results from a retained iron foreign body releasing iron that deposits in the lens epithelium, iris, trabecular meshwork and retina. Copper alloys cause chalcosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -600,7 +722,10 @@
   "answer": "A",
   "explanation": "Iron toxicity causes reddish-brown heterochromia iridis, anterior subcapsular cataract, pigmentary retinal degeneration, mydriasis and reduced ERG. Chalcosis gives a Kayser-Fleischer ring and sunflower cataract instead.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -618,7 +743,10 @@
   "answer": "C",
   "explanation": "Copper alloys (brass, bronze) release copper slowly and cause chalcosis. Pure copper causes an acute suppurative reaction like endophthalmitis, and gold is inert.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -635,7 +763,10 @@
   "answer": "D",
   "explanation": "When the media are clear, a foreign body in the vitreous can be seen directly at the slit lamp using a 90 D lens. Imaging (X-ray, ultrasound, CT) is needed when it cannot be seen directly.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -653,7 +784,10 @@
   "answer": "A",
   "explanation": "Glass is often poorly seen on plain X-ray, while ultrasound shows it as a bright echo with shadowing. CT also detects most glass and is preferred when an open globe makes ultrasound unsafe.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -673,7 +807,11 @@
   "answer": "C",
   "explanation": "The strong magnetic field of MRI can move a ferromagnetic intraocular foreign body and cause further damage. CT is the investigation of choice for localising metallic foreign bodies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -690,7 +828,10 @@
   "answer": "A",
   "explanation": "A torn canaliculus is repaired by approximating its cut ends over a silicone stent (canalicular intubation) together with the lid repair, ideally within 24 to 48 hours. Punctal plugs would block drainage and DCR does not repair a canalicular tear.",
   "key_note": "Paper marks conflicted (asterisk on C, bold on B); correct is A: canalicular lacerations are repaired over a silicone tube at the time of lid repair.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -708,7 +849,10 @@
   "answer": "C",
   "explanation": "A chemical burn is the one ocular emergency where irrigation begins immediately, before history and examination, because the chemical keeps penetrating while it remains in contact with the eye.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -737,7 +881,13 @@
   "answer": "C",
   "explanation": "Immediate copious irrigation with water or saline for 15 to 30 minutes, until the pH is neutral, comes before history or examination for any acid, alkali (including lime or ammonia) or solvent. Looking for a specific neutralising solution only delays irrigation; retained particles such as lime are then removed by double eversion of the upper lid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -753,7 +903,10 @@
   "answer": "B",
   "explanation": "Blanching of the circumcorneal vessels indicates limbal ischaemia, which destroys the limbal stem cells and leads to conjunctivalisation and persistent epithelial defects. Hazy cornea obscuring iris detail with limbal ischaemia is a severe (grade III to IV) alkali burn.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -771,7 +924,11 @@
   "answer": "A",
   "explanation": "The Roper-Hall classification grades chemical burns by corneal haze and the extent of limbal ischaemia, which together predict prognosis: from clear cornea with no ischaemia (excellent) to opaque cornea with more than half the limbus ischaemic (poor).",
   "key_note": "One copy was not marked; marked copies agree with A.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -788,7 +945,10 @@
   "answer": "E",
   "explanation": "The extent of limbal ischaemia shows how much of the limbal stem cell population has been destroyed, and is the key prognostic factor in the Roper-Hall grading. Perforation is a late complication rather than the presenting prognostic sign.",
   "key_note": "Paper key marked A (Corneal perforation); correct is E: limbal ischaemia is the most important prognostic indicator in chemical burns.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -804,7 +964,10 @@
   "answer": "B",
   "explanation": "Ascorbic acid (vitamin C) promotes collagen synthesis by keratocytes and reduces corneal ulceration and melting after alkali burns. B-scan is the key test in vitreous haemorrhage, an abrasion is limited to the epithelium, and large hyphaemas carry a high risk of raised IOP.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -823,7 +986,11 @@
   "answer": "B",
   "explanation": "An object too large to enter the orbit (fist, tennis or cricket ball) suddenly raises intraorbital pressure, which fractures the thinnest wall, usually the floor, with the rim remaining intact. This is a blow-out fracture.",
   "key_note": "One copy had an extra pen mark on A (Blunt ocular trauma); the handwritten key and other copies agree with B.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -840,7 +1007,10 @@
   "answer": "A",
   "explanation": "Enophthalmos after a ball injury results from orbital contents herniating through a blow-out fracture into the maxillary sinus. It may be masked by swelling initially and becomes obvious after 1 to 2 weeks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -868,7 +1038,12 @@
   "answer": "C",
   "explanation": "A blow-out fracture most commonly involves the orbital floor (orbital plate of the maxilla), especially its thin posteromedial part over the infraorbital canal; the medial wall (lamina papyracea) is next most common.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -884,7 +1059,10 @@
   "answer": "C",
   "explanation": "Restricted elevation after a ball injury indicates a floor blow-out fracture with entrapment of the inferior rectus or its surrounding tissue; the floor is formed mainly by the orbital surface of the maxilla. A lamina papyracea (medial wall) fracture entraps the medial rectus and limits abduction.",
   "key_note": "Source option read \"Middle of posterior surface of maxilla\"; reworded to the orbital floor of the maxilla, which is what the key intended.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -904,7 +1082,11 @@
   "answer": "E",
   "explanation": "Vertical diplopia in a floor fracture is classically due to entrapment of the inferior rectus, inferior oblique or their connective tissue in the fracture, confirmed by a positive forced duction test. Orbital haemorrhage and oedema can also restrict movement early, but this settles as the swelling resolves.",
   "key_note": "Two copies had conflicting marks (asterisk on C, Haemorrhage and oedema; bold on E); correct is E: mechanical entrapment is the classic cause, though early oedema can contribute.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -921,7 +1103,14 @@
   "answer": "B",
   "explanation": "Floor fractures cause enophthalmos from herniation of orbital contents, restricted up and down gaze from entrapment, and numbness of the cheek and upper lip from infraorbital nerve injury. Only mild early proptosis from swelling may occur, so sustained exophthalmos is not a feature.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -938,7 +1127,10 @@
   "answer": "E",
   "explanation": "A floor blow-out fracture can produce enophthalmos, vertical diplopia with restricted elevation and depression, and hypoaesthesia in the distribution of the infraorbital nerve.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -955,7 +1147,11 @@
   "answer": "E",
   "explanation": "The infraorbital nerve runs in a groove and canal in the orbital floor, so a floor fracture damages it, causing numbness of the lower lid, cheek, side of the nose and upper lip. It is a branch of the maxillary nerve, but the specific nerve damaged is the infraorbital.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -972,7 +1168,10 @@
   "answer": "D",
   "explanation": "Restricted up and down gaze after a punch suggests an orbital floor blow-out fracture, and numbness over the cheek from infraorbital nerve injury strongly supports it. Bradycardia can occur from the oculocardiac reflex with muscle entrapment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -988,6 +1187,9 @@
   "answer": "B",
   "explanation": "Coronal CT of the orbits is the investigation of choice for blow-out fractures, showing the bony defect and herniated tissue and guiding surgery. Plain X-ray (Waters view) is only a screening test.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  }
 ]

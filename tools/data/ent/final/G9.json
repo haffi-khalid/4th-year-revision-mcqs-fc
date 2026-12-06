@@ -14,7 +14,11 @@
   "answer": "D",
   "explanation": "Serotonin (5-HT) is the classic key neurotransmitter in migraine, which is why triptans (5-HT1B/1D agonists) abort attacks. CGRP is also released in the trigeminovascular system and is a newer drug target, but the standard exam answer is serotonin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +35,11 @@
   "answer": "A",
   "explanation": "Triptans such as sumatriptan are 5-HT1B/1D agonists that abort an acute attack. Valproate, calcium channel blockers, beta blockers and topiramate are prophylactic drugs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -48,7 +56,12 @@
   "answer": "D",
   "explanation": "Notched, peg-shaped upper central incisors (Hutchinson teeth) are a late sign of congenital syphilis, part of Hutchinson's triad with interstitial keratitis and sensorineural deafness.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -65,6 +78,9 @@
   "answer": "C",
   "explanation": "Warfarin blocks vitamin K dependent factors (II, VII, IX, X); factor VII has the shortest half-life, so the prothrombin time, reported as the INR, is used for monitoring. APTT is used for unfractionated heparin.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  }
 ]

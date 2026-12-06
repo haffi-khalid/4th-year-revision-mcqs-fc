@@ -14,7 +14,10 @@
   "answer": "A",
   "explanation": "Duration of diabetes is the single most important risk factor: retinopathy is present in about 50% after 10 years and about 90% after 30 years. Poor control, hypertension, nephropathy and hyperlipidaemia aggravate it but rank below duration.",
   "key_note": "Paper key marked D (Poor glycaemic control); correct is A, as Jatoi and Kanski place duration of diabetes first among risk factors.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,11 @@
   "answer": "D",
   "explanation": "Long duration and poor glycaemic control are the strongest drivers of diabetic retinopathy; here duration is offered only as a recent diagnosis, which carries a low risk, so poor control is the best answer. Hypertension, nephropathy and lipids are aggravating factors.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -49,7 +56,14 @@
   "answer": "C",
   "explanation": "Microaneurysms, small saccular outpouchings of capillaries from pericyte loss, are the first ophthalmoscopically visible sign of diabetic retinopathy. Haemorrhages, exudates and cotton wool spots follow later.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -68,7 +82,12 @@
   "answer": "D",
   "explanation": "Capillary closure makes the retina ischaemic, and ischaemic retina releases vascular endothelial growth factor (VEGF), which drives neovascularisation of the disc, retina and iris. This is why laser ablation of ischaemic retina and anti-VEGF drugs make new vessels regress.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -85,7 +104,11 @@
   "answer": "A",
   "explanation": "Background (mild non-proliferative) retinopathy consists of microaneurysms, dot and blot haemorrhages and hard exudates without new vessels. Any new vessels on the disc or elsewhere make it proliferative.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -102,7 +125,11 @@
   "answer": "E",
   "explanation": "Microaneurysms alone with a normal fovea is mild non-proliferative retinopathy without macular oedema, which needs no laser or injection, only tight control of glucose, blood pressure and lipids with regular review. Anti-VEGF and grid laser are for macular oedema, and PRP for proliferative disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -120,7 +147,11 @@
   "answer": "C",
   "explanation": "Microaneurysms without new vessels, venous beading or IRMA place the eye in mild non-proliferative (background) diabetic retinopathy. The intact foveal reflex argues against macular oedema.",
   "key_note": "Option E in the source was 'Background', the older name for the same stage, which gave two correct answers; it was replaced by the reviewer. A merged copy kept 'Background' as an option.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -137,7 +168,12 @@
   "answer": "D",
   "explanation": "Pre-proliferative (severe non-proliferative) retinopathy signals marked ischaemia: venous beading, IRMA, multiple blot haemorrhages and cotton wool spots. New vessels at the disc mean the disease is already proliferative.",
   "key_note": "One paper key marked 'early neovascularisation at disc'; correct is venous beading and IRMA, as new vessels define proliferative retinopathy.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -155,7 +191,11 @@
   "answer": "C",
   "explanation": "Cotton wool spots are microinfarcts of the nerve fibre layer: blocked axoplasmic flow causes swollen axon ends that look like fluffy white patches. Hard exudates are lipid deposits in the outer plexiform layer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -174,7 +214,11 @@
   "answer": "C",
   "explanation": "The hallmark of proliferative retinopathy is neovascularisation of the disc or elsewhere; these fragile vessels grow into the vitreous face and bleed, and their fibrous tissue can cause tractional detachment. Dot and blot haemorrhages and venous beading belong to non-proliferative stages.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -194,7 +238,12 @@
   "answer": "D",
   "explanation": "Any neovascularisation (NVD or NVE) defines proliferative diabetic retinopathy regardless of other findings.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -211,7 +260,11 @@
   "answer": "A",
   "explanation": "Diabetic macular oedema is the commonest cause of visual loss in diabetics, especially type 2. Vitreous haemorrhage and tractional detachment cause more sudden, severe loss but are less frequent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -228,7 +281,11 @@
   "answer": "B",
   "explanation": "Hard exudates at the fovea with a dull reflex suggest diabetic macular oedema; OCT confirms centre involvement and intravitreal anti-VEGF is first-line treatment. PRP is for proliferative disease, and he is already pseudophakic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -246,7 +303,11 @@
   "answer": "A",
   "explanation": "Disc new vessels are a high-risk proliferative feature, and panretinal photocoagulation is the standard definitive treatment that makes them regress. Anti-VEGF is an adjunct or alternative, and vitrectomy is reserved for non-clearing haemorrhage or tractional detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -263,7 +324,10 @@
   "answer": "A",
   "explanation": "Proliferative retinopathy with disc new vessels and haemorrhage needs panretinal (scatter) photocoagulation of the ischaemic peripheral retina. Focal and grid laser treat macular oedema, and barrier laser walls off retinal breaks.",
   "key_note": "Source option A read 'Preretinal photocoagulation', taken as a misprint for panretinal photocoagulation.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -281,7 +345,13 @@
   "answer": "B",
   "explanation": "Panretinal photocoagulation destroys ischaemic peripheral retina, reducing its oxygen demand and VEGF production so that new vessels regress. It does not burn the new vessels directly.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -300,7 +370,12 @@
   "answer": "E",
   "explanation": "Diabetes causes cataract, refractive shifts with fluctuating glucose, rubeosis with neovascular glaucoma and ischaemic III, IV or VI nerve palsies. Corneal dystrophies are inherited conditions unrelated to diabetes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -322,7 +397,15 @@
   "answer": "D",
   "explanation": "A diabetic with proliferative disease in the fellow eye who suddenly loses the red reflex with no fundus view and no RAPD has a vitreous haemorrhage from new vessels. CRAO and large detachments usually produce an RAPD and the fundus remains visible.",
   "key_note": "In a merged variant one paper key marked retinal detachment; vitreous haemorrhage is correct, as sudden painless loss in proliferative diabetic retinopathy is most often from vitreous haemorrhage. Option E added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -339,7 +422,11 @@
   "answer": "D",
   "explanation": "Sudden painless loss with loss of the red reflex points to an opacity in the media appearing acutely, which is vitreous haemorrhage. Cataract is gradual, optic neuritis and AMD leave the red reflex intact, and uveitis is painful.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -355,7 +442,10 @@
   "answer": "B",
   "explanation": "When dense vitreous haemorrhage hides the fundus, B-scan ultrasound shows the posterior segment and detects an underlying retinal detachment or tear; the RAPD here raises that concern. A-scan only measures axial length, and angiography needs clear media.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -371,7 +461,10 @@
   "answer": "D",
   "explanation": "Fibrovascular proliferation along the arcades contracts and pulls the retina off the RPE, causing tractional retinal detachment, the typical late complication of proliferative diabetic retinopathy. It is treated by vitrectomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -388,7 +481,11 @@
   "answer": "E",
   "explanation": "Detachment in a diabetic is usually tractional, caused by contracting fibrovascular bands from proliferative retinopathy; the retina is concave and immobile without a break. Pigment cells in the vitreous (tobacco dust), photopsia and tears point to rhegmatogenous detachment, and subretinal fluid is present in every detachment so does not identify the type.",
   "key_note": "Paper keys disagree: two marked C (Subretinal fluid) and two marked E (Tractional bands); E is correct because diabetic detachment is tractional.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -405,7 +502,11 @@
   "answer": "B",
   "explanation": "Cotton wool spots are nerve fibre layer microinfarcts and are a classic feature of grade III and IV hypertensive retinopathy, particularly accelerated (malignant) hypertension. They also occur in pre-proliferative diabetic retinopathy, but the classic textbook association is hypertension.",
   "key_note": "One paper key marked A (Diabetic retinopathy); B is preferred as cotton wool spots are the classic sign of severe hypertensive retinopathy (Jatoi), though they also occur in diabetes.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -422,7 +523,10 @@
   "answer": "A",
   "explanation": "Sudden loss with flame haemorrhages and tortuous veins is a retinal vein occlusion, and systemic hypertension is its commonest predisposing factor. Diabetes is a lesser risk factor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -441,7 +545,13 @@
   "answer": "D",
   "explanation": "Hypertension is the commonest association of BRVO because the sclerosed artery compresses the vein where they cross within a shared sheath.",
   "key_note": "In a merged paper a separate pen mark was on diabetes mellitus; the handwritten key, hypertension, is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -459,7 +569,12 @@
   "answer": "B",
   "explanation": "At arteriovenous crossings the artery and vein share a common adventitial sheath, so a thickened sclerotic arteriole compresses the vein, causing turbulent flow and thrombosis. That is why BRVO usually occurs at a crossing, most often superotemporally.",
   "key_note": "One compiled version lacked the common-sheath option and marked 'turbulent blood flow', which is the consequence of the same compression.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -475,7 +590,10 @@
   "answer": "B",
   "explanation": "Haemorrhages and exudates confined to one half of the retina mean a branch (here inferior hemi or branch) vein occlusion; the inferior retina lesion produces a superior field defect. Artery occlusions give pale oedematous retina without haemorrhages.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -492,7 +610,12 @@
   "answer": "A",
   "explanation": "Haemorrhages, cotton wool spots and oedema confined to one sector of the macula in a hypertensive is a macular branch vein occlusion. Hypertensive retinopathy is bilateral and diffuse, and the patient is not diabetic.",
   "key_note": "In one copy a blue dot sat on 'Pre-proliferative diabetic retinopathy' against the highlighted A; A is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -510,7 +633,11 @@
   "answer": "C",
   "explanation": "Chronic macular oedema is the commonest cause of reduced vision after both branch and central vein occlusion, and is treated with intravitreal anti-VEGF. Vitreous haemorrhage from neovascularisation is a less frequent cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -527,7 +654,11 @@
   "answer": "A",
   "explanation": "CRVO results from thrombosis in the central retinal vein at or just behind the lamina cribrosa, where the vein and artery are crowded in a common sheath and the vein is compressed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -546,7 +677,12 @@
   "answer": "A",
   "explanation": "Extensive flame haemorrhages in all quadrants with very poor vision and a marked RAPD indicate an ischaemic CRVO; the RAPD distinguishes it from the non-ischaemic type. Hypertension is the commonest risk factor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -562,7 +698,10 @@
   "answer": "B",
   "explanation": "Ischaemic CRVO causes widespread capillary non-perfusion, which shows on angiography as enlargement of the foveal avascular zone and large areas of capillary drop-out.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -579,7 +718,11 @@
   "answer": "C",
   "explanation": "Neovascular glaucoma after ischaemic CRVO typically develops at around 3 months, hence the name '100-day glaucoma'; these patients need close review and PRP when iris new vessels appear.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -597,7 +740,11 @@
   "answer": "B",
   "explanation": "Jatoi lists ischaemic central retinal vein occlusion as the most common cause of iris neovascularisation, with proliferative diabetic retinopathy also common. Retinal ischaemia releases VEGF, which diffuses forward to the iris and angle.",
   "key_note": "A merged paper keyed diabetes mellitus as the most common cause; Jatoi (secondary glaucoma) names ischaemic CRVO the most common cause and diabetic retinopathy a common cause, so CRVO is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -618,7 +765,15 @@
   "answer": "B",
   "explanation": "Sudden painless profound loss with a pale oedematous retina and a cherry-red spot is central retinal artery occlusion, usually embolic from carotid atheroma in a hypertensive. CRVO instead shows widespread haemorrhages and venous dilatation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -635,7 +790,10 @@
   "answer": "C",
   "explanation": "Loss of inner retinal blood supply in CRAO makes the retina oedematous and milky white with narrowed arterioles, except for the cherry-red fovea.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -652,7 +810,11 @@
   "answer": "B",
   "explanation": "Amaurosis fugax followed by sudden severe loss with an amaurotic pupil is embolic central retinal artery occlusion, which shows a pale oedematous retina with a cherry-red spot. Smoking and obesity add to the atherosclerotic risk.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -670,7 +832,13 @@
   "answer": "C",
   "explanation": "Transient monocular painless loss lasting minutes with full recovery is amaurosis fugax, usually from a platelet or cholesterol embolus from the carotid, and it warrants carotid and cardiac work-up. A persisting curtain would instead suggest retinal detachment.",
   "key_note": "One paper circled B (Diabetic retinopathy); correct is C, as diabetic retinopathy does not cause transient visual loss lasting minutes.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -686,7 +854,10 @@
   "answer": "D",
   "explanation": "This is CRAO; the retina suffers irreversible damage within about 90 minutes, so at 12 hours no treatment restores vision. Emergency measures (ocular massage, paracentesis, IOP lowering) are unproven, and steroids are used only when giant cell arteritis is the cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -702,7 +873,10 @@
   "answer": "B",
   "explanation": "Retinal vein occlusion is the commonest retinal vascular cause of sudden painless loss of vision in older hypertensive patients. Cataract causes gradual loss, uveitis is painful, and conjunctivitis does not reduce vision.",
   "key_note": "Paper key marked A (Cataract); correct is B, as cataract causes gradual, not sudden, loss of vision.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -718,7 +892,10 @@
   "answer": "C",
   "explanation": "Vein occlusion, artery occlusion and retinal detachment all cause sudden loss, whereas glaucoma (the common chronic open-angle type) causes slow, painless, progressive field loss. Only acute angle closure gives sudden, painful loss.",
   "key_note": "Paper keys disagree: one copy marked A (CRVO), another C (Glaucoma); C is correct as glaucoma usually causes gradual loss.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -734,7 +911,10 @@
   "answer": "A",
   "explanation": "Difficulty with faces and central detail with preserved peripheral vision indicates a central scotoma from macular disease such as AMD. The Amsler grid detects central scotomas and metamorphopsia from macular disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -750,7 +930,10 @@
   "answer": "C",
   "explanation": "Drusen, yellow deposits between the RPE and Bruch's membrane, are the hallmark of age-related maculopathy and dry AMD. Haemorrhages and exudates suggest neovascular (wet) AMD.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -769,7 +952,13 @@
   "answer": "C",
   "explanation": "Drusen with sharply demarcated geographic atrophy of the RPE in an elderly patient is dry (atrophic, non-neovascular) AMD, which causes slow, often asymmetrical central loss. Wet AMD would show subretinal fluid or haemorrhage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -785,7 +974,10 @@
   "answer": "D",
   "explanation": "Drusen with RPE atrophy is dry AMD, for which there is no treatment to restore vision; magnifiers and other low vision aids help her use the remaining vision. Anti-VEGF is only for neovascular AMD, and laser at the fovea would destroy central vision.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -803,7 +995,12 @@
   "answer": "C",
   "explanation": "Neovascular AMD is defined by a leaking choroidal neovascular membrane, which produces subretinal or sub-RPE fluid and haemorrhage. Drusen, pigment changes and geographic atrophy are features of early or dry AMD.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -819,7 +1016,10 @@
   "answer": "B",
   "explanation": "About half of stage 1 (impending) holes resolve spontaneously when the vitreomacular traction releases, so they are observed; vitrectomy with ILM peel and gas is recommended from stage 2 onwards.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -837,7 +1037,12 @@
   "answer": "C",
   "explanation": "Retinal detachment is separation of the neurosensory retina from the RPE, along the potential space left by the embryonic optic vesicle. Splitting within the retina is retinoschisis, not detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -855,7 +1060,11 @@
   "answer": "D",
   "explanation": "'Rhegma' means a break: in rhegmatogenous detachment liquefied vitreous passes through a full-thickness retinal tear or hole into the subretinal space. Tractional and exudative detachments have no break.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -874,7 +1083,12 @@
   "answer": "C",
   "explanation": "Lattice degeneration, found more often in myopes, is a major predisposing lesion because tears form at its edges. Rhegmatogenous detachment always needs a break, is convex and mobile, and is commoner in myopes; diabetes causes tractional (concave) detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -892,7 +1106,11 @@
   "answer": "D",
   "explanation": "Myopia, lattice degeneration, trauma, posterior vitreous detachment and complicated cataract surgery all predispose to retinal breaks. Hypermetropic eyes are short with a less liquefied vitreous and are not at increased risk.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -911,7 +1129,12 @@
   "answer": "C",
   "explanation": "Penetrating posterior segment trauma causes fibrocellular proliferation along the wound track whose static traction lifts the retina. Dynamic vitreoretinal traction from eye movements tears the retina and causes rhegmatogenous detachment, as do myopia, peripheral degenerations and PVD.",
   "key_note": "Paper key marked B (Dynamic vitreoretinal traction); correct is penetrating trauma, as dynamic traction causes retinal tears and rhegmatogenous detachment (Jatoi), while tractional detachment follows static traction such as after penetrating posterior segment trauma. A merged variant keyed 'ocular trauma'; one copy also had a mark on posterior vitreous detachment, which is a rhegmatogenous risk.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -928,7 +1151,11 @@
   "answer": "B",
   "explanation": "This is a rhegmatogenous detachment in a pathological myope: the long axial length stretches and thins the peripheral retina and predisposes to lattice, holes and early vitreous liquefaction. Increased vitreous viscosity would be protective.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -945,7 +1172,10 @@
   "answer": "C",
   "explanation": "Flashes are produced when vitreous traction mechanically stimulates the retina, which can only signal light; this precedes or accompanies a tear. Floaters come from vitreous opacities or blood.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -963,7 +1193,10 @@
   "answer": "B",
   "explanation": "Rhegmatogenous detachment is heralded by flashes (vitreoretinal traction) and floaters (PVD, pigment or blood), followed by a curtain-like field defect; it is painless and the eye is white.",
   "key_note": "One recalled source gave only the answer; option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -980,7 +1213,11 @@
   "answer": "B",
   "explanation": "The typical history is flashes and a shower of floaters followed by a curtain or veil spreading across the field as the retina detaches. The eye is painless and white.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -999,7 +1236,15 @@
   "answer": "E",
   "explanation": "Flashes and floaters followed by painless visual loss or a field defect in a myope (or an aphakic eye) is rhegmatogenous retinal detachment. Angle closure is painful and CRAO has no prodromal flashes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1019,7 +1264,14 @@
   "answer": "B",
   "explanation": "Flashes, floaters and a curtain in a myopic or pseudophakic eye mean a retinal break with rhegmatogenous detachment. Tractional detachment occurs in proliferative diabetic retinopathy and is usually without flashes.",
   "key_note": "One paper key marked C (Tractional RD at macula); correct is B, as photopsia and a curtain defect in a myope indicate rhegmatogenous detachment from a break.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1036,7 +1288,11 @@
   "answer": "C",
   "explanation": "Central acuity falls sharply once the detachment involves the macula ('macula off'), which is why macula-on detachments are repaired urgently. Peripheral detachment only causes a field defect.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1053,7 +1309,11 @@
   "answer": "B",
   "explanation": "Successful repair depends on finding and sealing every retinal break with cryotherapy or laser plus a buckle or tamponade; once the breaks are closed the RPE pumps out the subretinal fluid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1072,7 +1332,12 @@
   "answer": "D",
   "explanation": "Detachment is treated surgically: conventional repair seals the break with cryotherapy, indents the wall with a scleral buckle or encircling band, and drains subretinal fluid if needed. Bed rest or gas alone does not seal breaks reliably.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1090,7 +1355,11 @@
   "answer": "D",
   "explanation": "Tobacco dust (pigment cells in the vitreous, Shafer's sign) indicates a rhegmatogenous detachment, which in an aphakic eye is usually repaired by pars plana vitrectomy, sealing the breaks and internal gas or oil tamponade. The other options treat glaucoma, cataract or punctal eversion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1107,7 +1376,11 @@
   "answer": "A",
   "explanation": "Tractional detachment needs pars plana vitrectomy to remove the vitreous and peel or cut the fibrovascular membranes that pull on the retina, usually with endolaser.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1126,7 +1399,12 @@
   "answer": "B",
   "explanation": "Exudative detachment has no break; fluid comes from the choroid or retinal vessels in inflammation (e.g. VKH, posterior scleritis), tumours or hypertension, so treatment is of the cause, often with steroids. Surgery is rarely needed.",
   "key_note": "One paper had a separate pen mark on C (vitrectomy); correct is B, as uveitic exudative detachments are treated medically.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1143,7 +1421,11 @@
   "answer": "D",
   "explanation": "Night blindness results from rod dysfunction: vitamin A deficiency, retinitis pigmentosa, rod dystrophies and choroideremia. Disciform (wet) macular degeneration affects central cone vision and does not cause night blindness.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1160,7 +1442,10 @@
   "answer": "A",
   "explanation": "AMD damages the macula and central cone vision, so it causes central visual loss rather than night blindness. Xerophthalmia, retinitis pigmentosa (pigmentary retinal dystrophy) and diffuse chorioretinal dystrophies such as choroideremia all damage rods.",
   "key_note": "Paper key marked E (Diffuse chorioretinal dystrophy), though its own explanation named AMD; correct is A, as chorioretinal dystrophies do cause night blindness.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1178,7 +1463,14 @@
   "answer": "B",
   "explanation": "Rods are affected first in retinitis pigmentosa, so night blindness is the usual presenting symptom; a ring scotoma in the mid-periphery follows. Bitemporal hemianopia is a chiasmal sign.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1198,7 +1490,12 @@
   "answer": "B",
   "explanation": "The classic triad of retinitis pigmentosa is bone-spicule pigmentation in the mid-periphery, arteriolar attenuation and waxy disc pallor, with night blindness as the first symptom. Rubella gives salt-and-pepper fundus and chloroquine a bull's eye maculopathy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1215,7 +1512,10 @@
   "answer": "C",
   "explanation": "Retinitis pigmentosa causes consecutive optic atrophy with a waxy yellow pallor of the disc. A chalky white disc is primary optic atrophy and cupping is glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1232,7 +1532,11 @@
   "answer": "B",
   "explanation": "Apart from isolated (sporadic) cases, autosomal dominant inheritance is the common familial pattern of retinitis pigmentosa and has the best prognosis; autosomal recessive is less common, and X-linked is uncommon and most severe (Jatoi). A family with affected members over generations fits dominant inheritance.",
   "key_note": "One paper key marked D (X-linked); B is kept because Jatoi lists autosomal dominant as the common familial pattern and X-linked as uncommon. The source stem was vague (it asked about 'consanguinity'), so it was reworded to stand alone.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1249,7 +1553,10 @@
   "answer": "A",
   "explanation": "Laurence-Moon-Bardet-Biedl syndrome combines retinitis pigmentosa with obesity, polydactyly, hypogonadism and learning disability. Other syndromic associations include Usher, Refsum and Kearns-Sayre syndromes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1266,7 +1573,10 @@
   "answer": "A",
   "explanation": "Leucocoria means a white pupil reflex, caused by congenital cataract, retinoblastoma, ROP, Coats disease or persistent fetal vasculature. Polycoria is more than one pupil.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1283,7 +1593,10 @@
   "answer": "A",
   "explanation": "Congenital cataract is the most common cause of leukocoria in infancy; retinoblastoma is the most important, life-threatening cause and must always be excluded by dilated fundoscopy and B-scan.",
   "key_note": "Compiled key marked B (Retinoblastoma) without its usual asterisk; correct is A, as Jatoi names congenital cataract the most common cause of leukocoria and retinoblastoma the most important.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1300,7 +1613,11 @@
   "answer": "C",
   "explanation": "Leucocoria (white pupillary reflex) is the presenting sign in about 60% of retinoblastoma; squint is the second commonest at about 20%. Proptosis and red painful eye are late signs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1319,7 +1636,14 @@
   "answer": "B",
   "explanation": "Leucocoria with squint and a highly reflective (calcified) retinal mass on ultrasound in a young child is retinoblastoma. Coats disease gives exudative detachment without calcification, and cataract lies in the lens.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1337,7 +1661,11 @@
   "answer": "E",
   "explanation": "Calcification is a key sign of retinoblastoma and is shown by CT and by A- and B-scan ultrasound (high reflectivity spikes with shadowing). MRI is poor at detecting calcium but is best for optic nerve and intracranial extension.",
   "key_note": "Three paper keys marked A-scan ultrasonography and one marked MRI; correct is MRI, as Jatoi notes A- and B-scan detect calcification and MRI is used for optic nerve spread.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1354,7 +1682,10 @@
   "answer": "A",
   "explanation": "Retinoblastoma most often leaves the globe by direct extension along the optic nerve to the brain, but blood-borne metastasis goes most frequently to the bones and bone marrow (Jatoi). Lymphatic spread is to preauricular nodes.",
   "key_note": "Paper key marked B (Brain); correct is A, as spread to the brain is direct extension along the optic nerve, while metastasis is most frequent to bone (Jatoi).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1371,7 +1702,12 @@
   "answer": "B",
   "explanation": "Argon laser photocoagulation is used mainly for retinal vascular disease: proliferative diabetic retinopathy, macular oedema, retinal vein occlusion and ROP, and also to seal retinal breaks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1389,7 +1725,10 @@
   "answer_text": "",
   "explanation": "A retinal break (hole or tear) is a full thickness defect in the neurosensory retina, which lets liquefied vitreous pass into the subretinal space and cause rhegmatogenous detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1408,7 +1747,10 @@
   "answer_text": "",
   "explanation": "Flame shaped (splinter) haemorrhages lie in the nerve fibre layer, so blood spreads along the axons and takes a feathery shape. Dot and blot haemorrhages lie deeper, in the inner nuclear and outer plexiform layers.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1426,7 +1768,10 @@
   "answer_text": "",
   "explanation": "Good glycaemic control reduces the onset and progression of retinopathy. Long duration (the strongest factor), hypertension, nephropathy and pregnancy all worsen it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1444,7 +1789,10 @@
   "answer_text": "",
   "explanation": "Microaneurysms, hard exudates, cotton wool spots and new vessels are all features of diabetic retinopathy. Optic neuritis is an inflammatory demyelinating condition, not a diabetic fundus sign.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1462,7 +1810,10 @@
   "answer_text": "",
   "explanation": "Arteriovenous nipping is a sign of hypertensive arteriosclerosis, where a thickened arteriole compresses the vein at a crossing. The other options are classic diabetic retinopathy features.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1480,7 +1831,10 @@
   "answer_text": "",
   "explanation": "Drusen are deposits beneath the RPE seen in age related macular degeneration, not in diabetic retinopathy. The other four are typical NPDR lesions.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1498,7 +1852,10 @@
   "answer_text": "",
   "explanation": "New vessels on the disc, retina and iris and vitreous haemorrhage all result from retinal ischaemia in diabetic retinopathy. Cataract is a complication of diabetes itself, not of the retinopathy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1516,7 +1873,10 @@
   "answer_text": "",
   "explanation": "By the ETDRS 4-2-1 rule, severe intraretinal haemorrhages in all four quadrants (or venous beading in 2, or IRMA in 1) without new vessels is severe NPDR.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1534,7 +1894,10 @@
   "answer_text": "",
   "explanation": "In advanced PDR, fibrovascular membranes contract and pull the retina off: a tractional detachment, concave and immobile.",
   "key_note": "Source had four options; option E added by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1552,7 +1915,10 @@
   "answer_text": "",
   "explanation": "Leakage from microaneurysms near the fovea causes diabetic macular oedema, the commonest cause of visual impairment in diabetics. Pericyte loss is the underlying cause of leakage but not the direct cause of reduced vision.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -1571,7 +1937,11 @@
   "answer_text": "",
   "explanation": "OCT gives a quick, non invasive cross section and measures central retinal thickness, so it is used to diagnose and monitor macular oedema. FFA shows leakage and ischaemia but cannot quantify thickness.",
   "key_note": "A separate pen mark in the source was on D (fluorescein angiography); the handwritten key C is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1589,7 +1959,10 @@
   "answer_text": "",
   "explanation": "Moderate NPDR without macular oedema needs no laser or injection: control blood sugar, blood pressure and lipids and review regularly.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1607,7 +1980,10 @@
   "answer_text": "",
   "explanation": "Pre-proliferative (severe NPDR) disease in a poorly controlled diabetic carries a high risk of progression, so scatter laser photocoagulation is advised. Ischaemic maculopathy itself has no effective treatment, so anti VEGF or steroid for oedema is not indicated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1625,7 +2001,10 @@
   "answer_text": "",
   "explanation": "The argon green laser is absorbed by melanin and haemoglobin and is used for retinal photocoagulation. Nd:YAG is for capsulotomy and iridotomy, excimer for corneal refractive surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1643,7 +2022,10 @@
   "answer_text": "",
   "explanation": "An accidental burn to the fovea causes permanent central visual loss. Reduced night vision and field loss after PRP are expected side effects rather than vision threatening.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1661,7 +2043,10 @@
   "answer_text": "",
   "explanation": "Arteriovenous nipping at crossings is a characteristic arteriosclerotic sign of hypertension. Microaneurysms, blot haemorrhages and new vessels point to diabetes; cotton wool spots occur in both but only in more severe hypertension.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1681,7 +2066,12 @@
   "answer_text": "",
   "explanation": "Arteriovenous nicking reflects arteriosclerotic thickening of arteriolar walls, which takes years to develop. Papilloedema, haemorrhages and exudates reflect the severity of an acute or malignant rise in pressure, not its duration.",
   "key_note": "Paper key marked C (papilloedema); correct is E: disc oedema indicates malignant (severe) hypertension, while AV nicking indicates long standing hypertension.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1699,7 +2089,10 @@
   "answer_text": "",
   "explanation": "Hypertension, diabetes, raised IOP (glaucoma) and vasculitis all predispose to vein occlusion. Normal IOP is not a risk factor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1717,7 +2110,10 @@
   "answer_text": "",
   "explanation": "Branch retinal vein occlusion is the retinal vascular occlusion most strongly linked to hypertension, because it occurs at arteriovenous crossings where the hypertensive arteriole compresses the vein.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1735,7 +2131,10 @@
   "answer_text": "",
   "explanation": "Haemorrhages in all four quadrants with dilated tortuous veins (the 'stormy sunset' or tomato splash fundus) are typical of CRVO. BRVO is limited to one sector.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1753,7 +2152,10 @@
   "answer_text": "",
   "explanation": "Ischaemic CRVO causes a marked RAPD, poor acuity, extensive haemorrhages, cotton wool spots and disc swelling. A normal disc and minimal haemorrhage suggest the non ischaemic type.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1771,7 +2173,10 @@
   "answer_text": "",
   "explanation": "FFA shows areas of capillary non perfusion as dark zones, which defines ischaemic CRVO and guides laser. OCT is best for measuring macular oedema.",
   "key_note": "Two papers printed the options in different order (marked C and D); both marked fluorescein angiography, which is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1789,7 +2194,10 @@
   "answer_text": "",
   "explanation": "Macular oedema due to CRVO is treated first line with intravitreal anti VEGF injections. Anticoagulants are not recommended and steroids or vasodilators have no proven role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1807,7 +2215,10 @@
   "answer_text": "",
   "explanation": "This is CRVO in a hypertensive patient; the key systemic step is controlling the blood pressure (here, with an antihypertensive such as a beta blocker). Anticoagulants are not indicated and steroids, hyperbaric oxygen and nitrates have no role.",
   "key_note": "Flawed: intravitreal anti VEGF is not offered; controlling the underlying hypertension is the best of the listed options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1825,7 +2236,10 @@
   "answer_text": "",
   "explanation": "Rubeosis results from retinal ischaemia, mainly in PDR and ischaemic CRVO, and leads to neovascular glaucoma. Acute anterior uveitis causes dilated iris vessels but not true neovascularisation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1843,7 +2257,10 @@
   "answer_text": "",
   "explanation": "Amaurosis fugax is transient monocular loss of vision lasting minutes, usually from emboli arising from carotid atheroma. Carotid disease is the cause, not the name of the symptom.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1861,7 +2278,10 @@
   "answer_text": "",
   "explanation": "The ischaemic retina turns white and opaque while the thin fovea shows the intact choroidal circulation as a cherry red spot. Loss is sudden, a marked RAPD is present and haemorrhages are minimal.",
   "key_note": "Source option D read 'RAPD is marked', which is also true in CRAO; reworded by reviewer to 'RAPD is absent' so there is one best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1879,7 +2299,10 @@
   "answer_text": "",
   "explanation": "'90 day glaucoma' is classic for ischaemic CRVO. In CRAO neovascularisation is less common and, when it occurs, appears earlier (about 4 to 5 weeks).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1897,7 +2320,10 @@
   "answer_text": "",
   "explanation": "Sudden painless profound loss to PL with a marked RAPD in an elderly patient without flashes or floaters is typical of CRAO. AMD and glaucoma are gradual, optic neuritis is painful and in the young.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1915,7 +2341,10 @@
   "answer_text": "",
   "explanation": "Jaw claudication and temporal pain suggest giant cell arteritis, which can cause arteritic CRAO (or arteritic ischaemic optic neuropathy). Check ESR and CRP urgently and start high dose steroids to protect the other eye.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -1933,7 +2362,10 @@
   "answer_text": "",
   "explanation": "CRAO is usually embolic from carotid or cardiac atheroma, so it shares atherosclerotic risk factors: smoking, obesity, hyperlipidaemia and ischaemic heart disease. Anticoagulants protect against emboli rather than cause them.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1952,7 +2384,10 @@
   "answer_text": "",
   "explanation": "Emergency measures aim to lower IOP and dislodge the embolus: ocular massage, paracentesis, IV acetazolamide and carbogen inhalation to dilate vessels. Retrobulbar steroids have no role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1970,7 +2405,10 @@
   "answer_text": "",
   "explanation": "Wet (neovascular) AMD is defined by new vessels growing from the choroid through Bruch's membrane under the macula. The other conditions cause retinal, not choroidal, neovascularisation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1988,7 +2426,10 @@
   "answer_text": "",
   "explanation": "Haemorrhage and fluid at the macula with drusen indicate a leaking choroidal neovascular membrane, that is wet (neovascular) AMD.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2006,7 +2447,10 @@
   "answer_text": "",
   "explanation": "Metamorphopsia and a central scotoma on the Amsler grid in an elderly patient indicate age related macular disease. Glaucoma and CRAO do not give this pattern of central distortion.",
   "key_note": "Original question used an Amsler grid picture, described in words by reviewer. Distortion is most marked in wet AMD, which was not offered; the paper key (AMD) is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -2024,7 +2468,10 @@
   "answer_text": "",
   "explanation": "Distortion and loss of central vision suggest AMD; OCT shows drusen, fluid and neovascular membranes non invasively and is the key diagnostic test. The Amsler grid only screens for distortion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -2043,7 +2490,11 @@
   "answer_text": "",
   "explanation": "Repeated intravitreal anti VEGF injections (ranibizumab, aflibercept, bevacizumab) are first line for neovascular AMD. Antioxidant supplements only slow progression of intermediate dry AMD.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2061,7 +2512,10 @@
   "answer_text": "",
   "explanation": "Rhegmatogenous detachment, caused by a retinal hole or tear, is the commonest type.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2079,7 +2533,10 @@
   "answer_text": "",
   "explanation": "Lattice degeneration is a peripheral thinning where holes and tears form, the commonest predisposing degeneration for RRD. Diabetes and tractional bands cause tractional detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2097,7 +2554,10 @@
   "answer_text": "",
   "explanation": "High myopia, aphakia, lattice degeneration and a detachment in the fellow eye are recognised risk factors for RRD. Choroiditis is not; it can cause an exudative detachment and its healed scars bind the retina down.",
   "key_note": "Paper key marked D (detachment in other eye); correct is E: RD in the fellow eye is a well known risk factor for rhegmatogenous detachment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2115,7 +2575,10 @@
   "answer_text": "",
   "explanation": "Myopic eyes have thin peripheral retina, lattice degeneration and early vitreous liquefaction, so they develop retinal breaks and rhegmatogenous detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2133,7 +2596,10 @@
   "answer_text": "",
   "explanation": "High myopia, made worse here by blunt trauma, predisposes to retinal breaks and rhegmatogenous detachment, the most serious threat to vision.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2151,7 +2617,10 @@
   "answer_text": "",
   "explanation": "Flashes and floaters followed by a curtain like field defect is rhegmatogenous retinal detachment; a superior field loss means an inferior detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2169,7 +2638,10 @@
   "answer_text": "",
   "explanation": "Aphakia is a major risk factor for RRD; photopsia and floaters from vitreous traction followed by a field defect are its classic symptoms.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2187,7 +2659,10 @@
   "answer_text": "",
   "explanation": "A dome shaped elevation of the inferior retina is a retinal detachment; the field defect is in the opposite (superior) field and acuity is preserved while the macula is on.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -2207,7 +2682,10 @@
   "answer_text": "",
   "explanation": "Tobacco dust (Shafer's sign, pigment cells in the anterior vitreous) is strongly suggestive of a retinal break. Low IOP, mild iritis and an RAPD are typical of a large RRD.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2225,7 +2703,11 @@
   "answer_text": "",
   "explanation": "A myopic fresh RRD shows a retinal hole, a convex corrugated mobile retina and pigment cells (tobacco dust). Vitreoretinal traction bands belong to tractional detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2243,7 +2725,10 @@
   "answer_text": "",
   "explanation": "Tractional detachment is concave, immobile and caused by PDR, ROP or penetrating trauma; it usually progresses slowly and may stay stationary for years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2262,7 +2747,10 @@
   "answer_text": "",
   "explanation": "In exudative detachment the fluid moves with gravity (shifting fluid) and the retina is smooth and convex, with no break. Photopsia and tears are features of rhegmatogenous detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2280,7 +2768,10 @@
   "answer_text": "",
   "explanation": "Inflammation (posterior scleritis, Harada disease), tumours and malignant hypertension cause exudative detachment by fluid leaking under the retina. PDR causes tractional, lattice and PVD cause rhegmatogenous detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2298,7 +2789,10 @@
   "answer_text": "",
   "explanation": "B scan is used to confirm a detachment only when the fundus cannot be seen; here it is directly visible. Indirect ophthalmoscopy to find the break, sclerotomies for vitrectomy, cryopexy and tamponade are all part of the repair.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2316,7 +2810,10 @@
   "answer_text": "",
   "explanation": "Retinal breaks are sealed with cryopexy or laser and the retina is held in place with gas or silicone oil tamponade. Peripheral iridotomy treats angle closure glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2334,7 +2831,10 @@
   "answer_text": "",
   "explanation": "High myopia predisposes to rhegmatogenous detachment even in children, and a large detachment involving the macula gives poor vision and an RAPD. Vitreous haemorrhage does not cause an RAPD and the diabetes history is a distractor.",
   "key_note": "Paper key marked B (optic neuropathy); correct is C: the high myopia points to retinal detachment, which also produces an RAPD when extensive.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2353,7 +2853,10 @@
   "answer_text": "",
   "explanation": "ROP affects premature, low birth weight babies, especially those given high or fluctuating oxygen. The temporal periphery is last to vascularise and most affected, and severe disease causes tractional detachment and needs laser or anti VEGF.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2371,7 +2874,10 @@
   "answer_text": "",
   "explanation": "RP may be autosomal recessive (commonest), autosomal dominant (mildest), X linked (most severe) or occur sporadically.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2389,7 +2895,10 @@
   "answer_text": "",
   "explanation": "Consanguinity points to autosomal recessive RP. If both parents are affected (homozygous for the same gene), every child inherits two mutant copies, so the risk is 100%.",
   "key_note": "Stem clarified by reviewer: the answer assumes both parents carry the same recessive gene.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -2407,7 +2916,10 @@
   "answer_text": "",
   "explanation": "RP, extensive PRP and advanced glaucoma all destroy the peripheral field, and aphakic spectacles cause a ring scotoma from prismatic effect. Macular lesions cause a central scotoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2425,7 +2937,10 @@
   "answer_text": "",
   "explanation": "RP is a rod cone dystrophy, so rods fail first and night blindness is the earliest symptom. Cone dystrophy causes day blindness and poor colour vision.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2443,7 +2958,10 @@
   "answer_text": "",
   "explanation": "Night blindness results from rod dysfunction (vitamin A deficiency, RP, rod dystrophy) or extensive peripheral field loss (advanced glaucoma). Keratitis causes pain and photophobia, not nyctalopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2461,7 +2979,10 @@
   "answer_text": "",
   "explanation": "RP, vitamin A deficiency and rod dystrophy impair rod function. Ocular melanoma is not a cause of night blindness.",
   "key_note": "Flawed: posterior subcapsular cataract typically worsens vision in bright light (peripheral cortical cataract causes night vision difficulty); the paper key (ocular melanoma) is kept as the intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2479,7 +3000,10 @@
   "answer_text": "",
   "explanation": "Retinoblastoma is the commonest primary intraocular malignancy of childhood, usually presenting before 3 years. Rhabdomyosarcoma is the commonest primary orbital malignancy of childhood.",
   "key_note": "Stem clarified to 'intraocular' by reviewer, since dermoid is the commonest orbital tumour of childhood overall.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2497,7 +3021,10 @@
   "answer_text": "",
   "explanation": "Retinoblastoma arises from primitive neuroectodermal retinal cells (retinoblasts) after loss of both copies of the RB1 tumour suppressor gene.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -2515,7 +3042,10 @@
   "answer_text": "",
   "explanation": "Leukocoria is the commonest presenting sign of retinoblastoma, followed by squint.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2534,7 +3064,10 @@
   "answer_text": "",
   "explanation": "Any white mass or opacity behind the pupil gives leukocoria: retinoblastoma, congenital cataract, PHPV, Coats disease, ROP, toxocara and organised endophthalmitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2552,7 +3085,10 @@
   "answer_text": "",
   "explanation": "Retinitis pigmentosa causes pigmentary changes but no white mass behind the lens. Retrolental fibroplasia (cicatricial ROP), total detachment and cataract all cause leukocoria.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -2570,7 +3106,10 @@
   "answer_text": "",
   "explanation": "Retinoblastoma is a malignant tumour that can spread along the optic nerve to the brain and is fatal if untreated, so every child with leukocoria must be examined urgently.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -2588,7 +3127,10 @@
   "answer_text": "",
   "explanation": "Toxocara, Coats disease, ROP and PHPV are the main pseudogliomas of childhood. Choroidal melanoma is an adult tumour and does not present as leukocoria in a young child.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -2606,7 +3148,10 @@
   "answer_text": "",
   "explanation": "Calcification with leukocoria is retinoblastoma; proptosis means extraocular spread, which usually occurs along the optic nerve, so optic nerve invasion best explains the visual loss among these options.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2624,7 +3169,11 @@
   "answer_text": "",
   "explanation": "Drusen with pigment change suggest age related macular degeneration, and OCT confirms drusen, atrophy or fluid at the macula.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2642,7 +3191,11 @@
   "answer_text": "",
   "explanation": "Drusen and pigment change indicate age related macular degeneration; the Amsler grid detects central distortion and scotoma from macular disease.",
   "key_note": "Second paper printed this question with Amsler grid instead of OCT; kept as a separate item.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2660,6 +3213,9 @@
   "answer_text": "",
   "explanation": "Previous amaurosis fugax followed by sudden painless loss suggests an embolus (often from carotid plaque) causing retinal artery occlusion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  }
 ]

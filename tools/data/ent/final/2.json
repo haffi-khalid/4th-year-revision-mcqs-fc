@@ -15,7 +15,11 @@
   "answer": "D",
   "explanation": "The normal young human ear hears from about 20 Hz to 20,000 Hz, although routine pure tone audiometry tests only 125 to 8000 Hz. The speech frequencies are 500, 1000 and 2000 Hz.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +35,10 @@
   "answer": "A",
   "explanation": "Only two-thirds of the drum vibrates effectively, so the effective areal ratio is 14:1; multiplied by the 1.3 lever ratio of the ossicles this gives the 18:1 transformer ratio.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -49,7 +56,12 @@
   "answer": "D",
   "explanation": "Endolymph in the scala media is secreted mainly by the stria vascularis on its lateral wall. Dark cells secrete endolymph in the vestibular labyrinth, not the cochlea.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -66,7 +78,10 @@
   "answer": "A",
   "explanation": "Cochlear endolymph is produced in the scala media by the stria vascularis; it is absorbed in the endolymphatic sac. Scala tympani contains perilymph.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -83,7 +98,10 @@
   "answer": "A",
   "explanation": "The stria vascularis actively pumps potassium into endolymph and generates the +80 mV endocochlear potential, which drives current into the hair cells.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -99,7 +117,10 @@
   "answer": "B",
   "explanation": "The auditory pathway runs cochlear nuclei, superior olivary complex, lateral lemniscus, inferior colliculus, medial geniculate body and auditory cortex. The lateral geniculate body is in the visual pathway.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -117,7 +138,11 @@
   "answer": "B",
   "explanation": "The cochlea is functionally developed by 20 weeks of gestation, from when the fetus can hear in the womb.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -133,7 +158,11 @@
   "answer": "C",
   "explanation": "The vestibular labyrinth (semicircular canals, utricle and saccule) senses head movement and position to maintain balance; the cochlea is for hearing.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -150,7 +179,10 @@
   "answer": "E",
   "explanation": "The semicircular canals with the otolith organs form the peripheral vestibular apparatus for balance; the other options concern sound conduction, middle ear ventilation or hearing.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -166,7 +198,10 @@
   "answer": "C",
   "explanation": "The crista ampullaris in the ampulla of each canal senses angular acceleration. Maculae are in the utricle and saccule (linear acceleration) and the organ of Corti is the hearing organ.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -184,6 +219,11 @@
   "answer": "B",
   "explanation": "The maculae of the utricle and saccule, with their otoliths, sense linear acceleration and gravity. Semicircular canals sense angular (rotational) acceleration.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026"
+  ]
  }
 ]

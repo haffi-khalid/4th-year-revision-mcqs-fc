@@ -16,7 +16,10 @@
   "answer_text": "",
   "explanation": "In the vast majority of cases laryngeal cancer arises in the glottis; supraglottic is less frequent and subglottic only 1-2%.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,10 @@
   "answer_text": "",
   "explanation": "Glottic cancer most often arises from the free edge and upper surface of the cord in its anterior and middle thirds, that is mainly its anterior half; it may then spread to the anterior commissure.",
   "key_note": "The paper key marked the middle part of the cord; Dhingra gives the anterior and middle thirds, which the anterior half option describes best (the middle part lies within this zone, so the item is imperfect).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -52,7 +58,10 @@
   "answer_text": "",
   "explanation": "The upper aerodigestive tract is lined by squamous epithelium, so squamous cell carcinoma accounts for about 90% of head and neck malignancy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -70,7 +79,10 @@
   "answer_text": "",
   "explanation": "Smoking, alcohol, asbestos and previous irradiation predispose to laryngeal cancer; voice use causes nodules and polyps, not cancer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -88,7 +100,10 @@
   "answer_text": "",
   "explanation": "Enlarging growths, oedema or cord fixation cause stridor and laryngeal obstruction; it is commoner in men, usually squamous, and glottic cancer has the best prognosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -107,7 +122,10 @@
   "answer_text": "",
   "explanation": "Even a small cord lesion disturbs vibration, so hoarseness appears early and glottic cancer is detected early.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -125,7 +143,10 @@
   "answer_text": "",
   "explanation": "Glottic cancer involves the vibrating cord, so hoarseness is early; in bilateral recurrent nerve palsy the cords lie near the midline and the voice is often good, while supraglottic tumours cause hoarseness only late.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -143,7 +164,10 @@
   "answer_text": "",
   "explanation": "Laryngeal squamous carcinoma typically appears as a non-healing ulcer or growth on the cord; hoarseness is the common early symptom.",
   "key_note": "Flawed item: stridor and dysphagia also occur in advanced laryngeal cancer; the paper key A (non-healing ulcer, the classic description of squamous carcinoma) is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -161,7 +185,10 @@
   "answer_text": "",
   "explanation": "The vocal cords have very few lymphatics, so nodal metastasis is practically never seen in cordal lesions; supraglottic and hypopharyngeal cancers spread to nodes early.",
   "key_note": "The paper key marked E (hypopharyngeal carcinoma); correct is B: hypopharyngeal cancer metastasises early, while glottic cancer has late nodal spread (Dhingra).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -179,7 +206,11 @@
   "answer_text": "",
   "explanation": "Of the options, the pre- and paratracheal (level VI) nodes drain the larynx, especially glottic and subglottic tumours; supraglottic cancer spreads mainly to the upper and middle deep jugular nodes, which are not listed.",
   "key_note": "Imperfect item: the commonest nodal spread of laryngeal cancer overall is to the deep jugular chain (levels II-III), not listed; paper key A is the best option given.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -197,7 +228,11 @@
   "answer_text": "",
   "explanation": "Verrucous carcinoma is a well-differentiated, locally invasive variant of squamous carcinoma that practically never metastasises.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -215,7 +250,10 @@
   "answer_text": "",
   "explanation": "Vocal cord fixation with tumour still confined to the larynx makes it T3; T2 has only impaired mobility and T4 extends beyond the larynx or through cartilage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -233,7 +271,10 @@
   "answer_text": "",
   "explanation": "T3 glottic cancer is confined to the larynx with a fixed cord (or paraglottic space or inner cortex thyroid cartilage invasion); T1 has normal mobility and invasion through cartilage is T4.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -251,7 +292,10 @@
   "answer_text": "",
   "explanation": "M1 means distant metastasis; T2 means extension to an adjacent subsite or impaired cord mobility, N0 means no nodes, and spread beyond the larynx would be T4. Laryngectomy is contraindicated when there are distant metastases.",
   "key_note": "Source was a select-three extended matching item (paper marked 'two sites of larynx' and 'spread beyond the larynx'); rewritten by reviewer as single best answer. Spread beyond the larynx is T4, not T2.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -271,7 +315,11 @@
   "answer_text": "",
   "explanation": "An exophytic growth with a fixed cord in an elderly heavy smoker is carcinoma until proved otherwise; fixation means invasion of the thyroarytenoid muscle (T3).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -289,7 +337,10 @@
   "answer_text": "",
   "explanation": "Progressive hoarseness followed by stridor in an elderly heavy smoker indicates a growing glottic carcinoma narrowing the airway.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -307,7 +358,11 @@
   "answer_text": "",
   "explanation": "Hoarseness and dyspnoea with a level III (middle jugular) node in a smoker indicates laryngeal cancer with nodal spread.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -325,7 +380,10 @@
   "answer_text": "",
   "explanation": "A unilateral growth with persistent hoarseness in a smoker must be treated as carcinoma until biopsy proves otherwise.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -343,7 +401,10 @@
   "answer_text": "",
   "explanation": "Long-standing hoarseness in a smoker with recent dysphagia suggests laryngeal cancer spreading to the supraglottis or hypopharynx.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -361,7 +422,10 @@
   "answer_text": "",
   "explanation": "Any patient of cancer age with hoarseness for more than 3 weeks must have laryngeal examination to exclude cancer, especially a heavy smoker.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -381,7 +445,10 @@
   "answer_text": "",
   "explanation": "Persistent hoarseness beyond 3 weeks in a smoker of cancer age needs laryngoscopy (direct laryngoscopy and biopsy if a lesion is seen) to exclude carcinoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -400,7 +467,12 @@
   "answer_text": "",
   "explanation": "Leukoplakia is precancerous and carcinoma in situ frequently supervenes, so the patch is stripped or excised under the microscope and sent for histology.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -418,7 +490,10 @@
   "answer_text": "",
   "explanation": "Laryngeal cancer is assessed by laryngoscopy, biopsy and CT for extent; sputum for AFB is a test for tuberculosis.",
   "key_note": "Option E added by reviewer (source had 4 options).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -436,7 +511,10 @@
   "answer_text": "",
   "explanation": "Early intrinsic (cordal) cancers without cartilage invasion respond well to radiotherapy with preservation of voice; cartilage invasion makes radiotherapy unsuitable.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -455,7 +533,11 @@
   "answer_text": "",
   "explanation": "This is T1 N0 glottic cancer, for which radiotherapy is the treatment of choice; laser cordectomy is used if radiotherapy is refused or unavailable.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -473,7 +555,10 @@
   "answer_text": "",
   "explanation": "Endoscopic CO2 laser excision suits small cancers of the mobile membranous cord (T1), with results equal to radiotherapy; transglottic cancers need total laryngectomy.",
   "key_note": "The paper key marked D (transglottic carcinoma); correct is A, since transglottic cancers fixing the cord need total laryngectomy (Dhingra).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -491,7 +576,10 @@
   "answer_text": "",
   "explanation": "A fixed cord makes this T3, and Dhingra treats T3 and T4 glottic cancer by total laryngectomy (chemoradiation for organ preservation is an alternative in selected cases).",
   "key_note": "Option E added by reviewer (source had 4 options).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -509,7 +597,11 @@
   "answer_text": "",
   "explanation": "Stage IVB disease (unresectable T4b or massive N3 nodes) is not curable by partial surgery, so treatment is palliative, often with chemoradiation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -528,7 +620,11 @@
   "answer_text": "",
   "explanation": "Without a larynx the glottis cannot close to fix the chest and raise intra-abdominal pressure, so straining for micturition, defecation and lifting becomes difficult.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -546,7 +642,10 @@
   "answer_text": "",
   "explanation": "Voice after laryngectomy is restored by oesophageal speech, an electrolarynx held against the neck, or a tracheo-oesophageal puncture with a voice prosthesis.",
   "key_note": "Not marked in the source paper; answer by reviewer. Source option E read 'Laryngeal prosthesis', which could mean a tracheo-oesophageal voice prosthesis (also correct), so it was replaced to leave one best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -564,7 +663,10 @@
   "answer_text": "",
   "explanation": "Lung air passes through the prosthesis into the oesophagus and vibrates the pharyngo-oesophageal segment (cricopharyngeus and lower constrictor), the new sound source.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -582,6 +684,9 @@
   "answer_text": "",
   "explanation": "Carcinoma in situ is treated by endoscopic laser excision or stripping of the cord with histology; if only carcinoma in situ is confirmed, regular follow-up is needed, and radiotherapy is kept for invasive disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

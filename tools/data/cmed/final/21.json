@@ -14,7 +14,10 @@
   "answer": "A",
   "explanation": "Immunization of school children against communicable diseases is a core, highly emphasised school health service; routine blood, urine or chest X-ray for every child is not recommended.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "B",
   "explanation": "One school health team (school medical officer, public health nurse and helpers) is based in a large school and covers 3000-5000 children; its focus is preventive, not curative.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -48,7 +54,10 @@
   "answer": "D",
   "explanation": "The school teacher has prolonged daily contact with and influence over the children, so is the key person for health education.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -68,7 +77,13 @@
   "answer": "B",
   "explanation": "In a minus (negative) desk the edge of the desk overhangs the seat, so the child sits erect at a proper distance from the desk, preventing kyphosis and scoliosis; plus desks make the child bend forward.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2026",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -85,6 +100,9 @@
   "answer": "E",
   "explanation": "School health standards require combined door and window area of at least 25% of the floor area, with windows about 2.5 feet above the floor for cross ventilation.",
   "key_note": "Source option D read '0%', corrected to 20%.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

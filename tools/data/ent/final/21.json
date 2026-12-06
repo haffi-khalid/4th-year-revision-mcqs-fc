@@ -15,7 +15,11 @@
   "answer": "A",
   "explanation": "Arnold's nerve is the auricular branch of the vagus, and Jacobson's nerve is the tympanic branch of the glossopharyngeal forming the tympanic plexus. Both carry referred otalgia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -32,7 +36,11 @@
   "answer": "B",
   "explanation": "The ear shares sensory supply with the teeth, pharynx, larynx and neck through cranial nerves V, IX, X and C2-C3, so a normal ear with pain demands examination of all these areas for a referred cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -49,7 +57,10 @@
   "answer": "B",
   "explanation": "The ear receives sensory fibres from V, VII, IX, X and C2-C3, which carry referred pain. The abducent nerve is purely motor to the lateral rectus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -66,7 +77,11 @@
   "answer": "C",
   "explanation": "Teeth are supplied by the trigeminal nerve, whose auriculotemporal branch also supplies the ear, so dental caries and impacted molars refer pain to the ear.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -83,7 +98,11 @@
   "answer": "B",
   "explanation": "Dental caries refers pain to the ear via the trigeminal nerve. Malignant otitis externa, acute otitis media and herpes zoster oticus are primary ear diseases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -101,7 +120,11 @@
   "answer": "C",
   "explanation": "The tonsil is supplied by the glossopharyngeal nerve, whose tympanic branch (Jacobson's nerve) supplies the middle ear, so tonsillitis refers pain to the ear.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -120,7 +143,12 @@
   "answer": "D",
   "explanation": "Post-tonsillectomy otalgia with a normal ear is referred pain via the glossopharyngeal nerve, which supplies both the tonsillar fossa and the middle ear through Jacobson's nerve.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -137,7 +165,11 @@
   "answer": "B",
   "explanation": "The larynx is supplied by the vagus, and its auricular branch (Arnold's nerve) supplies the ear, so laryngeal and hypopharyngeal cancers present with referred otalgia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -154,7 +186,10 @@
   "answer": "C",
   "explanation": "Otalgia with dysphagia in the elderly suggests hypopharyngeal malignancy; Dhingra lists a lateral soft tissue neck radiograph (widened prevertebral shadow) as the first simple investigation, followed by barium swallow, CT and endoscopy with biopsy for diagnosis.",
   "key_note": "Single source key; endoscopy with biopsy is essential for definitive diagnosis, but the plain lateral neck film is the first simple investigation.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -173,7 +208,10 @@
   "answer": "A",
   "explanation": "Acute otitis media causes severe earache from pus under tension in the middle ear. Otosclerosis, Meniere's disease and glue ear are essentially painless.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -190,7 +228,10 @@
   "answer": "E",
   "explanation": "Meniere's disease presents with vertigo, fluctuating hearing loss, tinnitus and aural fullness but not pain. Furunculosis and acute otitis media are painful, tonsillitis refers pain and effusion can cause mild earache.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -207,7 +248,10 @@
   "answer": "D",
   "explanation": "Clonic contraction of palatal muscles in palatal myoclonus produces a clicking sound that the examiner can hear. Migraine, eighth nerve tumours, Meniere's disease and psychogenic causes give subjective tinnitus heard only by the patient.",
   "key_note": "Source option C (abnormally patent eustachian tube) was replaced: Dhingra also lists patulous eustachian tube under objective tinnitus, so two options were correct. Paper key D kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -224,6 +268,9 @@
   "answer": "C",
   "explanation": "Pulsatile tinnitus is vascular in origin, and the labyrinthine artery is the only vessel among the options that runs through the internal auditory meatus. The hypoglossal nerve and PICA do not pass through it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  }
 ]

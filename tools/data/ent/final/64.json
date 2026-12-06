@@ -15,7 +15,14 @@
   "answer": "C",
   "explanation": "If ventilation (IPPR) is needed for more than about 72 hours, tracheostomy is better than prolonged intubation. Tracheostomy bypasses only upper airway obstruction, not lower airway disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -32,7 +39,10 @@
   "answer": "D",
   "explanation": "Bilateral abductor (vocal cord) paralysis narrows the glottis and is a classic indication for tracheostomy. Unilateral choanal atresia and most laryngomalacia need no tracheostomy, and intubation is converted only if ventilation is needed beyond about 72 hours.",
   "key_note": "One paper version had Ludwig's angina (also a correct indication) as option D and marked B; B is wrong, as tracheostomy is not needed in every patient intubated for less than 3 days.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -49,7 +59,10 @@
   "answer": "D",
   "explanation": "Tracheostomy relieves upper airway obstruction, allows suction of retained secretions and cuts dead space by 30-50%. A foreign body in the oesophagus is removed by oesophagoscopy and does not need a tracheostomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -66,7 +79,10 @@
   "answer": "D",
   "explanation": "Tracheostomy bypasses obstruction above the stoma (epiglottitis, maxillofacial injury, laryngeal cancer). Lung consolidation is a parenchymal problem that tracheostomy does not relieve.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -83,7 +99,10 @@
   "answer": "D",
   "explanation": "Unilateral cord paralysis leaves an adequate airway and is treated by speech therapy or medialisation, not tracheostomy. Bilateral paralysis needs it either for airway (median cords) or for protection and toilet against aspiration (cadaveric cords).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -100,7 +119,10 @@
   "answer": "C",
   "explanation": "The first tracheal ring is never divided because perichondritis of the cricoid and subglottic stenosis can follow. The trachea is opened through the 2nd to 4th rings.",
   "key_note": "Option E written by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -117,7 +139,10 @@
   "answer": "B",
   "explanation": "A mid tracheostomy through the 2nd and 3rd rings is preferred. A high one damages the 1st ring and cricoid, and a low one is deep and close to large vessels.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -135,7 +160,11 @@
   "answer": "D",
   "explanation": "Dhingra opens the trachea in the region of the 3rd and 4th (or 2nd and 3rd) rings; the 1st ring is never divided because cricoid perichondritis and subglottic stenosis follow.",
   "key_note": "One paper key marked B (between 1st and 2nd rings); correct is D, as the 1st ring must be preserved.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -152,7 +181,10 @@
   "answer": "D",
   "explanation": "A vertical midline incision from the cricoid to just above the sternal notch gives rapid access with little bleeding and suits both emergency and elective cases. A 5 cm transverse incision two fingers above the notch is an alternative in elective cases for a better scar.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -169,7 +201,10 @@
   "answer": "E",
   "explanation": "Phonation is a laryngeal function; air bypassing the larynx cannot vibrate the cords, so the patient cannot speak unless the tube is occluded. Warming, humidification and filtering are mainly nasal functions.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -186,7 +221,11 @@
   "answer": "D",
   "explanation": "Weight lifting needs a closed glottis to fix the chest (effort closure), which is impossible with an open tracheostome. Breathing is actually easier because dead space and resistance fall.",
   "key_note": "One paper highlighted A (Breathing) with a question mark; correct is D: tracheostomy improves breathing.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -203,7 +242,10 @@
   "answer": "A",
   "explanation": "The glossopharyngeal nerve lies high in the pharynx and is not near the tracheostomy field. Haemorrhage, apnoea, recurrent laryngeal nerve injury and laryngeal stenosis are recognised complications.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -220,7 +262,10 @@
   "answer": "B",
   "explanation": "Local wound infection and tracheitis are the commonest complications because the stoma is an open, colonised wound. Stenosis and granulations are late and less frequent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -238,7 +283,10 @@
   "answer": "C",
   "explanation": "In long-standing obstruction the raised CO2 drives respiration; sudden relief washes out CO2 and removes this stimulus, causing apnoea.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -255,7 +303,10 @@
   "answer": "B",
   "explanation": "Dhingra treats this apnoea with 5% CO2 in oxygen or assisted ventilation; of these options, oxygen inhalation is the closest.",
   "key_note": "Imperfect question: the book treatment is 5% CO2 in oxygen or assisted ventilation; option E written by reviewer, source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -272,7 +323,10 @@
   "answer": "A",
   "explanation": "Sudden relief of long-standing obstruction drops the pressure in the tracheobronchial tree, so fluid transudes into the alveoli (post-obstructive pulmonary oedema). CO2 washout explains apnoea, not oedema.",
   "key_note": "The paper key marked CO2 washout; correct is A: sudden fall in airway pressure causes post-obstructive pulmonary oedema. Options D and E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -289,7 +343,10 @@
   "answer": "C",
   "explanation": "The cervical pleura rises into the root of the neck, especially in children, and can be injured during a low dissection, causing pneumothorax.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -306,7 +363,11 @@
   "answer": "C",
   "explanation": "The oesophagus lies just behind the trachea and can be cut by the knife tip; interscapular pain with high fever and tachycardia signals perforation and mediastinitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -324,7 +385,11 @@
   "answer": "C",
   "explanation": "A high tracheostomy violates the first tracheal ring and lets the tube rub on the cricoid, causing perichondritis and subglottic stenosis; this is why high tracheostomy is avoided except in laryngeal cancer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -341,7 +406,11 @@
   "answer": "A",
   "explanation": "Damage to the first ring and cricoid causes perichondritis and laryngotracheal (subglottic) stenosis, the avoidable cause tested here. Ulceration and infection also contribute to lower tracheal stenosis.",
   "key_note": "Paper keys disagreed (one marked E, Infection); A is the best answer, though infection does contribute to tracheal stenosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -358,7 +427,10 @@
   "answer": "C",
   "explanation": "Prolonged intubation causes pressure necrosis at the cricoid, the narrowest complete ring, leading to subglottic stenosis that presents weeks to months later with stridor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -375,7 +447,11 @@
   "answer": "D",
   "explanation": "Postoperative care includes humidification to prevent crusting, suction, cleaning or changing the tube and periodic deflation of the cuff to prevent pressure necrosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -393,7 +469,11 @@
   "answer": "A",
   "explanation": "A portex tube has no inner cannula, so a blocked tube threatening the airway must be removed at once and replaced; delay for repeated suction or transfer risks asphyxia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -411,7 +491,12 @@
   "answer": "D",
   "explanation": "Endotracheal intubation is the most rapid method and avoids a hurried tracheostomy, which has a high complication rate; an orderly tracheostomy can follow if needed.",
   "key_note": "Some paper keys marked emergency tracheostomy; correct is D: intubation is the quickest and safest first step.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -428,7 +513,10 @@
   "answer": "D",
   "explanation": "The cricothyroid membrane spans the gap between the lower border of the thyroid cartilage and the upper border of the cricoid, so it lies just above the cricoid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -445,6 +533,10 @@
   "answer": "C",
   "explanation": "Mini tracheostomy (cricothyrotomy) opens the airway through the cricothyroid membrane; it buys time and should be converted to a formal tracheostomy soon to avoid subglottic stenosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  }
 ]

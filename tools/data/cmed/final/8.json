@@ -14,7 +14,11 @@
   "answer": "B",
   "explanation": "Biostatistics is the science of collection, analysis, quantification and interpretation of data in relation to vital (biological and health) events. Vital statistics is only the record of births, deaths, marriages and similar events.",
   "key_note": "One student's pen circle was on A (Analytical statistics); the key is B: analytical statistics is only the inference part of the process.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -31,7 +35,10 @@
   "answer": "A",
   "explanation": "Nominal data are only named categories (e.g. blood group, sex) with no order or quantity, so they can be counted but not measured. Ordinal data at least have a rank order; interval, continuous and discrete data are numerical.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -49,7 +56,10 @@
   "answer": "A",
   "explanation": "Sex is divided into named categories (male/female) with no natural order, so it is nominal (categorical) data. Ordinal data have a rank order, e.g. mild, moderate, severe.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -66,7 +76,10 @@
   "answer": "D",
   "explanation": "Categories that are only named, with no order, are nominal; when there are only two categories (yes/no) the nominal variable is called dichotomous.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -83,7 +96,12 @@
   "answer": "C",
   "explanation": "HIV-positive and HIV-negative are unordered named categories, so the data are nominal (a two-category, dichotomous nominal variable).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -100,7 +118,10 @@
   "answer": "D",
   "explanation": "Blood groups are named categories with no inherent order, so they are nominal data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -117,7 +138,10 @@
   "answer": "E",
   "explanation": "Race recorded as black or white is a nominal variable with only two categories, which is called dichotomous; dichotomous is the more specific answer.",
   "key_note": "Flawed item: nominal (A) is also true, since a dichotomous variable is a two-category nominal variable; the paper key E is the more specific answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -136,7 +160,13 @@
   "answer": "D",
   "explanation": "Mild, moderate and severe are categories with a natural rank order but no equal, measurable distance between them, so this is an ordinal scale.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -154,7 +184,10 @@
   "answer": "D",
   "explanation": "Height measured in centimetres is continuous, but once it is grouped into ranked categories (short, medium, tall) it becomes ordinal or ranked data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -171,7 +204,11 @@
   "answer": "C",
   "explanation": "Good, average and poor are ordered categories without equal intervals, so they are ordinal data.",
   "key_note": "One paper key marked Nominal data; correct is C: the categories have a natural order, which makes them ordinal.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -188,7 +225,10 @@
   "answer": "C",
   "explanation": "Qualitative (categorical) variables are nominal when unordered and ordinal when the categories have a rank order, e.g. upper, middle and lower class.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -205,7 +245,10 @@
   "answer": "C",
   "explanation": "Discrete data are obtained by counting and take only whole numbers; a family cannot have 4.5 children.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -222,7 +265,10 @@
   "answer": "C",
   "explanation": "Counts of whole items (doctors, live births, accidents) are discrete numerical data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -239,7 +285,10 @@
   "answer": "D",
   "explanation": "A continuous variable is measured on a scale and can take any value within a range, including decimals (e.g. height, weight, blood pressure). Discrete variables take only whole-number counts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -256,7 +305,12 @@
   "answer": "D",
   "explanation": "Temperature is measured on a scale and can take any value including decimals, so it is continuous (quantitative) data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -273,7 +327,10 @@
   "answer": "B",
   "explanation": "Height and weight are measured on a scale and can take any value with decimals, so both are continuous quantitative variables.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -290,7 +347,10 @@
   "answer": "A",
   "explanation": "Pulse rate is measured on a scale and can take any value within a range, so it is usually classed as continuous data, as the paper key marks. Excel Community Medicine uses counting how many students have a pulse of 72/min as an example of discrete data, so read the wording carefully.",
   "key_note": "Debatable: Excel p.151 gives a pulse-rate example under discrete data (counting students with pulse 72) and under continuous data (measuring the pulse of a class). The paper key (continuous) is kept; confirm with your teacher.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -307,7 +367,11 @@
   "answer": "D",
   "explanation": "Counts, rates, ratios and proportions are the basic tools for expressing and measuring health data (frequency of events); range is a measure of dispersion, not a data measurement tool.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -324,7 +388,10 @@
   "answer": "C",
   "explanation": "A frequency distribution table organizes data into groups (classes) and shows the number of observations (frequency) in each group.",
   "key_note": "Options D and E written by reviewer; the source printed only three options (one split across two lines).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -342,7 +409,11 @@
   "answer": "A",
   "explanation": "A histogram shows the frequency distribution of continuous data as adjacent rectangles whose area is proportional to the class frequency.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -360,7 +431,11 @@
   "answer": "A",
   "explanation": "Birth weight is a continuous variable, and a grouped frequency distribution of continuous data is best shown as a histogram. Bar charts are used for discrete or categorical data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -377,7 +452,11 @@
   "answer": "B",
   "explanation": "A histogram groups continuous data into class intervals (bins) and draws adjacent rectangles for each interval's frequency.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -394,7 +473,10 @@
   "answer": "B",
   "explanation": "Age is a continuous variable, and its frequency distribution in class intervals is shown by a histogram, as in the textbook example of ages of children admitted to hospital.",
   "key_note": "The paper key marked C (Bar graph); correct is B: grouped continuous data such as age are shown by a histogram, while bar graphs are for discrete or categorical data.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -411,7 +493,10 @@
   "answer": "B",
   "explanation": "A histogram, with its touching bars, is reserved for continuous data; discrete counts are shown with separated bars or a pie chart.",
   "key_note": "Flawed item: an ogive is also normally drawn for continuous data, but the expected exam answer is the histogram.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -429,7 +514,12 @@
   "answer": "D",
   "explanation": "A frequency polygon is made by joining the midpoints of the tops of adjacent histogram rectangles with straight lines.",
   "key_note": "One student's pen circle was on A (Cumulative frequency polygon); correct is D: a cumulative frequency polygon (ogive) plots cumulative, not simple, frequencies.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -446,7 +536,10 @@
   "answer": "C",
   "explanation": "A frequency polygon is drawn by joining the midpoints of the tops of the rectangles of a histogram.",
   "key_note": "Options D and E written by reviewer; the source printed only three options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -463,7 +556,10 @@
   "answer": "B",
   "explanation": "An ogive is a cumulative frequency polygon (curve): cumulative frequencies plotted against the upper class limits, giving an S-shaped curve.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -480,7 +576,10 @@
   "answer": "B",
   "explanation": "Categorical data, including ordinal data, are presented with bar diagrams; a multiple bar chart lets ranked categories be compared across groups. Pie charts show the parts of one whole and do not show order.",
   "key_note": "Poorly worded item; the paper key B is kept because bar charts are the standard way to show ordinal data.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -498,7 +597,11 @@
   "answer": "E",
   "explanation": "Race is nominal data, and the percentages are parts of one whole (adding to 100%), which is exactly what a pie chart shows.",
   "key_note": "One paper printed option A (Line diagram) in bold while E was highlighted; correct is E: a line diagram shows trends over time.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -515,7 +618,10 @@
   "answer": "D",
   "explanation": "The three categories are proportions of one whole (40%, 20% and 40%, total 100%), which is best shown as the sectors of a pie chart.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -532,7 +638,11 @@
   "answer": "E",
   "explanation": "A Venn diagram uses overlapping circles to show the overlap (people using both services) between groups.",
   "key_note": "One student's pen circle was on B (Multiple bar chart); correct is E: only a Venn diagram shows overlap between groups.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -549,7 +659,10 @@
   "answer": "A",
   "explanation": "A line diagram plots time (years) on the x-axis and the events (e.g. malaria cases) on the y-axis to show trends over time.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -566,7 +679,10 @@
   "answer": "B",
   "explanation": "A line diagram shows the trend of an event over time and can be extended to show the likely future trend.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -583,7 +699,11 @@
   "answer": "C",
   "explanation": "Cases over a series of years show a trend with time, which is presented by a line diagram; the textbook uses malaria cases by year as its example.",
   "key_note": "One paper key marked B (Histogram); correct is C: a histogram shows the frequency distribution of a continuous variable, not a trend over time.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -600,7 +720,10 @@
   "answer": "C",
   "explanation": "A scatter diagram plots one variable against the other for each individual, showing whether and how strongly they are correlated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -617,7 +740,10 @@
   "answer": "D",
   "explanation": "A scatter diagram shows the relationship (correlation) between two variables. Trends over time need a line diagram and overlap needs a Venn diagram.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -634,7 +760,10 @@
   "answer": "D",
   "explanation": "Arithmetic, geometric, harmonic and weighted means are all recognised types of mean; there is no such measure as a semi-arithmetic mean.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -651,7 +780,10 @@
   "answer": "C",
   "explanation": "Mean deviation is a measure of dispersion (the average of the absolute deviations from the mean). Mean, median, mode and geometric mean are averages.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -668,7 +800,10 @@
   "answer": "C",
   "explanation": "Mean = sum of values / number of values = 405 / 10 = 40.5 years. The median here would be (36 + 42) / 2 = 39 and the mode 36.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -685,7 +820,10 @@
   "answer": "A",
   "explanation": "The arithmetic mean uses the actual value of every observation, so one very large or small value pulls it strongly. A truncated mean removes the extremes before averaging.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -704,7 +842,12 @@
   "answer": "B",
   "explanation": "The median is the middle value of ordered data and depends only on rank, so extreme values do not affect it, whereas they distort the mean.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -721,7 +864,11 @@
   "answer": "C",
   "explanation": "One extreme value (5000) pulls the mean up to 725, which represents none of the years; the median of the ordered values, (260 + 300) / 2 = 280, is the appropriate average.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -739,7 +886,11 @@
   "answer": "D",
   "explanation": "The median depends only on the middle observation(s), so making the largest value even larger does not change it. Mean, range, variance and SD all use the extreme value.",
   "key_note": "One paper version listed an irrelevant option (Granuloma formation) and keyed B by letter; mapped by text, all keys agree on Median.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -756,7 +907,10 @@
   "answer": "C",
   "explanation": "The median is the middle value of data arranged in order of magnitude, so the data must first be ordered. Mean, mode, SD and variance do not need ordering.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -773,7 +927,10 @@
   "answer": "C",
   "explanation": "The median divides the ordered data into two equal halves, so it is the 50th percentile (second quartile).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -790,7 +947,10 @@
   "answer": "C",
   "explanation": "Ordered: 20, 20, 25, 25, 30, 30, 35, 40. With an even number (8) the median is the average of the 4th and 5th values: (25 + 30) / 2 = 27.5.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -807,7 +967,11 @@
   "answer": "C",
   "explanation": "The values are already in order; with 8 values the median is the average of the 4th and 5th values: (68 + 70) / 2 = 69.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -824,7 +988,10 @@
   "answer": "C",
   "explanation": "The median is the middle value of ordered data, with equal numbers of observations above and below it; with 11 babies it is the 6th value, 2.5 kg.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -841,7 +1008,10 @@
   "answer": "A",
   "explanation": "The mode is the value that occurs most often in a series of observations.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -858,7 +1028,11 @@
   "answer": "E",
   "explanation": "Nominal categories cannot be added or ordered, so neither mean nor median can be calculated; only the most frequent category (mode) can be stated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -875,7 +1049,10 @@
   "answer": "C",
   "explanation": "A data set can have two or more values that occur equally often (bimodal or multimodal), so the mode can have more than one value; the others are single values.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -892,7 +1069,10 @@
   "answer": "E",
   "explanation": "Mean deviation (the average of absolute deviations from the mean) is a measure of dispersion; all the other options are measures of central tendency.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -909,7 +1089,11 @@
   "answer": "C",
   "explanation": "A single percentile is a measure of position (location) in the data, not of spread; range, mean deviation, SD and coefficient of variation all measure dispersion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -926,7 +1110,10 @@
   "answer": "C",
   "explanation": "Range = highest value minus lowest value = 15 - 5 = 10 g/dl.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -943,7 +1130,10 @@
   "answer": "C",
   "explanation": "Range = largest value minus smallest value = 8 - 2 = 6 years; it is expressed as a single difference, not as the two limits.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -960,7 +1150,11 @@
   "answer": "B",
   "explanation": "The interquartile range is Q3 - Q1 (75th minus 25th percentile) and contains the middle 50% of observations; extreme values do not affect it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -977,7 +1171,10 @@
   "answer": "E",
   "explanation": "By definition the deviations above and below the mean cancel out, so their algebraic sum is always zero; that is why deviations are squared (SD) or taken as absolute values (mean deviation).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -994,7 +1191,11 @@
   "answer": "D",
   "explanation": "Variance = sum of (x - mean) squared / n; the standard deviation is the square root of this value.",
   "key_note": "One paper key marked A (Standard deviation); correct is D: SD is obtained only after taking the square root of the variance.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1011,7 +1212,10 @@
   "answer": "B",
   "explanation": "Standard deviation is the square root of the mean of the squared deviations from the mean, so it is also called the root mean square deviation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1028,7 +1232,10 @@
   "answer": "D",
   "explanation": "SD = square root of variance. For example, a variance of 16 gives an SD of 4.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1045,7 +1252,12 @@
   "answer": "B",
   "explanation": "Standard deviation is the square root of variance: square root of 16 = 4.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1063,7 +1275,12 @@
   "answer": "B",
   "explanation": "When every value equals the mean, every deviation is zero, so the variance and SD are zero (no variability).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1081,7 +1298,12 @@
   "answer": "B",
   "explanation": "Different units need a unit-free measure: CV = SD / mean x 100, i.e. 3 / 60 = 5% for boys and 3 / 95 = about 3.2% for girls, so the boys' weights are relatively more variable.",
   "key_note": "One student's pen circle was on C (Mean deviation); correct is B: mean deviation keeps the original units and cannot compare kg with pounds.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1100,7 +1322,12 @@
   "answer": "B",
   "explanation": "A normal curve is fully defined by two parameters: the mean (its centre) and the standard deviation (its spread).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1119,7 +1346,12 @@
   "answer": "E",
   "explanation": "The standard normal curve is bell-shaped and symmetrical with mean 0, SD 1 and total area 1, and its mean, median and mode coincide at the centre.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1136,7 +1368,10 @@
   "answer": "A",
   "explanation": "The total area under the normal curve represents the total probability (100% of observations), which is taken as 1.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1153,7 +1388,10 @@
   "answer": "C",
   "explanation": "Biological measurements such as height follow a normal distribution, which has a single peak (mode) at the centre where mean, median and mode coincide.",
   "key_note": "Poorly framed item: one most frequent value alone shows only a unimodal curve; the paper key C (normal distribution) is kept as the intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -1170,7 +1408,10 @@
   "answer": "B",
   "explanation": "In a normal curve, mean plus or minus 1 SD covers 68.3% of observations, plus or minus 2 SD 95.4%, and plus or minus 3 SD 99.7%.",
   "key_note": "One paper key marked A (58%); correct is B: 68% of values lie within 1 SD of the mean.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1189,7 +1430,11 @@
   "answer": "D",
   "explanation": "Mean plus or minus 2 SD covers 95.4% (about 95%) of observations; plus or minus 1 SD covers 68.3% and plus or minus 3 SD 99.7%.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1207,7 +1452,11 @@
   "answer": "E",
   "explanation": "Mean plus or minus 3 SD covers 99.7% of a normal distribution, so values beyond 3 SD are very rare (0.3%).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1224,7 +1473,11 @@
   "answer": "D",
   "explanation": "95% of values lie within mean plus or minus about 2 SD: 230 - 20 = 210 and 230 + 20 = 250 (exactly 1.96 SD gives 210.4 to 249.6).",
   "key_note": "One paper key marked C (210 and 240); correct is D: the 95% limits are symmetrical about the mean, 230 plus or minus 20.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1241,7 +1494,10 @@
   "answer": "B",
   "explanation": "95% of values lie inside the interval, so 5% (5 in 100, i.e. 1 in 20) lie outside it; this is the basis of the p < 0.05 level of significance.",
   "key_note": "Options D and E written by reviewer; the source printed only three options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1258,7 +1514,10 @@
   "answer": "C",
   "explanation": "A sampling distribution is the distribution of a statistic computed from all possible samples of the same size; its SD is the standard error.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -1275,7 +1534,10 @@
   "answer": "A",
   "explanation": "Standard error of the mean = SD / square root of n, so a larger sample gives a smaller standard error and a more precise estimate.",
   "key_note": "Options D and E written by reviewer; the source printed only three options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1292,7 +1554,11 @@
   "answer": "C",
   "explanation": "The 95% confidence interval is sample mean plus or minus 1.96 x standard error, where SE = SD / square root of n, so the sample mean and SD are needed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1309,7 +1575,10 @@
   "answer": "B",
   "explanation": "Type I (alpha) error is rejecting the null hypothesis when it is actually true (a false positive finding); not rejecting a false null hypothesis is type II (beta) error.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1327,7 +1596,11 @@
   "answer": "A",
   "explanation": "The smaller the p value, the less likely the result is due to chance; p < 0.05 is the conventional level of significance, and the others (p < 0.1 and above) are not significant.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1344,7 +1617,10 @@
   "answer": "B",
   "explanation": "p > 0.05 means the observed difference could easily be due to chance, so the null hypothesis is not rejected and the treatment has not been shown to differ from placebo.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1361,7 +1637,10 @@
   "answer": "C",
   "explanation": "Parametric tests (t-test, z-test, ANOVA, Pearson's correlation) assume normally distributed numerical data; the Wilcoxon rank test uses ranks and is non-parametric.",
   "key_note": "Option B (Fisher's exact test, also non-parametric) replaced by reviewer with Pearson's correlation to remove a second correct answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1378,7 +1657,10 @@
   "answer": "B",
   "explanation": "Chi-square tests the significance of the difference between proportions, i.e. association between two qualitative (categorical) variables. Correlation is measured by r, agreement by kappa, and difference between means by the t-test.",
   "key_note": "The paper key marked A (Ratio); correct is B: chi-square tests association between categorical variables, not a ratio.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1395,7 +1677,10 @@
   "answer": "A",
   "explanation": "Both variables are qualitative (group and HBV status), so proportions are compared with the chi-square test; t-test and ANOVA compare means of numerical data.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1412,7 +1697,10 @@
   "answer": "D",
   "explanation": "Degrees of freedom = (rows - 1) x (columns - 1) = (3 - 1) x (5 - 1) = 2 x 4 = 8.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1429,7 +1717,10 @@
   "answer": "C",
   "explanation": "The chi-square test can compare proportions in more than two groups using a larger contingency table; t-test, z-test and SE of proportion compare only two groups (means of several groups need ANOVA).",
   "key_note": "Option E written by reviewer; the source printed only four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -1446,7 +1737,10 @@
   "answer": "A",
   "explanation": "The correlation coefficient (r) measures the strength and direction of the linear relationship between two quantitative variables; regression predicts one from the other.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1463,7 +1757,10 @@
   "answer": "D",
   "explanation": "r ranges from -1 to +1; r = 0 means no linear correlation, while values near -1 or +1 mean a strong correlation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1480,7 +1777,10 @@
   "answer": "B",
   "explanation": "The first component of a research project is selection and formulation of the research problem as a research question; the design, hypothesis, tools and analysis plan all follow from it.",
   "key_note": "The paper key marked A (research design); correct is B: the research question comes first and decides the design.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1497,7 +1797,10 @@
   "answer": "A",
   "explanation": "This is the textbook definition of an extraneous variable. A confounder is a particular extraneous variable that is associated with both the exposure and the outcome.",
   "key_note": "The paper key marked B (Confounder); correct is A: the definition given is that of an extraneous variable, of which a confounder is one type.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1514,7 +1817,10 @@
   "answer": "C",
   "explanation": "A synopsis is the brief research proposal submitted for approval before starting; the dissertation or thesis is the completed research report submitted afterwards.",
   "key_note": "One mark circled D (Thesis) while the handwritten key was C; correct is C: the thesis is written after the research is done.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1532,7 +1838,10 @@
   "answer_text": "",
   "explanation": "Probability is the number of times an event occurs divided by the total number of trials or possible outcomes, ranging from 0 to 1.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1550,7 +1859,12 @@
   "answer_text": "",
   "explanation": "A structured (closed ended) questionnaire gives standardised numerical data suited to quantitative research; focus groups, in-depth interviews and recordings are qualitative methods.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1568,7 +1882,10 @@
   "answer_text": "",
   "explanation": "A structured questionnaire has fixed, closed ended questions with set response options; an unstructured one uses open ended questions.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1586,7 +1903,10 @@
   "answer_text": "",
   "explanation": "The rationale explains why the study is needed, its importance and the gap it will fill, so it justifies the choice of topic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1603,7 +1923,10 @@
   "answer": "B",
   "explanation": "Sum = 807, divided by 10 = 80.7 mm Hg, which rounds to 81.",
   "key_note": "Exact mean is 80.7; word 'approximately' added by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1620,7 +1943,10 @@
   "answer": "B",
   "explanation": "Comparing means of a quantitative variable across three or more groups uses analysis of variance (F test). The t test compares only two means and chi-square is for qualitative data.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1637,6 +1963,9 @@
   "answer": "A",
   "explanation": "The null hypothesis states there is no difference between the groups; a test of significance tries to reject it.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

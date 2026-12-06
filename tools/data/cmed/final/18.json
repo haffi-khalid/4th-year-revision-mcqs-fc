@@ -14,7 +14,11 @@
   "answer": "C",
   "explanation": "Communication is a two-way exchange using skills such as speaking, listening, writing and reasoning. Enforcing is compelling compliance through authority, not a communication skill.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -32,7 +36,12 @@
   "answer": "B",
   "explanation": "The change from words to pictures is made because the target audience (receiver) is largely illiterate and cannot decode a written message, so the strategy is built around the receiver. Effective communication always starts from the level of understanding of the receiver.",
   "key_note": "One paper key marked Message; the Excel Community Medicine key gives Receiver, as the change is driven by the illiteracy of the audience.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -49,7 +58,13 @@
   "answer": "A",
   "explanation": "Didactic communication is one-way, from sender to audience, as in a lecture: knowledge is imposed, there is little audience participation and no feedback. The other options all involve audience participation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -66,7 +81,10 @@
   "answer": "B",
   "explanation": "The Socratic method is two-way: both the communicator and the audience take part, raise questions and add ideas, so it is more likely to change behaviour. The didactic method is one-way.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -83,7 +101,10 @@
   "answer": "E",
   "explanation": "In a panel discussion the panelists discuss among themselves and the audience then joins in with questions, making it a two-way (Socratic) method. Lectures, films and exhibitions are one-way (didactic) methods.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -101,7 +122,11 @@
   "answer": "D",
   "explanation": "Health education is an integral part of all health care, so every health worker, from doctor to LHW, is responsible for it, not only specialist health educators.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -118,7 +143,11 @@
   "answer": "D",
   "explanation": "Recognised principles include credibility, interest (felt needs), participation, motivation, comprehension, reinforcement, learning by doing, known to unknown, setting an example, good human relationship, feedback and leaders. Order is not one of them.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -136,7 +165,11 @@
   "answer": "C",
   "explanation": "Persuasion is a conscious attempt to influence beliefs and behaviour; when it is deliberately used to manipulate feelings, attitudes and beliefs it becomes propaganda (brain washing).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -153,7 +186,10 @@
   "answer": "D",
   "explanation": "Publicity spreads information through the media without any planned change in attitude or behaviour, whereas education aims at behaviour change. The textbook term for spoon-fed knowledge with no behaviour change is propaganda, which is not offered, so publicity is the best answer.",
   "key_note": "Question slightly flawed: the textbook contrast is health education vs propaganda; publicity is the closest option.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -170,7 +206,10 @@
   "answer": "D",
   "explanation": "Sociologists describe three stages of behaviour change: awareness (interest), motivation (evaluation and decision making) and action (adoption and acceptance). Adoption is part of the action stage, so it cannot come before it.",
   "key_note": "Paper key marked B (Motivation, adoption, action); correct is D: the adoption model is awareness, motivation, action.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -187,7 +226,10 @@
   "answer": "B",
   "explanation": "A goal is the ultimate desired state towards which a programme is directed; it is broad and not necessarily measurable. Objectives are the specific, measurable steps, and targets are their quantified, time-bound form.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -209,7 +251,14 @@
   "answer": "C",
   "explanation": "The regulatory approach protects health by legislation and its enforcement, for example laws on smoking, food adulteration or compulsory masks. It is distinct from the service, health education and primary health care approaches.",
   "key_note": "One paper key marked B (regular visits to families); correct is C: regulatory means enforcement through law.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -226,7 +275,10 @@
   "answer": "C",
   "explanation": "Taxation, bans and other legal or administrative measures imposed by government are the regulatory approach to health promotion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -243,7 +295,10 @@
   "answer": "C",
   "explanation": "Individual approach methods are personal contact, home visits and personal letters, giving face-to-face education tailored to one person or family.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -260,7 +315,11 @@
   "answer": "C",
   "explanation": "For an effective group discussion the group should have 6 to 12 members, so that everyone can take part freely; larger groups need lectures or other methods.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -277,7 +336,11 @@
   "answer": "E",
   "explanation": "A workshop is a series of meetings with emphasis on individual work within the group, helped by consultants and resource persons, to solve a problem and produce a plan. A panel discussion is 4 to 8 experts discussing a topic in front of an audience, and a symposium is a series of speeches on a subject.",
   "key_note": "One compiled key marked D (Panel discussion); correct is E: devising a plan by experts working together is a workshop.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -294,7 +357,10 @@
   "answer": "C",
   "explanation": "Mass media (TV, radio, newspapers, posters) reach millions of people, including remote areas, although they are one-way and work best combined with other methods.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -314,7 +380,15 @@
   "answer": "D",
   "explanation": "For illiterate mothers a skill is best taught by role playing, which shows the situation and lets them practise it. Mass media such as radio or TV raise awareness but do not teach the skill.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "2026",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -331,7 +405,10 @@
   "answer": "E",
   "explanation": "A demonstration is a carefully prepared presentation of how to perform a skill, based on seeing is believing and learning by doing, so it is ideal for teaching home preparation of ORS.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -348,7 +425,10 @@
   "answer": "C",
   "explanation": "The principle of interest says people listen only to what concerns them, so health education must be based on the felt needs of the community; knowing local needs comes first.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -365,7 +445,10 @@
   "answer": "B",
   "explanation": "Mumps is called kan pairay in Urdu. Tashanuj means convulsions, khasra is measles, khunnak is diphtheria and lakra kakra is chickenpox. Using the local language is the principle of comprehension.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -382,7 +465,10 @@
   "answer": "C",
   "explanation": "Brushing twice a day for about two minutes with fluoride toothpaste removes plaque before it hardens into tartar; less frequent brushing allows caries and gingivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -400,7 +486,11 @@
   "answer_text": "",
   "explanation": "The Socratic (two-way, question and answer) method involves the audience actively, gives feedback and corrects misconceptions; the other options describe one-way didactic communication.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -417,6 +507,9 @@
   "answer": "C",
   "explanation": "A group discussion involves about 6-12 people with a leader discussing a topic of common interest. A panel has 4-8 experts discussing before an audience, and a symposium has experts presenting short talks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

@@ -14,7 +14,10 @@
   "answer": "C",
   "explanation": "A midline chiasmal lesion cuts the crossing nasal fibres from both retinas, which serve the temporal fields, causing bitemporal hemianopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "B",
   "explanation": "Pituitary adenoma is the commonest chiasmal compressive lesion; others are craniopharyngioma and suprasellar meningioma. Retrochiasmal tumours give homonymous defects.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -49,7 +55,11 @@
   "answer": "B",
   "explanation": "A prolactinoma enlarging upwards compresses the chiasm from below, damaging the crossing nasal fibres and causing bitemporal hemianopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -66,7 +76,10 @@
   "answer": "C",
   "explanation": "A pituitary tumour presses on the chiasm from below, first damaging the inferonasal crossing fibres, so the superior temporal quadrants are lost first (bitemporal superior quadrantanopia) before full bitemporal hemianopia. Field loss is not inevitable, as a microadenoma may not reach the chiasm, and optic atrophy is a late sign.",
   "key_note": "Paper key marked A (always occurs); correct is C: chiasmal compression from below affects the upper temporal fields first, and bitemporal hemianopia is not universal.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -84,7 +97,11 @@
   "answer": "C",
   "explanation": "The left optic tract carries temporal fibres from the left eye and nasal fibres from the right eye, which together serve the right half of the visual field, so a lesion gives a right homonymous (usually incongruous) hemianopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -100,7 +117,10 @@
   "answer": "B",
   "explanation": "A right optic tract lesion gives a contralateral (left), usually incongruous, homonymous hemianopia that includes the macula. Macular sparing is typical of occipital cortex lesions.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -117,7 +137,12 @@
   "answer": "C",
   "explanation": "The optic tract is the only site where a lesion gives a homonymous hemianopia and still affects pupillary fibres, which leave the tract before the lateral geniculate body; the RAPD is in the contralateral eye. Lesions beyond the LGB (radiations, cortex) spare the pupil reflexes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -134,7 +159,10 @@
   "answer": "D",
   "explanation": "Occlusion of the posterior cerebral artery causes an occipital infarct with a congruous homonymous hemianopia; the macula is often spared because the occipital pole also receives middle cerebral artery supply, and pupil reflexes are normal because the lesion is beyond the LGB.",
   "key_note": "One copy also had a pen mark on C (Optic tract); correct is D: macular sparing with no RAPD localises to the occipital cortex.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -151,7 +179,11 @@
   "answer": "B",
   "explanation": "Retrochiasmal lesions cause a contralateral homonymous defect, so a right hemisphere (commonly posterior cerebral artery) stroke gives a left homonymous hemianopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -168,7 +200,10 @@
   "answer": "C",
   "explanation": "Occlusion of the left posterior cerebral artery infarcts the left occipital cortex, which serves the right half field of both eyes. A right optic tract lesion would cause a left hemianopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -185,7 +220,10 @@
   "answer": "C",
   "explanation": "Parietal lobe lesions damage the superior optic radiation fibres, which serve the inferior field, giving a contralateral inferior homonymous quadrantanopia (pie in the floor). Temporal lobe lesions give pie in the sky.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -202,7 +240,10 @@
   "answer": "C",
   "explanation": "The macular area at the occipital pole receives blood from both the posterior and middle cerebral arteries, so a posterior cerebral artery occlusion often spares central vision.",
   "key_note": "Paper key marked D; correct is C: macular sparing is explained by the dual (PCA and MCA) blood supply of the occipital pole, and the macula is represented at the occipital pole, not a central part.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -219,6 +260,9 @@
   "answer": "D",
   "explanation": "Glaucomatous field defects follow the arcuate pattern of the retinal nerve fibre layer because glaucoma kills retinal ganglion cells and their axons at the optic disc. Photoreceptor loss (retinitis pigmentosa) gives ring scotomas and compression gives central or hemianopic defects.",
   "key_note": "Source field picture not reproduced and stem garbled; stem rewritten to describe the glaucomatous field implied by the paper key D.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  }
 ]

@@ -14,7 +14,10 @@
   "answer": "B",
   "explanation": "Trauma, often unrecognised in childhood or at birth, is the commonest cause of DNS; developmental errors such as unequal growth of palate and skull base come next. Hereditary and racial factors play a smaller role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "D",
   "explanation": "A spur is a shelf-like projection usually found at the junction of bone and cartilage of the septum. It may press on the lateral wall causing headache, or cause epistaxis from vessels stretched over it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -48,7 +54,11 @@
   "answer": "B",
   "explanation": "In a C-shaped deviation the nasal chamber on the concave side (here the right) is wider and its turbinates, chiefly the inferior turbinate, undergo compensatory hypertrophy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -65,7 +75,10 @@
   "answer": "A",
   "explanation": "Inspiratory air currents pass mainly through the upper part of the nasal cavity, so a high septal deviation obstructs the airway more than a low one along the floor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -82,7 +95,10 @@
   "answer": "A",
   "explanation": "A septal spur may press on the lateral nasal wall (turbinate) and produce a pressure headache. It may also cause epistaxis from vessels stretched over its convexity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -99,7 +115,10 @@
   "answer": "B",
   "explanation": "In anterior (caudal) dislocation the caudal border of the septal cartilage projects into one nostril and is best seen by looking at the base of the nose with the head tilted back. The other deformities lie deeper and need a speculum.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -116,7 +135,10 @@
   "answer": "E",
   "explanation": "Minor degrees of septal deviation are very common and need no treatment; surgery is indicated only when the deviation causes nasal obstruction or other symptoms. Trauma is the commonest cause, and septal haematoma and abscess are recognised complications of septal surgery.",
   "key_note": "Question is flawed: the paper key marked C, but an association of DNS with Marfan and similar connective tissue disorders is reported; E is false per Dhingra since most deviations are minor and need no treatment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -133,7 +155,10 @@
   "answer": "E",
   "explanation": "Septal surgery is usually deferred until after 17 years so as not to interfere with growth of the nasal skeleton. Only a child with severe deviation causing marked obstruction needs a conservative septoplasty; SMR is contraindicated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -150,7 +175,12 @@
   "answer": "C",
   "explanation": "The septal cartilage is a growth centre for the nose and midface, so removing it in SMR before 17 years interferes with growth of the nasal skeleton. A conservative septoplasty is done in younger patients if surgery is essential.",
   "key_note": "Some paper keys marked D (saddle deformity); correct is C: Dhingra defers septal surgery to after 17 years so as not to interfere with growth of the nasal skeleton.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -167,7 +197,10 @@
   "answer": "D",
   "explanation": "When septal deviation is combined with deformity of the external nose, both are corrected together by septorhinoplasty. Septoplasty alone would leave the external deformity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -184,7 +217,10 @@
   "answer": "D",
   "explanation": "In SMR mucoperichondrial flaps are raised on both sides and much of the framework is removed, leaving a large dead space, so haematoma is more likely than after septoplasty, where a flap is usually raised on one side only.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -201,7 +237,10 @@
   "answer": "C",
   "explanation": "A septal haematoma is a collection of blood under the perichondrium or periosteum of the nasal septum, usually bilateral, following trauma, septal surgery or a bleeding disorder. Only small ones are aspirated; larger ones are incised and drained.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -221,7 +260,10 @@
   "answer": "C",
   "explanation": "A smooth fluctuant bilateral septal swelling in an afebrile child after trauma is a septal haematoma. Fever, severe pain and tenderness would point to a septal abscess.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -241,7 +283,13 @@
   "answer": "D",
   "explanation": "Blood collecting between the elevated mucoperichondrial flaps after septal surgery forms a soft, red, bilateral septal swelling that blocks both sides as soon as the packs are removed. It is treated by evacuation and bilateral packing.",
   "key_note": "One paper version without a haematoma option marked septal abscess; correct is septal haematoma, as no fever is described.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -259,7 +307,12 @@
   "answer": "D",
   "explanation": "A rounded bilateral septal swelling with broadening of the nose shortly after SMR is a septal haematoma. It should be evacuated and both sides packed to prevent reaccumulation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -278,7 +331,13 @@
   "answer": "D",
   "explanation": "A septal haematoma large enough to block both sides is incised and drained, the nose is packed on both sides to prevent reaccumulation, and systemic antibiotics are given to prevent abscess. Aspiration alone suits only small haematomas.",
   "key_note": "One paper version marked aseptic aspiration and nasal packing; correct is incision and drainage with packing and antibiotics, as a bilateral obstructing haematoma is large.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -299,7 +358,14 @@
   "answer": "C",
   "explanation": "An untreated septal haematoma deprives the cartilage of its blood supply from the perichondrium or becomes infected, causing cartilage necrosis and loss of dorsal support, so the long-term result is a saddle nose. Septal abscess is an early complication, not a long-run one.",
   "key_note": "Some paper keys marked B (septal abscess); correct is C: abscess is the early complication, saddle nose the long-term result.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -320,7 +386,15 @@
   "answer": "B",
   "explanation": "Fever with severe pain and tenderness over the nasal bridge days after trauma indicates that a septal haematoma has become infected to form a septal abscess. It needs urgent drainage and antibiotics.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -338,7 +412,11 @@
   "answer": "E",
   "explanation": "Bilateral, very tender septal swelling with fever is the hallmark of septal abscess, usually from infection of a septal haematoma. Polyps are painless and arise from the lateral wall.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -355,7 +433,10 @@
   "answer": "D",
   "explanation": "This is a septal abscess, which causes necrosis of the septal cartilage and loss of dorsal support, leading to a supratip saddle depression. It may need augmentation rhinoplasty 2-3 months later.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -372,7 +453,12 @@
   "answer": "E",
   "explanation": "Bilateral obstruction after septal surgery with high-grade fever indicates an infected haematoma, that is a septal abscess. A haematoma alone does not cause high fever.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -389,7 +475,10 @@
   "answer": "A",
   "explanation": "A septal abscess is drained as early as possible because pus rapidly destroys the septal cartilage and can spread to the cavernous sinus or meninges. Systemic antibiotics are started at diagnosis and continued for at least 10 days.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -405,7 +494,10 @@
   "answer": "C",
   "explanation": "Septal abscess destroys the septal (quadrilateral) cartilage, not the alar cartilages, causing saddle nose, and may cause perforation, meningitis or cavernous sinus thrombosis. It usually follows an infected septal haematoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -421,7 +513,10 @@
   "answer": "A",
   "explanation": "Septal abscess causes cartilage necrosis with depression of the nasal bridge, septal perforation, and rarely meningitis or cavernous sinus thrombosis. Severe epistaxis is not a recognised complication.",
   "key_note": "Source option E ('A and C') removed as meaningless in an except question; paper key A kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -439,7 +534,11 @@
   "answer": "D",
   "explanation": "The septal cartilage supports the cartilaginous dorsum and tip; its destruction by abscess, haematoma or excessive resection causes depression of the lower dorsum (saddle nose) and drooping of the tip.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -456,7 +555,10 @@
   "answer": "A",
   "explanation": "In SMR flaps are raised on both sides and most of the framework removed, so opposing tears of the flaps commonly leave a septal perforation, the classic commonest complication of SMR. Saddle deformity occurs only with excessive removal of the dorsal strut.",
   "key_note": "Paper key marked D (saddle deformity); correct is A: septal perforation is the commonest complication of SMR, while saddling needs excessive removal of the dorsal strut.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -472,7 +574,10 @@
   "answer": "C",
   "explanation": "SMR can cause bleeding, haematoma, abscess, perforation, supratip (saddle) depression, columellar retraction and flapping septum. Removing septal framework lowers the dorsum, so it cannot produce a hump.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -489,7 +594,10 @@
   "answer": "A",
   "explanation": "Toxic shock syndrome is a rare complication of nasal packing after septal surgery due to staphylococcal toxins, with fever, vomiting, hypotension and rash. It is treated by removing the packs, fluids, blood pressure support and antibiotics.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -506,7 +614,12 @@
   "answer": "A",
   "explanation": "Flapping of the septum occurs when too much septal framework is removed, leaving only two mucoperichondrial flaps that move with respiration. It is classically a complication of SMR, and septoplasty is the septal operation listed here.",
   "key_note": "Question is flawed: Dhingra lists flapping septum as a complication of SMR, which is not among the options; A (septoplasty) is the best available answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -523,7 +636,11 @@
   "answer": "D",
   "explanation": "Total turbinectomy leaves an unduly wide nasal cavity in which crusts form and mucosa atrophies, producing secondary atrophic rhinitis with foul smell. A perforation would affect both sides and cause whistling.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -540,7 +657,10 @@
   "answer": "A",
   "explanation": "Trauma is the most common cause of septal perforation: surgical (SMR), cauterisation for epistaxis and habitual nose picking. Granulomatous diseases are less common causes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -556,7 +676,10 @@
   "answer": "D",
   "explanation": "Chemical or galvanocautery of Little's area on both sides of the septum can devascularise the cartilage and cause an anterior perforation. Cautery should never be applied to both sides at the same sitting.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -572,7 +695,10 @@
   "answer": "B",
   "explanation": "Septal perforation follows trauma including bilateral cautery, and granulomatous disease such as tuberculosis (cartilaginous part) or syphilis (bony part). Allergic rhinitis itself does not perforate the septum, although prolonged steroid sprays rarely may.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -592,7 +718,14 @@
   "answer": "E",
   "explanation": "Cocaine causes intense vasoconstriction and ischaemic necrosis of the septal cartilage, leading to perforation. A small anterior perforation whistles on breathing and its crusted edges bleed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -609,7 +742,10 @@
   "answer": "D",
   "explanation": "Sniffed cocaine is a potent vasoconstrictor that causes ischaemic necrosis of the septal cartilage and perforation; it is the classic drug cause.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -626,7 +762,10 @@
   "answer": "D",
   "explanation": "A small anterior septal perforation produces a whistling sound during inspiration or expiration. Larger perforations do not whistle but cause crusting and bleeding.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -643,7 +782,11 @@
   "answer": "D",
   "explanation": "Tears in opposing mucosal flaps during SMR lead to septal perforation, which presents with whistling (small), crusting and bleeding when crusts are removed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -660,7 +803,10 @@
   "answer": "B",
   "explanation": "Large septal perforations develop crusts at their edges which obstruct the nose and bleed when removed, whereas small anterior perforations typically cause whistling. Atrophic rhinitis is not a result of SMR.",
   "key_note": "Paper key marked E (atrophic rhinitis); correct is B: crusting with epistaxis after SMR is due to a large septal perforation (Dhingra).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -679,7 +825,12 @@
   "answer": "C",
   "explanation": "Tertiary syphilis (gumma) involves the bony septum, causing a posterior perforation, whereas lupus, tuberculosis and leprosy perforate the cartilaginous septum.",
   "key_note": "One source version was unmarked and one recall item wrongly called the cause 'viral'; answer by reviewer: syphilis (Dhingra).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -697,6 +848,9 @@
   "answer": "D",
   "explanation": "Malignancy can present as a septal perforation, which is why a biopsy of the edge is taken before treatment. Many perforations are asymptomatic and found incidentally.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

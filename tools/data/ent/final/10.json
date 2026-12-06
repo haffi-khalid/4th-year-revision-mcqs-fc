@@ -14,7 +14,11 @@
   "answer": "B",
   "explanation": "Acute suppurative otitis media is commonest in infants and young children, usually following a viral upper respiratory tract infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +35,11 @@
   "answer": "A",
   "explanation": "The infant Eustachian tube is shorter, wider and more horizontal, so nasopharyngeal secretions and organisms reach the middle ear easily.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -49,7 +57,10 @@
   "answer": "C",
   "explanation": "Infection usually ascends from the nasopharynx through the Eustachian tube after an upper respiratory tract infection; entry through a perforation or grommet is less common.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -67,7 +78,13 @@
   "answer": "E",
   "explanation": "This is acute otitis media, and Streptococcus pneumoniae is its commonest bacterial cause, followed by H. influenzae and Moraxella catarrhalis. Pseudomonas and anaerobes belong to chronic otitis media.",
   "key_note": "Merged variant: Source option E was 'All of the above' and other listed organisms can also cause the disease; reworded to ask for the commonest organism, which the paper key (Strep. pneumoniae) intends.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -84,7 +101,12 @@
   "answer": "C",
   "explanation": "The three classic pathogens of acute otitis media are Streptococcus pneumoniae, Haemophilus influenzae and Moraxella catarrhalis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -101,7 +123,10 @@
   "answer": "C",
   "explanation": "Pseudomonas aeruginosa is typical of chronic suppurative otitis media and otitis externa, not acute otitis media.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -118,7 +143,10 @@
   "answer": "C",
   "explanation": "Earache is the main early symptom, from tubal occlusion and inflamed, bulging drum; discharge appears only after perforation, when pain is relieved.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -140,7 +168,15 @@
   "answer": "B",
   "explanation": "Acute onset earache with fever after an upper respiratory infection and a congested drum is acute otitis media. OME is painless and afebrile; mastoiditis needs postauricular signs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "2026",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -157,7 +193,10 @@
   "answer": "A",
   "explanation": "Cartwheel appearance (dilated radial vessels on the drum) is the presuppuration stage of acute otitis media.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -174,7 +213,11 @@
   "answer": "A",
   "explanation": "Prominent vessels along the malleus handle and pars tensa are the early (presuppuration) stage of acute otitis media.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -192,7 +235,10 @@
   "answer": "B",
   "explanation": "Relief of pain and fever when the drum ruptures and discharges is the stage of suppuration of acute suppurative otitis media.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -209,7 +255,10 @@
   "answer": "B",
   "explanation": "In acute otitis media with a small perforation, pus pulsates through the hole with each heartbeat, the lighthouse sign. Glomus tumours give a pulsation (Brown) sign of a red mass.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -226,7 +275,11 @@
   "answer": "D",
   "explanation": "Uncomplicated acute otitis media is treated with oral amoxicillin, analgesics and decongestants; surgery is kept for bulging drums or complications.",
   "key_note": "Some paper keys marked C (mastoid exploration); correct is D, as there is no mastoiditis and early AOM is treated medically.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -248,7 +301,15 @@
   "answer": "A",
   "explanation": "A bulging drum with pain not settling on medical treatment is an indication for myringotomy to drain pus, combined with antibiotics; a grommet is not needed for a single acute episode.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -265,7 +326,11 @@
   "answer": "A",
   "explanation": "Tubotympanic CSOM is usually the sequel of a perforation left by acute otitis media that failed to heal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -282,7 +347,10 @@
   "answer": "A",
   "explanation": "A blocked Eustachian tube fails to ventilate and drain the middle ear, creating negative pressure and an effusion behind an intact drum.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -299,7 +367,10 @@
   "answer": "D",
   "explanation": "Negative middle ear pressure from tubal block draws a transudate from the mucosal vessels; later the mucosa becomes secretory and the fluid thickens to glue.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -318,7 +389,12 @@
   "answer": "A",
   "explanation": "Otitis media with effusion is the commonest cause of acquired conductive hearing loss in school-age children. Rubella and aminoglycosides cause sensorineural loss; atresia is congenital.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -339,7 +415,13 @@
   "answer": "D",
   "explanation": "A dull, immobile intact drum with fluctuating deafness and no discharge is otitis media with effusion (glue ear).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -357,7 +439,12 @@
   "answer": "B",
   "explanation": "Adenoid hypertrophy blocks the Eustachian tube and causes OME; a flat type B tympanogram means fluid in the middle ear. Ossicular discontinuity gives type Ad.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -375,7 +462,10 @@
   "answer": "C",
   "explanation": "Air bubbles or a fluid level behind a dull intact drum are characteristic of otitis media with effusion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -398,7 +488,16 @@
   "answer": "D",
   "explanation": "Tympanometry confirms middle ear fluid with a flat type B curve and needs no cooperation from a young child.",
   "key_note": "One paper key marked A (BERA); correct is D: BERA tests neural thresholds, not middle ear fluid.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -415,7 +514,12 @@
   "answer": "B",
   "explanation": "Unilateral serous otitis media in an adult must be assumed to be due to a nasopharyngeal tumour blocking the tube until proved otherwise (Dhingra).",
   "key_note": "Some paper keys marked C (ventilation tube); correct is B: nasopharyngeal carcinoma must be excluded before treating the effusion.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -432,7 +536,10 @@
   "answer": "D",
   "explanation": "Long-standing effusion leads to atrophic drum, retraction, ossicular necrosis and tympanosclerosis (chalky hyalinised deposits on the drum and ossicles); tympanosclerosis is the accepted key.",
   "key_note": "Several options are recognised sequelae of OME; tympanosclerosis is the accepted answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -454,7 +561,12 @@
   "answer": "D",
   "explanation": "Bilateral effusion beyond 3 months with significant hearing loss affecting school is an indication for ventilation tubes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -472,7 +584,12 @@
   "answer": "B",
   "explanation": "Grommets provide long-term ventilation of the middle ear, which is what persistent OME needs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -490,7 +607,10 @@
   "answer": "B",
   "explanation": "Fluid in the middle ear from serous otitis media is the commonest reason for myringotomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -507,7 +627,10 @@
   "answer": "D",
   "explanation": "Myringotomy drains fluid in serous otitis media, pus in acute otitis media with bulging drum, and blood or fluid in barotrauma that does not resolve.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -525,7 +648,11 @@
   "answer": "A",
   "explanation": "Grommets are placed in the anteroinferior quadrant, away from the ossicles and where they stay longer.",
   "key_note": "One paper key marked B (anterosuperior); correct is A: the anteroinferior quadrant is the standard site for a grommet.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -542,7 +669,10 @@
   "answer": "C",
   "explanation": "In acute suppurative otitis media the incision is circumferential in the posteroinferior quadrant; in serous otitis media a radial incision may be posteroinferior or anteroinferior. Posterosuperior is avoided because of the incudostapedial joint.",
   "key_note": "Source key starred both C and D; Dhingra uses the posteroinferior quadrant for all myringotomies, with anteroinferior also used for serous otitis media and grommets.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -559,7 +689,11 @@
   "answer": "B",
   "explanation": "The long process of incus and the incudostapedial joint lie just behind the posterosuperior quadrant, so incisions there are avoided.",
   "key_note": "One paper version had no marked answer and also listed chorda tympani, which lies in the same area; option E written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -576,7 +710,10 @@
   "answer": "B",
   "explanation": "On descent ambient pressure rises and, if the tube fails to open, negative middle ear pressure locks the tube; on ascent air escapes passively.",
   "key_note": "Option D written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -599,6 +736,14 @@
   "answer": "A",
   "explanation": "Haemorrhagic effusion with air bubbles behind an intact drum after flying is typical of otitic barotrauma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  }
 ]

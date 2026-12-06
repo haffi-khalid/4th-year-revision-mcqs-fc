@@ -17,7 +17,11 @@
   "answer_text": "",
   "explanation": "Nosocomial (hospital acquired) infection is one contracted in hospital that was neither present nor incubating at admission. Iatrogenic infection is specifically caused by a physician's or health worker's procedure or treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -35,7 +39,10 @@
   "answer_text": "",
   "explanation": "Iatrogenic disease is any adverse consequence of a diagnostic, preventive or therapeutic procedure carried out by a health professional, such as hepatitis B after endoscopy or blood transfusion. Nosocomial is the broader term for any hospital acquired infection; the procedure link makes iatrogenic the best answer.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -53,7 +60,10 @@
   "answer_text": "",
   "explanation": "Mechanical ventilation bypasses airway defences, so ventilator-associated pneumonia is the commonest nosocomial infection in ventilated ICU patients. UTI is the commonest hospital acquired infection overall, mainly linked to urinary catheters.",
   "key_note": "The paper circled A (Urinary tract infection); correct is C: in a ventilated patient the commonest hospital acquired infection is ventilator-associated pneumonia.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -72,7 +82,11 @@
   "answer_text": "",
   "explanation": "Hands of health workers are the commonest vehicle of cross infection in hospitals, so hand hygiene is the single most effective preventive measure. Antibiotic misuse actually promotes resistant hospital organisms.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -90,7 +104,11 @@
   "answer_text": "",
   "explanation": "An alcohol-based hand rub containing at least 60% alcohol kills most pathogens when soap and water are not at hand. Water alone or wiping on a towel does not remove pathogens adequately.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -108,7 +126,10 @@
   "answer_text": "",
   "explanation": "Isolation is the separation of infected (infectious) persons for the period of communicability to prevent spread to others. Contacts are placed under quarantine, and immunocompromised patients need protective (reverse) isolation, not infectious isolation rooms.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -126,7 +147,10 @@
   "answer_text": "",
   "explanation": "Diphtheria spreads by droplets and is highly communicable, so strict isolation is needed until two consecutive nose and throat swabs are negative. By the time polio or hepatitis A is diagnosed, most virus has already been shed, and treated TB quickly becomes non-infectious.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -145,7 +169,10 @@
   "answer_text": "",
   "explanation": "Quarantine is the limitation of freedom of movement of well persons exposed to a communicable disease for a period equal to its longest usual incubation period. Isolation applies to the infected case, not to healthy contacts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -163,7 +190,11 @@
   "answer_text": "",
   "explanation": "Quarantine (from the Italian 'quaranta giorni', forty days) was first applied in the 14th century in Venice and Ragusa to ships and travellers arriving from plague-affected ports.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -182,7 +213,11 @@
   "answer_text": "",
   "explanation": "Sterilization kills all forms of microbial life including bacterial spores. Disinfection kills pathogenic organisms but not necessarily spores, and boiling does not reliably kill spores.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -201,7 +236,11 @@
   "answer_text": "",
   "explanation": "An antiseptic is applied to living tissue (skin, wounds) to inhibit or kill micro-organisms. A disinfectant is used on inanimate objects and surfaces.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -219,7 +258,12 @@
   "answer_text": "",
   "explanation": "An incubatory carrier sheds the agent during the incubation period, before symptoms appear; mumps is communicable for some days before the parotid swelling. The healthy-looking exposed brother may already be incubating the infection, hence the exclusion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -237,7 +281,11 @@
   "answer_text": "",
   "explanation": "Zoonoses are infections naturally transmitted from vertebrate animals to man; anthrax, rabies, plague and hydatid disease are classic examples. Chickenpox, typhoid and syphilis are purely human infections, and dengue cycles between man and mosquito.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -255,7 +303,10 @@
   "answer_text": "",
   "explanation": "Measles is one of the most infectious diseases, with a secondary attack rate above 80% in susceptible contacts. The virus survives poorly outside the body, there are no carriers, both sexes are affected equally, and the agent is a paramyxovirus.",
   "key_note": "Option C reworded by reviewer: as printed ('secondary attack rate less than that of rubella', the paper key) no option was correct, because measles is more infectious than rubella.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -273,7 +324,10 @@
   "answer_text": "",
   "explanation": "In developing countries measles mainly affects children aged 6 months to 3 years, once maternal antibodies wane. In developed countries it occurs more often after 5 years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -291,7 +345,10 @@
   "answer_text": "",
   "explanation": "Koplik's spots appear in the prodromal (pre-eruptive) stage, a day or two before the rash, together with fever, coryza, conjunctivitis and cough. The eruptive stage begins with the rash behind the ears.",
   "key_note": "Not marked in the source paper; answer by reviewer. Source option B 'Catarrhal' is a synonym of the prodromal stage, so it was replaced by 'Incubation' to leave one best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -309,7 +366,10 @@
   "answer_text": "",
   "explanation": "Measles is prevented by live attenuated measles vaccine (MR at 9 and 15 months in Pakistan's EPI), and high coverage interrupts transmission. Vitamin A reduces severity and deaths in cases but does not prevent infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -327,7 +387,10 @@
   "answer_text": "",
   "explanation": "WHO recommends vitamin A for all children with measles where fatality is high, because measles depletes vitamin A and supplementation reduces blindness, complications and deaths.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -346,7 +409,12 @@
   "answer_text": "",
   "explanation": "Rubella in the first trimester causes the classic triad (cataract, deafness, PDA); risk falls sharply after 16 weeks, and infection after 20 weeks causes no defect.",
   "key_note": "One paper ticked the 11th week option (handwritten correction to 16 weeks); correct is 20 weeks: rubella after 20 weeks of pregnancy causes no fetal defect.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -364,7 +432,11 @@
   "answer_text": "",
   "explanation": "Chickenpox vesicles are superficial 'dew drops on a rose petal' with a centripetal distribution, starting on the trunk. Smallpox rash is centrifugal and measles rash is maculopapular, starting behind the ears.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -382,7 +454,10 @@
   "answer_text": "",
   "explanation": "The case should be isolated until all lesions have crusted (about 6 days after the rash) to prevent spread in the hostel. Post-exposure vaccination of contacts is useful but secondary to isolating the source.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -401,7 +476,11 @@
   "answer_text": "",
   "explanation": "Mumps is an acute paramyxovirus infection causing painful swelling of the parotid glands, which lie below and in front of the ears. Measles, rubella and chickenpox present with rash, not parotid swelling.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -419,7 +498,11 @@
   "answer_text": "",
   "explanation": "This is mumps, which primarily affects the parotid salivary glands, lifting the ear lobe and filling the space behind the angle of the jaw. The submandibular glands are involved less often.",
   "key_note": "A student's pen circle marked D (Submandibular); correct is A: mumps primarily affects the parotid glands.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -437,7 +520,10 @@
   "answer_text": "",
   "explanation": "Influenza viruses A, B and C are orthomyxoviruses with a segmented RNA genome, which allows antigenic shift. Measles and mumps are paramyxoviruses.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -456,7 +542,11 @@
   "answer_text": "",
   "explanation": "The 2009 swine flu pandemic was caused by a novel influenza A (H1N1) strain. H5N1 and H7N9 are avian influenza strains.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -474,7 +564,10 @@
   "answer_text": "",
   "explanation": "Pneumonia, either primary viral or secondary bacterial, is the commonest and most serious complication of influenza and the main cause of influenza deaths.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -492,7 +585,10 @@
   "answer_text": "",
   "explanation": "Secondary bacterial pneumonia after influenza is classically caused by Staphylococcus aureus (old name Staphylococcus pyogenes), with pneumococcus and H. influenzae also important.",
   "key_note": "The source listed both 'Staphylococcus pyogenes' (B, the paper key) and 'Staphylococcus aureus' (E), which are the same organism; option E replaced by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -510,7 +606,10 @@
   "answer_text": "",
   "explanation": "SARS (2002-2003) was caused by SARS coronavirus; COVID-19 is caused by the related SARS-CoV-2.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -531,7 +630,14 @@
   "answer_text": "",
   "explanation": "A greyish white adherent pseudomembrane on the tonsil that bleeds on removal, with cervical lymphadenopathy, is characteristic of faucial diphtheria. Simple tonsillitis gives patchy exudate that wipes off easily. The membrane can extend to the larynx and obstruct the airway.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -549,7 +655,10 @@
   "answer_text": "",
   "explanation": "Fever, headache, vomiting and neck stiffness in a returning Hajj pilgrim suggest meningococcal meningitis; mass gatherings favour spread, which is why meningococcal vaccination is required for Hajj.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -569,7 +678,12 @@
   "answer_text": "",
   "explanation": "Overcrowding with poor ventilation favours airborne droplet-nuclei spread of tuberculosis from an open case to household contacts. Asthma, cystic fibrosis and emphysema are not infectious.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -587,7 +701,10 @@
   "answer_text": "",
   "explanation": "The tuberculin (Mantoux) test detects infection, including latent infection, and is used to measure prevalence of infection in a community. Sputum examination measures prevalence of disease (infectious cases).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -605,7 +722,10 @@
   "answer_text": "",
   "explanation": "Sputum-positive cases at a point in time give the prevalence of tuberculous disease (the infectious pool). Annual infection rate and conversion index are measured with the tuberculin test.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -623,7 +743,10 @@
   "answer_text": "",
   "explanation": "Induration of 10 mm or more at 48 to 72 hours is taken as positive in a healthy adult; 5 mm is the cut-off only in HIV-positive or severely immunocompromised persons.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -641,7 +764,10 @@
   "answer_text": "",
   "explanation": "Irregular, incomplete or inadequate treatment selects resistant mutants, causing acquired resistance; this is why DOTS supervision is used.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -659,7 +785,10 @@
   "answer_text": "",
   "explanation": "Rifampicin colours urine, sweat and tears orange-red; it is harmless but patients should be warned. Ethambutol causes optic neuritis and isoniazid peripheral neuropathy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -677,7 +806,10 @@
   "answer_text": "",
   "explanation": "Poliovirus enters by mouth and multiplies primarily in the oropharynx and intestinal mucosa and lymphoid tissue, then is shed in faeces. Invasion of anterior horn nerve cells occurs in fewer than 1% of infections.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -695,7 +827,10 @@
   "answer_text": "",
   "explanation": "Man is the only reservoir of poliovirus, and for every paralytic case there are hundreds of inapparent (subclinical) infections that shed virus in faeces. No chronic carrier state is known.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -713,7 +848,10 @@
   "answer_text": "",
   "explanation": "Polio is eradicable because man is the only reservoir, there are no long-term carriers, virus survives only briefly in the environment, and an easy oral vaccine exists. Host susceptibility is not a factor favouring eradication.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -731,7 +869,11 @@
   "answer_text": "",
   "explanation": "One confirmed case means wide silent transmission, so the response is a rapid mass OPV (mop-up) campaign to raise immunity in all children. Isolating one child is of little use because most infected children are asymptomatic shedders.",
   "key_note": "A student's pen circle marked D (Quarantine for 30 days); correct is B: polio outbreaks are controlled by mass vaccination campaigns.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -751,7 +893,11 @@
   "answer_text": "",
   "explanation": "Rotavirus is the leading cause of severe dehydrating diarrhoea in infants and young children worldwide, which is why rotavirus vaccine is in Pakistan's EPI.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -769,7 +915,10 @@
   "answer_text": "",
   "explanation": "Acute watery diarrhoea with vomiting and low grade fever in a child under 2 years is most often due to rotavirus.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -787,7 +936,10 @@
   "answer_text": "",
   "explanation": "Severe dehydration means a fluid deficit of more than 10% of body weight, i.e. about 100 ml/kg, which is replaced with 100 ml/kg Ringer's lactate under WHO Plan C. Some dehydration is about 75 ml/kg.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -806,7 +958,11 @@
   "answer_text": "",
   "explanation": "Cholera is water-borne, so provision of safe water and sanitary disposal of excreta is the most effective long term and epidemic control measure. Mass chemoprophylaxis and mass vaccination are not recommended by WHO for epidemic control.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -824,7 +980,10 @@
   "answer_text": "",
   "explanation": "Vibrio cholerae O139 (Bengal) first appeared in Madras (Chennai), India, in late 1992 and then spread to Bangladesh and neighbouring countries.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -843,7 +1002,12 @@
   "answer_text": "",
   "explanation": "Typhoid is spread by the faeco-oral route through contaminated water and food, so safe water and sanitary excreta disposal is the key intervention. Vaccination is a supplementary measure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -862,7 +1026,11 @@
   "answer_text": "",
   "explanation": "A chronic carrier excretes S. Typhi for more than a year after the attack, usually from the gall bladder. Convalescent carriers excrete bacilli for 3 weeks to 3 months.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -880,7 +1048,10 @@
   "answer_text": "",
   "explanation": "Food handlers with shigellosis are excluded until two consecutive stool cultures, taken at least 24 hours apart and 48 hours after stopping antibiotics, are negative, because they can shed bacilli after symptoms resolve.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -898,7 +1069,10 @@
   "answer_text": "",
   "explanation": "Hepatitis A has an incubation period of 15 to 45 days (average 25 to 30 days). Hepatitis B is longer, 45 to 180 days.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -916,7 +1090,10 @@
   "answer_text": "",
   "explanation": "Hepatitis A spreads by the faecal-oral route through food or water contaminated by an infected food handler. Blood, sexual and vertical transmission are typical of hepatitis B, C and D.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -934,7 +1111,10 @@
   "answer_text": "",
   "explanation": "Hepatitis A is faeco-orally transmitted, so sanitary excreta disposal, safe water and hygiene prevent it. Disposable syringes and blood screening prevent parenterally spread hepatitis B and C.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -952,7 +1132,10 @@
   "answer_text": "",
   "explanation": "Hepatitis E carries a case fatality of about 20% in pregnant women, especially in the third trimester, from fulminant hepatic failure.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -970,7 +1153,10 @@
   "answer_text": "",
   "explanation": "The spleen rate (percentage of children aged 2 to 10 years with enlarged spleen) is the classic, widely used measure of malaria endemicity in a community.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -988,7 +1174,10 @@
   "answer_text": "",
   "explanation": "Ring forms (early trophozoites) inside red cells on a blood film are diagnostic of malaria; fever with rigors and chills is the classic paroxysm.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1007,7 +1196,11 @@
   "answer_text": "",
   "explanation": "Microscopy of Giemsa-stained thick and thin blood smears remains the gold standard: it confirms the parasite, identifies the species and measures parasite density. PCR is more sensitive but is a research and reference tool.",
   "key_note": "A student's pen circle marked C (PCR); correct is B: blood smear microscopy is the gold standard for malaria diagnosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1027,7 +1220,13 @@
   "answer_text": "",
   "explanation": "Blackwater fever is massive intravascular haemolysis with haemoglobinuria, a severe complication of P. falciparum malaria, often linked to quinine use.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1045,7 +1244,10 @@
   "answer_text": "",
   "explanation": "Only the female Anopheles mosquito takes blood meals and transmits malaria; male mosquitoes feed on plant juices.",
   "key_note": "Options C and D reworded by reviewer: as printed ('P. ovale is resistant to chloroquine', 'quinine is the drug of choice') they were also false, leaving more than one answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1063,7 +1265,10 @@
   "answer_text": "",
   "explanation": "Early diagnosis and prompt effective treatment is the first basic element of the WHO global malaria control strategy, reducing deaths and the parasite reservoir.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1081,7 +1286,10 @@
   "answer_text": "",
   "explanation": "Insecticide-treated (long lasting) bed nets protect the individual from night-biting Anopheles and also kill mosquitoes. Fogging and sanitation are community, not personal, measures.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1099,7 +1307,10 @@
   "answer_text": "",
   "explanation": "Dengue is prevented by protection from Aedes bites (nets, repellents, covering clothes) and by vector control such as space spraying or fumigation and destroying breeding sites.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1118,7 +1329,11 @@
   "answer_text": "",
   "explanation": "Yellow fever is an arbovirus transmitted by the bite of infected Aedes (mainly Aedes aegypti) mosquitoes; it is not water-borne.",
   "key_note": "A student's pen circle marked C (Contaminated water); correct is E: yellow fever is spread by Aedes mosquito bites.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1137,7 +1352,11 @@
   "answer_text": "",
   "explanation": "An unvaccinated traveller from a yellow fever endemic area is quarantined for 6 days, the maximum incubation period (3 to 6 days), from the date of leaving that area.",
   "key_note": "A student's pen circle marked C (9 days); correct is B: quarantine equals the 6 day incubation period.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1155,7 +1374,11 @@
   "answer_text": "",
   "explanation": "Yellow fever is endemic in tropical Africa but absent from Asia, while Pakistan has Aedes aegypti, making it a receptive area; hence strict vaccination certificate and quarantine rules for travellers from Africa. Dengue and Congo fever are already endemic in Pakistan.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1173,7 +1396,11 @@
   "answer_text": "",
   "explanation": "The tsetse fly (Glossina) transmits Trypanosoma brucei, causing African trypanosomiasis (sleeping sickness). Yellow fever is spread by Aedes mosquitoes.",
   "key_note": "A student's pen circle marked B (Yellow fever); correct is A: tsetse flies transmit sleeping sickness.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1192,7 +1419,11 @@
   "answer_text": "",
   "explanation": "Once clinical rabies (hydrophobia) develops it is almost invariably fatal, a case fatality rate of about 100%, so prevention by prompt post-exposure prophylaxis is everything.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1210,7 +1441,10 @@
   "answer_text": "",
   "explanation": "Post-exposure prophylaxis is wound washing plus anti-rabies vaccine, with rabies immunoglobulin infiltrated into the wound for category III exposures.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1228,7 +1462,11 @@
   "answer_text": "",
   "explanation": "A previously vaccinated person with an adequate antibody titre (above 0.5 IU/ml) needs only two booster doses, on days 0 and 3, and no rabies immunoglobulin (current WHO advice for any re-exposure).",
   "key_note": "One paper key marked B (Only passive immunization), which is wrong; correct is C. Older texts (Park, Excel) advise three doses on days 0, 3 and 7 if the bite is severe or titre unknown.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1246,7 +1484,11 @@
   "answer_text": "",
   "explanation": "Anthrax has four forms: cutaneous (commonest), inhalation (wool-sorters' disease), gastrointestinal and injection anthrax (in injecting drug users). Older texts list only the first three.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1265,7 +1507,12 @@
   "answer_text": "",
   "explanation": "Inhaling spores from contaminated hides or wool causes inhalation (pulmonary) anthrax, 'wool-sorters' disease', presenting with fever, cough and severe respiratory distress. Cutaneous anthrax presents with a black eschar.",
   "key_note": "One paper key marked E (Contact anthrax); correct is C: respiratory features after handling hides indicate inhalation anthrax.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1283,7 +1530,11 @@
   "answer_text": "",
   "explanation": "Plague is caused by Yersinia pestis and transmitted from rats to man by the rat flea Xenopsylla cheopis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1301,7 +1552,11 @@
   "answer_text": "",
   "explanation": "The Black Death was the 14th century pandemic of plague (Yersinia pestis), named after the dark haemorrhagic skin lesions and gangrene.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1319,7 +1574,11 @@
   "answer_text": "",
   "explanation": "Fever with painful swollen lymph nodes (buboes) after handling an infected dead animal suggests bubonic plague due to Yersinia pestis. Cutaneous anthrax from carcasses presents with a painless black eschar rather than buboes.",
   "key_note": "A student's pen circle marked A (Bacillus anthracis); correct is E: buboes point to plague.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1338,7 +1597,10 @@
   "answer_text": "",
   "explanation": "The incubation period of tetanus is usually 6 to 10 days, though it can range from 1 day to several months; a shorter incubation period means more severe disease.",
   "key_note": "Another paper version had different options and keyed '2 to 21 days' (the outer range); the usual incubation period per the book is 6 to 10 days.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1356,7 +1618,11 @@
   "answer_text": "",
   "explanation": "Tetanospasmin blocks inhibitory neurotransmitter release, causing generalised muscle rigidity and painful spasms (trismus, risus sardonicus, opisthotonus); spasm of respiratory muscles is the main cause of death.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1374,7 +1640,10 @@
   "answer_text": "",
   "explanation": "A baby with neonatal tetanus sucks and cries normally for the first 2 days; symptoms (inability to suck, then spasms) usually appear between days 3 and 10, typically around day 7, hence the name 'eighth day disease'.",
   "key_note": "The paper key marked A (At birth); correct is C: neonatal tetanus most often manifests around the 7th day of life.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1393,7 +1662,11 @@
   "answer_text": "",
   "explanation": "Lockjaw and generalised rigidity after an unsafe abortion with unsterile instruments indicate puerperal (post-abortal) tetanus; PID alone does not cause trismus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1411,7 +1684,10 @@
   "answer_text": "",
   "explanation": "For a tetanus-prone wound in a person with unknown or incomplete immunisation, give human tetanus immunoglobulin for immediate protection and start a complete course of tetanus toxoid. ATS is equine and carries a risk of serum sickness.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1429,7 +1705,10 @@
   "answer_text": "",
   "explanation": "Multiple small painful ulcers (from ruptured vesicles) with fever and tender inguinal nodes are typical of primary genital herpes (HSV-2). The syphilitic chancre is single and painless.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1447,7 +1726,10 @@
   "answer_text": "",
   "explanation": "Chancroid (Haemophilus ducreyi) produces a painful, soft ulcer with ragged undermined edges and painful suppurative inguinal buboes. The syphilitic chancre is painless and indurated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1466,7 +1748,11 @@
   "answer_text": "",
   "explanation": "HIV infects and destroys CD4 T helper lymphocytes, progressively breaking down cell-mediated immunity and leading to opportunistic infections and cancers.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1485,7 +1771,11 @@
   "answer_text": "",
   "explanation": "HIV integrates into the host genome, so an infected person remains infected and potentially infectious for life; antiretroviral therapy controls but does not cure the infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1503,7 +1793,10 @@
   "answer_text": "",
   "explanation": "Most new HIV infections occur in young sexually active adults, with the highest incidence in the early twenties (20 to 24 years) as given in the standard teaching.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1522,7 +1815,11 @@
   "answer_text": "",
   "explanation": "Pakistan has a concentrated HIV epidemic, with the highest prevalence among people who inject drugs, who share needles and then spread infection to sexual partners. Globally, sexual contact is the commonest route.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1540,7 +1837,10 @@
   "answer_text": "",
   "explanation": "Kaposi sarcoma, caused by human herpesvirus 8, is the classic and commonest AIDS-defining malignancy. Adult T cell leukaemia is linked to HTLV-1, not HIV.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -1558,7 +1858,10 @@
   "answer_text": "",
   "explanation": "Man is the only known reservoir of hepatitis B; the main sources are carriers, of whom there are hundreds of millions worldwide.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1576,7 +1879,10 @@
   "answer_text": "",
   "explanation": "Chronic hepatitis B (and C) infection leads to cirrhosis and hepatocellular carcinoma; HBV vaccine is therefore considered the first anti-cancer vaccine. Hepatitis A and E never become chronic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1594,7 +1900,10 @@
   "answer_text": "",
   "explanation": "Hepatitis C virus is an RNA virus of the family Flaviviridae (genus Hepacivirus), the same family as dengue and yellow fever viruses. HAV is a picornavirus and HIV a retrovirus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1612,7 +1921,10 @@
   "answer_text": "",
   "explanation": "Hepatitis B vaccine is part of the EPI (birth dose and in the pentavalent vaccine) and also prevents hepatitis D, which needs HBV to replicate. There is no vaccine for hepatitis C.",
   "key_note": "Stem reworded by reviewer: as printed ('vaccine preventable hepatitis') hepatitis A also has a vaccine; hepatitis B is the one in the EPI schedule.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1631,7 +1943,11 @@
   "answer_text": "",
   "explanation": "Universal infant hepatitis B vaccination starting with a birth dose prevents perinatal and early childhood infection, which carries the highest risk of becoming chronic carriage.",
   "key_note": "A student's pen circle marked D (liver transplant facilities) and another paper version keyed 'not sharing razors, blades or syringes'; correct is vaccination: it protects against all routes of transmission.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1649,7 +1965,10 @@
   "answer_text": "",
   "explanation": "An unvaccinated person exposed to HBsAg positive blood needs HBIG (ideally within 24 hours, at most 7 days) for immediate passive protection plus a full vaccine course at a different site for lasting immunity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1667,7 +1986,10 @@
   "answer_text": "",
   "explanation": "HBIG gives immediate passive protection after a specific exposure (newborns of HBsAg positive mothers, needle-stick, sexual contact) or prevents graft reinfection after liver transplant. People at continuing risk, such as multiply transfused patients, need active vaccination instead.",
   "key_note": "Option D replaced by reviewer: as printed (blood bank, dialysis and laboratory staff) it was also a vaccine, not HBIG, group, leaving two answers; E is the paper key.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1686,7 +2008,12 @@
   "answer": "C",
   "explanation": "Koplik's spots are small bluish-white spots on a red base on the buccal mucosa opposite the lower molars, appearing in the prodromal stage of measles before the rash. They are pathognomonic of measles, which spreads by respiratory droplets.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1703,7 +2030,10 @@
   "answer": "A",
   "explanation": "Measles is infectious from about 4 days before to 4 days after the rash appears, so isolation for about 7 days after onset of rash (one week) is sufficient.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1721,7 +2051,12 @@
   "answer": "C",
   "explanation": "Catch-up is a one-time mass campaign for a wide age range, keep-up maintains over 95% routine coverage with two doses, and follow-up campaigns every 2-4 years immunise children born since the last campaign.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1738,7 +2073,10 @@
   "answer": "C",
   "explanation": "Rubella is a potent teratogen in early pregnancy and causes congenital rubella syndrome. Its rash classically starts on the face and behind the ears, and the risk to the fetus is greatest in the first trimester.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1755,7 +2093,10 @@
   "answer": "D",
   "explanation": "The risk of defects is highest when infection occurs in the first trimester, especially the first 8-10 weeks. Gregg's triad is cataract, deafness and cardiac defects such as PDA.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1772,7 +2113,10 @@
   "answer": "A",
   "explanation": "The earlier in pregnancy rubella occurs, the higher the risk: infection in the first two months carries the greatest risk of malformations, falling sharply after the third month.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1789,7 +2133,10 @@
   "answer": "C",
   "explanation": "Orchitis occurs in about 20-30% of post-pubertal males with mumps and is the commonest complication at this age. Oophoritis is the female equivalent and deafness is rare.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1806,7 +2153,10 @@
   "answer": "B",
   "explanation": "VZIG gives immediate passive immunity and is the post-exposure prophylaxis of choice in immunosuppressed contacts. The live varicella vaccine is contraindicated in immunosuppression.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1823,7 +2173,10 @@
   "answer": "C",
   "explanation": "Poliomyelitis spreads mainly by the faecal-oral route, with pharyngeal spread only in the early stage. Chickenpox, measles, mumps and rubella are classic droplet infections.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1841,7 +2194,11 @@
   "answer": "B",
   "explanation": "Isolation and carrier status end after two consecutive negative nose and throat cultures taken at least 24 hours apart, after stopping antibiotics.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1858,7 +2215,11 @@
   "answer": "C",
   "explanation": "The incubation period of pertussis is usually 7-14 days and rarely more than 3 weeks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1875,7 +2236,10 @@
   "answer": "D",
   "explanation": "Paroxysms of violent coughing in whooping cough raise venous pressure and cause subconjunctival haemorrhages and petechiae.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1892,7 +2256,11 @@
   "answer": "A",
   "explanation": "SARS spreads by droplets and close contact, and there is no vaccine or specific antiviral, so isolating cases and quarantining contacts is the key control measure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1909,7 +2277,10 @@
   "answer": "A",
   "explanation": "Tuberculosis spreads mainly by droplet infection and droplet nuclei from an open (sputum-positive) case, which is classed as direct transmission.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1926,7 +2297,10 @@
   "answer": "E",
   "explanation": "HIV infection is the strongest known risk factor for reactivation of latent TB because it destroys CD4 cells. Diabetes and renal failure also raise risk, but much less.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1943,7 +2317,10 @@
   "answer": "C",
   "explanation": "Finding and treating infectious sputum-positive cases early (DOTS) cuts the chain of transmission and is the cornerstone of TB control. BCG mainly protects children against severe forms.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1960,7 +2337,11 @@
   "answer": "A",
   "explanation": "Stopping early leaves persisting bacilli that cause relapse and select drug-resistant strains. Completing the full regimen under DOTS prevents relapse and MDR-TB.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1977,7 +2358,10 @@
   "answer": "A",
   "explanation": "MDR-TB is TB resistant to at least isoniazid and rifampicin, the two most powerful first-line drugs.",
   "key_note": "Source stem read 'least resistant to'; reworded to the intended 'resistant to at least'.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -1994,7 +2378,10 @@
   "answer": "E",
   "explanation": "In children the ratio of inapparent to clinical (paralytic) polio infections is about 1000:1, and in adults about 75:1.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2011,7 +2398,10 @@
   "answer": "C",
   "explanation": "Every AFP case under 15 years is treated as suspected polio: two stool samples are collected 24-48 hours apart within 14 days of onset and sent in reverse cold chain for virus isolation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2028,7 +2418,10 @@
   "answer": "C",
   "explanation": "Repeated supplementary OPV campaigns plus AFP surveillance interrupt transmission because OPV gives intestinal immunity. IPV alone does not stop intestinal shedding.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2045,7 +2438,10 @@
   "answer": "A",
   "explanation": "Hepatitis A spreads by the faecal-oral route, mostly through contaminated water and food, and causes water-borne outbreaks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2062,7 +2458,10 @@
   "answer": "A",
   "explanation": "Where sanitation is poor, hepatitis A infection is almost universal in early childhood, mostly mild or subclinical, giving lifelong immunity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2079,7 +2478,10 @@
   "answer": "C",
   "explanation": "Hepatitis A is faecal-orally transmitted, so the priority is to find and control the contaminated food or water source. Antibiotics and antivirals have no role, and blood screening is for hepatitis B and C.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2096,7 +2498,10 @@
   "answer": "B",
   "explanation": "Safe water and hand washing break faecal-oral transmission, and ORS prevents deaths from dehydration. Together they give the greatest impact at low cost.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2113,7 +2518,10 @@
   "answer": "C",
   "explanation": "Cholera toxin activates adenylate cyclase, raising cAMP in enterocytes and causing massive secretion of chloride and water: painless rice-water stools without blood. Bloody stools suggest invasive dysentery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2131,7 +2539,10 @@
   "answer": "C",
   "explanation": "Lethargy and a weak pulse mean severe dehydration with shock, so rapid IV fluids (Ringer's lactate) are life-saving. Antibiotics only shorten the illness and are secondary.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2148,7 +2559,10 @@
   "answer": "C",
   "explanation": "Trophozoites with ingested RBCs indicate amoebiasis, spread faecal-orally. Safe excreta disposal and sanitation give lasting protection, while the other measures are short-term or secondary.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2164,7 +2578,10 @@
   "answer": "B",
   "explanation": "Clostridium botulinum spores in honey germinate in the infant gut and produce toxin, causing descending flaccid paralysis. Honey should not be given under one year of age. Tetanus causes spasms, not floppiness.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2181,7 +2598,10 @@
   "answer": "C",
   "explanation": "Enteric fever includes typhoid and paratyphoid, and Salmonella Typhi causes the large majority of cases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2199,7 +2619,10 @@
   "answer": "B",
   "explanation": "Necrosis and ulceration of Peyer's patches in the terminal ileum erode vessels or the bowel wall, causing haemorrhage or perforation, typically in the third week.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2216,7 +2639,10 @@
   "answer": "B",
   "explanation": "Typhoid bacilli are excreted in faeces, so release from isolation needs three consecutive negative stool (and urine) cultures taken at least 24 hours apart after stopping antibiotics. Blood cultures turn negative early and do not reflect infectivity.",
   "key_note": "Source key marked C (three blood cultures); correct is B: infectivity is judged by stool cultures, not blood cultures.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2232,7 +2658,10 @@
   "answer": "A",
   "explanation": "Classical dengue (break-bone fever) presents with high fever, severe muscle and joint pain, retro-orbital pain and rash. Shock, major bleeding and rising haematocrit define severe dengue (DHF/DSS).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2250,7 +2679,10 @@
   "answer": "A",
   "explanation": "NS1 antigen is detectable from day 1 to about day 5-7 and IgM appears from about day 4-5, so testing both on day 4 gives the best yield. IgG rises later or indicates past infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2267,7 +2699,10 @@
   "answer": "B",
   "explanation": "Dengue haemorrhagic fever is immunopathological, often in a secondary infection with a different serotype: cytokine release increases vascular permeability, causing plasma leakage, effusions and a rising haematocrit.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2283,7 +2718,10 @@
   "answer": "A",
   "explanation": "A rising haematocrit reflects plasma leakage, which results from the host's immune response, particularly in secondary infection. The virus is the agent and breeding sites and vectors belong to the environment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2300,7 +2738,10 @@
   "answer": "C",
   "explanation": "Aedes aegypti breeds in clean stored and stagnant water around houses, so source reduction is the most effective and sustainable control. Fogging kills adults only temporarily, and coils at night miss this day-biting mosquito.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2318,7 +2759,10 @@
   "answer": "B",
   "explanation": "Severe, often symmetrical polyarthralgia of small joints is the hallmark of chikungunya, also spread by Aedes. Normal platelets and negative NS1 make dengue unlikely, and CCHF causes marked bleeding.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2335,7 +2779,10 @@
   "answer": "C",
   "explanation": "Zika is a flavivirus transmitted mainly by the bite of Aedes mosquitoes. Sexual and mother-to-fetus transmission occur but are secondary routes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -2352,7 +2799,10 @@
   "answer": "C",
   "explanation": "Yellow fever is purely vector-borne, by Aedes or Haemagogus mosquitoes, with no droplet or contact spread. Transfusion transmission is documented but very rare.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2370,7 +2820,10 @@
   "answer": "C",
   "explanation": "The acute (infection) phase is a non-specific febrile illness with relative bradycardia (Faget's sign). Jaundice, bleeding and renal failure belong to the later toxic phase, and yellow fever causes leucopenia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2386,7 +2839,10 @@
   "answer": "C",
   "explanation": "Faget's sign is a pulse that fails to rise with fever. It is seen in yellow fever, typhoid and brucellosis and occurs in the early phase, not as a sign of the toxic phase.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2403,7 +2859,10 @@
   "answer": "C",
   "explanation": "Fever, jaundice and bleeding tendency after travel to a South American forest, with malaria excluded, point to yellow fever. Leptospirosis is the main differential, and dengue rarely causes marked jaundice.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2420,7 +2879,10 @@
   "answer": "C",
   "explanation": "After a brief remission about 15% of patients enter the period of intoxication with jaundice, haemorrhage, renal failure and shock, which carries high mortality.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2437,7 +2899,10 @@
   "answer": "A",
   "explanation": "The Aedes aegypti index should be kept below 1% to prevent yellow fever, especially around ports and airports. Here the index is 12/500 x 100 = 2.4%, so control measures are needed.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2455,7 +2920,10 @@
   "answer": "B",
   "explanation": "The yellow fever certificate is valid only from the 10th day after primary vaccination, so he is treated as unvaccinated and quarantined (up to 6 days). Pakistan is receptive because Aedes aegypti is present.",
   "key_note": "Source key marked C ('yes, vaccine not yet fully effective') while its own notes called the 10-day rule the precise reason; options rewritten by reviewer so only one answer is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2473,7 +2941,10 @@
   "answer": "C",
   "explanation": "This is Crimean-Congo haemorrhagic fever, a zoonosis spread by Hyalomma ticks and by contact with blood or tissues of infected animals, so butchers are at high risk around Eid. Ribavirin is the treatment.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2490,7 +2961,10 @@
   "answer": "C",
   "explanation": "Ebola spreads by direct contact with blood and body fluids, so strict isolation with barrier nursing and full PPE stops transmission. It is not mosquito-borne.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2507,7 +2981,10 @@
   "answer": "D",
   "explanation": "After some erythrocytic cycles, some merozoites develop into male and female gametocytes, which are taken up by the mosquito to continue the sexual cycle and spread infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2524,7 +3001,10 @@
   "answer": "C",
   "explanation": "Gametocytes are the sexual stage: they do not cause symptoms but are infective to Anopheles, so a gametocyte carrier keeps transmission going. Primaquine is gametocytocidal for falciparum.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2541,7 +3021,10 @@
   "answer": "D",
   "explanation": "P. vivax and P. ovale leave dormant hypnozoites in the liver that chloroquine does not kill, causing relapse. Primaquine gives radical cure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2558,7 +3041,10 @@
   "answer": "C",
   "explanation": "Massive intravascular haemolysis releases haemoglobin into the urine, making it dark red to black. RBC sequestration in the brain explains cerebral malaria, not blackwater fever.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2574,7 +3060,10 @@
   "answer": "C",
   "explanation": "Anopheles bites at night indoors, so ITNs give a physical and insecticidal barrier at low cost with a community effect. Mass drug administration is kept for elimination or special epidemic settings.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2591,7 +3080,10 @@
   "answer": "A",
   "explanation": "Mefloquine is the drug of choice for pregnant women going to chloroquine-resistant areas. Doxycycline and primaquine are contraindicated in pregnancy and atovaquone-proguanil is not recommended.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2608,7 +3100,12 @@
   "answer": "D",
   "explanation": "Leishmania is transmitted by female phlebotomine sandflies, which bite mainly in the evening and at night. Tsetse flies spread sleeping sickness and blackflies spread onchocerciasis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2624,7 +3121,10 @@
   "answer": "C",
   "explanation": "Epidemic (louse-borne) typhus, caused by Rickettsia prowazekii, occurs in overcrowding and poor hygiene. Its rash starts on the trunk and spares the face, palms and soles, unlike Rocky Mountain spotted fever.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2641,7 +3141,12 @@
   "answer": "E",
   "explanation": "An eschar at the site of a chigger (larval mite) bite with fever, rash and regional lymphadenopathy is typical of scrub typhus due to Orientia tsutsugamushi. Doxycycline is the treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2658,7 +3163,12 @@
   "answer": "B",
   "explanation": "Erythema migrans (bull's-eye rash) after an Ixodes tick bite is the hallmark of early Lyme disease, caused by Borrelia burgdorferi.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2675,7 +3185,10 @@
   "answer": "C",
   "explanation": "Rabies virus is in the saliva of the rabid animal and enters through a bite, a scratch or licks on broken skin or mucosa. Dogs are the main source in Pakistan.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2693,7 +3206,11 @@
   "answer": "B",
   "explanation": "A deep bite by a stray dog is a category III exposure, needing wound washing, rabies immunoglobulin on day 0 and a full course of cell culture vaccine. Treatment is never delayed to observe a stray dog.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2710,7 +3227,10 @@
   "answer": "C",
   "explanation": "Human rabies immunoglobulin is given at 20 IU/kg, infiltrated as much as possible into and around the wound. Equine RIG is given at 40 IU/kg.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2727,7 +3247,10 @@
   "answer": "C",
   "explanation": "Plague (Yersinia pestis) is maintained in rodents and spread by the rat flea Xenopsylla cheopis. The pneumonic form spreads person to person by droplets.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2744,7 +3267,10 @@
   "answer": "D",
   "explanation": "Leptospires are shed in the urine of rats and other animals, and people are infected through skin or mucosa in contact with contaminated water, as in wading, swimming or floods.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2761,7 +3287,10 @@
   "answer": "B",
   "explanation": "Scabies spreads mainly by prolonged close skin-to-skin contact, and less often through shared clothing and bedding.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2778,7 +3307,10 @@
   "answer": "D",
   "explanation": "Scabies spreads by close contact, so the key control measure is prompt treatment of every case (ideally with close contacts at the same time). Hygiene education supports this but does not cure the infested children who keep spreading mites.",
   "key_note": "Source key marked A (hygiene education); correct is D: treating cases stops transmission, while education alone does not.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2795,7 +3327,10 @@
   "answer": "E",
   "explanation": "The interval from infection to AIDS varies from months to many years (median around 10 years), so the incubation period is described as uncertain.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2812,7 +3347,11 @@
   "answer": "B",
   "explanation": "HBsAg marks current infection, and its persistence beyond 6 months defines chronic infection, so it is the screening test of choice. Anti-HBs indicates immunity and HBeAg indicates high infectivity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2829,7 +3368,10 @@
   "answer": "A",
   "explanation": "Catheter-associated urinary tract infection is the commonest hospital-acquired infection, because the catheter bypasses the bladder's natural defences.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2846,7 +3388,10 @@
   "answer": "A",
   "explanation": "Pseudomonas aeruginosa is a classic multidrug-resistant cause of hospital-acquired and ventilator-associated pneumonia. The other organisms cause community-acquired infections.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2863,7 +3408,10 @@
   "answer": "A",
   "explanation": "The Hospital Infection Control Committee sets, implements and monitors infection prevention policies and surveillance of hospital-acquired infections.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2880,7 +3428,10 @@
   "answer": "D",
   "explanation": "Untreated meningococcal meningitis has a case fatality of up to about 80%, falling to around 10% with prompt antibiotic treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -2897,7 +3448,10 @@
   "answer": "D",
   "explanation": "The Schick test injects diphtheria toxin intradermally; a positive reaction means no circulating antitoxin, i.e. susceptibility to diphtheria.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2914,7 +3468,10 @@
   "answer": "C",
   "explanation": "Dry heat in a hot air oven sterilises at 160 C for 1 hour (up to 180 C for shorter times), used for glassware and instruments.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2931,7 +3488,10 @@
   "answer": "C",
   "explanation": "Tetanus toxoid given to the pregnant woman (at least 2 doses) produces antibodies that cross the placenta and protect the newborn; clean delivery practices are the supporting measure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2949,7 +3509,10 @@
   "answer_text": "",
   "explanation": "GeneXpert MTB/RIF is a rapid cartridge PCR test that detects M. tuberculosis and rifampicin resistance within 2 hours, so WHO recommends it first in suspected MDR-TB and HIV-associated TB. Smear microscopy misses many such cases.",
   "key_note": "The paper marked E (sputum AFB); correct is D: WHO recommends GeneXpert as the initial test for suspected MDR or HIV-associated TB.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2967,7 +3530,10 @@
   "answer_text": "",
   "explanation": "Poliovirus spreads mainly by the faeco-oral route, and also by droplets from the pharynx in the early phase of infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -2984,7 +3550,10 @@
   "answer": "A",
   "explanation": "Pneumococcus and Hib are the leading bacterial causes of childhood pneumonia, and measles and pertussis vaccines also prevent pneumonia, so complete EPI vaccination is the single most effective preventive measure. Water and sanitation chiefly prevent diarrhoea.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -3002,7 +3571,12 @@
   "answer_text": "",
   "explanation": "The febrile stage (days 1-7) has high fever, headache, retro-orbital pain and myalgia, and mild bleeding such as petechiae and gum bleeding can occur. The critical stage begins around defervescence with plasma leakage and shock.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -3020,6 +3594,9 @@
   "answer_text": "",
   "explanation": "Long-lasting insecticide-treated bed nets reduce human-vector contact and are a core WHO vector control measure; chloroquine prophylaxis is limited by resistance.",
   "key_note": "Source option read \"Pyrethrum impregnated bed nets\"; modernised to pyrethroid treated nets, keeping the same meaning.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

@@ -15,7 +15,10 @@
   "answer": "C",
   "explanation": "The oesophagus is a fibromuscular tube about 25 cm long, running from the lower end of the pharynx (C6) to the cardiac end of the stomach (T11). 40 cm is the distance of the cardia from the upper incisors, not the length of the oesophagus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -32,7 +35,12 @@
   "answer": "C",
   "explanation": "The second constriction, where the arch of aorta and left main bronchus cross the oesophagus (T4), is about 25 cm from the upper incisors. The first is at the pharyngo-oesophageal junction (15 cm) and the third at the diaphragm (40 cm).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -49,7 +57,10 @@
   "answer": "A",
   "explanation": "Normal constrictions lie at 15 cm (cricopharyngeal), 25 cm (aortic arch), 27 cm (left main bronchus) and 40 cm (diaphragm). At 10 cm from the incisors the scope is still in the pharynx.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -66,7 +77,10 @@
   "answer": "E",
   "explanation": "The cardia lies about 40 cm from the upper incisors, so an adult oesophagoscope must be longer than this; the standard adult scope is about 45 cm. Its length and lumen vary with the age of the patient.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -83,7 +97,10 @@
   "answer": "A",
   "explanation": "Odynophagia is pain on swallowing, whereas dysphagia is difficulty in swallowing. Halitosis is bad breath and trismus is difficulty in opening the mouth.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -100,7 +117,11 @@
   "answer": "A",
   "explanation": "Barium swallow is the safe, simple first investigation for dysphagia: it shows the site and nature of an obstruction (stricture, web, growth, pouch) and guides later oesophagoscopy and biopsy. Dysphagia first to solids suggests mechanical obstruction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -126,7 +147,13 @@
   "answer": "B",
   "explanation": "Dysphagia with iron deficiency anaemia, glossitis, angular stomatitis and koilonychia is the classical picture of Plummer-Vinson (Paterson-Brown-Kelly) syndrome, usually in women past 40. The dysphagia is due to a postcricoid web.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -144,7 +171,12 @@
   "answer": "E",
   "explanation": "An upper oesophageal (postcricoid) web in a middle-aged woman is Plummer-Vinson syndrome, which is due to iron deficiency anaemia, so pallor (with koilonychia and angular stomatitis) is expected.",
   "key_note": "One version of this question was unmarked; answer confirmed by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -161,7 +193,10 @@
   "answer": "B",
   "explanation": "Iron deficiency anaemia with dysphagia in a woman suggests Plummer-Vinson syndrome, where the web and the later carcinoma arise in the postcricoid region. About 10% of these patients develop postcricoid carcinoma.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -178,7 +213,12 @@
   "answer": "A",
   "explanation": "The picture is Plummer-Vinson syndrome, whose basis is iron deficiency; a low serum ferritin is the single most useful test confirming depleted iron stores. A complete blood count shows microcytic anaemia but does not prove iron deficiency, and barium swallow shows the web.",
   "key_note": "Paper keys disagreed: most marked serum ferritin, but two copies marked complete blood examination (B), which is also a reasonable first clue; serum ferritin kept as the better answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -195,7 +235,10 @@
   "answer": "A",
   "explanation": "This is Plummer-Vinson syndrome, and the diagnosis is made by barium swallow showing a web in the postcricoid region. Blood tests show the anaemia but not the cause of the dysphagia.",
   "key_note": "The two source versions differed in one option (blood complete picture or CT neck); both included here.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -212,7 +255,10 @@
   "answer": "B",
   "explanation": "This is a postcricoid web of Plummer-Vinson syndrome, which is premalignant, so oesophagoscopy with biopsy is needed first to exclude malignancy; dilatation of the web can be done at the same sitting once carcinoma is excluded.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -229,7 +275,10 @@
   "answer": "B",
   "explanation": "About 10% of patients with Plummer-Vinson syndrome develop postcricoid carcinoma; the syndrome also predisposes to cancer of the tongue, buccal mucosa, pharynx, oesophagus and stomach.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -247,7 +296,13 @@
   "answer": "D",
   "explanation": "Treatment of Plummer-Vinson syndrome is first correction of iron deficiency with oral or parenteral iron, which often relieves the dysphagia; dilatation of the web with bougies is added if dysphagia persists.",
   "key_note": "One paper key marked A (endoscopic dilatation); correct is D, since iron replacement is the primary treatment and dilatation is only added if needed.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -267,7 +322,12 @@
   "answer": "A",
   "explanation": "Dysphagia more to liquids than solids (the reverse of strictures and cancer) with a dilated oesophagus and a smooth, narrowed rat-tail or bird-beak lower end is achalasia cardia. Carcinoma shows an irregular narrow lumen without proximal dilatation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -284,7 +344,11 @@
   "answer": "C",
   "explanation": "Long-standing heartburn and hoarseness (reflux laryngitis) followed by progressive dysphagia with a smooth lower stricture and no weight loss is a benign peptic stricture from gastro-oesophageal reflux. Achalasia gives dysphagia mainly for liquids with nocturnal regurgitation, not a reflux history.",
   "key_note": "Paper keys disagreed (one marked B, achalasia cardia); correct is C, as the reflux history and smooth stricture point to a peptic stricture.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -301,7 +365,10 @@
   "answer": "B",
   "explanation": "Heartburn with hoarseness, sore throat and posterior laryngeal congestion in an obese patient is laryngopharyngeal reflux from gastro-oesophageal reflux disease. Reflux causes posterior laryngitis, contact ulcers and even laryngeal stenosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -320,7 +387,10 @@
   "answer": "C",
   "explanation": "Accidental ingestion of corrosives (acids or alkalis) is the commonest cause of oesophageal stricture in children; stricture formation begins about 2 weeks after the burn.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -338,7 +408,11 @@
   "answer": "C",
   "explanation": "A tissue diagnosis is mandatory, so oesophagoscopy with biopsy confirms carcinoma; barium swallow only suggests it (irregular narrow lumen) and CT is used for staging.",
   "key_note": "One paper key marked A (barium swallow); correct is C because only biopsy confirms malignancy. Options D and E edited by reviewer to remove a non-investigation option.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -355,7 +429,11 @@
   "answer": "C",
   "explanation": "Globus pharyngeus is a functional feeling of a lump in the throat, often worse between meals, with no true dysphagia and normal investigations. Treatment is reassurance.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -372,7 +450,12 @@
   "answer": "C",
   "explanation": "Dilatation of strictures is a common cause of oesophageal perforation; thoracic rupture presents with chest or interscapular pain, fever, shock and surgical emphysema, and can lead to fatal mediastinitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -389,7 +472,10 @@
   "answer": "A",
   "explanation": "Dhingra notes that after perforation at oesophagoscopy surgical emphysema of the neck develops within an hour or so, along with interscapular pain; shock and fever come later. Pain is an early symptom, but surgical emphysema is the earliest sign to look for.",
   "key_note": "Pain in the chest and back (C) is also an early feature; the question is weak, and A is kept per the source key and Dhingra.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -406,6 +492,10 @@
   "answer": "A",
   "explanation": "Early cervical oesophageal perforation is managed conservatively: oral feeds stopped, nutrition intravenously and high dose intravenous antibiotics, with drainage only if suppuration develops. Blind passage of a nasogastric tube risks enlarging the tear, and barium should not be used where perforation is suspected.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  }
 ]

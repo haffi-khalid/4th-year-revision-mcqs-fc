@@ -16,7 +16,10 @@
   "answer_text": "",
   "explanation": "Meibomian glands are modified sebaceous glands embedded vertically in the tarsal plate, opening on the posterior lid margin. Glands of Zeis lie with the lash follicles, not in the tarsus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,10 @@
   "answer_text": "",
   "explanation": "Glands of Moll are modified apocrine sweat glands opening near the lash follicles; the glands of Zeis are the sebaceous glands of the lashes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -52,7 +58,10 @@
   "answer_text": "",
   "explanation": "The grey line lies on the lid margin behind the lashes and in front of the meibomian orifices; it marks the plane that splits the lid into anterior and posterior lamellae. It is not the lash line.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -69,7 +78,10 @@
   "answer_text": "",
   "explanation": "The levator is supplied by the superior division of the oculomotor (III) nerve, so a third nerve palsy causes complete ptosis. The facial nerve supplies orbicularis oculi, which closes the lid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -87,7 +99,11 @@
   "answer_text": "",
   "explanation": "Muller's muscle is smooth muscle with sympathetic supply, which is why Horner's syndrome causes only mild (1-2 mm) ptosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -105,7 +121,10 @@
   "answer_text": "",
   "explanation": "Levator palpebrae superioris is the main elevator of the upper lid, so its weakness or that of its nerve (III) or aponeurosis causes ptosis. Orbicularis oculi weakness causes lagophthalmos, not ptosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -124,7 +143,11 @@
   "answer_text": "",
   "explanation": "A stye (external hordeolum) is an acute staphylococcal suppurative infection of a lash follicle and its gland of Zeis. Acute infection of a meibomian gland is an internal hordeolum.",
   "key_note": "Glands of Moll can also be involved, so A is partly true; B (gland of Zeis) is the standard answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -147,7 +170,13 @@
   "answer_text": "",
   "explanation": "A stye points at the lid margin around a lash because it arises from the lash follicle and gland of Zeis, and it is acutely painful. A marginal chalazion is also at the margin but is not tender.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -165,7 +194,11 @@
   "answer_text": "",
   "explanation": "Recurrent styes are usually associated with chronic staphylococcal blepharitis; other predisposing factors are diabetes, poor hygiene and uncorrected refractive error.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -183,7 +216,10 @@
   "answer_text": "",
   "explanation": "A stye is a staphylococcal infection, so topical antibiotic ointment (with oral antibiotics if recurrent or with cellulitis) is added to warm compresses.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -202,7 +238,12 @@
   "answer_text": "",
   "explanation": "An acute painful nodule at the lid margin is a stye, a bacterial (staphylococcal) infection, so a topical antibiotic ointment with warm compresses is first line. Steroid would worsen infection and acyclovir treats herpes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -223,7 +264,11 @@
   "answer_text": "",
   "explanation": "A chalazion is a chronic sterile lipogranulomatous inflammation of a meibomian gland, caused by blockage of its duct and leakage of lipid. Zeis gland infection gives a stye.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -241,7 +286,11 @@
   "answer_text": "",
   "explanation": "Retained meibomian lipid provokes a lipogranuloma with epithelioid and giant cells around fat; there is no caseation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -259,7 +308,10 @@
   "answer_text": "",
   "explanation": "A chalazion is a chronic, not acute, granulomatous inflammation, so option A is false. The other statements describe its typical histology and clinical picture.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -277,7 +329,10 @@
   "answer_text": "",
   "explanation": "A painless chronic nodule within the tarsus, away from the margin, is a chalazion, which arises from a meibomian gland.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -297,7 +352,12 @@
   "answer_text": "",
   "explanation": "A painless firm nodule in the tarsal plate away from the lid margin is a chalazion. A stye is painful and sits at the margin on a lash.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -315,7 +375,10 @@
   "answer_text": "",
   "explanation": "This is a chalazion, a chronic lipogranulomatous inflammation of a meibomian gland; the skin moves freely over it. An internal hordeolum is acute and painful, and a recurrent lesion must be biopsied to exclude sebaceous carcinoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -334,7 +397,11 @@
   "answer_text": "",
   "explanation": "A small recent chalazion may resolve with conservative treatment, mainly warm compresses (hot fomentation) and lid massage. Incision and curettage is the definitive treatment if it persists.",
   "key_note": "Stem clarified to 'initial treatment'; the source gave only the answer in one paper and an open stem in the other, both keyed to hot fomentation.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -354,7 +421,10 @@
   "answer_text": "",
   "explanation": "A chalazion contains granulation tissue and lipid, not pus, so it is treated by a vertical conjunctival incision with curettage of the contents rather than simple drainage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -376,7 +446,14 @@
   "answer_text": "",
   "explanation": "In a young adult a painless lid nodule is a chalazion, and incision and curettage is the standard treatment. Excisional biopsy is for recurrent or suspicious lesions in older patients.",
   "key_note": "Stem and options were garbled in one source and reconstructed from the other versions; answer C as marked.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -396,7 +473,11 @@
   "answer_text": "",
   "explanation": "Intralesional triamcinolone (0.1-0.2 ml) is a good alternative to surgery, curing about 80% after one injection. It can depigment dark skin, so it is used with care.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -415,7 +496,12 @@
   "answer_text": "",
   "explanation": "A recurrent chalazion-like lesion in an elderly patient must be excised and sent for histology to exclude sebaceous gland carcinoma, which classically masquerades as a recurrent chalazion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -433,7 +519,10 @@
   "answer_text": "",
   "explanation": "Scales around the lash roots are the hallmark of squamous (seborrhoeic) anterior blepharitis. Madarosis is loss of lashes and blepharochalasis is redundant lid skin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -451,7 +540,11 @@
   "answer_text": "",
   "explanation": "Capped meibomian orifices, frothy tears and lid margin telangiectasia are signs of meibomian gland dysfunction, that is posterior blepharitis, which destabilises the tear film.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -470,7 +563,14 @@
   "answer_text": "",
   "explanation": "Yellow crusts with small bleeding ulcers on removal indicate ulcerative (staphylococcal) blepharitis, a chronic condition controlled by lid hygiene with diluted baby or medicated shampoo plus topical antibiotic. It does not resolve on its own and is not premalignant.",
   "key_note": "One paper's key marked D (disease will improve by itself); correct is C, since ulcerative blepharitis is chronic and needs lid hygiene.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -488,7 +588,11 @@
   "answer_text": "",
   "explanation": "Greasy scales indicate seborrhoeic blepharitis, which is associated with meibomian gland dysfunction and so predisposes to chalazion. Hard crusts with ulceration (staphylococcal blepharitis) are more linked to styes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -507,7 +611,11 @@
   "answer_text": "",
   "explanation": "Regular lid hygiene, cleaning the lid margins and removing scales with diluted shampoo, is the mainstay of long-term control of blepharitis and reduces recurrence.",
   "key_note": "Stem made standalone from the shared scenario; the source option 'Lip hygiene' is a misprint for lid hygiene.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -525,7 +633,10 @@
   "answer_text": "",
   "explanation": "Blepharitis is treated with lid hygiene, topical antibiotics, short courses of weak steroids and tear substitutes for associated dry eye. Miotics have no role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -543,7 +654,10 @@
   "answer_text": "",
   "explanation": "Ulceration and bleeding at the lash roots are signs of ulcerative blepharitis itself, not complications. Chronic blepharitis can cause trichiasis, madarosis, poliosis and tear film instability (dry eye).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -561,7 +675,10 @@
   "answer_text": "",
   "explanation": "Trichiasis is inward misdirection of lashes arising from normal follicle positions while the lid margin itself is normal. Inversion of the whole lid margin is entropion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -579,7 +696,10 @@
   "answer_text": "",
   "explanation": "Trachoma scars the tarsal conjunctiva and lash follicles, and is the commonest cause of trichiasis worldwide, including in Pakistan.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -597,7 +717,10 @@
   "answer_text": "",
   "explanation": "Trichiasis is treated by removing or destroying the misdirected lashes: epilation, electrolysis, cryotherapy, argon laser, or surgery. Antibiotics do not correct lash misdirection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -615,7 +738,10 @@
   "answer_text": "",
   "explanation": "Scarring at a repaired lid margin commonly misdirects lashes towards the globe (trichiasis), causing irritation with every blink. Madarosis and poliosis cause no irritation.",
   "key_note": "In the source, this stem and the stye treatment question had their options swapped; options restored to their proper stems; answer E as marked.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -633,7 +759,11 @@
   "answer_text": "",
   "explanation": "In distichiasis an extra posterior row of lashes emerges at or behind the meibomian gland orifices, as the meibomian glands differentiate into hair follicles.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -652,7 +782,10 @@
   "answer_text": "",
   "explanation": "Distichiasis is a rare congenital or acquired extra row of lashes at or behind the meibomian orifices. Posterior misdirection of normally placed lashes is trichiasis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -670,7 +803,10 @@
   "answer_text": "",
   "explanation": "Distichiasis means extra lashes, not loss of lashes (madarosis). It may be congenital or acquired (for example after Stevens-Johnson syndrome) and is treated by lid splitting with cryotherapy to the posterior lamella.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -689,7 +825,13 @@
   "answer_text": "",
   "explanation": "Entropion is inward rotation of the lid margin, which brings normally placed lashes onto the cornea. In trichiasis the lid position is normal and only the lashes are misdirected.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -707,7 +849,11 @@
   "answer_text": "",
   "explanation": "Involutional (senile) entropion is the commonest type and affects the lower lid of elderly people, due to horizontal laxity, retractor weakness and overriding of preseptal orbicularis.",
   "key_note": "Split from a cluster of the ectropion question; this paper version describes an inturned lid.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -725,7 +871,10 @@
   "answer_text": "",
   "explanation": "Cicatricial entropion follows scarring of the palpebral conjunctiva, and trachoma is by far its commonest cause, especially in endemic regions such as Pakistan. Chemical burns, Stevens-Johnson syndrome and ocular pemphigoid are less common causes.",
   "key_note": "The paper key marked D (acid/alkali burns); correct is C: trachoma is the commonest cause of cicatricial entropion.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -744,7 +893,12 @@
   "answer_text": "",
   "explanation": "This is involutional entropion of the lower lids, corrected by the Weis procedure (full thickness horizontal lid split with everting sutures), often combined with horizontal tightening. Medial canthal tendon tightening is used for medial ectropion.",
   "key_note": "One paper key marked D (medial canthal tendon tightening); correct is C: the Weis procedure is the standard operation for involutional entropion.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -762,7 +916,11 @@
   "answer_text": "",
   "explanation": "An outward-turned lower lid margin in an elderly person is involutional ectropion; chronic exposure of the conjunctiva leads to keratinisation, redness and irritation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -781,7 +939,10 @@
   "answer_text": "",
   "explanation": "The facial (VII) nerve supplies orbicularis oculi; its paralysis lets the lower lid sag away from the globe (paralytic ectropion) with lagophthalmos.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -799,7 +960,11 @@
   "answer_text": "",
   "explanation": "Loss of forehead wrinkles with mouth droop indicates a lower motor neuron facial (Bell's) palsy; weak orbicularis causes lagophthalmos, exposure and failure of the lacrimal pump, so the eye waters.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -817,7 +982,11 @@
   "answer_text": "",
   "explanation": "Seventh nerve palsy paralyses orbicularis oculi, so the lower lid sags outward: paralytic (neurogenic) ectropion. Ptosis is an upper lid sign caused by third nerve or sympathetic lesions, not facial palsy.",
   "key_note": "One paper key marked A (neurogenic ptosis); correct is C, since facial palsy causes lower lid paralytic ectropion, not ptosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -834,7 +1003,10 @@
   "answer_text": "",
   "explanation": "Bilateral lower lid ectropion with normal skin in an elderly man is involutional, due to horizontal lid laxity. An upper motor neuron facial palsy spares the upper face, including orbicularis oculi, because of bilateral cortical supply, so it does not cause paralytic ectropion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -852,7 +1024,10 @@
   "answer_text": "",
   "explanation": "Acquired ptosis is classified as neurogenic, myogenic, aponeurotic and mechanical. Cicatricial is a type of entropion and ectropion, not a standard ptosis category.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -869,7 +1044,10 @@
   "answer_text": "",
   "explanation": "Simple congenital ptosis is myogenic: the levator is dystrophic and fibrosed, so levator function is reduced and the lid crease is weak or absent. Aponeurotic ptosis has a high crease and good levator function.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -887,7 +1065,10 @@
   "answer_text": "",
   "explanation": "A lid covering the whole pupil in a child under about 9 years deprives that eye of visual input and causes stimulus deprivation amblyopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -905,7 +1086,10 @@
   "answer_text": "",
   "explanation": "Surgery is normally deferred until the preschool years, but if the lid covers the visual axis it is done early to prevent deprivation amblyopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -925,7 +1109,12 @@
   "answer_text": "",
   "explanation": "With poor or absent levator function (4 mm or less) the lid is lifted by the frontalis muscle using a brow (frontalis) sling. Levator resection needs at least fair levator function.",
   "key_note": "One copy had a pen mark on levator resection; correct is frontalis suspension for poor levator function (Jatoi).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -944,7 +1133,11 @@
   "answer_text": "",
   "explanation": "Jatoi grades levator function (upper lid excursion from down gaze to up gaze with the brow fixed) as normal 15-18 mm, good 9 mm or more, fair 5-8 mm and poor 4 mm or less, so 6 mm is fair. 'Moderate' grades the amount of ptosis, not levator function.",
   "key_note": "The source scenario values were missing; stem completed by reviewer with a levator function value consistent with the paper key (fair).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -962,7 +1155,11 @@
   "answer_text": "",
   "explanation": "Fasanella-Servat (tarsoconjunctival Muller's muscle resection) corrects minimal ptosis of about 2 mm with good levator function (10 mm or more), as in Horner's syndrome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -979,7 +1176,10 @@
   "answer_text": "",
   "explanation": "Ptosis worsening in the evening suggests myasthenia gravis, which can progress to generalised weakness and respiratory (myasthenic) crisis. Deep sulcus with lid drop on down gaze is benign aponeurotic ptosis; the others are congenital.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -996,7 +1196,10 @@
   "answer_text": "",
   "explanation": "A capillary (strawberry) haemangioma appears soon after birth and swells and darkens on crying or straining because it is vascular.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1014,7 +1217,13 @@
   "answer_text": "",
   "explanation": "Most capillary haemangiomas regress spontaneously, but one that occludes the visual axis or induces astigmatism needs prompt treatment (oral propranolol, intralesional steroid) to prevent amblyopia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1032,7 +1241,10 @@
   "answer_text": "",
   "explanation": "A small capillary haemangioma not threatening vision is observed, since most grow during the first year and then involute by 5-7 years. Treatment is reserved for amblyopia risk, optic nerve compression or severe disfigurement.",
   "key_note": "Stem clarified that the lesion does not cover the pupil, which the marked answer assumes.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1050,7 +1262,10 @@
   "answer_text": "",
   "explanation": "Xanthelasma are soft yellowish plaques of lipid-laden macrophages on the medial upper and lower lids; about half of patients have hyperlipidaemia. The triangular fleshy mass describes pterygium.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1071,7 +1286,13 @@
   "answer_text": "",
   "explanation": "Basal cell carcinoma accounts for about 90% of eyelid malignancies and most often affects the lower lid and medial canthus.",
   "key_note": "Stem clarified to 'malignant' and the non-tumour option 'Chalazion' replaced by malignant melanoma; answer unchanged.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1089,7 +1310,10 @@
   "answer_text": "",
   "explanation": "Basal cell carcinoma is the commonest malignant lid tumour, not a rare one. It is slow growing, linked to sun exposure in fair skin and most often affects the lower lid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1108,7 +1332,13 @@
   "answer_text": "",
   "explanation": "Basal cell carcinoma is locally invasive (rodent ulcer) but almost never metastasises. Pearly rolled edges, central ulceration and telangiectasia are typical.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1127,7 +1357,13 @@
   "answer_text": "",
   "explanation": "Pearly rolled edges with telangiectasia clinically, and nests of basaloid cells with peripheral palisading histologically, are diagnostic of basal cell carcinoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1145,7 +1381,11 @@
   "answer_text": "",
   "explanation": "A rapidly growing, proliferative (cauliflower) lid mass with orbital invasion and spread to the preauricular region suggests squamous cell carcinoma, which spreads to regional lymph nodes, unlike slowly growing basal cell carcinoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1162,7 +1402,10 @@
   "answer": "C",
   "explanation": "The levator aponeurosis fans out to the upper lid skin (forming the lid crease), the tarsal plate (with Muller's muscle reaching its superior border), the superior conjunctival fornix and, by its medial and lateral horns, the canthal ligaments and orbital margins. It does not reach the bulbar conjunctiva.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1179,7 +1422,10 @@
   "answer": "D",
   "explanation": "Lid closure is by the orbicularis oculi, which is supplied by the facial (seventh) nerve. The supraorbital, infraorbital and nasociliary nerves are sensory branches of the trigeminal nerve.",
   "key_note": "Option E duplicated option C in the source and was replaced by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1196,7 +1442,10 @@
   "answer": "E",
   "explanation": "The levator palpebrae superioris, the main elevator of the upper lid, is supplied by the superior division of the oculomotor (third) nerve, helped by the sympathetically supplied Muller's muscle. The facial nerve closes the eye.",
   "key_note": "The source marks were unclear (one mark was beside Facial nerve, which closes the eye); correct is E, the third nerve.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1213,7 +1462,10 @@
   "answer": "C",
   "explanation": "Muller's muscle is smooth muscle supplied by sympathetic fibres, so sympathetic overactivity raises the upper lid (Dalrymple's sign in thyroid eye disease).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1230,7 +1482,10 @@
   "answer": "A",
   "explanation": "Madarosis is loss of lashes, seen for example in chronic blepharitis and leprosy. Poliosis is whitening of lashes and trichiasis is misdirection of lashes.",
   "key_note": "Source listed only 4 options (last line merged two terms); options split by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1247,7 +1502,10 @@
   "answer": "A",
   "explanation": "Trichiasis is inward misdirection of lashes that rub on the cornea and conjunctiva, causing irritation, watering and redness.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1264,7 +1522,10 @@
   "answer": "D",
   "explanation": "Electrolysis destroys the follicles of a few misdirected lashes, so it is used for localised trichiasis. Entropion needs surgical correction of the lid position.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1281,7 +1542,10 @@
   "answer": "D",
   "explanation": "Stye is the external hordeolum, an acute painful lash follicle infection. A blocked meibomian duct and a chronic non-tender firm lump describe a chalazion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1298,7 +1562,10 @@
   "answer": "A",
   "explanation": "Repeated acute painful lid swellings are recurrent styes; recurrence should prompt a search for diabetes, uncorrected refractive error or chronic blepharitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1317,7 +1584,12 @@
   "answer": "D",
   "explanation": "This is a stye. Hot compresses several times a day (with a topical antibiotic and epilation of the affected lash) make it point and drain; oral antibiotics are reserved for associated preseptal cellulitis.",
   "key_note": "One paper key marked C (oral antibiotics) and another copy had unclear handwritten B and D; hot compresses are first line for an uncomplicated stye (Jatoi lists warm compresses, with antibiotics as adjuncts).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1334,7 +1606,10 @@
   "answer": "B",
   "explanation": "Pulling out (epilating) the affected lash lets the pus of a pointing stye drain. Incision and curettage is the treatment of a chalazion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1351,7 +1626,11 @@
   "answer": "A",
   "explanation": "An acute painful infection of a meibomian gland (internal hordeolum) shows pus as a yellow spot through the tarsal conjunctiva. A stye points on the skin at the lash base, and a chalazion is painless and slow growing.",
   "key_note": "One paper keyed B (External hordeolum) and a painless version without this option keyed D (Chalazion); Jatoi describes this picture as internal hordeolum, so A.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1368,7 +1647,10 @@
   "answer": "E",
   "explanation": "A chalazion is a painless, non-tender, firm, round lump in the tarsal plate from a blocked meibomian gland. External hordeolum (stye) is acute and painful.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1385,7 +1667,10 @@
   "answer": "B",
   "explanation": "Crusts around the lash bases with matting indicate anterior (staphylococcal) blepharitis. Posterior blepharitis affects the meibomian gland orifices.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1403,7 +1688,10 @@
   "answer": "E",
   "explanation": "Anterior blepharitis is staphylococcal or seborrhoeic inflammation of the anterior lid margin causing irritation; it does not cause conjunctival scarring.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1421,7 +1709,11 @@
   "answer": "A",
   "explanation": "Anterior blepharitis is controlled mainly by meticulous lid hygiene, cleaning the lid margins with diluted baby shampoo. Antibiotics and weak steroids are only add-ons for flare-ups.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1439,7 +1731,11 @@
   "answer": "D",
   "explanation": "Blepharitis causes tear film instability, so artificial tears such as polyvinyl alcohol relieve the gritty watering eye. Steroids are not routine, and ketotifen and phenylephrine do not treat it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1456,7 +1752,10 @@
   "answer": "C",
   "explanation": "Posterior blepharitis is meibomian gland dysfunction and inflammation; anterior blepharitis involves the lash bases. Discomfort and discharge occur in both.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1473,7 +1772,10 @@
   "answer": "E",
   "explanation": "In posterior blepharitis (meibomianitis) systemic tetracyclines such as doxycycline are the mainstay, as they reduce meibomian lipase activity; lid hygiene and warm compresses are added.",
   "key_note": "The two copies of this paper disagreed (E and C); Jatoi states systemic antibiotics are the mainstay, so E.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1490,7 +1792,10 @@
   "answer": "C",
   "explanation": "Molluscum contagiosum is a poxvirus infection producing umbilicated pearly lid nodules, which can shed virus and cause chronic follicular conjunctivitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1509,7 +1814,11 @@
   "answer": "C",
   "explanation": "In involutional entropion the preseptal orbicularis rides up over the pretarsal part and rolls the lower lid inward, helped by horizontal lid laxity and lax lower lid retractors.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1527,7 +1836,11 @@
   "answer": "A",
   "explanation": "The Weiss procedure (full thickness transverse lid split with everting sutures) corrects involutional (senile) lower lid entropion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1544,7 +1857,11 @@
   "answer": "C",
   "explanation": "Acid burns cause cicatricial entropion from shortening of the posterior lamella (conjunctiva), which needs lengthening with a mucous membrane graft. Skin grafts lengthen the anterior lamella in cicatricial ectropion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1561,7 +1878,10 @@
   "answer": "D",
   "explanation": "Cicatricial entropion results from posterior lamellar (conjunctival) scarring, and amniotic membrane or mucous membrane grafts replace the shortened conjunctiva.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1578,7 +1898,10 @@
   "answer": "B",
   "explanation": "Ectropion is outward turning of the lid margin; it exposes the cornea and conjunctiva (exposure keratopathy) and causes epiphora by everting the punctum.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1597,7 +1920,12 @@
   "answer": "E",
   "explanation": "Facial palsy causes paralytic ectropion; the everted punctum and weak orbicularis pump cause epiphora, and poor closure adds reflex watering.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1614,7 +1942,10 @@
   "answer": "E",
   "explanation": "Facial palsy causes paralytic ectropion, lid laxity and exposure keratopathy that can progress to ulceration. It does not push the globe forward, so proptosis is not a feature.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1632,7 +1963,10 @@
   "answer": "A",
   "explanation": "Scarring and shortening of the anterior lamella (skin) pulls the lid outward, which is cicatricial ectropion. Scarring of the conjunctiva instead turns the lid inward (cicatricial entropion).",
   "key_note": "A short recall version (outward turning lid with scarring) was keyed Cicatricial entropion; outward turning is ectropion, so cicatricial ectropion is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1649,7 +1983,11 @@
   "answer": "D",
   "explanation": "Medial (punctal) ectropion is corrected by medial conjunctivoplasty, excising a diamond of tarsoconjunctiva below the punctum to invert the medial lid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1667,7 +2005,10 @@
   "answer": "C",
   "explanation": "Tarsorrhaphy partly sews the lids together to cover and protect an exposed cornea, as in facial palsy or neurotrophic keratopathy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1684,7 +2025,10 @@
   "answer": "D",
   "explanation": "Ptosis may be congenital, traumatic, myogenic (myasthenia) or neurogenic (third nerve palsy); leukaemia is not a usual cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1701,7 +2045,10 @@
   "answer": "C",
   "explanation": "Ptosis assessment includes palpebral fissure height, marginal reflex distance, levator function, lid crease and ocular movements (to detect third nerve palsy or superior rectus weakness). Exophthalmometry measures proptosis and is not part of routine ptosis evaluation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1718,7 +2065,10 @@
   "answer": "C",
   "explanation": "Horizontal lid laxity is assessed in lower lid entropion and ectropion, not in ptosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1737,7 +2087,12 @@
   "answer": "B",
   "explanation": "Simple congenital ptosis is due to a dystrophic levator, so the lid crease is weak or absent and levator function is reduced.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1754,7 +2109,10 @@
   "answer": "A",
   "explanation": "Retraction of the ptotic lid with jaw movement (chewing or sucking) is the Marcus Gunn jaw winking phenomenon.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1771,7 +2129,10 @@
   "answer": "C",
   "explanation": "Marcus Gunn jaw winking is a form of congenital (synkinetic) ptosis, usually unilateral.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1788,7 +2149,10 @@
   "answer": "A",
   "explanation": "Motor fibres of the mandibular division of the trigeminal nerve (to the pterygoids) are misdirected to the levator, so the lid rises on jaw movement.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1809,7 +2173,13 @@
   "answer": "C",
   "explanation": "Ptosis that is variable and worsens with fatigue is typical of myasthenia gravis, an autoimmune disorder of the neuromuscular junction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1826,7 +2196,11 @@
   "answer": "C",
   "explanation": "A lid covering the visual axis in early childhood causes stimulus deprivation amblyopia, which makes early ptosis surgery necessary.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1847,7 +2221,14 @@
   "answer": "C",
   "explanation": "Jatoi indicates levator resection for moderate ptosis with fair (5-8 mm) or better levator function. Fasanella-Servat suits only mild (about 2 mm) ptosis with good function, and a frontalis sling is for severe ptosis with poor function (4 mm or less).",
   "key_note": "One copy had a pen circle on frontalis suspension; correct is levator resection, since frontalis suspension is for poor levator function (Jatoi).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1864,7 +2245,10 @@
   "answer": "A",
   "explanation": "A dermoid cyst is a choristoma of surface ectoderm trapped subcutaneously along embryonic suture lines, most often at the superotemporal orbital rim. It is painless and needs complete excision.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1881,7 +2265,10 @@
   "answer": "B",
   "explanation": "Squamous papilloma is the commonest benign lid tumour. Basal cell, squamous cell and sebaceous carcinomas and melanoma are malignant.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1899,7 +2286,11 @@
   "answer": "A",
   "explanation": "This is basal cell carcinoma, which is related to ultraviolet exposure and is most common in fair skinned (white) people.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1916,7 +2307,10 @@
   "answer": "E",
   "explanation": "Basal cell carcinoma is locally invasive and almost never metastasises, so systemic staging is unnecessary. Recurrent chalazion and resistant unilateral blepharitis are biopsied because they may hide a lid malignancy.",
   "key_note": "The two copies of this paper disagreed (E and D); E is correct as BCC does not metastasise.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1934,7 +2328,10 @@
   "answer": "B",
   "explanation": "Basal cell carcinoma spreads only by local invasion. Melanoma, squamous cell and sebaceous carcinoma can spread to lymph nodes and distant sites, and Kaposi sarcoma is a systemic HIV-related disease.",
   "key_note": "One copy had a separate pen mark on E (Sebaceous carcinoma); correct is B.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1951,6 +2348,10 @@
   "answer": "C",
   "explanation": "Kaposi sarcoma is a vascular tumour caused by human herpesvirus 8 and is typical of HIV/AIDS.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  }
 ]

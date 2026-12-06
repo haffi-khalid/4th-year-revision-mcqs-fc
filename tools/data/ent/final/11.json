@@ -16,7 +16,10 @@
   "answer_text": "",
   "explanation": "Cholesteatoma is skin in the wrong place: keratinising stratified squamous epithelium (matrix) with a central mass of keratin debris. It contains no cholesterol; a granuloma around cholesterol crystals is a cholesterol granuloma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,10 @@
   "answer_text": "",
   "explanation": "Accepted theories are congenital rests, invagination of retraction pockets, epithelial invasion through a marginal perforation, squamous metaplasia and basal cell hyperplasia. Otosclerosis is a disease of the otic capsule bone and has no role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -52,7 +58,10 @@
   "answer_text": "",
   "explanation": "Common aerobes in CSOM are Pseudomonas aeruginosa, Proteus, E. coli and Staphylococcus aureus. Streptococcus pneumoniae and H. influenzae are the organisms of acute otitis media.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -72,7 +81,11 @@
   "answer_text": "",
   "explanation": "The long process of incus has a tenuous blood supply and lies in the path of posterosuperior disease, so it is the first part to necrose. The stapes superstructure is the next most commonly destroyed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -91,7 +104,11 @@
   "answer_text": "",
   "explanation": "Tympanosclerosis is hyalinisation and calcification of the fibrous layer after healed middle ear inflammation, so previous otitis media is the usual cause. It is also seen after ventilation tube insertion, but infection remains the commonest cause.",
   "key_note": "One paper key marked Physical trauma; correct is B: Dhingra describes tympanosclerosis as a sequel of otitis media (and of ventilation tubes), not of physical trauma.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -109,7 +126,10 @@
   "answer_text": "",
   "explanation": "Tubotympanic (safe, mucosal) disease has a central perforation of the pars tensa with profuse mucoid discharge. Scanty discharge, cholesteatoma, bone destruction and complications are features of atticoantral disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -128,7 +148,11 @@
   "answer_text": "",
   "explanation": "Mucosal disease produces profuse, non-offensive mucoid or mucopurulent discharge. Scanty, foul-smelling, blood-stained discharge points to cholesteatoma and granulations of atticoantral disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -146,7 +170,10 @@
   "answer_text": "",
   "explanation": "Tubotympanic disease has a central perforation with profuse mucopurulent discharge. A marginal perforation reaches the annulus and is a hallmark of atticoantral disease.",
   "key_note": "Source option E (cholesteatoma pearls in the attic) was also not a feature of tubotympanic disease, giving two answers; reviewer replaced it with conductive hearing loss so the paper key C stands alone.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -164,7 +191,10 @@
   "answer_text": "",
   "explanation": "Profuse odourless mucoid discharge is typical of tubotympanic disease, which has a central perforation of the pars tensa. Attic and marginal perforations and retraction pockets go with atticoantral disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -183,7 +213,11 @@
   "answer_text": "",
   "explanation": "Long-standing profuse non-offensive discharge with a central pars tensa perforation is tubotympanic (safe) CSOM. Atticoantral disease gives scanty foul discharge with an attic or marginal perforation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -201,7 +235,10 @@
   "answer_text": "",
   "explanation": "Copious odourless mucopurulent discharge through an anteroinferior pars tensa perforation is safe tubotympanic CSOM. Atticoantral disease involves the attic or the posterosuperior margin with scanty foul discharge.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -220,7 +257,12 @@
   "answer_text": "",
   "explanation": "Chronic cough and fever suggest pulmonary tuberculosis, and multiple tympanic membrane perforations are characteristic of tuberculous otitis media.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -238,7 +280,10 @@
   "answer_text": "",
   "explanation": "Atticoantral disease produces attic (pars flaccida) or posterosuperior marginal perforations, through which cholesteatoma forms. Central perforations of any shape indicate tubotympanic disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -257,7 +302,10 @@
   "answer_text": "",
   "explanation": "Atticoantral disease with cholesteatoma and granulations gives scanty, foul-smelling discharge; bleeding from granulations makes it blood stained. Mucoid discharge requires mucosal disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -275,7 +323,10 @@
   "answer_text": "",
   "explanation": "Painless, scanty, foul-smelling otorrhoea is the hallmark of atticoantral CSOM with cholesteatoma. Otitis externa and herpes zoster oticus are painful; OME has no discharge.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -293,7 +344,10 @@
   "answer_text": "",
   "explanation": "Schwartze sign (flamingo pink flush on the promontory) is a feature of active otosclerosis, not CSOM. The other statements are true of chronic otitis media.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -311,7 +365,10 @@
   "answer_text": "",
   "explanation": "Active tubotympanic CSOM is first treated with aural toilet and topical antibiotic-steroid drops to dry the ear; repair of the perforation follows once the ear is dry. Mastoid exploration is for unsafe disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -331,7 +388,13 @@
   "answer_text": "",
   "explanation": "A dry central perforation of safe CSOM with a modest conductive loss (intact ossicles) is closed by myringoplasty, which stops recurrent infection and improves hearing. Mastoid surgery is reserved for unsafe disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -350,7 +413,13 @@
   "answer_text": "",
   "explanation": "Temporalis fascia is the standard graft for myringoplasty and type I tympanoplasty: it is thin, strong, has low metabolic demand and lies in the same operative field. Tragal perichondrium is the common alternative.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -368,7 +437,10 @@
   "answer_text": "",
   "explanation": "Closing the perforation by myringoplasty protects the middle ear from water entry and infection, which a diver needs even though that ear is dead. Hearing reconstruction is pointless in a dead ear, and ear plugs are unreliable under diving pressure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -388,7 +460,11 @@
   "answer_text": "",
   "explanation": "Keratin in the pars flaccida with scanty foul blood-stained discharge is attic cholesteatoma; it requires mastoid exploration (usually modified radical mastoidectomy). Antibiotics only reduce discharge temporarily.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -415,7 +491,14 @@
   "answer_text": "",
   "explanation": "Cholesteatoma extending into the attic and mastoid needs surgical clearance by modified radical mastoidectomy. Antibiotics and suction do not remove the matrix, and tympanoplasty alone does not address mastoid disease.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -434,7 +517,11 @@
   "answer_text": "",
   "explanation": "Extensive cholesteatoma with ossicular erosion requires a canal wall down (radical or modified radical) mastoidectomy to clear disease; ossicular reconstruction may be staged later.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -451,7 +538,10 @@
   "answer_text": "",
   "explanation": "Radical mastoidectomy removes the middle ear contents without attempt to preserve hearing, so it suits unsafe disease in an ear that is already dead, or disease that cannot otherwise be cleared.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -468,6 +558,10 @@
   "answer_text": "",
   "explanation": "Acute (coalescent or masked) mastoiditis is treated by cortical mastoidectomy, which preserves the middle ear. Extensive chronic disease, including chronic otitis media causing brain abscess, may need radical mastoidectomy.",
   "key_note": "Paper keys marked B (Chronic specific otitis media); correct is D: Dhingra lists acute coalescent and masked mastoiditis as indications for cortical, not radical, mastoidectomy.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  }
 ]

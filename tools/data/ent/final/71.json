@@ -17,7 +17,11 @@
   "answer": "C",
   "explanation": "The CO2 laser (10,600 nm) is the workhorse laser of ENT: it cuts precisely, coagulates small bleeders and vaporises tissue with little damage to adjacent tissue, which suits laryngeal microsurgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -34,6 +38,9 @@
   "answer": "B",
   "explanation": "Rapid freezing to -30 C or below followed by slow thawing destroys cells. Modern cryoprobes work on the Joule-Thomson effect and reach a tip temperature of -70 C or lower.",
   "key_note": "Stem reworded by reviewer: the original asked for the cryoprobe temperature; tissue freezing to -30 C and below is the destructive range, probe tips themselves reach -70 C or lower.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

@@ -14,7 +14,10 @@
   "answer": "A",
   "explanation": "Consanguineous marriage is marriage between blood relatives, commonly first cousins, which raises the risk of autosomal recessive disorders; marriage outside the family is exogamy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,11 @@
   "answer": "C",
   "explanation": "A competent patient has the right to decide about his own treatment, including refusing it; respecting that choice is autonomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -48,7 +55,11 @@
   "answer": "D",
   "explanation": "Aggressive resuscitation in a patient with a hopeless prognosis causes suffering without benefit, so withholding it follows non-maleficence (do no harm); she cannot exercise autonomy herself.",
   "key_note": "One paper had a student circle on C (Beneficence) against the key D; non-maleficence is the better answer as the DNR avoids harmful futile treatment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -65,7 +76,11 @@
   "answer": "C",
   "explanation": "Medical records may only be shared on a need-to-know basis with the patient's consent; protecting them from unnecessary access is confidentiality.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -82,7 +97,11 @@
   "answer": "A",
   "explanation": "Keeping a participant's personal data protected and undisclosed is confidentiality.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -99,7 +118,10 @@
   "answer": "A",
   "explanation": "Telling participants they may withdraw at any time without penalty is an essential element of informed consent, the research ethics principle that puts respect for autonomy into practice.",
   "key_note": "Not marked in the source paper; answer by reviewer. Autonomy underlies it, but informed consent is the specific research principle being applied.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -117,7 +139,10 @@
   "answer_text": "",
   "explanation": "Autonomy is respect for the patient's right to make informed decisions about his own care, including refusal. Beneficence is doing good and non-maleficence is doing no harm.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -135,6 +160,9 @@
   "answer_text": "",
   "explanation": "Implied consent is inferred from the patient's conduct, e.g. coming to the clinic and holding out an arm for examination; it covers only routine non-invasive examination.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

@@ -14,7 +14,12 @@
   "answer": "C",
   "explanation": "Mikulicz cells and Russell bodies are diagnostic of rhinoscleroma, caused by the Gram-negative Klebsiella rhinoscleromatis (Frisch bacillus). Its first stage resembles atrophic rhinitis with foul discharge and crusts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +36,10 @@
   "answer": "B",
   "explanation": "Mikulicz cells (large foamy macrophages containing the bacilli) and Russell bodies (eosinophilic inclusions in plasma cells) are the diagnostic features of rhinoscleroma. Rhinosporidiosis shows sporangia full of spores.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -48,7 +56,10 @@
   "answer": "C",
   "explanation": "Rhinoscleroma is treated with prolonged antibiotics (streptomycin with tetracycline, or rifampicin, ciprofloxacin), steroids to reduce fibrosis, and surgery for stenosis. Radiotherapy is not a treatment.",
   "key_note": "Source option D 'Puncture and lavage' (also not a recognised treatment) was replaced and option E added by reviewer to remove a second correct answer; answer unchanged.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -66,7 +77,10 @@
   "answer": "B",
   "explanation": "Lupus vulgaris is a low-grade tuberculous infection of the nasal vestibule and skin of the nose and face, with brown 'apple-jelly' nodules. It may perforate the cartilaginous septum.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -88,7 +102,16 @@
   "answer": "D",
   "explanation": "The triad of upper airway (nasal crusting, septal perforation, saddle nose), lung (cavitating nodules) and kidney (glomerulonephritis with red cell casts) involvement is Wegener's granulomatosis (granulomatosis with polyangiitis).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -105,7 +128,10 @@
   "answer": "C",
   "explanation": "Necrotising granulomatous vasculitis with positive c-ANCA (anti-proteinase 3) is diagnostic of granulomatosis with polyangiitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -124,7 +150,13 @@
   "answer": "D",
   "explanation": "This is Wegener's granulomatosis. c-ANCA is positive in most cases of active disease and is highly specific, so with tissue biopsy it confirms the diagnosis. The Kveim test is for sarcoidosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -141,7 +173,10 @@
   "answer": "C",
   "explanation": "Mucor thrives in acidotic, high-glucose tissue, so uncontrolled diabetes (especially ketoacidosis) is the classic predisposing factor, along with immunosuppression.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -158,7 +193,10 @@
   "answer": "E",
   "explanation": "Mucor invades blood vessels, causing thrombosis and black necrosis, and spreads rapidly to the orbit and brain, giving a high mortality.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -180,7 +218,16 @@
   "answer": "C",
   "explanation": "Black necrotic eschar in the nose of an uncontrolled diabetic with rapid orbitofacial spread is mucormycosis, an angioinvasive fungus. Allergic fungal sinusitis occurs in immunocompetent atopic patients and causes polyps, not necrosis.",
   "key_note": "One paper mark (handwritten letter) chose B (Allergic fungal sinusitis); correct is C: black necrosis in a diabetic is invasive mucormycosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023",
+   "2024",
+   "2025",
+   "2026",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -200,7 +247,14 @@
   "answer": "D",
   "explanation": "Treatment of mucormycosis is aggressive surgical debridement followed by systemic (intravenous) amphotericin B; oral or topical antifungals are inadequate and steroids worsen it.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -217,7 +271,10 @@
   "answer": "B",
   "explanation": "Allergic fungal rhinosinusitis is a hypersensitivity to fungi (often Aspergillus) in atopic immunocompetent patients, producing bilateral ethmoidal polyps and thick allergic mucin. A fungal ball is usually confined to one sinus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -234,7 +291,10 @@
   "answer": "C",
   "explanation": "Specimens for culture must stay alive, so they are sent fresh in sterile normal saline. Formalin fixes and kills the organisms and is used only for histopathology.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -251,6 +311,9 @@
   "answer": "C",
   "explanation": "Inspissated fungal mucin with heavy metals and calcium gives heterogeneous hyperdense areas on CT, typical of allergic fungal sinusitis or a fungal ball. Antrochoanal polyps are uniformly soft tissue density.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  }
 ]

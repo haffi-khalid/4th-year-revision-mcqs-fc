@@ -14,7 +14,10 @@
   "answer": "C",
   "explanation": "The facial nerve is mainly motor to the muscles of facial expression, but it also carries secretomotor fibres to the lacrimal, submandibular and sublingual glands and taste fibres from the anterior two-thirds of the tongue.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,13 @@
   "answer": "A",
   "explanation": "The labyrinthine segment is the shortest and narrowest part of the fallopian canal, so oedema here (as in Bell palsy) causes the most compression.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -47,7 +56,10 @@
   "answer": "C",
   "explanation": "The greater superficial petrosal nerve arises at the geniculate ganglion, before the nerve enters the tympanic segment, not in the middle ear cavity. The five terminal branches do arise in the parotid, outside the temporal bone.",
   "key_note": "Paper key marked D (all terminal branches arise extratemporally), which is a true statement; the incorrect statement is C.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -64,7 +76,10 @@
   "answer": "A",
   "explanation": "The facial nerve leaves the skull through the stylomastoid foramen together with the stylomastoid branch of the posterior auricular artery. The chorda tympani leaves through the petrotympanic fissure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -80,7 +95,10 @@
   "answer": "B",
   "explanation": "Through the chorda tympani and submandibular ganglion, the facial nerve supplies the submandibular and sublingual glands. The parotid gets its secretomotor fibres from the glossopharyngeal nerve via the otic ganglion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -97,7 +115,10 @@
   "answer": "B",
   "explanation": "The chorda tympani carries taste from the anterior two-thirds of the tongue; the posterior third is supplied by the glossopharyngeal nerve.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -114,7 +135,10 @@
   "answer": "E",
   "explanation": "Taste fibres from the anterior two-thirds travel in the lingual nerve and then the chorda tympani to the facial nerve. The glossopharyngeal nerve carries taste from the posterior third.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -131,7 +155,10 @@
   "answer": "B",
   "explanation": "Levator palpebrae superioris is supplied by the oculomotor nerve (with a sympathetic smooth muscle part). The posterior belly of digastric is supplied by the facial nerve, the anterior belly by the mylohyoid nerve.",
   "key_note": "Paper key marked C (posterior belly of digastric); correct is B, as the posterior belly of digastric is supplied by the facial nerve.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -148,7 +175,10 @@
   "answer": "C",
   "explanation": "Topographic tests (Schirmer test, stapedial reflex, taste test, salivary flow) locate the level of the lesion by testing branches given off at different levels. Electroneuronography assesses the degree of nerve degeneration, not its site.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -165,7 +195,10 @@
   "answer": "B",
   "explanation": "Secretomotor fibres to the lacrimal gland leave at the geniculate ganglion in the greater superficial petrosal nerve, so reduced lacrimation on Schirmer test means the lesion is at or proximal to the ganglion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -182,7 +215,10 @@
   "answer": "B",
   "explanation": "Lacrimation depends on the greater superficial petrosal nerve, the first branch at the geniculate ganglion. A dry eye therefore places the lesion proximal to its origin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -199,7 +235,11 @@
   "answer": "D",
   "explanation": "Loss of lacrimation, stapedial reflex and salivation places the lesion at or above the geniculate ganglion. Normal hearing argues against a cerebellopontine angle lesion, where the eighth nerve would be involved.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -215,7 +255,10 @@
   "answer": "C",
   "explanation": "Below the nerve to stapedius but above the chorda tympani, lacrimation and the stapedial reflex are preserved while taste from the anterior two-thirds of the tongue is lost.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -232,7 +275,10 @@
   "answer": "A",
   "explanation": "All branches carrying lacrimal, stapedial, salivary and taste fibres leave the nerve inside the temporal bone, so a lesion at the stylomastoid foramen causes facial muscle paralysis only.",
   "key_note": "Paper key marked D; correct is A, because taste, salivary and lacrimal fibres leave the nerve above the stylomastoid foramen.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -249,7 +295,10 @@
   "answer": "C",
   "explanation": "Intact stapedial function and taste mean the lesion is distal to the chorda tympani, yet all muscles are paralysed, so it lies at the stylomastoid foramen before the nerve divides in the parotid. Cortical and capsular lesions spare the forehead.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -266,7 +315,10 @@
   "answer": "B",
   "explanation": "The upper face receives bilateral cortical innervation, so a supranuclear (upper motor neuron) lesion paralyses only the lower face of the opposite side and spares the forehead and eye closure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -283,7 +335,11 @@
   "answer": "D",
   "explanation": "Involvement of the forehead and eye closure means the whole half of the face is paralysed, which is a lower motor neuron (peripheral) lesion. An upper motor neuron lesion spares the forehead.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -300,7 +356,11 @@
   "answer": "B",
   "explanation": "Neuropraxia is a block to conduction with an intact axon, so recovery is complete. Axonotmesis and neurotmesis involve axonal degeneration with slower or incomplete recovery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -319,7 +379,11 @@
   "answer": "A",
   "explanation": "Bell palsy (idiopathic) accounts for the majority of lower motor neuron facial palsies.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -336,7 +400,11 @@
   "answer": "C",
   "explanation": "Parotid surgery injures the nerve after it has left the stylomastoid foramen, so it is an extratemporal cause. The others affect the nerve within the temporal bone.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -353,7 +421,10 @@
   "answer": "B",
   "explanation": "Cholesteatoma erodes the bony fallopian canal, usually in its tympanic segment, and is the commonest otological disease causing facial palsy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -370,7 +441,10 @@
   "answer": "A",
   "explanation": "In acute otitis media the nerve, often through a dehiscent canal, is affected by inflammatory oedema and pressure, and recovers with treatment of the infection. Destruction by cholesteatoma or granulations is a feature of chronic otitis media.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -388,7 +462,12 @@
   "answer": "E",
   "explanation": "Bell palsy is a peripheral (lower motor neuron) lesion on the same side, so the whole half of the face including the forehead is paralysed. Forehead sparing suggests a central (upper motor neuron) lesion such as stroke.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -405,7 +484,10 @@
   "answer": "D",
   "explanation": "Bell palsy is an ipsilateral lower motor neuron lesion, so all muscles on the right side, upper and lower, are paralysed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -422,7 +504,11 @@
   "answer": "C",
   "explanation": "Bell palsy is a lower motor neuron paralysis of the facial nerve. The lesion is usually at the narrow labyrinthine segment near the geniculate ganglion, taste may be lost and a familial tendency is described.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -439,7 +525,10 @@
   "answer": "D",
   "explanation": "Vascular ischaemia, viral infection (especially herpes simplex), autoimmune and hereditary factors have all been proposed; the cause remains idiopathic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -455,7 +544,10 @@
   "answer": "D",
   "explanation": "By definition Bell palsy is an idiopathic lower motor neuron facial palsy; a palsy due to trauma, cholesteatoma or tumour is not called Bell palsy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -472,7 +564,10 @@
   "answer": "B",
   "explanation": "Postauricular pain with an isolated lower motor neuron palsy and a normal ear suggests Bell palsy, which is treated with early oral steroids (prednisolone) plus eye care.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -490,7 +585,10 @@
   "answer": "C",
   "explanation": "When Bell palsy progresses despite steroids with evidence of severe degeneration on electroneuronography (over 90%), surgical decompression of the nerve is the next step taught.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -507,7 +605,10 @@
   "answer": "A",
   "explanation": "Fibres meant for the submandibular gland (chorda tympani) regrow into the greater superficial petrosal nerve to the lacrimal gland, so eating causes tearing. Frey syndrome, by contrast, involves the auriculotemporal nerve.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -524,7 +625,11 @@
   "answer": "B",
   "explanation": "Herpes zoster oticus is reactivation of varicella zoster in the geniculate ganglion, so vesicles appear in the sensory distribution of the facial nerve: concha, posterior tympanic membrane and postauricular region.",
   "key_note": "One paper also highlighted D (Greater auricular); correct is B, as Dhingra places the lesions in the distribution of the facial nerve.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -541,7 +646,12 @@
   "answer": "B",
   "explanation": "This is herpes zoster oticus (Ramsay Hunt syndrome) due to varicella zoster in the geniculate ganglion of the facial (VII) nerve. V and VIII may be involved secondarily, but VII is the key nerve.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -562,7 +672,12 @@
   "answer": "C",
   "explanation": "Vesicles in the facial nerve sensory territory with severe pain and facial palsy is herpes zoster oticus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -579,7 +694,10 @@
   "answer": "D",
   "explanation": "Facial palsy with vesicles in the ear is Ramsay Hunt syndrome, not Bell palsy; immunosuppression predisposes to zoster reactivation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -596,7 +714,10 @@
   "answer": "C",
   "explanation": "Ramsay Hunt syndrome is a lower motor neuron palsy, so the whole half of the face is paralysed; lower face paralysis alone suggests an upper motor neuron lesion. Treatment is medical, as for Bell palsy, with steroids and acyclovir.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -614,7 +735,14 @@
   "answer": "C",
   "explanation": "Herpes zoster oticus with facial palsy is treated like Bell palsy with steroids, combined with acyclovir; giving both early gives the best facial recovery.",
   "key_note": "Paper versions lacking the combined option keyed Antiviral therapy; when the combined option is offered, corticosteroids with antiviral therapy is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -632,7 +760,12 @@
   "answer": "B",
   "explanation": "Herpes zoster oticus is caused by varicella zoster virus, so the specific drug is acyclovir (given with steroids).",
   "key_note": "Merged variant: Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -649,7 +782,10 @@
   "answer": "B",
   "explanation": "A longitudinal fracture (80%, from a temporal or parietal blow) runs along the petrous axis through the tegmen and middle ear, causing bleeding, CSF otorrhoea and conductive loss; facial palsy is less common and delayed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -668,7 +804,12 @@
   "answer": "E",
   "explanation": "Sensorineural loss, haemotympanum with an intact drum and facial palsy (seen in about 50% of transverse fractures) point to a transverse fracture. A longitudinal fracture gives conductive loss and bleeding from the ear.",
   "key_note": "One copy had an extra tick beside C (Longitudinal fracture); correct is E, because sensorineural loss indicates a transverse fracture. Merged variant: Not marked in the source paper; answer by reviewer. Hearing loss type is not stated, so the item is slightly ambiguous.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -685,7 +826,10 @@
   "answer": "B",
   "explanation": "Transverse fractures cross the labyrinth or internal meatus and injure the facial nerve in about 50% of cases, often with immediate palsy.",
   "key_note": "Stem clarified by reviewer: the original also had VIII as a defensible answer, since transverse fractures typically damage the labyrinth or CN VIII; the paper keyed VII.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -702,6 +846,10 @@
   "answer": "D",
   "explanation": "Delayed or partial palsy after ear surgery is often due to pressure of packing or local anaesthetic on an exposed nerve, so the pack should be removed first. Immediate complete palsy needs re-exploration.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  }
 ]

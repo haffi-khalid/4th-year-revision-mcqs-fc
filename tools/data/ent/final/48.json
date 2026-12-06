@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "The adenoids (nasopharyngeal tonsil) are a single midline lymphoid mass in the nasopharynx. Tubal tonsils lie around the eustachian tube openings and the palatine tonsils lie in the oropharynx.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "Dhingra places the adenoids at the junction of the roof and posterior wall of the nasopharynx. They enlarge physiologically up to about 6 years and atrophy after puberty.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,10 @@
   "answer_text": "",
   "explanation": "Nasal obstruction is the commonest symptom of adenoid enlargement and it shows as mouth breathing. Ear symptoms and dental changes are less frequent or later effects.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -69,7 +78,10 @@
   "answer_text": "",
   "explanation": "Adenoid facies: elongated face, dull expression, open mouth, prominent crowded upper incisors, hitched up upper lip, pinched nose and high arched palate. The nostrils are pinched, not wide, because of disuse atrophy of the alae.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -87,7 +99,10 @@
   "answer_text": "",
   "explanation": "Adenoids block the nasopharynx so the voice loses its nasal resonance (rhinolalia clausa, denasal voice). Hot potato voice suggests peritonsillar abscess and hoarseness suggests a laryngeal cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -114,7 +129,15 @@
   "answer_text": "",
   "explanation": "Prominent incisors and a high arched palate (lost moulding by the tongue) are part of adenoid facies, and conductive loss comes from eustachian tube obstruction. Angiofibroma presents with epistaxis in adolescent males.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -132,7 +155,12 @@
   "answer_text": "",
   "explanation": "Adenoid hyperplasia blocks the eustachian tubes, and the resulting otitis media with effusion is what actually causes the conductive hearing loss. Adenoids are the underlying cause, OME is the cause of the deafness.",
   "key_note": "Some paper keys marked A (adenoid hyperplasia); correct is E: the hearing loss is due to otitis media with effusion secondary to the adenoids.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -150,7 +178,10 @@
   "answer_text": "",
   "explanation": "Ear problems from eustachian tube block and infection (otitis media with effusion and recurrent acute otitis media) are the commonest complications of enlarged adenoids. Sleep apnoea occurs only with severe obstruction and is more a feature than a complication.",
   "key_note": "Some paper keys marked D (sleep apnoea) and one marker was unsure between B and D; correct is B: middle ear infection via the eustachian tube is the commonest complication.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -167,7 +198,10 @@
   "answer_text": "",
   "explanation": "Adenoids cause adenoid facies, sleep apnoea and secretory otitis media. Plummer-Vinson syndrome is iron deficiency with a post-cricoid web and has no link to adenoids.",
   "key_note": "Stem in the source lacked the word EXCEPT and was keyed A; the intended question is the odd one out, which is D.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -185,7 +219,10 @@
   "answer_text": "",
   "explanation": "Nasal obstruction, mouth breathing, conductive deafness and poor concentration (aprosexia) are direct effects of enlarged adenoids. Ear discharge needs a perforation from acute or chronic suppurative otitis media, so it is the least direct effect.",
   "key_note": "Weak question: infected adenoids can keep CSOM going, but E is the best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -202,7 +239,10 @@
   "answer_text": "",
   "explanation": "Adenoid facies (dental malocclusion, high arched palate) is a skeletal change that does not reverse after adenoidectomy; adenoidectomy only prevents relapse after orthodontic treatment. OME and sinusitis usually settle once the adenoids are removed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -221,7 +261,11 @@
   "answer_text": "",
   "explanation": "Chronic obstruction and sleep apnoea cause hypoxia, pulmonary hypertension and right heart failure (cor pulmonale). It affects the right ventricle, not the left.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -239,7 +283,10 @@
   "answer_text": "",
   "explanation": "Dhingra's standard test is a soft tissue lateral X-ray of the nasopharynx, which shows the adenoid size and how much airway is left. Flexible endoscopy helps only in a cooperative child; CT and MRI are not needed.",
   "key_note": "Not marked in the source paper; answer by reviewer. Flexible endoscopy is also used where available.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -256,7 +303,10 @@
   "answer_text": "",
   "explanation": "Obstructive sleep apnoea can cause cor pulmonale and failure to thrive, so it is the firm indication for adenoidectomy. The others are relative indications.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -274,7 +324,10 @@
   "answer_text": "",
   "explanation": "Allergic rhinitis is treated medically (allergen avoidance, antihistamines, steroid sprays). Adenoidectomy is for obstruction, sleep apnoea, OME and recurrent otitis media linked to adenoids.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -294,7 +347,13 @@
   "answer_text": "",
   "explanation": "Sleep apnoea needs adenoidectomy, and the type B curve shows otitis media with effusion, which needs myringotomy with grommets. Doing only one leaves the other problem untreated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -311,7 +370,10 @@
   "answer_text": "",
   "explanation": "Bleeding after adenoidectomy usually comes from tags of adenoid tissue left behind, so careful removal of tags with punch forceps prevents it.",
   "key_note": "Some paper keys marked C (hypertension); correct is A: retained adenoid tags are the usual source of post-adenoidectomy bleeding.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -328,7 +390,10 @@
   "answer_text": "",
   "explanation": "Under general anaesthesia the bleeding adenoid tags are removed and a postnasal pack is placed for 24 hours. There is no single named vessel to ligate in the nasopharynx.",
   "key_note": "Some paper keys marked D (ligation of the bleeding vessel); correct is A: Dhingra treats it with a postnasal pack under general anaesthesia after removing tags.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -345,7 +410,10 @@
   "answer_text": "",
   "explanation": "Secondary haemorrhage (5-10 days) is due to infection, so it needs antibiotics, and a postnasal pack controls the bleeding from the nasopharynx. An anterior pack or Little's area cautery cannot reach the site.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -362,7 +430,10 @@
   "answer_text": "",
   "explanation": "Rhinolalia clausa (hyponasal voice) is caused by the adenoids themselves and improves after surgery. Rhinolalia aperta from velopharyngeal insufficiency, eustachian tube injury and Grisel syndrome (atlanto-axial subluxation) are complications.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -380,7 +451,12 @@
   "answer_text": "",
   "explanation": "Thornwaldt's cyst arises from the pharyngeal bursa in the midline of the posterior nasopharyngeal wall, a remnant of the notochord's attachment to the endoderm.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -399,7 +475,10 @@
   "answer_text": "",
   "explanation": "Angiofibroma is seen almost only in males aged 10-20 years and is thought to be testosterone dependent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -419,7 +498,11 @@
   "answer_text": "",
   "explanation": "It is now believed to arise in the posterior nasal cavity near the upper margin of the sphenopalatine foramen. From there it spreads into the nasopharynx, nasal cavity and pterygopalatine fossa; the old teaching of a nasopharyngeal roof origin has been dropped.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -449,7 +532,16 @@
   "answer_text": "",
   "explanation": "A fleshy, vascular nasal mass with massive recurrent epistaxis in a teenage boy is angiofibroma. Rhabdomyosarcoma occurs in younger children and carcinoma in older adults.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -468,7 +560,10 @@
   "answer_text": "",
   "explanation": "Profuse recurrent epistaxis is its commonest presentation. It affects adolescent boys, erodes bone locally, does not spread to nodes, and is treated by surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -485,7 +580,10 @@
   "answer_text": "",
   "explanation": "Angiofibroma occurs almost only in adolescent males and presents with recurrent epistaxis and progressive nasal obstruction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -503,7 +601,10 @@
   "answer_text": "",
   "explanation": "Angiofibroma is histologically benign but locally invasive, eroding bone and extending into sinuses, orbit, infratemporal fossa and cranial cavity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -520,7 +621,10 @@
   "answer_text": "",
   "explanation": "It is seen almost only in adolescent males and is thought to be testosterone dependent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -538,7 +642,10 @@
   "answer_text": "",
   "explanation": "Angiofibroma is benign and spreads locally, not by lymphatics, so nodes are not enlarged. Cervical nodes with a nasopharyngeal mass suggest carcinoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -555,7 +662,10 @@
   "answer_text": "",
   "explanation": "Extensions may involve cranial nerves II, III, IV and VI, but the facial nerve is not typically involved. Frog face deformity results from spread into the orbit and cheek.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -573,7 +683,11 @@
   "answer_text": "",
   "explanation": "Angiofibroma vessels are only endothelium-lined spaces with no muscle or elastic coat, so they cannot contract and do not respond to adrenaline.",
   "key_note": "Some paper keys marked D (rich in arterial vessels); correct is B, as stated in Dhingra.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -593,7 +707,13 @@
   "answer_text": "",
   "explanation": "Dhingra: contrast-enhanced CT of the head is now the investigation of choice. MRI is complementary for soft tissue and intracranial spread, and angiography is for feeding vessels and embolisation.",
   "key_note": "Some paper keys marked A (MRA); correct is B: Dhingra states contrast-enhanced CT is the investigation of choice.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -610,7 +730,10 @@
   "answer_text": "",
   "explanation": "This is angiofibroma, and biopsy can cause torrential bleeding, so it is avoided. If it is essential it is done under general anaesthesia with blood ready.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -628,7 +751,11 @@
   "answer_text": "",
   "explanation": "Carotid angiography shows the vascularity and feeding vessels, mostly from the external carotid system, and embolisation is done during it to reduce bleeding at operation. Contrast CT remains the diagnostic investigation of choice.",
   "key_note": "One paper key marked B (CT scan); CT is the diagnostic investigation of choice, but the immediate pre-operative study is angiography, C. Stem reworded to remove the ambiguity.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -648,7 +775,11 @@
   "answer_text": "",
   "explanation": "Surgical excision (endoscopic or open, after embolisation) is the treatment of choice. Spontaneous regression does not reliably occur, so wait and watch is wrong, and radiotherapy is kept for unresectable or intracranial disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -667,7 +798,10 @@
   "answer_text": "",
   "explanation": "Angiography alone only shows the feeders. Embolising them reduces the tumour's vascularity and the blood loss at operation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -685,7 +819,10 @@
   "answer_text": "",
   "explanation": "The main feeder is the internal maxillary artery, a branch of the external carotid. Only external carotid feeders are embolised; the internal carotid must never be.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -706,7 +843,11 @@
   "answer_text": "",
   "explanation": "The fossa of Rosenmuller (lateral pharyngeal recess behind the torus tubarius) is the commonest site of origin of nasopharyngeal carcinoma, so it must be inspected and biopsied when NPC is suspected.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -724,7 +865,11 @@
   "answer_text": "",
   "explanation": "Nasopharyngeal carcinoma most often starts in the fossa of Rosenmuller, the lateral recess of the nasopharynx.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -742,7 +887,10 @@
   "answer_text": "",
   "explanation": "The nasopharynx drains first to the lateral retropharyngeal (Rouviere) nodes and then to upper jugular and posterior triangle nodes. Retropharyngeal spread is therefore typical of nasopharyngeal carcinoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -766,7 +914,12 @@
   "answer_text": "",
   "explanation": "Epstein-Barr virus is strongly linked to nasopharyngeal carcinoma, especially the undifferentiated types, and raised EBV titres help diagnosis. HPV is linked mainly with oropharyngeal cancer.",
   "key_note": "Recall-list fragments merged here; full options from the papers that had them.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -784,7 +937,10 @@
   "answer_text": "",
   "explanation": "Dhingra lists cervical lymphadenopathy as the commonest presenting feature (60-90%), and nodes are present in about 75% at first visit. Hearing loss and nasal obstruction come next.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -801,7 +957,10 @@
   "answer_text": "",
   "explanation": "Blockage of the eustachian tube by a growth in the fossa of Rosenmuller gives unilateral serous otitis media in an adult, an early clue. Trotter's triad needs cranial nerve involvement, which is a late, advanced (T4) feature.",
   "key_note": "Some paper keys marked B (Trotter's triad); correct is A: Trotter's triad indicates advanced disease, while unilateral serous otitis media in an adult is the early warning sign.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -819,7 +978,10 @@
   "answer_text": "",
   "explanation": "Unilateral serous otitis media in an adult must be treated as nasopharyngeal carcinoma until proven otherwise, so the nasopharynx is examined endoscopically first. Inserting a grommet first could delay the diagnosis.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -836,7 +998,10 @@
   "answer_text": "",
   "explanation": "Trotter's triad of nasopharyngeal carcinoma: conductive deafness (eustachian tube block), ipsilateral temporoparietal neuralgia (CN V) and palatal paralysis (CN X).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -854,7 +1019,10 @@
   "answer_text": "",
   "explanation": "Conductive deafness, temporoparietal neuralgia and palatal paralysis form Trotter's triad, and cervical nodes are the commonest presentation. Diplopia from CN VI palsy can also occur, but it is not part of the triad.",
   "key_note": "Flawed question: all five can occur in nasopharyngeal cancer (CN VI is the first cranial nerve involved). The paper key B is kept as the intended answer because diplopia is not part of Trotter's triad.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -872,7 +1040,10 @@
   "answer_text": "",
   "explanation": "The gag reflex needs CN IX (sensory) and CN X (motor), and palatal movement is by CN X. Both pass through the jugular foramen, which can be involved by spread or by retropharyngeal nodes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -890,7 +1061,10 @@
   "answer_text": "",
   "explanation": "Stony hard fixed nodes with blood-stained nasal discharge mean malignancy, here nasopharyngeal carcinoma, which can occur in young people. It is linked to Epstein-Barr virus; tuberculous nodes are matted and may be fluctuant, not stony hard.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -909,7 +1083,12 @@
   "answer_text": "",
   "explanation": "Chinese ethnicity, a posterior triangle node, unilateral conductive deafness and nasal block point to nasopharyngeal carcinoma with nodal metastasis. Lymphoma would not explain the unilateral ear and nasal findings.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -926,7 +1105,10 @@
   "answer_text": "",
   "explanation": "Eustachian tube block (retracted drum), vagal palsy from jugular foramen involvement and posterior triangle nodes on the same side are classic for nasopharyngeal carcinoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -944,7 +1126,11 @@
   "answer_text": "",
   "explanation": "An elderly man with epistaxis, a nasopharyngeal mass and palatal paralysis (CN X) has nasopharyngeal carcinoma. Angiofibroma is a disease of adolescent boys.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -963,7 +1149,11 @@
   "answer_text": "",
   "explanation": "Suspected nasopharyngeal carcinoma is confirmed by histology, so endoscopic biopsy of the mass is the diagnostic test. CT and MRI are for staging.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -981,7 +1171,10 @@
   "answer_text": "",
   "explanation": "T4 means intracranial extension and/or cranial nerve, infratemporal fossa, hypopharynx, orbit or masticator space involvement. Bony invasion alone is T3.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -999,7 +1192,10 @@
   "answer_text": "",
   "explanation": "Bone is the commonest distant site for nasopharyngeal carcinoma, followed by lung and liver.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1021,7 +1217,11 @@
   "answer_text": "",
   "explanation": "Nasopharyngeal carcinoma is radiosensitive and hard to reach surgically, so radiotherapy is the treatment of choice. Chemotherapy is added for advanced stages.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1039,7 +1239,10 @@
   "answer_text": "",
   "explanation": "In stage III and IV disease, adding chemotherapy (cisplatin based) to radiotherapy doubles the cure rate. Early disease is treated by radiotherapy alone.",
   "key_note": "Stem specified as locally advanced so the keyed answer is unambiguous; for early stage the answer would be radiotherapy alone.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1057,6 +1260,9 @@
   "answer_text": "",
   "explanation": "A tumour confined to the nasopharynx with a single unilateral upper neck node under 6 cm is stage II (T1 N1). Dhingra treats stage I and II by radiotherapy alone to the primary and both sides of the neck.",
   "key_note": "Many current guidelines would add concurrent chemotherapy for N1 disease; the paper key D follows Dhingra's staging-based teaching.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  }
 ]

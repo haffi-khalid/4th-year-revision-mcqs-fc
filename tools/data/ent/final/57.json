@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Voice rest is the single most important measure in acute laryngitis; using the voice during the attack leads to incomplete or delayed recovery. Antibiotics are kept for secondary bacterial infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "Stridor means the swelling is narrowing the airway (especially when the subglottis is involved, as in children) and may need urgent airway care; aphonia is just the extreme of hoarseness and is not dangerous.",
   "key_note": "The paper key marked A (Aphonia); correct is D: loss of voice is distressing but stridor signals airway obstruction.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -50,7 +56,10 @@
   "answer_text": "",
   "explanation": "Chronic simple (non-hyperplastic) laryngitis is treated by removing causes, voice rest and steam inhalation; stripping of the cords is reserved for hyperplastic laryngitis or leukoplakia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -71,7 +80,10 @@
   "answer_text": "",
   "explanation": "Haemophilus influenzae type B causes most acute epiglottitis in children aged 2-7 years; croup, in contrast, is caused by parainfluenza virus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -92,7 +104,12 @@
   "answer_text": "",
   "explanation": "The swollen epiglottis casts a thumb-like shadow on the lateral neck film; the steeple sign on the AP view is the subglottic narrowing of croup.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -118,7 +135,17 @@
   "answer_text": "",
   "explanation": "Rapid progression within hours, toxicity, drooling and sitting up are typical of epiglottitis; retropharyngeal abscess develops over days.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2025",
+   "2026",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -136,7 +163,10 @@
   "answer_text": "",
   "explanation": "This is acute epiglottitis, and in children it is most often caused by Haemophilus influenzae type B; parainfluenza virus causes croup.",
   "key_note": "Options written by reviewer; not in the source paper, which listed only two options and neither was fully correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -154,7 +184,12 @@
   "answer_text": "",
   "explanation": "In suspected epiglottitis a lateral soft tissue neck film shows the swollen epiglottis (thumb sign), though it should only be taken with airway equipment and staff at hand; CT or MRI would mean lying the child flat.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -172,7 +207,10 @@
   "answer_text": "",
   "explanation": "Suspected epiglottitis is an airway emergency: keep the child calm and upright and get the ENT surgeon and anaesthetist so the airway can be secured in theatre. Examining the throat or upsetting the child may precipitate complete obstruction; antibiotics follow.",
   "key_note": "Paper keys marked E (Give antibiotics) and one underlined B; correct is C: securing the airway with senior help comes before antibiotics, and tracheostomy is not routine.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -190,7 +228,11 @@
   "answer_text": "",
   "explanation": "Once epiglottitis is diagnosed clinically with stridor, securing the airway comes first; X-rays and swabs must not delay it, and the child is never sent to radiology alone.",
   "key_note": "Some paper keys marked E (Lateral neck X-ray); correct is D: airway protection takes priority over investigations.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -208,7 +250,10 @@
   "answer_text": "",
   "explanation": "The obstruction is at the laryngeal inlet, below the level an oropharyngeal airway reaches, and inserting one may provoke complete obstruction; position, steroids to reduce oedema, intubation and tracheostomy all help.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -226,7 +271,10 @@
   "answer_text": "",
   "explanation": "Parenteral antibiotics effective against H. influenzae (ampicillin or a third generation cephalosporin) are started at once, without waiting for culture results.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -244,7 +292,10 @@
   "answer_text": "",
   "explanation": "Dhingra recommends parenteral ampicillin or a third generation cephalosporin (ceftriaxone) against H. influenzae, given without waiting for culture; ceftriaxone is preferred today where beta-lactamase strains are common.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -261,7 +312,10 @@
   "answer_text": "",
   "explanation": "Croup affects children from about 3-6 months to 3 years, mostly boys; epiglottitis affects slightly older children of 2-7 years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -283,7 +337,15 @@
   "answer_text": "",
   "explanation": "Croup is a viral infection, mainly parainfluenza types I and II, with later secondary infection by Gram-positive cocci; H. influenzae type B causes epiglottitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2025",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -301,7 +363,10 @@
   "answer_text": "",
   "explanation": "Parainfluenza virus causes most croup, but RSV is an accepted less common cause; H. influenzae type B causes epiglottitis.",
   "key_note": "Flawed question: the commonest cause, parainfluenza virus, is not among the options; RSV is the best available answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -319,7 +384,10 @@
   "answer_text": "",
   "explanation": "In croup the oedematous subglottis tapers the air column into a steeple shape on the AP neck X-ray; epiglottitis gives a thumb sign on the lateral film.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -338,7 +406,10 @@
   "answer_text": "",
   "explanation": "Low-grade fever, cough and subglottic (biphasic) stridor with a steeple sign is croup, caused by parainfluenza virus in children from 3 months to 3 years.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -356,7 +427,10 @@
   "answer_text": "",
   "explanation": "Laryngeal TB is almost always secondary to active pulmonary TB, the larynx being infected by bacilli-laden sputum; treatment is the same as for pulmonary TB.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -373,7 +447,10 @@
   "answer_text": "",
   "explanation": "Infected sputum pools posteriorly, so TB affects the posterior larynx first: the interarytenoid region, arytenoids and posterior third of the cords. Lupus, in contrast, involves the anterior larynx and epiglottis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -390,7 +467,10 @@
   "answer_text": "",
   "explanation": "Scleroma (Klebsiella rhinoscleromatis) of the larynx involves mainly the subglottis, and its fibrotic stage produces subglottic stenosis with stridor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -407,7 +487,10 @@
   "answer_text": "",
   "explanation": "Moving the normal larynx side to side over the spine produces a grating feel called laryngeal crepitus; it is lost in postcricoid carcinoma or a retropharyngeal mass.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -425,7 +508,10 @@
   "answer_text": "",
   "explanation": "Laryngotracheal injury kills mainly through airway obstruction from oedema, haematoma, cartilage displacement or aspirated blood, which is why securing the airway is the first priority.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -443,7 +529,10 @@
   "answer_text": "",
   "explanation": "Laryngeal injury can obstruct the airway within minutes, so it is a recognised cause of death at the scene; this is why airway assessment comes first in neck trauma.",
   "key_note": "Loosely worded question: cervical spine and vascular injuries also kill at the scene; laryngeal injury with airway obstruction is the expected answer in this context.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -461,7 +550,10 @@
   "answer_text": "",
   "explanation": "Early signs of laryngeal injury can be subtle and easily missed among other injuries, yet oedema or haematoma may then progress rapidly to airway obstruction, so a high index of suspicion is needed.",
   "key_note": "The paper key marked B (Rare to find); correct is D: the signs are present but subtle, which is why they are overlooked.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -479,7 +571,10 @@
   "answer_text": "",
   "explanation": "Subcutaneous (surgical) emphysema indicates a tear in the laryngeal or tracheal mucosa and increases on coughing; it strongly suggests a significant laryngeal injury.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -497,7 +592,10 @@
   "answer_text": "",
   "explanation": "Supraglottic obstruction causes inspiratory stridor; glottic and subglottic lesions give biphasic stridor and tracheobronchial lesions expiratory stridor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -515,7 +613,10 @@
   "answer_text": "",
   "explanation": "Worsening stridor with emphysema and haemoptysis after laryngeal trauma demands an immediate surgical airway; tracheostomy is preferred because intubation through a fractured larynx is hazardous. Imaging comes after the airway is safe.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -533,7 +634,10 @@
   "answer_text": "",
   "explanation": "An expanding neck swelling with stridor after blunt laryngeal trauma threatens the airway; tracheostomy secures it below the injury (intubation may worsen a fractured larynx) and exploration deals with the bleeding or fracture.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -551,7 +655,10 @@
   "answer_text": "",
   "explanation": "Airway first: in significant laryngeal trauma a tracheostomy secures the airway below the injury, and open reduction and mucosal repair follow, ideally within 3-5 days.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -569,7 +676,10 @@
   "answer_text": "",
   "explanation": "Conservatively managed laryngeal injuries are observed in hospital for airway compromise; rising pulse, stridor, dyspnoea and desaturation signal the need for a tracheostomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -587,7 +697,10 @@
   "answer_text": "",
   "explanation": "Prolonged intubation injures the mucosa over the vocal processes of the arytenoids, and granulation tissue forms there as an intubation granuloma causing hoarseness weeks later.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -605,6 +718,9 @@
   "answer_text": "",
   "explanation": "Laryngeal tuberculosis is usually secondary to pulmonary disease and affects the posterior larynx: interarytenoid granulations, cough, odynophagia and referred otalgia; biopsy and chest X-ray exclude cancer.",
   "key_note": "Option E added by reviewer (source had 4 options).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

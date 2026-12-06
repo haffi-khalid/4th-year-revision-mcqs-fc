@@ -15,7 +15,11 @@
   "answer": "C",
   "explanation": "For otitis media with effusion Dhingra advises a small radial incision in the anteroinferior (or posteroinferior) quadrant, and the grommet is usually placed anteroinferiorly where it is away from the ossicles and stays longer. The posterosuperior quadrant is avoided because of the incudostapedial joint.",
   "key_note": "Two paper keys marked D (anterosuperior); Dhingra places the incision for serous otitis media in the posteroinferior or anteroinferior quadrant, so A is also defensible; anteroinferior is kept as the usual grommet site.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -32,7 +36,10 @@
   "answer": "A",
   "explanation": "The long process of the incus and the incudostapedial joint lie just behind the posterosuperior quadrant, so incisions there can disrupt the ossicular chain; myringotomy is therefore made in the inferior quadrants.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -49,7 +56,10 @@
   "answer": "B",
   "explanation": "In chronic suppurative otitis media there is already a perforation, so myringotomy has no role; it is used to drain or ventilate a closed middle ear in bulging ASOM, OME, atelectasis and barotrauma. CSOM is treated by myringoplasty or mastoid surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -66,7 +76,10 @@
   "answer": "B",
   "explanation": "Myringoplasty is repair of a tympanic membrane perforation; when combined with ossicular reconstruction it becomes tympanoplasty. Incision of the drum is myringotomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -83,7 +96,10 @@
   "answer": "E",
   "explanation": "Once safe (tubotympanic) CSOM is dry, the residual central perforation is closed by myringoplasty (or tympanoplasty if the ossicles need repair) to restore hearing and prevent reinfection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -100,7 +116,10 @@
   "answer": "A",
   "explanation": "Dhingra lists the graft materials for myringoplasty and tympanoplasty as temporalis fascia (most common), areolar fascia, perichondrium from the tragus and cartilage; tragal perichondrium is the frequently used option here. Composite skin and cartilage grafts are used for the nose, not the middle ear.",
   "key_note": "Paper keys disagreed (one marked C, composite graft); correct is A, tragal perichondrium.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -117,7 +136,10 @@
   "answer": "D",
   "explanation": "In Wullstein type V tympanoplasty the stapes footplate is fixed but the round window works, so a new window is made in the horizontal semicircular canal and covered with a graft (the fenestration principle).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -135,7 +157,11 @@
   "answer": "A",
   "explanation": "Cortical (simple) mastoidectomy exenterates the mastoid air cells while preserving the posterior meatal wall, middle ear and ossicles. Modified radical and radical mastoidectomy take down the posterior canal wall.",
   "key_note": "One option read only 'Mastoidectomy' in the source; reworded by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -152,7 +178,10 @@
   "answer": "A",
   "explanation": "Cortical (simple) mastoidectomy keeps the posterior canal wall intact, so it is a canal wall up procedure; modified radical mastoidectomy is canal wall down.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -169,7 +198,10 @@
   "answer": "A",
   "explanation": "Modified radical mastoidectomy removes the posterior canal wall to exteriorise disease into a single cavity with the meatus. Cortical mastoidectomy and combined approach tympanoplasty preserve the canal wall.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -186,7 +218,10 @@
   "answer": "C",
   "explanation": "Extensive cholesteatoma of atticoantral CSOM involving the middle ear and mastoid needs canal wall down surgery; of the options only radical mastoidectomy clears it. Cortical mastoidectomy is for acute mastoiditis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -205,7 +240,12 @@
   "answer": "C",
   "explanation": "Facial nerve injury heads Dhingra's list of complications of mastoid surgery, as the nerve runs through the operative field in the middle ear and mastoid, especially when anatomy is distorted by cholesteatoma.",
   "key_note": "One version of this question was unmarked; answer confirmed by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -222,7 +262,10 @@
   "answer": "B",
   "explanation": "Taste from the anterior two-thirds of the tongue is carried by the chorda tympani, which crosses the middle ear and can be injured in mastoid and middle ear surgery. Tonsillectomy may affect the glossopharyngeal nerve (posterior third), and parotidectomy spares the chorda.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -239,7 +282,10 @@
   "answer": "C",
   "explanation": "SMR is done through Killian's incision, a curvilinear incision on the left side about 2 to 3 mm above the mucocutaneous junction. Freer's (or hemitransfixion) incision is used for septoplasty.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -255,7 +301,10 @@
   "answer": "A",
   "explanation": "Septoplasty is done through Freer's incision (or a hemitransfixion incision) at the caudal end of the septum, which gives access to the caudal septum; Killian's incision is used for SMR.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -272,7 +321,11 @@
   "answer": "B",
   "explanation": "Nasal packs after SMR are removed after 24 to 48 hours; they hold the flaps together and prevent septal haematoma, while longer packing increases the risk of infection and toxic shock.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -289,7 +342,10 @@
   "answer": "C",
   "explanation": "The adult needs septoplasty (more conservative than SMR) for the deviated septum, partial reduction of the compensatory hypertrophied right inferior turbinate on the concave side, and antral washout for the infected maxillary sinuses.",
   "key_note": "Stem said 'PNS left' in the source; read as deviated nasal septum to the left.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -306,7 +362,10 @@
   "answer": "A",
   "explanation": "Proof puncture (antral lavage) drains the maxillary antrum with a trocar and cannula passed through the inferior meatus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -326,7 +385,12 @@
   "answer": "B",
   "explanation": "In antral washout the trocar and cannula are passed through the thin lateral wall of the inferior meatus, about 1.5 cm behind its anterior end, aimed towards the outer canthus. The canine fossa is the route for Caldwell-Luc operation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -343,7 +407,10 @@
   "answer": "B",
   "explanation": "The trocar may slip through the floor of the orbit or the anterior antral wall into the soft tissues of the cheek, causing orbital or cheek injury; air embolism and vasovagal attacks are other risks.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -360,7 +427,14 @@
   "answer": "D",
   "explanation": "If the trocar is directed too high it can pierce the thin roof of the antrum (orbital floor) and the washout fluid enters the orbit, causing proptosis. Air embolism presents with collapse, not proptosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -377,7 +451,10 @@
   "answer": "C",
   "explanation": "Frontal sinus trephination is done through a small incision below the medial end of the eyebrow, drilling through the floor of the frontal sinus to drain pus in acute frontal sinusitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -394,7 +471,10 @@
   "answer": "A",
   "explanation": "Caldwell-Luc operation opens the maxillary antrum through the canine fossa via a horizontal sublabial incision above the gingivolabial sulcus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -410,7 +490,11 @@
   "answer": "C",
   "explanation": "Caldwell-Luc operation opens the maxillary antrum through the canine fossa; closure of an oroantral fistula with removal of diseased antral mucosa is a classic indication. It has no role in frontal or sphenoid disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -427,7 +511,10 @@
   "answer": "C",
   "explanation": "In children the canine fossa approach can damage the developing tooth buds of unerupted permanent teeth, so Caldwell-Luc operation is avoided before about 17 years of age.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -444,7 +531,10 @@
   "answer": "C",
   "explanation": "External ethmoidectomy through a medial canthal incision can injure the lacrimal sac, supraorbital nerve and cribriform plate (CSF leak) and leaves a scar, but the facial nerve is not in the field.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -461,7 +551,10 @@
   "answer": "C",
   "explanation": "FESS is functional endoscopic sinus surgery, which restores ventilation and mucociliary drainage of the sinuses through their natural ostia.",
   "key_note": "Option E duplicated option B in the source; replaced by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -478,7 +571,11 @@
   "answer": "B",
   "explanation": "Nasal endoscopy and FESS commonly use 0, 30 and 70 degree rigid telescopes (4 mm in adults, 2.7 mm in children); angled scopes view the frontal recess and maxillary ostium.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -494,7 +591,10 @@
   "answer": "D",
   "explanation": "FESS treats chronic sinusitis, polyposis and mucoceles by clearing the ostiomeatal complex; a twisted nose is an external deformity corrected by rhinoplasty or septorhinoplasty.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -510,7 +610,10 @@
   "answer": "D",
   "explanation": "FESS removes disease at the ostiomeatal complex to restore normal ventilation and mucociliary clearance through the natural ostia, and being endoscopic it avoids external scars.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -527,7 +630,10 @@
   "answer": "C",
   "explanation": "The tonsil is dissected in the peritonsillar plane of loose areolar tissue between its capsule and the superior constrictor; staying in this plane reduces bleeding and avoids tonsil remnants or muscle injury.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -544,7 +650,12 @@
   "answer": "D",
   "explanation": "Acute infection of the upper respiratory tract is a contraindication to tonsillectomy because bleeding and anaesthetic airway problems are more likely, so surgery is postponed for about 3 weeks until the infection settles.",
   "key_note": "In another version of this question with different options, paper keys disagreed between proceeding if the chest is clear and cancelling for 2 weeks; per Dhingra acute upper respiratory infection is a contraindication, so surgery is deferred.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -563,6 +674,10 @@
   "answer": "B",
   "explanation": "Dhingra states that laser tonsillectomy (CO2 or KTP) is indicated in coagulation disorders, as the laser cuts and seals vessels; bleeding disorders must also be corrected before any tonsillectomy. Electrocautery reduces blood loss but is not the method specified for coagulopathy.",
   "key_note": "Recall lists marked electrocoagulation; correct per Dhingra is laser tonsillectomy (B). The main source paper was unmarked.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2026"
+  ]
  }
 ]

@@ -15,7 +15,11 @@
   "answer": "E",
   "explanation": "A calamity is a disaster on a very large scale; by the classification used in exams, an event with more than 100 deaths is called a calamity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -32,7 +36,10 @@
   "answer": "C",
   "explanation": "Earthquakes and volcanic eruptions are telluric (tectonic) disasters. Floods, landslides and avalanches are topological, and storms, heat waves and droughts are meteorological.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -49,7 +56,10 @@
   "answer": "C",
   "explanation": "In the classification of disasters by source, floods, avalanches and landslides are topological disasters.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -66,7 +76,10 @@
   "answer": "E",
   "explanation": "Landslides are topological, along with floods and avalanches. Cyclones, hurricanes and heat waves are meteorological and earthquakes are tectonic.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -83,7 +96,11 @@
   "answer": "E",
   "explanation": "Storms (including cyclones and hurricanes) are meteorological disasters; floods, avalanches, landslides and mud flows are topological.",
   "key_note": "Source option B was Cyclones, which is also meteorological (two correct answers); replaced with Mud flows so that E is the single best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -100,7 +117,12 @@
   "answer": "E",
   "explanation": "Earthquakes cause many deaths but an even larger number of severe injuries from collapsing buildings, with heavy structural damage; floods cause relatively few injuries.",
   "key_note": "Some papers did not mark an answer; the marked keys agree on more injuries than deaths.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -117,7 +139,10 @@
   "answer": "B",
   "explanation": "Displaced domestic and wild animals bring zoonoses such as leptospirosis and anthrax into close contact with people and other animals.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -134,7 +159,10 @@
   "answer": "B",
   "explanation": "This is the standard definition of disaster preparedness; it should bring an orderly transition from relief through recovery back to sustained development.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -151,7 +179,11 @@
   "answer": "A",
   "explanation": "This is the objective of disaster preparedness: having systems, procedures and resources ready before the disaster. Mitigation instead aims to prevent hazards or lessen their effects.",
   "key_note": "One paper marked B (Disaster mitigation) with a question mark; correct is A: preparedness puts systems and resources in place for prompt assistance.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -169,7 +201,11 @@
   "answer": "C",
   "explanation": "Mitigation means measures to prevent hazards from causing emergencies or to lessen their effects, such as building codes, land-use planning and flood works.",
   "key_note": "The source had A (Preparedness) in bold and C highlighted; correct is C: mitigation lessens the impact of disasters.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -186,7 +222,11 @@
   "answer": "D",
   "explanation": "Most injuries occur at impact, so the greatest need in the first hours is search, rescue, first aid and care of casualties; public health measures follow.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -203,7 +243,12 @@
   "answer": "B",
   "explanation": "Once the injured are cared for, safe water, food, shelter and sanitation are the top public health priorities. Dead bodies pose little epidemic risk, and mass vaccination is not a first priority.",
   "key_note": "One source had C (Disposal of dead bodies) in bold; correct is B, as given by the other paper keys.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -220,7 +265,10 @@
   "answer": "B",
   "explanation": "Trench latrines are used in camps and temporary settlements: shallow trench for short stays and deep trench for longer ones. Aqua privy, pit and RCA latrines are permanent household types.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -241,7 +289,13 @@
   "answer": "D",
   "explanation": "Triage sorts casualties by severity and chance of survival so that limited resources give maximum benefit to the greatest number. Tagging is labelling each patient with identity, triage category and treatment.",
   "key_note": "One paper key marked First aid; correct is Triage.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -258,7 +312,10 @@
   "answer": "B",
   "explanation": "In triage the seriously injured whose outcome can be dramatically improved by prompt care (red tag) get the highest priority. Moribund patients with little chance of benefit get the lowest priority, so this is not simply first come first served.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -276,7 +333,14 @@
   "answer": "E",
   "explanation": "Triage means sorting (selecting) the injured according to the urgency of treatment and chance of survival.",
   "key_note": "One student's circle was on A (Food and shelter); correct is E as given by the printed and handwritten keys.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -293,7 +357,10 @@
   "answer": "C",
   "explanation": "International four-colour triage: red high priority, yellow medium priority, green ambulatory, black dead or moribund.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -310,7 +377,10 @@
   "answer": "C",
   "explanation": "Airway obstruction is immediately life threatening but salvageable with prompt treatment, so it is red (highest priority).",
   "key_note": "The paper had C written but E (Yellow tag) circled; correct is C: red is for salvageable life-threatening conditions.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -327,7 +397,10 @@
   "answer": "C",
   "explanation": "Red in the international four-colour code means high-priority treatment or transfer, which covers critically injured patients needing urgent specialist care such as an unconscious head injury.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -345,7 +418,13 @@
   "answer": "E",
   "explanation": "Black tags mark the dead or moribund, who get the lowest priority. Green is ambulatory, yellow medium priority and red highest priority.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -363,7 +442,11 @@
   "answer": "D",
   "explanation": "Reassure the patient and immobilize the bitten limb like a fracture, then transport to hospital for antivenom; this slows venom spread through lymphatics. Tourniquets, incisions, ice and herbs cause harm and are no longer advised.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -381,7 +464,10 @@
   "answer_text": "",
   "explanation": "The disaster cycle runs: impact, response (relief), rehabilitation, reconstruction, then mitigation and preparedness before the next event.",
   "key_note": "Options written by reviewer; the source showed only two options and marked the same cycle starting from mitigation.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -399,6 +485,9 @@
   "answer_text": "",
   "explanation": "Earthquakes cause large numbers of crush injuries and fractures in addition to deaths. In floods, landslides and avalanches deaths far outnumber injuries.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

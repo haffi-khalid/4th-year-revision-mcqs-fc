@@ -15,7 +15,11 @@
   "answer_text": "",
   "explanation": "The uvea is the iris, ciliary body (pars plicata and pars plana) and choroid. Schwalbe line is the peripheral end of Descemet membrane at the angle, a corneal landmark, not uvea.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +37,10 @@
   "answer_text": "",
   "explanation": "Lisch nodules are small pigmented melanocytic hamartomas on the iris surface, seen in almost all adults with neurofibromatosis type 1.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +58,10 @@
   "answer_text": "",
   "explanation": "Classification is by the primary site of inflammation: here it is the anterior chamber. A few cells just behind the lens are spill-over from anterior uveitis and do not make it intermediate uveitis, which needs vitreous base or pars plana inflammation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -69,7 +79,10 @@
   "answer_text": "",
   "explanation": "Panuveitis means inflammation of the anterior chamber, vitreous and retina or choroid together, with no single predominant site. Chorioretinitis alone would not explain the marked anterior chamber reaction and synechiae.",
   "key_note": "The handwritten paper key marked B (Chorioretinitis); correct is A: anterior chamber, vitreous and chorioretinal involvement together is panuveitis (a separate pen mark on A agrees).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -87,7 +100,10 @@
   "answer_text": "",
   "explanation": "Acute iridocyclitis presents with sudden deep ocular pain (worse at night), photophobia, watering and blurred vision. Floaters suggest intermediate or posterior uveitis and halos suggest corneal oedema from raised pressure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -105,7 +121,10 @@
   "answer_text": "",
   "explanation": "Recurrent red eye with photophobia and floaters (cells spilling into the vitreous) is typical of uveitis; conjunctivitis does not cause photophobia or floaters.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -123,7 +142,10 @@
   "answer_text": "",
   "explanation": "A painful red photophobic eye with a small pupil is acute anterior uveitis. Acute congestive glaucoma gives a fixed mid-dilated pupil, not a miotic one.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -143,7 +165,12 @@
   "answer_text": "",
   "explanation": "Keratic precipitates and posterior synechiae are diagnostic of anterior uveitis, which is the commonest eye complication of ankylosing spondylitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -162,7 +189,14 @@
   "answer_text": "",
   "explanation": "Keratic precipitates (inflammatory cells on the corneal endothelium), together with aqueous cells and flare, are the diagnostic slit lamp signs of anterior uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -181,7 +215,11 @@
   "answer_text": "",
   "explanation": "Keratic precipitates are clumps of inflammatory cells deposited on the corneal endothelium from an inflamed anterior chamber, so they mark iridocyclitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -199,7 +237,10 @@
   "answer_text": "",
   "explanation": "KPs are white cell deposits on the endothelium. Iridocyclitis is anterior uveitis, sterile hypopyon occurs in HLA-B27 and Behcet uveitis, and uveitis can lower or raise IOP.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -217,7 +258,10 @@
   "answer_text": "",
   "explanation": "Aqueous cells and flare reflect breakdown of the blood-aqueous barrier from inflammation of the iris and ciliary body, the defining sign of acute anterior uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -236,7 +280,11 @@
   "answer_text": "",
   "explanation": "Iris sphincter spasm and oedema make the pupil small and sluggish, and posterior synechiae make it irregular. A mid-dilated oval pupil is acute angle closure glaucoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -254,7 +302,10 @@
   "answer_text": "",
   "explanation": "Acute iridocyclitis causes a miotic pupil from sphincter spasm; angle closure glaucoma gives a mid-dilated pupil and conjunctivitis leaves the pupil normal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -272,7 +323,11 @@
   "answer_text": "",
   "explanation": "Severe anterior uveitis affects the corneal endothelium and causes corneal oedema, explaining vision of 6/60. A mid-dilated pupil and shallow chamber suggest angle closure, and IOP is usually low in acute uveitis from ciliary shutdown.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -291,7 +346,11 @@
   "answer_text": "",
   "explanation": "Potent topical steroid (prednisolone acetate 1%) controls anterior uveitis; fluorometholone is too weak for significant intraocular inflammation and pilocarpine worsens synechiae and pain.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -309,7 +368,10 @@
   "answer_text": "",
   "explanation": "Cells and flare in a painful red eye indicate anterior uveitis, in which keratic precipitates on the endothelium are expected.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -327,7 +389,10 @@
   "answer_text": "",
   "explanation": "Iris nodules (Koeppe and Busacca) are features of chronic granulomatous uveitis. Acute non-granulomatous uveitis gives flare, posterior synechiae and sometimes hypopyon.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -345,7 +410,11 @@
   "answer_text": "",
   "explanation": "Retinal vasculitis is a posterior segment sign of posterior uveitis; the other options are anterior chamber signs of iridocyclitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -364,7 +433,11 @@
   "answer_text": "",
   "explanation": "Hypopyon is a layer of white cells (pus) settled in the inferior anterior chamber; in uveitis and non-perforated corneal ulcer it is sterile. Blood in the anterior chamber is hyphaema.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -382,7 +455,10 @@
   "answer_text": "",
   "explanation": "Endophthalmitis is the classic cause of hypopyon. Behcet disease and fungal ulcer also produce hypopyon, and retinoblastoma a pseudohypopyon of tumour cells.",
   "key_note": "Question flawed: Behcet's disease and fungal corneal ulcer also cause hypopyon; endophthalmitis, the marked answer, is the best single answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -401,7 +477,11 @@
   "answer_text": "",
   "explanation": "A ring of posterior synechiae (seclusio pupillae) blocks aqueous flow from posterior to anterior chamber, so the iris balloons forwards (iris bombe). A patent iridectomy prevents it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -419,7 +499,10 @@
   "answer_text": "",
   "explanation": "In about half of acute anterior uveitis no cause is found, so idiopathic is the commonest cause (Jatoi); HLA-B27 disease is the commonest identifiable association and sarcoidosis usually gives chronic granulomatous uveitis.",
   "key_note": "Paper key marked B (Sarcoidosis); correct is A: idiopathic is the most common cause of acute anterior uveitis. Option E printed as HLA-B24 in the source; replaced with Behcet disease to avoid a second defensible answer (HLA-B27 is the commonest identifiable association).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -437,7 +520,11 @@
   "answer_text": "",
   "explanation": "Ankylosing spondylitis (HLA-B27) is the commonest systemic association of acute anterior uveitis; rheumatoid arthritis causes scleritis, not uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -457,7 +544,11 @@
   "answer_text": "",
   "explanation": "Low backache with recurrent anterior uveitis in a young man points to ankylosing spondylitis (sacroiliitis), the commonest HLA-B27 association.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -475,7 +566,10 @@
   "answer_text": "",
   "explanation": "HLA-B27 uveitis is acute, unilateral, recurrent and non-granulomatous. AS affects the axial skeleton of young men and is seronegative.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -493,7 +587,10 @@
   "answer_text": "",
   "explanation": "Chronic iridocyclitis (with iris pearls and atrophy) is the commonest and most sight-threatening ocular complication of leprosy; lagophthalmos and madarosis are also frequent.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -512,7 +609,11 @@
   "answer_text": "",
   "explanation": "A first, single attack of unilateral non-granulomatous anterior uveitis with no systemic clues does not need investigation; recurrent, bilateral, granulomatous or systemic cases do.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -530,7 +631,10 @@
   "answer_text": "",
   "explanation": "Recurrent acute anterior uveitis in a young man is most often HLA-B27 related, so sacroiliac X-ray (with HLA-B27) looks for ankylosing spondylitis.",
   "key_note": "Paper key marked B (X-ray chest); correct is A: a young man with recurrent acute anterior uveitis needs sacroiliac X-ray for ankylosing spondylitis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -550,7 +654,12 @@
   "answer_text": "",
   "explanation": "Recurrent acute anterior uveitis with inflammatory back pain suggests ankylosing spondylitis, so HLA-B27 is the useful test; ANA is for juvenile arthritis and ANCA for vasculitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -567,7 +676,10 @@
   "answer_text": "",
   "explanation": "Chest X-ray (TB, sarcoidosis) and lumbosacral or sacroiliac X-ray (ankylosing spondylitis) are routine work-up; MRI is reserved for intermediate uveitis with suspected multiple sclerosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -585,7 +697,11 @@
   "answer_text": "",
   "explanation": "Granulomatous (mutton fat) uveitis with cough and weight loss suggests tuberculosis (or sarcoidosis), so a chest X-ray is needed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -604,7 +720,13 @@
   "answer_text": "",
   "explanation": "Topical steroids suppress the inflammation and cycloplegics relieve ciliary spasm and prevent posterior synechiae; periocular or systemic treatment is for severe or posterior disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -625,7 +747,15 @@
   "answer_text": "",
   "explanation": "An irregular pupil (posterior synechiae) with aqueous cells and flare is acute anterior uveitis, treated with topical steroids plus a cycloplegic. Miotics worsen synechiae and iridotomy is for angle closure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -644,7 +774,10 @@
   "answer_text": "",
   "explanation": "Acute iritis needs topical steroid; steroids are contraindicated in active herpes simplex keratitis and are not needed for conjunctivitis or stye.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -662,7 +795,10 @@
   "answer_text": "",
   "explanation": "Topical steroid is the treatment of choice, with mydriatic cycloplegics to prevent synechiae. Miotics are contraindicated and antimetabolites are only for resistant cases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -680,7 +816,10 @@
   "answer_text": "",
   "explanation": "Jatoi lists mydriatic cycloplegics first, used in every type of uveitis to relieve spasm and prevent synechiae, with topical steroids as the anti-inflammatory mainstay. In practice both are started together.",
   "key_note": "Defensible per Jatoi; many texts would accept topical steroids too, since both are started together as first line.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -698,7 +837,11 @@
   "answer_text": "",
   "explanation": "Atropine 1% relieves ciliary spasm and pain, dilates the pupil to prevent or break posterior synechiae and reduces exudation. Pilocarpine is contraindicated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -716,7 +859,10 @@
   "answer_text": "",
   "explanation": "Mydriatic cycloplegics such as homatropine keep the pupil dilated and away from the lens, preventing posterior synechiae.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -734,7 +880,10 @@
   "answer_text": "",
   "explanation": "This is anterior uveitis, which needs a topical steroid; fluorometholone is the only steroid offered. The others are an antibiotic, an anaesthetic and a diagnostic dye.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -752,7 +901,10 @@
   "answer_text": "",
   "explanation": "Diclofenac is a topical NSAID; all the other options are corticosteroids, which carry the risk of cataract and raised IOP.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -771,7 +923,10 @@
   "answer_text": "",
   "explanation": "Miotics such as pilocarpine increase pain, break down the blood-aqueous barrier and promote posterior synechiae, so they are contraindicated; cycloplegics and steroids are the treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -788,7 +943,10 @@
   "answer_text": "",
   "explanation": "Non-infective anterior uveitis is treated with steroids and mydriatic cycloplegics; antibiotics such as quinolones have no role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -807,7 +965,10 @@
   "answer_text": "",
   "explanation": "Flare can persist from chronic damage to the blood-aqueous barrier without active inflammation, so flare alone is not treated; cells indicate activity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -825,7 +986,11 @@
   "answer_text": "",
   "explanation": "Miotics are contraindicated in uveitis because they worsen inflammation and synechiae. Prostaglandin analogues are also usually avoided, but pilocarpine is the clear contraindication.",
   "key_note": "Slightly flawed: latanoprost is also generally avoided in active uveitis; pilocarpine is the best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -843,7 +1008,12 @@
   "answer_text": "",
   "explanation": "Complicated (posterior subcapsular) cataract from repeated inflammation and steroid use is the commonest complication of recurrent iridocyclitis (Jatoi).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -860,7 +1030,10 @@
   "answer_text": "",
   "explanation": "Distortion and micropsia with an abnormal Amsler grid indicate macular disease; cystoid macular oedema is the commonest cause of visual loss in uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -878,7 +1051,10 @@
   "answer_text": "",
   "explanation": "Uveitis causes synechiae, cataract, glaucoma, CME and exudative or tractional retinal detachment; myopia is not a recognised complication.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -896,7 +1072,10 @@
   "answer_text": "",
   "explanation": "Uveitis causes open angle (trabeculitis, debris), pupil block (seclusio pupillae) and non-pupil block (peripheral anterior synechiae) glaucoma and occasionally rubeosis. Pseudoexfoliation is an age-related deposition disease, not inflammatory.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -914,7 +1093,10 @@
   "answer_text": "",
   "explanation": "Cataract, glaucoma, CME and band keratopathy are the classic complications of chronic anterior uveitis; retinal detachment is uncommon.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -932,7 +1114,11 @@
   "answer_text": "",
   "explanation": "Mutton fat KPs and iris nodules (Busacca on the surface, Koeppe at the pupil margin) are hallmarks of chronic granulomatous uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -952,7 +1138,10 @@
   "answer_text": "",
   "explanation": "Mutton fat KPs are large greasy aggregates of epithelioid and giant cells typical of granulomatous uveitis; non-granulomatous uveitis gives fine KPs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -970,7 +1159,10 @@
   "answer_text": "",
   "explanation": "Koeppe nodules at the pupil margin and Busacca nodules on the iris surface are taught as signs of granulomatous uveitis (Koeppe nodules can occasionally occur in non-granulomatous disease).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -987,7 +1179,10 @@
   "answer_text": "",
   "explanation": "Tuberculosis causes granulomatous uveitis with large mutton fat KPs; stellate KPs are typical of Fuchs uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1006,7 +1201,12 @@
   "answer_text": "",
   "explanation": "Tuberculosis typically causes chronic granulomatous uveitis with mutton fat KPs, iris nodules and choroidal tubercles.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1024,7 +1224,10 @@
   "answer_text": "",
   "explanation": "Fuchs heterochromic uveitis is non-granulomatous with small stellate KPs; TB, sarcoidosis, toxoplasmosis and syphilis cause granulomatous inflammation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1043,7 +1246,10 @@
   "answer_text": "",
   "explanation": "Candle wax drippings (perivenous granulomatous exudates) with periphlebitis are characteristic of sarcoidosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1061,7 +1267,10 @@
   "answer_text": "",
   "explanation": "Unilateral low grade uveitis with diffuse fine stellate KPs, iris heterochromia (lighter affected iris) and cataract, without synechiae, is Fuchs heterochromic uveitis.",
   "key_note": "One paper key marked C (Intermediate uveitis); correct is A: heterochromia with diffuse fine KPs and cataract is Fuchs uveitis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1078,7 +1287,10 @@
   "answer_text": "",
   "explanation": "Fuchs heterochromic iridocyclitis causes iris stromal atrophy so the affected iris becomes lighter.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1096,7 +1308,10 @@
   "answer_text": "",
   "explanation": "Painless floaters with vitreous cells and snowballs in the peripheral vitreous are the picture of intermediate uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1115,7 +1330,10 @@
   "answer_text": "",
   "explanation": "Snowbanking is grey-white exudate over the inferior pars plana, the hallmark of pars planitis, the commonest form of intermediate uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1133,7 +1351,10 @@
   "answer_text": "",
   "explanation": "Intermediate uveitis is associated with multiple sclerosis and sarcoidosis; ankylosing spondylitis gives acute anterior uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1152,7 +1373,14 @@
   "answer_text": "",
   "explanation": "Cystoid macular oedema is the main cause of visual loss in intermediate uveitis (Jatoi).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1170,7 +1398,10 @@
   "answer_text": "",
   "explanation": "Topical steroids do not reach the posterior segment, so unilateral intermediate uveitis with CME is treated with posterior sub-Tenon triamcinolone; intravitreal steroid is the alternative for severe refractory cases (Jatoi).",
   "key_note": "Paper key marked D (Intravitreal); correct is B: Jatoi gives posterior sub-Tenon injection first, with intravitreal steroid reserved for refractory cases.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1188,7 +1419,10 @@
   "answer_text": "",
   "explanation": "This is MS-associated intermediate uveitis. Periocular (posterior sub-Tenon) steroid reaches the vitreous; topical drugs do not, and anti-VEGF is only for neovascularisation.",
   "key_note": "Fifth option written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1206,7 +1440,10 @@
   "answer_text": "",
   "explanation": "Posterior uveitis presents with painless floaters and blurred vision; pain and photophobia belong to anterior uveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1224,7 +1461,12 @@
   "answer_text": "",
   "explanation": "Vitreous cells and haze over the inflamed choroid and retina are the key sign of posterior uveitis; synechiae and hypopyon are anterior signs.",
   "key_note": "One paper highlighted A (Posterior synechiae) while its blue dot was on E; correct is E: posterior synechiae are an anterior uveitis sign.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1242,7 +1484,10 @@
   "answer_text": "",
   "explanation": "VKH is a bilateral granulomatous panuveitis with exudative detachments plus auditory (tinnitus, vertigo), skin (vitiligo, poliosis) and meningeal features.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1259,7 +1504,10 @@
   "answer_text": "",
   "explanation": "The cat is the definitive host and sheds oocysts in its faeces; humans and livestock are intermediate hosts.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1277,7 +1525,10 @@
   "answer_text": "",
   "explanation": "Toxoplasma gondii, acquired from cat faeces, is the commonest infective cause of posterior uveitis; toxocara comes from dogs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1294,7 +1545,10 @@
   "answer_text": "",
   "explanation": "Active toxoplasma retinochoroiditis is a white focus seen through dense vitritis, the headlight in the fog appearance; candle wax drippings are sarcoidosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1312,7 +1566,11 @@
   "answer_text": "",
   "explanation": "A fresh creamy focus beside an old pigmented scar (satellite lesion) with vitritis is recurrent toxoplasma retinochoroiditis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1330,7 +1588,10 @@
   "answer_text": "",
   "explanation": "This is toxoplasma retinochoroiditis; the diagnosis is clinical, and positive toxoplasma antibodies support it (a negative test largely excludes it).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1349,7 +1610,10 @@
   "answer_text": "",
   "explanation": "A punched-out pigmented macular scar in a child is typical of congenital toxoplasmosis, the commonest cause of such scars.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1367,7 +1631,10 @@
   "answer_text": "",
   "explanation": "Sight-threatening recurrent toxoplasma retinochoroiditis is treated with pyrimethamine and sulfadiazine (with folinic acid); steroids are added only under antimicrobial cover, never alone.",
   "key_note": "One paper had a separate pen mark on D (oral corticosteroids); correct is A, as steroids alone can worsen toxoplasma infection.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1385,7 +1652,10 @@
   "answer_text": "",
   "explanation": "Sympathetic ophthalmitis follows penetrating injury (especially near the ciliary body) with uveal incarceration, which exposes uveal antigens and triggers bilateral granulomatous panuveitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1403,7 +1673,10 @@
   "answer_text": "",
   "explanation": "Uveitis in the fellow (sympathising) eye weeks after penetrating injury to the other (exciting) eye is sympathetic ophthalmitis, typically 2 weeks to 3 months later.",
   "key_note": "Fifth option written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1420,7 +1693,10 @@
   "answer_text": "",
   "explanation": "Coagulase-negative staphylococci (S. epidermidis) from the patient's own lid and conjunctival flora cause most acute post-cataract endophthalmitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1438,7 +1714,10 @@
   "answer_text": "",
   "explanation": "An infected lacrimal sac is a reservoir of bacteria that can enter the eye at surgery, so chronic dacryocystitis must be treated before intraocular surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1458,7 +1737,13 @@
   "answer_text": "",
   "explanation": "Preoperative 5% povidone-iodine in the conjunctival sac is the only proven measure to reduce endophthalmitis; 10% is toxic to the ocular surface.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1477,7 +1762,14 @@
   "answer_text": "",
   "explanation": "Postoperative pain, reduced vision, hypopyon and vitreous involvement (loss of red reflex) are acute endophthalmitis until proved otherwise.",
   "key_note": "One paper bolded Retinal detachment with B (Endophthalmitis) printed below; correct is endophthalmitis, as detachment does not cause pain or hypopyon.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1498,7 +1790,13 @@
   "answer_text": "",
   "explanation": "Intravitreal antibiotics (vancomycin plus ceftazidime) are the key to management because other routes do not reach therapeutic levels in the vitreous (Jatoi).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1518,7 +1816,10 @@
   "answer_text": "",
   "explanation": "Intravitreal antibiotics are the key treatment; a vitreous and aqueous tap is taken for culture at the same sitting, just before injection, but a tap alone treats nothing.",
   "key_note": "Question slightly ambiguous: the diagnostic tap is done at the same sitting before injection, but intravitreal antibiotics are the key step.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -1536,7 +1837,11 @@
   "answer_text": "",
   "explanation": "The EVS showed that for post-cataract endophthalmitis with light perception vision, immediate vitrectomy plus intravitreal antibiotics gave better results than tap and inject.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1554,7 +1859,10 @@
   "answer_text": "",
   "explanation": "A pigmented dome-shaped choroidal mass with exudative detachment in an older adult is choroidal melanoma, the commonest primary intraocular malignancy in adults.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1572,7 +1880,10 @@
   "answer_text": "",
   "explanation": "Fluid leaking from the tumour collects under the retina without any break, giving an exudative (serous) detachment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -1590,6 +1901,9 @@
   "answer_text": "",
   "explanation": "B-scan shows a dome or collar-stud mass with low internal reflectivity and choroidal excavation; ERG has no diagnostic role and biopsy is rarely needed.",
   "key_note": "Paper key marked B (ERG); correct is D: B-scan ultrasound is the key test for choroidal melanoma (the source stem wrongly said electrodiagnostic).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Atticoantral (unsafe) CSOM with cholesteatoma erodes bone and exposes dura, sinus, labyrinth and facial nerve, so it causes most otogenic complications. Tubotympanic disease is called safe because complications are rare.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "Infection reaches the cranial cavity by bone erosion, venous thrombophlebitis and preformed pathways such as dehiscences, fracture lines and windows. The eustachian tube connects the middle ear to the nasopharynx, not to the cranial cavity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,11 @@
   "answer_text": "",
   "explanation": "The mastoid air cells are continuous with the middle ear, so acute mastoiditis is the commonest complication of ASOM. Intracranial complications and facial palsy are much rarer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -68,7 +78,11 @@
   "answer_text": "",
   "explanation": "In acute mastoiditis the meatus refills with pus immediately after it is mopped out, because the mastoid acts as a reservoir. A positive reservoir sign is an indication for cortical mastoidectomy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -88,7 +102,12 @@
   "answer_text": "",
   "explanation": "Sagging of the posterosuperior bony meatal wall is caused by periosteal thickening over the antrum and is pathognomonic of acute mastoiditis. A furuncle lies in the cartilaginous outer canal and does not cause sagging of the deep bony wall.",
   "key_note": "A recall list marked Furuncle of the external ear; correct is A: sagging of the posterosuperior meatal wall is a sign of acute mastoiditis. Merged variant: Source stem said posteroinferior (an error); some paper keys marked A (Tubotympanic CSOM); correct is D: sagging of the posterosuperior meatal wall indicates acute mastoiditis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -106,7 +125,13 @@
   "answer_text": "",
   "explanation": "Recurrence of otalgia and discharge after AOM, with postauricular erythema and a protruding pinna, is acute mastoiditis. Partial antibiotic treatment can mask but not prevent it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -125,7 +150,12 @@
   "answer_text": "",
   "explanation": "Coalescent mastoiditis with pus breaking through the mastoid cortex forms a postauricular subperiosteal abscess, which pushes the pinna forwards, outwards and downwards. A Bezold abscess presents in the upper neck and a zygomatic abscess in front of and above the pinna.",
   "key_note": "Some paper keys marked A (Bezold abscess); correct is D: a swelling behind the pinna that pushes it outwards is a subperiosteal (mastoid) abscess; older versions of this question keyed Mastoid abscess, the same entity.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -142,7 +172,10 @@
   "answer_text": "",
   "explanation": "Cortical mastoidectomy is done for acute coalescent mastoiditis failing medical treatment and whenever there is abscess formation; a Bezold abscess is treated by cortical mastoidectomy plus neck drainage, and a subperiosteal abscess by cortical mastoidectomy.",
   "key_note": "Paper key marked A; correct is D: Dhingra treats both Bezold and subperiosteal abscess by cortical mastoidectomy, so all options are indications.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -161,7 +194,11 @@
   "answer_text": "",
   "explanation": "Loss of the bony septa between air cells means acute coalescent mastoiditis, which needs cortical mastoidectomy under antibiotic cover. Modified radical mastoidectomy is for chronic disease and cholesteatoma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -181,7 +218,10 @@
   "answer_text": "",
   "explanation": "Failure of adequate antibiotic therapy with postauricular swelling indicates coalescent mastoiditis with abscess; cortical mastoidectomy is indicated. Myringotomy alone helps only early cases with pus under tension.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -201,7 +241,11 @@
   "answer_text": "",
   "explanation": "A Bezold abscess forms when pus breaks through the thin medial side of the mastoid tip and lies deep to the sternocleidomastoid in the upper neck. Pus over the posterior root of zygoma is a zygomatic abscess, and over the mastoid a postauricular abscess.",
   "key_note": "One paper keyed Along the posterior belly of digastric, which Dhingra lists only as a less common path; the classic site is deep to the sternocleidomastoid.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -221,7 +265,12 @@
   "answer_text": "",
   "explanation": "Infection spreading from the middle ear into the labyrinth causes vertigo with sensorineural hearing loss; in diffuse suppurative labyrinthitis cochlear and vestibular function are permanently lost.",
   "key_note": "Merged variant: Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -238,7 +287,10 @@
   "answer_text": "",
   "explanation": "Diffuse suppurative labyrinthitis causes acute vestibular failure with severe vertigo, toxicity and spontaneous nystagmus beating towards the healthy side. Meniere's disease is afebrile and episodic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -256,7 +308,10 @@
   "answer_text": "",
   "explanation": "A positive fistula test in cholesteatoma most commonly means erosion of the lateral (horizontal) semicircular canal, so pressure in the meatus is transmitted to the labyrinth causing vertigo and nystagmus.",
   "key_note": "Paper key marked B (basal turn of cochlea); correct is C: Dhingra states a positive fistula test is usually due to erosion of the horizontal semicircular canal by cholesteatoma.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -274,7 +329,11 @@
   "answer_text": "",
   "explanation": "Vertigo in cholesteatoma signals labyrinthine fistula or labyrinthitis; after starting antibiotics the cholesteatoma must be removed by mastoid exploration to prevent loss of the labyrinth and intracranial spread. Sedatives only treat the symptom.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -292,7 +351,11 @@
   "answer_text": "",
   "explanation": "Facial paralysis in chronic otitis media is caused by cholesteatoma or granulations and needs urgent exploration of the middle ear and mastoid with decompression of the nerve. Meningitis and brain abscess are first controlled medically or neurosurgically before ear surgery.",
   "key_note": "One paper key marked E (Mastoiditis); correct is A: Dhingra advises urgent exploration for facial paralysis in chronic otitis media.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -311,7 +374,10 @@
   "answer_text": "",
   "explanation": "Gradenigo syndrome is the result of petrositis, infection of the pneumatised petrous apex, which irritates the trigeminal ganglion and the abducent nerve in Dorello's canal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -329,7 +395,10 @@
   "answer_text": "",
   "explanation": "At the petrous apex the inflamed bone irritates the trigeminal ganglion (retro-orbital pain) and the abducent nerve (diplopia from lateral rectus palsy).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -348,7 +417,11 @@
   "answer_text": "",
   "explanation": "Ear discharge, retro-orbital pain and VI nerve palsy form the Gradenigo triad of petrous apicitis. Cavernous sinus thrombosis involves several orbital nerves with proptosis and chemosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -368,7 +441,11 @@
   "answer_text": "",
   "explanation": "Dhingra states that meningitis is the most common intracranial complication of otitis media. Extradural abscess is often silent and found incidentally at surgery.",
   "key_note": "One printed key marked B (Extradural abscess); correct is C: Dhingra names meningitis as the most common intracranial complication.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -388,7 +465,12 @@
   "answer_text": "",
   "explanation": "Fever, severe headache, neck stiffness and altered consciousness without focal deficits is otogenic meningitis, the commonest intracranial complication. Subdural abscess adds focal signs such as hemiplegia, aphasia and fits.",
   "key_note": "One paper key marked E (Subdural abscess); correct is B: there are no focal neurological signs, so meningitis is the best answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -407,7 +489,11 @@
   "answer_text": "",
   "explanation": "Kernig's sign (pain and resistance on extending the knee with the hip flexed) is a sign of meningeal irritation, as seen in otogenic meningitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -427,7 +513,12 @@
   "answer_text": "",
   "explanation": "Suspected intracranial complication of unsafe CSOM needs urgent contrast CT of brain and temporal bone to detect abscess before any lumbar puncture, which could cause coning. MRI is complementary but CT is the first, quickest investigation.",
   "key_note": "Options D and E taken from another version of this question that listed audiogram and mastoid X-ray; one version offered MRI instead.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -446,7 +537,12 @@
   "answer_text": "",
   "explanation": "Hectic picket-fence fever with rigors from release of septic emboli is the hallmark of lateral (sigmoid) sinus thrombophlebitis. Brain abscess typically gives low-grade fever with focal signs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -464,7 +560,12 @@
   "answer_text": "",
   "explanation": "Fever with rigors, progressive anaemia and tenderness along the jugular vein in the upper neck are classic of lateral sinus thrombophlebitis extending into the internal jugular vein. A Bezold abscess causes a tender neck swelling but not this septic picture with anaemia.",
   "key_note": "Some paper keys marked A (Bezold abscess); correct is B: rigors, progressive anaemia and jugular tenderness indicate lateral sinus thrombophlebitis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -481,7 +582,10 @@
   "answer_text": "",
   "explanation": "Griesinger's sign is oedema over the posterior part of the mastoid due to thrombosis of the mastoid emissary vein, seen in lateral sinus thrombophlebitis.",
   "key_note": "Option C reworded lightly from Pain and tenderness over the mastoid to match the definition in Dhingra.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -498,7 +602,11 @@
   "answer_text": "",
   "explanation": "Thrombus spreading from the sigmoid sinus into the mastoid emissary vein causes oedema over the back of the mastoid, called Griesinger's sign.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -517,7 +625,13 @@
   "answer_text": "",
   "explanation": "Lateral sinus thrombophlebitis is treated by urgent mastoidectomy with exposure of the sinus and removal of infected thrombus by the ENT surgeon. Brain abscess and subdural abscess are drained first by the neurosurgeon, and meningitis is treated medically before ear surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -535,7 +649,10 @@
   "answer_text": "",
   "explanation": "An extradural abscess is drained through the mastoid: cortical, modified radical or radical mastoidectomy is done and bone is removed until healthy dura is reached, with antibiotic cover.",
   "key_note": "Option A reworded from Radical mastoidectomy by an ENT surgeon, since Dhingra allows cortical, modified radical or radical mastoidectomy depending on the ear disease.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -555,7 +672,11 @@
   "answer_text": "",
   "explanation": "Unsafe CSOM eroding the tegmen spreads to the temporal lobe; contralateral weakness, homonymous hemianopia and aphasia are its localising signs. Cerebellar abscess causes ipsilateral cerebellar signs instead.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -572,6 +693,9 @@
   "answer_text": "",
   "explanation": "Cerebellar abscess produces ipsilateral cerebellar signs: dysdiadochokinesia, intention tremor, past-pointing, ataxia and nystagmus. Hemiplegia, hemianaesthesia and aphasia point to a temporal lobe lesion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

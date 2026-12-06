@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Scleral collagen fibres vary in size and are irregularly arranged, and the sclera is relatively hydrated, so it is opaque unlike the cornea. It is relatively avascular, protective rather than nutritive, and the optic nerve leaves about 3 mm nasal to the fovea.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "Over the anterior globe the order from outside is conjunctiva, Tenon's capsule, episclera and then sclera; posteriorly only Tenon's capsule covers it.",
   "key_note": "The paper key marked E (Tenon's capsule only); correct is A because the question asks for the layers from outside inwards over the anterior sclera, which include the conjunctiva. E is true only behind the limbal region.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,10 @@
   "answer_text": "",
   "explanation": "Mobile superficial congested vessels with sectoral redness and no nodule describe simple episcleritis, which is sectoral in about 70% (Jatoi). Nodular episcleritis needs a localised movable nodule; scleritis vessels do not move.",
   "key_note": "The paper key marked A (nodular episcleritis); no nodule is described, so B (simple episcleritis, listed as diffuse) is the better answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -69,7 +78,10 @@
   "answer_text": "",
   "explanation": "Episcleritis is a benign, self-limiting inflammation with redness and mild discomfort; it does not reduce vision.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -88,7 +100,10 @@
   "answer_text": "",
   "explanation": "Topical phenylephrine 2.5% constricts the superficial episcleral vessels, so redness of episcleritis blanches while scleritis stays red.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -105,7 +120,10 @@
   "answer_text": "",
   "explanation": "Scleritis is a deeper, destructive inflammation that spreads to the adjacent cornea (sclerosing keratitis, peripheral ulcerative keratitis) and uvea (uveitis); episcleritis does not.",
   "key_note": "Loosely worded item: scleritis can also cause glaucoma and scleral necrosis, but the paper key C is kept as the classic distinguishing involvement.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -123,7 +141,12 @@
   "answer_text": "",
   "explanation": "Scleritis can progress to scleral necrosis, keratitis, uveitis and perforation, so it threatens sight. It does not blanch with phenylephrine, is tender, and is often linked to systemic disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -141,7 +164,10 @@
   "answer_text": "",
   "explanation": "Scleritis is distinguished clinically by severe boring pain, tenderness, deep violaceous redness, immobile vessels and failure to blanch with phenylephrine.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -159,7 +185,10 @@
   "answer_text": "",
   "explanation": "About half of patients with scleritis have an underlying systemic immune disease, most often rheumatoid arthritis (Jatoi).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -177,7 +206,10 @@
   "answer_text": "",
   "explanation": "Scleritis is usually an immune-mediated vasculitis linked with connective tissue disease, rheumatoid arthritis being by far the commonest. Infective causes are rare.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -195,7 +227,10 @@
   "answer_text": "",
   "explanation": "Scleritis is associated with systemic vasculitis and connective tissue diseases: rheumatoid arthritis (commonest), granulomatosis with polyangiitis, PAN and relapsing polychondritis. Ischaemic heart disease is not linked.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -213,7 +248,10 @@
   "answer_text": "",
   "explanation": "Scleritis follows connective tissue disease such as rheumatoid arthritis, infection, and trauma including surgery. Entropion is a lid malposition that does not inflame the sclera.",
   "key_note": "Flawed item: melanosis and migraine are not recognised causes either; the paper key A is kept as the intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -231,7 +269,10 @@
   "answer_text": "",
   "explanation": "Rheumatoid arthritis causes dry eye (keratoconjunctivitis sicca), not watering. Scleritis, peripheral corneal melting, and cataract from steroid treatment are recognised features.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -249,7 +290,10 @@
   "answer_text": "",
   "explanation": "A painful, tender, immobile localised swelling in a patient with arthritis is nodular scleritis; pinguecula and pterygium are painless.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -267,7 +311,10 @@
   "answer_text": "",
   "explanation": "Posterior scleritis presents with reduced vision from choroidal folds, exudative retinal detachment, macular oedema or optic disc swelling, often with little external redness.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -285,7 +332,10 @@
   "answer_text": "",
   "explanation": "On B-scan ultrasound, fluid in thickened sub-Tenon space meeting the optic nerve shadow forms a T sign, the characteristic finding of posterior scleritis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -303,7 +353,10 @@
   "answer_text": "",
   "explanation": "Necrotising scleritis is the most destructive form: severe pain, avascular patches, scleral thinning and poor visual prognosis, with high mortality from associated vasculitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -321,7 +374,11 @@
   "answer_text": "",
   "explanation": "Surgically induced necrotising scleritis starts at the operative site weeks after surgery, with severe pain and spreading scleral necrosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -339,6 +396,9 @@
   "answer_text": "",
   "explanation": "Scleritis is treated systemically with NSAIDs, steroids and immunosuppressants. Mitomycin C is an antimetabolite used in pterygium and glaucoma surgery and can itself cause scleral melting.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  }
 ]

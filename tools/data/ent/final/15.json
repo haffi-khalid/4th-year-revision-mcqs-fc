@@ -16,7 +16,11 @@
   "answer_text": "",
   "explanation": "Meniere's disease is endolymphatic hydrops: distension of the endolymphatic system from increased endolymph volume, often due to defective absorption by the endolymphatic sac. Otolith displacement is BPPV and a cerebellopontine angle growth is acoustic neuroma.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -35,7 +39,12 @@
   "answer_text": "",
   "explanation": "The classic triad of Meniere's disease is episodic vertigo, fluctuating sensorineural hearing loss and low-pitched tinnitus, often with aural fullness. Discharge, earache or facial palsy point to other diseases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -53,7 +62,10 @@
   "answer_text": "",
   "explanation": "Meniere's disease affects both the cochlear and vestibular parts of the labyrinth, so vertigo comes with hearing loss and tinnitus. BPPV and vestibular neuronitis cause vertigo without hearing loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -72,7 +84,10 @@
   "answer_text": "",
   "explanation": "Meniere's vertigo comes in sudden spontaneous attacks lasting from about 20 minutes to 24 hours. Positional vertigo with the affected ear down is BPPV, and continuous vertigo for days is vestibular neuronitis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -90,7 +105,10 @@
   "answer_text": "",
   "explanation": "Tinnitus in Meniere's disease is low-pitched and roaring, not pulsatile. Pulsatile tinnitus suggests a vascular cause such as a glomus tumour.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -108,7 +126,12 @@
   "answer_text": "",
   "explanation": "The pathology of Meniere's disease is increased endolymph (endolymphatic hydrops), not raised perilymphatic pressure. Fluctuating sensorineural hearing loss, vertigo and aural fullness are all typical.",
   "key_note": "Some paper keys marked A (Fluctuating hearing loss); correct is B: the excess fluid is endolymph, and fluctuating hearing loss is a hallmark. Fifth option added by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -126,7 +149,10 @@
   "answer_text": "",
   "explanation": "Sodium fluoride is used to stabilise otosclerotic foci, not to treat Meniere's disease. Meniere's disease is usually unilateral with recurrent vertigo, fluctuating hearing loss and tinnitus.",
   "key_note": "Source option C read 'Usually is bilateral', which is also untrue and made two options correct; reviewer reworded it to 'Usually unilateral' so B is the single answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -147,7 +173,13 @@
   "answer_text": "",
   "explanation": "Episodic vertigo with fluctuating hearing loss, tinnitus, a normal drum and low-frequency sensorineural loss is classic early Meniere's disease. Acoustic neuroma gives progressive high-frequency loss with little true vertigo.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -166,7 +198,12 @@
   "answer_text": "",
   "explanation": "Vertigo attacks lasting hours with hearing loss and tinnitus and a normal drum point to Meniere's disease, which can be bilateral. Cochlear otosclerosis and presbycusis do not cause episodic vertigo.",
   "key_note": "One paper key marked B (Cochlear otosclerosis); correct is D: episodic vertigo lasting hours is typical of Meniere's disease.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -184,7 +221,10 @@
   "answer_text": "",
   "explanation": "Meniere's disease causes a sensorineural loss of cochlear type, shown by positive recruitment, which helps separate it from retrocochlear (neural) lesions such as acoustic neuroma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -203,7 +243,11 @@
   "answer_text": "",
   "explanation": "In early Meniere's disease the low frequencies are affected first, giving a rising audiogram curve; later the curve becomes flat. Carhart's notch and Schwartze's sign belong to otosclerosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -222,7 +266,11 @@
   "answer_text": "",
   "explanation": "Electrocochleography is diagnostic of Meniere's disease: the summating potential to action potential ratio rises above the normal 30%. Pure tone audiometry only shows a nonspecific sensorineural loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -240,7 +288,10 @@
   "answer_text": "",
   "explanation": "This is Meniere's disease, and about 80% of patients are controlled medically; vestibular sedatives such as prochlorperazine relieve the vertigo. Surgery is kept for failed medical treatment.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -258,7 +309,10 @@
   "answer_text": "",
   "explanation": "Vestibular nerve section controls vertigo while preserving hearing, so it is used when hearing is still useful. The other operations treat middle ear disease or otosclerosis.",
   "key_note": "Fifth option added by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -276,7 +330,10 @@
   "answer_text": "",
   "explanation": "With no serviceable hearing (95 dB) in the affected ear, a destructive procedure such as labyrinthectomy reliably abolishes vertigo. Conservative procedures are chosen when hearing is still useful.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -294,6 +351,9 @@
   "answer_text": "",
   "explanation": "Gentamicin is mainly vestibulotoxic and preferentially destroys type I vestibular hair cells, abolishing vertigo while largely sparing hearing.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  }
 ]

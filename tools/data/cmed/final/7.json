@@ -14,7 +14,11 @@
   "answer": "B",
   "explanation": "Screening is the search for unrecognised disease by rapidly applied tests in apparently healthy people. People with overt illness need diagnosis and treatment, not screening.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -31,7 +35,10 @@
   "answer": "E",
   "explanation": "A disease worth screening for should be an important health problem with high prevalence, a known natural history, a recognisable latent stage, confirmatory tests and effective treatment. The other options all argue against screening.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -50,7 +57,13 @@
   "answer": "B",
   "explanation": "High risk (selective) screening targets groups most likely to have the disease, so it gives the highest yield per test and is the most economical. Mass screening of everyone costs far more for fewer new cases.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -67,7 +80,10 @@
   "answer": "A",
   "explanation": "Applying screening only to people at high risk is called selective or high risk screening. Mass screening would cover the whole population regardless of risk.",
   "key_note": "The source marked C (Mass screening) in red with A highlighted; correct is A: identifying high risk individuals is selective screening, as in the reference book key.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -84,7 +100,10 @@
   "answer": "B",
   "explanation": "An elderly primigravida is at increased risk of pre-eclampsia, so checking her BP is screening applied selectively to a high risk group.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -101,7 +120,10 @@
   "answer": "C",
   "explanation": "Applying two or more screening tests together at one time to a group is multiphasic screening. Here every primigravida, not only high risk ones, gets both tests.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -118,7 +140,10 @@
   "answer": "A",
   "explanation": "Multiphasic screening is the application of two or more screening tests in combination to a large number of people at one time.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -135,7 +160,11 @@
   "answer": "D",
   "explanation": "Validity is the ability of a test to separate those who have the disease from those who do not; its two components are sensitivity and specificity. Repeatability is reliability, a different criterion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -153,7 +182,10 @@
   "answer": "C",
   "explanation": "Sensitivity = true positives / (true positives + false negatives) x 100. Specificity is the ability to identify correctly those who do not have the disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -170,7 +202,10 @@
   "answer": "B",
   "explanation": "A highly sensitive test misses very few cases, so false negatives are few and a negative result rules the disease out (SnNout). Specificity is about avoiding false positives.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -187,7 +222,10 @@
   "answer": "C",
   "explanation": "Sensitivity of 95% means 95 of every 100 diseased people test positive and only 5 are missed. With specificity of 80%, 20 of every 100 healthy people test falsely positive, so a positive result still needs confirmation.",
   "key_note": "Options written by reviewer; not in the source paper.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -204,7 +242,10 @@
   "answer": "B",
   "explanation": "Higher sensitivity means fewer false negatives, so more true cases are picked up early, which is the main aim of screening. The price is more false positives, which a confirmatory test can sort out.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -221,7 +262,10 @@
   "answer": "B",
   "explanation": "Frequent positives in unrelated fevers mean many false positives, so Widal has low specificity. Blood culture isolates the organism, has few false positives and so confirms the diagnosis (SpPin).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -238,7 +282,10 @@
   "answer": "B",
   "explanation": "In serial testing a highly sensitive first test catches nearly all cases, then a highly specific second test removes the false positives before costly follow-up.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -255,7 +302,10 @@
   "answer": "E",
   "explanation": "Urine sugar and blood sugar estimations are screening tests; the oral glucose tolerance test (2 hour plasma glucose of 11.1 mmol/l or more after 75 g glucose) is the classic confirmatory test. HbA1c is now also accepted but OGTT is the textbook answer.",
   "key_note": "The source marked C (Urinary glucose levels); correct is E: urine glucose is only a crude screening test, the glucose tolerance test confirms the diagnosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -274,7 +324,13 @@
   "answer": "C",
   "explanation": "Lead time is the advantage gained by screening: the period by which diagnosis is brought forward compared with usual diagnosis after symptoms.",
   "key_note": "One paper's student circle was on Incubation period; correct is lead time, the period by which screening advances diagnosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -291,7 +347,10 @@
   "answer": "C",
   "explanation": "Lead time bias: survival appears longer only because the clock started earlier at screening, not because death was delayed.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -308,7 +367,10 @@
   "answer": "C",
   "explanation": "Yield depends on test sensitivity, disease prevalence and participation; screening high risk groups increases it.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -325,7 +387,10 @@
   "answer": "D",
   "explanation": "A sample is a portion of the population that should carry its essential characteristics so that results can be generalised back to it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -342,7 +407,10 @@
   "answer": "C",
   "explanation": "The whole group about which conclusions are drawn is the population; the women actually examined form the sample.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -359,7 +427,10 @@
   "answer": "C",
   "explanation": "The target population is the larger group to which findings are generalised; the study population is the group from which the sample is actually drawn.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -376,7 +447,10 @@
   "answer": "B",
   "explanation": "A value calculated from a sample is a statistic; the corresponding value for the whole population is a parameter.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -393,7 +467,10 @@
   "answer": "C",
   "explanation": "Studying a sample instead of the whole population saves time, money and manpower.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -410,7 +487,10 @@
   "answer": "C",
   "explanation": "A sample that over-represents some characteristics is not representative; it is a biased sample.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -427,7 +507,10 @@
   "answer": "B",
   "explanation": "Standard error falls as sample size rises (it is proportional to 1 divided by the square root of n), so a bigger sample reduces sampling error.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -444,7 +527,11 @@
   "answer": "A",
   "explanation": "In probability (random) sampling each unit has a known, equal chance of selection, which allows sampling error to be estimated. The other options are non-probability methods.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -461,7 +548,10 @@
   "answer": "A",
   "explanation": "In simple random sampling every unit in the sampling frame has the same chance of selection, usually by lottery or a table of random numbers.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -478,7 +568,10 @@
   "answer": "D",
   "explanation": "Because selection is by chance, sampling error can be estimated, so the accuracy (precision) of results can be calculated. It still needs a full sampling frame and is not guaranteed to be representative.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -495,7 +588,10 @@
   "answer": "D",
   "explanation": "In a heterogeneous population a simple random sample may miss small subgroups; stratified random sampling is used instead.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -514,7 +610,13 @@
   "answer": "C",
   "explanation": "Selecting every kth unit after a random start (k = population size / sample size) is systematic random sampling.",
   "key_note": "One paper's student circle was on B (Stratified random); correct is C: picking every 10th unit is systematic sampling.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "Class file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -532,7 +634,11 @@
   "answer": "D",
   "explanation": "Stratified random sampling divides the population into strata (age, sex, religion) and draws a random sample from each, so every subgroup is represented.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -551,7 +657,13 @@
   "answer": "B",
   "explanation": "Eating habits differ by religious group, so the population is divided into these strata and a random sample taken from each, ensuring every group is represented.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "2026",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -568,7 +680,11 @@
   "answer": "D",
   "explanation": "Caries varies with age and class, so stratifying the schoolchildren and sampling randomly from each stratum gives a representative sample.",
   "key_note": "Answer as per the paper key; cluster sampling of whole schools is also defensible for this loosely worded question.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -585,7 +701,10 @@
   "answer": "D",
   "explanation": "In quota sampling the researcher fills a set quota from each segment in proportion to its size, without random selection. If selection within groups is random, it becomes stratified sampling.",
   "key_note": "Stem clarified by reviewer: without the word random, proportionate stratified sampling would also fit.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -602,7 +721,10 @@
   "answer": "D",
   "explanation": "Natural geographical groups such as lanes, mohallas or villages are clusters; selecting some clusters at random and studying all units in them is cluster sampling.",
   "key_note": "Stem clarified and option E added by reviewer: if a random sample were drawn from every lane, it would be stratified sampling.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -620,7 +742,12 @@
   "answer": "D",
   "explanation": "WHO's EPI coverage survey uses 30 clusters x 7 children, a cluster sampling method that needs no complete list of children.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2026",
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -637,7 +764,10 @@
   "answer": "B",
   "explanation": "Sampling done in successive stages (schools, then sections, then students) is multistage sampling.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -654,7 +784,10 @@
   "answer": "C",
   "explanation": "Non-probability samples are chosen deliberately or by convenience, not by chance. Lottery and random number tables (Tippett's) are tools of random sampling.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -672,7 +805,11 @@
   "answer": "C",
   "explanation": "In snowball (network) sampling each participant refers others like them, so the sample grows like a rolling snowball.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -690,7 +827,12 @@
   "answer": "C",
   "explanation": "Hidden groups such as injecting drug users or sex workers have no sampling frame, so members are reached through referrals by other members (snowball sampling).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -708,7 +850,10 @@
   "answer_text": "",
   "explanation": "Positive predictive value is the probability that a person with a positive sign actually has the disease, which is what a clinician needs to know when the sign is seen.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -726,7 +871,10 @@
   "answer_text": "",
   "explanation": "Snowball sampling, in which each participant refers others, is used for hidden or hard-to-reach populations with no sampling frame, such as transgender people or drug users.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -743,7 +891,10 @@
   "answer": "A",
   "explanation": "True positives plus false negatives are everyone who actually has the disease; A + C is the denominator for sensitivity, A / (A + C).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  },
  {
   "cids": [
@@ -760,6 +911,9 @@
   "answer": "D",
   "explanation": "A diseased person testing negative is a false negative; a high false negative rate means low sensitivity.",
   "key_note": "Option E written by reviewer; the source had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Class file 2025"
+  ]
  }
 ]

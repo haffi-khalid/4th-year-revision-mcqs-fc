@@ -17,7 +17,10 @@
   "answer_text": "",
   "explanation": "Rinne positive means AC > BC, which is seen in normal ears and in sensorineural hearing loss. BC > AC (Rinne negative) indicates a conductive loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "answer_text": "",
   "explanation": "In conductive deafness bone conduction is better than air conduction, so Rinne is negative. A false negative Rinne is seen in a severe unilateral sensorineural loss, where the opposite ear picks up the bone-conducted sound.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -56,7 +62,11 @@
   "answer_text": "",
   "explanation": "In unilateral conductive deafness Weber lateralises to the diseased ear, because ambient noise masking is lost on that side. In unilateral sensorineural loss it lateralises to the better ear.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -74,7 +84,10 @@
   "answer_text": "",
   "explanation": "Meniere's disease causes a cochlear (sensorineural) loss, so Rinne stays positive. The other options are conductive lesions that make BC better than AC.",
   "key_note": "Option E added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -95,7 +108,11 @@
   "answer_text": "",
   "explanation": "Impacted wax produces a conductive loss on that side, so Rinne is negative on the right and Weber lateralises to the right (affected) ear.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -118,7 +135,13 @@
   "answer_text": "",
   "explanation": "Negative Rinne on the left (BC > AC) plus Weber lateralised to the same ear indicates a left conductive loss.",
   "key_note": "One compiled variant printed Weber lateralised to the right and marked Right sensorineural hearing loss; with Weber to the left, as in all other papers, the answer is left conductive hearing loss.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2026",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -136,7 +159,14 @@
   "answer_text": "",
   "explanation": "Weber lateralises away from a sensorineural loss, and Rinne stays positive in a sensorineural ear, so the right ear has a sensorineural loss.",
   "key_note": "Most source versions listed both 'perceptive deafness on right side' and 'sensorineural deafness on right side', which are the same thing; the reviewer used the 'left side' wording from one variant so only one option is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -154,7 +184,10 @@
   "answer_text": "",
   "explanation": "Gelle's test checks whether raising canal pressure with Siegle's speculum dampens bone-conducted sound; it is negative when the ossicular chain is fixed or disconnected and was used to detect stapes fixation in otosclerosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -174,7 +207,13 @@
   "answer_text": "",
   "explanation": "500, 1000 and 2000 Hz are the speech frequencies because most of the human voice falls in this range; their average threshold (PTA) roughly equals the speech reception threshold.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -192,7 +231,13 @@
   "answer_text": "",
   "explanation": "WHO grading in Dhingra: mild 26-40 dB, moderate 41-55 dB, moderately severe 56-70 dB, severe 71-91 dB, profound above 91 dB, so 67 dB is moderately severe.",
   "key_note": "One copy had an illegible handwritten mark; all readable keys chose moderately severe.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2023",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -210,7 +255,11 @@
   "answer_text": "",
   "explanation": "Carhart's notch is a dip in the bone conduction curve, maximal at 2000 Hz, seen in otosclerosis; it disappears after successful stapes surgery.",
   "key_note": "Options A and B lightly reworded by reviewer; the source had the vague 'In bone conduction' and 'In air conduction'.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -228,7 +277,10 @@
   "answer_text": "",
   "explanation": "Recruitment (abnormal growth of loudness) is a sign of cochlear hearing loss, typically Meniere's disease; it is absent in retrocochlear lesions such as acoustic neuroma and in conductive loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -248,7 +300,11 @@
   "answer_text": "",
   "explanation": "Adenoid hypertrophy with otitis media with effusion gives a flat Type B tympanogram, as fluid prevents any change in compliance with pressure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -268,7 +324,10 @@
   "answer_text": "",
   "explanation": "Type B (flat) curve means middle ear fluid or a thick drum, classically secretory otitis media. Otosclerosis gives As and ossicular discontinuity gives Ad.",
   "key_note": "Source options included 'perforation of eardrum' and 'CSOM', which also give a flat trace (with large canal volume); reviewer replaced them so only one answer is correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -286,7 +345,10 @@
   "answer_text": "",
   "explanation": "Type C shows peak compliance at negative pressure (beyond -100 mm H2O), due to a retracted drum from eustachian tube dysfunction.",
   "key_note": "Option E added by reviewer; the source paper had four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -305,7 +367,11 @@
   "answer_text": "",
   "explanation": "Hearing loss worsening in pregnancy suggests otosclerosis; stapes fixation stiffens the system and gives a shallow Type As curve.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -326,7 +392,11 @@
   "answer_text": "",
   "explanation": "OAEs are low-intensity sounds generated by active contraction of the outer hair cells and recorded in the ear canal; they are absent when outer hair cells are damaged.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -344,7 +414,11 @@
   "answer_text": "",
   "explanation": "BERA is objective and needs no cooperation, so it can determine hearing thresholds in a neonate; behavioural and pure tone tests are unreliable at this age.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -365,7 +439,14 @@
   "answer_text": "",
   "explanation": "ABR assesses the whole auditory pathway up to the brainstem and gives a threshold. OAE is also objective but only tests cochlear outer hair cells and misses neural loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023",
+   "2024",
+   "2025",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -387,7 +468,15 @@
   "answer_text": "",
   "explanation": "Meningitis can damage the cochlea and auditory nerve; ABR objectively tests the whole pathway in a young child and is the standard test, needed urgently before labyrinthine ossification if a cochlear implant is required.",
   "key_note": "One variant (a 4-year-old child) was unmarked; all marked papers chose ABR.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "2026",
+   "Compiled file 2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -405,6 +494,9 @@
   "answer_text": "",
   "explanation": "ABR is objective (useful in infants and malingerers) and a delayed wave V or prolonged I-V interval points to a retrocochlear lesion such as acoustic neuroma.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  }
 ]

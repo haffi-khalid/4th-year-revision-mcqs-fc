@@ -13,7 +13,12 @@
   "answer": "B",
   "explanation": "Otoacoustic emissions are quick, objective and non-invasive, so they are used for universal neonatal hearing screening; babies who fail are retested and assessed with ABR. Behaviour observation audiometry is subjective and detects only severe loss.",
   "key_note": "One paper copy marked C (Behaviour observation audiometry); correct is B: OAE is the standard objective neonatal screening test.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -30,7 +35,10 @@
   "answer": "A",
   "explanation": "Dhingra names both OAE and ABR as infant screening tests; ABR is objective, ear specific and is used both for screening and for definitive threshold assessment in infants. Pure tone audiometry needs a cooperative older child.",
   "key_note": "Flawed question: OAE is also a recognised screening test (and the usual first neonatal screen); A is kept as the source key since ABR is used both for screening and confirmation.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -47,7 +55,10 @@
   "answer": "D",
   "explanation": "OAEs are low intensity sounds produced by the active contraction of outer hair cells and travel back through the ossicles and drum to the ear canal. They are absent when outer hair cells are damaged but normal in auditory neuropathy.",
   "key_note": "Source asterisk was on A (inner hair cells), though its own note corrected it; correct is D: Dhingra states OAEs are produced by outer hair cells.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -63,7 +74,10 @@
   "answer": "C",
   "explanation": "Delayed speech with normal ears suggests sensorineural deafness, and BERA gives an objective, ear-specific hearing threshold in a child who cannot cooperate with behavioural tests.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -80,7 +94,10 @@
   "answer": "C",
   "explanation": "Deaf children should be fitted with hearing aids as early as possible to use residual hearing for speech development. The surgical options treat conductive, not sensorineural, loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -97,7 +114,11 @@
   "answer": "D",
   "explanation": "Children with severe loss are first fitted with binaural hearing aids plus auditory and speech training; cochlear implantation is offered only if there is little or no benefit from hearing aids.",
   "key_note": "One paper marked cochlear implantation and speech therapy; correct is hearing aids and speech therapy: Dhingra requires little or no benefit from hearing aids before implantation.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -114,7 +135,10 @@
   "answer": "B",
   "explanation": "Acquired post-lingual sensorineural loss that persists after medical treatment is first rehabilitated with conventional hearing aids; cochlear implant is considered only if hearing aids give little benefit. A bone anchored aid is for conductive or single-sided loss.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -133,7 +157,11 @@
   "answer": "A",
   "explanation": "Bilateral severe to profound sensorineural loss with little or no benefit from hearing aids is the core indication for cochlear implantation, done early to use the critical period for speech. Fenestration, stapes mobilisation and mastoidectomy treat conductive or infective disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -151,7 +179,10 @@
   "answer": "C",
   "explanation": "A cochlear implant bypasses damaged hair cells and is used for bilateral severe to profound sensorineural loss. Conductive causes are managed by surgery or hearing aids.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2023"
+  ]
  },
  {
   "cids": [
@@ -168,7 +199,10 @@
   "answer": "C",
   "explanation": "The electrode array lies in the scala tympani and stimulates the spiral ganglion cells directly, bypassing the damaged hair cells. That is why an intact cochlear nerve is needed.",
   "key_note": "Options written by reviewer; not in the source paper. The recall list gave cochlear hair cells; Dhingra states the electrode stimulates the spiral ganglion cells.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -185,6 +219,9 @@
   "answer": "B",
   "explanation": "A CROS aid picks up sound on the dead side and routes it to the opposite ear, so that ear must hear normally or near normally. If it also has loss, a BiCROS system is needed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  }
 ]
