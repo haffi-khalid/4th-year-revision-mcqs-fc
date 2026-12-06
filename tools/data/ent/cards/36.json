@@ -1,0 +1,171 @@
+[
+ {
+  "id": "36-f1",
+  "f": "Which paranasal sinus is most commonly infected?",
+  "a": "Maxillary sinus.",
+  "w": "Its ostium lies high on the medial wall and its floor is related to dental roots.",
+  "r": "Dhingra 6th ed, pdf p.206",
+  "covers": [
+   "36-1"
+  ]
+ },
+ {
+  "id": "36-f2",
+  "f": "Which is a local predisposing factor for sinusitis?",
+  "a": "Nasal obstruction (deviated septum, turbinate hypertrophy, polyps, packing).",
+  "w": "It blocks ventilation and drainage at the ostiomeatal complex.",
+  "x": "Poor diet, fatigue and chilling are general factors.",
+  "r": "Dhingra 6th ed, pdf p.206",
+  "covers": [
+   "36-2"
+  ]
+ },
+ {
+  "id": "36-f3",
+  "f": "Which are the commonest organisms in acute bacterial sinusitis?",
+  "a": "Streptococcus pneumoniae, then Haemophilus influenzae and Moraxella catarrhalis.",
+  "w": "It usually begins as a viral cold followed by bacterial invasion, the same flora as acute otitis media.",
+  "r": "Dhingra 6th ed, pdf p.206",
+  "covers": [
+   "36-3",
+   "36-4"
+  ]
+ },
+ {
+  "id": "36-f4",
+  "f": "What is the usual bacteriology of chronic sinusitis?",
+  "a": "Mixed aerobic and anaerobic flora.",
+  "w": "Foul-smelling discharge suggests anaerobes.",
+  "r": "Dhingra 6th ed, pdf p.210",
+  "covers": [
+   "36-5"
+  ]
+ },
+ {
+  "id": "36-f5",
+  "f": "Acute maxillary sinusitis after a cold: what are the key features?",
+  "a": "Cheek pain and tenderness, nasal obstruction and mucopus in the middle meatus.",
+  "w": "Pain worsens on stooping and may be felt as frontal headache.",
+  "x": "Swimming is a classic precipitant; do not mistake it for frontal sinusitis.",
+  "r": "Dhingra 6th ed, pdf p.207",
+  "covers": [
+   "36-6",
+   "36-8",
+   "36-9"
+  ]
+ },
+ {
+  "id": "36-f6",
+  "f": "Fever, headache and bilateral nasal obstruction for 2 days: likely diagnosis?",
+  "a": "Acute sinusitis.",
+  "w": "Polyps, turbinate hypertrophy and allergic rhinitis cause obstruction without high fever.",
+  "r": "",
+  "covers": [
+   "36-7"
+  ]
+ },
+ {
+  "id": "36-f7",
+  "f": "Pain between the eyes with fever in a child suggests which sinusitis?",
+  "a": "Acute ethmoiditis.",
+  "w": "Ethmoiditis is the commonest sinusitis in young children; the frontal sinus is small at 10 years.",
+  "r": "Dhingra 6th ed, pdf p.208",
+  "covers": [
+   "36-10"
+  ]
+ },
+ {
+  "id": "36-f8",
+  "f": "Why can dental procedures or extraction cause maxillary sinusitis?",
+  "a": "Thin bone separates upper premolar and molar roots from the antral floor; extraction can leave an oroantral fistula.",
+  "w": "Oral bacteria then repeatedly enter the antrum, giving recurrent sinusitis.",
+  "r": "Dhingra 6th ed, pdf p.207",
+  "covers": [
+   "36-11",
+   "36-12"
+  ]
+ },
+ {
+  "id": "36-f9",
+  "f": "How long do symptoms last in acute versus chronic rhinosinusitis?",
+  "a": "Acute is under 12 weeks; chronic is 12 weeks or more.",
+  "w": "Three weeks of facial pain with nasal and postnasal discharge is acute.",
+  "r": "",
+  "covers": [
+   "36-13"
+  ]
+ },
+ {
+  "id": "36-f10",
+  "f": "What is the minimum combination for a clinical diagnosis of rhinosinusitis by major and minor criteria?",
+  "a": "1 major plus 2 minor factors (or 2 major factors).",
+  "w": "These are the classic criteria used in the options given.",
+  "r": "",
+  "covers": [
+   "36-14"
+  ]
+ },
+ {
+  "id": "36-f11",
+  "f": "Which investigation best confirms acute maxillary sinusitis?",
+  "a": "X-ray paranasal sinuses, Waters' view (opacity or fluid level).",
+  "w": "CT is preferred today but not offered. Antral lavage is treatment after failed medical therapy.",
+  "r": "Dhingra 6th ed, pdf p.207",
+  "covers": [
+   "36-15"
+  ]
+ },
+ {
+  "id": "36-f12",
+  "f": "A white child has chronic sinusitis, recurrent chest infections and malabsorption. Which test is most specific?",
+  "a": "Sweat chloride (cystic fibrosis).",
+  "w": "ACE level is for sarcoidosis and c-ANCA for granulomatosis with polyangiitis.",
+  "r": "",
+  "covers": [
+   "36-16"
+  ]
+ },
+ {
+  "id": "36-f13",
+  "f": "What is the first-line treatment of acute sinusitis?",
+  "a": "Medical: antibiotics, decongestants and analgesics.",
+  "w": "Surgical drainage is only for failed medical treatment or complications. Imaging is not needed at the outset.",
+  "x": "Surgical drainage is not first line.",
+  "r": "Dhingra 6th ed, pdf p.207",
+  "covers": [
+   "36-17",
+   "36-18"
+  ]
+ },
+ {
+  "id": "36-f14",
+  "f": "How is chronic rhinosinusitis best diagnosed?",
+  "a": "Nasal endoscopy together with CT scan.",
+  "w": "Endoscopy shows pus, polyps and oedema at the middle meatus; CT shows ostiomeatal obstruction.",
+  "r": "",
+  "covers": [
+   "36-19"
+  ]
+ },
+ {
+  "id": "36-f15",
+  "f": "What is the surgical treatment of choice for chronic maxillary sinusitis?",
+  "a": "Functional endoscopic sinus surgery (FESS).",
+  "w": "It restores drainage through the natural ostium, unlike washout or inferior meatal antrostomy; Caldwell-Luc is older and radical.",
+  "r": "",
+  "covers": [
+   "36-20",
+   "36-21"
+  ]
+ },
+ {
+  "id": "36-f16",
+  "f": "Where is the trocar inserted in antral lavage (proof puncture)?",
+  "a": "Through the inferior meatus, under the inferior turbinate, about 1.5 cm from its anterior end.",
+  "w": "The thin lateral wall of the inferior meatus is punctured and directed toward the outer canthus.",
+  "r": "Dhingra 6th ed, pdf p.211",
+  "covers": [
+   "36-22"
+  ]
+ }
+]

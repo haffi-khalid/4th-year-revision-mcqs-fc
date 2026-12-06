@@ -1,0 +1,422 @@
+[
+ {
+  "cids": [
+   "C00324"
+  ],
+  "stem": "Communication is part of our normal relationship with other people, and our ability to influence others depends on our communication skills. Which of the following is NOT considered a communication skill?",
+  "options": {
+   "A": "Speaking",
+   "B": "Listening",
+   "C": "Enforcing",
+   "D": "Writing",
+   "E": "Reasoning"
+  },
+  "answer": "C",
+  "explanation": "Communication is a two-way exchange using skills such as speaking, listening, writing and reasoning. Enforcing is compelling compliance through authority, not a communication skill.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00578",
+   "C00972"
+  ],
+  "stem": "In Pakistan about 50% of the population is illiterate and smoking is most prevalent among the poor. The Government has started giving pictorial warnings on cigarette packets instead of written ones, to have a greater impact of health education on smokers. This strategy is mainly focused on the:",
+  "options": {
+   "A": "Message",
+   "B": "Receiver",
+   "C": "Sender",
+   "D": "Channel",
+   "E": "Planning"
+  },
+  "answer": "B",
+  "explanation": "The change from words to pictures is made because the target audience (receiver) is largely illiterate and cannot decode a written message, so the strategy is built around the receiver. Effective communication always starts from the level of understanding of the receiver.",
+  "key_note": "One paper key marked Message; the Excel Community Medicine key gives Receiver, as the change is driven by the illiteracy of the audience.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00838"
+  ],
+  "stem": "Didactic method of communication includes:",
+  "options": {
+   "A": "Lectures",
+   "B": "Seminars",
+   "C": "Workshops",
+   "D": "Group discussions",
+   "E": "Sociodrama"
+  },
+  "answer": "A",
+  "explanation": "Didactic communication is one-way, from sender to audience, as in a lecture: knowledge is imposed, there is little audience participation and no feedback. The other options all involve audience participation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01286"
+  ],
+  "stem": "Which of the following methods of dispersing knowledge is a two-way method of communication?",
+  "options": {
+   "A": "Didactic method",
+   "B": "Socratic method",
+   "C": "Verbal communication",
+   "D": "Visual communication",
+   "E": "Internet"
+  },
+  "answer": "B",
+  "explanation": "The Socratic method is two-way: both the communicator and the audience take part, raise questions and add ideas, so it is more likely to change behaviour. The didactic method is one-way.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00286"
+  ],
+  "stem": "Which of the following is an example of the Socratic (two-way) method of teaching?",
+  "options": {
+   "A": "Lecture",
+   "B": "Films",
+   "C": "Exhibition",
+   "D": "Demonstration",
+   "E": "Panel discussion"
+  },
+  "answer": "E",
+  "explanation": "In a panel discussion the panelists discuss among themselves and the audience then joins in with questions, making it a two-way (Socratic) method. Lectures, films and exhibitions are one-way (didactic) methods.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00576",
+   "C00747"
+  ],
+  "stem": "Health education is the responsibility of:",
+  "options": {
+   "A": "Health educationist",
+   "B": "Doctor (community general practitioner)",
+   "C": "Paramedical staff",
+   "D": "Every health worker",
+   "E": "Community nurse"
+  },
+  "answer": "D",
+  "explanation": "Health education is an integral part of all health care, so every health worker, from doctor to LHW, is responsible for it, not only specialist health educators.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00836"
+  ],
+  "stem": "Principles of health education include all of the following EXCEPT:",
+  "options": {
+   "A": "Interest",
+   "B": "Motivation",
+   "C": "Good human relationship",
+   "D": "Order",
+   "E": "Reinforcement"
+  },
+  "answer": "D",
+  "explanation": "Recognised principles include credibility, interest (felt needs), participation, motivation, comprehension, reinforcement, learning by doing, known to unknown, setting an example, good human relationship, feedback and leaders. Order is not one of them.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00506",
+   "C00581"
+  ],
+  "stem": "When persuasive communication is deliberately employed to manipulate the feelings, attitudes and beliefs of people regarding smoking, the method is known as:",
+  "options": {
+   "A": "Counselling",
+   "B": "Motivation",
+   "C": "Propaganda",
+   "D": "Reinforcement",
+   "E": "Health education"
+  },
+  "answer": "C",
+  "explanation": "Persuasion is a conscious attempt to influence beliefs and behaviour; when it is deliberately used to manipulate feelings, attitudes and beliefs it becomes propaganda (brain washing).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01464"
+  ],
+  "stem": "The process of instilling knowledge in the minds of people with no change in attitude and behaviour designed is called:",
+  "options": {
+   "A": "Counselling",
+   "B": "Education",
+   "C": "Motivation",
+   "D": "Publicity",
+   "E": "Persuasion"
+  },
+  "answer": "D",
+  "explanation": "Publicity spreads information through the media without any planned change in attitude or behaviour, whereas education aims at behaviour change. The textbook term for spoon-fed knowledge with no behaviour change is propaganda, which is not offered, so publicity is the best answer.",
+  "key_note": "Question slightly flawed: the textbook contrast is health education vs propaganda; publicity is the closest option.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01018"
+  ],
+  "stem": "The proper sequence of stages in the process of change in behaviour is:",
+  "options": {
+   "A": "Awareness, evaluation, action",
+   "B": "Motivation, adoption, action",
+   "C": "Awareness, motivation, evaluation",
+   "D": "Awareness, motivation, action",
+   "E": "Assessment, awareness, plan"
+  },
+  "answer": "D",
+  "explanation": "Sociologists describe three stages of behaviour change: awareness (interest), motivation (evaluation and decision making) and action (adoption and acceptance). Adoption is part of the action stage, so it cannot come before it.",
+  "key_note": "Paper key marked B (Motivation, adoption, action); correct is D: the adoption model is awareness, motivation, action.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01443"
+  ],
+  "stem": "A health educator launched a campaign among chronic smokers. His ultimate desire was to create self-awareness in smokers regarding the adverse effects of smoking. This ultimate desire is known as:",
+  "options": {
+   "A": "Evaluation",
+   "B": "Goal",
+   "C": "Monitoring",
+   "D": "Objective",
+   "E": "Target"
+  },
+  "answer": "B",
+  "explanation": "A goal is the ultimate desired state towards which a programme is directed; it is broad and not necessarily measurable. Objectives are the specific, measurable steps, and targets are their quantified, time-bound form.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00380",
+   "C00837",
+   "C01287",
+   "C00285",
+   "C00748",
+   "C00322"
+  ],
+  "stem": "There are different approaches in health education for the prevention of disease, e.g. making mask wearing and social distancing compulsory during COVID-19. The regulatory approach means:",
+  "options": {
+   "A": "Regular booster doses of knowledge",
+   "B": "Regular visits to families for health education",
+   "C": "Implementation through legal way (enforcement through law)",
+   "D": "Regular community feedback on outcome",
+   "E": "Visits of community members for guidance"
+  },
+  "answer": "C",
+  "explanation": "The regulatory approach protects health by legislation and its enforcement, for example laws on smoking, food adulteration or compulsory masks. It is distinct from the service, health education and primary health care approaches.",
+  "key_note": "One paper key marked B (regular visits to families); correct is C: regulatory means enforcement through law.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01463"
+  ],
+  "stem": "Raising duty tax by the Government and administrative agencies on the sale of cigarettes is known as:",
+  "options": {
+   "A": "Health education approach",
+   "B": "Primary health care approach",
+   "C": "Regulatory approach",
+   "D": "Service approach",
+   "E": "Social approach"
+  },
+  "answer": "C",
+  "explanation": "Taxation, bans and other legal or administrative measures imposed by government are the regulatory approach to health promotion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01466"
+  ],
+  "stem": "In health communication, a home visit is an example of:",
+  "options": {
+   "A": "Group approach",
+   "B": "Health approach",
+   "C": "Individual approach",
+   "D": "Mass approach",
+   "E": "Visual approach"
+  },
+  "answer": "C",
+  "explanation": "Individual approach methods are personal contact, home visits and personal letters, giving face-to-face education tailored to one person or family.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00621"
+  ],
+  "stem": "To impart health education regarding child care to a large number of mothers visiting an MCH centre, it is decided to use group discussions. The recommended strength of each group is:",
+  "options": {
+   "A": "3-5",
+   "B": "4-6",
+   "C": "6-12",
+   "D": "20-25",
+   "E": "20-30"
+  },
+  "answer": "C",
+  "explanation": "For an effective group discussion the group should have 6 to 12 members, so that everyone can take part freely; larger groups need lectures or other methods.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00639"
+  ],
+  "stem": "To develop an effective AIDS control strategy for Pakistan, the concerned experts from the public health sector are invited to work together and devise the plan. This method is known as:",
+  "options": {
+   "A": "Seminar",
+   "B": "Group discussion",
+   "C": "Symposium",
+   "D": "Panel discussion",
+   "E": "Workshop"
+  },
+  "answer": "E",
+  "explanation": "A workshop is a series of meetings with emphasis on individual work within the group, helped by consultants and resource persons, to solve a problem and produce a plan. A panel discussion is 4 to 8 experts discussing a topic in front of an audience, and a symposium is a series of speeches on a subject.",
+  "key_note": "One compiled key marked D (Panel discussion); correct is E: devising a plan by experts working together is a workshop.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01465"
+  ],
+  "stem": "The most effective method of health communication with the widest reach to a large population is:",
+  "options": {
+   "A": "Demonstration",
+   "B": "Home visits",
+   "C": "Mass media",
+   "D": "Personal contact",
+   "E": "Role play"
+  },
+  "answer": "C",
+  "explanation": "Mass media (TV, radio, newspapers, posters) reach millions of people, including remote areas, although they are one-way and work best combined with other methods.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00509",
+   "C00323",
+   "C00381",
+   "C01016"
+  ],
+  "stem": "Diarrhoeal cases among children of an urban slum are on the rise. Almost all the mothers are illiterate and belong to a lower socioeconomic class, and it seems difficult to make them understand the use of ORS. The method that provides the best solution is:",
+  "options": {
+   "A": "Lectures",
+   "B": "Poster competition",
+   "C": "Radio programme",
+   "D": "Role playing",
+   "E": "TV commercials"
+  },
+  "answer": "D",
+  "explanation": "For illiterate mothers a skill is best taught by role playing, which shows the situation and lets them practise it. Mass media such as radio or TV raise awareness but do not teach the skill.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01460"
+  ],
+  "stem": "You are working in a BHU where there is an outbreak of diarrhoea, and you want to teach people how ORS is made at home. The best method to adopt is:",
+  "options": {
+   "A": "Video documentary",
+   "B": "Audio tape",
+   "C": "Posters",
+   "D": "Lecture",
+   "E": "Demonstration"
+  },
+  "answer": "E",
+  "explanation": "A demonstration is a carefully prepared presentation of how to perform a skill, based on seeing is believing and learning by doing, so it is ideal for teaching home preparation of ORS.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01017"
+  ],
+  "stem": "A doctor wants to start a health education programme in a poor community of a suburban area. The most important information he or she should collect before starting the campaign is:",
+  "options": {
+   "A": "Environmental sanitation conditions",
+   "B": "Availability of health care facilities in that area",
+   "C": "Knowledge of local needs",
+   "D": "Knowledge of physiological barriers",
+   "E": "Financial condition of residents"
+  },
+  "answer": "C",
+  "explanation": "The principle of interest says people listen only to what concerns them, so health education must be based on the felt needs of the community; knowing local needs comes first.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00692"
+  ],
+  "stem": "A mother brings her child diagnosed with mumps. How would you communicate the name of the disease to her in Urdu?",
+  "options": {
+   "A": "Tashanuj",
+   "B": "Kan pairay",
+   "C": "Khasra",
+   "D": "Khunnak",
+   "E": "Lakra kakra"
+  },
+  "answer": "B",
+  "explanation": "Mumps is called kan pairay in Urdu. Tashanuj means convulsions, khasra is measles, khunnak is diphtheria and lakra kakra is chickenpox. Using the local language is the principle of comprehension.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01226"
+  ],
+  "stem": "During a health education campaign, a health worker emphasises tooth brushing to prevent dental caries and gum disease. The recommended frequency of tooth brushing is:",
+  "options": {
+   "A": "Once a day",
+   "B": "Twice a week",
+   "C": "Twice a day",
+   "D": "Once every two days",
+   "E": "Once a month"
+  },
+  "answer": "C",
+  "explanation": "Brushing twice a day for about two minutes with fluoride toothpaste removes plaque before it hardens into tartar; less frequent brushing allows caries and gingivitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00284"
+  ],
+  "stem": "A characteristic feature of the Socratic method of teaching is:",
+  "options": {
+   "A": "No feedback",
+   "B": "Communicates the message even if unacceptable",
+   "C": "Active audience participation",
+   "D": "Misconceptions not removed",
+   "E": "No attempt to remove misunderstanding"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The Socratic (two-way, question and answer) method involves the audience actively, gives feedback and corrects misconceptions; the other options describe one-way didactic communication.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01590"
+  ],
+  "stem": "In a health education programme, a group of about 10 people talking together on a topic of common interest is called:",
+  "options": {
+   "A": "Workshop",
+   "B": "Panel discussion",
+   "C": "Group discussion",
+   "D": "Symposium",
+   "E": "Demonstration"
+  },
+  "answer": "C",
+  "explanation": "A group discussion involves about 6-12 people with a leader discussing a topic of common interest. A panel has 4-8 experts discussing before an audience, and a symposium has experts presenting short talks.",
+  "key_note": "",
+  "figure": ""
+ }
+]

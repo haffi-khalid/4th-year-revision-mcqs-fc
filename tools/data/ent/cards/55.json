@@ -1,0 +1,39 @@
+[
+ {
+  "id": "55-f1",
+  "f": "Which condition is not a cause of snoring: adenoids, antrochoanal polyp, or laryngeal papillomatosis?",
+  "a": "Laryngeal papillomatosis.",
+  "w": "Snoring comes from vibration of tissues in nose, nasopharynx and oropharynx; papillomatosis causes hoarseness and stridor.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.291",
+  "covers": [
+   "55-1"
+  ]
+ },
+ {
+  "id": "55-f2",
+  "f": "Obese man with snoring, sleep apnoea, long uvula and grade III tonsils: best treatment?",
+  "a": "Weight reduction and uvulopalatopharyngoplasty (UPPP)",
+  "w": "Obstruction is at both the tonsils and the long uvula and palate, so tonsillectomy alone is not enough.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.294",
+  "covers": [
+   "55-2"
+  ]
+ },
+ {
+  "id": "55-f3",
+  "f": "Gold standard test to diagnose obstructive sleep apnoea?",
+  "a": "Polysomnography (overnight sleep study).",
+  "w": "It records airflow, effort, oxygen and sleep stages.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.293",
+  "covers": []
+ }
+]

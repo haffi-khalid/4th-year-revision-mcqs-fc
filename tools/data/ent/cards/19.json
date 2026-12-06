@@ -1,0 +1,77 @@
+[
+ {
+  "id": "19-f1",
+  "f": "What is the recommended screening test for neonatal hearing?",
+  "a": "Otoacoustic emissions.",
+  "w": "It is quick, objective and non-invasive; failures are retested and assessed with ABR.",
+  "r": "Dhingra 6th ed, pdf p.133",
+  "covers": [
+   "19-1"
+  ]
+ },
+ {
+  "id": "19-f2",
+  "f": "Which test gives an objective ear-specific hearing threshold in an infant?",
+  "a": "Auditory brainstem response (BERA).",
+  "w": "It needs no cooperation, so it suits a child with delayed speech.",
+  "c": "OAE is also a recognised screening test; key is ABR.",
+  "r": "Dhingra 6th ed, pdf p.134",
+  "covers": [
+   "19-2",
+   "19-4"
+  ]
+ },
+ {
+  "id": "19-f3",
+  "f": "Which cells produce otoacoustic emissions?",
+  "a": "Outer hair cells.",
+  "w": "They are absent when outer hair cells are damaged.",
+  "r": "Dhingra 6th ed, pdf p.133",
+  "covers": [
+   "19-3"
+  ]
+ },
+ {
+  "id": "19-f4",
+  "f": "What is the first rehabilitation for sensorineural hearing loss?",
+  "a": "A hearing aid, with auditory and speech training.",
+  "w": "Cochlear implant is for little or no benefit.",
+  "r": "Dhingra 6th ed, pdf p.134",
+  "covers": [
+   "19-5",
+   "19-6",
+   "19-7"
+  ]
+ },
+ {
+  "id": "19-f5",
+  "f": "When is a cochlear implant indicated?",
+  "a": "Bilateral severe to profound sensorineural loss with little benefit from hearing aids.",
+  "w": "Early implantation uses the critical period for speech.",
+  "r": "Dhingra 6th ed, pdf p.140",
+  "covers": [
+   "19-8",
+   "19-9"
+  ]
+ },
+ {
+  "id": "19-f6",
+  "f": "Which structure does the cochlear implant electrode stimulate directly?",
+  "a": "The spiral ganglion cells of the cochlear nerve.",
+  "w": "It bypasses the damaged hair cells.",
+  "r": "Dhingra 6th ed, pdf p.140",
+  "covers": [
+   "19-10"
+  ]
+ },
+ {
+  "id": "19-f7",
+  "f": "What is required of the better ear for a CROS aid?",
+  "a": "Normal or near-normal hearing.",
+  "w": "The aid routes sound from the dead side; BiCROS is for loss in both.",
+  "r": "Dhingra 6th ed, pdf p.137",
+  "covers": [
+   "19-11"
+  ]
+ }
+]

@@ -1,0 +1,383 @@
+[
+ {
+  "id": "23-f1",
+  "f": "What forms the skeleton of the external nose?",
+  "a": "Bone in the upper third, cartilage in the lower two-thirds.",
+  "w": "Nasal bones and frontal processes of maxilla form the upper third; upper and lower lateral cartilages form the lower two-thirds.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.149",
+  "covers": [
+   "23-1"
+  ]
+ },
+ {
+  "id": "23-f2",
+  "f": "Which septal structure does NOT reach the nasal dorsum?",
+  "a": "Vomer.",
+  "w": "The vomer lies deep in the posteroinferior septum. The dorsum is nasal bones, upper and lower lateral cartilages and the dorsal septal cartilage.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.149",
+  "covers": [
+   "23-2"
+  ]
+ },
+ {
+  "id": "23-f3",
+  "f": "What is the clinically important feature of the nasal vestibule?",
+  "a": "It is skin-lined and contains hairs (vibrissae).",
+  "w": "Hair follicles and sebaceous glands make it the site of furunculosis and vestibulitis; the rest of the cavity has mucosa.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.150",
+  "covers": [
+   "23-3",
+   "23-4"
+  ]
+ },
+ {
+  "id": "23-f4",
+  "f": "Which bone makes the main contribution to the bony nasal septum?",
+  "a": "Perpendicular plate of the ethmoid.",
+  "w": "With the vomer below, it forms the bony septum; maxillary and palatine bones give only small crests.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.162",
+  "covers": [
+   "23-5"
+  ]
+ },
+ {
+  "id": "23-f5",
+  "f": "Which is NOT part of the nasal septum: ethmoid perpendicular plate, vomer, septal cartilage or palatine perpendicular plate?",
+  "a": "Perpendicular plate of the palatine bone.",
+  "w": "It forms part of the lateral nasal wall, not the septum. The septum has columella, membranous septum and septum proper.",
+  "h": "",
+  "x": "",
+  "c": "Some versions had a different keyed option; this card follows the audited key.",
+  "r": "Dhingra 6th ed, pdf p.162",
+  "covers": [
+   "23-6"
+  ]
+ },
+ {
+  "id": "23-f6",
+  "f": "What lines most of the nasal cavity?",
+  "a": "Pseudostratified ciliated columnar epithelium.",
+  "w": "The respiratory region (most of the cavity) has ciliated columnar epithelium with goblet cells; olfactory epithelium is only in the roof and skin in the vestibule.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.153",
+  "covers": [
+   "23-7"
+  ]
+ },
+ {
+  "id": "23-f7",
+  "f": "Which epithelium is NOT found in the nasal cavity?",
+  "a": "Transitional epithelium.",
+  "w": "The nose has skin (vestibule), olfactory epithelium (roof) and respiratory epithelium elsewhere.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.153",
+  "covers": [
+   "23-8"
+  ]
+ },
+ {
+  "id": "23-f8",
+  "f": "Where is the maximum resistance to nasal airflow?",
+  "a": "The nasal valve.",
+  "w": "Between the lower end of the upper lateral cartilage and the septum, it is the narrowest part of the airway.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.150",
+  "covers": [
+   "23-9"
+  ]
+ },
+ {
+  "id": "23-f9",
+  "f": "The posteroinferior end of the uncinate process attaches to which structure?",
+  "a": "Inferior turbinate (ethmoidal process).",
+  "w": "This attachment divides the lower middle meatus wall into anterior and posterior fontanelles.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.151",
+  "covers": [
+   "23-10"
+  ]
+ },
+ {
+  "id": "23-f10",
+  "f": "What is the slit between the uncinate process and the bulla ethmoidalis?",
+  "a": "Hiatus semilunaris.",
+  "w": "It leads laterally into the ethmoidal infundibulum.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.151",
+  "covers": [
+   "23-11"
+  ]
+ },
+ {
+  "id": "23-f11",
+  "f": "Where is the bulla ethmoidalis and what is it?",
+  "a": "In the middle meatus; the largest, most constant anterior ethmoid cell.",
+  "w": "It bulges on the lateral wall behind the uncinate process and forms the posterior boundary of the hiatus semilunaris.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.152",
+  "covers": [
+   "23-12",
+   "23-13",
+   "23-14"
+  ]
+ },
+ {
+  "id": "23-f12",
+  "f": "Which are the most anterior ethmoid cells?",
+  "a": "Agger nasi cells.",
+  "w": "They lie in the agger nasi ridge in front of the middle turbinate attachment and relate to the frontal recess.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.153",
+  "covers": [
+   "23-15"
+  ]
+ },
+ {
+  "id": "23-f13",
+  "f": "Which ethmoid cell is the posterior-most and lies near the optic nerve?",
+  "a": "Onodi (sphenoethmoidal) cell.",
+  "w": "It extends lateral or above the sphenoid sinus, so it is a surgical risk for the optic nerve.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.153",
+  "covers": [
+   "23-16"
+  ]
+ },
+ {
+  "id": "23-f14",
+  "f": "Keros classification: which type has the deepest olfactory fossa and highest risk of lateral lamella injury?",
+  "a": "Keros type III (8 to 16 mm).",
+  "w": "A deep fossa leaves a long thin lateral lamella exposed, so it is easily breached in FESS causing CSF leak.",
+  "h": "",
+  "x": "Only three Keros types exist.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "23-17"
+  ]
+ },
+ {
+  "id": "23-f15",
+  "f": "The cribriform plate belongs to which bone?",
+  "a": "Ethmoid bone.",
+  "w": "It forms the nasal roof and transmits the olfactory nerve fibres.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.153",
+  "covers": [
+   "23-18"
+  ]
+ },
+ {
+  "id": "23-f16",
+  "f": "Which sinuses drain into the middle meatus?",
+  "a": "Frontal, maxillary and anterior ethmoid sinuses.",
+  "w": "Maxillary ostium opens into the ethmoidal infundibulum, hence middle meatal antrostomy restores its drainage.",
+  "h": "",
+  "x": "Nasolacrimal duct is inferior meatus; posterior ethmoid is superior meatus.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.202",
+  "covers": [
+   "23-19",
+   "23-20"
+  ]
+ },
+ {
+  "id": "23-f17",
+  "f": "Where does the sphenoid sinus open?",
+  "a": "Sphenoethmoidal recess, above the superior turbinate.",
+  "w": "It does not open into the middle meatus, unlike frontal, maxillary and anterior ethmoid.",
+  "h": "",
+  "x": "Posterior ethmoids also do not open in the middle meatus (superior meatus).",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.203",
+  "covers": [
+   "23-21"
+  ]
+ },
+ {
+  "id": "23-f18",
+  "f": "Where does the frontal sinus drain?",
+  "a": "Middle meatus (anterior part) via the frontal recess.",
+  "w": "It drains through its ostium and frontal recess.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.202",
+  "covers": [
+   "23-22"
+  ]
+ },
+ {
+  "id": "23-f19",
+  "f": "Where does the maxillary sinus open?",
+  "a": "Middle meatus (via the ethmoidal infundibulum and hiatus semilunaris).",
+  "w": "The ostium lies high on the medial wall and opens into the infundibulum.",
+  "h": "",
+  "x": "",
+  "c": "Infundibulum is also technically correct; the standard exam answer is middle meatus.",
+  "r": "Dhingra 6th ed, pdf p.202",
+  "covers": [
+   "23-23"
+  ]
+ },
+ {
+  "id": "23-f20",
+  "f": "Where does the nasolacrimal duct open?",
+  "a": "Inferior meatus (anterior part).",
+  "w": "It is guarded by Hasner's valve, which is why tears reach the nose.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.150",
+  "covers": [
+   "23-24"
+  ]
+ },
+ {
+  "id": "23-f21",
+  "f": "Average adult maxillary sinus capacity?",
+  "a": "About 15 mL.",
+  "w": "It is the largest paranasal sinus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.202",
+  "covers": [
+   "23-25"
+  ]
+ },
+ {
+  "id": "23-f22",
+  "f": "How is mucus cleared from the maxillary sinus?",
+  "a": "By ciliary transport toward the natural ostium.",
+  "w": "Mucociliary clearance works against gravity to the high medial ostium; an inferior meatal antrostomy does not change this route.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.205",
+  "covers": [
+   "23-26"
+  ]
+ },
+ {
+  "id": "23-f23",
+  "f": "What is the usually keyed function of the paranasal sinuses?",
+  "a": "They lighten (reduce the weight of) the skull.",
+  "w": "Dhingra also lists air conditioning, voice resonance, thermal insulation, local immunity and buffering trauma; their true role is unclear.",
+  "h": "",
+  "x": "",
+  "c": "Voice resonance is also listed by Dhingra; the exam key is lightening the skull.",
+  "r": "Dhingra 6th ed, pdf p.205",
+  "covers": [
+   "23-27"
+  ]
+ },
+ {
+  "id": "23-f24",
+  "f": "Which cranial nerves run in the cavernous sinus, a lateral relation of the sphenoid sinus?",
+  "a": "III, IV, V1, V2 and VI with the internal carotid artery; among the usual options, the trochlear nerve.",
+  "w": "The cavernous sinus holds the internal carotid artery and nerves III, IV, V1, V2 and VI.",
+  "h": "",
+  "x": "The mandibular nerve (V3) does not pass through the cavernous sinus.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.203",
+  "covers": [
+   "23-28"
+  ]
+ },
+ {
+  "id": "23-f25",
+  "f": "Which nasal artery comes from the internal carotid system?",
+  "a": "Anterior ethmoidal artery (also posterior ethmoidal), via the ophthalmic artery.",
+  "w": "The others (sphenopalatine, greater palatine, septal branch of facial) come from the external carotid.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.191",
+  "covers": [
+   "23-29"
+  ]
+ },
+ {
+  "id": "23-f26",
+  "f": "What is the main arterial supply of the nasal fossa?",
+  "a": "Maxillary artery (sphenopalatine branch).",
+  "w": "Both carotid systems contribute, but the sphenopalatine artery supplies most of the cavity.",
+  "h": "",
+  "x": "Nasal veins can reach the superior sagittal sinus via the foramen caecum.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.191",
+  "covers": [
+   "23-30"
+  ]
+ },
+ {
+  "id": "23-f27",
+  "f": "Which nerve carries both sympathetic and parasympathetic fibres to the nasal mucosa?",
+  "a": "Vidian nerve (nerve of the pterygoid canal).",
+  "w": "It is formed by the greater superficial petrosal (parasympathetic) and deep petrosal (sympathetic); vidian neurectomy is used in vasomotor rhinitis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.153",
+  "covers": [
+   "23-31"
+  ]
+ },
+ {
+  "id": "23-f28",
+  "f": "Lymphatic drainage of the posterior nose?",
+  "a": "Retropharyngeal and upper deep cervical nodes.",
+  "w": "The external nose and anterior cavity drain to submandibular nodes.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.154",
+  "covers": [
+   "23-32"
+  ]
+ },
+ {
+  "id": "23-f29",
+  "f": "Normal pH of nasal secretion?",
+  "a": "About 7 (neutral).",
+  "w": "Cilia and lysozyme work best at this pH.",
+  "h": "",
+  "x": "",
+  "c": "Original paper key said acidic; Dhingra gives about 7, kept as the audited answer.",
+  "r": "Dhingra 6th ed, pdf p.156",
+  "covers": [
+   "23-33"
+  ]
+ }
+]

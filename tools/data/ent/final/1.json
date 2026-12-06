@@ -1,0 +1,518 @@
+[
+ {
+  "cids": [
+   "C00462"
+  ],
+  "stem": "Pinna is formed by what type of cartilage?",
+  "options": {
+   "A": "Elastic cartilage",
+   "B": "Hyaline cartilage",
+   "C": "Fibroelastic cartilage",
+   "D": "Sesamoid cartilage",
+   "E": "Conchal cartilage"
+  },
+  "answer": "A",
+  "explanation": "The whole pinna except the lobule, and the outer part of the canal, is a single piece of yellow elastic cartilage covered with skin. The lobule has no cartilage, only fat and fibrous tissue.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00463"
+  ],
+  "stem": "The skin of the ear is tightly adherent to the perichondrium on the:",
+  "options": {
+   "A": "Medial (cranial) surface of pinna",
+   "B": "Lateral surface of pinna",
+   "C": "Tragus",
+   "D": "Ear lobule",
+   "E": "Deep portion of external auditory meatus"
+  },
+  "answer": "B",
+  "explanation": "Pinna skin is closely adherent to the perichondrium on its lateral surface and slightly loose on the medial cranial surface. This is why lateral surface swellings (haematoma, perichondritis) are so painful and tense.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00809"
+  ],
+  "stem": "The external auditory canal extends from the ______ to the tympanic membrane.",
+  "options": {
+   "A": "Attic",
+   "B": "Lobule",
+   "C": "Isthmus",
+   "D": "Concha",
+   "E": "Umbo"
+  },
+  "answer": "D",
+  "explanation": "The external acoustic canal runs from the bottom of the concha to the tympanic membrane, about 24 mm along its posterior wall.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00613",
+   "C00636",
+   "C00776",
+   "C00587"
+  ],
+  "stem": "The normal length of the external auditory meatus in an adult is about:",
+  "options": {
+   "A": "7 mm",
+   "B": "10 mm",
+   "C": "24 mm",
+   "D": "36 mm",
+   "E": "46 mm"
+  },
+  "answer": "C",
+  "explanation": "The external acoustic canal measures about 24 mm (roughly 2.5 cm) along its posterior wall: outer one-third (8 mm) cartilaginous, inner two-thirds (16 mm) bony. 36 mm is the length of the Eustachian tube.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00833"
+  ],
+  "stem": "The length of the bony part of the external auditory canal in an adult is approximately:",
+  "options": {
+   "A": "8 mm",
+   "B": "12 mm",
+   "C": "16 mm",
+   "D": "24 mm"
+  },
+  "answer": "C",
+  "explanation": "The bony part forms the inner two-thirds (16 mm) of the 24 mm canal; the outer cartilaginous one-third is 8 mm.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00886"
+  ],
+  "stem": "Which of the following statements is true regarding the external auditory canal?",
+  "options": {
+   "A": "Its length is 36 mm in adults",
+   "B": "It has an outer 2/3 cartilaginous and inner 1/3 bony part",
+   "C": "Its narrowest part is about 6 mm lateral to the tympanic membrane",
+   "D": "It has an outer 1/3 bony and inner 2/3 cartilaginous part",
+   "E": "Cartilaginous and bony parts are equal in length"
+  },
+  "answer": "C",
+  "explanation": "About 6 mm lateral to the drum the bony meatus narrows into the isthmus; foreign bodies pushed medial to it get impacted. The canal is 24 mm long with an outer one-third cartilaginous and inner two-thirds bony part.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00066"
+  ],
+  "stem": "Ceruminous glands present in the external auditory meatus are:",
+  "options": {
+   "A": "Modified endocrine glands",
+   "B": "Modified eccrine glands",
+   "C": "Modified apocrine glands",
+   "D": "Modified holocrine glands",
+   "E": "Modified mucous glands"
+  },
+  "answer": "C",
+  "explanation": "Ceruminous glands are modified apocrine sweat glands in the skin of the cartilaginous canal; with sebaceous glands they produce wax.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00465"
+  ],
+  "stem": "Infection from the parotid gland can reach the external ear canal through which of the following structures?",
+  "options": {
+   "A": "Incisura terminalis",
+   "B": "Notch of Rivinus",
+   "C": "Fissures of Santorini",
+   "D": "Carotid canal",
+   "E": "Stylomastoid foramen"
+  },
+  "answer": "C",
+  "explanation": "The fissures of Santorini are deficiencies in the cartilage of the outer canal through which parotid or superficial mastoid infection can spread to the canal and vice versa. The incisura terminalis is the cartilage-free area used for the endaural incision.",
+  "key_note": "One paper also had a handwritten letter resembling E beside it; correct is C, fissures of Santorini.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00804"
+  ],
+  "stem": "The tympanic membrane develops from:",
+  "options": {
+   "A": "Ectoderm",
+   "B": "Endoderm",
+   "C": "Mesoderm",
+   "D": "All three: ectoderm, endoderm and mesoderm",
+   "E": "Ectoderm and mesoderm only"
+  },
+  "answer": "D",
+  "explanation": "The outer epithelial layer is ectodermal, the inner mucosal layer endodermal and the middle fibrous layer mesodermal, so all three germ layers contribute.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00834"
+  ],
+  "stem": "The tympanic membrane is divided into:",
+  "options": {
+   "A": "Two equal parts called pars tensa and pars flaccida",
+   "B": "A major upper part called pars flaccida and a small lower part called pars tensa",
+   "C": "A small upper part called pars flaccida and a major lower part called pars tensa",
+   "D": "None of the above"
+  },
+  "answer": "C",
+  "explanation": "Pars tensa forms most of the drum; the small pars flaccida (Shrapnell's membrane) lies above the lateral process of malleus between the anterior and posterior malleal folds.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00065",
+   "C00324",
+   "C00783",
+   "C00914"
+  ],
+  "stem": "A patient visited the outpatient clinic with irritation in the left ear. Otoscopy revealed a normal ear drum. In which part of the tympanic membrane is the cone of light seen on otoscopy?",
+  "options": {
+   "A": "Anterosuperior quadrant",
+   "B": "Posterosuperior quadrant",
+   "C": "Anteroinferior quadrant",
+   "D": "Posteroinferior quadrant",
+   "E": "Attic part"
+  },
+  "answer": "C",
+  "explanation": "A bright cone of light radiates from the tip of the malleus (umbo) to the periphery in the anteroinferior quadrant, because that part of the obliquely set drum faces the light most directly.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00843"
+  ],
+  "stem": "The landmarks of the tympanic membrane seen on clinical examination include all of the following except:",
+  "options": {
+   "A": "The cone of light",
+   "B": "The tympanic annulus",
+   "C": "The handle of malleus",
+   "D": "The footplate of stapes"
+  },
+  "answer": "D",
+  "explanation": "The stapes footplate lies deep in the oval window on the medial wall and cannot be seen through a normal drum; the cone of light, annulus and handle of malleus are standard otoscopic landmarks.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00049"
+  ],
+  "stem": "A young patient presented with irritation and fullness in the left ear and some difficulty in hearing. There is a history of long-standing nasal problems. Otoscopy reveals a deep retraction pocket in the pars flaccida. Regarding the structure of the tympanic membrane, it has:",
+  "options": {
+   "A": "1 layer",
+   "B": "2 layers",
+   "C": "3 layers",
+   "D": "4 layers",
+   "E": "5 layers"
+  },
+  "answer": "C",
+  "explanation": "The tympanic membrane has three layers: outer epithelial, middle fibrous and inner mucosal. In the pars flaccida the fibrous layer is thin and not organised into fibres, so this part is weak and retracts first with Eustachian tube dysfunction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02054"
+  ],
+  "stem": "Which structure forms the anterior boundary of Prussak's space in the middle ear?",
+  "options": {
+   "A": "Pars flaccida",
+   "B": "Neck of malleus",
+   "C": "Lateral malleal (malleolar) ligament",
+   "D": "Tegmen tympani",
+   "E": "Scutum"
+  },
+  "answer": "C",
+  "explanation": "Prussak's space lies medial to the pars flaccida, lateral to the neck of malleus and above the lateral process of malleus; anteriorly, posteriorly and superiorly it is bounded by the lateral malleal ligament. Pars flaccida is its lateral wall, not anterior.",
+  "key_note": "The source answer line gave A (Pars flaccida); correct is C: Dhingra states the space is bounded anteriorly by the lateral malleal ligament, and pars flaccida is its lateral wall.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00072",
+   "C00195"
+  ],
+  "stem": "Acute suppurative otitis media is a common infection in children and involves pus formation in the middle ear cleft. The middle ear cleft includes:",
+  "options": {
+   "A": "Eustachian tube",
+   "B": "Eustachian tube and internal auditory meatus",
+   "C": "Eustachian tube, internal and external auditory meatus",
+   "D": "Eustachian tube and tympanic cavity",
+   "E": "Eustachian tube, middle ear cavity and mastoid air cell system"
+  },
+  "answer": "E",
+  "explanation": "The middle ear cleft comprises the Eustachian tube, the tympanic cavity (middle ear) and the mastoid air cell system via aditus and antrum. The internal and external meatuses are not part of it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00703"
+  ],
+  "stem": "The middle ear cleft includes all of the following except:",
+  "options": {
+   "A": "Mastoid air cells",
+   "B": "Middle ear cavity",
+   "C": "Eustachian tube",
+   "D": "Vestibular aqueduct"
+  },
+  "answer": "D",
+  "explanation": "The vestibular aqueduct belongs to the inner ear (it carries the endolymphatic duct). Mastoid air cells, middle ear cavity and Eustachian tube make up the middle ear cleft.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00785"
+  ],
+  "stem": "The following are parts of the middle ear cleft except:",
+  "options": {
+   "A": "Aditus to antrum",
+   "B": "Facial recess and sinus tympani",
+   "C": "Bony labyrinth",
+   "D": "Eustachian tube",
+   "E": "Both B and D"
+  },
+  "answer": "C",
+  "explanation": "The bony labyrinth is the inner ear. The aditus and antrum, the recesses of the tympanic cavity (facial recess, sinus tympani) and the Eustachian tube all lie within the middle ear cleft.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00538"
+  ],
+  "stem": "Which one of the following structures is not a part of the middle ear cleft?",
+  "options": {
+   "A": "Middle ear cavity",
+   "B": "Tympanic membrane",
+   "C": "Aditus",
+   "D": "Antrum",
+   "E": "Eustachian tube"
+  },
+  "answer": "B",
+  "explanation": "The tympanic membrane forms the lateral boundary of the middle ear and is classed with the external ear. The cavity, aditus, antrum and Eustachian tube are all air-containing parts of the cleft.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00837"
+  ],
+  "stem": "The part of the middle ear cavity above the level of the tympanic membrane is called:",
+  "options": {
+   "A": "Attic",
+   "B": "Epitympanum",
+   "C": "Epitympanic recess",
+   "D": "All of the above",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "The middle ear is divided into epitympanum, mesotympanum and hypotympanum. The part above the pars tensa is the epitympanum, also called the attic or epitympanic recess.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00539"
+  ],
+  "stem": "The Eustachian tube opens on which wall of the middle ear?",
+  "options": {
+   "A": "Inferior wall",
+   "B": "Anterior wall",
+   "C": "Roof",
+   "D": "Posterior wall",
+   "E": "Lateral wall"
+  },
+  "answer": "B",
+  "explanation": "The anterior wall has two openings: the lower one for the Eustachian tube and the upper one for the canal of tensor tympani. A thin plate of bone separates it from the internal carotid artery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00773",
+   "C00826"
+  ],
+  "stem": "The canal for the tensor tympani muscle is present in which wall of the middle ear?",
+  "options": {
+   "A": "The floor",
+   "B": "The anterior wall",
+   "C": "The posterior wall",
+   "D": "The medial wall",
+   "E": "The lateral wall"
+  },
+  "answer": "B",
+  "explanation": "The canal for tensor tympani opens on the anterior wall above the Eustachian tube opening. Its tendon then turns round the processus cochleariformis on the medial wall, which is the tempting distractor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00304"
+  ],
+  "stem": "During middle ear surgery the medial wall of the middle ear was examined. It includes all of the following except:",
+  "options": {
+   "A": "Oval window",
+   "B": "Processus cochleariformis",
+   "C": "Round window",
+   "D": "Pyramid",
+   "E": "First genu of facial nerve"
+  },
+  "answer": "D",
+  "explanation": "The pyramid, from which the stapedius tendon emerges, is on the posterior wall. Promontory, oval and round windows, processus cochleariformis and the horizontal facial canal are on the medial wall.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00774"
+  ],
+  "stem": "All of the following are present on the medial wall of the middle ear except:",
+  "options": {
+   "A": "Promontory",
+   "B": "Facial recess",
+   "C": "Sinus tympani",
+   "D": "Tympanic plexus",
+   "E": "Oval window"
+  },
+  "answer": "B",
+  "explanation": "The facial recess lies on the posterior wall, lateral to the pyramid, and is opened in posterior tympanotomy. The sinus tympani lies medial to the pyramid, deep to the promontory, and is usually described with the medial wall.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00446",
+   "C01955",
+   "C00059"
+  ],
+  "stem": "During middle ear surgery, the surgeon points out a bony bulge on the medial wall of the middle ear called the promontory. Which structure produces this bulge?",
+  "options": {
+   "A": "Basal turn of cochlea",
+   "B": "Ampullated end of anterior semicircular canal",
+   "C": "Scala media",
+   "D": "Vestibule",
+   "E": "Saccule"
+  },
+  "answer": "A",
+  "explanation": "The promontory is the rounded bulge on the medial wall produced by the basal coil of the cochlea; the tympanic plexus lies on its surface.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00835"
+  ],
+  "stem": "The oval window:",
+  "options": {
+   "A": "Lies below and behind the promontory",
+   "B": "Is closed by the secondary tympanic membrane",
+   "C": "Leads to the scala tympani of the cochlea",
+   "D": "Is closed by the footplate of stapes"
+  },
+  "answer": "D",
+  "explanation": "The oval window lies above and behind the promontory and is closed by the stapes footplate held by the annular ligament. The round window lies below and behind the promontory, is closed by the secondary tympanic membrane and leads to the scala tympani.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00323"
+  ],
+  "stem": "The footplate of the stapes is attached in the oval window, which opens into the:",
+  "options": {
+   "A": "Scala vestibuli",
+   "B": "Scala tympani",
+   "C": "Scala media",
+   "D": "Vestibule",
+   "E": "Promontory"
+  },
+  "answer": "D",
+  "explanation": "The oval window lies in the lateral wall of the vestibule, so the stapes footplate faces the vestibule (with the saccule close beneath it). Perilymph of the vestibule is continuous with the scala vestibuli, which is why that option is tempting.",
+  "key_note": "The paper key marked A (Scala vestibuli); correct is D: Dhingra places the oval window in the lateral wall of the vestibule.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00448",
+   "C01906",
+   "C01951"
+  ],
+  "stem": "A 3-year-old boy seen for a common cold is noted on otoscopy to have a bluish tinge in the hypotympanum. CT shows that the bone forming the floor of the middle ear is missing. Which structure is causing this appearance?",
+  "options": {
+   "A": "Jugular bulb",
+   "B": "Sigmoid sinus",
+   "C": "Internal carotid artery",
+   "D": "Facial nerve",
+   "E": "Jugulodigastric muscle"
+  },
+  "answer": "A",
+  "explanation": "The floor of the middle ear is a thin plate of bone separating it from the jugular bulb; if it is dehiscent the bulb bulges into the hypotympanum as a bluish mass. The internal carotid artery relates to the anterior wall.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01122"
+  ],
+  "stem": "The landmark on the lateral surface of the temporal bone used to locate the mastoid antrum in mastoid surgery is called:",
+  "options": {
+   "A": "Trautmann's triangle",
+   "B": "Temporal triangle",
+   "C": "MacEwen's triangle",
+   "D": "Notch of Rivinus",
+   "E": "Inframeatal triangle"
+  },
+  "answer": "C",
+  "explanation": "MacEwen's (suprameatal) triangle overlies the mastoid antrum, which lies about 12-15 mm deep to it in adults. Trautmann's triangle is a medial landmark bounded by the sigmoid sinus, superior petrosal sinus and bony labyrinth.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01656"
+  ],
+  "stem": "MacEwen's triangle is the surface landmark of:",
+  "options": {
+   "A": "The tympanic part of the facial nerve",
+   "B": "Mastoid antrum",
+   "C": "Dome of the lateral semicircular canal",
+   "D": "Incudostapedial joint"
+  },
+  "answer": "B",
+  "explanation": "MacEwen's suprameatal triangle, bounded by the temporal line, the posterosuperior canal wall and a tangent to it, marks the position of the mastoid antrum for cortical mastoidectomy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02057"
+  ],
+  "stem": "In the embryological development of the ear, the stapes footplate is derived from which structure?",
+  "options": {
+   "A": "First branchial arch (Meckel's cartilage)",
+   "B": "Second branchial arch (Reichert's cartilage)",
+   "C": "Otic capsule",
+   "D": "First pharyngeal pouch",
+   "E": "Third branchial arch"
+  },
+  "answer": "C",
+  "explanation": "The stapes develops from the second arch except its footplate and annular ligament, which come from the otic capsule. Malleus and incus are from the first arch.",
+  "key_note": "",
+  "figure": ""
+ }
+]

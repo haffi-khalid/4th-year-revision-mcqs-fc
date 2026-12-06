@@ -1,0 +1,351 @@
+[
+ {
+  "cids": [
+   "C00872"
+  ],
+  "stem": "A mentally healthy person has all of the following characteristics EXCEPT that he:",
+  "options": {
+   "A": "Feels comfortable about himself",
+   "B": "Does not accept his shortcomings",
+   "C": "Feels right towards others",
+   "D": "Sets reasonable goals for himself",
+   "E": "Has satisfying friendships"
+  },
+  "answer": "B",
+  "explanation": "A mentally healthy person feels comfortable about himself, accepts his own shortcomings, feels right towards others and is able to meet the demands of life. Refusing to accept one's shortcomings is not a feature of mental health.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01389"
+  ],
+  "stem": "By definition, a mentally healthy person is typically capable of:",
+  "options": {
+   "A": "Avoiding all conflicts with peers",
+   "B": "Exhibiting unconditional positive self-esteem",
+   "C": "Handling situations without getting upset",
+   "D": "Solving complex cognitive problems",
+   "E": "Solving mathematical equations"
+  },
+  "answer": "C",
+  "explanation": "A mentally healthy person is not bowled over by his emotions and can meet the demands of life calmly. Avoiding all conflict or having unconditional self-esteem is unrealistic, and intellectual ability is not the measure of mental health.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00871"
+  ],
+  "stem": "Mental retardation is seen in which of the following childhood conditions?",
+  "options": {
+   "A": "Down's syndrome (trisomy 21)",
+   "B": "Kwashiorkor",
+   "C": "Marasmus",
+   "D": "Juvenile diabetes",
+   "E": "Congenital HBV infection"
+  },
+  "answer": "A",
+  "explanation": "Down's syndrome (trisomy 21) is the commonest chromosomal cause of mental retardation. Malnutrition, juvenile diabetes and congenital HBV do not characteristically cause it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00220"
+  ],
+  "stem": "Children with parental disharmony are more prone to:",
+  "options": {
+   "A": "Juvenile delinquency",
+   "B": "Accidents",
+   "C": "Epilepsy",
+   "D": "Mental retardation",
+   "E": "Day dreaming"
+  },
+  "answer": "A",
+  "explanation": "Broken homes and parental discord deprive the child of love and supervision, and are a major social cause of juvenile delinquency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00394"
+  ],
+  "stem": "A 14-year-old boy from a poor family exhibits anxiety and poor academic performance. What would be the most effective intervention?",
+  "options": {
+   "A": "Refer to a psychologist in tertiary care",
+   "B": "Counsel the boy and his family",
+   "C": "Give a break from school",
+   "D": "Provide family mental health services",
+   "E": "Prescribe anti-anxiety medication"
+  },
+  "answer": "B",
+  "explanation": "Counselling the child together with the family addresses the stress at its source and is the first-line, community-level intervention; referral or drugs are reserved for failure or severe illness.",
+  "key_note": "One student mark was on D (family mental health services); the printed key B is correct: direct counselling of the boy and family is the most effective first step.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01019"
+  ],
+  "stem": "Phobia is a behavioural disorder. It pertains to:",
+  "options": {
+   "A": "Cultural disorder",
+   "B": "Delinquent behaviour",
+   "C": "Exaggerated fear",
+   "D": "Personality disorder",
+   "E": "State of anxiety"
+  },
+  "answer": "C",
+  "explanation": "A phobia is an exaggerated, irrational fear of a specific object or situation, leading to avoidance; generalised anxiety is not tied to a specific trigger.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01712"
+  ],
+  "stem": "A false but firm belief in something which is not a fact is defined as:",
+  "options": {
+   "A": "Psychosis",
+   "B": "Delusion",
+   "C": "Illusion",
+   "D": "Hallucination",
+   "E": "Neurosis"
+  },
+  "answer": "B",
+  "explanation": "A delusion is a false but firm belief not based on fact, seen in schizophrenia. An illusion is a misinterpretation of a real stimulus, and a hallucination is a perception without any stimulus.",
+  "key_note": "Source marks disagree (A bold, B highlighted); correct is B.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00757"
+  ],
+  "stem": "Geriatrics is considered a very important issue in preventive medicine because of the global increase in the number of senior citizens. Geriatrics is:",
+  "options": {
+   "A": "A science dealing with the problems and diseases of old age",
+   "B": "Knowledge of the combination of physical and psychological changes of old age",
+   "C": "A process of progressive and generalized impairment of function of old people",
+   "D": "A social work of helping old people to fulfil their requirements",
+   "E": "A demographic study of causes of increasing old population"
+  },
+  "answer": "A",
+  "explanation": "Geriatrics (clinical gerontology) is the branch of medicine concerned with the problems, diseases and care of the aged. The study of physical and psychological changes incident to old age is gerontology, and progressive impairment of function is ageing itself.",
+  "key_note": "Paper key marked B; correct is A: option B defines gerontology, not geriatrics.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00774"
+  ],
+  "stem": "The study of the physical and psychological changes which are incident to old age is called:",
+  "options": {
+   "A": "Social gerontology",
+   "B": "Clinical gerontology",
+   "C": "Geriatric gerontology",
+   "D": "Experimental gerontology",
+   "E": "Psychiatric gerontology"
+  },
+  "answer": "C",
+  "explanation": "The study of physical and psychological changes incident to old age is gerontology, while its clinical part (care of the aged) is clinical gerontology or geriatrics.",
+  "key_note": "Flawed question: the textbook answer is simply gerontology, which is not offered; the paper key C is kept as the intended answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00745",
+   "C01015"
+  ],
+  "stem": "A 75-year-old patient is suffering from forgetfulness, one of the commonest mental problems of old age. The disease responsible for this is:",
+  "options": {
+   "A": "Depression",
+   "B": "Paranoia",
+   "C": "Schizophrenia",
+   "D": "Dementia",
+   "E": "Obsessive compulsive neurosis"
+  },
+  "answer": "D",
+  "explanation": "Dementia, most often Alzheimer's disease, is a progressive decline of memory and intellect and is the classic cause of forgetfulness in the elderly. Depression can mimic it (pseudodementia) but is not the usual cause.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00746",
+   "C01588",
+   "C01711"
+  ],
+  "stem": "Self-administration of a drug for non-medical reasons, in quantities and frequencies which may impair an individual's ability to function effectively and which may result in social, physical or emotional harm, is best named as:",
+  "options": {
+   "A": "Drug abuse",
+   "B": "Drug dependence",
+   "C": "Drug tolerance",
+   "D": "Self-medication",
+   "E": "Drug therapy"
+  },
+  "answer": "A",
+  "explanation": "This is the WHO definition of drug abuse. Drug dependence implies a compulsion to take the drug, and tolerance is the need for increasing doses for the same effect.",
+  "key_note": "One source had C (Drug tolerance) in bold alongside A highlighted; correct is A.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01449"
+  ],
+  "stem": "A quack prescribed aspirin to a patient who was suffering from peptic ulcer. This is an example of:",
+  "options": {
+   "A": "Drug abuse",
+   "B": "Drug adulteration",
+   "C": "Drug dependence",
+   "D": "Drug misuse",
+   "E": "Drug treatment"
+  },
+  "answer": "D",
+  "explanation": "Drug misuse is the use of a drug for a medical purpose but in an inappropriate or harmful way, as here. Drug abuse is self-administration for non-medical reasons.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00758",
+   "C01076"
+  ],
+  "stem": "A drug abuser passes through different stages before reaching physical dependence; one of these is psychological dependence (drug habit). All of the following are characteristics of this phase EXCEPT:",
+  "options": {
+   "A": "A psychological desire for the drug",
+   "B": "Little or no tendency to increase the dose",
+   "C": "Diminishing effect of the same dose",
+   "D": "No withdrawal syndrome",
+   "E": "Harmful effects on the individual only"
+  },
+  "answer": "C",
+  "explanation": "Psychological dependence (habit) is a desire but not a craving, with little or no tendency to increase the dose, no withdrawal syndrome and harm mainly to the individual. Diminishing effect of the same dose is tolerance, a feature of addiction.",
+  "key_note": "One paper key marked B (little or no tendency to increase the dose); correct is C, as tolerance is not part of psychological dependence.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01039"
+  ],
+  "stem": "\"Addict\" is a specific phase of substance abuse. A person is labelled as an addict only when:",
+  "options": {
+   "A": "He likes a substance and enjoys it",
+   "B": "He is psychologically dependent",
+   "C": "Tolerance has developed to the substance",
+   "D": "He develops physical dependence",
+   "E": "He starts having repulsion for his drug"
+  },
+  "answer": "D",
+  "explanation": "Addiction requires psychological dependence, tolerance and physical dependence; physical dependence, shown by a withdrawal syndrome, is the defining final stage that labels a person an addict.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00368",
+   "C00759"
+  ],
+  "stem": "A naturally occurring central nervous system stimulant of the methylxanthine class is the most widely used drug. It causes no physical dependence, no tolerance and no withdrawal symptoms. Which of the following is this drug?",
+  "options": {
+   "A": "Amphetamines",
+   "B": "Barbiturates",
+   "C": "Caffeine",
+   "D": "Cocaine",
+   "E": "Cannabis"
+  },
+  "answer": "C",
+  "explanation": "Caffeine (coffee, tea) is the classic habit-forming drug: it causes only psychological, not physical, dependence and harms mainly the individual. Cannabis, cocaine, amphetamines and barbiturates are dependence-producing drugs.",
+  "key_note": "Some compiled keys marked E (Cannabis); correct is C: caffeine is the textbook example of drug habit without physical dependence.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01328"
+  ],
+  "stem": "A 16-year-old boy presents with poor school performance, aggression and weight loss. He admits to regular drug use with friends. Which of the following is the most relevant social factor in this case?",
+  "options": {
+   "A": "Alcoholism",
+   "B": "Child abuse",
+   "C": "Illiteracy",
+   "D": "Peer pressure",
+   "E": "Unemployment"
+  },
+  "answer": "D",
+  "explanation": "Drug use started and maintained with friends points to peer pressure, the commonest social cause of adolescent substance abuse.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00478"
+  ],
+  "stem": "Substance abuse is a global issue. In terms of consumption, which country has been declared the drug capital of the world in WHO reports?",
+  "options": {
+   "A": "Afghanistan",
+   "B": "Indo-Pak",
+   "C": "United Arab Emirates",
+   "D": "United Kingdom",
+   "E": "United States"
+  },
+  "answer": "E",
+  "explanation": "The United States has the highest per capita consumption of illicit drugs such as cocaine and cannabis, hence the label. Afghanistan is the largest producer of opium, not the largest consumer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00369",
+   "C01038",
+   "C00479",
+   "C00773"
+  ],
+  "stem": "Drug addiction is becoming a nightmare globally, and treatment and rehabilitation centres are being set up. While training the staff of such centres, the most important basic principle of treatment that must be emphasised is:",
+  "options": {
+   "A": "Treat the addict like a patient, not like a criminal",
+   "B": "Immediately stop the drug being abused",
+   "C": "Stop all visitors from seeing him",
+   "D": "Keep the person in complete isolation",
+   "E": "Monitor his daily food intake"
+  },
+  "answer": "A",
+  "explanation": "The first principle is that the addict is a sick person who needs medical and psychosocial care, not punishment; this wins cooperation. Abrupt withdrawal and isolation can be dangerous and drive him away.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00289"
+  ],
+  "stem": "A psychic and sometimes physical state resulting from the interaction between a living organism and a drug is:",
+  "options": {
+   "A": "Drug abuse",
+   "B": "Drug dependence",
+   "C": "Drug intoxication",
+   "D": "Drug adverse effect",
+   "E": "Drug reaction"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "This is the WHO definition of drug dependence: a state from interaction of organism and drug with a compulsion to take the drug continuously to experience its effects or avoid discomfort of its absence.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01589"
+  ],
+  "stem": "Marijuana is derived from which one of the following plants?",
+  "options": {
+   "A": "Cannabis",
+   "B": "Morning glory",
+   "C": "Coca bush",
+   "D": "Mushrooms",
+   "E": "Cactus"
+  },
+  "answer": "A",
+  "explanation": "Marijuana (charas, bhang, ganja) comes from Cannabis sativa. Cocaine comes from the coca bush, while morning glory seeds, mushrooms (psilocybin) and cactus (mescaline) are hallucinogen sources.",
+  "key_note": "",
+  "figure": ""
+ }
+]

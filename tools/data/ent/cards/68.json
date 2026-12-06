@@ -1,0 +1,208 @@
+[
+ {
+  "id": "68-f1",
+  "f": "Length of the adult oesophagus?",
+  "a": "About 25 cm",
+  "w": "C6 to T11. 40 cm is cardia from the incisors.",
+  "r": "Dhingra 6th ed, pdf p.355",
+  "covers": [
+   "68-1"
+  ]
+ },
+ {
+  "id": "68-f2",
+  "f": "Distances of the oesophageal constrictions from the upper incisors?",
+  "a": "15 cm (cricopharynx), 25 cm (aortic arch), 27 cm (left main bronchus in many texts), 40 cm (diaphragm)",
+  "w": "Dhingra groups the aortic arch and left bronchus crossing together at 25 cm. 10 cm is not a constriction.",
+  "r": "Dhingra 6th ed, pdf p.355",
+  "covers": [
+   "68-2",
+   "68-3"
+  ]
+ },
+ {
+  "id": "68-f3",
+  "f": "Length of an adult oesophagoscope?",
+  "a": "About 45 cm",
+  "w": "The cardia is 40 cm from the incisors.",
+  "r": "",
+  "covers": [
+   "68-4"
+  ]
+ },
+ {
+  "id": "68-f4",
+  "f": "What is odynophagia?",
+  "a": "Pain during swallowing",
+  "w": "Dysphagia is difficulty in swallowing.",
+  "r": "",
+  "covers": [
+   "68-5"
+  ]
+ },
+ {
+  "id": "68-f5",
+  "f": "First investigation for dysphagia to solids?",
+  "a": "Barium swallow",
+  "w": "Shows site and nature of obstruction before oesophagoscopy.",
+  "r": "",
+  "covers": [
+   "68-6"
+  ]
+ },
+ {
+  "id": "68-f6",
+  "f": "Dysphagia with iron deficiency anaemia, glossitis, angular stomatitis and koilonychia?",
+  "a": "Plummer-Vinson syndrome",
+  "w": "Postcricoid web, usually in women over 40.",
+  "r": "",
+  "covers": [
+   "68-7",
+   "68-8"
+  ]
+ },
+ {
+  "id": "68-f7",
+  "f": "Where do the web and later carcinoma of Plummer-Vinson arise?",
+  "a": "Postcricoid region",
+  "w": "About 10% develop carcinoma.",
+  "r": "",
+  "covers": [
+   "68-9",
+   "68-13"
+  ]
+ },
+ {
+  "id": "68-f8",
+  "f": "Most useful readily available test for Plummer-Vinson syndrome?",
+  "a": "Serum ferritin",
+  "w": "Low ferritin shows depleted iron stores.",
+  "c": "Some keys marked complete blood examination.",
+  "r": "",
+  "covers": [
+   "68-10"
+  ]
+ },
+ {
+  "id": "68-f9",
+  "f": "Investigation that diagnoses the web in Plummer-Vinson?",
+  "a": "Barium swallow",
+  "w": "Blood tests show anaemia but not the cause.",
+  "r": "",
+  "covers": [
+   "68-11"
+  ]
+ },
+ {
+  "id": "68-f10",
+  "f": "Next step for a smooth upper oesophageal stricture with koilonychia?",
+  "a": "Endoscopy and biopsy",
+  "w": "The web is premalignant; dilate after excluding carcinoma.",
+  "r": "",
+  "covers": [
+   "68-12"
+  ]
+ },
+ {
+  "id": "68-f11",
+  "f": "Primary treatment of Plummer-Vinson syndrome?",
+  "a": "Iron replacement",
+  "w": "Dilatation is added if dysphagia persists.",
+  "r": "",
+  "covers": [
+   "68-14"
+  ]
+ },
+ {
+  "id": "68-f12",
+  "f": "Dysphagia more to liquids with a dilated oesophagus and rat-tail lower end?",
+  "a": "Achalasia cardia",
+  "w": "Carcinoma shows an irregular lumen without proximal dilatation.",
+  "r": "",
+  "covers": [
+   "68-15"
+  ]
+ },
+ {
+  "id": "68-f13",
+  "f": "Heartburn, hoarseness and progressive dysphagia with a smooth lower stricture?",
+  "a": "Peptic stricture from reflux",
+  "w": "Achalasia lacks a reflux history.",
+  "r": "",
+  "covers": [
+   "68-16"
+  ]
+ },
+ {
+  "id": "68-f14",
+  "f": "Heartburn, hoarseness and congested posterior larynx in an obese woman?",
+  "a": "Laryngopharyngeal reflux (GERD)",
+  "w": "Reflux causes posterior laryngitis and contact ulcers.",
+  "r": "",
+  "covers": [
+   "68-17"
+  ]
+ },
+ {
+  "id": "68-f15",
+  "f": "Commonest cause of oesophageal stricture in children?",
+  "a": "Corrosive ingestion",
+  "w": "Stricture begins about 2 weeks after the burn.",
+  "r": "Dhingra 6th ed, pdf p.357",
+  "covers": [
+   "68-18"
+  ]
+ },
+ {
+  "id": "68-f16",
+  "f": "Mandatory test to confirm carcinoma oesophagus?",
+  "a": "Oesophagoscopy and biopsy",
+  "w": "Barium only suggests; CT stages.",
+  "r": "",
+  "covers": [
+   "68-19"
+  ]
+ },
+ {
+  "id": "68-f17",
+  "f": "Lump in the throat with all investigations normal?",
+  "a": "Globus pharyngeus",
+  "w": "Reassure the patient.",
+  "r": "",
+  "covers": [
+   "68-20"
+  ]
+ },
+ {
+  "id": "68-f18",
+  "f": "Chest pain, tachycardia and low volume pulse after oesophagoscopy and dilatation?",
+  "a": "Oesophageal perforation",
+  "w": "Dilatation of strictures is a common cause.",
+  "r": "Dhingra 6th ed, pdf p.357",
+  "covers": [
+   "68-21"
+  ]
+ },
+ {
+  "id": "68-f19",
+  "f": "Earliest sign of oesophageal perforation after oesophagoscopy?",
+  "a": "Surgical emphysema of the neck",
+  "w": "Pain also occurs early; shock and fever come later.",
+  "c": "Chest and back pain is also early; the key keeps surgical emphysema.",
+  "r": "Dhingra 6th ed, pdf p.357",
+  "covers": [
+   "68-22"
+  ]
+ },
+ {
+  "id": "68-f20",
+  "f": "Management of suspected cervical oesophageal perforation?",
+  "a": "High dose IV antibiotics, nil by mouth, IV nutrition",
+  "w": "Drain only if suppuration develops.",
+  "x": "Avoid blind NG tube and barium.",
+  "r": "",
+  "covers": [
+   "68-23"
+  ]
+ }
+]

@@ -1,0 +1,755 @@
+[
+ {
+  "id": "21-f1",
+  "f": "What is the focal length of a +10 D lens?",
+  "a": "10 cm (0.1 m)",
+  "w": "Focal length in metres is 1 divided by the power in dioptres, so 1/10 m = 10 cm.",
+  "h": "f = 1/P",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-1"
+  ]
+ },
+ {
+  "id": "21-f2",
+  "f": "What can a convex lens act as when the object lies inside its focal length?",
+  "a": "It acts as a magnifier",
+  "w": "Placed with the object inside its focal length it forms an enlarged virtual image, so it is not always real.",
+  "h": "",
+  "x": "'Always forms real images' is false.",
+  "c": "Some paper keys marked 'always forms real images'; the key here is magnifier.",
+  "r": "",
+  "covers": [
+   "21-2"
+  ]
+ },
+ {
+  "id": "21-f3",
+  "f": "What does a concave lens do to light?",
+  "a": "It diverges light",
+  "w": "A concave (minus) lens spreads parallel rays apart and forms a virtual, erect, minified image.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-3"
+  ]
+ },
+ {
+  "id": "21-f4",
+  "f": "Towards which part of a prism does it bend light, and where is the image displaced?",
+  "a": "Light is refracted towards the base; the image appears displaced towards the apex",
+  "w": "A prism bends rays to its base, so the eye sees the object shifted the opposite way, towards the apex.",
+  "h": "",
+  "x": "Light goes to the base, not the apex.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-4"
+  ]
+ },
+ {
+  "id": "21-f5",
+  "f": "Is the image formed by a prism inverted or erect?",
+  "a": "Erect (and virtual)",
+  "w": "A prism only deviates rays and does not invert, enlarge or shrink the image.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-5"
+  ]
+ },
+ {
+  "id": "21-f6",
+  "f": "For which kind of squint are prisms prescribed?",
+  "a": "Paralytic squint (to relieve diplopia)",
+  "w": "Prisms shift the image onto the fovea of the deviated eye, abolishing diplopia in paralytic squint.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-6"
+  ]
+ },
+ {
+  "id": "21-f7",
+  "f": "Where do rays parallel to the principal axis go after a concave mirror?",
+  "a": "They are reflected to meet at the principal focus",
+  "w": "A concave mirror converges parallel rays to a real focus.",
+  "h": "",
+  "x": "Forming a virtual image describes a convex mirror.",
+  "c": "Source key marked 'virtual image'; the key here is reflected to the principal focus.",
+  "r": "",
+  "covers": [
+   "21-7"
+  ]
+ },
+ {
+  "id": "21-f8",
+  "f": "What image does a convex mirror form of parallel rays?",
+  "a": "A virtual image (rays appear to diverge from a focus behind the mirror)",
+  "w": "A convex mirror diverges parallel rays, giving a virtual, erect, minified image.",
+  "h": "",
+  "x": "Reflection towards a focus is the concave mirror.",
+  "c": "Source key marked 'reflected towards the principal focus'; the key here is virtual image.",
+  "r": "",
+  "covers": [
+   "21-8"
+  ]
+ },
+ {
+  "id": "21-f9",
+  "f": "What does a goniolens do to total internal reflection?",
+  "a": "It neutralises it, so the angle structures can be seen",
+  "w": "Rays from the angle strike the cornea beyond the critical angle and are trapped; the goniolens removes this, allowing gonioscopy.",
+  "h": "",
+  "x": "It does not enhance total internal reflection.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-9"
+  ]
+ },
+ {
+  "id": "21-f10",
+  "f": "A +16 D IOL was planned but +20 D was implanted. What is the refractive result?",
+  "a": "Myopia",
+  "w": "Too strong an IOL focuses light in front of the retina. About +1 D of IOL power gives roughly 0.67 D of refractive change.",
+  "h": "Too much plus = myopic surprise",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-10"
+  ]
+ },
+ {
+  "id": "21-f11",
+  "f": "What axial length is likely in an eye with +4 D hypermetropia, if normal is about 24 mm?",
+  "a": "About 22 mm",
+  "w": "Each 1 mm of axial shortening gives about 3 D of hypermetropia, so +4 D is about 1.3 mm short.",
+  "h": "",
+  "x": "",
+  "c": "One paper key marked 18 mm; the key here is 22 mm.",
+  "r": "",
+  "covers": [
+   "21-11"
+  ]
+ },
+ {
+  "id": "21-f12",
+  "f": "What refractive error is normally present in an infant's eyes?",
+  "a": "Hypermetropia",
+  "w": "The newborn eye is short, so physiological hypermetropia is normal and usually reduces with growth.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.288",
+  "covers": [
+   "21-12"
+  ]
+ },
+ {
+  "id": "21-f13",
+  "f": "Which nerve supplies the ciliary muscle for accommodation?",
+  "a": "Parasympathetic fibres of the oculomotor (III) nerve",
+  "w": "Parasympathetic fibres run from the Edinger-Westphal nucleus via III to the ciliary muscle.",
+  "h": "",
+  "x": "Sympathetic supply does not drive accommodation.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-13"
+  ]
+ },
+ {
+  "id": "21-f14",
+  "f": "Which structure's change is most directly responsible for accommodation?",
+  "a": "The ciliary body (ciliary muscle contraction)",
+  "w": "The ciliary muscle contracts, slackens the zonules and lets the lens become more convex.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-14"
+  ]
+ },
+ {
+  "id": "21-f15",
+  "f": "What happens to the lens diameter, and which way does the lens move, during accommodation?",
+  "a": "Its diameter decreases (shortens); the lens thickens and moves slightly forward",
+  "w": "Zonular tension drops, so the lens rounds up and its equatorial diameter falls.",
+  "h": "",
+  "x": "Diameter does not increase.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-15"
+  ]
+ },
+ {
+  "id": "21-f16",
+  "f": "What are the components of the near reflex (accommodation triad)?",
+  "a": "Ciliary muscle contraction with increased lens curvature, miosis and convergence",
+  "w": "Relaxation of the ciliary muscle is not part of accommodation; it is what happens when looking far.",
+  "h": "Triad: accommodate, constrict, converge",
+  "x": "Relaxation of the ciliary muscle is the odd one out.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-16"
+  ]
+ },
+ {
+  "id": "21-f17",
+  "f": "What happens in the eyes when a student looks from the whiteboard to a phone nearby?",
+  "a": "Accommodation (with convergence and miosis)",
+  "w": "Looking from far to near triggers accommodation; zonular laxity and lens thickening are parts of it.",
+  "h": "",
+  "x": "",
+  "c": "Item is loosely worded: zonular laxity also occurs, but accommodation is the best overall answer.",
+  "r": "",
+  "covers": [
+   "21-17"
+  ]
+ },
+ {
+  "id": "21-f18",
+  "f": "How does the range (amplitude) of accommodation change with age?",
+  "a": "Its range (amplitude) decreases with age",
+  "w": "The lens loses elasticity, so amplitude falls steadily, leading to presbyopia.",
+  "h": "",
+  "x": "Amplitude is equal in both eyes, and phenylephrine does not paralyse accommodation (atropine/cyclopentolate do).",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-18"
+  ]
+ },
+ {
+  "id": "21-f19",
+  "f": "What does spasm of accommodation cause?",
+  "a": "Induced (pseudo) myopia",
+  "w": "Excessive ciliary contraction increases lens power so distant rays focus in front of the retina.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-19"
+  ]
+ },
+ {
+  "id": "21-f20",
+  "f": "How can a hypermetrope see distant objects clearly?",
+  "a": "By using accommodation",
+  "w": "Accommodation adds plus power to bring the focus onto the retina.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-20"
+  ]
+ },
+ {
+  "id": "21-f21",
+  "f": "Who has to accommodate most of the time: presbyope, hypermetrope, myope or pseudophakic?",
+  "a": "The hypermetrope",
+  "w": "A hypermetrope accommodates for distance and even more for near.",
+  "h": "",
+  "x": "A pseudophakic eye has no accommodation.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-21"
+  ]
+ },
+ {
+  "id": "21-f22",
+  "f": "What refractive state results when parallel rays focus in front of the retina?",
+  "a": "Myopia",
+  "w": "The eye is too long or too powerful, so the focus falls anterior to the retina.",
+  "h": "Myope = short-sighted = focus in front",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-22",
+   "21-23"
+  ]
+ },
+ {
+  "id": "21-f23",
+  "f": "In myopia, what may be true of the cornea?",
+  "a": "Its radius of curvature may be smaller (steeper cornea)",
+  "w": "Myopia can be axial or curvature type; a steep cornea adds power. The axial length is long, not short.",
+  "h": "",
+  "x": "Short eyeball is hypermetropia.",
+  "c": "Paper keys split between this and 'image on retina at rest'; the key here is the steeper cornea.",
+  "r": "",
+  "covers": [
+   "21-24"
+  ]
+ },
+ {
+  "id": "21-f24",
+  "f": "A young patient has poor distance vision but reads N5 comfortably. What is the cause?",
+  "a": "Myopia",
+  "w": "Near vision is preserved because the far point is close to the eye.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-25"
+  ]
+ },
+ {
+  "id": "21-f25",
+  "f": "What is high myopia with degenerative chorioretinal changes called?",
+  "a": "Pathological (degenerative) myopia",
+  "w": "Usually above -6 D with progressive axial elongation and fundus changes such as myopic chorioretinopathy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.290",
+  "covers": [
+   "21-26"
+  ]
+ },
+ {
+  "id": "21-f26",
+  "f": "What should be done for a high myope of -10 D with no complaints?",
+  "a": "Refraction plus a dilated fundus examination for weak retinal areas",
+  "w": "High myopes are prone to lattice degeneration, tears and detachment, so the periphery should be checked.",
+  "h": "",
+  "x": "Do not wait for floaters.",
+  "c": "Source key marked 'refraction only, fundus later if floaters'; the key here is a detailed fundus examination.",
+  "r": "",
+  "covers": [
+   "21-27"
+  ]
+ },
+ {
+  "id": "21-f27",
+  "f": "What is another name for hypermetropia, and what is the axial length like?",
+  "a": "Far-sightedness; the eyeball is short",
+  "w": "Parallel rays focus behind the retina in an eye that is too short or too weak.",
+  "h": "",
+  "x": "Corrected by convex, not concave, lenses.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-28",
+   "21-29"
+  ]
+ },
+ {
+  "id": "21-f28",
+  "f": "Which refractive error classically causes headache and eye ache?",
+  "a": "Hypermetropia",
+  "w": "Constant accommodative effort causes asthenopia (strain, headache, brow ache).",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.288",
+  "covers": [
+   "21-30"
+  ]
+ },
+ {
+  "id": "21-f29",
+  "f": "A boy has constant headache with 6/6 vision and normal eyes. What is the likely cause?",
+  "a": "Latent hypermetropia",
+  "w": "Strong accommodation masks hypermetropia so acuity is normal; cycloplegic refraction reveals it.",
+  "h": "",
+  "x": "",
+  "c": "Source key marked 'headache is not ocular'; the key here is latent hypermetropia.",
+  "r": "",
+  "covers": [
+   "21-31"
+  ]
+ },
+ {
+  "id": "21-f30",
+  "f": "A 35-year-old who never wore glasses struggles with small print. What is the likely cause?",
+  "a": "Uncorrected hypermetropia",
+  "w": "Hypermetropes lose the ability to compensate earlier, so near vision fails before the usual presbyopic age.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-32"
+  ]
+ },
+ {
+  "id": "21-f31",
+  "f": "Why is cycloplegia needed when refracting a hypermetrope?",
+  "a": "To uncover latent hypermetropia",
+  "w": "Paralysing accommodation exposes the hypermetropia hidden by ciliary tone.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-33"
+  ]
+ },
+ {
+  "id": "21-f32",
+  "f": "How does hypermetropia affect the age of presbyopia?",
+  "a": "It appears early",
+  "w": "Hypermetropes use accommodation continually, so their reserve runs out sooner.",
+  "h": "",
+  "x": "They have short, not long, axial lengths.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-34"
+  ]
+ },
+ {
+  "id": "21-f33",
+  "f": "What is simple myopic astigmatism?",
+  "a": "One meridian is myopic and the other is emmetropic",
+  "w": "Simple means one meridian is normal; the other is ametropic. The other forms are compound (both same sign) and mixed (opposite signs).",
+  "h": "Simple = one meridian normal",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.291",
+  "covers": [
+   "21-35",
+   "21-36"
+  ]
+ },
+ {
+  "id": "21-f34",
+  "f": "What is mixed astigmatism?",
+  "a": "One meridian myopic (focus in front) and the other hypermetropic (focus behind the retina)",
+  "w": "The two focal lines lie on opposite sides of the retina.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-37"
+  ]
+ },
+ {
+  "id": "21-f35",
+  "f": "Classify +3.00 DS / -2.00 DC x 120.",
+  "a": "Compound hypermetropic astigmatism",
+  "w": "Principal meridians are +3.00 and +1.00 D, both positive, so both lie behind the retina.",
+  "h": "Add sphere and cylinder to get the second meridian",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-38"
+  ]
+ },
+ {
+  "id": "21-f36",
+  "f": "Classify -6.00 DS / -2.00 DC x 180.",
+  "a": "Myopia with astigmatism (compound myopic astigmatism)",
+  "w": "Both principal meridians (-6 and -8 D) are myopic.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-39"
+  ]
+ },
+ {
+  "id": "21-f37",
+  "f": "What lens corrects astigmatism with blurred, distorted vision at all distances?",
+  "a": "A cylindrical lens",
+  "w": "The unequal curvature of the cornea gives different powers in different meridians, needing a cylinder.",
+  "h": "",
+  "x": "Convex or concave spheres alone do not fully correct it.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-40",
+   "21-58",
+   "21-59"
+  ]
+ },
+ {
+  "id": "21-f38",
+  "f": "Which investigation helps rule out corneal ectasia in high astigmatism?",
+  "a": "Corneal topography",
+  "w": "It maps corneal curvature and shows keratoconus and other ectatic patterns.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-41"
+  ]
+ },
+ {
+  "id": "21-f39",
+  "f": "What is anisometropia?",
+  "a": "A considerable difference in refraction between the two eyes",
+  "w": "It can cause amblyopia in the more ametropic eye. Aniseikonia is unequal image size.",
+  "h": "",
+  "x": "Aniseikonia is not the same as anisometropia.",
+  "c": "",
+  "r": "Jatoi, pdf p.293",
+  "covers": [
+   "21-42",
+   "21-43"
+  ]
+ },
+ {
+  "id": "21-f40",
+  "f": "What is presbyopia?",
+  "a": "An age-related loss of accommodative power of the lens",
+  "w": "The lens and capsule lose elasticity with age, so the near point recedes (usually from about age 40).",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.293",
+  "covers": [
+   "21-44",
+   "21-46"
+  ]
+ },
+ {
+  "id": "21-f41",
+  "f": "What is the pathogenesis of presbyopia?",
+  "a": "Loss of elasticity (stiffening) of the lens and its capsule",
+  "w": "Ciliary muscle weakness is a separate cause (insufficiency of accommodation).",
+  "h": "",
+  "x": "It is not primarily a senile ciliary muscle change.",
+  "c": "Some paper keys marked ciliary muscle changes; the key here is lens elasticity.",
+  "r": "Jatoi, pdf p.293",
+  "covers": [
+   "21-45"
+  ]
+ },
+ {
+  "id": "21-f42",
+  "f": "A 49-year-old needs to hold reading at arm's length but sees 6/6. What is the diagnosis?",
+  "a": "Presbyopia",
+  "w": "Normal distance acuity with failing near vision in the fifth decade is classic.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-47"
+  ]
+ },
+ {
+  "id": "21-f43",
+  "f": "What near addition does an emmetrope usually need at age 40?",
+  "a": "About +1.00 D",
+  "w": "The rule of thumb is about +1 D at 40, rising by about +0.5 D every 5 years to about +3 D at 60.",
+  "h": "40:+1, 45:+1.5, 50:+2, 55:+2.5, 60:+3",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-48"
+  ]
+ },
+ {
+  "id": "21-f44",
+  "f": "What lens corrects presbyopia?",
+  "a": "A convex (plus) lens",
+  "w": "It adds the near power the lens can no longer provide.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.293",
+  "covers": [
+   "21-49"
+  ]
+ },
+ {
+  "id": "21-f45",
+  "f": "Which procedure measures the refractive error objectively?",
+  "a": "Retinoscopy",
+  "w": "It examines the reflex from the retina and gives the refractive power of the eye.",
+  "h": "",
+  "x": "Ophthalmoscopy, gonioscopy and tonometry do not measure refraction.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-50",
+   "21-51"
+  ]
+ },
+ {
+  "id": "21-f46",
+  "f": "What is a cross cylinder used for?",
+  "a": "To check the need for, and refine the axis (and power) of, a cylinder",
+  "w": "It is a sphero-cylindrical lens with equal and opposite powers in perpendicular meridians (for example +0.25 / -0.25).",
+  "h": "",
+  "x": "It is not a purely cylindrical or convex lens.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-52",
+   "21-53"
+  ]
+ },
+ {
+  "id": "21-f47",
+  "f": "A 20-year-old has 6/24 and 6/18, improving to 6/9 with pinhole. What is the cause?",
+  "a": "Refractive error",
+  "w": "Improvement with a pinhole points to an optical cause rather than amblyopia or retinal disease.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-54"
+  ]
+ },
+ {
+  "id": "21-f48",
+  "f": "Which lens corrects hypermetropia?",
+  "a": "Plus (convex) spherical lens",
+  "w": "It adds converging power to bring the focus forward onto the retina.",
+  "h": "",
+  "x": "Concave lenses correct myopia.",
+  "c": "",
+  "r": "Jatoi, pdf p.288",
+  "covers": [
+   "21-55",
+   "21-60"
+  ]
+ },
+ {
+  "id": "21-f49",
+  "f": "Which lens corrects myopia?",
+  "a": "Minus (concave) spherical lens",
+  "w": "A diverging lens moves the focus back onto the retina.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.290",
+  "covers": [
+   "21-56",
+   "21-57"
+  ]
+ },
+ {
+  "id": "21-f50",
+  "f": "How is +1.50 DS / +0.75 DC x 90 described as a lens?",
+  "a": "A convex spherical and cylindrical lens",
+  "w": "Both the sphere and cylinder are plus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-61"
+  ]
+ },
+ {
+  "id": "21-f51",
+  "f": "Does wearing spectacles stop a refractive error from progressing?",
+  "a": "No, this is a misconception",
+  "w": "Glasses correct vision but do not stop or slow the underlying change in refraction.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-62"
+  ]
+ },
+ {
+  "id": "21-f52",
+  "f": "A 14-year-old with myopia does not want glasses. What is the most suitable option?",
+  "a": "Contact lenses",
+  "w": "Refractive surgery is avoided before the refraction is stable (about age 18 to 21).",
+  "h": "",
+  "x": "Do not operate on a growing eye.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-63"
+  ]
+ },
+ {
+  "id": "21-f53",
+  "f": "What does LASIK treat, and how does it work for myopia?",
+  "a": "Refractive errors; it reduces (flattens) corneal convexity",
+  "w": "The excimer laser removes stromal tissue under a flap, flattening the cornea for myopia.",
+  "h": "",
+  "x": "It does not treat retinal detachment or glaucoma.",
+  "c": "",
+  "r": "Jatoi, pdf p.291",
+  "covers": [
+   "21-64",
+   "21-66"
+  ]
+ },
+ {
+  "id": "21-f54",
+  "f": "Radial keratotomy is a surgical option for which refractive error?",
+  "a": "Myopia",
+  "w": "Radial incisions flatten the central cornea. It is now largely obsolete.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.290",
+  "covers": [
+   "21-65"
+  ]
+ },
+ {
+  "id": "21-f55",
+  "f": "Best treatment for -5 D / -4 D in a young woman wanting quick recovery without glasses?",
+  "a": "LASIK",
+  "w": "Moderate myopia is well treated by LASIK with rapid visual recovery, unlike PRK.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.291",
+  "covers": [
+   "21-67"
+  ]
+ },
+ {
+  "id": "21-f56",
+  "f": "Which option does NOT correct myopia: RK, PRK, phakic IOL, LASIK or PDT?",
+  "a": "Photodynamic therapy (PDT)",
+  "w": "PDT is used for choroidal neovascularisation, not for refractive correction.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "21-68"
+  ]
+ },
+ {
+  "id": "21-f57",
+  "f": "Which refractive procedure suits a -15 D myope?",
+  "a": "Clear lens extraction (refractive lens exchange)",
+  "w": "LASIK corrects myopia only up to about 12 D; much higher myopia is treated with intraocular methods such as clear lens extraction.",
+  "h": "",
+  "x": "",
+  "c": "Source key marked LASIK; the key here is clear lens extraction.",
+  "r": "Jatoi, pdf p.291",
+  "covers": [
+   "21-69"
+  ]
+ }
+]

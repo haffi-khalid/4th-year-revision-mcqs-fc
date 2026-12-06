@@ -1,0 +1,149 @@
+[
+ {
+  "id": "18-f1",
+  "f": "Which muscle of the pupil is sympathetic and which is parasympathetic?",
+  "a": "Dilator pupillae is sympathetic; sphincter pupillae is parasympathetic (third nerve)",
+  "w": "Third nerve palsy dilates the pupil; uveitis constricts it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "18-1"
+  ]
+ },
+ {
+  "id": "18-f2",
+  "f": "Which transmitter constricts the pupil and which dilates it?",
+  "a": "Acetylcholine constricts; noradrenaline (sympathetic) dilates",
+  "w": "Acetylcholine from short ciliary nerves contracts the sphincter.",
+  "h": "",
+  "x": "Acetylcholine does not cause dilatation.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "18-2"
+  ]
+ },
+ {
+  "id": "18-f3",
+  "f": "What is the afferent limb of the pupillary light reflex?",
+  "a": "Optic nerve (CN II)",
+  "w": "CN III is the efferent limb to the sphincter.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "18-3"
+  ]
+ },
+ {
+  "id": "18-f4",
+  "f": "Where do light reflex fibres leave the optic tract?",
+  "a": "They leave before the lateral geniculate body to enter the pretectal nucleus",
+  "w": "The pretectal nucleus projects to both Edinger-Westphal nuclei.",
+  "h": "",
+  "x": "The reflex does not relay in the geniculate body.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "18-4"
+  ]
+ },
+ {
+  "id": "18-f5",
+  "f": "What does a relative afferent pupillary defect (Marcus Gunn pupil) indicate?",
+  "a": "Optic nerve pathology (e.g. optic neuritis) or extensive retinal disease (e.g. large retinal detachment)",
+  "w": "Seen with the swinging flashlight test as asymmetrical afferent input.",
+  "h": "",
+  "x": "Cataract and other media opacities do not cause RAPD.",
+  "c": "",
+  "r": "Jatoi, pdf p.256",
+  "covers": [
+   "18-6",
+   "18-7",
+   "18-8"
+  ]
+ },
+ {
+  "id": "18-f6",
+  "f": "Which condition causes small pupils?",
+  "a": "Horner's syndrome",
+  "w": "Loss of sympathetic supply to dilator pupillae causes miosis.",
+  "h": "",
+  "x": "Third nerve palsy and Adie's pupil give a dilated pupil.",
+  "c": "",
+  "r": "Jatoi, pdf p.259",
+  "covers": [
+   "18-9"
+  ]
+ },
+ {
+  "id": "18-f7",
+  "f": "Ptosis with ipsilateral facial anhidrosis suggests a lesion where?",
+  "a": "Descending sympathetic pathway (Horner's syndrome)",
+  "w": "Anhidrosis points to a central or preganglionic lesion.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.258",
+  "covers": [
+   "18-10"
+  ]
+ },
+ {
+  "id": "18-f8",
+  "f": "What are the features of Horner's syndrome and which are NOT?",
+  "a": "Ptosis (1 to 2 mm), miosis, apparent enophthalmos, anhidrosis; no loss of accommodation and no proptosis",
+  "w": "Accommodation is parasympathetic. Heterochromia occurs in congenital Horner's.",
+  "h": "",
+  "x": "Enophthalmos is only apparent.",
+  "c": "",
+  "r": "Jatoi, pdf p.259",
+  "covers": [
+   "18-11",
+   "18-12",
+   "18-13"
+  ]
+ },
+ {
+  "id": "18-f9",
+  "f": "A dilated pupil with light-near dissociation after a viral illness in a young woman: diagnosis, and which drop confirms it?",
+  "a": "Adie's tonic pupil; weak (0.1%) pilocarpine constricts it because of denervation hypersensitivity.",
+  "w": "Damage to the ciliary ganglion or short ciliary nerves, often viral, leaves a dilated pupil with a slow, prolonged near response.",
+  "h": "",
+  "x": "Argyll Robertson pupil is small.",
+  "c": "",
+  "r": "Jatoi, pdf p.258",
+  "covers": [
+   "18-14"
+  ]
+ },
+ {
+  "id": "18-f10",
+  "f": "Which condition can cause episodic unilateral pupillary dilatation?",
+  "a": "Migraine",
+  "w": "Optic nerve lesion causes RAPD but no anisocoria.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "18-15"
+  ]
+ },
+ {
+  "id": "18-f11",
+  "f": "Are the direct and consensual pupillary light responses normally equal?",
+  "a": "Yes; both pupils constrict equally whichever eye is lit.",
+  "w": "Light reflex fibres cross at the chiasm and again in the midbrain, so each pretectal nucleus drives both Edinger-Westphal nuclei.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.255",
+  "covers": [
+   "18-5"
+  ]
+ }
+]

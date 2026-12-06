@@ -1,0 +1,686 @@
+[
+ {
+  "id": "50-f1",
+  "f": "Commonest bacterial cause of acute tonsillitis?",
+  "a": "Group A beta-haemolytic streptococcus (Strep. pyogenes).",
+  "w": "It is the leading bacterial cause; staphylococci, pneumococci and H. influenzae are less common.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.274",
+  "covers": [
+   "50-1"
+  ]
+ },
+ {
+  "id": "50-f2",
+  "f": "Which symptom marks acute tonsillitis: painful swallowing, or painless dysphagia?",
+  "a": "Odynophagia (painful swallowing), with abrupt high fever and leucocytosis.",
+  "w": "Gradual low fever with a membrane spreading to the soft palate points to diphtheria instead.",
+  "h": "",
+  "x": "Painless dysphagia does not fit acute tonsillitis.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.274",
+  "covers": [
+   "50-2"
+  ]
+ },
+ {
+  "id": "50-f3",
+  "f": "Congested tonsils with pus spots at the crypt openings, high fever and chills: diagnosis?",
+  "a": "Acute follicular tonsillitis.",
+  "w": "Pus at the crypt mouths gives the spotted look; red swollen tonsils with yellow spots and no trismus or uvular shift is not quinsy.",
+  "h": "",
+  "x": "Do not call it peritonsillar abscess without trismus and palatal bulge.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.273",
+  "covers": [
+   "50-3",
+   "50-60"
+  ]
+ },
+ {
+  "id": "50-f4",
+  "f": "Abrupt onset, rigors, 103 F, angry tonsils with a membrane only on the medial tonsil surface, leucocytosis: diagnosis?",
+  "a": "Acute membranous tonsillitis.",
+  "w": "Pyogenic infection gives high fever and neutrophilia with a membrane confined to the tonsil; diphtheria is slow with fever under 38 C and a membrane that spreads.",
+  "h": "",
+  "x": "Do not choose diphtheria for a high fever with a limited membrane.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.274",
+  "covers": [
+   "50-4",
+   "50-31"
+  ]
+ },
+ {
+  "id": "50-f5",
+  "f": "Drug of choice for streptococcal pharyngitis with joint pains?",
+  "a": "Benzathine penicillin (single IM dose).",
+  "w": "It ensures eradication and prevents rheumatic fever.",
+  "h": "",
+  "x": "Amoxicillin is less reliable and is avoided if mononucleosis is possible.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.269",
+  "covers": [
+   "50-5"
+  ]
+ },
+ {
+  "id": "50-f6",
+  "f": "Gold standard test for streptococcal pharyngitis?",
+  "a": "Throat swab culture (blood agar).",
+  "w": "Culture is the reference test, though it takes 24 to 48 hours; negative rapid tests need culture backup.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.269",
+  "covers": [
+   "50-6"
+  ]
+ },
+ {
+  "id": "50-f7",
+  "f": "Easiest bedside test for group A streptococcal pharyngitis?",
+  "a": "Rapid antigen detection test (RADT).",
+  "w": "It gives a result in minutes but is less sensitive than culture.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-7"
+  ]
+ },
+ {
+  "id": "50-f8",
+  "f": "Membrane over the tonsils with no stridor or nodes: which test gives the final diagnosis?",
+  "a": "Throat swab with smear (Gram stain) and culture.",
+  "w": "The membrane has many causes (pyogenic, diphtheria, Vincent), and the swab identifies the organism.",
+  "h": "",
+  "x": "Monospot only if infectious mononucleosis is suspected.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.275",
+  "covers": [
+   "50-8"
+  ]
+ },
+ {
+  "id": "50-f9",
+  "f": "Recurrent tonsillitis with joint pains: which investigation shows recent streptococcal infection?",
+  "a": "ASO titre (antistreptolysin O).",
+  "w": "Raised ASO supports post-streptococcal rheumatic fever; ESR and counts are non-specific.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-9"
+  ]
+ },
+ {
+  "id": "50-f10",
+  "f": "Which tonsillitis complications are post-streptococcal and immune mediated?",
+  "a": "Rheumatic fever and acute glomerulonephritis.",
+  "w": "They follow group A streptococcal tonsillitis or pharyngitis and are now rare.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.274",
+  "covers": [
+   "50-10"
+  ]
+ },
+ {
+  "id": "50-f11",
+  "f": "Is Bezold abscess a complication of acute tonsillitis?",
+  "a": "No, it is a complication of mastoiditis.",
+  "w": "Pus breaks through the mastoid tip deep to sternocleidomastoid.",
+  "h": "",
+  "x": "Quinsy, parapharyngeal abscess, rheumatic fever and nephritis are tonsillitis complications.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-11"
+  ]
+ },
+ {
+  "id": "50-f12",
+  "f": "Which conditions give a membrane over the tonsil?",
+  "a": "Membranous tonsillitis, diphtheria, Vincent angina, infectious mononucleosis, agranulocytosis, leukaemia, candidiasis, malignancy and others.",
+  "w": "The differential is wide, so any one cause is not exclusive.",
+  "h": "",
+  "x": "Answer 'all of the above' when diphtheria is only one option.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.274",
+  "covers": [
+   "50-12"
+  ]
+ },
+ {
+  "id": "50-f13",
+  "f": "Does Ludwig angina or follicular tonsillitis produce a pharyngeal membrane?",
+  "a": "Ludwig angina does not; it is submandibular cellulitis with brawny floor of mouth swelling.",
+  "w": "In follicular tonsillitis the pus spots can coalesce into a membrane.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-13"
+  ]
+ },
+ {
+  "id": "50-f14",
+  "f": "Which tonsil lesion does not ulcerate: papilloma, diphtheria, Behcet, Vincent, or agranulocytosis?",
+  "a": "Papilloma.",
+  "w": "It is a benign exophytic growth; the others cause tonsillar ulceration.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-14"
+  ]
+ },
+ {
+  "id": "50-f15",
+  "f": "Dirty grey adherent membrane on tonsil and soft palate that bleeds on removal: diagnosis and organism?",
+  "a": "Diphtheria, caused by Corynebacterium diphtheriae.",
+  "w": "The membrane is a firm pseudomembrane that spreads beyond the tonsil and leaves a raw bleeding surface.",
+  "h": "",
+  "x": "It is a false membrane, not a true membrane.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.274",
+  "covers": [
+   "50-15",
+   "50-16",
+   "50-18"
+  ]
+ },
+ {
+  "id": "50-f16",
+  "f": "Diphtheritic membrane with hoarseness, croupy cough and stridor: diagnosis?",
+  "a": "Laryngeal diphtheria.",
+  "w": "Membrane spreads from pharynx into the larynx and obstructs the airway.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.275",
+  "covers": [
+   "50-17"
+  ]
+ },
+ {
+  "id": "50-f17",
+  "f": "What causes the myocardial and nerve complications of diphtheria?",
+  "a": "The exotoxin.",
+  "w": "Absorbed toxin causes myocarditis and palatal, ocular and diaphragmatic paralysis; early antitoxin prevents this.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.275",
+  "covers": [
+   "50-19",
+   "50-20"
+  ]
+ },
+ {
+  "id": "50-f18",
+  "f": "Earliest and commonest complication of diphtheria?",
+  "a": "Laryngeal obstruction.",
+  "w": "Membrane extends into the larynx within days; myocarditis follows in 1 to 2 weeks and palsies later.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-21"
+  ]
+ },
+ {
+  "id": "50-f19",
+  "f": "What does diphtheria antitoxin do?",
+  "a": "Neutralises circulating free toxin only.",
+  "w": "It cannot reverse toxin already bound to cells, so give it early without waiting for culture.",
+  "h": "",
+  "x": "Penicillin kills the bacilli but does not neutralise toxin.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-22"
+  ]
+ },
+ {
+  "id": "50-f20",
+  "f": "Toxic child with a white membrane on tonsil and palate: first step?",
+  "a": "Give diphtheria antitoxin immediately.",
+  "w": "Diphtheria is treated on clinical suspicion; antibiotics follow and tracheostomy is for airway obstruction.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.275",
+  "covers": [
+   "50-23"
+  ]
+ },
+ {
+  "id": "50-f21",
+  "f": "Diphtheria with worsening stridor from membrane down to the larynx: what to do?",
+  "a": "Tracheostomy.",
+  "w": "Progressive airway obstruction by membrane needs a secured airway, alongside antitoxin and antibiotics.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-24"
+  ]
+ },
+ {
+  "id": "50-f22",
+  "f": "Membranous tonsillitis in a young adult, then maculopapular rash after amoxicillin: diagnosis?",
+  "a": "Infectious mononucleosis (EBV).",
+  "w": "Ampicillin or amoxicillin characteristically provokes a rash in glandular fever; large tonsils and adenoids cause snoring.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-25"
+  ]
+ },
+ {
+  "id": "50-f23",
+  "f": "Best confirmatory test for infectious mononucleosis?",
+  "a": "Monospot (Paul-Bunnell) heterophil antibody test.",
+  "w": "Tonsillitis with nodes and hepatosplenomegaly in a young adult points to it; blood film shows atypical lymphocytes.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.275",
+  "covers": [
+   "50-26"
+  ]
+ },
+ {
+  "id": "50-f24",
+  "f": "Palatal petechiae with a tonsillar membrane and neck nodes in a young adult: diagnosis?",
+  "a": "Infectious mononucleosis.",
+  "w": "Petechiae at the hard and soft palate junction are the classic clue.",
+  "h": "",
+  "x": "",
+  "c": "Keys disagreed between diphtheria and mononucleosis; the exam key is mononucleosis.",
+  "r": "",
+  "covers": [
+   "50-27"
+  ]
+ },
+ {
+  "id": "50-f25",
+  "f": "Insidious low fever, membrane on one tonsil peeling to an irregular ulcer: smear finding?",
+  "a": "Fusiform bacilli and spirochaetes (Vincent angina).",
+  "w": "It is a fusospirochaetal infection with little fever and an easily removed membrane.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.274",
+  "covers": [
+   "50-28"
+  ]
+ },
+ {
+  "id": "50-f26",
+  "f": "Which spirochaete is involved in Vincent angina?",
+  "a": "Borrelia vincentii.",
+  "w": "It acts with a fusiform bacillus; Borrelia burgdorferi causes Lyme disease.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.232",
+  "covers": [
+   "50-29"
+  ]
+ },
+ {
+  "id": "50-f27",
+  "f": "Oropharyngeal ulcers, high fever and neutrophils 1000 per cubic mm: diagnosis?",
+  "a": "Agranulocytosis.",
+  "w": "Severe neutropenia with necrotic ulcers is the defining picture; leukaemia usually has a raised count with blasts.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.275",
+  "covers": [
+   "50-30"
+  ]
+ },
+ {
+  "id": "50-f28",
+  "f": "Curd-like wipeable white patches in a patient on chemotherapy with a normal blood picture: diagnosis?",
+  "a": "Oropharyngeal candidiasis.",
+  "w": "Immunosuppression predisposes to it; a normal blood count excludes agranulocytosis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.269",
+  "covers": [
+   "50-32"
+  ]
+ },
+ {
+  "id": "50-f29",
+  "f": "Which is not a sign of chronic tonsillitis: oedema of the uvula, cheesy crypt pus, or flushed anterior pillars?",
+  "a": "Oedema of the uvula (a feature of acute tonsillitis).",
+  "w": "Chronic tonsillitis shows crypt pus, flushed anterior pillars, enlarged jugulodigastric nodes and sometimes unequal tonsils.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.276",
+  "covers": [
+   "50-33"
+  ]
+ },
+ {
+  "id": "50-f30",
+  "f": "Do crypts on the medial tonsil surface indicate chronic tonsillitis?",
+  "a": "No, crypts are normal in every palatine tonsil.",
+  "w": "Only features like flushed pillars, nodes and crypt pus indicate disease.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.272",
+  "covers": [
+   "50-34"
+  ]
+ },
+ {
+  "id": "50-f31",
+  "f": "Which feature is absent in chronic pharyngitis?",
+  "a": "Fever.",
+  "w": "It causes throat discomfort, foreign body sensation, irritating cough and voice fatigue.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.270",
+  "covers": [
+   "50-35"
+  ]
+ },
+ {
+  "id": "50-f32",
+  "f": "Which is not a cause of chronic pharyngitis: smoking, reflux, mouth breathing or asthma?",
+  "a": "Asthma.",
+  "w": "Persistent irritants such as smoking, alcohol, reflux, sinus discharge and mouth breathing cause it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.270",
+  "covers": [
+   "50-36"
+  ]
+ },
+ {
+  "id": "50-f33",
+  "f": "What is globus pharyngeus?",
+  "a": "A persistent sensation of a lump in the throat without true dysphagia.",
+  "w": "It is benign, linked to reflux and anxiety, and is not premalignant.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-37"
+  ]
+ },
+ {
+  "id": "50-f34",
+  "f": "Most common absolute indication for tonsillectomy?",
+  "a": "Recurrent throat infection (7 in 1 year, 5 a year for 2 years, or 3 a year for 3 years).",
+  "w": "Dhingra lists this as the commonest indication; the frequency criteria must be met.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.443",
+  "covers": [
+   "50-38"
+  ]
+ },
+ {
+  "id": "50-f35",
+  "f": "Name absolute indications for tonsillectomy.",
+  "a": "Obstructive sleep apnoea, peritonsillar abscess and suspected malignancy (unilateral enlarged tonsil).",
+  "w": "Diphtheria carriers and halitosis are only relative; acute tonsillitis and cleft palate are contraindications.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.443",
+  "covers": [
+   "50-39",
+   "50-40",
+   "50-41"
+  ]
+ },
+ {
+  "id": "50-f36",
+  "f": "Recurrent tonsillitis now in an acute attack: when to operate?",
+  "a": "Treat conservatively now and operate 4 to 6 weeks later.",
+  "w": "Acute infection increases bleeding, so surgery waits until it settles.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-42"
+  ]
+ },
+ {
+  "id": "50-f37",
+  "f": "Which statement about tonsillectomy is true: painless, fatal bleeding possible, or done for poor growth?",
+  "a": "Fatal bleeding can occur.",
+  "w": "Primary, reactionary and secondary haemorrhage can all be severe.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-43"
+  ]
+ },
+ {
+  "id": "50-f38",
+  "f": "Most important (temporary) contraindication to tonsillectomy?",
+  "a": "Acute upper respiratory tract infection.",
+  "w": "Bleeding is greater, so it postpones surgery; Hb below 10 g/dl also contraindicates.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.443",
+  "covers": [
+   "50-44"
+  ]
+ },
+ {
+  "id": "50-f39",
+  "f": "Absolute contraindication to tonsillectomy?",
+  "a": "Uncorrected bleeding disorders (leukaemia, purpura, aplastic anaemia, haemophilia).",
+  "w": "Acute infection and menstruation only postpone the operation.",
+  "h": "",
+  "x": "",
+  "c": "One paper key marked acute URTI; the exam key is bleeding disorders.",
+  "r": "Dhingra 6th ed, pdf p.443",
+  "covers": [
+   "50-45"
+  ]
+ },
+ {
+  "id": "50-f40",
+  "f": "Best complete and cost-effective way to detect bleeding risk before tonsillectomy?",
+  "a": "A careful personal and family bleeding history.",
+  "w": "It detects most clinically important disorders and is cheaper than routine coagulation screening.",
+  "h": "",
+  "x": "",
+  "c": "Dhingra gives no routine screen; this follows standard teaching and the exam key.",
+  "r": "",
+  "covers": [
+   "50-46"
+  ]
+ },
+ {
+  "id": "50-f41",
+  "f": "Which is not an early post-tonsillectomy complication: uvular oedema, aspiration pneumonia, or secondary haemorrhage?",
+  "a": "Secondary haemorrhage (delayed, days 5 to 10).",
+  "w": "Secondary haemorrhage is delayed (days 5 to 10). Uvular oedema and aspiration of blood occur early.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.445",
+  "covers": [
+   "50-47"
+  ]
+ },
+ {
+  "id": "50-f42",
+  "f": "Commonest complication of tonsillectomy?",
+  "a": "Haemorrhage, in the form of primary haemorrhage at operation.",
+  "w": "It is controlled by pressure, ligation or electrocoagulation.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.445",
+  "covers": [
+   "50-48"
+  ]
+ },
+ {
+  "id": "50-f43",
+  "f": "Common cause of primary haemorrhage in tonsillectomy?",
+  "a": "Poor surgical technique (dissection outside the capsule plane).",
+  "w": "Undetected bleeding disorders are an uncommon cause.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-49"
+  ]
+ },
+ {
+  "id": "50-f44",
+  "f": "When does reactionary haemorrhage occur after tonsillectomy?",
+  "a": "Within 24 hours.",
+  "w": "Primary is at operation; secondary is after 24 hours (days 5 to 10).",
+  "h": "Primary at surgery, reactionary under 24 h, secondary 5 to 10 days",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.445",
+  "covers": [
+   "50-50"
+  ]
+ },
+ {
+  "id": "50-f45",
+  "f": "When does secondary haemorrhage occur, and what is the typical timing?",
+  "a": "After 24 hours, usually the 5th to 10th day.",
+  "w": "Sepsis of the tonsillar fossa and early slough separation cause it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.445",
+  "covers": [
+   "50-51",
+   "50-56"
+  ]
+ },
+ {
+  "id": "50-f46",
+  "f": "Blood vomited some hours after tonsillectomy, patient pale with pulse 110: type of haemorrhage?",
+  "a": "Reactionary haemorrhage.",
+  "w": "Bleeding within 24 hours is reactionary; swallowed blood is vomited and mimics haematemesis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.445",
+  "covers": [
+   "50-52"
+  ]
+ },
+ {
+  "id": "50-f47",
+  "f": "Usual cause of reactionary haemorrhage?",
+  "a": "A tonsillar remnant (tag) left behind",
+  "w": "Slipped ligature and a rise in blood pressure are other causes; wound infection causes secondary bleeding.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-53"
+  ]
+ },
+ {
+  "id": "50-f48",
+  "f": "Most serious complication after adenotonsillectomy?",
+  "a": "Reactionary haemorrhage.",
+  "w": "It can be massive, especially in small children, and aspirated blood can obstruct the airway.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "50-54"
+  ]
+ },
+ {
+  "id": "50-f49",
+  "f": "Active bleeding from the fossa 9 hours after tonsillectomy: best management?",
+  "a": "Return to theatre for ligation or electrocoagulation under general anaesthesia.",
+  "w": "Gargles and simple measures are only for settled bleeding.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.445",
+  "covers": [
+   "50-55"
+  ]
+ },
+ {
+  "id": "50-f50",
+  "f": "Most common cause of secondary haemorrhage after tonsillectomy?",
+  "a": "Infection of the tonsillar fossa.",
+  "w": "Infection and premature slough separation cause it; a slipped ligature causes reactionary bleeding.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.445",
+  "covers": [
+   "50-57"
+  ]
+ },
+ {
+  "id": "50-f51",
+  "f": "Minor secondary haemorrhage with clot in the fossa 5 days after tonsillectomy: first step?",
+  "a": "Hydrogen peroxide gargles (with antibiotics).",
+  "w": "Simple local measures usually suffice; electrocoagulation under anaesthesia is for profuse bleeding.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.445",
+  "covers": [
+   "50-58"
+  ]
+ },
+ {
+  "id": "50-f52",
+  "f": "Fever and bleeding 5 days after tonsillectomy: best treatment?",
+  "a": "Admission, antibiotics and blood transfusion if required.",
+  "w": "Infection causes it and ligation in friable infected tissue is difficult.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.445",
+  "covers": [
+   "50-59"
+  ]
+ }
+]

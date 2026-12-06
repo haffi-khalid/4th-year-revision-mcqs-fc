@@ -1,0 +1,90 @@
+[
+ {
+  "cids": [
+   "C00221"
+  ],
+  "stem": "The most emphasised school health service among the following is:",
+  "options": {
+   "A": "Immunization of every child against infectious diseases",
+   "B": "Examination of blood of every child",
+   "C": "Examination of urine of every child",
+   "D": "X-ray chest of every child",
+   "E": "White washing of all classrooms"
+  },
+  "answer": "A",
+  "explanation": "Immunization of school children against communicable diseases is a core, highly emphasised school health service; routine blood, urine or chest X-ray for every child is not recommended.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01573"
+  ],
+  "stem": "Which of the following statements is true for the school health team?",
+  "options": {
+   "A": "It consists of one male doctor, one female doctor and two nurses",
+   "B": "It serves up to 5000 school children",
+   "C": "Every school, small or large, should have its own school health team linked with BHUs",
+   "D": "It is responsible for curative health care",
+   "E": "School health records are a reliable source of data in Pakistan"
+  },
+  "answer": "B",
+  "explanation": "One school health team (school medical officer, public health nurse and helpers) is based in a large school and covers 3000-5000 children; its focus is preventive, not curative.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00222"
+  ],
+  "stem": "The key person for health education in a school is the:",
+  "options": {
+   "A": "School health officer",
+   "B": "School health assistant",
+   "C": "School health nurse",
+   "D": "School teacher",
+   "E": "School administrator"
+  },
+  "answer": "D",
+  "explanation": "The school teacher has prolonged daily contact with and influence over the children, so is the key person for health education.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00602",
+   "C00981",
+   "C00223",
+   "C01574"
+  ],
+  "stem": "To prevent postural deformities such as kyphosis, the type of desk recommended for school children is:",
+  "options": {
+   "A": "Plus desk",
+   "B": "Minus desk",
+   "C": "Zero desk",
+   "D": "Steel desk",
+   "E": "Wooden desk"
+  },
+  "answer": "B",
+  "explanation": "In a minus (negative) desk the edge of the desk overhangs the seat, so the child sits erect at a proper distance from the desk, preventing kyphosis and scoliosis; plus desks make the child bend forward.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00224"
+  ],
+  "stem": "The combined door and window area of a classroom should be at least:",
+  "options": {
+   "A": "5% of the floor area",
+   "B": "10% of the floor area",
+   "C": "15% of the floor area",
+   "D": "20% of the floor area",
+   "E": "25% of the floor area"
+  },
+  "answer": "E",
+  "explanation": "School health standards require combined door and window area of at least 25% of the floor area, with windows about 2.5 feet above the floor for cross ventilation.",
+  "key_note": "Source option D read '0%', corrected to 20%.",
+  "figure": ""
+ }
+]

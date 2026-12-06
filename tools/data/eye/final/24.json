@@ -1,0 +1,153 @@
+[
+ {
+  "cids": [
+   "C00142"
+  ],
+  "stem": "According to the WHO, how is blindness defined?",
+  "options": {
+   "A": "Best corrected visual acuity of 3/60 in the better eye",
+   "B": "Visual field of less than 10 degrees around fixation in both eyes",
+   "C": "Visual acuity of less than 6/60 in both eyes",
+   "D": "Visual acuity of less than 6/18 in the better eye"
+  },
+  "answer": "B",
+  "explanation": "WHO blindness is best corrected visual acuity of less than 3/60 (inability to count fingers at 3 metres) in the better eye, or a visual field of less than 10 degrees around central fixation. Acuity of exactly 3/60 or less than 6/60 is severe visual impairment, and less than 6/18 is visual impairment.",
+  "key_note": "Source options A and D were identical; D rewritten by reviewer. Answer B because A states exactly 3/60, which does not meet the less than 3/60 cut-off.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00539"
+  ],
+  "stem": "The most common cause of reduced vision (visual impairment) in the world is:",
+  "options": {
+   "A": "Trachoma",
+   "B": "Diabetic retinopathy",
+   "C": "Refractive errors",
+   "D": "Glaucoma",
+   "E": "Cataract"
+  },
+  "answer": "C",
+  "explanation": "Uncorrected refractive error is the leading cause of visual impairment worldwide, while cataract is the leading cause of blindness.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00802"
+  ],
+  "stem": "The most common cause of blindness in the world is:",
+  "options": {
+   "A": "Cataract",
+   "B": "Glaucoma",
+   "C": "Vitreous haemorrhage",
+   "D": "Retinal detachment"
+  },
+  "answer": "A",
+  "explanation": "Cataract is the leading cause of blindness worldwide and in Pakistan, and is reversible by surgery. Uncorrected refractive error is the commonest cause of visual impairment overall.",
+  "key_note": "Source stem said reduced vision; reworded to blindness because refractive error, the commonest cause of reduced vision, is not among the options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01203"
+  ],
+  "stem": "Among the following, the leading cause of blindness in South Asia is:",
+  "options": {
+   "A": "Diabetic retinopathy",
+   "B": "Age related macular degeneration",
+   "C": "Corneal dystrophies",
+   "D": "Glaucoma",
+   "E": "Uveitis"
+  },
+  "answer": "D",
+  "explanation": "Cataract is the leading cause overall but is not listed; among the options glaucoma, the leading cause of irreversible blindness, ranks highest in South Asian surveys including Pakistan's.",
+  "key_note": "Paper key marked A (Diabetic retinopathy); correct is D: glaucoma causes more blindness in South Asia than diabetic retinopathy, and cataract is not offered.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00117"
+  ],
+  "stem": "What is the most common cause of blindness in working-age adults?",
+  "options": {
+   "A": "Glaucoma",
+   "B": "Cataract",
+   "C": "Retinal disease",
+   "D": "Conjunctivitis",
+   "E": "Corneal degeneration"
+  },
+  "answer": "C",
+  "explanation": "Retinal disease, especially diabetic retinopathy (and inherited retinal dystrophies in the UK), is the leading cause of blindness in people of working age. Cataract and glaucoma predominate in older age groups.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00555",
+   "C00579"
+  ],
+  "stem": "The most common preventable cause of childhood blindness is:",
+  "options": {
+   "A": "Retinoblastoma",
+   "B": "Vitamin A deficiency",
+   "C": "Cataract",
+   "D": "Glaucoma"
+  },
+  "answer": "B",
+  "explanation": "Vitamin A deficiency (xerophthalmia leading to keratomalacia and corneal scarring) is the classic preventable cause of childhood blindness in developing countries, prevented by vitamin A supplementation, measles immunisation and good nutrition.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01595"
+  ],
+  "stem": "All of the following are optical low vision aids EXCEPT:",
+  "options": {
+   "A": "Telescopes",
+   "B": "Hand magnifiers",
+   "C": "Convex lens spectacles",
+   "D": "Concave spectacles",
+   "E": "Stand magnifiers"
+  },
+  "answer": "D",
+  "explanation": "Optical low vision aids magnify the image: telescopes, hand and stand magnifiers and high plus (convex) spectacles. Concave lenses minify and are not standard magnifying aids.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01596"
+  ],
+  "stem": "The following are examples of non-optical low vision aids EXCEPT:",
+  "options": {
+   "A": "Good illumination",
+   "B": "Use of fluorescent colours",
+   "C": "Closed circuit television",
+   "D": "Guide dogs for the blind",
+   "E": "Fresnel prisms"
+  },
+  "answer": "E",
+  "explanation": "Fresnel prisms are optical devices that shift or expand the field. Lighting, contrast enhancement, guide dogs and electronic devices such as CCTV are non-optical aids.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01594"
+  ],
+  "stem": "Battery-operated, autofocus electronic spectacles can give a magnification range of:",
+  "options": {
+   "A": "5X to 10X",
+   "B": "10X to 20X",
+   "C": "30X to 50X",
+   "D": "10X",
+   "E": "5X"
+  },
+  "answer": "A",
+  "explanation": "Head-mounted electronic magnifying spectacles with autofocus typically provide variable magnification of about 5 to 10 times for distance and near tasks.",
+  "key_note": "Answer as per the source key; this detail is not covered in Jatoi.",
+  "figure": ""
+ }
+]

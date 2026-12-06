@@ -1,0 +1,137 @@
+[
+ {
+  "id": "15-f1",
+  "f": "What is the basic pathology of Meniere's disease?",
+  "a": "Endolymphatic hydrops: distension of the endolymphatic system, not raised perilymph pressure.",
+  "w": "Excess endolymph is often due to defective absorption by the endolymphatic sac.",
+  "x": "Perilymphatic pressure is not raised.",
+  "c": "Paper key chose fluctuating hearing loss as the exception; the exception is raised perilymph.",
+  "r": "Dhingra 6th ed, pdf p.115",
+  "covers": [
+   "15-1",
+   "15-6"
+  ]
+ },
+ {
+  "id": "15-f2",
+  "f": "What are the classic features of Meniere's disease?",
+  "a": "Episodic vertigo, fluctuating sensorineural hearing loss, tinnitus and aural fullness.",
+  "w": "Both cochlear and vestibular parts are involved, so vertigo comes with hearing loss.",
+  "r": "Dhingra 6th ed, pdf p.115",
+  "covers": [
+   "15-2",
+   "15-3"
+  ]
+ },
+ {
+  "id": "15-f3",
+  "f": "What are the vertigo characteristics of Meniere's disease?",
+  "a": "Sudden spontaneous attacks lasting about 20 minutes to 24 hours.",
+  "w": "Positional vertigo points to BPPV and continuous vertigo for days to vestibular neuronitis.",
+  "r": "Dhingra 6th ed, pdf p.118",
+  "covers": [
+   "15-4"
+  ]
+ },
+ {
+  "id": "15-f4",
+  "f": "What type of tinnitus occurs in Meniere's disease?",
+  "a": "Low-pitched roaring, not pulsatile.",
+  "w": "Pulsatile tinnitus suggests a vascular cause like a glomus tumour.",
+  "r": "Dhingra 6th ed, pdf p.116",
+  "covers": [
+   "15-5"
+  ]
+ },
+ {
+  "id": "15-f5",
+  "f": "Is sodium fluoride used in Meniere's disease?",
+  "a": "No; it is used in otosclerosis.",
+  "w": "Meniere's disease is usually unilateral with recurrent vertigo, fluctuating hearing loss and tinnitus.",
+  "r": "Dhingra 6th ed, pdf p.103",
+  "covers": [
+   "15-7"
+  ]
+ },
+ {
+  "id": "15-f6",
+  "f": "Which diagnosis fits episodic vertigo, fluctuating hearing loss, tinnitus, normal drum and low-frequency SNHL?",
+  "a": "Meniere's disease.",
+  "w": "It can also be bilateral; acoustic neuroma gives progressive high-frequency loss with little vertigo.",
+  "r": "Dhingra 6th ed, pdf p.116",
+  "covers": [
+   "15-8",
+   "15-9"
+  ]
+ },
+ {
+  "id": "15-f7",
+  "f": "What type of sensorineural loss occurs in Meniere's disease?",
+  "a": "Cochlear (sensory), shown by positive recruitment.",
+  "w": "This separates it from retrocochlear lesions like acoustic neuroma.",
+  "r": "Dhingra 6th ed, pdf p.116",
+  "covers": [
+   "15-10"
+  ]
+ },
+ {
+  "id": "15-f8",
+  "f": "What is the audiogram of early Meniere's disease?",
+  "a": "Sensorineural loss, mainly low frequencies (rising curve), later flat.",
+  "w": "Carhart's notch and Schwartze sign belong to otosclerosis.",
+  "r": "Dhingra 6th ed, pdf p.116",
+  "covers": [
+   "15-11"
+  ]
+ },
+ {
+  "id": "15-f9",
+  "f": "Which investigation is most specific for Meniere's disease?",
+  "a": "Electrocochleography (raised SP to AP ratio above 30%).",
+  "w": "Pure tone audiometry only shows nonspecific sensorineural loss.",
+  "r": "Dhingra 6th ed, pdf p.116",
+  "covers": [
+   "15-12"
+  ]
+ },
+ {
+  "id": "15-f10",
+  "f": "What is the first treatment for Meniere's disease?",
+  "a": "Medical: vestibular sedatives such as prochlorperazine.",
+  "w": "About 80% are controlled medically; surgery is kept for failures.",
+  "r": "Dhingra 6th ed, pdf p.119",
+  "covers": [
+   "15-13"
+  ]
+ },
+ {
+  "id": "15-f11",
+  "f": "Which surgery in Meniere's disease preserves hearing?",
+  "a": "Vestibular nerve section.",
+  "w": "It controls vertigo while leaving hearing, so is used when hearing is still useful.",
+  "r": "Dhingra 6th ed, pdf p.119",
+  "covers": [
+   "15-14"
+  ]
+ },
+ {
+  "id": "15-f12",
+  "f": "What surgery for failed medical treatment and no useful hearing (95 dB)?",
+  "a": "Labyrinthectomy.",
+  "w": "A destructive procedure reliably stops vertigo when there is no serviceable hearing.",
+  "r": "Dhingra 6th ed, pdf p.119",
+  "covers": [
+   "15-15"
+  ]
+ },
+ {
+  "id": "15-f13",
+  "f": "Which cell does intratympanic gentamicin mainly destroy?",
+  "a": "Type I vestibular hair cells.",
+  "w": "It is mainly vestibulotoxic, abolishing vertigo while sparing most hearing.",
+  "r": "Dhingra 6th ed, pdf p.119",
+  "covers": [
+   "15-16"
+  ]
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "2-f1",
+  "covers": [
+   "2-1"
+  ],
+  "f": "What is the audible frequency range of the human ear?",
+  "a": "20 Hz to 20 kHz",
+  "w": "Pure tone audiometry tests only 125 to 8000 Hz.",
+  "x": "Saying 0 to 20 kHz.",
+  "r": "Dhingra 6th ed, pdf p.35"
+ },
+ {
+  "id": "2-f2",
+  "covers": [
+   "2-2"
+  ],
+  "f": "What is the areal ratio of effective drum area to stapes footplate?",
+  "a": "14:1",
+  "w": "Combined with the ossicular lever ratio of 1.3 it gives a transformer ratio of about 18:1.",
+  "h": "14 x 1.3 = 18.",
+  "x": "Quoting 18:1 as the areal ratio.",
+  "r": "Dhingra 6th ed, pdf p.30"
+ },
+ {
+  "id": "2-f3",
+  "covers": [
+   "2-3",
+   "2-4"
+  ],
+  "f": "Where is cochlear endolymph formed and secreted?",
+  "a": "In the scala media, by the stria vascularis",
+  "w": "It is absorbed in the endolymphatic sac; the scala tympani and vestibuli hold perilymph.",
+  "x": "Dark cells, which secrete endolymph in the vestibular labyrinth.",
+  "r": ""
+ },
+ {
+  "id": "2-f4",
+  "covers": [
+   "2-5"
+  ],
+  "f": "What generates the endocochlear potential?",
+  "a": "The stria vascularis",
+  "w": "It pumps potassium into endolymph, giving about +80 mV.",
+  "x": "Organ of Corti.",
+  "r": "Dhingra 6th ed, pdf p.30"
+ },
+ {
+  "id": "2-f5",
+  "covers": [
+   "2-6"
+  ],
+  "f": "Which geniculate body is part of the auditory pathway?",
+  "a": "Medial geniculate body (the lateral geniculate body is visual)",
+  "w": "The auditory relay is cochlear nucleus, olivary complex, lateral lemniscus, inferior colliculus, medial geniculate body, cortex.",
+  "h": "Medial = music, lateral = light.",
+  "x": "Choosing the lateral geniculate body, which relays vision.",
+  "r": "Dhingra 6th ed, pdf p.30"
+ },
+ {
+  "id": "2-f6",
+  "covers": [
+   "2-7"
+  ],
+  "f": "By what age of gestation can the fetus hear?",
+  "a": "20 weeks",
+  "w": "The cochlea is functionally developed by about 20 weeks.",
+  "r": ""
+ },
+ {
+  "id": "2-f7",
+  "covers": [
+   "2-8",
+   "2-9"
+  ],
+  "f": "Which structures of the inner ear control balance?",
+  "a": "Semicircular canals, utricle and saccule (vestibular labyrinth)",
+  "w": "The cochlea is for hearing and the middle ear structures are for conduction.",
+  "x": "Naming the cochlea.",
+  "r": ""
+ },
+ {
+  "id": "2-f8",
+  "covers": [
+   "2-10"
+  ],
+  "f": "What is the sensory end organ of the semicircular canal?",
+  "a": "The crista ampullaris",
+  "w": "It senses angular (rotational) acceleration.",
+  "x": "Macula or organ of Corti.",
+  "r": "Dhingra 6th ed, pdf p.31"
+ },
+ {
+  "id": "2-f9",
+  "covers": [
+   "2-11"
+  ],
+  "f": "Which inner ear structures sense linear acceleration?",
+  "a": "Utricle and saccule (maculae with otoliths)",
+  "w": "Semicircular canals sense angular acceleration instead.",
+  "x": "Semicircular canals.",
+  "r": "Dhingra 6th ed, pdf p.33"
+ }
+]

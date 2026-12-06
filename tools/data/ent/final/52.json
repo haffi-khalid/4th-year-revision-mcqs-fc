@@ -1,0 +1,712 @@
+[
+ {
+  "cids": [
+   "C00215"
+  ],
+  "stem": "Which head and neck space runs from the base of the skull to the coccyx?",
+  "options": {
+   "A": "Retropharyngeal space",
+   "B": "Parapharyngeal space",
+   "C": "Prevertebral space",
+   "D": "Submaxillary space",
+   "E": "Parotid space"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The prevertebral space lies between the vertebral bodies and the prevertebral fascia and extends from the skull base to the coccyx. The retropharyngeal space only reaches the tracheal bifurcation and the danger space reaches the diaphragm.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02061"
+  ],
+  "stem": "Which of the following potential spaces in the neck runs from the skull base into the mediastinum within the carotid sheath and is called \"Lincoln's highway\"?",
+  "options": {
+   "A": "Pretracheal space",
+   "B": "Retropharyngeal space",
+   "C": "Carotid sheath space",
+   "D": "Parotid space",
+   "E": "Submandibular space"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The carotid sheath (visceral vascular space) runs from the skull base into the mediastinum, so infection can travel down it; this is why it is called Lincoln's highway.",
+  "key_note": "Original option D (Visceral vascular space) was a synonym of the answer and was replaced by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01421"
+  ],
+  "stem": "What is the space between the tonsil capsule and the tonsillar bed (superior constrictor) called?",
+  "options": {
+   "A": "Parapharyngeal space",
+   "B": "Retropharyngeal space",
+   "C": "Submandibular space",
+   "D": "Peritonsillar space",
+   "E": "Submental space"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The peritonsillar space lies between the fibrous capsule of the tonsil and the superior constrictor muscle; pus here is a quinsy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01449"
+  ],
+  "stem": "Quinsy is suppuration in the:",
+  "options": {
+   "A": "Parapharyngeal space",
+   "B": "Peritonsillar space",
+   "C": "Retropharyngeal space",
+   "D": "Submandibular space"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Quinsy (peritonsillar abscess) is a collection of pus in the peritonsillar space, between the tonsil capsule and the superior constrictor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01688"
+  ],
+  "stem": "A collection of pus between the tonsillar capsule and the superior constrictor muscle is known as:",
+  "options": {
+   "A": "Quinsy",
+   "B": "Dental abscess",
+   "C": "Parapharyngeal abscess",
+   "D": "Retropharyngeal abscess",
+   "E": "Bezold abscess"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Pus between the tonsil capsule and the superior constrictor is a peritonsillar abscess (quinsy); pus lateral to the constrictor would be a parapharyngeal abscess.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01422",
+   "C01501",
+   "C01685"
+  ],
+  "stem": "Another name for a peritonsillar abscess is:",
+  "options": {
+   "A": "Retropharyngeal abscess",
+   "B": "Tonsillar abscess",
+   "C": "Quinsy",
+   "D": "Thornwaldt's abscess",
+   "E": "Ludwig's angina"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Peritonsillar abscess is called quinsy. A tonsillar (intratonsillar) abscess is pus within a crypt, Thornwaldt's abscess is in a nasopharyngeal bursa, and Ludwig's angina is submandibular space cellulitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00436"
+  ],
+  "stem": "Peritonsillar abscess mostly affects:",
+  "options": {
+   "A": "Children",
+   "B": "Adults",
+   "C": "Males",
+   "D": "Females",
+   "E": "Elderly"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Quinsy mostly affects adults and is rare in children, even though acute tonsillitis itself is commoner in children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01493"
+  ],
+  "stem": "Which of the following is true regarding peritonsillar abscess?",
+  "options": {
+   "A": "It is usually bilateral",
+   "B": "Collection of pus is near the upper pole of the tonsil",
+   "C": "Collection of pus is near the lower pole of the tonsil",
+   "D": "It is due to Mycobacterium tuberculosis",
+   "E": "It is due to Pseudomonas infection"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Pus in quinsy usually collects above the upper pole of the tonsil, which is why the soft palate and anterior pillar bulge; it is usually unilateral and caused by streptococci, staphylococci and anaerobes.",
+  "key_note": "One paper key marked the lower pole option; correct is the upper pole, where pus usually collects and where the abscess is drained.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01316"
+  ],
+  "stem": "Regarding quinsy, which statement is most appropriate?",
+  "options": {
+   "A": "Pus collects outside the superior constrictor muscle",
+   "B": "Trismus is its characteristic feature",
+   "C": "There is swelling in the neck",
+   "D": "Incision for drainage is made in the middle of the tonsil",
+   "E": "It is bilateral"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Trismus from spasm of the pterygoid muscles is characteristic of quinsy. Pus lies inside (medial to) the superior constrictor, the condition is usually unilateral, and the incision is made above the upper pole, not through the tonsil.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01320"
+  ],
+  "stem": "Peritonsillar abscess is differentiated from acute tonsillitis by:",
+  "options": {
+   "A": "Pain in throat",
+   "B": "Trismus",
+   "C": "Leukocytosis",
+   "D": "High grade fever",
+   "E": "Odynophagia"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Sore throat, fever, odynophagia and leukocytosis occur in both, but trismus from pterygoid spasm points to spread of infection into the peritonsillar space.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00496",
+   "C01293"
+  ],
+  "stem": "Trismus accompanying peritonsillar abscess (quinsy) is due to spasm of which muscle?",
+  "options": {
+   "A": "Masseter",
+   "B": "Pharyngeal constrictors",
+   "C": "Medial pterygoid",
+   "D": "Temporalis",
+   "E": "Lateral pterygoid"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The medial pterygoid lies just lateral to the superior constrictor in the parapharyngeal region, so inflammation spreading from the peritonsillar space irritates it and causes trismus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01305",
+   "C01458"
+  ],
+  "stem": "\"Hot potato\" voice is typically seen in:",
+  "options": {
+   "A": "Vocal nodules",
+   "B": "Cleft palate",
+   "C": "Peritonsillar abscess",
+   "D": "Nasal polyps",
+   "E": "Growth of larynx"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Swelling of the soft palate and pillars in quinsy gives a muffled, thick speech called hot potato voice. Cleft palate gives hypernasal speech and laryngeal lesions give hoarseness.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01555"
+  ],
+  "stem": "Patients with peritonsillar abscess usually present with:",
+  "options": {
+   "A": "Odynophagia",
+   "B": "Neck swelling",
+   "C": "Unilateral earache",
+   "D": "Stridor"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Odynophagia in quinsy is so severe that the patient cannot swallow saliva, which dribbles from the mouth. Referred earache also occurs but is less constant; neck swelling and stridor are not usual.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02058"
+  ],
+  "stem": "A patient presents with a \"hot potato voice\", trismus and deviation of the uvula to the opposite side. Where is the pus located?",
+  "options": {
+   "A": "Retropharyngeal space",
+   "B": "Parapharyngeal space",
+   "C": "Peritonsillar space (between capsule and superior constrictor)",
+   "D": "Intratonsillar space",
+   "E": "Submandibular space"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Hot potato voice, trismus and a uvula pushed to the opposite side are the classic signs of quinsy, where pus lies between the tonsil capsule and the superior constrictor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00313",
+   "C01742",
+   "C01824",
+   "C01319",
+   "C00331",
+   "C00026",
+   "C00227",
+   "C01267",
+   "C01447"
+  ],
+  "stem": "A 30-year-old man has severe pain on the right side of the throat and high-grade fever. He cannot open his mouth and saliva is dribbling from the right angle of the mouth. He complains of pain in the right ear and gives a history of sore throat for 3 days. The right jugulodigastric lymph node is palpable and tender. What is the single best diagnosis?",
+  "options": {
+   "A": "Parapharyngeal abscess",
+   "B": "Acute retropharyngeal abscess",
+   "C": "Chronic retropharyngeal abscess",
+   "D": "Cervical abscess (right)",
+   "E": "Peritonsillar abscess"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Sore throat followed by unilateral pain, trismus, drooling, referred otalgia (via CN IX) and tender jugulodigastric nodes is the typical picture of quinsy.",
+  "key_note": "Paper copies of some versions keyed parapharyngeal abscess or chronic retropharyngeal abscess; correct is peritonsillar abscess (Dhingra): no neck swelling behind the jaw angle and an acute picture with trismus.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01687"
+  ],
+  "stem": "Peritonsillar abscess can extend laterally and posteriorly into the:",
+  "options": {
+   "A": "Anterior triangle of neck",
+   "B": "Parapharyngeal space",
+   "C": "Posterior triangle of neck",
+   "D": "Submaxillary space",
+   "E": "Mastoid"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Pus can break through the superior constrictor into the parapharyngeal space; a peritonsillar abscess is regarded as a potential parapharyngeal abscess.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00100",
+   "C00437",
+   "C00203",
+   "C01931"
+  ],
+  "stem": "A 20-year-old man with sore throat was started on oral amoxicillin. Three days later he got worse, with severe right-sided throat pain referred to the ear and difficulty opening his mouth fully. Examination shows swelling around the upper pole of the right tonsil and a temperature of 40 degrees C. What is the most appropriate management?",
+  "options": {
+   "A": "Immediate tonsillectomy",
+   "B": "Needle aspiration and intravenous antibiotics",
+   "C": "Oral antibiotics and close observation",
+   "D": "Incision and drainage with antibiotics",
+   "E": "Corticosteroids and pain management"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "This is a quinsy failing oral antibiotics; Dhingra's treatment is incision and drainage at the point of maximum bulge with high-dose IV antibiotics. Needle aspiration is an alternative in some centres but is not the textbook answer here.",
+  "key_note": "Paper keys for versions of this question variously marked oral antibiotics, IV fluids or IV antibiotics; correct is incision and drainage with antibiotics, since an established abscess needs drainage (Dhingra).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01327"
+  ],
+  "stem": "The site of incision for drainage of quinsy is:",
+  "options": {
+   "A": "On the posterior pharyngeal wall",
+   "B": "At the inferior pole of the tonsil",
+   "C": "Through the crypta magna of the tonsil",
+   "D": "At the junction of a horizontal line through the base of the uvula and a vertical line along the anterior pillar",
+   "E": "At the junction of a horizontal line through the base of the uvula and a vertical line along the posterior pillar"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Quinsy is opened at the point of maximum bulge above the upper pole, or just lateral to where a line through the base of the uvula meets a vertical line along the anterior pillar.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00234"
+  ],
+  "stem": "A young adult with a right-sided peritonsillar abscess has been treated by incision and drainage and antibiotics. After this initial treatment, what advice will you give him?",
+  "options": {
+   "A": "Use antibiotics in future",
+   "B": "Do regular gargles with saline water",
+   "C": "Use anti-inflammatory drugs",
+   "D": "Come after 6 weeks for tonsillectomy",
+   "E": "No further follow-up is needed"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Quinsy tends to recur, so interval tonsillectomy is done 4-6 weeks after the attack, once inflammation has settled.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00428",
+   "C01272"
+  ],
+  "stem": "Ludwig's angina is infection of which space?",
+  "options": {
+   "A": "Peritonsillar",
+   "B": "Parapharyngeal",
+   "C": "Parotid",
+   "D": "Retropharyngeal",
+   "E": "Submandibular"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Ludwig's angina is cellulitis of the submandibular space, which includes the sublingual compartment above the mylohyoid and the submaxillary and submental compartments below it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00202"
+  ],
+  "stem": "Ludwig's angina results from:",
+  "options": {
+   "A": "Foreign body impacted in tonsils",
+   "B": "Dental infection",
+   "C": "Carious incisor tooth",
+   "D": "Parotitis",
+   "E": "Submandibular gland duct stone"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Dental infection, usually of the lower molars whose roots lie below the mylohyoid line, causes about 80% of cases of Ludwig's angina.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01697"
+  ],
+  "stem": "Which of the following statements is true for Ludwig's angina?",
+  "options": {
+   "A": "It is an ischaemic, painful condition of pectoralis minor muscle",
+   "B": "It is diffuse cellulitis affecting the floor of the mouth",
+   "C": "Local application of glyceryl trinitrate is helpful",
+   "D": "It is a contagious disease",
+   "E": "None of the above"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Ludwig's angina is a spreading cellulitis of the submandibular space in the floor of the mouth, not an ischaemic or cardiac condition.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00435"
+  ],
+  "stem": "Airway obstruction in Ludwig's angina results from:",
+  "options": {
+   "A": "Swelling in submaxillary space",
+   "B": "Cellulitis in floor of mouth",
+   "C": "Pus formation in submental space",
+   "D": "Pushing back of tongue",
+   "E": "Infection spreading to parapharyngeal space"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Swelling of the floor of the mouth pushes the tongue upwards and backwards, which threatens the airway; laryngeal oedema may add to it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01722",
+   "C00030",
+   "C01257",
+   "C01328",
+   "C00368",
+   "C01684",
+   "C01792",
+   "C01734",
+   "C01708",
+   "C01998"
+  ],
+  "stem": "A 27-year-old man with toothache in a right lower tooth for 7 days develops throat pain, odynophagia, change in voice, slight dyspnoea and inability to open the mouth. There is a tender, non-fluctuant, indurated submandibular swelling, swelling of the floor of the mouth with the tongue pushed backwards, and fever. What is the most likely clinical diagnosis?",
+  "options": {
+   "A": "Peritonsillar abscess",
+   "B": "Retropharyngeal abscess",
+   "C": "Ludwig's angina",
+   "D": "Alveolar abscess",
+   "E": "Parapharyngeal abscess"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A non-fluctuant indurated submandibular swelling with floor of mouth swelling and the tongue pushed back after lower molar infection is Ludwig's angina; there is usually cellulitis rather than frank pus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00231"
+  ],
+  "stem": "A 40-year-old man presents to the emergency room with swelling in the neck and submandibular area and a history of tooth infections. He now has marked difficulty opening his mouth and difficulty breathing. What is the emergency treatment?",
+  "options": {
+   "A": "Endotracheal intubation",
+   "B": "Oxygen through an Ambu bag",
+   "C": "Oral airway insertion",
+   "D": "Emergency tracheostomy",
+   "E": "Cricothyrotomy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In Ludwig's angina with trismus and a swollen floor of mouth, orotracheal intubation is difficult and dangerous, so tracheostomy (under local anaesthesia) secures the airway.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01557"
+  ],
+  "stem": "The mainstay of treatment in Ludwig's angina is:",
+  "options": {
+   "A": "Supportive therapy",
+   "B": "Antibiotics",
+   "C": "Incision and drainage",
+   "D": "Radiation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Ludwig's angina is mostly a cellulitis, so high-dose systemic antibiotics are the mainstay; incision and drainage and tracheostomy are added when needed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01466"
+  ],
+  "stem": "The most common complication of Ludwig's angina is:",
+  "options": {
+   "A": "Lower respiratory tract infection",
+   "B": "Retropharyngeal abscess",
+   "C": "Laryngeal oedema",
+   "D": "Parapharyngeal abscess",
+   "E": "Mediastinitis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Dhingra lists spread of infection to the parapharyngeal space (and from there to the retropharyngeal space and mediastinum) as the first complication; airway obstruction from laryngeal oedema is the most dangerous one.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01259",
+   "C01686"
+  ],
+  "stem": "A 35-year-old man presents with fever, trismus and odynophagia. There is a left-sided neck swelling and the tonsil is pushed medially. He had a third molar extraction 1 week ago. What is the diagnosis?",
+  "options": {
+   "A": "Retropharyngeal abscess",
+   "B": "Peritonsillar abscess",
+   "C": "Parapharyngeal abscess",
+   "D": "Ludwig's angina",
+   "E": "Parotid abscess"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Medial displacement of the tonsil, trismus and swelling of the neck behind the angle of the jaw after lower last molar infection is a parapharyngeal abscess.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01058"
+  ],
+  "stem": "Beck's triad (prolapse of the tonsil and tonsillar fossa, trismus, and swelling behind the angle of the jaw) occurs in:",
+  "options": {
+   "A": "Quinsy",
+   "B": "Retropharyngeal abscess",
+   "C": "Parapharyngeal abscess",
+   "D": "Vincent's angina"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Infection of the anterior compartment of the parapharyngeal space produces the triad of medial prolapse of the tonsil, trismus and swelling at the angle of the jaw.",
+  "key_note": "Triad features added to the stem by reviewer; the eponym is not used in Dhingra.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01332"
+  ],
+  "stem": "Which of the following conditions predominantly occurs in children below 3 years of age?",
+  "options": {
+   "A": "Acute retropharyngeal abscess",
+   "B": "Chronic retropharyngeal abscess",
+   "C": "Parapharyngeal abscess",
+   "D": "Peritonsillar abscess",
+   "E": "Apical tooth abscess"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Acute retropharyngeal abscess follows suppuration of the retropharyngeal nodes, which disappear by 3-4 years of age, so it is a disease of young children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00210",
+   "C00391",
+   "C00001#S2"
+  ],
+  "stem": "A 2-year-old boy has fever, noisy breathing and refusal to feed for 2 days; any attempt to feed is followed by immediate ejection of food. He looks ill and toxic and his neck is tilted to the right. Throat examination shows a soft red swelling on the right side of the posterior pharyngeal wall. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute parapharyngeal abscess",
+   "B": "Peritonsillar abscess",
+   "C": "Bezold abscess",
+   "D": "Acute retropharyngeal abscess",
+   "E": "Acute cervical lymphadenitis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A toxic toddler with dysphagia, noisy breathing, torticollis and a unilateral bulge of the posterior pharyngeal wall has an acute retropharyngeal abscess.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01376"
+  ],
+  "stem": "A 3-year-old girl recovering from an upper respiratory infection develops mild airway compromise, fever and a muffled cry. She has a stiff neck and a bulging mass just off the midline of the posterior pharyngeal wall. You treat her with:",
+  "options": {
+   "A": "Antibiotics",
+   "B": "Ice water pharyngeal irrigation and antibiotics",
+   "C": "\"Hot\" tonsillectomy",
+   "D": "Decompressive laminectomy for spinal osteomyelitis",
+   "E": "Drainage of her retropharyngeal abscess"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "An acute retropharyngeal abscess with airway compromise needs incision and drainage (transorally, head low, suction ready) plus systemic antibiotics.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02045"
+  ],
+  "stem": "Which of the following neck space infections is most likely to spread directly to the mediastinum via the \"danger space\"?",
+  "options": {
+   "A": "Peritonsillar abscess",
+   "B": "Ludwig's angina",
+   "C": "Retropharyngeal abscess",
+   "D": "Parapharyngeal abscess (pre-styloid)",
+   "E": "Submental abscess"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The danger space lies just behind the retropharyngeal space and is infected when a retropharyngeal abscess ruptures into it; it then leads straight down to the diaphragm.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02013"
+  ],
+  "stem": "A 45-year-old woman presents with neck pain, fever and sore throat. There is a bulge on the posterior pharyngeal wall and an X-ray of the neck shows widening of the prevertebral shadow. Which of the following is the most feared complication?",
+  "options": {
+   "A": "Trismus",
+   "B": "Mediastinitis",
+   "C": "Neck spasm",
+   "D": "Hoarseness",
+   "E": "Bezold abscess"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "This is a retropharyngeal abscess; pus can track down behind the oesophagus into the mediastinum, which is life threatening.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00219",
+   "C02009",
+   "C01794"
+  ],
+  "stem": "Chronic retropharyngeal abscess is caused by:",
+  "options": {
+   "A": "Staphylococcus aureus",
+   "B": "Streptococcus pyogenes",
+   "C": "Pseudomonas aeruginosa",
+   "D": "Mycobacterium tuberculosis",
+   "E": "Haemophilus influenzae"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Chronic retropharyngeal (prevertebral) abscess is tuberculous, from caries of the cervical spine or tuberculous retropharyngeal nodes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01329"
+  ],
+  "stem": "Chronic retropharyngeal abscess:",
+  "options": {
+   "A": "Is secondary to peritonsillar abscess",
+   "B": "Is treated with penicillin as the drug of choice",
+   "C": "Is a disease of children",
+   "D": "Causes dysphonia",
+   "E": "Is associated with caries of the spine"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Chronic retropharyngeal abscess is tuberculous and usually results from caries of the cervical spine; it affects adults and is treated with drainage and antituberculous therapy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00015"
+  ],
+  "stem": "A 30-year-old woman presents with difficulty in swallowing, evening rise of temperature and anorexia for the last 3 months. On examination of the throat there is a swelling on the posterior pharyngeal wall. What is the most probable diagnosis?",
+  "options": {
+   "A": "Acute retropharyngeal abscess",
+   "B": "Chronic retropharyngeal abscess",
+   "C": "Chronic granular pharyngitis",
+   "D": "Ludwig's angina",
+   "E": "Parapharyngeal abscess"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A slowly developing posterior pharyngeal wall swelling in an adult with evening fever and anorexia suggests a tuberculous (chronic) retropharyngeal abscess.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01465"
+  ],
+  "stem": "The treatment of chronic retropharyngeal abscess is:",
+  "options": {
+   "A": "Incision and drainage through the oral cavity",
+   "B": "Incision and drainage through the neck",
+   "C": "Intravenous antibiotics",
+   "D": "Abscess tonsillectomy",
+   "E": "Adenoidectomy"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Chronic (tuberculous) retropharyngeal abscess is drained through a neck incision along the sternomastoid, never through the mouth, and a full course of antituberculous therapy is given.",
+  "key_note": "",
+  "figure": ""
+ }
+]

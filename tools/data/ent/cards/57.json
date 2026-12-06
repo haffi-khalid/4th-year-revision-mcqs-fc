@@ -1,0 +1,323 @@
+[
+ {
+  "id": "57-f1",
+  "covers": [
+   "57-1"
+  ],
+  "f": "Which single measure is most important for speedy recovery in acute laryngitis?",
+  "a": "Voice rest",
+  "w": "Using the voice during the attack delays or incompletes recovery. Antibiotics are only for secondary bacterial infection.",
+  "r": ""
+ },
+ {
+  "id": "57-f2",
+  "covers": [
+   "57-2"
+  ],
+  "f": "Which feature of acute laryngitis is potentially serious?",
+  "a": "Stridor",
+  "w": "Stridor means swelling is narrowing the airway, especially in children with subglottic oedema. Aphonia is distressing but not dangerous.",
+  "x": "Aphonia is not the dangerous sign.",
+  "c": "A paper key marked aphonia; the audited answer is stridor.",
+  "r": ""
+ },
+ {
+  "id": "57-f3",
+  "covers": [
+   "57-3"
+  ],
+  "f": "Which is NOT part of treatment of chronic simple laryngitis?",
+  "a": "Stripping of the vocal cords",
+  "w": "Treatment is removal of causes, voice rest, steam and speech therapy. Stripping is reserved for hyperplastic laryngitis or leukoplakia.",
+  "r": ""
+ },
+ {
+  "id": "57-f4",
+  "covers": [
+   "57-4",
+   "57-7"
+  ],
+  "f": "What is the commonest causative organism of acute epiglottitis in children?",
+  "a": "Haemophilus influenzae type B",
+  "w": "It causes most epiglottitis in children aged about 2 to 7 years. Croup is caused by parainfluenza virus.",
+  "h": "Hib = epiglottitis; parainfluenza = croup.",
+  "r": ""
+ },
+ {
+  "id": "57-f5",
+  "covers": [
+   "57-5"
+  ],
+  "f": "Which radiological sign on the lateral neck film is seen in acute epiglottitis?",
+  "a": "Thumb sign",
+  "w": "The swollen epiglottis casts a thumb-shaped shadow. The steeple sign on the AP view belongs to croup.",
+  "x": "Do not confuse with steeple sign.",
+  "r": ""
+ },
+ {
+  "id": "57-f6",
+  "covers": [
+   "57-6"
+  ],
+  "f": "A toxic child sits up, drools, has stridor and high fever after a cold that worsened within hours. Diagnosis?",
+  "a": "Acute epiglottitis",
+  "w": "Rapid progression over hours, toxicity, drooling and sitting up are typical. Retropharyngeal abscess takes days.",
+  "r": ""
+ },
+ {
+  "id": "57-f7",
+  "covers": [
+   "57-8"
+  ],
+  "f": "How is suspected epiglottitis confirmed radiologically?",
+  "a": "Lateral soft tissue neck X-ray showing the thumb sign, taken only with airway equipment and staff at hand",
+  "w": "CT or MRI would mean lying the child flat and risk complete obstruction.",
+  "x": "Never send the child to radiology unaccompanied.",
+  "r": ""
+ },
+ {
+  "id": "57-f8",
+  "covers": [
+   "57-9"
+  ],
+  "f": "First step for a toxic child with stridor, dysphagia and fever sitting on the mother's lap (suspected epiglottitis)?",
+  "a": "Supportive care while calling the ENT surgeon and anaesthetist",
+  "w": "Keep the child calm and upright; the airway is secured in theatre. Examining the throat or upsetting the child can precipitate complete obstruction.",
+  "h": "Calm, upright, call senior.",
+  "x": "Do not examine the throat or give antibiotics first.",
+  "c": "Some paper keys marked antibiotics or tracheostomy; the audited answer is calling ENT and anaesthetist with supportive care.",
+  "r": ""
+ },
+ {
+  "id": "57-f9",
+  "covers": [
+   "57-10"
+  ],
+  "f": "In clinically diagnosed epiglottitis with stridor, what is the first and most important step?",
+  "a": "Secure the airway (intubation or tracheostomy)",
+  "w": "Airway protection comes before investigations, swabs or antibiotics.",
+  "h": "Airway first.",
+  "x": "Lateral X-ray must not delay airway control.",
+  "c": "Some paper keys marked lateral neck X-ray; the audited answer is securing the airway.",
+  "r": ""
+ },
+ {
+  "id": "57-f10",
+  "covers": [
+   "57-11"
+  ],
+  "f": "Which is NOT an airway option in acute epiglottitis?",
+  "a": "Oropharyngeal airway",
+  "w": "The obstruction is at the laryngeal inlet beyond its reach, and insertion can trigger complete obstruction. Propped-up position, steroids, intubation and tracheostomy are acceptable.",
+  "r": ""
+ },
+ {
+  "id": "57-f11",
+  "covers": [
+   "57-12"
+  ],
+  "f": "True or false: systemic antibiotics in epiglottitis can wait for culture results.",
+  "a": "False; give parenteral antibiotics at once",
+  "w": "Ampicillin or a third generation cephalosporin is started without waiting for culture. Hospital supervision is mandatory.",
+  "r": ""
+ },
+ {
+  "id": "57-f12",
+  "covers": [
+   "57-13"
+  ],
+  "f": "Which antibiotic is chosen in epiglottitis pending culture?",
+  "a": "Ampicillin (or a third generation cephalosporin such as ceftriaxone)",
+  "w": "Cover H. influenzae. Ceftriaxone is preferred today where beta-lactamase producing strains are common.",
+  "x": "Erythromycin, tetracycline and doxycycline are not the choice.",
+  "r": ""
+ },
+ {
+  "id": "57-f13",
+  "covers": [
+   "57-14"
+  ],
+  "f": "Which age group is most often affected by acute laryngotracheobronchitis?",
+  "a": "6 months to 3 years",
+  "w": "Croup affects children from about 3 to 6 months up to 3 years, mostly boys. Epiglottitis affects older children of 2 to 7 years.",
+  "r": ""
+ },
+ {
+  "id": "57-f14",
+  "covers": [
+   "57-15",
+   "57-16"
+  ],
+  "f": "What is the commonest cause of acute laryngotracheobronchitis (croup)?",
+  "a": "Parainfluenza virus",
+  "w": "Mainly types I and II, with later secondary Gram-positive infection. Respiratory syncytial virus is a less common cause.",
+  "h": "Croup = parainfluenza.",
+  "x": "H. influenzae is epiglottitis, not croup.",
+  "c": "Flawed question: parainfluenza was missing from the options, so RSV was the best available answer for 57-16.",
+  "r": ""
+ },
+ {
+  "id": "57-f15",
+  "covers": [
+   "57-17",
+   "57-18"
+  ],
+  "f": "Which sign on AP neck X-ray indicates croup?",
+  "a": "Steeple sign",
+  "w": "Subglottic oedema tapers the air column. Low-grade fever, cough and biphasic stridor in a child of 3 months to 3 years fit croup.",
+  "h": "Steeple = croup; thumb = epiglottitis.",
+  "x": "Thumb sign is epiglottitis, on the lateral film.",
+  "r": ""
+ },
+ {
+  "id": "57-f16",
+  "covers": [
+   "57-19"
+  ],
+  "f": "Laryngeal tuberculosis is almost always secondary to which disease?",
+  "a": "Pulmonary tuberculosis",
+  "w": "The larynx is infected by bacilli-laden sputum. Treatment is the same as for pulmonary TB.",
+  "r": ""
+ },
+ {
+  "id": "57-f17",
+  "covers": [
+   "57-20",
+   "57-33"
+  ],
+  "f": "Which part of the larynx does tuberculosis mainly affect, and what is a typical finding?",
+  "a": "The posterior larynx; interarytenoid granulations",
+  "w": "Infected sputum pools posteriorly, hitting the interarytenoid region, arytenoids and posterior cords. It causes cough, odynophagia and referred otalgia. Lupus affects the anterior larynx and epiglottis.",
+  "h": "TB at the back.",
+  "x": "Do not diagnose cancer without biopsy and chest X-ray.",
+  "r": ""
+ },
+ {
+  "id": "57-f18",
+  "covers": [
+   "57-21"
+  ],
+  "f": "Laryngoscleroma is characterised by which late feature?",
+  "a": "Subglottic stenosis",
+  "w": "Scleroma (Klebsiella rhinoscleromatis) mainly involves the subglottis, and the fibrotic stage produces subglottic stenosis with stridor.",
+  "r": ""
+ },
+ {
+  "id": "57-f19",
+  "covers": [
+   "57-22"
+  ],
+  "f": "In which situation is laryngeal crepitus present?",
+  "a": "In normal persons",
+  "w": "Moving the normal larynx side to side over the spine gives a grating feel. It is lost in postcricoid carcinoma or retropharyngeal mass.",
+  "x": "Do not read it as a fracture sign.",
+  "r": "Dhingra 6th ed, pdf p.297"
+ },
+ {
+  "id": "57-f20",
+  "covers": [
+   "57-23"
+  ],
+  "f": "What is the most likely cause of death after severe blunt neck injury before reaching hospital?",
+  "a": "Respiratory obstruction",
+  "w": "Laryngotracheal injury kills through airway obstruction from oedema, haematoma, displaced cartilage or aspirated blood.",
+  "h": "Airway first.",
+  "r": ""
+ },
+ {
+  "id": "57-f21",
+  "covers": [
+   "57-24"
+  ],
+  "f": "Which injury is a common cause of death on the spot in blunt neck trauma?",
+  "a": "Laryngeal injury with airway obstruction",
+  "w": "Airway obstruction can occur within minutes, so airway assessment comes first.",
+  "c": "Loosely worded: cervical spine and vascular injuries also kill; laryngeal injury is the expected answer.",
+  "r": ""
+ },
+ {
+  "id": "57-f22",
+  "covers": [
+   "57-25"
+  ],
+  "f": "How do the initial signs of laryngeal injury present in a polytrauma patient?",
+  "a": "Subtle",
+  "w": "They are easily missed, yet oedema or haematoma may progress rapidly to obstruction, so keep a high index of suspicion.",
+  "c": "A paper key marked rare to find; the audited answer is subtle.",
+  "r": ""
+ },
+ {
+  "id": "57-f23",
+  "covers": [
+   "57-26"
+  ],
+  "f": "Which is the most important sign in diagnosing laryngeal injury?",
+  "a": "Surgical (subcutaneous) emphysema",
+  "w": "It indicates a mucosal tear of the larynx or trachea and increases on coughing.",
+  "r": ""
+ },
+ {
+  "id": "57-f24",
+  "covers": [
+   "57-27"
+  ],
+  "f": "What is the stridor in a supraglottic haematoma after trauma?",
+  "a": "Inspiratory",
+  "w": "Supraglottic obstruction gives inspiratory stridor. Glottic and subglottic lesions give biphasic stridor, and tracheobronchial lesions give expiratory stridor.",
+  "h": "Higher the lesion, earlier the phase.",
+  "r": ""
+ },
+ {
+  "id": "57-f25",
+  "covers": [
+   "57-28",
+   "57-29"
+  ],
+  "f": "Worsening stridor, spreading emphysema, haemoptysis or an expanding neck swelling after laryngeal trauma: next step?",
+  "a": "Tracheostomy (with neck exploration if swelling is expanding)",
+  "w": "Surgical airway below the injury is safest because intubation through a fractured larynx is hazardous. Imaging comes after the airway is secure.",
+  "h": "Airway first, scan later.",
+  "x": "Do not transfuse, wait or intubate first.",
+  "r": ""
+ },
+ {
+  "id": "57-f26",
+  "covers": [
+   "57-30"
+  ],
+  "f": "What is the first priority in laryngeal injury?",
+  "a": "Tracheostomy to secure the airway",
+  "w": "Open reduction and mucosal repair follow, ideally within 3 to 5 days.",
+  "h": "Airway before repair.",
+  "r": ""
+ },
+ {
+  "id": "57-f27",
+  "covers": [
+   "57-31"
+  ],
+  "f": "What mainly guides monitoring of a laryngeal injury managed conservatively?",
+  "a": "Signs of respiratory distress: rising pulse, stridor, dyspnoea, falling oxygen saturation",
+  "w": "These signal the need for a tracheostomy.",
+  "r": ""
+ },
+ {
+  "id": "57-f28",
+  "covers": [
+   "57-32"
+  ],
+  "f": "Hoarseness a month after three weeks of intubation and ventilation: diagnosis?",
+  "a": "Intubation granuloma",
+  "w": "Prolonged intubation injures mucosa over the vocal processes of the arytenoids and granulation tissue forms there.",
+  "x": "Do not jump to cancer or nodules.",
+  "r": ""
+ },
+ {
+  "id": "57-f29",
+  "covers": [],
+  "f": "Which condition causes the 'thumb sign' and which causes the 'steeple sign', and in which view?",
+  "a": "Thumb sign: epiglottitis, lateral view. Steeple sign: croup, AP view",
+  "w": "This pair is commonly tested and easily swapped.",
+  "r": ""
+ }
+]

@@ -1,0 +1,1303 @@
+[
+ {
+  "cids": [
+   "C00239"
+  ],
+  "stem": "Arthropods belonging to class Insecta are:",
+  "options": {
+   "A": "House flies + ticks",
+   "B": "Bed bugs + mites",
+   "C": "Mosquitoes + cyclops",
+   "D": "Lice + rat fleas",
+   "E": "Itch mite + cyclops"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Lice and fleas are insects (three pairs of legs, body in head, thorax and abdomen). Ticks and mites are Arachnida and cyclops is a crustacean.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00434",
+   "C01227"
+  ],
+  "stem": "Which mode of transmission involves the passing of pathogens from an infected arthropod to its offspring, resulting in subsequent transmission to a human host?",
+  "options": {
+   "A": "Propagative transmission",
+   "B": "Cyclo-propagative transmission",
+   "C": "Cyclo-developmental transmission",
+   "D": "Transovarian transmission",
+   "E": "Trans-stadial transmission"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In transovarian transmission the pathogen passes from the female arthropod into her eggs, so the next generation is born infected (e.g. ticks, mites in scrub typhus). Trans-stadial transmission is passage from one developmental stage to the next within the same arthropod.",
+  "key_note": "One paper's pen mark was on B (Cyclo-propagative); the printed key and correct answer is D.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00734"
+  ],
+  "stem": "When the disease agent undergoes no cyclical change but multiplies in the body of the vector, such as plague bacilli in rat fleas, this type of transmission is called:",
+  "options": {
+   "A": "Cyclo-developmental",
+   "B": "Cyclo-propagative",
+   "C": "Direct contact",
+   "D": "Mechanical",
+   "E": "Propagative"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Propagative transmission means simple multiplication without change in form (plague bacilli in fleas, viruses in mosquitoes). Cyclo-propagative involves both change and multiplication (malaria), and cyclo-developmental involves change without multiplication (filaria).",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01646"
+  ],
+  "stem": "The period of time necessary for development of the disease agent in the arthropod, to become infective for human beings, is called:",
+  "options": {
+   "A": "Incubation period",
+   "B": "Infective period",
+   "C": "Generation time",
+   "D": "Extrinsic incubation period",
+   "E": "Period of communicability"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The extrinsic incubation period is the time the agent needs inside the vector before the vector can transmit it (e.g. 10-14 days for malaria in Anopheles). The incubation period proper refers to development in the human host.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00245"
+  ],
+  "stem": "Flower pots, discarded tins and broken bottles are typical breeding places of which mosquito?",
+  "options": {
+   "A": "Anopheles mosquito",
+   "B": "Culex mosquito",
+   "C": "Mansonia mosquito",
+   "D": "Culex and Mansonia mosquitoes",
+   "E": "Aedes mosquito"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Aedes aegypti breeds in small collections of clean water in artificial containers around houses. Anopheles prefers clean natural water, Culex dirty polluted water and Mansonia water with aquatic plants such as Pistia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01293"
+  ],
+  "stem": "What is the maximum Aedes aegypti House Index recommended by WHO to prevent yellow fever outbreaks?",
+  "options": {
+   "A": "0.5%",
+   "B": "1%",
+   "C": "2%",
+   "D": "5%",
+   "E": "10%"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The Aedes aegypti House Index (percentage of houses with larvae) should be kept below 1% in areas at risk, so that yellow fever and dengue cannot spread.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01433"
+  ],
+  "stem": "Aedes aegypti mosquito acts as a vector for:",
+  "options": {
+   "A": "Japanese encephalitis",
+   "B": "Zika virus disease",
+   "C": "Crimean-Congo haemorrhagic fever",
+   "D": "Epidemic typhus",
+   "E": "Onchocerciasis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Aedes transmits dengue, chikungunya, yellow fever and Zika. Japanese encephalitis is spread by Culex, Congo fever by hard ticks, epidemic typhus by lice and onchocerciasis by blackflies.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Stem lightly corrected: the 'tiger mosquito' is strictly Aedes albopictus.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01334"
+  ],
+  "stem": "The vector responsible for transmission of Wuchereria bancrofti, the commonest cause of lymphatic filariasis in South Asia, is primarily which mosquito?",
+  "options": {
+   "A": "Aedes aegypti",
+   "B": "Anopheles stephensi",
+   "C": "Culex quinquefasciatus",
+   "D": "Mansonia species",
+   "E": "Anopheles culicifacies"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Culex quinquefasciatus, which breeds in dirty, polluted water, is the main vector of bancroftian filariasis in urban and semi-urban South Asia. Mansonia transmits Brugia malayi.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01203"
+  ],
+  "stem": "In a rural community endemic for lymphatic filariasis, mosquitoes breed freely in stagnant water and many people sleep without bed nets. Which is the most effective intervention to prevent transmission at household level?",
+  "options": {
+   "A": "Consistent use of insecticide-treated bed nets, especially at night",
+   "B": "Treating only symptomatic patients with DEC",
+   "C": "Improving latrine coverage to stop faecal-oral spread",
+   "D": "Isolation of patients with elephantiasis",
+   "E": "Boiling drinking water"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The Culex vector bites at night, matching the nocturnal periodicity of microfilariae, so insecticide-treated nets cut man-vector contact. Filariasis is not faecal-oral or water-borne, and isolating chronic patients does not stop transmission.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00238"
+  ],
+  "stem": "The use of larvicide is classed as which type of vector control measure?",
+  "options": {
+   "A": "Environmental control",
+   "B": "Repellent",
+   "C": "Biological control",
+   "D": "Radiological control",
+   "E": "Sanitation control"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Larviciding is an anti-larval measure; anti-larval measures comprise environmental control (source reduction), chemical control (larvicides) and biological control (larvivorous fish). Repellents act on adults and biological control uses living agents, not chemicals.",
+  "key_note": "Question is flawed: larviciding is strictly chemical control, which is not offered; the paper's key A (grouping it with environmental anti-larval measures) is kept as the best available option.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00731"
+  ],
+  "stem": "Paris green is used as:",
+  "options": {
+   "A": "Repellent",
+   "B": "Anti-adult measure",
+   "C": "Anti-larval measure",
+   "D": "Residual spray",
+   "E": "Space spray"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Paris green (copper aceto-arsenite) is a stomach poison for Anopheles larvae, which feed at the water surface. It is a classical anti-larval agent, not used against adults.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01060"
+  ],
+  "stem": "Many types of insecticides are used to control vectors. Which one of the following is a stomach poison?",
+  "options": {
+   "A": "Mineral oil",
+   "B": "Paris green",
+   "C": "Rotenone",
+   "D": "Pyrethrum",
+   "E": "DDT (dichloro-diphenyl-trichloroethane)"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Paris green kills larvae after it is ingested, so it is a stomach poison. Pyrethrum and DDT are contact poisons, and mineral oil kills larvae by suffocation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01059"
+  ],
+  "stem": "Different insecticides kill insects at different stages of the life cycle. Ovicides kill insects at which stage?",
+  "options": {
+   "A": "Ovary of insect",
+   "B": "Larvae of insect",
+   "C": "Pupa of insect",
+   "D": "Eggs of insect",
+   "E": "Trophozoites"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Ovicides destroy the eggs (ova) of insects, larvicides the larvae and adulticides the adults.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01584"
+  ],
+  "stem": "Which one of the following is the least toxic organochlorine insecticide for human beings?",
+  "options": {
+   "A": "DDT",
+   "B": "HCH",
+   "C": "Dieldrin",
+   "D": "Aldrin",
+   "E": "Chlordane"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Among chlorinated hydrocarbons, DDT has the lowest acute toxicity to man; dieldrin and aldrin are the most toxic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01136"
+  ],
+  "stem": "The most effective method for controlling vector-borne diseases in urban settings is:",
+  "options": {
+   "A": "Improving drainage and waste disposal",
+   "B": "Mass drug administration",
+   "C": "Isolation of patients",
+   "D": "Use of antibiotics",
+   "E": "Health education alone"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Environmental control (drainage, safe water storage and solid waste disposal) removes the breeding places of Aedes and Culex and gives lasting control. Drugs and isolation act on the human reservoir and do not reduce vector density.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00241",
+   "C01010"
+  ],
+  "stem": "House flies are considered an index of insanitation. The diseases spread by house flies are:",
+  "options": {
+   "A": "Cholera + yellow fever",
+   "B": "Sleeping sickness + malaria",
+   "C": "Diarrhoea + dysentery",
+   "D": "Leishmaniasis + cholera",
+   "E": "Dengue fever + amoebiasis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "House flies mechanically carry faecal pathogens, causing diarrhoea, dysentery, typhoid, cholera and amoebiasis. Each other pair includes a disease spread by a biting vector (mosquito, tsetse or sandfly).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00953"
+  ],
+  "stem": "How many eggs does a female house fly lay at one time?",
+  "options": {
+   "A": "100 to 120",
+   "B": "120 to 150",
+   "C": "150 to 250",
+   "D": "300 to 600",
+   "E": "600 to 900"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A female house fly lays about 120-150 eggs per batch, usually in decaying organic matter and manure, and several batches in her lifetime.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01432"
+  ],
+  "stem": "Which of the following provides the most effective and long-lasting control of house flies?",
+  "options": {
+   "A": "DDT powder",
+   "B": "Diazinon spray",
+   "C": "Fly paper",
+   "D": "Improved sanitation",
+   "E": "Pyrethroid space spray"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Environmental sanitation (proper refuse and excreta disposal) removes fly breeding places and gives permanent control. Insecticides give only temporary relief and flies quickly develop resistance.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00428"
+  ],
+  "stem": "During an outbreak of gastrointestinal infections, house flies are seen near waste disposal sites. What should be prioritised to reduce the infection risk?",
+  "options": {
+   "A": "Educating the community on the life cycle of house flies",
+   "B": "Promoting hand washing after handling food",
+   "C": "Implementing proper waste management practices",
+   "D": "Distributing fly traps to households",
+   "E": "Conducting community clean-up campaigns"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "House flies breed in garbage and organic waste, so proper waste management removes the source and is the most effective priority. Traps and one-off clean-ups give only short-term reduction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00732",
+   "C00822",
+   "C00433"
+  ],
+  "stem": "Leishmaniasis is a vector-borne disease transmitted by:",
+  "options": {
+   "A": "Black fly",
+   "B": "House fly",
+   "C": "Mosquito",
+   "D": "Sandfly",
+   "E": "Tsetse fly"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Leishmaniasis (kala-azar and oriental sore) is transmitted by the bite of the female Phlebotomus sandfly. Blackflies transmit onchocerciasis and tsetse flies sleeping sickness.",
+  "key_note": "One paper's pen mark was on Tsetse fly; the printed keys and correct answer are Sandfly.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00430",
+   "C01064"
+  ],
+  "stem": "A coastal community experiences an outbreak of skin lesions and ulcers following sandfly bites. Which vector-borne disease is most likely?",
+  "options": {
+   "A": "Chikungunya",
+   "B": "Dengue fever",
+   "C": "Leishmaniasis",
+   "D": "Malaria",
+   "E": "Yellow fever"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Sandflies transmit cutaneous leishmaniasis, which produces chronic non-healing skin ulcers (oriental sore). The other options are mosquito-borne and do not cause ulcers.",
+  "key_note": "One paper's pen mark was on E (Yellow fever); the printed key and correct answer is C.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00823"
+  ],
+  "stem": "How many main clinical types of leishmaniasis are there?",
+  "options": {
+   "A": "One",
+   "B": "Two",
+   "C": "Three",
+   "D": "Four",
+   "E": "Five"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The three main forms are visceral (kala-azar), cutaneous (oriental sore) and mucocutaneous leishmaniasis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01169"
+  ],
+  "stem": "A patient from an endemic region has fever, massive splenomegaly and pancytopenia. Bone marrow shows macrophages containing small non-flagellated organisms. The infective stage, the promastigote, is injected by the sandfly. How does the parasite establish infection inside the human host?",
+  "options": {
+   "A": "Promastigotes directly invade macrophages and transform into amastigotes",
+   "B": "Promastigotes multiply in the bloodstream before entering liver cells",
+   "C": "Neutrophils phagocytose promastigotes and are then engulfed by macrophages, where promastigotes become amastigotes",
+   "D": "Amastigotes are injected by the sandfly and directly infect spleen cells",
+   "E": "The parasite remains in the skin at the bite site, causing a local ulcer"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Neutrophils arriving at the bite site take up promastigotes first and are then ingested by macrophages (the 'Trojan horse' route), where the parasites change into amastigotes and multiply. Either way the final home is the macrophage, and the sandfly injects promastigotes, not amastigotes.",
+  "key_note": "Option A is the simpler older textbook description; the source key C reflects the current neutrophil 'Trojan horse' mechanism and is kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01431"
+  ],
+  "stem": "Which of the following arthropods acts as a vector for sleeping sickness?",
+  "options": {
+   "A": "Aedes aegypti mosquito",
+   "B": "Anopheles mosquito",
+   "C": "House fly",
+   "D": "Sand fly",
+   "E": "Tsetse fly"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "African trypanosomiasis (sleeping sickness) is transmitted by the tsetse fly (Glossina). Sandflies transmit leishmaniasis.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01191",
+   "C01174",
+   "C01184",
+   "C01193"
+  ],
+  "stem": "A medical volunteer in sub-Saharan Africa sees patients with fever, severe headache, daytime sleepiness and posterior cervical lymphadenopathy (Winterbottom's sign). The parasite is transmitted by an insect vector. Which vector control strategy would be MOST effective in reducing transmission?",
+  "options": {
+   "A": "Use of DEET-based mosquito repellents",
+   "B": "Spraying stagnant water bodies with larvicides",
+   "C": "Wearing protective clothing and using insecticide-treated traps",
+   "D": "Mass chemoprophylaxis with doxycycline",
+   "E": "Rodent extermination in urban areas"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Sleeping sickness is spread by the day-biting tsetse fly, which is attracted to dark moving objects and is controlled by protective light-coloured clothing and insecticide-treated traps or targets. Tsetse flies deposit larvae in soil, not water, so larviciding is useless.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00885"
+  ],
+  "stem": "Lice get their nutrition from:",
+  "options": {
+   "A": "Human hair",
+   "B": "Human body fluids",
+   "C": "Human saliva",
+   "D": "Blood",
+   "E": "Human skin"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Lice are obligate blood-sucking ectoparasites; both sexes feed on human blood several times a day.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01430"
+  ],
+  "stem": "Lice act as a vector for transmission of:",
+  "options": {
+   "A": "Brucellosis",
+   "B": "Chagas disease",
+   "C": "Endemic typhus",
+   "D": "Relapsing fever",
+   "E": "Scrub typhus"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The body louse transmits epidemic typhus, epidemic relapsing fever and trench fever. Endemic typhus is spread by the rat flea, scrub typhus by trombiculid mites and Chagas disease by reduviid bugs.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01583"
+  ],
+  "stem": "Which one of the following statements is NOT true regarding lice?",
+  "options": {
+   "A": "Lice belong to phylum Arthropoda",
+   "B": "They undergo incomplete metamorphosis",
+   "C": "Pediculosis is a viral disease transmitted by the bite of a body louse",
+   "D": "Relapsing fever occurs when an infected louse is crushed on the skin",
+   "E": "Dusting powder containing 10% DDT is effective for pediculosis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Pediculosis is simply infestation with lice, not a viral disease. Lice develop egg, nymph and adult (incomplete metamorphosis), and relapsing fever follows crushing an infected louse into the skin.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00586"
+  ],
+  "stem": "A mother notices her 3-year-old boy, recently admitted to playgroup, scratching his scalp for a week. While combing his hair she sees small white ovoid nits. The most effective treatment is a topical solution containing:",
+  "options": {
+   "A": "0.5% Malathion",
+   "B": "DDT",
+   "C": "HCH",
+   "D": "Mineral oil",
+   "E": "Paris green"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Head lice are treated with topical 0.5% malathion (or 1% permethrin) lotion, which kills lice and eggs. DDT and HCH are no longer used on the scalp because of toxicity and resistance, and Paris green is a larvicide.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01186",
+   "C01188"
+  ],
+  "stem": "A 10-year-old child has intense scalp itching for two weeks; nits are attached to the hair shafts and live lice are seen (Pediculus humanus capitis). What is the most significant medical concern with untreated head lice infestation?",
+  "options": {
+   "A": "Transmission of Rickettsia prowazekii (epidemic typhus)",
+   "B": "Chronic anaemia due to blood loss",
+   "C": "Secondary bacterial infection (impetigo)",
+   "D": "Scalp abscess requiring surgical drainage",
+   "E": "Transmission of plague"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Scratching causes excoriations that become infected with Staphylococcus aureus or Streptococcus pyogenes (impetigo, pyoderma). Epidemic typhus is transmitted by the body louse, not the head louse, and anaemia from head lice is rare.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01011"
+  ],
+  "stem": "Which one of the following vectors transmits scrub typhus?",
+  "options": {
+   "A": "Louse",
+   "B": "Flea",
+   "C": "Mite",
+   "D": "Ticks",
+   "E": "Mosquito"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Scrub typhus (Orientia tsutsugamushi) is transmitted by the larva (chigger) of the trombiculid mite.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00735"
+  ],
+  "stem": "Relapsing fever is caused by Borrelia. Which of the following is a vector for this disease?",
+  "options": {
+   "A": "Hard tick",
+   "B": "Sand flea",
+   "C": "Soft tick",
+   "D": "Trombiculid mite",
+   "E": "Tsetse fly"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Endemic relapsing fever is transmitted by soft ticks (Ornithodoros) and epidemic relapsing fever by the body louse. Hard ticks transmit tick typhus and KFD, mites transmit scrub typhus.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00533",
+   "C00733"
+  ],
+  "stem": "A mother brings her infant with severe itching and restlessness at night. Examination shows burrows and vesicles, especially on the sides of the fingers and finger webs. What is the most likely diagnosis?",
+  "options": {
+   "A": "Scabies",
+   "B": "Insect bite",
+   "C": "Roundworm",
+   "D": "Ringworm",
+   "E": "Onchocerciasis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Nocturnal itching with burrows in the finger webs is diagnostic of scabies caused by the itch mite Sarcoptes scabiei. Ringworm is a fungal infection with annular scaly patches.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00867"
+  ],
+  "stem": "Where in the skin does the scabies mite live?",
+  "options": {
+   "A": "Hair follicles",
+   "B": "Sub-epidermal",
+   "C": "Stratum corneum",
+   "D": "Throughout the skin layers",
+   "E": "Skin folds"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The female Sarcoptes scabiei burrows within the stratum corneum, where she lays her eggs. Skin folds and finger webs describe where lesions are distributed, not the layer the mite inhabits.",
+  "key_note": "The paper key marked E (Skin folds); correct is C: the mite burrows in the stratum corneum, and skin folds only describe the distribution of lesions.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00868"
+  ],
+  "stem": "In a person never infested with scabies before, how long after infestation do symptoms typically begin?",
+  "options": {
+   "A": "1 week",
+   "B": "3 months",
+   "C": "2-6 weeks",
+   "D": "4-6 months",
+   "E": "A few days to several weeks"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In a first infestation symptoms appear after 2-6 weeks, the time needed to develop hypersensitivity to the mite. On reinfestation itching starts within 1-4 days because the person is already sensitised.",
+  "key_note": "The paper key marked E (A few days to several weeks), which matches the general incubation period of 1-2 days to 2 weeks in Excel; but this stem asks about a first infestation, for which the standard figure is 2-6 weeks (a few days applies to reinfestation), so C.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01185",
+   "C01189"
+  ],
+  "stem": "A 32-year-old man returns from a refugee camp with intense night-time itching for three weeks, linear burrows and papules in the web spaces, wrists and axillae. He was treated with topical permethrin but symptoms persist two weeks later. What is the most likely reason for treatment failure?",
+  "options": {
+   "A": "Incorrect application of permethrin (e.g. washed off too soon)",
+   "B": "True biological resistance of Sarcoptes scabiei to permethrin",
+   "C": "Primary misdiagnosis (e.g. severe eczema)",
+   "D": "Reinfestation from untreated close contacts",
+   "E": "Inadequate dose of oral antihistamines"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The commonest cause of apparent failure is reinfestation (ping-pong) from household and close contacts who were not treated at the same time. Permethrin resistance is rare, so all contacts should be treated together.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00412",
+   "C00780",
+   "C01042",
+   "C01288"
+  ],
+  "stem": "Snails act as intermediate hosts for many diseases. Which of the following is a snail-borne parasitic disease?",
+  "options": {
+   "A": "Hydatid disease",
+   "B": "Thread worm",
+   "C": "Fish tape worm",
+   "D": "Hook worm",
+   "E": "Schistosomiasis"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Schistosome eggs hatch in fresh water and develop in freshwater snails, which release cercariae that penetrate human skin. Hydatid disease comes from dogs, fish tapeworm uses cyclops and fish, and threadworm and hookworm need no intermediate host.",
+  "key_note": "One paper's pen mark was on A (Hydatid disease); all printed keys and the correct answer are Schistosomiasis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00240"
+  ],
+  "stem": "The causative agent of amoebiasis is:",
+  "options": {
+   "A": "Ascaris lumbricoides",
+   "B": "Entamoeba histolytica",
+   "C": "Necator americanus",
+   "D": "Dracunculus medinensis",
+   "E": "Ancylostoma duodenale"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Amoebiasis is caused by the protozoon Entamoeba histolytica, acquired by ingesting cysts in faecally contaminated food or water. The other options are helminths.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01190",
+   "C01173",
+   "C01183"
+  ],
+  "stem": "In a flood-affected area of rural Sindh, a medical team reports a spike in bloody diarrhoea, abdominal cramps and fever. Most patients use open wells or hand pumps for drinking water, and stool microscopy shows trophozoites with ingested RBCs. Which public health intervention would be MOST effective in preventing further transmission?",
+  "options": {
+   "A": "Distribution of oral metronidazole to affected households",
+   "B": "Mass deworming with albendazole",
+   "C": "Chlorination of water sources and promoting hand hygiene",
+   "D": "Vector control using insecticide-treated nets",
+   "E": "Isolation of symptomatic individuals"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Trophozoites with ingested RBCs indicate Entamoeba histolytica, spread by the faecal-oral route, so safe water and hand hygiene break transmission. Metronidazole treats cases but does not prevent spread, and the disease is not vector-borne.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01049"
+  ],
+  "stem": "The incubation period of Giardia infection in human beings is generally:",
+  "options": {
+   "A": "3 days",
+   "B": "1 week",
+   "C": "2 weeks",
+   "D": "4 weeks",
+   "E": "4-6 weeks"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Giardiasis usually appears about 1-2 weeks (average 7 days) after ingesting cysts, presenting with greasy, foul-smelling diarrhoea and bloating.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00875"
+  ],
+  "stem": "Which parasite is transmitted sexually?",
+  "options": {
+   "A": "Trichomonas vaginalis",
+   "B": "Ascaris lumbricoides",
+   "C": "Giardia lamblia",
+   "D": "Entamoeba histolytica",
+   "E": "Taenia solium"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Trichomonas vaginalis is a flagellate transmitted by sexual intercourse, causing vaginitis with frothy greenish discharge. The others are transmitted by the faecal-oral route or by food.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01192",
+   "C01175",
+   "C01194"
+  ],
+  "stem": "At a reproductive health camp in a peri-urban slum, a 28-year-old woman complains of vaginal itching and frothy greenish discharge. Microscopy shows motile flagellated organisms. Her partner is asymptomatic. Which public health measure is MOST appropriate to prevent reinfection?",
+  "options": {
+   "A": "Sexual health education and simultaneous treatment of partners",
+   "B": "Mass vaccination",
+   "C": "Vector eradication programmes",
+   "D": "Boiling of drinking water",
+   "E": "Distribution of iron supplements"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Trichomoniasis is sexually transmitted and men are often asymptomatic carriers, so both partners must be treated at the same time to stop ping-pong reinfection. There is no vaccine and the infection is neither vector-borne nor water-borne.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00873"
+  ],
+  "stem": "Congenitally transmitted parasitic infection is caused by:",
+  "options": {
+   "A": "Ascaris lumbricoides",
+   "B": "Toxoplasma gondii",
+   "C": "Trichuris trichiura",
+   "D": "Entamoeba histolytica",
+   "E": "Taenia solium"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Toxoplasma gondii crosses the placenta when a woman acquires primary infection in pregnancy, causing congenital toxoplasmosis. The others are acquired after birth by ingestion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01176",
+   "C01195"
+  ],
+  "stem": "A pregnant woman is IgG and IgM negative for Toxoplasma (not immune). She lives on a farm with cats, gardens and eats cured meat. What is the most appropriate advice to prevent primary infection?",
+  "options": {
+   "A": "Take spiramycin prophylaxis throughout pregnancy",
+   "B": "Wash vegetables thoroughly, cook meat to safe temperatures and avoid cleaning cat litter",
+   "C": "Receive toxoplasma vaccine before the third trimester",
+   "D": "Avoid all contact with dogs and cattle",
+   "E": "Repeat serology only after delivery"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Primary infection comes from oocysts in cat faeces and soil, tissue cysts in undercooked or cured meat, and contaminated produce, so hygiene and food safety advice prevents it. There is no human vaccine, and spiramycin is used only after maternal infection is diagnosed.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01196"
+  ],
+  "stem": "A 6-year-old boy has blurred vision and poor vision in dim light, with bilateral chorioretinal scars; he was treated for seizures in infancy. His mother had a flu-like illness in early pregnancy. What is the most likely explanation and the best public health measure?",
+  "options": {
+   "A": "Congenital toxoplasmosis from maternal infection in pregnancy; strengthen antenatal screening and food safety education",
+   "B": "Acquired toxoplasmosis in childhood; deworm school children",
+   "C": "Congenital CMV infection; give hepatitis B vaccine at birth",
+   "D": "Vitamin A deficiency; give vitamin A supplementation",
+   "E": "Congenital rubella; give MMR to the child"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Chorioretinitis, seizures (from intracranial calcification) and hydrocephalus form the classic triad of congenital toxoplasmosis after primary maternal infection. Prevention relies on antenatal education about food hygiene and cat faeces, and screening where available.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01200",
+   "C01166"
+  ],
+  "stem": "In a malaria-endemic area a blood film shows ring-shaped parasites in RBCs. Which stage is injected by the mosquito, and which stage is detected on the peripheral smear for diagnosis?",
+  "options": {
+   "A": "Merozoite injected; gametocyte detected",
+   "B": "Sporozoite injected; trophozoite detected",
+   "C": "Gametocyte injected; sporozoite detected",
+   "D": "Hypnozoite injected; merozoite detected",
+   "E": "Ookinete injected; schizont detected"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The female Anopheles injects sporozoites, which go to the liver; ring forms seen in red cells are early trophozoites. Gametocytes are the stage taken up by the mosquito.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00971"
+  ],
+  "stem": "What is the term for an organism living inside a host and obtaining nutrients at the host's expense?",
+  "options": {
+   "A": "Symbiosis",
+   "B": "Commensalism",
+   "C": "Parasitism",
+   "D": "Mutualism",
+   "E": "Dependence"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Parasitism is an association in which one organism benefits at the expense of the host. In commensalism one benefits without harming the other, and in mutualism both benefit.",
+  "key_note": "The paper's handwritten letter was read as E (Dependence); correct is C: this is the definition of parasitism.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00641"
+  ],
+  "stem": "Ascaris lumbricoides, the large roundworm, grows up to 35 cm long. The only reservoir of Ascaris lumbricoides is:",
+  "options": {
+   "A": "Dogs",
+   "B": "Cattle",
+   "C": "Man",
+   "D": "Birds",
+   "E": "Fish"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Man is the only host and reservoir of A. lumbricoides; infection follows ingestion of embryonated eggs from faecally contaminated soil or food, and there is no intermediate host.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00869"
+  ],
+  "stem": "Each of the following statements about Ascaris lumbricoides is correct EXCEPT:",
+  "options": {
+   "A": "A. lumbricoides can cause pneumonia",
+   "B": "A. lumbricoides is one of the largest nematodes",
+   "C": "A. lumbricoides is transmitted by ingestion of eggs",
+   "D": "Both dogs and cats are intermediate hosts of A. lumbricoides",
+   "E": "A. lumbricoides lives in the small intestine"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Ascaris has no intermediate host; man is infected directly by swallowing eggs. Larval migration through the lungs causes Loeffler's pneumonitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00970"
+  ],
+  "stem": "Which parasitic worm is commonly transmitted by ingestion of contaminated food or water and grows into adult worms in the human intestine?",
+  "options": {
+   "A": "Hookworm",
+   "B": "Schistosome",
+   "C": "Ascaris",
+   "D": "Trichinella",
+   "E": "Tapeworm"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Ascaris eggs are swallowed with contaminated food or water and the adults live in the small intestine. Hookworm and schistosome larvae penetrate skin, and Trichinella is acquired from meat with its larvae encysting in muscle.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00870"
+  ],
+  "stem": "Pigs, dogs or cattle are sources of human infection with each of the following parasites EXCEPT:",
+  "options": {
+   "A": "Echinococcus",
+   "B": "Taenia solium",
+   "C": "Taenia saginata",
+   "D": "Ascaris lumbricoides",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Echinococcus comes from dogs, T. solium from pigs and T. saginata from cattle, whereas Ascaris lumbricoides has man as its only host.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00414",
+   "C01394",
+   "C00614"
+  ],
+  "stem": "A child complains of frequent perianal itching, especially at night. What is the most likely cause?",
+  "options": {
+   "A": "Ascaris lumbricoides",
+   "B": "Entamoeba histolytica",
+   "C": "Enterobius vermicularis",
+   "D": "Giardia lamblia",
+   "E": "Strongyloides stercoralis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The female pinworm (Enterobius vermicularis) migrates out at night to lay eggs on the perianal skin, causing nocturnal pruritus ani. Scratching leads to autoinfection and spread within families.",
+  "key_note": "One paper's pen mark was on Entamoeba histolytica and another paper marked Ancylostomiasis in red; the printed keys and correct answer are Enterobius vermicularis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01217"
+  ],
+  "stem": "A 5-year-old child has intense perianal itching, mainly at night. The cellophane tape (Scotch tape) test is planned to diagnose Enterobius vermicularis. When must the test be performed for the highest diagnostic yield?",
+  "options": {
+   "A": "Immediately after the child bathes or defecates",
+   "B": "Late at night, just before the child sleeps",
+   "C": "Early morning, immediately on waking, before bathing or defecating",
+   "D": "Any time during the day when the child complains of itching",
+   "E": "Two hours after the evening meal"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Females lay eggs on the perianal skin during the night, so the tape is applied first thing in the morning before washing or defecation removes the eggs. Eggs are rarely found in stool.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00862"
+  ],
+  "stem": "A 13-year-old boy presents with a prolapsed rectum. Small whip-like worms are attached to the rectal mucosa and stool shows barrel-shaped eggs with bipolar plugs. What is the most likely cause?",
+  "options": {
+   "A": "Enterobius vermicularis",
+   "B": "Trichuris trichiura",
+   "C": "Echinococcus granulosus",
+   "D": "Giardia lamblia",
+   "E": "Ascaris lumbricoides"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Trichuris trichiura (whipworm) has barrel or lemon-shaped eggs with bipolar plugs, and heavy infection in children causes rectal prolapse.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00874"
+  ],
+  "stem": "Hookworm infection leads to deficiency of:",
+  "options": {
+   "A": "Vitamin A",
+   "B": "Vitamin B12",
+   "C": "Iron",
+   "D": "Folic acid",
+   "E": "Magnesium"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Hookworms suck blood from the intestinal mucosa (about 0.2 ml per worm per day for Ancylostoma), causing chronic blood loss and iron deficiency anaemia. Vitamin B12 deficiency is linked to the fish tapeworm.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00242"
+  ],
+  "stem": "Which infection is acquired by ingestion of undercooked beef?",
+  "options": {
+   "A": "Taeniasis",
+   "B": "Filariasis",
+   "C": "Amoebiasis",
+   "D": "Rabies",
+   "E": "Plague"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Taenia saginata (beef tapeworm) is acquired by eating raw or undercooked beef containing cysticerci.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00636"
+  ],
+  "stem": "An elderly man has had nausea, vomiting and abdominal pain for a day. He previously passed a segmented worm in his stool and has epilepsy. He eats pork as his main source of protein. The parasite passed in stool is:",
+  "options": {
+   "A": "Ancylostoma duodenale",
+   "B": "Ascaris lumbricoides",
+   "C": "Taenia solium",
+   "D": "Taenia saginata",
+   "E": "Enterobius vermicularis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Segmented proglottids in stool plus pork consumption point to Taenia solium; its eggs can cause cysticercosis of the brain, a common cause of epilepsy. T. saginata comes from beef and does not cause cysticercosis.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00884"
+  ],
+  "stem": "The causative agent of hydatid disease is:",
+  "options": {
+   "A": "Anthrax",
+   "B": "Brucellosis",
+   "C": "Tetanus",
+   "D": "Echinococcus granulosus",
+   "E": "Rabies"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Hydatid disease is caused by the larval stage of the dog tapeworm Echinococcus granulosus; man is infected by swallowing eggs from dog faeces.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01224"
+  ],
+  "stem": "A 40-year-old shepherd who works closely with sheep and dogs has abdominal discomfort for months and right upper quadrant tenderness. Ultrasound shows multiple cystic lesions in the liver. This disease is caused by the larval stage of which parasite?",
+  "options": {
+   "A": "Taenia solium",
+   "B": "Echinococcus granulosus",
+   "C": "Toxoplasma gondii",
+   "D": "Trichinella spiralis",
+   "E": "Plasmodium vivax"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cystic echinococcosis: the dog is the definitive host, sheep the intermediate host and man an accidental intermediate host, with the liver the commonest site of hydatid cysts.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01397"
+  ],
+  "stem": "A 30-year-old shepherd has a cystic liver lesion, and serology confirms Echinococcus granulosus infection. What is the most likely content of the cyst?",
+  "options": {
+   "A": "Blood-filled structures with multiple internal clots",
+   "B": "Calcified mass with minimal fluid inside",
+   "C": "Clear fluid with multiple fluid-filled structures",
+   "D": "Purulent fluid with fibrinous debris",
+   "E": "Solid mass with granulation tissue"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A hydatid cyst contains clear, colourless fluid with daughter cysts and hydatid sand (brood capsules and scolices). Spillage of this fluid can cause anaphylaxis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00736"
+  ],
+  "stem": "Man is the definitive host and the mosquito the intermediate host in:",
+  "options": {
+   "A": "Malaria",
+   "B": "Filariasis",
+   "C": "Japanese encephalitis",
+   "D": "Dengue",
+   "E": "Leishmaniasis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "In filariasis adult worms mature and mate in man (definitive host) and microfilariae develop in the mosquito (intermediate host). In malaria the reverse is true: sexual reproduction occurs in the mosquito, so man is the intermediate host.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01172",
+   "C01202"
+  ],
+  "stem": "Patient A from an urban area in South Asia has chronic scrotal swelling with thickened skin (hydrocele and elephantiasis). Patient B from rural Southeast Asia has recurrent lymphangitis and unilateral lower limb swelling without genital involvement. Which feature is more characteristic of Wuchereria bancrofti than Brugia malayi?",
+  "options": {
+   "A": "Recurrent lymphangitis of the lower limbs",
+   "B": "Nocturnal periodicity of microfilariae",
+   "C": "Eosinophilia during the acute phase",
+   "D": "Genital involvement, especially hydrocele",
+   "E": "Fever with painful inguinal lymph nodes"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "W. bancrofti involves the genital lymphatics, causing hydrocele and scrotal elephantiasis, while B. malayi rarely affects the genitals and mainly causes limb swelling below the knee. Lymphangitis, eosinophilia and nocturnal periodicity occur with both.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01331"
+  ],
+  "stem": "A 40-year-old man from a coastal village has painless swelling of the scrotum and legs, gradually increasing over a year; several villagers have similar symptoms. You suspect lymphatic filariasis. Which test is most appropriate to confirm the infection?",
+  "options": {
+   "A": "ELISA for detection of antibodies",
+   "B": "Nocturnal peripheral blood smear for microfilariae",
+   "C": "Rapid immunochromatographic card test (ICT)",
+   "D": "Stool microscopy for ova and parasites",
+   "E": "X-ray of the affected limb"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Demonstration of microfilariae in a night blood smear taken between 10 pm and 2 am is the classical confirmatory test. ICT for circulating filarial antigen is useful for surveys and day testing, and antibodies cannot separate past from current infection.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01201"
+  ],
+  "stem": "In an area of South Asia with high prevalence of lymphatic filariasis, community-wide mass drug administration (MDA) is planned. Which regimen is most appropriate according to WHO?",
+  "options": {
+   "A": "Annual single dose of DEC plus albendazole to the entire at-risk population for at least 5 years",
+   "B": "Single dose of DEC only to patients with elephantiasis",
+   "C": "Monthly albendazole to school children only",
+   "D": "Annual praziquantel to the entire population",
+   "E": "Six weeks of doxycycline for all residents"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "WHO's Global Programme to Eliminate Lymphatic Filariasis gives annual single-dose combinations to the whole at-risk population for at least 5 rounds: DEC plus albendazole in South Asia (or ivermectin plus albendazole where onchocerciasis is co-endemic). Treating only patients does not interrupt transmission.",
+  "key_note": "Options written by reviewer; not in the source paper. The source answer was ivermectin plus albendazole, which WHO uses mainly where onchocerciasis is co-endemic; DEC plus albendazole is the standard South Asian regimen.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01177",
+   "C01197"
+  ],
+  "stem": "A 28-year-old man returned from Egypt, where he swam in the Nile. He has fever, urticaria, cough, hepatosplenomegaly and eosinophilia (Katayama fever). Stool microscopy shows large oval eggs with a prominent lateral spine. What is the most likely organism?",
+  "options": {
+   "A": "Schistosoma haematobium",
+   "B": "Schistosoma mansoni",
+   "C": "Schistosoma japonicum",
+   "D": "Fasciola hepatica",
+   "E": "Clonorchis sinensis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "S. mansoni lives in mesenteric veins and passes eggs with a lateral spine in stool, causing intestinal and hepatosplenic disease. S. haematobium has terminal-spined eggs in urine, and S. japonicum eggs have only a small knob.",
+  "key_note": "Options written by reviewer; not in the source paper. The source stem said 'terminal spine', which contradicts its own answer S. mansoni, so the stem was corrected to lateral spine.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01199"
+  ],
+  "stem": "A 19-year-old man from Sudan has painless terminal haematuria and bladder wall thickening with calcification. Urine shows oval eggs with a terminal spine. Which long-term complication is most strongly associated with this condition?",
+  "options": {
+   "A": "Renal cell carcinoma",
+   "B": "Squamous cell carcinoma of the bladder",
+   "C": "Transitional cell carcinoma of the urethra",
+   "D": "Adenocarcinoma of the prostate",
+   "E": "Wilms tumour"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Chronic inflammation from Schistosoma haematobium eggs in the bladder wall leads to squamous metaplasia and squamous cell carcinoma of the bladder.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01332"
+  ],
+  "stem": "A 10-year-old boy from an endemic village has painless terminal haematuria. Stool is normal, but urine microscopy shows eggs with a terminal spine, and similar cases are reported in his school. What is the drug of choice for treating this condition in the community?",
+  "options": {
+   "A": "Albendazole",
+   "B": "Mebendazole",
+   "C": "Metronidazole",
+   "D": "Niclosamide",
+   "E": "Praziquantel"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Terminal-spined eggs in urine indicate S. haematobium, and praziquantel is the drug of choice for all schistosomes, used in school-based mass treatment. Albendazole and mebendazole treat intestinal nematodes and niclosamide tapeworms.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01198"
+  ],
+  "stem": "A 35-year-old woman from the Philippines has chronic cough, haemoptysis and chest pain. Chest X-ray shows cavitary lesions mimicking TB, and sputum shows operculated eggs. She often eats raw freshwater crabs. What is the most likely organism?",
+  "options": {
+   "A": "Fasciola hepatica",
+   "B": "Paragonimus westermani",
+   "C": "Schistosoma japonicum",
+   "D": "Clonorchis sinensis",
+   "E": "Mycobacterium tuberculosis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Paragonimus westermani, the lung fluke, is acquired by eating raw crabs or crayfish (second intermediate hosts) and passes operculated eggs in sputum. Fasciola comes from watercress and Clonorchis from raw fish.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00334"
+  ],
+  "stem": "In a community where house flies are abundant, several cases of gastrointestinal infection have been reported. What is the primary mechanism through which house flies contribute to disease transmission?",
+  "options": {
+   "A": "By causing painful bites",
+   "B": "By directly contacting infected individuals",
+   "C": "By transmitting malaria parasites",
+   "D": "By acting as intermediate hosts for tapeworms",
+   "E": "By contaminating food and surfaces with pathogens"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "House flies are mechanical vectors: they carry pathogens on their legs and body hairs and by vomiting and defecating on food, spreading typhoid, cholera, dysentery and diarrhoea. They do not bite.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01645"
+  ],
+  "stem": "When a disease agent undergoes cyclical change but does not multiply in the body of the vector, this process is called:",
+  "options": {
+   "A": "Cyclo-developmental transmission",
+   "B": "Cyclo-propagative transmission",
+   "C": "Incomplete metamorphosis",
+   "D": "Mechanical transmission",
+   "E": "Propagative transmission"
+  },
+  "answer": "A",
+  "explanation": "In cyclo-developmental transmission the agent develops but does not multiply in the vector, as with microfilariae in mosquitoes. In cyclo-propagative transmission it both develops and multiplies (malaria), and in propagative it only multiplies (plague in fleas).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00331"
+  ],
+  "stem": "What is the composition of Paris green?",
+  "options": {
+   "A": "Benzene hexachloride",
+   "B": "Benzyl benzoate",
+   "C": "Copper aceto-arsenite",
+   "D": "Dimethyl phthalate",
+   "E": "Methyl bromide"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Paris green is copper aceto-arsenite, a stomach poison used as an anopheline larvicide that is dusted on water surfaces. BHC is an organochlorine and dimethyl phthalate a repellent.",
+  "key_note": "",
+  "figure": ""
+ }
+]

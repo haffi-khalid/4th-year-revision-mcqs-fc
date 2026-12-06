@@ -1,0 +1,137 @@
+[
+ {
+  "id": "53-f1",
+  "f": "Postcricoid area belongs to which region?",
+  "a": "Hypopharynx.",
+  "w": "It is one of three subsites with the pyriform sinus and posterior pharyngeal wall.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.256",
+  "covers": [
+   "53-1"
+  ]
+ },
+ {
+  "id": "53-f2",
+  "f": "Classic predisposing factor for postcricoid carcinoma?",
+  "a": "Plummer-Vinson (Paterson-Kelly) syndrome with iron deficiency anaemia.",
+  "w": "Middle-aged women with dysphagia and a postcricoid web are at risk.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.288",
+  "covers": [
+   "53-2",
+   "53-3"
+  ]
+ },
+ {
+  "id": "53-f3",
+  "f": "Unilateral saliva pooling in the pyriform fossa with swollen arytenoid, dysphagia, neck node and otalgia: diagnosis?",
+  "a": "Squamous cell carcinoma of the pyriform sinus (hypopharyngeal carcinoma).",
+  "w": "It presents late with nodes; otalgia is via vagus and internal laryngeal nerve.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.288",
+  "covers": [
+   "53-4",
+   "53-5"
+  ]
+ },
+ {
+  "id": "53-f4",
+  "f": "Investigation to confirm a hypopharyngeal or tonsillar growth?",
+  "a": "Direct laryngoscopy with biopsy, or biopsy and histopathology.",
+  "w": "Tissue is needed; barium and CT stage the disease only.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.289",
+  "covers": [
+   "53-6",
+   "53-7"
+  ]
+ },
+ {
+  "id": "53-f5",
+  "f": "Surgery for advanced tonsil carcinoma invading bone?",
+  "a": "Commando operation (wide excision, hemimandibulectomy, neck dissection).",
+  "w": "Simple tonsillectomy only suits small superficial lesions.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.286",
+  "covers": [
+   "53-8"
+  ]
+ },
+ {
+  "id": "53-f6",
+  "f": "Where is Killian's dehiscence and what herniates there?",
+  "a": "In the posterior hypopharyngeal wall between thyropharyngeus and cricopharyngeus; Zenker's pouch herniates through it.",
+  "w": "It lies just above the cricopharyngeus.",
+  "h": "",
+  "x": "",
+  "c": "One key marked cricopharynx; the exam key is hypopharynx.",
+  "r": "Dhingra 6th ed, pdf p.289",
+  "covers": [
+   "53-9",
+   "53-10",
+   "53-11"
+  ]
+ },
+ {
+  "id": "53-f7",
+  "f": "Which part of the pharynx does a pharyngeal pouch arise from?",
+  "a": "Hypopharynx.",
+  "w": "It arises posteriorly and usually descends to the left of the neck.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.289",
+  "covers": [
+   "53-12"
+  ]
+ },
+ {
+  "id": "53-f8",
+  "f": "Elderly man with reducible gurgling left neck swelling and regurgitation of undigested food: diagnosis?",
+  "a": "Pharyngeal pouch.",
+  "w": "Carcinoma gives progressive dysphagia without a reducible swelling.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.289",
+  "covers": [
+   "53-13"
+  ]
+ },
+ {
+  "id": "53-f9",
+  "f": "First investigation for suspected pharyngeal pouch?",
+  "a": "Barium swallow.",
+  "w": "It shows size and level; blind endoscopy risks perforation.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.290",
+  "covers": [
+   "53-14"
+  ]
+ },
+ {
+  "id": "53-f10",
+  "f": "What is Dohlman's procedure used for?",
+  "a": "Pharyngeal pouch.",
+  "w": "The wall between the pouch and oesophagus is divided endoscopically by diathermy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.290",
+  "covers": [
+   "53-15"
+  ]
+ }
+]

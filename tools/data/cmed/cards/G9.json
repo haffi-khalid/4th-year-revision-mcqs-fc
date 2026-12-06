@@ -1,0 +1,76 @@
+[
+ {
+  "id": "G9-f1",
+  "f": "Which is NOT a constituent of snake venom?",
+  "a": "Transaminase",
+  "w": "Venom contains proteinases, phospholipase A2, hyaluronidase, nucleases and cholinesterase.",
+  "r": "Excel Community Medicine, pdf p.124",
+  "covers": [
+   "G9-1"
+  ]
+ },
+ {
+  "id": "G9-f2",
+  "f": "Bite with oozing blood, swelling and ecchymosis. Which snake?",
+  "a": "Viper",
+  "w": "Vasculotoxic venom. Cobra and krait are neurotoxic, sea snakes myotoxic.",
+  "r": "Excel Community Medicine, pdf p.124",
+  "covers": [
+   "G9-2"
+  ]
+ },
+ {
+  "id": "G9-f3",
+  "f": "Ptosis, dysphagia and respiratory failure after a snakebite. Venom type?",
+  "a": "Neurotoxic (elapids: cobra, krait)",
+  "w": "Neuromuscular block; cobra death is from respiratory muscle paralysis.",
+  "x": "Blaming internal haemorrhage or renal failure, which are viper effects.",
+  "r": "Excel Community Medicine, pdf p.124",
+  "covers": [
+   "G9-3",
+   "G9-4"
+  ]
+ },
+ {
+  "id": "G9-f4",
+  "f": "Initial management of snakebite?",
+  "a": "Reassure and immobilise the limb",
+  "w": "Slows venom spread; then transfer for antivenom. Tourniquets, cutting, suction and ice are harmful.",
+  "r": "Excel Community Medicine, pdf p.125",
+  "covers": [
+   "G9-5"
+  ],
+  "c": "Excel still lists a tourniquet, cut and suck and cold packs as first aid; current WHO guidance advises against them. Reassurance and immobilisation are common to both."
+ },
+ {
+  "id": "G9-f5",
+  "f": "Commonest cause of blindness in Pakistan?",
+  "a": "Cataract",
+  "w": "It is curable by surgery.",
+  "r": "",
+  "covers": [
+   "G9-6"
+  ]
+ },
+ {
+  "id": "G9-f6",
+  "f": "Which science deals with health care of the elderly?",
+  "a": "Geriatrics",
+  "w": "Gerontology is the broader study of ageing.",
+  "x": "Choosing gerontology.",
+  "r": "Excel Community Medicine, pdf p.352",
+  "covers": [
+   "G9-7"
+  ]
+ },
+ {
+  "id": "G9-f7",
+  "f": "Metabolic rate falls about 7% after 30 years over each interval of how many years?",
+  "a": "10 years",
+  "w": "Muscle loss lowers energy needs, so intake should fall with age.",
+  "r": "",
+  "covers": [
+   "G9-8"
+  ]
+ }
+]

@@ -1,0 +1,863 @@
+[
+ {
+  "id": "11-f1",
+  "f": "Which common water source is surface water, not ground water?",
+  "a": "Rivers (also streams, lakes)",
+  "w": "Ground water is rain that has percolated into the earth and is tapped through wells, springs and aquifers. Rivers and streams run on the surface.",
+  "x": "Option lists may also include streams; both are surface water, so the keyed pick is rivers.",
+  "r": "Excel Community Medicine, pdf p.187",
+  "covers": [
+   "11-1"
+  ]
+ },
+ {
+  "id": "11-f2",
+  "f": "Which zone does a deep well tap?",
+  "a": "Water below the first impervious stratum (between the first and second layers)",
+  "w": "This water is purer and more constant in supply. A shallow well draws only from above the first impervious layer.",
+  "x": "A shallow well taps water above the first impervious layer; a deep well taps water below the first layer, that is above the second.",
+  "r": "Excel Community Medicine, pdf p.187",
+  "covers": [
+   "11-2",
+   "11-56"
+  ]
+ },
+ {
+  "id": "11-f3",
+  "f": "What is the key fact about shallow wells and contamination distance?",
+  "a": "No source of contamination within 15 m of the well",
+  "w": "Shallow wells tap water above the first impervious layer, are easily polluted and often dry in summer, so they must be sited at least 15 m from latrines and similar sources.",
+  "r": "",
+  "covers": [
+   "11-3"
+  ]
+ },
+ {
+  "id": "11-f4",
+  "f": "Which feature marks a sanitary well?",
+  "a": "A parapet wall above ground level",
+  "w": "A sanitary well has lining, a parapet about 70 to 75 cm high, a sloping platform with drain, a cover and a hand pump, and lies 15 m from contamination.",
+  "x": "Private buckets and an open top contaminate the water.",
+  "r": "Excel Community Medicine, pdf p.188",
+  "covers": [
+   "11-4"
+  ]
+ },
+ {
+  "id": "11-f5",
+  "f": "Which salts cause temporary hardness of water?",
+  "a": "Bicarbonates of calcium and magnesium",
+  "w": "Temporary hardness is removed by boiling or Clark's lime method.",
+  "h": "Bicarbonate = boil it away",
+  "r": "Excel Community Medicine, pdf p.190",
+  "covers": [
+   "11-5"
+  ]
+ },
+ {
+  "id": "11-f6",
+  "f": "Which salts cause permanent hardness, and how is it removed?",
+  "a": "Sulphates and chlorides of calcium and magnesium; removed by sodium carbonate or the base exchange (permutit) process",
+  "w": "Boiling does not remove these salts. Calcium bicarbonate is the odd one out because it causes temporary hardness.",
+  "r": "Excel Community Medicine, pdf p.190",
+  "covers": [
+   "11-6"
+  ]
+ },
+ {
+  "id": "11-f7",
+  "f": "What is the optimum storage period for river water before purification?",
+  "a": "10 to 14 days",
+  "w": "Bacterial count falls by about 90 percent in the first 5 to 7 days. Longer storage lets algae grow and spoils taste and odour.",
+  "r": "",
+  "covers": [
+   "11-7"
+  ]
+ },
+ {
+  "id": "11-f8",
+  "f": "What is the rationale of storing raw water for about 14 days before slow sand filtration?",
+  "a": "Reduces pathogenic microorganisms by about 90 percent",
+  "w": "Storage also lets suspended matter settle by gravity, but the main biological gain is the fall in bacteria.",
+  "r": "Excel Community Medicine, pdf p.191",
+  "covers": [
+   "11-58"
+  ]
+ },
+ {
+  "id": "11-f9",
+  "f": "What is the main effect of storing river water in a reservoir before filtration?",
+  "a": "Settling of suspended impurities (natural sedimentation)",
+  "w": "About 90 percent of suspended matter settles within 24 hours, and bacteria and organic matter also fall.",
+  "x": "Nitrates do not fall on storage; they rise.",
+  "r": "Excel Community Medicine, pdf p.191",
+  "covers": [
+   "11-59"
+  ]
+ },
+ {
+  "id": "11-f10",
+  "f": "What is the correct sequence of steps in a rapid sand filter plant?",
+  "a": "Coagulation, rapid mixing, flocculation, sedimentation, filtration",
+  "w": "Alum is added, dispersed quickly, then gently stirred to form floc, which settles before filtering. Disinfection follows.",
+  "r": "Excel Community Medicine, pdf p.194",
+  "covers": [
+   "11-8"
+  ]
+ },
+ {
+  "id": "11-f11",
+  "f": "Which chemical is the usual coagulant in rapid sand filtration, and what is its dose?",
+  "a": "Alum (aluminium sulphate), 5 to 40 mg per litre",
+  "w": "Alum forms aluminium hydroxide floc that traps suspended particles and bacteria.",
+  "x": "Chlorine is used later for disinfection, not coagulation.",
+  "r": "Excel Community Medicine, pdf p.194",
+  "covers": [
+   "11-9",
+   "11-10"
+  ]
+ },
+ {
+  "id": "11-f12",
+  "f": "In which filter does the vital layer form?",
+  "a": "Slow sand filter",
+  "w": "The vital (zoogleal, Schmutzdecke) layer forms on the sand surface in a few days, a process called ripening.",
+  "x": "Rapid sand filters have no vital layer.",
+  "r": "Excel Community Medicine, pdf p.193",
+  "covers": [
+   "11-11"
+  ]
+ },
+ {
+  "id": "11-f13",
+  "f": "On what does the action of a slow sand filter depend, and how does that layer act?",
+  "a": "The zoogleal (vital) layer; it holds back bacteria, removes organic matter and oxidises ammonia to nitrates",
+  "w": "It is called the heart of the slow sand filter, which makes it a biological filter.",
+  "r": "Excel Community Medicine, pdf p.193",
+  "covers": [
+   "11-12",
+   "11-13"
+  ]
+ },
+ {
+  "id": "11-f14",
+  "f": "What is the break point in chlorination?",
+  "a": "The point beyond which added chlorine appears as free residual chlorine",
+  "w": "Before it, chlorine is used up in meeting the chlorine demand (ammonia and chloramines are destroyed).",
+  "r": "Excel Community Medicine, pdf p.192",
+  "covers": [
+   "11-14"
+  ]
+ },
+ {
+  "id": "11-f15",
+  "f": "What is the function of free residual chlorine?",
+  "a": "Prevents subsequent contamination in storage and distribution",
+  "w": "It is a safety margin. Chlorine has little effect on spores, cysts and ova.",
+  "r": "",
+  "covers": [
+   "11-15"
+  ]
+ },
+ {
+  "id": "11-f16",
+  "f": "What free residual chlorine level is recommended after 1 hour contact?",
+  "a": "0.5 mg/L",
+  "w": "Chlorine dose equals chlorine demand plus this residual. Much higher levels cause bad taste and smell.",
+  "x": "A level of 0.01 mg/L is far too low and explains persistent waterborne disease despite chlorination.",
+  "r": "Excel Community Medicine, pdf p.192",
+  "covers": [
+   "11-16"
+  ]
+ },
+ {
+  "id": "11-f17",
+  "f": "Why can gastroenteritis continue in a properly chlorinated supply with a chlorine level of 0.01 mg/L?",
+  "a": "Low residual chlorine",
+  "w": "Residual of 0.5 mg/L is needed to protect against recontamination. pH 6.5 is favourable and no interfering substances were present.",
+  "r": "",
+  "covers": [
+   "11-61"
+  ]
+ },
+ {
+  "id": "11-f18",
+  "f": "Why might chlorination fail at pH 4.0 despite adequate dose and 1 hour contact?",
+  "a": "Low pH",
+  "w": "Chlorine acts best near neutral pH, so a markedly abnormal pH is the likely cause when dose, contact time and sulphides are fine.",
+  "r": "",
+  "covers": [
+   "11-60"
+  ]
+ },
+ {
+  "id": "11-f19",
+  "f": "What is the cheapest and most effective way to disinfect well water?",
+  "a": "Bleaching powder (about 33 percent available chlorine)",
+  "w": "It is cheap and widely available. Potassium permanganate is a poor disinfectant and no longer advised.",
+  "r": "Excel Community Medicine, pdf p.196",
+  "covers": [
+   "11-17"
+  ]
+ },
+ {
+  "id": "11-f20",
+  "f": "What is the correct order of steps in chlorinating a well?",
+  "a": "Find volume of water, work out bleaching powder needed, dissolve it, put solution in the well",
+  "w": "The dose is based on the well volume (Horrock's test). Then allow about 1 hour contact.",
+  "h": "Volume, dose, dissolve, pour",
+  "r": "Excel Community Medicine, pdf p.196",
+  "covers": [
+   "11-18"
+  ]
+ },
+ {
+  "id": "11-f21",
+  "f": "Which method gives a constant chlorine dose in a well during an emergency?",
+  "a": "Double pot chlorinator",
+  "w": "A pot with bleaching powder and sand lowered in the well releases chlorine steadily for about 2 to 3 weeks.",
+  "r": "Excel Community Medicine, pdf p.197",
+  "covers": [
+   "11-19"
+  ]
+ },
+ {
+  "id": "11-f22",
+  "f": "Which method of water purification is taught for household use?",
+  "a": "Boiling for 5 to 10 minutes (also chlorine tablets, bleaching powder, iodine, domestic filters)",
+  "w": "Boiling kills bacteria, viruses, cysts and ova. Slow and rapid sand filters are large scale methods.",
+  "x": "Slow sand filter is a community method, not a household one.",
+  "r": "",
+  "covers": [
+   "11-20",
+   "11-57"
+  ]
+ },
+ {
+  "id": "11-f23",
+  "f": "Why are coliforms chosen as indicators of faecal contamination in drinking water?",
+  "a": "They are present in very high numbers in faeces",
+  "w": "Even slight faecal pollution is therefore detectable, and they are easy to test for and survive longer than many pathogens.",
+  "r": "",
+  "covers": [
+   "11-21"
+  ]
+ },
+ {
+  "id": "11-f24",
+  "f": "What is the WHO standard for E. coli in drinking water?",
+  "a": "Must not be detectable in any 100 ml sample",
+  "w": "Total coliforms may appear in a small share of distribution samples, but E. coli never.",
+  "r": "Excel Community Medicine, pdf p.190",
+  "covers": [
+   "11-62"
+  ]
+ },
+ {
+  "id": "11-f25",
+  "f": "Which finding in water samples suggests a water-borne gastroenteritis epidemic?",
+  "a": "Coliforms (especially E. coli)",
+  "w": "They indicate faecal contamination. Nitrates only suggest old organic pollution.",
+  "r": "",
+  "covers": [
+   "11-63"
+  ]
+ },
+ {
+  "id": "11-f26",
+  "f": "Which chemical indicates recent organic pollution of water?",
+  "a": "Ammonia (free and albuminoid)",
+  "w": "Nitrites show partly oxidised matter and nitrates show past pollution.",
+  "h": "Ammonia recent, nitrite middle, nitrate old",
+  "r": "",
+  "covers": [
+   "11-64"
+  ]
+ },
+ {
+  "id": "11-f27",
+  "f": "What do nitrates in water indicate?",
+  "a": "Past (remote) faecal pollution",
+  "w": "Nitrates are the final oxidation product of organic matter.",
+  "r": "Excel Community Medicine, pdf p.207",
+  "covers": [
+   "11-65"
+  ]
+ },
+ {
+  "id": "11-f28",
+  "f": "What is the nitrate guideline value, and what disease does excess cause in infants?",
+  "a": "50 mg/L; methaemoglobinaemia (blue baby syndrome)",
+  "w": "Nitrate is converted to nitrite in the infant gut and oxidises haemoglobin.",
+  "r": "Excel Community Medicine, pdf p.189",
+  "covers": [
+   "11-22"
+  ]
+ },
+ {
+  "id": "11-f29",
+  "f": "Why is water from an area with heavy agricultural run-off declared unfit?",
+  "a": "Raised nitrite (and nitrate) from fertiliser",
+  "w": "Nitrite signals active pollution and can cause methaemoglobinaemia in infants.",
+  "r": "Excel Community Medicine, pdf p.207",
+  "covers": [
+   "11-23"
+  ]
+ },
+ {
+  "id": "11-f30",
+  "f": "Which source of fluoride mostly causes endemic skeletal fluorosis?",
+  "a": "Drinking water",
+  "w": "Endemic fluorosis occurs where water fluoride exceeds about 1.5 mg/L, with skeletal fluorosis at higher levels.",
+  "r": "",
+  "covers": [
+   "11-24"
+  ]
+ },
+ {
+  "id": "11-f31",
+  "f": "What water deficiency causes a high rate of dental caries, and what is the remedy?",
+  "a": "Fluoride deficiency; fluoridation of water",
+  "w": "Optimal level is about 0.5 to 1.0 mg/L. Below 0.5 mg/L caries rise.",
+  "r": "Excel Community Medicine, pdf p.200",
+  "covers": [
+   "11-25",
+   "11-26"
+  ]
+ },
+ {
+  "id": "11-f32",
+  "f": "What fluoride level in drinking water protects against caries?",
+  "a": "About 1.0 mg/L (range 0.5 to 1.0; WHO 0.7 to 1.2)",
+  "w": "Above 1.5 mg/L dental fluorosis appears.",
+  "r": "",
+  "covers": [
+   "11-66"
+  ]
+ },
+ {
+  "id": "11-f33",
+  "f": "What does high fluoride in drinking water cause, and how is it removed?",
+  "a": "Dental fluorosis (mottled enamel); Nalgonda defluoridation technique",
+  "w": "Above about 3 to 4 mg/L skeletal fluorosis occurs. Mottling is from excess, caries from deficiency.",
+  "r": "Excel Community Medicine, pdf p.200",
+  "covers": [
+   "11-67",
+   "11-68"
+  ]
+ },
+ {
+  "id": "11-f34",
+  "f": "Which is not a water-borne disease?",
+  "a": "Hepatitis B",
+  "w": "It is blood-borne and sexually transmitted. Hepatitis A and E, polio, amoebiasis and giardiasis spread by the faeco-oral route.",
+  "r": "",
+  "covers": [
+   "11-27"
+  ]
+ },
+ {
+  "id": "11-f35",
+  "f": "What is sewage?",
+  "a": "Waste water containing human excreta (faeces and urine)",
+  "w": "Sullage is waste water from kitchens and bathrooms without excreta.",
+  "r": "Excel Community Medicine, pdf p.217",
+  "covers": [
+   "11-28"
+  ]
+ },
+ {
+  "id": "11-f36",
+  "f": "What is sullage?",
+  "a": "Waste water from kitchens and bathrooms with no human excreta",
+  "w": "Sewage contains excreta, sludge is settled solid and a sewer is the pipe.",
+  "r": "Excel Community Medicine, pdf p.217",
+  "covers": [
+   "11-69"
+  ]
+ },
+ {
+  "id": "11-f37",
+  "f": "What is a sewer?",
+  "a": "The underground pipe or conduit that carries sewage",
+  "w": "The sewage is the fluid; the sewer is the pipe.",
+  "r": "",
+  "covers": [
+   "11-29"
+  ]
+ },
+ {
+  "id": "11-f38",
+  "f": "What is sludge, and what floats on top of a septic tank?",
+  "a": "Sludge is the solid that settles at the bottom; scum is the floating layer",
+  "w": "Sludge is digested anaerobically.",
+  "r": "Excel Community Medicine, pdf p.216",
+  "covers": [
+   "11-30"
+  ]
+ },
+ {
+  "id": "11-f39",
+  "f": "What is BOD?",
+  "a": "Oxygen used by aerobic bacteria to break down organic matter in sewage over 5 days at 20 C",
+  "w": "It measures the strength of sewage. A high BOD means heavy organic pollution.",
+  "r": "Excel Community Medicine, pdf p.217",
+  "covers": [
+   "11-31"
+  ]
+ },
+ {
+  "id": "11-f40",
+  "f": "What is the most important part of the activated sludge process?",
+  "a": "Aeration tank",
+  "w": "Sewage is mixed with activated sludge and aerated so aerobic bacteria oxidise organic matter.",
+  "r": "Excel Community Medicine, pdf p.216",
+  "covers": [
+   "11-32"
+  ]
+ },
+ {
+  "id": "11-f41",
+  "f": "What is the sloughed-off film from a trickling filter called?",
+  "a": "Humus (humus sludge)",
+  "w": "It settles in the secondary sedimentation tank.",
+  "r": "",
+  "covers": [
+   "11-70"
+  ]
+ },
+ {
+  "id": "11-f42",
+  "f": "Which gas is produced from organic waste in a sanitary landfill, and which gas dominates?",
+  "a": "Biogas (landfill gas); mostly methane, about half",
+  "w": "Methane from anaerobic bacteria is flammable and a potent greenhouse gas.",
+  "r": "",
+  "covers": [
+   "11-33",
+   "11-75"
+  ]
+ },
+ {
+  "id": "11-f43",
+  "f": "What is the single best environmental measure for long term control of acute diarrhoea in a poor community?",
+  "a": "Provision of sanitary latrines (sanitary excreta disposal)",
+  "w": "It breaks the faeco-oral cycle at source. Boiling water is only a short term household measure.",
+  "x": "Proper sewage disposal is the environmental sanitation answer, not individual treatment or vaccines.",
+  "r": "",
+  "covers": [
+   "11-100",
+   "11-71"
+  ]
+ },
+ {
+  "id": "11-f44",
+  "f": "What do the 3Rs in solid waste management stand for?",
+  "a": "Reduce, Reuse, Recycle",
+  "w": "Reduce is the top priority.",
+  "r": "",
+  "covers": [
+   "11-72"
+  ]
+ },
+ {
+  "id": "11-f45",
+  "f": "Which step of the waste hierarchy prevents waste being produced?",
+  "a": "Source reduction",
+  "w": "Recycling handles waste already created. Burning, dumping and disposal rank lowest.",
+  "r": "",
+  "covers": [
+   "11-73"
+  ]
+ },
+ {
+  "id": "11-f46",
+  "f": "Who carries out decomposition of organic solid waste?",
+  "a": "Microorganisms (bacteria and fungi)",
+  "w": "This is a biological process in compost heaps and landfills.",
+  "r": "",
+  "covers": [
+   "11-74"
+  ]
+ },
+ {
+  "id": "11-f47",
+  "f": "What is the likely health effect of living near a waste dump?",
+  "a": "Respiratory illness from air pollution",
+  "w": "Dumps release methane, hydrogen sulphide, smoke and particulates. Leachate mainly causes gastrointestinal illness.",
+  "r": "",
+  "covers": [
+   "11-76"
+  ]
+ },
+ {
+  "id": "11-f48",
+  "f": "Which gas is the major component of air, and what is its share?",
+  "a": "Nitrogen, about 78 percent",
+  "w": "Oxygen is about 21 percent and carbon dioxide about 0.03 to 0.04 percent.",
+  "r": "",
+  "covers": [
+   "11-34"
+  ]
+ },
+ {
+  "id": "11-f49",
+  "f": "What measures air pressure, and what is normal sea level pressure?",
+  "a": "Barometer; 760 mmHg",
+  "w": "Pressure falls with altitude. A konimeter measures dust.",
+  "r": "Excel Community Medicine, pdf p.210",
+  "covers": [
+   "11-35",
+   "11-36"
+  ]
+ },
+ {
+  "id": "11-f50",
+  "f": "Which physiological change occurs at high altitude?",
+  "a": "Haemoconcentration (raised haematocrit, polycythaemia)",
+  "w": "Low oxygen pressure stimulates erythropoietin. Mountain sickness is a disease, not an adaptation.",
+  "r": "Excel Community Medicine, pdf p.210",
+  "covers": [
+   "11-37"
+  ]
+ },
+ {
+  "id": "11-f51",
+  "f": "Headache, breathlessness, fatigue and vomiting on a rapid climb to 6,000 m indicate what?",
+  "a": "Acute mountain sickness",
+  "w": "It is due to hypoxia after rapid ascent. Caisson disease follows rapid decompression in divers.",
+  "r": "Excel Community Medicine, pdf p.210",
+  "covers": [
+   "11-38"
+  ]
+ },
+ {
+  "id": "11-f52",
+  "f": "Which air pollutant is most common and widely distributed, and how does it harm?",
+  "a": "Carbon monoxide; forms carboxyhaemoglobin",
+  "w": "It comes from incomplete combustion of fuel. Vehicle exhaust has 4 to 12 percent CO.",
+  "r": "",
+  "covers": [
+   "11-39"
+  ]
+ },
+ {
+  "id": "11-f53",
+  "f": "What is the major source of atmospheric pollution in cities?",
+  "a": "Automobile emissions",
+  "w": "They release carbon monoxide, hydrocarbons, nitrogen oxides and particulates.",
+  "r": "",
+  "covers": [
+   "11-40"
+  ]
+ },
+ {
+  "id": "11-f54",
+  "f": "What causes smog?",
+  "a": "Temperature inversion",
+  "w": "A warm layer over cooler ground air traps smoke and fog near the ground, as in the London smog of 1952.",
+  "r": "",
+  "covers": [
+   "11-41"
+  ]
+ },
+ {
+  "id": "11-f55",
+  "f": "Switching from coal to electricity or gas for smoke reduction is which air pollution control method?",
+  "a": "Replacement",
+  "w": "Containment stops escape at source; dilution disperses pollutants (tall chimneys, green belts).",
+  "r": "Excel Community Medicine, pdf p.205",
+  "covers": [
+   "11-42"
+  ]
+ },
+ {
+  "id": "11-f56",
+  "f": "Green belts between industry and housing are which air pollution control method?",
+  "a": "Dilution",
+  "w": "They dilute polluted air before it reaches residents.",
+  "r": "Excel Community Medicine, pdf p.205",
+  "covers": [
+   "11-79"
+  ]
+ },
+ {
+  "id": "11-f57",
+  "f": "What causes coal-fire-in-closed-room coma with confusion and memory loss?",
+  "a": "Carbon monoxide poisoning",
+  "w": "CO binds haemoglobin over 200 times more strongly than oxygen, causing hypoxia.",
+  "r": "",
+  "covers": [
+   "11-80"
+  ]
+ },
+ {
+  "id": "11-f58",
+  "f": "What is the main cause of ozone depletion?",
+  "a": "Chlorofluorocarbons (CFCs)",
+  "w": "They release chlorine in the stratosphere, which destroys ozone. The ozone layer filters UV radiation.",
+  "h": "Ozone is O3",
+  "r": "Excel Community Medicine, pdf p.202",
+  "covers": [
+   "11-43",
+   "11-89"
+  ]
+ },
+ {
+  "id": "11-f59",
+  "f": "Which gas contributes most to the greenhouse effect, and which has the highest GWP?",
+  "a": "Carbon dioxide contributes most; CFCs have the highest global warming potential",
+  "w": "CO2 leads only because of the huge amount released. Methane GWP is about 25 to 30 and nitrous oxide about 300.",
+  "r": "Excel Community Medicine, pdf p.203",
+  "covers": [
+   "11-81",
+   "11-82"
+  ]
+ },
+ {
+  "id": "11-f60",
+  "f": "What is a rise in global temperature from increased CO2 called?",
+  "a": "Global warming",
+  "w": "The greenhouse effect is the natural heat trapping itself.",
+  "r": "Excel Community Medicine, pdf p.203",
+  "covers": [
+   "11-83"
+  ]
+ },
+ {
+  "id": "11-f61",
+  "f": "Why does deforestation worsen the greenhouse effect, and what does tree planting do?",
+  "a": "Fewer trees absorb less CO2; planting trees reduces the greenhouse effect",
+  "w": "Forests are carbon sinks. Trees do not fix ozone depletion, which is caused by CFCs.",
+  "r": "",
+  "covers": [
+   "11-84",
+   "11-85"
+  ]
+ },
+ {
+  "id": "11-f62",
+  "f": "Changing weather, crop loss and heat waves point to which cause?",
+  "a": "Accumulation of greenhouse gases (climate change)",
+  "w": "Ozone thinning mainly causes UV effects such as skin cancer and cataract.",
+  "r": "",
+  "covers": [
+   "11-86"
+  ]
+ },
+ {
+  "id": "11-f63",
+  "f": "Which health effect is linked to the greenhouse effect?",
+  "a": "Heat stroke",
+  "w": "Warming increases heat waves. Skin cancer is linked to ozone depletion.",
+  "r": "Excel Community Medicine, pdf p.204",
+  "covers": [
+   "11-87"
+  ]
+ },
+ {
+  "id": "11-f64",
+  "f": "Which public health measure best mitigates greenhouse gas effects?",
+  "a": "Promoting clean energy to cut emissions",
+  "w": "Mitigation tackles the cause. Urban heat planning is adaptation.",
+  "r": "",
+  "covers": [
+   "11-44"
+  ]
+ },
+ {
+  "id": "11-f65",
+  "f": "Which international agreement targets greenhouse gas emissions?",
+  "a": "Kyoto Protocol (1997)",
+  "w": "Montreal covers ozone depleting substances, Basel hazardous waste and Stockholm persistent organic pollutants.",
+  "r": "Excel Community Medicine, pdf p.204",
+  "covers": [
+   "11-88"
+  ]
+ },
+ {
+  "id": "11-f66",
+  "f": "What is natural ventilation, and what is its main form?",
+  "a": "Ventilation by wind, diffusion and temperature difference; cross-ventilation is the main form",
+  "w": "Opposite openings let air flow straight through a room.",
+  "x": "Exhaust, plenum and balanced systems are mechanical.",
+  "r": "Excel Community Medicine, pdf p.205",
+  "covers": [
+   "11-45",
+   "11-77"
+  ]
+ },
+ {
+  "id": "11-f67",
+  "f": "What combined area of doors and windows is needed for good ventilation?",
+  "a": "2/5 (40 percent) of floor area",
+  "w": "Windows alone should be at least one fifth (20 percent) of floor area.",
+  "r": "Excel Community Medicine, pdf p.205",
+  "covers": [
+   "11-46"
+  ]
+ },
+ {
+  "id": "11-f68",
+  "f": "What is the standard number of persons per room?",
+  "a": "Two",
+  "w": "One room for 2, two rooms for 3, three rooms for 5. More is overcrowding.",
+  "r": "Excel Community Medicine, pdf p.207",
+  "covers": [
+   "11-47"
+  ]
+ },
+ {
+  "id": "11-f69",
+  "f": "What is the minimum floor space per person?",
+  "a": "About 50 sq ft (50 to 70 sq ft in the key)",
+  "w": "Less than 50 sq ft per person is overcrowding.",
+  "r": "Excel Community Medicine, pdf p.208",
+  "covers": [
+   "11-48"
+  ]
+ },
+ {
+  "id": "11-f70",
+  "f": "What is the set back of a house?",
+  "a": "The open space all around the house, for light and ventilation",
+  "w": "It is the immediate surroundings of the building. The wider WHO term residential environment is different.",
+  "r": "Excel Community Medicine, pdf p.207",
+  "covers": [
+   "11-49",
+   "11-50"
+  ]
+ },
+ {
+  "id": "11-f71",
+  "f": "Which is not part of minimum rural housing standards?",
+  "a": "Window area of thirty percent of floor area",
+  "w": "Standards need at least two rooms, a separate kitchen, a sanitary latrine and a sanitary well. Window area should be about one fifth.",
+  "r": "Excel Community Medicine, pdf p.208",
+  "covers": [
+   "11-51"
+  ]
+ },
+ {
+  "id": "11-f72",
+  "f": "What does not occur in vitiation of air in a crowded room?",
+  "a": "Decrease in relative humidity",
+  "w": "Oxygen falls, while CO2, temperature, humidity and bacteria rise and air is stagnant.",
+  "r": "Excel Community Medicine, pdf p.202",
+  "covers": [
+   "11-78"
+  ]
+ },
+ {
+  "id": "11-f73",
+  "f": "What is the temperature in heat stroke, and what is the first treatment?",
+  "a": "107 to 110 F; cool in an ice-water bath",
+  "w": "Heat regulation fails with hot dry skin and delirium. Antipyretics do not work.",
+  "r": "Excel Community Medicine, pdf p.211",
+  "covers": [
+   "11-90",
+   "11-91"
+  ]
+ },
+ {
+  "id": "11-f74",
+  "f": "What frequency range can the human ear hear?",
+  "a": "20 to 20,000 Hz",
+  "w": "Below is infrasound and above is ultrasound.",
+  "r": "Excel Community Medicine, pdf p.209",
+  "covers": [
+   "11-92"
+  ]
+ },
+ {
+  "id": "11-f75",
+  "f": "What is the highest tolerable noise level without substantial damage?",
+  "a": "80 to 85 dB",
+  "w": "Fatigue appears about 90 dB and permanent loss with repeated exposure about 100 dB.",
+  "r": "Excel Community Medicine, pdf p.209",
+  "covers": [
+   "11-93"
+  ]
+ },
+ {
+  "id": "11-f76",
+  "f": "At what noise level does mechanical damage and pain to the ear occur?",
+  "a": "140 dB",
+  "w": "Above 160 dB the eardrum may rupture.",
+  "r": "Excel Community Medicine, pdf p.209",
+  "covers": [
+   "11-94"
+  ]
+ },
+ {
+  "id": "11-f77",
+  "f": "What is the WHO daytime outdoor residential noise limit?",
+  "a": "55 dB(A)",
+  "w": "The night limit is lower, about 45 dB.",
+  "r": "",
+  "covers": [
+   "11-95"
+  ]
+ },
+ {
+  "id": "11-f78",
+  "f": "What is the likely hazard of traffic noise causing disturbed sleep and stress?",
+  "a": "Noise pollution",
+  "w": "It acts as a non-specific stressor.",
+  "r": "",
+  "covers": [
+   "11-96"
+  ]
+ },
+ {
+  "id": "11-f79",
+  "f": "What is a major non-auditory effect of chronic noise, including levels above 70 dB?",
+  "a": "Hypertension and cardiovascular stress",
+  "w": "Noise releases catecholamines. Tinnitus and hearing loss are auditory effects.",
+  "r": "Excel Community Medicine, pdf p.209",
+  "covers": [
+   "11-97",
+   "11-98"
+  ]
+ },
+ {
+  "id": "11-f80",
+  "f": "What protection comes first for workers at 105 dB noise with tinnitus?",
+  "a": "High quality earplugs or earmuffs",
+  "w": "They cut exposure by 15 to 30 dB. Audiometry only detects damage.",
+  "r": "Excel Community Medicine, pdf p.210",
+  "covers": [
+   "11-52"
+  ]
+ },
+ {
+  "id": "11-f81",
+  "f": "What does sterilization achieve?",
+  "a": "Destroys all microorganisms including spores",
+  "w": "Disinfection kills most pathogens but not necessarily spores.",
+  "r": "",
+  "covers": [
+   "11-53"
+  ]
+ },
+ {
+  "id": "11-f82",
+  "f": "What is an antiseptic?",
+  "a": "An agent used on living tissue to inhibit or kill microorganisms (for example alcohol on skin)",
+  "w": "The same agent used on objects is a disinfectant. Alcohol does not kill spores so is not a sterilant.",
+  "r": "",
+  "covers": [
+   "11-54",
+   "11-99"
+  ]
+ },
+ {
+  "id": "11-f83",
+  "f": "How are delicate heat-sensitive laparoscopic instruments sterilised?",
+  "a": "Ethylene oxide gas at low temperature",
+  "w": "Autoclaving and dry heat can damage them.",
+  "r": "",
+  "covers": [
+   "11-55"
+  ]
+ }
+]

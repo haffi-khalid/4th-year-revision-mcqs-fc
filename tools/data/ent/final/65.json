@@ -1,0 +1,408 @@
+[
+ {
+  "cids": [
+   "C00204",
+   "C01107",
+   "C01340",
+   "C02000"
+  ],
+  "stem": "A foreign body in the airway most commonly gets lodged at which site?",
+  "options": {
+   "A": "Glottis",
+   "B": "Subglottis",
+   "C": "Trachea",
+   "D": "Right main bronchus",
+   "E": "Left main bronchus"
+  },
+  "answer": "D",
+  "explanation": "The right main bronchus is wider, shorter and more in line with the trachea, so most aspirated foreign bodies (including pins) enter it.",
+  "key_note": "One merged version (scarf pin, unmarked) answered by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01342"
+  ],
+  "stem": "A foreign body is impacted in the right main bronchus of a 6-year-old boy. Which of the following foreign bodies is most harmful?",
+  "options": {
+   "A": "Plastic whistle",
+   "B": "Metallic screw",
+   "C": "Peanut",
+   "D": "Piece of sponge",
+   "E": "Plastic bead"
+  },
+  "answer": "C",
+  "explanation": "Vegetable foreign bodies such as peanuts are irritant, causing violent 'vegetal bronchitis', and they swell with time, worsening obstruction. Plastic and metal objects are relatively inert.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01370"
+  ],
+  "stem": "A patient with a foreign body in the trachea will typically have:",
+  "options": {
+   "A": "Inspiratory stridor",
+   "B": "Expiratory stridor",
+   "C": "Biphasic stridor",
+   "D": "Hoarseness of voice",
+   "E": "Dysphagia"
+  },
+  "answer": "B",
+  "explanation": "Obstruction in the trachea and bronchi gives expiratory stridor or an asthmatoid wheeze, with audible slap and palpatory thud if the object moves. Inspiratory stridor and hoarseness point to the larynx.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00013",
+   "C01585",
+   "C01812",
+   "C00505"
+  ],
+  "stem": "A 3-year-old boy is brought to the emergency room with sudden acute respiratory distress, spasmodic cough and cyanosis for the last one hour. He is afebrile, with no history of upper respiratory tract infection. What is the most probable diagnosis?",
+  "options": {
+   "A": "Acute epiglottitis",
+   "B": "Foreign body inhalation",
+   "C": "Laryngeal web",
+   "D": "Peritonsillar abscess",
+   "E": "Vocal cord paralysis"
+  },
+  "answer": "B",
+  "explanation": "Sudden choking, cough and cyanosis in an afebrile, previously well toddler is foreign body aspiration until proved otherwise. Epiglottitis has high fever and toxicity, and a web is present from birth.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01154"
+  ],
+  "stem": "A previously healthy 2-year-old develops sudden wheezing on the right side of the chest and recurrent bouts of cough after an unattended session in the playground. What is the most likely diagnosis?",
+  "options": {
+   "A": "Bronchial asthma",
+   "B": "Acute epiglottitis",
+   "C": "Foreign body inhalation",
+   "D": "Laryngotracheobronchitis"
+  },
+  "answer": "C",
+  "explanation": "Sudden unilateral wheeze with cough after unsupervised play is foreign body inhalation (cough, wheeze and diminished air entry form the triad). Asthma gives bilateral wheeze.",
+  "key_note": "The paper key marked A (Bronchial asthma); correct is C: a sudden unilateral wheeze in a toddler is an inhaled foreign body.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00241"
+  ],
+  "stem": "A previously healthy 4-year-old presents with cough and whistling sounds from the chest for the last 2 days. There is a right-sided wheeze and the chest X-ray shows tracheal shift to the left. What is the probable diagnosis?",
+  "options": {
+   "A": "Tuberculosis",
+   "B": "Asthma",
+   "C": "Foreign body bronchus",
+   "D": "Congenital heart disease",
+   "E": "Croup"
+  },
+  "answer": "C",
+  "explanation": "A foreign body in the right bronchus acting as a check valve causes obstructive emphysema of the right lung, pushing the mediastinum to the left.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00315"
+  ],
+  "stem": "Which of the following is indicative of a foreign body in the tracheobronchial tree?",
+  "options": {
+   "A": "History of coughing, choking and gagging",
+   "B": "Chest X-ray with hyperinflated lung on one side",
+   "C": "Chest X-ray with unilateral atelectasis",
+   "D": "All of the above",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "An initial episode of choking and gagging, unilateral obstructive emphysema (early) and lobar atelectasis (complete obstruction) all point to a bronchial foreign body.",
+  "key_note": "The paper keys marked C (unilateral atelectasis); correct is D, as all three are recognised features.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00438",
+   "C01108"
+  ],
+  "stem": "A radiolucent foreign body impacted in the right bronchus produces partial obstruction and acts as a ball valve. The chest X-ray will show:",
+  "options": {
+   "A": "Collapsed right lung",
+   "B": "Emphysematous right lung",
+   "C": "Mediastinal shift to the right",
+   "D": "Pneumomediastinum",
+   "E": "Pneumothorax"
+  },
+  "answer": "B",
+  "explanation": "Air enters on inspiration but cannot leave, giving unilateral hyperinflation (obstructive emphysema) with mediastinal shift to the opposite (left) side.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00380",
+   "C01057"
+  ],
+  "stem": "A 4-year-old boy playing with his brothers had a sudden spell of choking and cough and turned blue. He recovered but was left with a persistent cough. What is the most appropriate step in management?",
+  "options": {
+   "A": "Bronchodilators",
+   "B": "Bronchoscopy",
+   "C": "Cough suppressants",
+   "D": "Chest X-ray only",
+   "E": "Oral antibiotics"
+  },
+  "answer": "B",
+  "explanation": "A clear history of a choking episode followed by persistent cough mandates bronchoscopy even if the X-ray is normal, because a radiolucent foreign body may not show.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00240",
+   "C01440",
+   "C01482",
+   "C01760"
+  ],
+  "stem": "A 37-year-old man laughing at the dinner table during his meal begins to choke and is turning blue. You are at a nearby table. What will be your immediate response?",
+  "options": {
+   "A": "Start CPR",
+   "B": "Try the Heimlich manoeuvre",
+   "C": "Cricothyrotomy",
+   "D": "Call the ambulance",
+   "E": "Leave him, as he will recover spontaneously"
+  },
+  "answer": "B",
+  "explanation": "A choking adult who cannot breathe needs immediate abdominal thrusts (Heimlich manoeuvre) to expel the bolus with residual lung air. Cricothyrotomy is reserved for failure of this manoeuvre.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01648"
+  ],
+  "stem": "Regarding the Heimlich manoeuvre, which is true?",
+  "options": {
+   "A": "It is used for removal of a laryngeal foreign body",
+   "B": "It is used for removal of tracheal and bronchial foreign bodies",
+   "C": "It is used for Eustachian tube dysfunction",
+   "D": "It is used for diagnosis of vertigo",
+   "E": "Both A and B"
+  },
+  "answer": "A",
+  "explanation": "The Heimlich manoeuvre is first aid for a foreign body obstructing the larynx. Tracheal and bronchial foreign bodies are removed by bronchoscopy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00233"
+  ],
+  "stem": "At a picnic 35 km from town, a 35-year-old man becomes severely dyspnoeic due to impaction of a food bolus in the larynx. All non-invasive measures have failed and he is becoming increasingly cyanosed. What is the only choice to overcome this problem?",
+  "options": {
+   "A": "Elective tracheostomy",
+   "B": "Cricothyrotomy",
+   "C": "Endotracheal intubation",
+   "D": "Direct laryngoscopy and removal of the foreign body",
+   "E": "Laryngeal mask airway"
+  },
+  "answer": "B",
+  "explanation": "When the Heimlich manoeuvre fails and there are no facilities, cricothyrotomy through the cricothyroid membrane is the quickest life-saving airway. Intubation and laryngoscopy need equipment, and a laryngeal mask cannot pass a laryngeal bolus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00574"
+  ],
+  "stem": "A small child is brought to hospital with sudden onset of respiratory distress, cough and cyanosis while playing with toys. What should be the immediate step in management?",
+  "options": {
+   "A": "Parenteral antibiotics",
+   "B": "IV steroids",
+   "C": "Cricothyrotomy",
+   "D": "Indirect laryngoscopy",
+   "E": "CT scan of neck and chest"
+  },
+  "answer": "C",
+  "explanation": "A child who is cyanosed from sudden airway obstruction needs the airway secured at once; of these options only cricothyrotomy does that. Imaging and drugs waste vital time.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00880"
+  ],
+  "stem": "A 2-year-old is brought to the emergency department with sudden shortness of breath and cyanosis while playing with toys. What should be the immediate step in treatment?",
+  "options": {
+   "A": "Parenteral antibiotics",
+   "B": "IV steroids",
+   "C": "Oxygen inhalation",
+   "D": "Direct laryngoscopy",
+   "E": "Endotracheal intubation"
+  },
+  "answer": "D",
+  "explanation": "A laryngeal foreign body is seen and removed by direct laryngoscopy, which both diagnoses and treats it. Intubation may push the object further down.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01371",
+   "C01480",
+   "C01601",
+   "C01731"
+  ],
+  "stem": "A 4-year-old boy swallowed a coin two hours ago and now complains of difficulty in swallowing. What is the most likely site of impaction?",
+  "options": {
+   "A": "Lower (cardiac) end of the oesophagus",
+   "B": "Cricopharyngeal sphincter (upper end of the oesophagus)",
+   "C": "Where the left bronchus crosses the oesophagus",
+   "D": "Where the arch of the aorta crosses the oesophagus",
+   "E": "Larynx"
+  },
+  "answer": "B",
+  "explanation": "By far the commonest site is at or just below the cricopharyngeal sphincter; flat objects like coins are held up at the sphincter itself.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01611"
+  ],
+  "stem": "A foreign body in the oesophagus can be impacted at its anatomical constrictions. These are all of the following EXCEPT:",
+  "options": {
+   "A": "At the level of the diaphragm",
+   "B": "At the crossing of the aortic arch",
+   "C": "At the crossing of the left main bronchus",
+   "D": "At the crossing of the left subclavian artery",
+   "E": "At the cricopharyngeus"
+  },
+  "answer": "D",
+  "explanation": "Dhingra describes the normal oesophageal constrictions at the cricopharynx (15 cm from the upper incisors), where the arch of aorta and left main bronchus cross (25 cm), and at the diaphragm (40 cm). The left subclavian artery does not constrict the oesophagus.",
+  "key_note": "The paper key marked E (cricopharyngeus); correct is D: the cricopharyngeus is the narrowest constriction, while the left subclavian artery is not one.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02017"
+  ],
+  "stem": "During oesophagoscopy you remove a mutton bone at the level of the cricopharynx. What is the most likely distance of this foreign body from the upper incisor teeth?",
+  "options": {
+   "A": "15 cm",
+   "B": "25 cm",
+   "C": "28 cm",
+   "D": "40 cm",
+   "E": "50 cm"
+  },
+  "answer": "A",
+  "explanation": "The cricopharyngeal sphincter, the upper end of the oesophagus, is about 15 cm from the upper incisors in adults.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00372",
+   "C00399"
+  ],
+  "stem": "A 67-year-old partially dentulous woman presents to emergency with absolute dysphagia soon after her evening meal. She also complains of pain in the mid cervical region. What is the most probable diagnosis?",
+  "options": {
+   "A": "Cardiac achalasia",
+   "B": "Oesophageal stricture",
+   "C": "Foreign body oesophagus",
+   "D": "Plummer-Vinson syndrome",
+   "E": "Hypopharyngeal carcinoma"
+  },
+  "answer": "C",
+  "explanation": "Sudden absolute dysphagia after a meal with localised neck pain suggests an impacted bone or bolus; dentures reduce palatal sensation and predispose to this. The other conditions cause gradual dysphagia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01481",
+   "C01341"
+  ],
+  "stem": "An 8-year-old boy ingested a foreign body that has impacted in his throat. Which clinical sign is most important for diagnosis of the impacted foreign body?",
+  "options": {
+   "A": "Severe trismus",
+   "B": "Pooling of saliva in the pyriform fossae on indirect laryngoscopy",
+   "C": "Congested larynx and pharynx",
+   "D": "Immobility of the tongue",
+   "E": "Increased pulse rate"
+  },
+  "answer": "B",
+  "explanation": "Pooling of secretions in the pyriform fossa that does not clear on swallowing (Jackson's sign) indicates obstruction at the upper oesophagus.",
+  "key_note": "One version asked about a foreign body 'airway'; pooling of saliva is a sign of a foreign body in the food passage, not the airway.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01238"
+  ],
+  "stem": "A 4-year-old child ingested a coin 30 minutes ago and is asymptomatic. What should be the first step in management?",
+  "options": {
+   "A": "Shift to operation theatre for oesophagoscopy",
+   "B": "Shift to operation theatre for bronchoscopy",
+   "C": "X-ray of the neck and chest",
+   "D": "Heimlich manoeuvre",
+   "E": "Encourage oral feeds for spontaneous passage"
+  },
+  "answer": "C",
+  "explanation": "PA and lateral X-rays of neck, chest and abdomen show a radio-opaque coin and its level, and decide whether endoscopy is needed; a coin that has reached the stomach usually passes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00221"
+  ],
+  "stem": "A 4-year-old child ingested a coin 30 minutes ago and a neck X-ray shows it at the level of the cricopharynx. What is the next step in management?",
+  "options": {
+   "A": "Shift to operation theatre for oesophagoscopy",
+   "B": "Shift to operation theatre for bronchoscopy",
+   "C": "Oesophagotomy and removal",
+   "D": "Heimlich manoeuvre",
+   "E": "Encourage oral feeds for spontaneous passage"
+  },
+  "answer": "A",
+  "explanation": "A coin held at the cricopharyngeal sphincter is removed by rigid oesophagoscopy under general anaesthesia. Oesophagotomy is only for impacted objects that cannot be removed endoscopically.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01728"
+  ],
+  "stem": "A 3-year-old boy playing with other children suddenly choked, which settled after a few minutes. Since then he cannot swallow anything. Vital signs and chest auscultation are normal and the throat looks normal. What is the most important step?",
+  "options": {
+   "A": "Laryngoscopy and bronchoscopy under GA",
+   "B": "Oesophagoscopy under GA",
+   "C": "Antibiotics and steroids",
+   "D": "Blood ESR and complete picture",
+   "E": "Plan X-ray soft tissue neck, chest and abdomen"
+  },
+  "answer": "B",
+  "explanation": "Total dysphagia after a choking episode means an oesophageal foreign body; when history strongly suggests it, oesophagoscopy is required even if X-rays are normal. X-rays are usually taken first to localise it but do not replace endoscopy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01999"
+  ],
+  "stem": "A patient with a chicken bone in the oesophagus had it removed by oesophagoscopy under general anaesthesia. During the procedure a perforation of the oesophagus is suspected. What is the next step in management?",
+  "options": {
+   "A": "Start IV fluids",
+   "B": "Start IV analgesia",
+   "C": "Pass a nasogastric tube",
+   "D": "Involve the thoracic surgery team",
+   "E": "Order a barium swallow"
+  },
+  "answer": "D",
+  "explanation": "Thoracic oesophageal perforation rapidly causes fatal mediastinitis and needs surgical repair within about 6 hours, so the thoracic surgeons must be involved at once. Barium is avoided; a water-soluble contrast study is used if imaging is needed.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ }
+]

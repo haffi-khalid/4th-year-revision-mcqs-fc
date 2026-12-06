@@ -1,0 +1,30 @@
+{"sections": [
+ {"code": "S1", "title": "Basics", "chapters": [
+  ["1", "Embryology, anatomy and physiology of the eye and vision"],
+  ["4", "History, examination and investigations"]]},
+ {"code": "S2", "title": "Adnexa", "chapters": [
+  ["5", "Eyelids"],
+  ["6", "Lacrimal system"],
+  ["19", "Orbit (proptosis, orbital cellulitis, thyroid eye disease)"]]},
+ {"code": "S3", "title": "Anterior segment", "chapters": [
+  ["7", "Conjunctiva"],
+  ["8", "Cornea"],
+  ["9", "Sclera"],
+  ["10", "Lens and cataract"],
+  ["11", "Glaucoma"],
+  ["12", "Uveal tract"],
+  ["13", "Red eye"]]},
+ {"code": "S4", "title": "Posterior segment and neuro-ophthalmology", "chapters": [
+  ["14", "Vitreous"],
+  ["15", "Retina (diabetic, hypertensive, vascular occlusions, ARMD, detachment, retinoblastoma)"],
+  ["16", "Optic nerve"],
+  ["17", "Visual pathway"],
+  ["18", "Pupil"]]},
+ {"code": "S5", "title": "Trauma, refraction, squint and general", "chapters": [
+  ["20", "Ocular injuries"],
+  ["21", "Errors of refraction"],
+  ["22", "Strabismus and amblyopia"],
+  ["23", "Systemic drugs and ocular pharmacology"],
+  ["24", "Community ophthalmology and blindness"],
+  ["G9", "Miscellaneous"]]}],
+ "notes": "Routing rules: 1) Chalazion, stye, blepharitis, entropion, ectropion, ptosis, lid tumours go to 5. 2) Dacryocystitis, nasolacrimal duct obstruction, dry eye, Schirmer test go to 6. 3) Proptosis, orbital cellulitis, preseptal cellulitis, thyroid eye disease, cavernous sinus thrombosis, orbital tumours go to 19. 4) Conjunctivitis, trachoma, ophthalmia neonatorum, pterygium, vernal catarrh, xerophthalmia/vitamin A go to 7. 5) Corneal ulcers (bacterial, fungal, herpetic, acanthamoeba), keratoconus, keratoplasty, HZO go to 8. 6) Episcleritis, scleritis to 9. 7) Cataract types, surgery, IOL, aphakia, ectopia lentis go to 10. 8) All glaucomas including congenital and secondary (phacomorphic, phacolytic, neovascular) and glaucoma drugs go to 11. 9) Uveitis, endophthalmitis, sympathetic ophthalmitis go to 12. 10) Differential diagnosis of acute red eye when the question compares conditions goes to 13; if it names a single disease, route to that disease. 11) Diabetic and hypertensive retinopathy, CRAO, CRVO, retinal detachment, ARMD, ROP, retinitis pigmentosa, retinoblastoma, CSCR go to 15. 12) Papilloedema, optic neuritis, optic atrophy to 16; field defects by lesion site to 17; RAPD, Argyll Robertson, Horner, Adie to 18. 13) Chemical burns, hyphaema, blow-out fracture, foreign bodies, penetrating injury go to 20. 14) Myopia, hypermetropia, astigmatism, presbyopia, accommodation, refractive surgery go to 21. 15) Squint, amblyopia, cranial nerve III/IV/VI palsies, cover test go to 22. 16) Ocular side effects of systemic drugs, steroids, mydriatics/cycloplegics, local anaesthesia go to 23 unless clearly a glaucoma drug question. 17) Vision 2020, blindness definitions, prevalence, screening programmes go to 24. 18) Instruments and ophthalmoscopy/tonometry methods go to 4. 19) ENT, community medicine or other non-eye questions go to G9."}

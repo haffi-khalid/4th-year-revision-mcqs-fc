@@ -1,0 +1,359 @@
+[
+ {
+  "cids": [
+   "C01639"
+  ],
+  "stem": "Which statement about stridor is most accurate?",
+  "options": {
+   "A": "It is an auditory manifestation of disordered respiratory function due to airflow changes within the larynx, trachea or bronchi",
+   "B": "It needs investigations in every case",
+   "C": "It is due to turbulence of airflow within a partially obstructed respiratory tract",
+   "D": "It is a disease in itself",
+   "E": "All of the above"
+  },
+  "answer": "C",
+  "explanation": "Dhingra defines stridor as noisy respiration produced by turbulent airflow through narrowed air passages. It is a physical sign, not a disease, and history and examination decide which tests are needed.",
+  "key_note": "Source split option A across two bullets; options re-lettered. Statement A is also a recognised description, so C is the best single answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01399"
+  ],
+  "stem": "Stridor may occur during:",
+  "options": {
+   "A": "Expiration only",
+   "B": "Inspiration only",
+   "C": "Both inspiration and expiration",
+   "D": "Neither, it is a sensation of dyspnoea",
+   "E": "Swallowing only"
+  },
+  "answer": "C",
+  "explanation": "Stridor can be inspiratory (supraglottis, pharynx), expiratory (thoracic trachea, bronchi) or biphasic (glottis, subglottis, cervical trachea), depending on the site of narrowing.",
+  "key_note": "Stem and options reworded for clarity; source options were difficult expiration, difficult inspiration, both, dyspnoea. Fifth option written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01175"
+  ],
+  "stem": "The narrowest part of the airway in children is the:",
+  "options": {
+   "A": "Glottis",
+   "B": "Supraglottis",
+   "C": "Subglottis",
+   "D": "Carina",
+   "E": "Region above the epiglottis"
+  },
+  "answer": "C",
+  "explanation": "In infants and children the subglottis, at the level of the complete cricoid ring, is the narrowest part of the airway, so small amounts of oedema or stenosis there cause marked stridor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01408"
+  ],
+  "stem": "Stridor in children can be caused by:",
+  "options": {
+   "A": "Chronic tonsillitis",
+   "B": "Acute rhinitis",
+   "C": "Deviated nasal septum",
+   "D": "Inhaled foreign body",
+   "E": "Allergic rhinitis"
+  },
+  "answer": "D",
+  "explanation": "An inhaled foreign body lodged in the larynx or trachea narrows the airway and causes stridor; the nasal conditions cause nasal obstruction, not stridor.",
+  "key_note": "Fifth option written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00583"
+  ],
+  "stem": "Which one of the following conditions does NOT cause stridor?",
+  "options": {
+   "A": "Laryngomalacia",
+   "B": "Acute epiglottitis",
+   "C": "Bilateral vocal cord paralysis",
+   "D": "Glottic carcinoma",
+   "E": "Nasopharyngeal carcinoma"
+  },
+  "answer": "E",
+  "explanation": "Nasopharyngeal carcinoma lies above the airway route through the mouth and presents with neck nodes, epistaxis, nasal block or ear symptoms, not stridor. The other four narrow the laryngeal airway.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01563"
+  ],
+  "stem": "Which one is NOT a cause of stridor?",
+  "options": {
+   "A": "Vocal nodule",
+   "B": "Glottic cancer",
+   "C": "Supraglottic cancer",
+   "D": "Laryngomalacia",
+   "E": "Foreign body in the airway"
+  },
+  "answer": "A",
+  "explanation": "Vocal nodules are small lesions at the junction of the anterior and middle thirds of the cords that cause hoarseness, not airway obstruction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01290"
+  ],
+  "stem": "All are causes of congenital stridor EXCEPT:",
+  "options": {
+   "A": "Acute epiglottitis",
+   "B": "Laryngeal web",
+   "C": "Subglottic stenosis",
+   "D": "Laryngomalacia",
+   "E": "Vascular anomaly"
+  },
+  "answer": "A",
+  "explanation": "Acute epiglottitis is an acquired, febrile infective cause of stridor (classically Haemophilus influenzae type b). Webs, subglottic stenosis, laryngomalacia and vascular rings are congenital causes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00106",
+   "C02011",
+   "C01583"
+  ],
+  "stem": "The most common congenital abnormality of the larynx is:",
+  "options": {
+   "A": "Vocal cord paralysis",
+   "B": "Subglottic stenosis",
+   "C": "Subglottic haemangioma",
+   "D": "Laryngomalacia",
+   "E": "Laryngeal web"
+  },
+  "answer": "D",
+  "explanation": "Laryngomalacia (congenital laryngeal stridor) is the most common congenital anomaly of the larynx. Congenital vocal cord paralysis is second.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00212",
+   "C01545",
+   "C01558"
+  ],
+  "stem": "The most common cause of stridor in a newborn or infant is:",
+  "options": {
+   "A": "Vocal cord paralysis",
+   "B": "Laryngeal web",
+   "C": "Subglottic stenosis",
+   "D": "Laryngomalacia",
+   "E": "Subglottic haemangioma"
+  },
+  "answer": "D",
+  "explanation": "Laryngomalacia is the commonest cause of congenital and infant stridor: a flaccid supraglottis is sucked in on inspiration, stridor starts at or soon after birth and usually settles by 2 years.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01632"
+  ],
+  "stem": "Which statement describes laryngomalacia?",
+  "options": {
+   "A": "The larynx is of an exaggerated adult type",
+   "B": "The epiglottis is long and folded backward at each lateral edge",
+   "C": "The epiglottis is converted into a delta-shaped incomplete cylinder",
+   "D": "The glossoepiglottic folds are approximated",
+   "E": "None of the above"
+  },
+  "answer": "B",
+  "explanation": "In laryngomalacia the epiglottis is elongated and curled on itself (omega shaped), with floppy aryepiglottic folds and prominent arytenoids. The larynx is an exaggerated infantile, not adult, type.",
+  "key_note": "Option D lightly corrected from 'glossopharyngeal folds'.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00217",
+   "C02010",
+   "C01703",
+   "C01872",
+   "C00578"
+  ],
+  "stem": "An omega-shaped epiglottis is seen in:",
+  "options": {
+   "A": "Acute epiglottitis",
+   "B": "Acute laryngotracheobronchitis",
+   "C": "Subglottic stenosis",
+   "D": "Vocal cord paralysis",
+   "E": "Laryngomalacia"
+  },
+  "answer": "E",
+  "explanation": "In laryngomalacia the long, soft epiglottis is folded longitudinally to form an omega (Ω). Acute epiglottitis gives a swollen cherry-red epiglottis (thumb sign on X-ray).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01373",
+   "C01264"
+  ],
+  "stem": "A 2-month-old in the paediatric intensive care unit has stridor and laryngomalacia is suspected. Laryngoscopy would most likely reveal:",
+  "options": {
+   "A": "Vocal cord paralysis",
+   "B": "No visible lesion, as laryngomalacia is a neuromuscular disorder",
+   "C": "Aryepiglottic fold flaccidity and an omega-shaped epiglottis",
+   "D": "A pinhole airway at the subglottis",
+   "E": "A thin, perforated epiglottis"
+  },
+  "answer": "C",
+  "explanation": "Flexible laryngoscopy in an awake infant shows floppy aryepiglottic folds prolapsing inward on inspiration and an omega-shaped epiglottis. A pinhole subglottis suggests subglottic stenosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00235",
+   "C00272",
+   "C01517",
+   "C01244",
+   "C00343",
+   "C01753",
+   "C01856",
+   "C01720",
+   "C00394"
+  ],
+  "stem": "A 6-month-old baby has stridor which gets worse on crying and improves on lying in the prone position. The most likely diagnosis is:",
+  "options": {
+   "A": "Laryngeal web",
+   "B": "Subglottic stenosis",
+   "C": "Laryngomalacia",
+   "D": "Congenital paralysis of the vocal cord",
+   "E": "Vocal cord polyp"
+  },
+  "answer": "C",
+  "explanation": "Stridor of laryngomalacia increases with crying and subsides in the prone position, and the cry is normal. A web or cord paralysis would give a weak or abnormal cry.",
+  "key_note": "One copy said 'febrile', taken as a typo for afebrile.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01773"
+  ],
+  "stem": "Which statement regarding laryngomalacia is true?",
+  "options": {
+   "A": "It usually causes expiratory stridor",
+   "B": "It improves as the child grows older",
+   "C": "It is more common in female children",
+   "D": "Stridor is relieved by lying the child supine and when feeding",
+   "E": "Stridor is worse on lying prone"
+  },
+  "answer": "B",
+  "explanation": "Laryngomalacia usually resolves by about 2 years of age as the larynx matures. Stridor is inspiratory and is relieved in the prone, not supine, position.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01247"
+  ],
+  "stem": "A newborn baby has inspiratory stridor that disappears in the prone position, and the cry is otherwise not compromised. Flexible laryngoscopy confirms laryngomalacia. The appropriate management is:",
+  "options": {
+   "A": "Give corticosteroids",
+   "B": "Tracheostomy",
+   "C": "Wait and watch for spontaneous resolution",
+   "D": "Give a 1-week course of antibiotics",
+   "E": "Nebulise with epinephrine solution"
+  },
+  "answer": "C",
+  "explanation": "Most laryngomalacia is managed conservatively with reassurance and observation, as it resolves by about 2 years. Supraglottoplasty or rarely tracheostomy is kept for severe obstruction or failure to thrive.",
+  "key_note": "Source stem also said 'weak cry and hoarseness', which do not fit laryngomalacia (cry is normal); stem reworded so the item is consistent.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00222"
+  ],
+  "stem": "A 2-month-old child presents with stridor during both inspiration and expiration and a dry cough. The most likely diagnosis is:",
+  "options": {
+   "A": "Acute epiglottitis",
+   "B": "Croup",
+   "C": "Choanal atresia",
+   "D": "Laryngomalacia",
+   "E": "Subglottic stenosis"
+  },
+  "answer": "E",
+  "explanation": "Biphasic stridor arises from the glottis, subglottis or cervical trachea, so in a young infant congenital subglottic stenosis is most likely. Laryngomalacia is a supraglottic cause of purely inspiratory stridor.",
+  "key_note": "One copy omitted 'and expiration' from the stem; restored from other copies.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01635"
+  ],
+  "stem": "A newborn baby presents with a weak cry and hoarseness. The most probable diagnosis is:",
+  "options": {
+   "A": "Laryngomalacia",
+   "B": "Subglottic stenosis",
+   "C": "Subglottic haemangioma",
+   "D": "Vocal cord palsy",
+   "E": "Tracheomalacia"
+  },
+  "answer": "D",
+  "explanation": "An abnormal, weak or hoarse cry means a lesion at the vocal cords, such as congenital cord paralysis or a web. Cry is normal in laryngomalacia, subglottic stenosis and subglottic haemangioma.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01928"
+  ],
+  "stem": "A 20-day-old baby is brought to the emergency room. He coughs, chokes and at times turns blue on feeding. Which congenital laryngeal abnormality is most likely responsible?",
+  "options": {
+   "A": "Vocal cord paralysis",
+   "B": "Subglottic stenosis",
+   "C": "Laryngeal cleft",
+   "D": "Tracheoesophageal fistula",
+   "E": "Laryngomalacia"
+  },
+  "answer": "C",
+  "explanation": "A laryngo-oesophageal cleft from failed fusion of the cricoid lamina lets feeds enter the airway, giving coughing, choking and cyanosis at feeding and recurrent aspiration.",
+  "key_note": "An H-type tracheoesophageal fistula can give similar symptoms, but the question asks for a laryngeal abnormality, so laryngeal cleft is the best answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02043"
+  ],
+  "stem": "Which congenital laryngeal anomaly is characterised by a defect in the posterior laryngeal wall communicating with the oesophagus, due to failure of fusion of the cricoid lamina?",
+  "options": {
+   "A": "Laryngomalacia",
+   "B": "Laryngeal web",
+   "C": "Laryngeal cleft",
+   "D": "Subglottic stenosis",
+   "E": "Vallecular cyst"
+  },
+  "answer": "C",
+  "explanation": "A laryngeal (laryngo-oesophageal) cleft is a posterior midline defect between larynx and oesophagus, causing aspiration, choking and cyanosis with feeds.",
+  "key_note": "Stem simplified; source also mentioned bifid epiglottis and arytenoid fusion.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02049"
+  ],
+  "stem": "A child presents with recurrent croup-like stridor. Endoscopy shows a compressible, bluish subglottic lesion. What is the first-line medical therapy for the proliferative phase of this lesion?",
+  "options": {
+   "A": "Systemic steroids",
+   "B": "Propranolol",
+   "C": "Vincristine",
+   "D": "Interferon alpha-2a",
+   "E": "Sclerotherapy"
+  },
+  "answer": "B",
+  "explanation": "This is a subglottic haemangioma. Propranolol is now first-line medical treatment; Dhingra describes steroids, tracheostomy and CO2 laser, which remain alternatives.",
+  "key_note": "",
+  "figure": ""
+ }
+]

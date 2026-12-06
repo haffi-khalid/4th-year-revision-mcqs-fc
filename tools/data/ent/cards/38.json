@@ -1,0 +1,166 @@
+[
+ {
+  "id": "38-f1",
+  "f": "Which sinusitis most often causes orbital complications?",
+  "a": "Acute ethmoiditis.",
+  "w": "Only the paper-thin lamina papyracea and valveless ethmoidal veins separate ethmoid cells from the orbit.",
+  "r": "Dhingra 6th ed, pdf p.215",
+  "covers": [
+   "38-1"
+  ]
+ },
+ {
+  "id": "38-f2",
+  "f": "A child after swimming has fever and puffy upper and lower lids on one side. Diagnosis?",
+  "a": "Acute ethmoiditis (pre-septal oedema).",
+  "w": "It is the commonest sinusitis in young children; maxillary sinusitis mainly swells the lower lid.",
+  "r": "",
+  "covers": [
+   "38-2"
+  ]
+ },
+ {
+  "id": "38-f3",
+  "f": "Lid oedema with normal vision and eye movements after sinusitis: which investigation confirms the diagnosis?",
+  "a": "X-ray paranasal sinuses (ethmoid opacity).",
+  "w": "No post-septal spread is present; CT is for orbital signs.",
+  "r": "",
+  "covers": [
+   "38-3"
+  ]
+ },
+ {
+  "id": "38-f4",
+  "f": "Which investigation best assesses orbital involvement in ethmoiditis?",
+  "a": "Contrast CT of sinuses and orbit.",
+  "w": "It separates pre-septal oedema, orbital cellulitis, subperiosteal abscess and orbital abscess.",
+  "r": "",
+  "covers": [
+   "38-4"
+  ]
+ },
+ {
+  "id": "38-f5",
+  "f": "Lid oedema with reduced vision and restricted eye movements after sinusitis: diagnosis?",
+  "a": "Orbital (post-septal) cellulitis.",
+  "w": "Pre-septal cellulitis spares vision and movement; cavernous sinus thrombosis is usually bilateral.",
+  "r": "",
+  "covers": [
+   "38-5"
+  ]
+ },
+ {
+  "id": "38-f6",
+  "f": "What is the initial treatment of orbital cellulitis without abscess?",
+  "a": "High-dose intravenous antibiotics with decongestants.",
+  "w": "Surgery is added for abscess, falling vision or no response in 24 to 48 hours.",
+  "x": "Do not rush to FESS.",
+  "r": "",
+  "covers": [
+   "38-6"
+  ]
+ },
+ {
+  "id": "38-f7",
+  "f": "What saves vision in a subperiosteal abscess of the orbit?",
+  "a": "Drainage of the abscess (with the sinus) under IV antibiotic cover.",
+  "w": "Once pus has collected, antibiotics alone cannot relieve optic nerve pressure.",
+  "r": "",
+  "covers": [
+   "38-7"
+  ]
+ },
+ {
+  "id": "38-f8",
+  "f": "In which sinus does a mucocele most commonly develop?",
+  "a": "Frontal sinus.",
+  "w": "Frequency order: frontal, ethmoidal, maxillary, sphenoid.",
+  "r": "Dhingra 6th ed, pdf p.213",
+  "covers": [
+   "38-8"
+  ]
+ },
+ {
+  "id": "38-f9",
+  "f": "What does a frontal mucocele look like in the orbit?",
+  "a": "A cystic, non-tender superomedial swelling displacing the globe downwards and laterally.",
+  "w": "It expands through the thin floor of the frontal sinus into the orbit.",
+  "r": "Dhingra 6th ed, pdf p.213",
+  "covers": [
+   "38-9"
+  ]
+ },
+ {
+  "id": "38-f10",
+  "f": "What is Pott's puffy tumour?",
+  "a": "A fluctuant forehead swelling from a subperiosteal abscess due to frontal bone osteomyelitis after frontal sinusitis.",
+  "w": "It presents acutely with fever, unlike a pyocele (infected mucocele) after a long history.",
+  "r": "Dhingra 6th ed, pdf p.214",
+  "covers": [
+   "38-10"
+  ]
+ },
+ {
+  "id": "38-f11",
+  "f": "What is the next step if acute frontal sinusitis fails medical treatment?",
+  "a": "Trephination of the frontal sinus.",
+  "w": "The sinus is drained through its floor below the eyebrow if pain or fever persists beyond 48 hours.",
+  "r": "Dhingra 6th ed, pdf p.208",
+  "covers": [
+   "38-11"
+  ]
+ },
+ {
+  "id": "38-f12",
+  "f": "Which complication follows a nasal furuncle, and why?",
+  "a": "Cavernous sinus thrombosis.",
+  "w": "The nose is in the danger area; valveless facial and ophthalmic veins drain to the cavernous sinus.",
+  "x": "Headache, vomiting, blurred vision and trigeminal sensory loss point to it, not orbital abscess.",
+  "r": "",
+  "covers": [
+   "38-12",
+   "38-13"
+  ]
+ },
+ {
+  "id": "38-f13",
+  "f": "Which investigation confirms cavernous sinus thrombosis?",
+  "a": "Contrast MRI with MR venography (contrast CT is also used).",
+  "w": "Bilateral chemosis and ophthalmoplegia after a nasal boil is the picture; Queckenstedt's test is for lateral sinus thrombosis.",
+  "r": "",
+  "covers": [
+   "38-14",
+   "38-15"
+  ]
+ },
+ {
+  "id": "38-f14",
+  "f": "Which investigation diagnoses an intracranial complication of sinusitis?",
+  "a": "Contrast MRI of brain and paranasal sinuses.",
+  "w": "Altered consciousness, vomiting and vertigo suggest abscess or meningitis; sinus CT alone misses brain pathology.",
+  "r": "",
+  "covers": [
+   "38-16"
+  ]
+ },
+ {
+  "id": "38-f15",
+  "f": "Which is NOT a complication of sinusitis: cavernous sinus thrombosis, orbital cellulitis, Pott's puffy tumour or glomerulonephritis?",
+  "a": "Glomerulonephritis.",
+  "w": "It follows throat or skin streptococcal infection, not sinusitis.",
+  "r": "",
+  "covers": [
+   "38-17"
+  ]
+ },
+ {
+  "id": "38-f16",
+  "f": "Where does a sinogenic brain abscess usually lie?",
+  "a": "The frontal lobe.",
+  "w": "Temporal lobe abscess is typically otogenic.",
+  "r": "",
+  "covers": [
+   "38-18"
+  ]
+ }
+]

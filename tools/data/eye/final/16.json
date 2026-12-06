@@ -1,0 +1,729 @@
+[
+ {
+  "cids": [
+   "C00787"
+  ],
+  "stem": "Swelling of the optic disc secondary to raised intracranial pressure is called:",
+  "options": {
+   "A": "Papilloedema",
+   "B": "Disc oedema",
+   "C": "Optic neuritis",
+   "D": "Anterior ischaemic optic neuropathy"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Papilloedema is reserved for passive optic disc swelling caused by raised intracranial pressure. Disc oedema is the general term for disc swelling from any cause.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00530"
+  ],
+  "stem": "The commonest cause of bilateral papilloedema is:",
+  "options": {
+   "A": "Lead poisoning",
+   "B": "Brain tumour",
+   "C": "Meningitis",
+   "D": "Anaemia",
+   "E": "Diabetes"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Intracranial space occupying lesions, chiefly brain tumours, are the commonest cause of raised intracranial pressure and hence of papilloedema.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01470",
+   "C01472"
+  ],
+  "stem": "A cause of papilloedema is:",
+  "options": {
+   "A": "Diabetic retinopathy",
+   "B": "Inflammation of the optic nerve",
+   "C": "Migraine",
+   "D": "Parietal lobe tumour",
+   "E": "Anterior ischaemic optic neuropathy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A parietal lobe tumour is a space occupying lesion that raises intracranial pressure. Optic nerve inflammation and AION swell the disc but are not papilloedema.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01491"
+  ],
+  "stem": "Papilloedema is more commonly seen in:",
+  "options": {
+   "A": "Malignant hypertension",
+   "B": "Hypertension with arteriosclerosis",
+   "C": "Leukaemic retinopathy",
+   "D": "Central retinal vein occlusion"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Malignant (accelerated) hypertension is a recognised systemic cause of bilateral disc swelling (grade 4 hypertensive retinopathy). CRVO causes unilateral disc oedema, not true papilloedema.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00120",
+   "C00750"
+  ],
+  "stem": "Elevation of the optic disc margin is seen in:",
+  "options": {
+   "A": "Primary optic atrophy",
+   "B": "Papilloedema",
+   "C": "Open-angle glaucoma",
+   "D": "Coloboma of the optic disc",
+   "E": "Alcohol-tobacco amblyopia"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "In papilloedema the disc is hyperaemic and elevated with blurred margins. Optic atrophy, glaucoma and coloboma give a flat or excavated disc.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00520"
+  ],
+  "stem": "Optic disc oedema is seen in all of the following EXCEPT:",
+  "options": {
+   "A": "Papilloedema",
+   "B": "CRVO",
+   "C": "Open-angle glaucoma",
+   "D": "Hypertensive retinopathy",
+   "E": "Papillitis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Open-angle glaucoma causes cupping and pallor of the disc, not swelling. All the others can swell the disc.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01436"
+  ],
+  "stem": "In early papilloedema the following are seen EXCEPT:",
+  "options": {
+   "A": "Swollen disc",
+   "B": "Ocular pain",
+   "C": "Preserved vision",
+   "D": "Normal pupil reaction",
+   "E": "A space occupying lesion in the brain"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Early papilloedema is painless with normal visual acuity and normal pupils; there is mild disc hyperaemia and loss of spontaneous venous pulsation. Ocular pain points to optic neuritis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00482"
+  ],
+  "stem": "Papilloedema has all the following characteristics EXCEPT:",
+  "options": {
+   "A": "Marked loss of vision",
+   "B": "Blurring of disc margins",
+   "C": "Hyperaemia of disc",
+   "D": "Enlargement of blind spot",
+   "E": "Raised intracranial pressure"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Visual acuity is normal in most patients with papilloedema until late atrophy sets in; preserved central vision distinguishes it from papillitis, which causes marked visual loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01449",
+   "C00590"
+  ],
+  "stem": "Regarding papilloedema:",
+  "options": {
+   "A": "Loss of vision is an early feature",
+   "B": "It causes constriction of the visual field early",
+   "C": "It is associated with a rise in intracranial pressure",
+   "D": "It is associated with a rise in intraocular pressure",
+   "E": "It is a uniocular condition"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Papilloedema is disc swelling due to raised intracranial pressure and is nearly always bilateral. Vision is preserved early; field constriction occurs only in chronic cases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01471"
+  ],
+  "stem": "Papilloedema:",
+  "options": {
+   "A": "Is disc swelling due to any cause",
+   "B": "Causes enlargement of the blind spot",
+   "C": "Is always unilateral",
+   "D": "Has multiple sclerosis as its commonest cause",
+   "E": "Presents with profound visual loss"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The swollen disc displaces the peripapillary retina, so perimetry shows an enlarged blind spot. Papilloedema is bilateral, due to raised intracranial pressure, and spares vision early.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00679"
+  ],
+  "stem": "A 45-year-old obese woman complains of generalised headache aggravated by head movement, projectile vomiting and transient visual obscurations lasting a few seconds in both eyes for two weeks. Fundus examination shows bilateral disc hyperaemia and moderate disc elevation with indistinct margins. What is the diagnosis?",
+  "options": {
+   "A": "Migraine",
+   "B": "Papilloedema",
+   "C": "Anterior ischaemic optic neuropathy",
+   "D": "Central retinal vein occlusion",
+   "E": "Multiple sclerosis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Headache, projectile vomiting and transient visual obscurations with bilateral swollen hyperaemic discs are classic papilloedema; in an obese woman think of idiopathic intracranial hypertension.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00057"
+  ],
+  "stem": "A 30-year-old woman presents with frequent headaches and nausea, disturbance of gait and new-onset epileptic seizures. Visual acuity is 6/6 in both eyes. Both optic discs are swollen on fundus examination. What is the most likely pathology?",
+  "options": {
+   "A": "Cavernous sinus thrombosis",
+   "B": "Intracranial space occupying lesion",
+   "C": "Migraine",
+   "D": "Multiple sclerosis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Bilateral disc swelling with normal vision is papilloedema, and new seizures with gait disturbance point to an intracranial space occupying lesion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01812"
+  ],
+  "stem": "A young woman presents with transient visual obscurations, headache and vomiting. Visual acuity is 6/6 in both eyes and fundus examination shows bilateral swollen discs. Which investigation would you order?",
+  "options": {
+   "A": "CT scan",
+   "B": "OCT",
+   "C": "B-scan ultrasound",
+   "D": "MRI",
+   "E": "Visual field assessment"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "This is papilloedema, and the priority is urgent neuroimaging to exclude a space occupying lesion; MRI (with MR venography) is the investigation of choice and is superior to CT. B-scan only helps to show buried disc drusen in pseudopapilloedema.",
+  "key_note": "One paper key marked C (B-scan) while another mark was on D; correct is D: Jatoi lists CT/MRI and MRV to exclude a space occupying lesion in papilloedema.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01478"
+  ],
+  "stem": "The appearance of the optic disc in acute optic neuritis (papillitis) of multiple sclerosis is very similar to papilloedema. Which one of the following differentiates the two conditions most clearly?",
+  "options": {
+   "A": "Retro-orbital pain",
+   "B": "The pupillary reactions",
+   "C": "The amount of haemorrhage around the disc",
+   "D": "A colour vision test",
+   "E": "A visual acuity and visual field test"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Papillitis causes marked loss of acuity with a central scotoma, while papilloedema keeps normal acuity with only an enlarged blind spot. Pupils and colour vision also differ, but acuity and fields give the clearest separation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01459"
+  ],
+  "stem": "Profound unilateral loss of vision at the very outset of the disease occurs in:",
+  "options": {
+   "A": "Papilloedema",
+   "B": "Pseudoneuritis",
+   "C": "Papillitis",
+   "D": "Retinitis pigmentosa",
+   "E": "Chorioretinitis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Papillitis (optic neuritis at the disc) causes sudden marked unilateral visual loss from the start, unlike papilloedema where vision is preserved early.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01432",
+   "C01488"
+  ],
+  "stem": "The most frequent type of optic neuritis associated with multiple sclerosis is:",
+  "options": {
+   "A": "Papillitis",
+   "B": "Retrobulbar neuritis",
+   "C": "Neuroretinitis",
+   "D": "Isolated optic neuritis",
+   "E": "Papilloedema"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Optic neuritis in multiple sclerosis is usually retrobulbar, so the disc looks normal at first. Neuroretinitis is not linked to MS, and papilloedema is not optic neuritis at all.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01468"
+  ],
+  "stem": "The commonest cause of optic neuritis is:",
+  "options": {
+   "A": "Trauma",
+   "B": "Multiple sclerosis",
+   "C": "Viral infection",
+   "D": "Drugs",
+   "E": "Diabetes"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Demyelination, mainly multiple sclerosis, is the most common cause of optic neuritis in adults.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01484",
+   "C01485"
+  ],
+  "stem": "Optic neuritis is a common and early feature of:",
+  "options": {
+   "A": "Myotonic dystrophy",
+   "B": "Meningitis",
+   "C": "Multiple sclerosis",
+   "D": "Head injury",
+   "E": "Myasthenia gravis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Optic neuritis is often the first manifestation of multiple sclerosis. Myasthenia gravis affects eye movements and lids, not the optic nerve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01463",
+   "C00765",
+   "C01461"
+  ],
+  "stem": "In multiple sclerosis:",
+  "options": {
+   "A": "Optic neuritis is the commonest ocular presentation",
+   "B": "Cataract occurs frequently",
+   "C": "Squint is the commonest presentation",
+   "D": "Uhthoff's phenomenon occurs with decreased body temperature",
+   "E": "Commonest presentation is in old age"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Optic neuritis is the commonest ocular presentation of MS, which usually starts in young adults. Uhthoff's phenomenon is worsening of vision with a rise, not fall, in body temperature, such as exercise or a hot bath.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01435"
+  ],
+  "stem": "Retrobulbar neuritis differs from papillitis (optic neuritis affecting the disc) because of:",
+  "options": {
+   "A": "No loss of vision",
+   "B": "Normal ophthalmoscopic picture",
+   "C": "Pallor of disc",
+   "D": "Pain in and behind the eye",
+   "E": "Disturbed light brightness sensitivity"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "In retrobulbar neuritis the inflammation is behind the globe, so the fundus looks normal: the patient sees nothing and the doctor sees nothing. Pain, visual loss and reduced brightness sense occur in both.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01487"
+  ],
+  "stem": "Which of the following is NOT a feature of optic neuritis?",
+  "options": {
+   "A": "Decreased visual acuity",
+   "B": "Impaired colour vision",
+   "C": "Relative afferent pupillary defect",
+   "D": "Pain on ocular movements",
+   "E": "Absent retinal artery pulsation"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Reduced acuity, impaired colour vision, RAPD and pain on eye movement are the classic features of optic neuritis. Absent spontaneous venous pulsation is a sign of papilloedema, and retinal arteries do not normally pulsate.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00127"
+  ],
+  "stem": "Which visual field defect is commonly found in optic neuritis?",
+  "options": {
+   "A": "Central scotoma",
+   "B": "Ring scotoma",
+   "C": "Centrocaecal scotoma",
+   "D": "Enlargement of the blind spot",
+   "E": "Bitemporal hemianopia"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The papillomacular fibres are most vulnerable, so a central (or centrocaecal) scotoma is the typical defect in optic neuritis. A ring scotoma is typical of retinitis pigmentosa, and an enlarged blind spot of papilloedema.",
+  "key_note": "One paper key marked B (Ring scotoma); correct is A: Jatoi gives central or centrocaecal scotoma as the commonest field defect in optic neuritis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00028",
+   "C00352"
+  ],
+  "stem": "A 30-year-old woman presents with sudden decreased vision in her left eye for 2 days, pain on eye movements and numbness in her arms. She also reports episodes of blurred vision after exercise. Which clinical feature is most likely in this patient?",
+  "options": {
+   "A": "Increased cup disc ratio",
+   "B": "Intact colour vision",
+   "C": "Narrow, shallow anterior chamber",
+   "D": "Relative afferent pupillary defect"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "This is demyelinating optic neuritis (with Uhthoff's phenomenon after exercise), and an RAPD is virtually always present in unilateral optic neuritis. Colour vision is impaired, not intact.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01986"
+  ],
+  "stem": "Which of the following findings would be most suggestive of an optic neuropathy in a 50-year-old woman with decreased vision in the right eye and a normal looking optic nerve head?",
+  "options": {
+   "A": "Decreased visual acuity",
+   "B": "Decreased colour vision",
+   "C": "Central scotoma",
+   "D": "Relative afferent pupillary defect",
+   "E": "Night blindness (nyctalopia)"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "An RAPD is the objective sign of unilateral optic nerve dysfunction. Reduced acuity, colour vision and central scotoma can also arise from macular disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01905",
+   "C00315",
+   "C00282",
+   "C01467"
+  ],
+  "stem": "A 40-year-old woman presents with sudden decrease of vision in the right eye. Vision is 6/60 right and 6/6 left. There is slight pain on eye movement and a relative afferent pupillary defect. Slit lamp and fundus examination show no abnormality. What is the most likely diagnosis?",
+  "options": {
+   "A": "Retinal detachment",
+   "B": "Central retinal vein occlusion",
+   "C": "Central retinal artery occlusion",
+   "D": "Optic neuritis",
+   "E": "Ischaemic optic neuropathy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Sudden painful visual loss with an RAPD and a normal fundus is retrobulbar optic neuritis. Detachment, vein and artery occlusions all show fundus changes, and ischaemic optic neuropathy is painless with a swollen disc.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01437",
+   "C01438"
+  ],
+  "stem": "A 25-year-old woman develops pain and acute blurring of vision in the left eye. Examination shows some dilatation of the left pupil with sluggish light reaction, a large central scotoma and early swelling of the left optic disc. The most likely diagnosis is:",
+  "options": {
+   "A": "Thrombosis of the left cavernous sinus",
+   "B": "Aneurysm of the internal carotid artery",
+   "C": "Optic neuritis",
+   "D": "Glioma of the optic nerve",
+   "E": "Haemorrhage into a pituitary adenoma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Painful acute visual loss with an afferent pupil defect, central scotoma and early disc swelling in a young woman is optic neuritis (papillitis).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00682"
+  ],
+  "stem": "Which one of these is a cause of painful loss of vision?",
+  "options": {
+   "A": "Central retinal artery occlusion",
+   "B": "Central retinal vein occlusion",
+   "C": "Retrobulbar (demyelinating) optic neuritis",
+   "D": "Vitreous haemorrhage",
+   "E": "Retinal detachment"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Optic neuritis causes pain, especially on eye movement, because the inflamed nerve sheath is tugged by the recti. Vascular occlusions, vitreous haemorrhage and detachment are painless.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00314"
+  ],
+  "stem": "A middle-aged woman presents with sudden unilateral profound loss of vision with field defects and colour vision abnormalities. MRI brain shows periventricular plaques. She had a similar previous episode that resolved with a course of oral steroids. What is the likely diagnosis?",
+  "options": {
+   "A": "Multiple sclerosis",
+   "B": "Tuberous sclerosis",
+   "C": "Neurofibromatosis",
+   "D": "Tuberculosis",
+   "E": "Giant cell arteritis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Recurrent optic neuritis with periventricular white matter plaques on MRI is diagnostic of multiple sclerosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01476"
+  ],
+  "stem": "A 30-year-old woman presents with relapsing and remitting sensory symptoms. She had optic neuritis one year earlier. Which investigation is most important to confirm the suspected diagnosis?",
+  "options": {
+   "A": "Slit lamp examination",
+   "B": "EEG",
+   "C": "Visual evoked potential",
+   "D": "MRI brain",
+   "E": "CSF analysis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "MRI brain showing periventricular white matter plaques disseminated in time and space is the key investigation for multiple sclerosis; VEP and CSF oligoclonal bands are supportive.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00379"
+  ],
+  "stem": "A 25-year-old patient presents to the emergency department with sudden loss of vision in the right eye. VA is 6/36 with a prominent RAPD, and the posterior segment appears normal. MRI shows periventricular plaques. Which drug is most appropriate in management?",
+  "options": {
+   "A": "Ibuprofen",
+   "B": "Immunoglobulins",
+   "C": "Interferon alpha",
+   "D": "Methylprednisolone",
+   "E": "Ciprofloxacin"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Intravenous methylprednisolone (1 g daily for 3 days, then oral prednisolone) is given for optic neuritis with MS plaques. The MS disease-modifying drug is interferon beta, not alpha.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00680",
+   "C01983"
+  ],
+  "stem": "What is the effect of corticosteroids on the course of demyelinating optic neuritis?",
+  "options": {
+   "A": "Increase the number of recurrent episodes",
+   "B": "Improve the final visual outcome",
+   "C": "Speed up the visual recovery",
+   "D": "Decrease the long-term risk of multiple sclerosis",
+   "E": "Protect the other eye from the disease"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Steroids shorten the period of visual loss but do not change the final visual outcome. Oral prednisolone alone actually increases recurrence and is avoided.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00738"
+  ],
+  "stem": "All of the following are features of giant cell arteritis EXCEPT:",
+  "options": {
+   "A": "Presents in old age",
+   "B": "ESR is high",
+   "C": "ESR is low",
+   "D": "Temporal arteries become palpable",
+   "E": "Loss of pulsation in the temporal arteries"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Giant cell arteritis typically affects people over 60 with a markedly raised ESR and CRP; the temporal artery becomes thickened, tender and pulseless.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01465"
+  ],
+  "stem": "Which of the following is a feature of giant cell arteritis?",
+  "options": {
+   "A": "Temporal arteries are highly pulsatile",
+   "B": "Temporal arteries can be easily palpated",
+   "C": "Blood flow in the temporal arteries increases",
+   "D": "Vessels show continuous, uninterrupted involvement",
+   "E": "Large and medium sized arteries are involved"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Giant cell arteritis is a granulomatous vasculitis of large and medium sized arteries, with skip lesions, so a negative biopsy does not exclude it; affected temporal arteries are thickened and pulseless.",
+  "key_note": "Slightly flawed: thickened temporal arteries may be palpable, so B is arguable, but E is the best answer as GCA is a large vessel vasculitis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00322"
+  ],
+  "stem": "A 57-year-old woman presents with visual disturbance and double vision for one day. She has shoulder pain, pain on chewing and pain over the temples. Systemic examination is otherwise clear. What is the diagnosis?",
+  "options": {
+   "A": "Multiple sclerosis",
+   "B": "Giant cell arteritis",
+   "C": "Pituitary tumour",
+   "D": "Pseudotumour cerebri",
+   "E": "Stroke"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Temporal headache, jaw claudication and shoulder girdle pain (polymyalgia rheumatica) in an older patient with visual symptoms is giant cell arteritis, an ophthalmic emergency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01464"
+  ],
+  "stem": "A 75-year-old man, previously well apart from recent persistent headache, presents with sudden loss of vision in the left eye. There is no perception of light in the left eye, the disc is pale, the vessels appear normal and BP is 140/80 mmHg. The most likely cause of the visual loss is:",
+  "options": {
+   "A": "Glaucoma",
+   "B": "Retinal detachment",
+   "C": "Temporal arteritis",
+   "D": "Optic neuritis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Headache with sudden profound visual loss and a pale (chalky white) swollen disc in an elderly patient is arteritic anterior ischaemic optic neuropathy from temporal (giant cell) arteritis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01477"
+  ],
+  "stem": "A 75-year-old man, previously well apart from recent persistent headaches, presents with sudden loss of vision in the left eye. There is no perception of light in the left eye, the disc is pale, the vessels appear normal and BP is 140/80 mmHg. What is the most appropriate investigation?",
+  "options": {
+   "A": "Magnetic resonance imaging (MRI)",
+   "B": "Erythrocyte sedimentation rate",
+   "C": "Fluorescein angiogram",
+   "D": "Visual evoked responses"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Suspected giant cell arteritis needs an urgent ESR (and CRP) so that high-dose steroids can be started at once to protect the other eye; temporal artery biopsy confirms it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00763"
+  ],
+  "stem": "A patient with blurred vision in the right eye has a chalky white oedematous disc and is diagnosed with anterior ischaemic optic neuropathy. To rule out giant cell arteritis, biopsy of which artery helps in diagnosis?",
+  "options": {
+   "A": "Ophthalmic artery",
+   "B": "Temporal artery",
+   "C": "Renal artery",
+   "D": "Aorta"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Superficial temporal artery biopsy shows granulomatous inflammation with giant cells. A long segment is taken because of skip lesions.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00681",
+   "C01466"
+  ],
+  "stem": "Which of the following drugs is a typical cause of toxic optic neuropathy?",
+  "options": {
+   "A": "Chloramphenicol",
+   "B": "Methanol",
+   "C": "Hydroxychloroquine",
+   "D": "Ethambutol",
+   "E": "Ciprofloxacin"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Ethambutol causes a dose-related toxic optic neuropathy with central scotoma and red-green colour defect. Methanol also damages the optic nerve but is a toxin, not a drug; hydroxychloroquine causes a maculopathy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01813"
+  ],
+  "stem": "A middle-aged woman has had decreased vision in the right eye for 3 months. She previously had a right orbital tumour removed and biopsied. Fundus examination shows a chalky white optic disc with clear margins and no sheathing of vessels. This appearance of the optic disc is called:",
+  "options": {
+   "A": "Disc swelling",
+   "B": "Disc drusen",
+   "C": "Crowded disc",
+   "D": "Optic atrophy",
+   "E": "Papillitis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A chalky white disc with sharp margins and normal vessels is primary optic atrophy, here from compression of the optic nerve by the orbital tumour.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01984"
+  ],
+  "stem": "Secondary optic atrophy occurs as a complication of which of the following conditions?",
+  "options": {
+   "A": "Retrobulbar optic neuritis",
+   "B": "Compression by tumours",
+   "C": "Hereditary optic atrophy",
+   "D": "Chronic papilloedema",
+   "E": "Toxic optic neuropathy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Secondary optic atrophy follows disc swelling (chronic papilloedema, papillitis, AION) and shows a grey disc with blurred margins from gliosis. Retrobulbar neuritis, compression, hereditary and toxic causes give primary atrophy.",
+  "key_note": "One paper had a separate mark on A (Retrobulbar optic neuritis) beside the key D; correct is D: Jatoi lists retrobulbar neuritis under primary optic atrophy.",
+  "figure": ""
+ }
+]

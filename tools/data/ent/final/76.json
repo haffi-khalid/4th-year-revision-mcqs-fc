@@ -1,0 +1,243 @@
+[
+ {
+  "cids": [
+   "C00777"
+  ],
+  "stem": "The head mirror used in ENT examination has a focal length of about:",
+  "options": {
+   "A": "10 mm",
+   "B": "24 mm",
+   "C": "25 cm",
+   "D": "100 cm",
+   "E": "5 cm"
+  },
+  "answer": "C",
+  "explanation": "The head mirror is a concave mirror that reflects light from the Bull's eye lamp onto the part examined; its focal length is about 25 cm, so the patient sits at that distance.",
+  "key_note": "Fifth option written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00321"
+  ],
+  "stem": "During otoscopy the pinna is pulled upwards, backwards and laterally because:",
+  "options": {
+   "A": "It makes speculum introduction easy",
+   "B": "It brings the outer and inner parts of the external auditory canal in line",
+   "C": "It prevents injury to the ear canal skin",
+   "D": "It helps to choose the right-sized speculum",
+   "E": "It makes the examination pain free"
+  },
+  "answer": "B",
+  "explanation": "In adults the cartilaginous outer canal runs upward, backward and medially, while the bony part runs forward and downward; pulling the pinna up and back straightens the canal so the drum can be seen.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01800"
+  ],
+  "stem": "On otoscopy of a normal tympanic membrane, which landmark is seen as a bright triangular reflection in the anteroinferior quadrant?",
+  "options": {
+   "A": "Cone of light",
+   "B": "Handle of malleus",
+   "C": "Lateral process of malleus",
+   "D": "Pars flaccida",
+   "E": "Long process of incus"
+  },
+  "answer": "A",
+  "explanation": "The cone of light is the light reflex from the anteroinferior quadrant of a normal, concave tympanic membrane, with its apex at the umbo. Its loss or distortion suggests retraction or disease of the drum.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01088"
+  ],
+  "stem": "The Cottle test is done to evaluate nasal obstruction at which area?",
+  "options": {
+   "A": "Anterior nares",
+   "B": "Nasal valve",
+   "C": "Inferior meatus",
+   "D": "Posterior nares",
+   "E": "Roof of the nasal cavity"
+  },
+  "answer": "B",
+  "explanation": "In the Cottle test the cheek is drawn laterally while the patient breathes quietly; if breathing improves, the obstruction is at the nasal valve area.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01819"
+  ],
+  "stem": "An adult presents with a unilateral nasal mass. Which investigation establishes the definitive diagnosis?",
+  "options": {
+   "A": "Biopsy for histopathology",
+   "B": "X-ray paranasal sinuses (Water's view)",
+   "C": "Nasal swab culture",
+   "D": "Complete blood count",
+   "E": "Allergy skin testing"
+  },
+  "answer": "A",
+  "explanation": "Only histopathology of a biopsy confirms the nature of a nasal mass. A CT (or MRI) is usually done first to map it and exclude a vascular lesion or encephalocele before biopsy.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01282",
+   "C01378"
+  ],
+  "stem": "Examination of the larynx by palpation includes:",
+  "options": {
+   "A": "Indirect laryngoscopy",
+   "B": "Fibreoptic laryngoscopy",
+   "C": "Laryngeal crepitus",
+   "D": "Direct laryngoscopy",
+   "E": "Examination with a tongue depressor"
+  },
+  "answer": "C",
+  "explanation": "Moving the larynx from side to side over the prevertebral tissues normally produces a grating sound, laryngeal crepitus. The other options are visual examinations, not palpation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01459"
+  ],
+  "stem": "On examination of a 35-year-old woman, laryngeal crepitus is present. What is the most likely interpretation?",
+  "options": {
+   "A": "Foreign body in the hypopharynx",
+   "B": "Fracture of the laryngeal cartilages",
+   "C": "Normal larynx and hypopharynx",
+   "D": "Post-cricoid tumour",
+   "E": "Laryngeal carcinoma"
+  },
+  "answer": "C",
+  "explanation": "Laryngeal crepitus is a normal finding. Its loss suggests a post-cricoid or retrolaryngeal mass separating the larynx from the spine.",
+  "key_note": "Source option D contained a hint '(Absent)', removed.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01448"
+  ],
+  "stem": "Absence of the laryngeal click (crepitus) suggests:",
+  "options": {
+   "A": "Supraglottic carcinoma",
+   "B": "Pyriform fossa tumour",
+   "C": "Subglottic cancer",
+   "D": "Post-cricoid carcinoma",
+   "E": "Vocal nodule"
+  },
+  "answer": "D",
+  "explanation": "A post-cricoid growth lies between the larynx and the vertebral column and abolishes the normal laryngeal crepitus, as noted in Dhingra.",
+  "key_note": "Fifth option written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01479"
+  ],
+  "stem": "A 42-year-old man has hoarseness. What is the best method among these for assessing movement of his vocal cords?",
+  "options": {
+   "A": "Microlaryngoscopy",
+   "B": "Flexible laryngoscopy",
+   "C": "Laryngoscopy with an anterior commissure laryngoscope",
+   "D": "Laryngoscopy with a sliding panel laryngoscope",
+   "E": "Indirect laryngoscopy"
+  },
+  "answer": "B",
+  "explanation": "Flexible fibreoptic laryngoscopy is done awake under topical anaesthesia, so cord movement during phonation and breathing can be seen dynamically. Direct and microlaryngoscopy need general anaesthesia, which abolishes cord movement.",
+  "key_note": "Indirect laryngoscopy also shows movement but is often limited by gag; flexible laryngoscopy is the best answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01010",
+   "C01141"
+  ],
+  "stem": "A 23-year-old man has nasal obstruction, fever, thick greenish right nasal discharge and right cheek pain for 6 days. There is mucopurulent discharge in the right nostril and tenderness over the right cheek. Which X-ray view of the paranasal sinuses is most helpful?",
+  "options": {
+   "A": "Lateral view",
+   "B": "Occipitomental view",
+   "C": "Lateral oblique view",
+   "D": "Anteroposterior view",
+   "E": "Submentovertical view"
+  },
+  "answer": "B",
+  "explanation": "This is acute maxillary sinusitis. The occipitomental (Water's, nose-chin) view shows the maxillary sinuses best, with the petrous bones projected below the antra.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01182"
+  ],
+  "stem": "The single most valuable X-ray of the mid-face is:",
+  "options": {
+   "A": "Water's view",
+   "B": "Lateral view",
+   "C": "Caldwell view",
+   "D": "Towne's view",
+   "E": "Submentovertical view"
+  },
+  "answer": "A",
+  "explanation": "Water's (occipitomental) view shows the maxillary antra, orbital floors, zygoma and nasal bones, so it is the key plain film for mid-face disease and fractures.",
+  "key_note": "Fifth option written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01011",
+   "C01777"
+  ],
+  "stem": "A 24-year-old man is advised an X-ray of the paranasal sinuses, occipitomental (Water's) view, taken with the mouth closed. Which sinus is not visualised in this view?",
+  "options": {
+   "A": "Maxillary sinus",
+   "B": "Frontal sinus",
+   "C": "Ethmoid sinus",
+   "D": "Sphenoid sinus",
+   "E": "All of the above"
+  },
+  "answer": "D",
+  "explanation": "Dhingra lists the maxillary sinuses (seen best) and frontal sinuses in Water's view, while the sphenoid sinus is seen only if the film is taken with the mouth open. The ethmoids are shown better in the Caldwell view.",
+  "key_note": "Paper keys disagreed: two copies marked C (Ethmoid), another version marked Sphenoid. Sphenoid kept as the standard answer (Dhingra: seen only with the mouth open); the ethmoids are also shown poorly in this view, so the item is imperfect.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01232"
+  ],
+  "stem": "The best radiological investigation for the maxillary sinus is:",
+  "options": {
+   "A": "Occipitofrontal view",
+   "B": "Occipitomental view",
+   "C": "Lateral view",
+   "D": "CT scan",
+   "E": "Submentovertical view"
+  },
+  "answer": "D",
+  "explanation": "CT of the paranasal sinuses (coronal and axial) gives the most detail of the maxillary sinus and its drainage, and has replaced plain films. Among plain films, the occipitomental view is best.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01741"
+  ],
+  "stem": "Which structure is NOT seen on a lateral X-ray view of the neck?",
+  "options": {
+   "A": "Trachea",
+   "B": "Maxillary sinus",
+   "C": "Oesophagus (prevertebral soft tissue)",
+   "D": "Cervical vertebrae",
+   "E": "Mandible"
+  },
+  "answer": "B",
+  "explanation": "The lateral soft tissue neck view shows the base of tongue, epiglottis, larynx, trachea, prevertebral soft tissues (pharynx and upper oesophagus) and cervical spine. The maxillary sinus lies outside this field.",
+  "key_note": "Stem simplified from 'skull and neck' to the standard lateral neck view.",
+  "figure": ""
+ }
+]

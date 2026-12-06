@@ -1,0 +1,1437 @@
+[
+ {
+  "cids": [
+   "C00551",
+   "C00597"
+  ],
+  "stem": "What is the most common cause of cataract worldwide?",
+  "options": {
+   "A": "Trauma",
+   "B": "Diabetes mellitus",
+   "C": "Ageing (senile cataract)",
+   "D": "Steroids",
+   "E": "Congenital infection"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Age-related (senile) cataract is by far the commonest type; diabetes, trauma and steroids are much less frequent causes.",
+  "key_note": "One paper key marked A (Diabetes); correct is C: ageing is the commonest cause of cataract. Options D and E partly written by reviewer (sources had 3 or 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01746",
+   "C01152",
+   "C01153"
+  ],
+  "stem": "What is the most common cause of reversible, painless, gradual visual loss in the elderly population worldwide?",
+  "options": {
+   "A": "Age related macular degeneration",
+   "B": "Senile cataract",
+   "C": "Diabetic retinopathy",
+   "D": "Open angle glaucoma",
+   "E": "Retinal artery occlusion"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cataract is the leading cause of reversible blindness worldwide; the other options cause permanent damage to the retina or optic nerve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01180",
+   "C01168"
+  ],
+  "stem": "Cataract may be associated with all of the following systemic diseases EXCEPT:",
+  "options": {
+   "A": "Thyrotoxicosis",
+   "B": "Rubella",
+   "C": "Parathyroid tetany",
+   "D": "Myotonic dystrophy",
+   "E": "Galactosaemia"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Congenital rubella, hypoparathyroid tetany (hypocalcaemia), myotonic dystrophy (Christmas tree cataract) and galactosaemia (oil droplet) all cause cataract; thyrotoxicosis does not.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01154",
+   "C01173"
+  ],
+  "stem": "Cataract is known to occur with topical use of which of the following medicines?",
+  "options": {
+   "A": "Timolol",
+   "B": "Lignocaine",
+   "C": "Corticosteroids",
+   "D": "Ciprofloxacin",
+   "E": "Flavonoids"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Prolonged corticosteroid use, topical or systemic, causes posterior subcapsular cataract.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01158"
+  ],
+  "stem": "A 12 year old boy who has used topical steroids for a long time for spring catarrh develops defective vision in both eyes. What is the likely cause?",
+  "options": {
+   "A": "Posterior subcapsular cataract",
+   "B": "Macular oedema",
+   "C": "Optic neuritis",
+   "D": "Corneal scarring",
+   "E": "Retinal detachment"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Long-term steroids classically cause posterior subcapsular cataract (and raised IOP); vernal patients are a common at-risk group because of steroid overuse.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00663",
+   "C00182",
+   "C01961"
+  ],
+  "stem": "A 38 year old patient is referred for decreasing vision by a dermatologist who is treating him for severe atopic dermatitis. What is the most likely cause of the decreasing vision?",
+  "options": {
+   "A": "Secondary open angle glaucoma",
+   "B": "Anterior subcapsular cataract",
+   "C": "Chronic anterior uveitis",
+   "D": "Granulomatous posterior uveitis",
+   "E": "Para-infectious optic neuritis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Atopic cataract, typically anterior subcapsular (shield) and sometimes posterior subcapsular, is the classic cause of visual decline in severe atopic dermatitis.",
+  "key_note": "One paper key marked A (Secondary open angle glaucoma); correct is B: anterior subcapsular cataract is the classic ocular complication of atopic dermatitis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00107"
+  ],
+  "stem": "A 20 year old woman undergoes parathyroid surgery and develops low serum calcium. What type of cataract is she likely to develop?",
+  "options": {
+   "A": "Nuclear",
+   "B": "Cortical",
+   "C": "Anterior polar",
+   "D": "Lamellar",
+   "E": "Posterior subcapsular"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Hypocalcaemia in adults causes fine punctate anterior and posterior subcapsular opacities separated from the capsule by a clear zone; lamellar (zonular) cataract is the pattern in infantile hypocalcaemia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01182",
+   "C00464",
+   "C01164"
+  ],
+  "stem": "Which type of cataract is associated with diabetes mellitus?",
+  "options": {
+   "A": "Sunflower cataract",
+   "B": "Snowflake cataract",
+   "C": "Lamellar cataract",
+   "D": "Posterior polar cataract",
+   "E": "Rosette cataract"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Snowflake (metabolic) cataract is the classic diabetic cataract; sunflower is due to copper (chalcosis or Wilson disease).",
+  "key_note": "Option E written by reviewer (source had 4 options, one of them posterior subcapsular, replaced to avoid a second defensible answer since adult diabetics also get posterior subcapsular change).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00515"
+  ],
+  "stem": "The \"oil droplet\" cataract in children is characteristic of:",
+  "options": {
+   "A": "Homocystinuria",
+   "B": "Down syndrome",
+   "C": "Rubella",
+   "D": "Galactosaemia",
+   "E": "Albinism"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Galactosaemia produces a central oil droplet lens opacity that can regress if galactose is removed from the diet early.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00760"
+  ],
+  "stem": "Which type of cataract typically develops after blunt trauma?",
+  "options": {
+   "A": "Rosette",
+   "B": "Sunflower",
+   "C": "Snowflake",
+   "D": "Nuclear",
+   "E": "Oil droplet"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Contusion injury produces a stellate or rosette-shaped opacity, usually in the posterior subcapsular region.",
+  "key_note": "Options C and E written by reviewer (source had 4 options; posterior subcapsular replaced to avoid two defensible answers, since rosette cataract lies in the posterior subcapsular region).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01544",
+   "C00513",
+   "C01187"
+  ],
+  "stem": "A rosette shaped cataract is seen in:",
+  "options": {
+   "A": "Uveitis",
+   "B": "Perforating injury to the lens",
+   "C": "Concussion injury to the lens",
+   "D": "Diabetic cataract",
+   "E": "Hepatolenticular degeneration"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Rosette cataract is the classic result of concussion (blunt) injury; hepatolenticular degeneration (Wilson disease) gives a sunflower cataract.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01179"
+  ],
+  "stem": "What is the most common site of concussion (contusion) cataract?",
+  "options": {
+   "A": "Anterior subcapsular region",
+   "B": "Posterior subcapsular region",
+   "C": "Nuclear region",
+   "D": "Posterior cortex",
+   "E": "Anterior cortex"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Blunt trauma causes a stellate or rosette opacity involving the posterior capsule (posterior subcapsular region); the Vossius ring on the anterior capsule is pigment, not cataract.",
+  "key_note": "Paper key marked A (Anterior subcapsular region); correct is B: Jatoi and Kanski describe the contusion rosette as involving the posterior capsule.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00508"
+  ],
+  "stem": "A cataract in which the nucleus sinks to the bottom while the cortex becomes fluid is called:",
+  "options": {
+   "A": "Hypermature cataract",
+   "B": "Intumescent cataract",
+   "C": "Morgagnian cataract",
+   "D": "Cupuliform cataract",
+   "E": "Mature cataract"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In a Morgagnian cataract the hypermature cortex liquefies into a milky fluid and the brown nucleus sinks inferiorly.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00190",
+   "C00466"
+  ],
+  "stem": "While counselling a patient for cataract extraction, you warn that if a mature cataract is left for a long time a particular ocular condition may occur. What is the most likely condition?",
+  "options": {
+   "A": "Fixed dilated pupil",
+   "B": "Retinal detachment",
+   "C": "Band keratopathy",
+   "D": "Phacomorphic glaucoma",
+   "E": "Ectopia lentis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A swollen (intumescent) mature lens pushes the iris forward and closes the angle, causing phacomorphic glaucoma; hypermature lenses can also cause phacolytic glaucoma.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00308"
+  ],
+  "stem": "Which of the following symptoms would make you suspect early cataract in a 65 year old man?",
+  "options": {
+   "A": "Defective vision at all times",
+   "B": "Vision more defective in bright sunlight and snow",
+   "C": "Aching eye after reading small print in dull light",
+   "D": "Red eye after watching TV",
+   "E": "Watering eyes on exposure to wind and sun"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Early lens opacities scatter light, so glare and worse vision in bright light (when the pupil is small) are typical early symptoms.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00183",
+   "C00659",
+   "C01795"
+  ],
+  "stem": "A centrally located nuclear cataract is associated with which of the following symptoms?",
+  "options": {
+   "A": "Enhanced night-time contrast sensitivity",
+   "B": "Glare at night",
+   "C": "A myopic shift in refraction",
+   "D": "Early loss of near vision",
+   "E": "Itchy eyes"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Nuclear sclerosis raises the refractive index of the lens, causing an index myopia (myopic shift), so near vision may actually improve (\"second sight\").",
+  "key_note": "One paper key marked \"Loss of near vision\"; correct is C: nuclear cataract causes a myopic shift and near vision is preserved or improves.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01962"
+  ],
+  "stem": "A central posterior subcapsular cataract is associated with which of the following symptoms?",
+  "options": {
+   "A": "Red-green colour blindness",
+   "B": "Glare during night driving",
+   "C": "Eye ache and headache",
+   "D": "A myopic shift in refraction",
+   "E": "Early loss of near (reading) vision"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A central posterior subcapsular opacity at the nodal point scatters light, so glare from headlights and bright light is the hallmark; myopic shift is nuclear cataract.",
+  "key_note": "Flawed: posterior subcapsular cataract also affects near vision (one paper pen mark was on E), but glare is the best single answer and matches the paper key.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00758",
+   "C00803",
+   "C00509"
+  ],
+  "stem": "A 60 year old patient has gradual painless loss of vision due to cataract. Over the past few months her near vision has markedly improved though her distance vision has worsened. What type of cataract does she most likely have?",
+  "options": {
+   "A": "Cortical cataract",
+   "B": "Nuclear cataract",
+   "C": "Posterior subcapsular cataract",
+   "D": "Polar cataract",
+   "E": "Morgagnian cataract"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Nuclear sclerosis increases the lens refractive power, so the patient becomes myopic and may read without glasses (second sight) while distance vision falls.",
+  "key_note": "Option E written by reviewer (sources had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00759",
+   "C00804"
+  ],
+  "stem": "A 60 year old patient with cataract notices that her near vision has improved while her distance vision has worsened. What is the phenomenon involved?",
+  "options": {
+   "A": "Hypermetropic shift",
+   "B": "Myopic shift",
+   "C": "Astigmatism",
+   "D": "Emmetropic shift",
+   "E": "Presbyopia"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Nuclear cataract increases the refractive index of the lens, producing a myopic (index) shift.",
+  "key_note": "Stem made standalone from the preceding scenario. Option E written by reviewer (sources had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00355"
+  ],
+  "stem": "A 65 year old diabetic man complains of gradual painless loss of vision in the right eye over several years. Refraction shows a new myopic shift of about -2.5 D in that eye, and fundus examination shows no diabetic retinopathy. What is the most likely cause of the decreased vision?",
+  "options": {
+   "A": "Age related macular degeneration",
+   "B": "Astigmatism",
+   "C": "Macular oedema",
+   "D": "Nuclear sclerotic cataract",
+   "E": "Open angle glaucoma"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Slowly progressive painless loss with an acquired myopic shift is typical of nuclear sclerotic cataract.",
+  "key_note": "The original visual assessment table could not be reproduced; the stem was reworded from the paper and its handwritten -2.5 note to stand alone.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00510"
+  ],
+  "stem": "The macular function of a patient with dense cataract may be assessed by all of the following EXCEPT:",
+  "options": {
+   "A": "Ultrasonography",
+   "B": "Colour vision",
+   "C": "Visual acuity (perception and projection of light)",
+   "D": "Two-light discrimination",
+   "E": "Pupillary reactions"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Light projection, two-light discrimination, colour perception and pupil reactions test retinal and macular function; ultrasonography shows anatomy (for example retinal detachment), not function.",
+  "key_note": "One paper key marked B (Colour vision); correct is A: colour perception is a test of macular function, ultrasound is not.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00511"
+  ],
+  "stem": "Cataract extraction may be recommended in a patient:",
+  "options": {
+   "A": "Only once the cataract is mature",
+   "B": "When the patient has visual disability due to changes in the lens",
+   "C": "Once the visual acuity falls below 6/24 in the better eye",
+   "D": "When the surgeon feels the cataract is mature enough regardless of visual disability",
+   "E": "When there is cataract in both eyes"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The modern indication for cataract surgery is visual disability affecting the patient's needs, not a fixed acuity or maturity of the cataract.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01616"
+  ],
+  "stem": "A 60 year old man has visual acuity of 6/12 in the right eye and counting fingers in the left eye. The left pupil looks white and reacts normally. How will you treat this case?",
+  "options": {
+   "A": "Argon laser",
+   "B": "Cryotherapy",
+   "C": "Dacryocystorhinostomy",
+   "D": "Phacoemulsification",
+   "E": "Trabeculectomy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A white pupil with normal reactions in an elderly patient is a mature cataract; normal pupil reactions suggest a healthy retina and optic nerve, so cataract surgery (phaco with IOL) is indicated.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00381"
+  ],
+  "stem": "A 51 year old normotensive, normoglycaemic man complains of inability to see clearly for 6 months. VA is 6/36 in both eyes, the lens shows brownish discoloration and the fundus view is hazy. What is the next logical step in management?",
+  "options": {
+   "A": "A-scan biometry",
+   "B": "Autorefraction",
+   "C": "Fundus fluorescein angiography",
+   "D": "Ophthalmoscopy",
+   "E": "Optical coherence tomography"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Brunescent nuclear cataract causing 6/36 vision needs surgery, so the next step is biometry (A-scan axial length plus keratometry) to calculate IOL power.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01159"
+  ],
+  "stem": "A 65 year old woman has gradual loss of vision in the left eye. Vision is perception of light negative, IOP is 16 mmHg and there is a mature cataract with no fundal glow. What is the next step in management?",
+  "options": {
+   "A": "A-scan ultrasonography",
+   "B": "B-scan ultrasonography",
+   "C": "Extracapsular cataract extraction",
+   "D": "Phacoemulsification",
+   "E": "Intracapsular cataract extraction"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "No perception of light cannot be explained by cataract alone, so the posterior segment must be assessed with B-scan (for retinal detachment, tumour) before considering surgery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00518",
+   "C00253",
+   "C00764",
+   "C00800"
+  ],
+  "stem": "Intraocular lens power is best calculated by:",
+  "options": {
+   "A": "Previous glasses",
+   "B": "Biometry",
+   "C": "Retinoscopy",
+   "D": "A-scan alone",
+   "E": "B-scan"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "IOL power needs both axial length (A-scan) and corneal curvature (keratometry), which together make up biometry.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00576"
+  ],
+  "stem": "What is the definitive treatment of a mature cataract?",
+  "options": {
+   "A": "Glasses",
+   "B": "Surgery",
+   "C": "Topical steroids",
+   "D": "Mydriatic eye drops",
+   "E": "Antioxidant eye drops"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "No medical treatment reverses lens opacity; surgical removal with IOL implantation is the only definitive treatment.",
+  "key_note": "Options D and E written by reviewer (source had 3 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01188"
+  ],
+  "stem": "Which of the following drugs has a role in the treatment of cortical cataract?",
+  "options": {
+   "A": "Latanoprost",
+   "B": "Moxifloxacin",
+   "C": "Dexamethasone",
+   "D": "Mitomycin C",
+   "E": "None of the above"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "No drug clears a cataract; treatment is surgical. These drugs are used around surgery or for glaucoma, not to treat the opacity.",
+  "key_note": "Source asked which drug has \"no role\" with answer \"All of the above\"; stem and option E reworded to the equivalent clearer form.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00105",
+   "C00189",
+   "C01149",
+   "C01175"
+  ],
+  "stem": "Which statement best describes an extracapsular cataract extraction?",
+  "options": {
+   "A": "Lens removed leaving the posterior capsule behind",
+   "B": "Total removal of the lens with its capsule",
+   "C": "Removal of the lens by an ultrasonic tip",
+   "D": "Removal of the lens by femtosecond laser",
+   "E": "Lens removed leaving the anterior capsule behind"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "In ECCE the anterior capsule is opened and the nucleus and cortex are removed, leaving the posterior capsule to support a posterior chamber IOL; removing lens and capsule together is ICCE.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01178"
+  ],
+  "stem": "Which procedure employs ultrasound energy to remove lens matter from the eye?",
+  "options": {
+   "A": "Extracapsular cataract extraction",
+   "B": "Intracapsular cataract extraction",
+   "C": "Phacoemulsification",
+   "D": "Manual small incision cataract surgery",
+   "E": "Irrigation and aspiration"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Phacoemulsification uses an ultrasonically vibrating tip to emulsify the nucleus, which is then aspirated through a small incision.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00577"
+  ],
+  "stem": "What is the most commonly performed procedure for cataract nowadays?",
+  "options": {
+   "A": "Intracapsular cataract extraction",
+   "B": "Extracapsular cataract extraction",
+   "C": "Phacoemulsification",
+   "D": "Couching",
+   "E": "Lensectomy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Phacoemulsification with a foldable IOL is the standard modern cataract operation.",
+  "key_note": "Options D and E written by reviewer (source had 3 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01184"
+  ],
+  "stem": "Modern sutureless cataract surgery includes which of the following?",
+  "options": {
+   "A": "ICCE",
+   "B": "ECCE",
+   "C": "Phacoemulsification",
+   "D": "LASIK",
+   "E": "Couching"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Phaco is done through a small self-sealing clear corneal incision that needs no sutures; ECCE and ICCE need large sutured wounds and LASIK is refractive surgery.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00661"
+  ],
+  "stem": "Which one is an advantage of phacoemulsification for cataract?",
+  "options": {
+   "A": "Large self-sealing incision",
+   "B": "Better anterior chamber lens placement",
+   "C": "Oldest and safest method of surgery",
+   "D": "Simple technique to master",
+   "E": "Small incision with no stitches"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Phaco uses a small (about 2.2-3 mm) self-sealing incision with no sutures, giving little astigmatism and fast recovery; it has a long learning curve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00188"
+  ],
+  "stem": "Which one is an advantage of phacoemulsification for cataract?",
+  "options": {
+   "A": "Lesser chance of recurrence",
+   "B": "Better intraocular lens placement",
+   "C": "Old and safe method of cataract removal",
+   "D": "Simple technique for surgeons to master",
+   "E": "Early visual rehabilitation"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "The small sutureless wound of phaco means minimal induced astigmatism, quick stabilisation of refraction and early visual rehabilitation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00180"
+  ],
+  "stem": "Which factor most helps to minimise surgically induced astigmatism in cataract surgery?",
+  "options": {
+   "A": "Size of the wound",
+   "B": "Technique of phaco surgery",
+   "C": "Scleral tunnel incision",
+   "D": "Site of the incision",
+   "E": "Type of lens implanted"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Induced astigmatism rises with incision length, so a small wound is the main way to minimise it; site and tunnel construction matter less.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01811"
+  ],
+  "stem": "Which is the procedure of choice in a 40 year old patient with early nuclear cataract?",
+  "options": {
+   "A": "ECCE",
+   "B": "ICCE",
+   "C": "Lensectomy",
+   "D": "Manual small incision cataract surgery",
+   "E": "Phacoemulsification"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A soft early nucleus in a young adult is ideal for phacoemulsification, which gives the fastest recovery with least astigmatism.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00280"
+  ],
+  "stem": "A 60 year old man has gradual painless loss of vision. He has grade II nuclear sclerosis with posterior subcapsular cataract in the right eye and grade I nuclear sclerosis in the left eye. The fundus shows early diabetic retinopathy. What is the treatment of choice?",
+  "options": {
+   "A": "Left phaco with IOL",
+   "B": "Right phaco with IOL",
+   "C": "Right ECCE with IOL",
+   "D": "Left ECCE with IOL",
+   "E": "Observation of both eyes"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Operate first on the eye with the more visually significant cataract (right, with posterior subcapsular change), and phaco is preferred in diabetics as it causes less inflammation.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01775"
+  ],
+  "stem": "A 65 year old diabetic patient has gradual blurring of vision for a few months. VA is 6/12 in the right eye and 6/18 in the left eye. Slit lamp shows bilateral spoke-like lens opacities and fundoscopy is normal. What is the most appropriate management for the left eye?",
+  "options": {
+   "A": "Phacoemulsification with AC IOL",
+   "B": "Phacoemulsification with PC IOL",
+   "C": "Phacoemulsification with scleral fixated IOL",
+   "D": "ECCE with IOL",
+   "E": "Phacoemulsification leaving the eye aphakic"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cortical (spoke) cataract with an intact capsule is best treated by phaco with an in-the-bag posterior chamber IOL; AC or scleral fixated lenses are for absent capsular support.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00512",
+   "C01181"
+  ],
+  "stem": "What is the best treatment for a 10 year old child with unilateral traumatic cataract?",
+  "options": {
+   "A": "Extracapsular surgery with contact lens",
+   "B": "Extracapsular surgery with intraocular lens",
+   "C": "Intracapsular surgery with intraocular lens",
+   "D": "Intracapsular surgery with contact lens",
+   "E": "Intra or extracapsular surgery with spectacles"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "In children over 2 years with unilateral cataract, lens removal preserving the capsule with a posterior chamber IOL prevents aniseikonia and amblyopia; ICCE is not done in children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00656"
+  ],
+  "stem": "A patient with pseudoexfoliation and a very large, hard, brunescent nuclear cataract has marked phacodonesis. What is the best surgical approach?",
+  "options": {
+   "A": "Phacoemulsification",
+   "B": "Extracapsular cataract extraction",
+   "C": "Pars plana vitrectomy",
+   "D": "Intracapsular cataract extraction",
+   "E": "Lensectomy with vitrectomy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Marked phacodonesis means widespread zonular failure, so a large hard nucleus cannot be safely removed from the bag by phaco or ECCE; ICCE removes lens and capsule in one piece.",
+  "key_note": "Paper keys disagree (others marked A Phacoemulsification or B ECCE); D follows the standard teaching that grossly unstable zonules with a brunescent nucleus favour intracapsular extraction.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01183"
+  ],
+  "stem": "A rigid intraocular lens used in cataract surgery is made of:",
+  "options": {
+   "A": "HEMA based polymer (hydrogel)",
+   "B": "Silicone",
+   "C": "Acrylic",
+   "D": "PMMA",
+   "E": "Collamer"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Polymethyl methacrylate (PMMA) is the rigid IOL material; silicone, acrylic, hydrogel and collamer lenses are foldable.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00762"
+  ],
+  "stem": "Which type of IOL is used in phacoemulsification surgery for cataract?",
+  "options": {
+   "A": "Foldable",
+   "B": "Rigid PMMA",
+   "C": "Anterior chamber",
+   "D": "Iris claw",
+   "E": "No IOL"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Foldable IOLs can be injected through the small phaco incision, so the wound does not need enlarging or suturing.",
+  "key_note": "Stem wording corrected (source said \"removal of IOL\"). Options written partly by reviewer (source had Foldable, Hard, Mixed, No IOL).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00029"
+  ],
+  "stem": "A 60 year old patient with senile cataract is scheduled for phacoemulsification. What is the best location for intraocular lens implantation?",
+  "options": {
+   "A": "Anterior chamber",
+   "B": "Clipped to the iris",
+   "C": "In the ciliary sulcus",
+   "D": "In the capsular bag",
+   "E": "Sutured to the sclera"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "An in-the-bag posterior chamber IOL is most stable and physiological, away from the corneal endothelium and uveal tissue.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01748"
+  ],
+  "stem": "A posterior chamber intraocular lens is placed on which structure?",
+  "options": {
+   "A": "Ciliary body",
+   "B": "Cornea",
+   "C": "Retina",
+   "D": "Lens capsule",
+   "E": "Irido-corneal angle"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A PC IOL sits in the capsular bag (or the sulcus in front of the capsule); AC IOLs rest in the angle.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01150"
+  ],
+  "stem": "The most common type of intraocular lens used after cataract extraction is:",
+  "options": {
+   "A": "Anterior chamber lens",
+   "B": "Posterior chamber lens",
+   "C": "Iris claw lens",
+   "D": "Phakic lens",
+   "E": "Soft contact lens"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A posterior chamber IOL in the capsular bag is the standard implant after ECCE or phaco.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01624"
+  ],
+  "stem": "Pseudophakia is a condition in which:",
+  "options": {
+   "A": "Intracapsular cataract extraction has been done",
+   "B": "Extracapsular extraction has been done",
+   "C": "An IOL has been implanted after cataract extraction",
+   "D": "The patient wears contact lenses",
+   "E": "The crystalline lens is in its natural place"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Pseudophakia means the natural lens has been replaced by an artificial intraocular lens.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00664",
+   "C01148"
+  ],
+  "stem": "What is the most dangerous (sight threatening) intraoperative complication of extracapsular cataract surgery?",
+  "options": {
+   "A": "Retinal detachment",
+   "B": "Opacification of the posterior capsule",
+   "C": "Vitreous haemorrhage",
+   "D": "Bullous keratopathy",
+   "E": "Suprachoroidal (expulsive) haemorrhage"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Suprachoroidal haemorrhage from rupture of a posterior ciliary artery can extrude the intraocular contents through the wound; it is the most dreaded intraoperative event.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00664#S2",
+   "C01186",
+   "C01170",
+   "C01171",
+   "C01809"
+  ],
+  "stem": "What is the most dangerous postoperative complication of extracapsular cataract surgery?",
+  "options": {
+   "A": "Retinal detachment",
+   "B": "Opacification of the posterior capsule",
+   "C": "Vitreous haemorrhage",
+   "D": "Bullous keratopathy",
+   "E": "Acute endophthalmitis"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Acute bacterial endophthalmitis is the drastic vision threatening complication after cataract surgery and needs urgent intravitreal antibiotics.",
+  "key_note": "Split from an intraoperative variant of the same question, which has a different answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00184",
+   "C01191"
+  ],
+  "stem": "A patient presents on the 4th postoperative day after uncomplicated cataract surgery with pain and decreased vision. There is corneal oedema, a hypopyon and absent red reflex with no view of the retina. What is the most likely cause?",
+  "options": {
+   "A": "Endophthalmitis due to gram-positive bacteria",
+   "B": "Undertreated postoperative uveitis",
+   "C": "Toxic anterior segment syndrome",
+   "D": "Endophthalmitis due to Candida albicans",
+   "E": "Toxic reaction to retained lens matter"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Acute postoperative endophthalmitis typically presents in the first week with pain, hypopyon and vitritis, usually from coagulase-negative staphylococci; TASS appears within 24 hours and fungal infection is late.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00181"
+  ],
+  "stem": "A patient presents 4 months after uncomplicated cataract surgery with chronic mild anterior uveitis and whitish deposits in the capsular bag. There is no hypopyon and the inflammation is only partially responsive to intensive topical steroid and antibiotic therapy. What is the most likely causative organism?",
+  "options": {
+   "A": "Staphylococcus epidermidis",
+   "B": "Propionibacterium acnes",
+   "C": "Staphylococcus aureus",
+   "D": "Pseudomonas aeruginosa",
+   "E": "Streptococcus pneumoniae"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Delayed-onset chronic endophthalmitis with a white capsular plaque is classically caused by Propionibacterium (Cutibacterium) acnes sequestered in the bag.",
+  "key_note": "One paper had a separate pen mark on A, different from its key; B is correct.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00657"
+  ],
+  "stem": "During cataract surgery, which of the following puts a patient at higher risk of postoperative corneal oedema?",
+  "options": {
+   "A": "Age related macular degeneration",
+   "B": "Uncontrolled diabetes",
+   "C": "Use of topical steroids",
+   "D": "Phacoemulsification",
+   "E": "Mature cataract"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A dense mature nucleus needs more ultrasound energy and manipulation, which damages the corneal endothelium and causes postoperative oedema.",
+  "key_note": "One paper key marked B (Uncontrolled diabetes); E is the better answer because phaco energy for a dense lens is the main cause of endothelial damage.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01810"
+  ],
+  "stem": "A 70 year old develops an opaque cornea after cataract surgery. Damage to which structure during surgery is most likely responsible?",
+  "options": {
+   "A": "Bowman layer",
+   "B": "Stroma",
+   "C": "Corneal endothelium",
+   "D": "Lens epithelium",
+   "E": "Corneal epithelium"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The endothelial pump keeps the cornea dehydrated and clear, and it does not regenerate, so surgical endothelial damage causes corneal oedema.",
+  "key_note": "One paper had a separate pen circle on D (Lens epithelium); correct is C.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00045"
+  ],
+  "stem": "A 60 year old had ECCE with AC IOL implantation complicated by a posterior capsular tear and excessive manipulation. Which postoperative complication is most likely?",
+  "options": {
+   "A": "Band shaped keratopathy",
+   "B": "Bullous keratopathy",
+   "C": "Exposure keratopathy",
+   "D": "Infective keratopathy",
+   "E": "Filamentary keratopathy"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Endothelial trauma from surgical manipulation and an anterior chamber IOL leads to corneal decompensation, called pseudophakic bullous keratopathy.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00665"
+  ],
+  "stem": "On the first postoperative day after cataract surgery a patient has a congested red eye with brown tissue protruding through the wound. What is the most likely diagnosis?",
+  "options": {
+   "A": "Broken stitch",
+   "B": "Lens subluxation",
+   "C": "Iris prolapse",
+   "D": "Oedematous cornea",
+   "E": "Iris melanoma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Brown uveal tissue in the wound after surgery is iris prolapse, usually from a leaking or poorly sutured wound.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00110",
+   "C00465"
+  ],
+  "stem": "Which is one of the commonest causes of reduced vision in an aphakic patient?",
+  "options": {
+   "A": "Optic neuritis",
+   "B": "After cataract",
+   "C": "Vitreous haemorrhage",
+   "D": "Retinal detachment",
+   "E": "Cystoid macular oedema"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Cystoid macular oedema (Irvine-Gass) follows cataract surgery, especially ICCE with vitreous disturbance (40-60%), and is a common cause of poor vision in aphakia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00463",
+   "C01192",
+   "C01745",
+   "C00761",
+   "C00662"
+  ],
+  "stem": "What is the most common late complication after cataract surgery with IOL implantation?",
+  "options": {
+   "A": "Posterior capsular opacification (after cataract)",
+   "B": "Bullous keratopathy",
+   "C": "Corneal degeneration",
+   "D": "Retinal detachment",
+   "E": "Iris prolapse"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Posterior capsule opacification from proliferation of residual lens epithelial cells is the commonest late complication after ECCE or phaco, and it is treated with Nd:YAG laser.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01144",
+   "C01260",
+   "C00254"
+  ],
+  "stem": "Four years after cataract surgery a patient has decreased vision in the operated eye. Slit lamp examination shows a white opacity in the pupillary area behind the lens implant. What is the most probable diagnosis?",
+  "options": {
+   "A": "Iris prolapse",
+   "B": "Residual lens matter",
+   "C": "Chronic bacterial endophthalmitis",
+   "D": "Nucleus drop",
+   "E": "Posterior capsule opacification"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A whitish membrane behind the IOL years after surgery is posterior capsule opacification (fibrosis or Elschnig pearls).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00040"
+  ],
+  "stem": "A 62 year old has progressive blurred vision and glare in the left eye for a few months. He had cataract surgery with IOL implantation in this eye 4 years ago. There is no pain, and pupil reactions and fundus are normal. What is the most likely cause?",
+  "options": {
+   "A": "Band keratopathy",
+   "B": "Chronic low grade anterior uveitis",
+   "C": "Posterior capsule opacification",
+   "D": "Primary open angle glaucoma",
+   "E": "Cystoid macular oedema"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Painless gradual blur and glare years after IOL surgery, with a normal fundus, is typical of posterior capsule opacification.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00364"
+  ],
+  "stem": "A 55 year old who had uncomplicated phacoemulsification with IOL implantation is seen 6 months later with decreased vision in the operated eye. The red reflex is decreased and the fundus view is hazy. What is the most likely cause?",
+  "options": {
+   "A": "Central retinal vein occlusion",
+   "B": "Corneal opacification",
+   "C": "Macular oedema",
+   "D": "Posterior capsule opacification",
+   "E": "Vitreous haemorrhage"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A dimmed red reflex and hazy fundus view months after uncomplicated phaco point to an opacity behind the IOL, that is posterior capsule opacification.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01255"
+  ],
+  "stem": "A patient who had cataract surgery one year ago complains of decreased vision. Visual acuity is 6/36, it worsens with pinhole, and the pupil looks white. What is the most probable cause?",
+  "options": {
+   "A": "Cataract",
+   "B": "Lens dislocation",
+   "C": "Lens subluxation",
+   "D": "Posterior capsule opacification",
+   "E": "Retinal detachment"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A white pupil after cataract surgery is due to opacification of the retained posterior capsule (after cataract); media opacities do not improve with pinhole.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00187",
+   "C01773"
+  ],
+  "stem": "What is the best treatment of posterior capsule opacification after cataract surgery?",
+  "options": {
+   "A": "Surgical capsulotomy",
+   "B": "Nd:YAG laser capsulotomy",
+   "C": "Pars plana vitrectomy",
+   "D": "Mydriatics and cycloplegics",
+   "E": "Phacoemulsification"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Nd:YAG laser capsulotomy opens a clear central window in the opaque capsule as an outpatient procedure; surgical capsulotomy is reserved for young children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00050",
+   "C01623",
+   "C01256",
+   "C00365",
+   "C01868"
+  ],
+  "stem": "A pseudophakic patient has decreased vision years after phacoemulsification, and slit lamp examination shows a whitish membrane behind the IOL. Which laser is used to treat this condition?",
+  "options": {
+   "A": "Argon laser",
+   "B": "Excimer laser",
+   "C": "Krypton laser",
+   "D": "Nd:YAG laser",
+   "E": "Helium-neon laser"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The Nd:YAG laser is a photodisruptive laser that cuts the opaque posterior capsule; argon is used for retinal photocoagulation and excimer for corneal refractive surgery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01602"
+  ],
+  "stem": "Which sign is found in aphakia?",
+  "options": {
+   "A": "Leucoma",
+   "B": "Jet black pupil",
+   "C": "Shallow anterior chamber",
+   "D": "Anisocoria",
+   "E": "Yellow pupillary reflex"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "In aphakia the pupil looks jet black, the anterior chamber is deep, the iris is tremulous (iridodonesis) and the Purkinje images III and IV are absent.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00245",
+   "C01639",
+   "C01601",
+   "C01642"
+  ],
+  "stem": "A 70 year old patient has had cataract surgery without an IOL. Vision without glasses is counting fingers. If the eye was previously emmetropic, what refractive error will he now have?",
+  "options": {
+   "A": "Myopic astigmatism",
+   "B": "Myopia",
+   "C": "Hypermetropia",
+   "D": "Amblyopia",
+   "E": "Emmetropia"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Removing the lens takes away about +10 to +12 D of power, so an emmetropic eye becomes highly hypermetropic and needs about +10 D correction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01628"
+  ],
+  "stem": "An aphakic person is more prone to:",
+  "options": {
+   "A": "Uveitis",
+   "B": "Optic neuritis",
+   "C": "Acute angle closure glaucoma",
+   "D": "Retinal detachment",
+   "E": "Vitreous haemorrhage"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Aphakia, especially after ICCE with vitreous loss, raises the risk of retinal detachment because of vitreous traction on the peripheral retina.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00780"
+  ],
+  "stem": "Aphakia can be corrected by which of the following?",
+  "options": {
+   "A": "Spectacles",
+   "B": "Anterior chamber IOL",
+   "C": "Posterior chamber IOL",
+   "D": "Contact lens",
+   "E": "All of the above"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Aphakia can be corrected by spectacles, contact lenses, anterior or posterior chamber IOLs and refractive surgery; the PC IOL is the method of choice.",
+  "key_note": "Option D written by reviewer and \"All of the above\" moved to E (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00462",
+   "C01939"
+  ],
+  "stem": "What is the best method of aphakic correction available at present?",
+  "options": {
+   "A": "Spectacles",
+   "B": "Intraocular lens",
+   "C": "Contact lens",
+   "D": "Corneal refractive surgery",
+   "E": "Artificial eye"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "An IOL gives almost no image magnification, a full field and immediate rehabilitation, so it is the method of choice.",
+  "key_note": "Merged variant note: Stem clarified; options D and E written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01631"
+  ],
+  "stem": "Which of the following is NOT a problem associated with aphakic glasses?",
+  "options": {
+   "A": "Image magnification",
+   "B": "Spherical aberration",
+   "C": "Jack in the box phenomenon",
+   "D": "Enlarged visual field",
+   "E": "Chromatic aberration"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Thick aphakic spectacles magnify images by about 30% and cause aberrations, ring scotoma and the jack in the box effect; they reduce, not enlarge, the visual field.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00250"
+  ],
+  "stem": "The parents of a 2 month old girl are worried she does not seem to fixate. There is reduced red reflex in both eyes with haziness in the lens region. What is the most likely cause?",
+  "options": {
+   "A": "Delayed visual maturation",
+   "B": "Congenital rubella",
+   "C": "Hypermetropia",
+   "D": "Normal variation",
+   "E": "Squint"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Bilateral lens opacities (congenital cataract) in an infant suggest an intrauterine infection such as rubella; delayed visual maturation has normal red reflexes.",
+  "key_note": "One paper had a separate pen circle on C (Hypermetropia); correct is B.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00191"
+  ],
+  "stem": "Which systemic condition is most commonly associated with ectopia lentis, phacodonesis and broken zonules?",
+  "options": {
+   "A": "Homocystinuria",
+   "B": "Ehlers-Danlos syndrome",
+   "C": "Marfan syndrome",
+   "D": "Myotonic dystrophy",
+   "E": "Blunt ocular trauma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Marfan syndrome is the commonest systemic (hereditary) cause, with ectopia lentis in 50-80% of patients; trauma is the commonest acquired cause but is not a systemic condition.",
+  "key_note": "One paper key marked E (Ocular trauma); C is kept as the commonest associated systemic condition, while trauma is the commonest acquired cause overall.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01569"
+  ],
+  "stem": "A 30 year old man complains of visual blurring. On slit lamp examination the lens is slightly displaced and its margin is visible through the pupil. This condition is most commonly seen in:",
+  "options": {
+   "A": "Trauma",
+   "B": "Marfan syndrome",
+   "C": "Homocystinuria",
+   "D": "Aniridia",
+   "E": "Keratoconus"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Trauma is the commonest cause of lens subluxation overall; Marfan syndrome is the commonest hereditary cause.",
+  "key_note": "One paper key marked B (Marfan syndrome) in a version that printed \"Trachoma\" instead of trauma; with trauma as an option, A is correct.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00020",
+   "C00251",
+   "C01894"
+  ],
+  "stem": "A 20 year old tall man with arachnodactyly has reduced vision and monocular diplopia in the right eye for 1 month. Slit lamp shows the superior border of the right lens just visible at the middle of the pupil and bilateral tremulous iris. What is the most likely diagnosis of his ocular complaints?",
+  "options": {
+   "A": "Anisocoria",
+   "B": "Aphakia",
+   "C": "Congenital cataract",
+   "D": "Ectopia lentis",
+   "E": "Iris coloboma"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In Marfan syndrome the lens subluxates (usually superotemporally); the lens edge in the pupil causes monocular diplopia and iridodonesis.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00048"
+  ],
+  "stem": "A 20 year old man with Marfan syndrome has monocular diplopia because his subluxated lens edge lies across the middle of the pupil. What is the treatment of choice?",
+  "options": {
+   "A": "Lens removal with IOL implantation",
+   "B": "Rigid contact lens",
+   "C": "Spectacle correction",
+   "D": "Surgical repair of the iris with prolene suture",
+   "E": "Pilocarpine drops"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "When the lens edge bisects the pupil, optical correction cannot overcome the diplopia, so lens extraction with a suitable (often scleral or capsular-support fixated) IOL is indicated.",
+  "key_note": "Stem made standalone from the paired scenario. Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00516"
+  ],
+  "stem": "Marfan syndrome often has which ocular finding?",
+  "options": {
+   "A": "Lid coloboma",
+   "B": "Corneal opacity",
+   "C": "Ectopia lentis",
+   "D": "Optic nerve glioma",
+   "E": "Colour blindness"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Bilateral superotemporal ectopia lentis is the hallmark ocular feature of Marfan syndrome; optic nerve glioma is neurofibromatosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00108",
+   "C01155"
+  ],
+  "stem": "A 12 year old boy with tall stature and a high arched palate has poor vision. Slit lamp examination shows the lens dislocated superiorly. What is the diagnosis?",
+  "options": {
+   "A": "Homocystinuria",
+   "B": "Weill-Marchesani syndrome",
+   "C": "Marfan syndrome",
+   "D": "Down syndrome",
+   "E": "Ehlers-Danlos syndrome"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Marfan syndrome gives superotemporal lens displacement; homocystinuria gives inferonasal and Weill-Marchesani gives anteroinferior displacement with microspherophakia.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01156"
+  ],
+  "stem": "Ectopia lentis may be seen in all of the following EXCEPT:",
+  "options": {
+   "A": "Albinism",
+   "B": "Weill-Marchesani syndrome",
+   "C": "Marfan syndrome",
+   "D": "Homocystinuria",
+   "E": "Ehlers-Danlos syndrome"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Marfan, homocystinuria, Weill-Marchesani and Ehlers-Danlos syndromes all weaken the zonules; albinism affects pigmentation, not the lens.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01151"
+  ],
+  "stem": "A 35 year old man complains of visual blurring. On slit lamp examination the lens is slightly displaced and its margin is visible through the pupil. This condition is NOT seen in which of the following?",
+  "options": {
+   "A": "Trauma",
+   "B": "Marfan syndrome",
+   "C": "Homocystinuria",
+   "D": "Laurence-Moon-Biedl syndrome",
+   "E": "Weill-Marchesani syndrome"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Lens subluxation occurs with trauma, Marfan, homocystinuria and Weill-Marchesani; Laurence-Moon-Biedl syndrome causes retinitis pigmentosa, not ectopia lentis.",
+  "key_note": "Option E written by reviewer (source had 4 options).",
+  "figure": ""
+ }
+]

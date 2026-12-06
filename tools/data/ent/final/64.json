@@ -1,0 +1,450 @@
+[
+ {
+  "cids": [
+   "C00211",
+   "C02004"
+  ],
+  "stem": "You are asked to perform an elective tracheostomy for a patient in the medical ICU. Which of the following is one of the main indications for tracheostomy?",
+  "options": {
+   "A": "Lower airway obstruction",
+   "B": "Cardiac ischaemia",
+   "C": "Prolonged ventilatory support",
+   "D": "Bronchiectasis",
+   "E": "Pneumothorax"
+  },
+  "answer": "C",
+  "explanation": "If ventilation (IPPR) is needed for more than about 72 hours, tracheostomy is better than prolonged intubation. Tracheostomy bypasses only upper airway obstruction, not lower airway disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01294"
+  ],
+  "stem": "Which of the following is an indication for tracheostomy?",
+  "options": {
+   "A": "All cases of acute laryngitis",
+   "B": "Any intubated patient within 3 days of intubation",
+   "C": "Unilateral choanal atresia",
+   "D": "Bilateral vocal cord paralysis",
+   "E": "Suspected laryngomalacia"
+  },
+  "answer": "D",
+  "explanation": "Bilateral abductor (vocal cord) paralysis narrows the glottis and is a classic indication for tracheostomy. Unilateral choanal atresia and most laryngomalacia need no tracheostomy, and intubation is converted only if ventilation is needed beyond about 72 hours.",
+  "key_note": "One paper version had Ludwig's angina (also a correct indication) as option D and marked B; B is wrong, as tracheostomy is not needed in every patient intubated for less than 3 days.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01416"
+  ],
+  "stem": "Which of the following conditions is NOT an indication for tracheostomy?",
+  "options": {
+   "A": "Airway obstruction",
+   "B": "Retained secretions",
+   "C": "Dead space reduction",
+   "D": "Foreign body oesophagus",
+   "E": "Foreign body trachea"
+  },
+  "answer": "D",
+  "explanation": "Tracheostomy relieves upper airway obstruction, allows suction of retained secretions and cuts dead space by 30-50%. A foreign body in the oesophagus is removed by oesophagoscopy and does not need a tracheostomy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01692"
+  ],
+  "stem": "Indications for tracheostomy include all of the following EXCEPT:",
+  "options": {
+   "A": "Acute epiglottitis",
+   "B": "Maxillofacial trauma",
+   "C": "Laryngeal malignancy",
+   "D": "Extensive consolidation of the lung",
+   "E": "Upper airway obstruction"
+  },
+  "answer": "D",
+  "explanation": "Tracheostomy bypasses obstruction above the stoma (epiglottitis, maxillofacial injury, laryngeal cancer). Lung consolidation is a parenchymal problem that tracheostomy does not relieve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01278"
+  ],
+  "stem": "A tracheostomy is being planned. It will help the patient in all of the following conditions EXCEPT:",
+  "options": {
+   "A": "Bilateral vocal cord paralysis with the cords near the midline",
+   "B": "Bilateral vocal cord paralysis with the cords in the cadaveric position",
+   "C": "Severe laryngomalacia",
+   "D": "Left unilateral vocal cord paralysis",
+   "E": "Acute epiglottitis"
+  },
+  "answer": "D",
+  "explanation": "Unilateral cord paralysis leaves an adequate airway and is treated by speech therapy or medialisation, not tracheostomy. Bilateral paralysis needs it either for airway (median cords) or for protection and toilet against aspiration (cadaveric cords).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01565"
+  ],
+  "stem": "Regarding tracheostomy, which statement is INCORRECT?",
+  "options": {
+   "A": "It is indicated in stridor due to upper airway obstruction",
+   "B": "It is indicated in advanced carcinoma of the larynx",
+   "C": "The opening is made in the 1st ring of the trachea",
+   "D": "Laryngeal stenosis is an important complication",
+   "E": "It reduces the anatomical dead space"
+  },
+  "answer": "C",
+  "explanation": "The first tracheal ring is never divided because perichondritis of the cricoid and subglottic stenosis can follow. The trachea is opened through the 2nd to 4th rings.",
+  "key_note": "Option E written by reviewer; the source paper had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01540"
+  ],
+  "stem": "At which tracheal rings is a tracheostomy preferably made?",
+  "options": {
+   "A": "1st tracheal ring",
+   "B": "2nd and 3rd tracheal rings",
+   "C": "4th and 5th tracheal rings",
+   "D": "6th tracheal ring",
+   "E": "Both 2nd-3rd and 4th-5th rings"
+  },
+  "answer": "B",
+  "explanation": "A mid tracheostomy through the 2nd and 3rd rings is preferred. A high one damages the 1st ring and cricoid, and a low one is deep and close to large vessels.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01380",
+   "C01759"
+  ],
+  "stem": "An elective tracheostomy is planned in a 40-year-old man before surgery on the oral cavity. What is the most ideal site to open the trachea?",
+  "options": {
+   "A": "Immediately below the cricoid cartilage",
+   "B": "Between the 1st and 2nd tracheal rings",
+   "C": "Between the thyroid and cricoid cartilages",
+   "D": "Between the 3rd and 4th tracheal rings",
+   "E": "Any visible tracheal ring"
+  },
+  "answer": "D",
+  "explanation": "Dhingra opens the trachea in the region of the 3rd and 4th (or 2nd and 3rd) rings; the 1st ring is never divided because cricoid perichondritis and subglottic stenosis follow.",
+  "key_note": "One paper key marked B (between 1st and 2nd rings); correct is D, as the 1st ring must be preserved.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01490"
+  ],
+  "stem": "A 40-year-old man is planned for major oral cancer surgery with a preoperative elective tracheostomy. Which skin incision is described as the most favoured for tracheostomy?",
+  "options": {
+   "A": "Horizontal incision two fingers above the suprasternal notch",
+   "B": "Horizontal incision just at the suprasternal notch",
+   "C": "Horizontal incision at the level of the cricothyroid membrane",
+   "D": "Vertical incision from the cricoid cartilage to the suprasternal notch",
+   "E": "Vertical incision from the hyoid bone to the first tracheal ring"
+  },
+  "answer": "D",
+  "explanation": "A vertical midline incision from the cricoid to just above the sternal notch gives rapid access with little bleeding and suits both emergency and elective cases. A 5 cm transverse incision two fingers above the notch is an alternative in elective cases for a better scar.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01588"
+  ],
+  "stem": "After tracheostomy a patient breathes through the tracheostome. Which disability is due to loss of laryngeal function?",
+  "options": {
+   "A": "Air is not humidified during inspiration",
+   "B": "Air is not warmed during inspiration",
+   "C": "Air is not cleansed during respiration",
+   "D": "Hoarseness of voice",
+   "E": "Inability to speak"
+  },
+  "answer": "E",
+  "explanation": "Phonation is a laryngeal function; air bypassing the larynx cannot vibrate the cords, so the patient cannot speak unless the tube is occluded. Warming, humidification and filtering are mainly nasal functions.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01877"
+  ],
+  "stem": "A patient with a tracheostomy will find significant difficulty in:",
+  "options": {
+   "A": "Breathing",
+   "B": "Bathing",
+   "C": "Fast walking",
+   "D": "Weight lifting",
+   "E": "Swallowing"
+  },
+  "answer": "D",
+  "explanation": "Weight lifting needs a closed glottis to fix the chest (effort closure), which is impossible with an open tracheostome. Breathing is actually easier because dead space and resistance fall.",
+  "key_note": "One paper highlighted A (Breathing) with a question mark; correct is D: tracheostomy improves breathing.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00577"
+  ],
+  "stem": "Which of the following is NOT a complication of tracheostomy?",
+  "options": {
+   "A": "Injury to the glossopharyngeal nerve",
+   "B": "Bleeding",
+   "C": "Apnoea",
+   "D": "Injury to the recurrent laryngeal nerve",
+   "E": "Laryngeal stenosis"
+  },
+  "answer": "A",
+  "explanation": "The glossopharyngeal nerve lies high in the pharynx and is not near the tracheostomy field. Haemorrhage, apnoea, recurrent laryngeal nerve injury and laryngeal stenosis are recognised complications.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01693"
+  ],
+  "stem": "The most common complication of tracheostomy is:",
+  "options": {
+   "A": "Stenosis",
+   "B": "Infection",
+   "C": "Pneumonia",
+   "D": "Respiratory failure",
+   "E": "Granulation tissue formation"
+  },
+  "answer": "B",
+  "explanation": "Local wound infection and tracheitis are the commonest complications because the stoma is an open, colonised wound. Stenosis and granulations are late and less frequent.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01397",
+   "C01417"
+  ],
+  "stem": "A patient with prolonged airway obstruction underwent tracheostomy under local anaesthesia. Just after insertion of the tracheostomy tube he developed apnoea. What is the correct explanation?",
+  "options": {
+   "A": "Compression of the trachea",
+   "B": "Tracheo-oesophageal fistula",
+   "C": "Sudden washing out of carbon dioxide",
+   "D": "Vasovagal shock",
+   "E": "Hypovolaemia due to haemorrhage"
+  },
+  "answer": "C",
+  "explanation": "In long-standing obstruction the raised CO2 drives respiration; sudden relief washes out CO2 and removes this stimulus, causing apnoea.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01391"
+  ],
+  "stem": "Apnoea occurring immediately after tracheostomy is treated by:",
+  "options": {
+   "A": "Multiple skin incisions",
+   "B": "Inhalation of oxygen",
+   "C": "Temporary closure of the tracheostomy opening",
+   "D": "Intubation",
+   "E": "Intravenous sodium bicarbonate"
+  },
+  "answer": "B",
+  "explanation": "Dhingra treats this apnoea with 5% CO2 in oxygen or assisted ventilation; of these options, oxygen inhalation is the closest.",
+  "key_note": "Imperfect question: the book treatment is 5% CO2 in oxygen or assisted ventilation; option E written by reviewer, source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01389"
+  ],
+  "stem": "Acute pulmonary oedema occurring on opening the trachea during tracheostomy is due to:",
+  "options": {
+   "A": "Sudden drop of pressure in the tracheobronchial tree and lungs",
+   "B": "Sudden washout of carbon dioxide",
+   "C": "Injury to the oesophagus",
+   "D": "Injury to the recurrent laryngeal nerve",
+   "E": "Aspiration of blood"
+  },
+  "answer": "A",
+  "explanation": "Sudden relief of long-standing obstruction drops the pressure in the tracheobronchial tree, so fluid transudes into the alveoli (post-obstructive pulmonary oedema). CO2 washout explains apnoea, not oedema.",
+  "key_note": "The paper key marked CO2 washout; correct is A: sudden fall in airway pressure causes post-obstructive pulmonary oedema. Options D and E written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01674"
+  ],
+  "stem": "Pneumothorax may develop following tracheostomy due to accidental injury to:",
+  "options": {
+   "A": "The oesophagus",
+   "B": "Air sucked in through the skin incision",
+   "C": "The apex of the pleura",
+   "D": "The recurrent laryngeal nerve",
+   "E": "The lung parenchyma"
+  },
+  "answer": "C",
+  "explanation": "The cervical pleura rises into the root of the neck, especially in children, and can be injured during a low dissection, causing pneumothorax.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00229"
+  ],
+  "stem": "A 47-year-old man underwent emergency tracheostomy for airway obstruction due to a laryngeal growth. On the evening round he has high-grade fever, a rapid pulse and severe pain in the interscapular region. What is the most probable diagnosis?",
+  "options": {
+   "A": "Aspiration pneumonia",
+   "B": "Endocarditis",
+   "C": "Oesophageal perforation",
+   "D": "Pneumothorax",
+   "E": "Surgical emphysema"
+  },
+  "answer": "C",
+  "explanation": "The oesophagus lies just behind the trachea and can be cut by the knife tip; interscapular pain with high fever and tachycardia signals perforation and mediastinitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01381",
+   "C01489"
+  ],
+  "stem": "After tracheostomy a 23-year-old woman developed perichondritis of the cricoid cartilage. What is the most likely reason for this complication?",
+  "options": {
+   "A": "Antibiotics had not been prescribed",
+   "B": "Regular suction was not done",
+   "C": "A high tracheostomy was performed",
+   "D": "The patient was weak and anaemic",
+   "E": "The tracheostomy tube was made of irritant material"
+  },
+  "answer": "C",
+  "explanation": "A high tracheostomy violates the first tracheal ring and lets the tube rub on the cricoid, causing perichondritis and subglottic stenosis; this is why high tracheostomy is avoided except in laryngeal cancer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01881"
+  ],
+  "stem": "A young boy had a tracheostomy for Guillain-Barre syndrome, kept for one month. Decannulation was difficult and laryngotracheal stenosis was suspected. Laryngotracheal stenosis after tracheostomy develops mainly due to:",
+  "options": {
+   "A": "Damage to the first tracheal ring",
+   "B": "Damage to the posterior tracheal wall",
+   "C": "Damage to the second tracheal ring",
+   "D": "Damage to the sixth tracheal ring",
+   "E": "Infection"
+  },
+  "answer": "A",
+  "explanation": "Damage to the first ring and cricoid causes perichondritis and laryngotracheal (subglottic) stenosis, the avoidable cause tested here. Ulceration and infection also contribute to lower tracheal stenosis.",
+  "key_note": "Paper keys disagreed (one marked E, Infection); A is the best answer, though infection does contribute to tracheal stenosis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00381"
+  ],
+  "stem": "A 40-year-old man presents to emergency with stridor. Five months ago he had Guillain-Barre syndrome and was intubated for ventilatory support, staying in ICU for 3 weeks. Which complication has most likely arisen?",
+  "options": {
+   "A": "Bronchial stenosis",
+   "B": "Bronchopneumonia",
+   "C": "Subglottic stenosis",
+   "D": "Tracheocutaneous fistula",
+   "E": "Tracheo-oesophageal fistula"
+  },
+  "answer": "C",
+  "explanation": "Prolonged intubation causes pressure necrosis at the cricoid, the narrowest complete ring, leading to subglottic stenosis that presents weeks to months later with stridor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01748"
+  ],
+  "stem": "After a road traffic accident a 21-year-old man was admitted to ICU and, anticipating a prolonged stay, a tracheostomy was performed. Care of the tracheostomy patient includes:",
+  "options": {
+   "A": "Humidification by wet gauze",
+   "B": "Changing the tube",
+   "C": "Care of the inflatable cuff",
+   "D": "All of the above",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "Postoperative care includes humidification to prevent crusting, suction, cleaning or changing the tube and periodic deflation of the cuff to prevent pressure necrosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00254",
+   "C01575"
+  ],
+  "stem": "A tracheostomised patient with a portex tracheostomy tube in the ward develops sudden breathing difficulty due to blockage of the tube. What is the best next step in management?",
+  "options": {
+   "A": "Immediate removal of the tracheostomy tube",
+   "B": "Jet ventilation",
+   "C": "Shift the patient to OT for laryngoscopy",
+   "D": "Suction of the tube with saline",
+   "E": "Suction of the tube with sodium bicarbonate"
+  },
+  "answer": "A",
+  "explanation": "A portex tube has no inner cannula, so a blocked tube threatening the airway must be removed at once and replaced; delay for repeated suction or transfer risks asphyxia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00014",
+   "C01155"
+  ],
+  "stem": "A 40-year-old man comes to the emergency room with severe respiratory distress. The best and easiest immediate way to restore the airway is:",
+  "options": {
+   "A": "Airway placement",
+   "B": "Elective tracheostomy",
+   "C": "Emergency tracheostomy",
+   "D": "Endotracheal intubation",
+   "E": "Laryngotomy"
+  },
+  "answer": "D",
+  "explanation": "Endotracheal intubation is the most rapid method and avoids a hurried tracheostomy, which has a high complication rate; an orderly tracheostomy can follow if needed.",
+  "key_note": "Some paper keys marked emergency tracheostomy; correct is D: intubation is the quickest and safest first step.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01269"
+  ],
+  "stem": "When an emergency opening into the airway is required, the cricothyroid membrane is pierced. It lies immediately:",
+  "options": {
+   "A": "Superior to the thyroid cartilage",
+   "B": "Between the 2nd and 3rd tracheal rings",
+   "C": "Inferior to the cricoid cartilage",
+   "D": "Superior to the cricoid cartilage",
+   "E": "Superior to the thyroid isthmus"
+  },
+  "answer": "D",
+  "explanation": "The cricothyroid membrane spans the gap between the lower border of the thyroid cartilage and the upper border of the cricoid, so it lies just above the cricoid.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01382"
+  ],
+  "stem": "A young man in a road traffic accident developed respiratory distress and cyanosis. A doctor at a BHU immediately performed a mini tracheostomy. Where is the incision made for this procedure?",
+  "options": {
+   "A": "Cricoid cartilage",
+   "B": "Thyroid cartilage",
+   "C": "Cricothyroid membrane",
+   "D": "Thyrohyoid membrane",
+   "E": "Cricotracheal membrane"
+  },
+  "answer": "C",
+  "explanation": "Mini tracheostomy (cricothyrotomy) opens the airway through the cricothyroid membrane; it buys time and should be converted to a formal tracheostomy soon to avoid subglottic stenosis.",
+  "key_note": "",
+  "figure": ""
+ }
+]

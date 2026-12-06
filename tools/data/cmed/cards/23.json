@@ -1,0 +1,204 @@
+[
+ {
+  "id": "23-f1",
+  "f": "Does a mentally healthy person accept his own shortcomings?",
+  "a": "Yes; not accepting one's shortcomings is NOT a feature of mental health",
+  "w": "A healthy person accepts himself and meets life's demands.",
+  "r": "Excel Community Medicine, pdf p.335",
+  "covers": [
+   "23-1"
+  ]
+ },
+ {
+  "id": "23-f2",
+  "f": "What is a mentally healthy person typically capable of?",
+  "a": "Handling situations without getting upset",
+  "w": "He is not overwhelmed by emotions.",
+  "r": "Excel Community Medicine, pdf p.335",
+  "covers": [
+   "23-2"
+  ]
+ },
+ {
+  "id": "23-f3",
+  "f": "Which condition is a common chromosomal cause of mental retardation?",
+  "a": "Down's syndrome (trisomy 21)",
+  "w": "Trisomy 21 is the commonest chromosomal cause of intellectual disability.",
+  "r": "",
+  "covers": [
+   "23-3"
+  ]
+ },
+ {
+  "id": "23-f4",
+  "f": "What are children of discordant parents prone to?",
+  "a": "Juvenile delinquency",
+  "w": "Broken homes cause lack of love and supervision.",
+  "r": "",
+  "covers": [
+   "23-4"
+  ]
+ },
+ {
+  "id": "23-f5",
+  "f": "What is the best step for an anxious poor boy with poor school performance?",
+  "a": "Counsel the boy and his family",
+  "w": "It is the first-line community intervention.",
+  "r": "",
+  "covers": [
+   "23-5"
+  ]
+ },
+ {
+  "id": "23-f6",
+  "f": "What is a phobia?",
+  "a": "Exaggerated irrational fear of a specific object or situation",
+  "w": "A phobia is fear out of proportion to the real danger, leading to avoidance of the object or situation.",
+  "r": "",
+  "covers": [
+   "23-6"
+  ]
+ },
+ {
+  "id": "23-f7",
+  "f": "What is a false but firm belief called?",
+  "a": "Delusion",
+  "w": "An illusion misinterprets a real stimulus, a hallucination has no stimulus.",
+  "r": "Excel Community Medicine, pdf p.338",
+  "covers": [
+   "23-7"
+  ]
+ },
+ {
+  "id": "23-f8",
+  "f": "What is geriatrics?",
+  "a": "The science of problems and diseases of old age",
+  "w": "Gerontology studies physical and psychological changes of ageing.",
+  "r": "Excel Community Medicine, pdf p.352",
+  "covers": [
+   "23-8"
+  ]
+ },
+ {
+  "id": "23-f9",
+  "f": "What is the study of changes incident to old age called?",
+  "a": "Gerontology (the paper keys it as \"geriatric gerontology\")",
+  "w": "Gerontology studies the ageing process itself; geriatrics is the medical care of the elderly.",
+  "x": "Textbook answer is simply gerontology; the paper key option (geriatric gerontology) is kept.",
+  "r": "Excel Community Medicine, pdf p.352",
+  "covers": [
+   "23-9"
+  ]
+ },
+ {
+  "id": "23-f10",
+  "f": "What disease causes forgetfulness in a 75-year-old?",
+  "a": "Dementia",
+  "w": "Alzheimer's is the commonest type.",
+  "x": "Depression can mimic dementia.",
+  "r": "",
+  "covers": [
+   "23-10"
+  ]
+ },
+ {
+  "id": "23-f11",
+  "f": "What is non-medical self-administration of a drug that may cause harm?",
+  "a": "Drug abuse",
+  "w": "This is the WHO definition.",
+  "r": "Excel Community Medicine, pdf p.338",
+  "covers": [
+   "23-11"
+  ]
+ },
+ {
+  "id": "23-f12",
+  "f": "What is using a drug for a medical purpose in an inappropriate way, like a quack giving aspirin for peptic ulcer?",
+  "a": "Drug misuse",
+  "w": "Misuse means a drug is used for a medical purpose but wrongly, as opposed to abuse for non-medical reasons.",
+  "r": "",
+  "covers": [
+   "23-12"
+  ]
+ },
+ {
+  "id": "23-f13",
+  "f": "Which is NOT a feature of psychological dependence?",
+  "a": "Diminishing effect of the same dose (tolerance)",
+  "w": "Habit has desire without craving and no withdrawal.",
+  "r": "Excel Community Medicine, pdf p.338",
+  "covers": [
+   "23-13"
+  ]
+ },
+ {
+  "id": "23-f14",
+  "f": "When is a person called an addict?",
+  "a": "When physical dependence develops",
+  "w": "Withdrawal syndrome defines it.",
+  "r": "Excel Community Medicine, pdf p.338",
+  "covers": [
+   "23-14"
+  ]
+ },
+ {
+  "id": "23-f15",
+  "f": "Which methylxanthine stimulant causes no physical dependence?",
+  "a": "Caffeine",
+  "w": "It causes only psychological dependence.",
+  "r": "Excel Community Medicine, pdf p.338",
+  "covers": [
+   "23-15"
+  ]
+ },
+ {
+  "id": "23-f16",
+  "f": "What is the commonest social factor in adolescent drug use?",
+  "a": "Peer pressure",
+  "w": "Adolescents usually start drugs because friends use them and they want to belong.",
+  "r": "Excel Community Medicine, pdf p.339",
+  "covers": [
+   "23-16"
+  ]
+ },
+ {
+  "id": "23-f17",
+  "f": "Which country is called the drug capital of the world by consumption?",
+  "a": "United States",
+  "w": "Afghanistan is the largest opium producer.",
+  "r": "",
+  "covers": [
+   "23-17"
+  ]
+ },
+ {
+  "id": "23-f18",
+  "f": "What is the first principle of addiction treatment?",
+  "a": "Treat the addict as a patient, not a criminal",
+  "w": "This secures cooperation.",
+  "r": "",
+  "covers": [
+   "23-18"
+  ]
+ },
+ {
+  "id": "23-f19",
+  "f": "What is the psychic and sometimes physical state from interaction of organism and drug?",
+  "a": "Drug dependence",
+  "w": "It includes a compulsion to take the drug.",
+  "r": "Excel Community Medicine, pdf p.338",
+  "covers": [
+   "23-19"
+  ]
+ },
+ {
+  "id": "23-f20",
+  "f": "Which plant gives marijuana?",
+  "a": "Cannabis",
+  "w": "Cocaine comes from the coca bush.",
+  "r": "Excel Community Medicine, pdf p.339",
+  "covers": [
+   "23-20"
+  ]
+ }
+]

@@ -1,0 +1,198 @@
+[
+ {
+  "id": "9-f1",
+  "f": "Why is the sclera opaque while the cornea is clear?",
+  "a": "Its collagen fibres vary in size and run irregularly, and it is relatively hydrated.",
+  "w": "The cornea has uniform, regularly arranged lamellae. The sclera is also fairly avascular and protective rather than nutritive.",
+  "x": "It is not a vascular layer.",
+  "r": "",
+  "covers": [
+   "9-1"
+  ]
+ },
+ {
+  "id": "9-f2",
+  "f": "From outside inwards, what covers the anterior sclera?",
+  "a": "Conjunctiva, then Tenon's capsule, then episclera, then sclera.",
+  "w": "Posteriorly only Tenon's capsule lies over it.",
+  "h": "C-T-E-S",
+  "c": "One paper key said Tenon's capsule only; the question asks for the layers, so conjunctiva plus Tenon's.",
+  "r": "",
+  "covers": [
+   "9-2"
+  ]
+ },
+ {
+  "id": "9-f3",
+  "f": "A young girl has sectoral temporal redness, mobile superficial vessels and no nodule. Diagnosis?",
+  "a": "Simple (diffuse) episcleritis.",
+  "w": "Vessels move over the sclera and are superficial; about 70% are sectoral. A nodular type needs a discrete movable nodule.",
+  "x": "Do not choose nodular episcleritis when no nodule is described.",
+  "r": "Jatoi, pdf p.129",
+  "covers": [
+   "9-3"
+  ]
+ },
+ {
+  "id": "9-f4",
+  "f": "Which feature is NOT part of episcleritis?",
+  "a": "Decreased vision.",
+  "w": "Episcleritis is a benign, self-limiting redness with mild discomfort and normal vision.",
+  "r": "Jatoi, pdf p.132",
+  "covers": [
+   "9-4"
+  ]
+ },
+ {
+  "id": "9-f5",
+  "f": "Which drop separates episcleritis from scleritis?",
+  "a": "Phenylephrine 2.5%.",
+  "w": "It blanches the superficial episcleral vessels, so episcleritis whitens and scleritis stays red.",
+  "r": "Jatoi, pdf p.130",
+  "covers": [
+   "9-5"
+  ]
+ },
+ {
+  "id": "9-f6",
+  "f": "Which finding separates scleritis from episcleritis most clearly?",
+  "a": "Scleritis can involve the cornea and uvea.",
+  "w": "It is a deep destructive inflammation causing sclerosing keratitis, peripheral ulcerative keratitis and uveitis; episcleritis does not.",
+  "r": "Jatoi, pdf p.132",
+  "covers": [
+   "9-6"
+  ]
+ },
+ {
+  "id": "9-f7",
+  "f": "Which feature is more typical of scleritis than episcleritis?",
+  "a": "It is progressively destructive and sight threatening.",
+  "w": "Scleritis can cause necrosis, keratitis, uveitis and perforation. It is tender, does not blanch and often has a systemic cause.",
+  "r": "",
+  "covers": [
+   "9-7"
+  ]
+ },
+ {
+  "id": "9-f8",
+  "f": "What are the clinical signs that tell scleritis from episcleritis?",
+  "a": "Severe boring pain, tenderness, deep violaceous redness, fixed vessels, no blanching with phenylephrine.",
+  "w": "So scleritis can be told apart clinically.",
+  "x": "The statement that they cannot be told apart clinically is false.",
+  "r": "Jatoi, pdf p.132",
+  "covers": [
+   "9-8"
+  ]
+ },
+ {
+  "id": "9-f9",
+  "f": "Which eye condition has a systemic association in about 50% of cases?",
+  "a": "Scleritis.",
+  "w": "About half have an underlying immune disease, most often rheumatoid arthritis.",
+  "r": "Jatoi, pdf p.130",
+  "covers": [
+   "9-9"
+  ]
+ },
+ {
+  "id": "9-f10",
+  "f": "Most common cause of scleritis?",
+  "a": "Connective tissue (collagen vascular) disease, mainly rheumatoid arthritis.",
+  "w": "It is an immune vasculitis; infective causes are rare.",
+  "r": "Jatoi, pdf p.130",
+  "covers": [
+   "9-10"
+  ]
+ },
+ {
+  "id": "9-f11",
+  "f": "Which is NOT associated with scleritis: ischaemic heart disease, RA, GPA, PAN, relapsing polychondritis?",
+  "a": "Ischaemic heart disease.",
+  "w": "Scleritis goes with vasculitis and connective tissue disease, not ischaemic heart disease.",
+  "r": "",
+  "covers": [
+   "9-11"
+  ]
+ },
+ {
+  "id": "9-f12",
+  "f": "Which is NOT a cause of scleritis: connective tissue disease, infection, surgery or trauma, entropion?",
+  "a": "Entropion.",
+  "w": "It is a lid malposition and does not inflame the sclera.",
+  "r": "",
+  "covers": [
+   "9-12"
+  ]
+ },
+ {
+  "id": "9-f13",
+  "f": "Which is NOT an ocular feature of rheumatoid arthritis?",
+  "a": "Epiphora (watering).",
+  "w": "RA gives dry eye (keratoconjunctivitis sicca), scleritis, peripheral corneal melt and steroid cataract.",
+  "x": "Dry, not watery.",
+  "r": "",
+  "covers": [
+   "9-13"
+  ]
+ },
+ {
+  "id": "9-f14",
+  "f": "Arthritic patient with a painful localised swelling 3 mm lateral to the cornea. Diagnosis?",
+  "a": "Nodular scleritis.",
+  "w": "A tender, immobile nodule with arthritis is nodular scleritis. Pinguecula and pterygium are painless.",
+  "r": "Jatoi, pdf p.131",
+  "covers": [
+   "9-14"
+  ]
+ },
+ {
+  "id": "9-f15",
+  "f": "Which scleral disease typically presents with visual impairment rather than redness?",
+  "a": "Posterior scleritis.",
+  "w": "It causes choroidal folds, exudative retinal detachment, macular oedema or disc swelling with little external redness.",
+  "r": "Jatoi, pdf p.132",
+  "covers": [
+   "9-15"
+  ]
+ },
+ {
+  "id": "9-f16",
+  "f": "Which B-scan finding confirms posterior scleritis?",
+  "a": "The T sign.",
+  "w": "Fluid in the thickened sub-Tenon space meets the optic nerve shadow and forms a T.",
+  "r": "Jatoi, pdf p.132",
+  "covers": [
+   "9-16"
+  ]
+ },
+ {
+  "id": "9-f17",
+  "f": "Which type of scleritis has the worst prognosis?",
+  "a": "Necrotising scleritis.",
+  "w": "It has severe pain, avascular patches and scleral thinning, with poor vision and high mortality from the associated vasculitis.",
+  "r": "Jatoi, pdf p.131",
+  "covers": [
+   "9-17"
+  ]
+ },
+ {
+  "id": "9-f18",
+  "f": "A child has severe unrelenting pain and a necrotic scleral patch 3 weeks after squint surgery. Diagnosis?",
+  "a": "Surgically induced necrotising scleritis.",
+  "w": "It begins at the operative site weeks later with severe pain and spreading scleral necrosis.",
+  "r": "",
+  "covers": [
+   "9-18"
+  ]
+ },
+ {
+  "id": "9-f19",
+  "f": "Which is NOT a treatment of scleritis: NSAIDs, steroids, immunosuppressants, mitomycin C?",
+  "a": "Mitomycin C.",
+  "w": "It is an antimetabolite used in pterygium and glaucoma surgery and can itself cause scleral melting.",
+  "r": "Jatoi, pdf p.132",
+  "covers": [
+   "9-19"
+  ]
+ }
+]

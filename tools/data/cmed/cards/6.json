@@ -1,0 +1,694 @@
+[
+ {
+  "id": "6-f1",
+  "covers": [
+   "6-1"
+  ],
+  "f": "What is acquired immunity?",
+  "a": "Immunity gained after birth, during life, either actively or passively.",
+  "w": "It covers both natural infection and vaccination (active) and transferred antibodies (passive). Innate immunity is the type present from birth.",
+  "h": "Acquired = after birth.",
+  "x": "Do not pick 'active' or 'passive' alone; the umbrella term is acquired.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f2",
+  "covers": [
+   "6-2"
+  ],
+  "f": "A child recovers from a viral infection and becomes immune. Which type of immunity is this?",
+  "a": "Active immunity (natural, after infection).",
+  "w": "The child made his own antibodies and memory cells. It is also acquired, but active is the more specific answer.",
+  "h": "Own antibodies = active.",
+  "x": "Passive means antibodies were given from outside.",
+  "c": "Exam key is B (active); one paper circled D (passive), which is wrong.",
+  "r": ""
+ },
+ {
+  "id": "6-f3",
+  "covers": [
+   "6-3"
+  ],
+  "f": "Which of these is NOT a surface defence of the body: skin, mucus, gastric acid, salivary amylase, gut flora?",
+  "a": "Salivary amylase.",
+  "w": "It is a digestive enzyme, not a protective barrier. The others are non-specific surface defences.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f4",
+  "covers": [
+   "6-4"
+  ],
+  "f": "Which route does NOT give passive immunity: antisera, immunoglobulins, infection, breast milk, transplacental transfer?",
+  "a": "Immunity as a result of infection.",
+  "w": "Infection makes the host produce its own antibodies, so it is active immunity. The others supply ready-made antibodies.",
+  "h": "Infection = you make it = active.",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.140"
+ },
+ {
+  "id": "6-f5",
+  "covers": [
+   "6-5"
+  ],
+  "f": "How many classes of immunoglobulin are there?",
+  "a": "Five: IgG, IgA, IgM, IgD, IgE.",
+  "w": "These are the five major antibody classes in humans.",
+  "h": "GAMED.",
+  "x": "Not four.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f6",
+  "covers": [
+   "6-6"
+  ],
+  "f": "Which of these is NOT an immunoglobulin: IgA, IgB, IgG, IgE, IgM?",
+  "a": "IgB.",
+  "w": "The five classes are IgG, IgA, IgM, IgD and IgE; no IgB exists.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f7",
+  "covers": [
+   "6-7"
+  ],
+  "f": "Which antibody is produced first in the primary immune response?",
+  "a": "IgM.",
+  "w": "IgM appears first on initial exposure; IgG dominates the secondary (booster) response.",
+  "h": "M = first, G = later and lasting.",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f8",
+  "covers": [
+   "6-8"
+  ],
+  "f": "Which immunoglobulin crosses the placenta?",
+  "a": "IgG.",
+  "w": "It is actively transported to the fetus and gives the newborn passive protection for the first months.",
+  "h": "G = goes across.",
+  "x": "IgM is too large to cross.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f9",
+  "covers": [
+   "6-9"
+  ],
+  "f": "Which disease has both active vaccine and specific passive immunization (specific immunoglobulin)?",
+  "a": "Tetanus (toxoid plus TIG or antitoxin).",
+  "w": "Measles has a vaccine but only non-specific normal immunoglobulin, so tetanus fits the question.",
+  "h": "",
+  "x": "Measles looks tempting but its immunoglobulin is non-specific.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f10",
+  "covers": [
+   "6-10"
+  ],
+  "f": "What is a living microbe with reduced virulence used as a vaccine called?",
+  "a": "Attenuated organism.",
+  "w": "It can multiply but has lost virulence while keeping antigenicity, as in BCG, OPV and measles vaccine.",
+  "h": "",
+  "x": "Toxoid is not living.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f11",
+  "covers": [
+   "6-11"
+  ],
+  "f": "What are exotoxins detoxified but still antigenic called?",
+  "a": "Toxoids.",
+  "w": "Formalin treatment removes toxicity but keeps antigenicity. Diphtheria and tetanus vaccines are examples.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f12",
+  "covers": [
+   "6-12"
+  ],
+  "f": "Which group has only live attenuated vaccines: mumps, chickenpox, BCG or measles, typhoid injectable, hepatitis B?",
+  "a": "Mumps, chickenpox (varicella) and BCG.",
+  "w": "Hepatitis B is recombinant, diphtheria and tetanus are toxoids, and the standard plague and cholera vaccines are killed.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f13",
+  "covers": [
+   "6-13",
+   "6-14"
+  ],
+  "f": "Are pertussis, standard cholera, Salk (IPV) and meningococcal vaccines live or non-live?",
+  "a": "All are non-live (killed, inactivated or subunit).",
+  "w": "Live ones to compare are BCG, measles, OPV, varicella and yellow fever 17D.",
+  "h": "Live list: BCG, measles, OPV, varicella, yellow fever, MMR.",
+  "x": "Cholera is often wrongly thought to be live.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f14",
+  "covers": [
+   "6-15"
+  ],
+  "f": "Which vaccine among cholera, meningitis, Salk, pertussis and yellow fever is live attenuated?",
+  "a": "Yellow fever (17D strain).",
+  "w": "The others are killed or subunit vaccines.",
+  "h": "",
+  "x": "",
+  "c": "One paper bolded cholera; the answer is yellow fever, as standard cholera vaccines are killed.",
+  "r": "Excel Community Medicine, pdf p.136"
+ },
+ {
+  "id": "6-f15",
+  "covers": [
+   "6-16"
+  ],
+  "f": "What type of vaccine is the chickenpox (varicella) vaccine?",
+  "a": "Live attenuated (Oka strain).",
+  "w": "It contains weakened varicella zoster virus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f16",
+  "covers": [
+   "6-17"
+  ],
+  "f": "What level of immunization coverage prevents epidemic spread of diphtheria through herd immunity?",
+  "a": "More than 70%.",
+  "w": "Park teaches this figure for diphtheria. Diphtheria toxoid gives herd immunity, unlike tetanus toxoid.",
+  "h": "",
+  "x": "Tetanus toxoid gives no herd immunity.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f17",
+  "covers": [
+   "6-18"
+  ],
+  "f": "Where should a GP store BCG vaccine at clinic level?",
+  "a": "In the refrigerator at +2 to +8 degrees C.",
+  "w": "At facility level EPI vaccines are kept in the fridge; freezer storage is only for OPV at higher stores.",
+  "h": "",
+  "x": "Older Excel table lists BCG with freezer vaccines; do not follow it.",
+  "c": "Excel's cold chain table differs; current Pakistan EPI keeps BCG at +2 to +8 C, so the MCQ answer is refrigerator.",
+  "r": "Excel Community Medicine, pdf p.133"
+ },
+ {
+  "id": "6-f18",
+  "covers": [
+   "6-19"
+  ],
+  "f": "Which vaccine does a baby born in hospital get on day one (EPI Pakistan)?",
+  "a": "OPV-0 (zero dose), with BCG and hepatitis B birth dose.",
+  "w": "IPV is at 14 weeks, PCV and rotavirus start at 6 weeks and measles at 9 months.",
+  "h": "",
+  "x": "",
+  "c": "Excel's EPI table is outdated; the answer follows the current Pakistan schedule.",
+  "r": "Excel Community Medicine, pdf p.134, p.135"
+ },
+ {
+  "id": "6-f19",
+  "covers": [
+   "6-20"
+  ],
+  "f": "When is the zero dose of polio vaccine given?",
+  "a": "At birth (or within the first 2 weeks).",
+  "w": "OPV-0 does not count towards the primary series of OPV-1, 2 and 3 at 6, 10 and 14 weeks.",
+  "h": "",
+  "x": "",
+  "c": "Excel's EPI table is outdated; the answer follows the current Pakistan schedule.",
+  "r": "Excel Community Medicine, pdf p.134"
+ },
+ {
+  "id": "6-f20",
+  "covers": [
+   "6-21"
+  ],
+  "f": "At what age is the first dose of DPT (Pentavalent) given in the Pakistan EPI?",
+  "a": "6 weeks.",
+  "w": "Pentavalent contains DPT, hepatitis B and Hib.",
+  "h": "",
+  "x": "",
+  "c": "Excel's EPI table is outdated; the answer follows the current Pakistan schedule.",
+  "r": "Excel Community Medicine, pdf p.134"
+ },
+ {
+  "id": "6-f21",
+  "covers": [
+   "6-22"
+  ],
+  "f": "At what ages is DPT (Pentavalent) given in the EPI schedule?",
+  "a": "6, 10 and 14 weeks.",
+  "w": "Doses are at least 4 weeks apart.",
+  "h": "6-10-14.",
+  "x": "",
+  "c": "Excel's EPI table is outdated; the answer follows the current Pakistan schedule.",
+  "r": "Excel Community Medicine, pdf p.134"
+ },
+ {
+  "id": "6-f22",
+  "covers": [
+   "6-23",
+   "6-24"
+  ],
+  "f": "Which vaccines are given at 10 weeks in the Pakistan EPI?",
+  "a": "OPV-2, Pentavalent-2 (DPT, hepatitis B, Hib), PCV-2 and rotavirus-2.",
+  "w": "Hib is part of Pentavalent. Measles is at 9 months and BCG at birth. Hepatitis A is not in the EPI.",
+  "h": "",
+  "x": "Do not add measles or BCG at 10 weeks.",
+  "c": "Excel's EPI table is outdated; the answer follows the current Pakistan schedule.",
+  "r": "Excel Community Medicine, pdf p.134"
+ },
+ {
+  "id": "6-f23",
+  "covers": [
+   "6-25"
+  ],
+  "f": "What is the advantage of the pertussis component in DPT?",
+  "a": "It enhances the potency of diphtheria toxoid (adjuvant effect).",
+  "w": "Killed Bordetella pertussis boosts the immune response to the toxoids in the combination.",
+  "h": "",
+  "x": "It does not improve heat stability.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f24",
+  "covers": [
+   "6-26"
+  ],
+  "f": "A family history of epilepsy and febrile fits is asked before which vaccine?",
+  "a": "Pertussis (whole-cell) vaccine.",
+  "w": "It can cause febrile convulsions and rarely encephalopathy, so fits history matters.",
+  "h": "",
+  "x": "",
+  "c": "Paper's handwritten answer unreadable; answer chosen by reviewer.",
+  "r": "Excel Community Medicine, pdf p.135"
+ },
+ {
+  "id": "6-f25",
+  "covers": [
+   "6-27"
+  ],
+  "f": "Why is OPV preferred to IPV for controlling polio epidemics?",
+  "a": "It gives gut immunity, spreads to contacts and acts quickly.",
+  "w": "OPV is cheap and easy to make, but heat labile. Unlike IPV it does stop reinfection in the gut.",
+  "h": "",
+  "x": "OPV is not costlier or more heat stable than IPV.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.136"
+ },
+ {
+  "id": "6-f26",
+  "covers": [
+   "6-28"
+  ],
+  "f": "What is the most important reason for using OPV in polio eradication?",
+  "a": "It produces herd immunity (vaccine virus spreads and blocks wild virus).",
+  "w": "Vaccine virus is shed in faeces and gut immunity blocks wild virus transmission.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f27",
+  "covers": [
+   "6-29"
+  ],
+  "f": "What is the commonest complication of BCG vaccination?",
+  "a": "Suppurative (regional) lymphadenitis.",
+  "w": "Prolonged ulceration at the site also occurs. Disseminated BCG disease is rare.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.135"
+ },
+ {
+  "id": "6-f28",
+  "covers": [
+   "6-30"
+  ],
+  "f": "For how long does BCG protection last?",
+  "a": "About 15 to 20 years (not lifelong).",
+  "w": "Excel and Park give this duration, so up to 20 years is the best option.",
+  "h": "",
+  "x": "Lifelong is wrong.",
+  "c": "Paper key marked lifelong; the reviewed answer is 20 years.",
+  "r": ""
+ },
+ {
+  "id": "6-f29",
+  "covers": [
+   "6-31"
+  ],
+  "f": "A 5-year-old has no BCG scar and no record. What is done?",
+  "a": "Give BCG (treat as unvaccinated).",
+  "w": "A Mantoux test first is not needed, and a positive test means prior infection or vaccination.",
+  "h": "",
+  "x": "Do not do Mantoux before BCG.",
+  "c": "Current WHO does not advise revaccination for a missing scar when vaccination is documented, but BCG is the expected exam answer.",
+  "r": ""
+ },
+ {
+  "id": "6-f30",
+  "covers": [
+   "6-32"
+  ],
+  "f": "Which agent gives active immunization against tetanus?",
+  "a": "Tetanus toxoid.",
+  "w": "Immunoglobulin, antitoxin and ATS give passive immunity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.93"
+ },
+ {
+  "id": "6-f31",
+  "covers": [
+   "6-33"
+  ],
+  "f": "How many tetanus toxoid doses are recommended for women of reproductive age?",
+  "a": "Five (TT1 to TT5).",
+  "w": "TT2 at 1 month, TT3 at 6 months, TT4 and TT5 one year apart each, giving lifelong protection.",
+  "h": "",
+  "x": "Two doses is the minimum in one pregnancy only.",
+  "c": "Paper key marked 2 doses; WHO and EPI give 5.",
+  "r": "Excel Community Medicine, pdf p.93, p.136"
+ },
+ {
+  "id": "6-f32",
+  "covers": [
+   "6-34"
+  ],
+  "f": "A woman at 37 weeks has never had tetanus toxoid. What is the plan?",
+  "a": "Give TT1 now and TT2 at least 4 weeks later (after delivery), then continue to 5 doses.",
+  "w": "It is never too late to start, and some protection follows the first dose.",
+  "h": "",
+  "x": "Two doses cannot be given together.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.136"
+ },
+ {
+  "id": "6-f33",
+  "covers": [
+   "6-35"
+  ],
+  "f": "What best prevents neonatal tetanus in babies of unvaccinated mothers?",
+  "a": "Tetanus toxoid to the mothers.",
+  "w": "Maternal antitoxin crosses the placenta. Clean delivery and cord care also help; TIG is only a stop-gap.",
+  "h": "",
+  "x": "Immunoglobulin to the newborn is not the best prevention.",
+  "c": "Paper key marked immunoglobulin to newborn; the answer is toxoid to mothers.",
+  "r": ""
+ },
+ {
+  "id": "6-f34",
+  "covers": [
+   "6-36"
+  ],
+  "f": "A fully immunized 16-year-old has a dirty wound; the last booster was 7 years ago. What is done?",
+  "a": "Wound care plus a tetanus toxoid booster.",
+  "w": "With 3 or more doses, a dirty wound needs a booster if the last dose was over 5 years ago. TIG is needed only if immunization is incomplete or unknown.",
+  "h": "Dirty wound: booster if over 5 years.",
+  "x": "No TIG for a fully immunized person.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f35",
+  "covers": [
+   "6-37"
+  ],
+  "f": "A man with a penetrating wound has unknown tetanus status. What anti-tetanus measures are given?",
+  "a": "TIG plus a complete course of toxoid.",
+  "w": "TIG gives immediate passive cover and toxoid starts active immunity at another site.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.93"
+ },
+ {
+  "id": "6-f36",
+  "covers": [
+   "6-38",
+   "6-39"
+  ],
+  "f": "How soon should HBIG plus hepatitis B vaccine be given to a baby of an HBsAg positive mother?",
+  "a": "As soon as possible, within 12 hours of birth.",
+  "w": "HBIG 0.5 ml and the first vaccine dose go at different sites. The outer limit is the first day.",
+  "h": "12 hours.",
+  "x": "Not within a week.",
+  "c": "A paper marked 24 hours; the book teaching is 12 hours (and 24 hours is also acceptable as an outer limit in item 39).",
+  "r": ""
+ },
+ {
+  "id": "6-f37",
+  "covers": [
+   "6-40"
+  ],
+  "f": "What is the dose and timing of HBIG after a needle-stick injury?",
+  "a": "About 0.06 ml/kg, as early as possible (within 3 days), repeated after one month.",
+  "w": "Post-exposure dose is 0.05 to 0.07 ml/kg; 0.5 ml is the newborn dose.",
+  "h": "",
+  "x": "Do not mix up newborn 0.5 ml with adult 0.06 ml/kg.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.107, p.138"
+ },
+ {
+  "id": "6-f38",
+  "covers": [
+   "6-41"
+  ],
+  "f": "Which disease is a priority for immunization in women of childbearing age (besides tetanus)?",
+  "a": "Rubella.",
+  "w": "Rubella in early pregnancy causes congenital rubella syndrome. The live vaccine is given when not pregnant, avoiding pregnancy for 1 month.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f39",
+  "covers": [
+   "6-42"
+  ],
+  "f": "Who is the first priority group for rubella vaccination under a CRS elimination programme?",
+  "a": "Non-pregnant women of childbearing age (15 to 44 years).",
+  "w": "The aim is to protect women before pregnancy.",
+  "h": "",
+  "x": "Pregnant women must not receive the live vaccine.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f40",
+  "covers": [
+   "6-43"
+  ],
+  "f": "Which vaccine is contraindicated in pregnancy among typhoid, OPV, cholera, meningococcal and tetanus?",
+  "a": "Oral polio vaccine (live).",
+  "w": "Live vaccines are avoided because of theoretical fetal risk. Tetanus toxoid is specifically recommended.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f41",
+  "covers": [
+   "6-44"
+  ],
+  "f": "What is the most effective measure to stop chickenpox spreading in a school?",
+  "a": "Live attenuated varicella vaccine.",
+  "w": "It gives lasting active immunity and can prevent disease if given within 3 to 5 days of exposure.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f42",
+  "covers": [
+   "6-45"
+  ],
+  "f": "A 2-year-old unvaccinated child is exposed to chickenpox at home. What is advised?",
+  "a": "Give varicella vaccine as soon as possible, ideally within 3 to 5 days of exposure.",
+  "w": "It prevents or modifies disease in healthy children. Household isolation is usually too late.",
+  "h": "",
+  "x": "Not antivirals or antibiotics.",
+  "c": "Not marked in the source paper; answer chosen by reviewer.",
+  "r": ""
+ },
+ {
+  "id": "6-f43",
+  "covers": [
+   "6-46"
+  ],
+  "f": "To whom is meningococcal vaccine routinely given where it is part of the schedule?",
+  "a": "Young adolescents (11 to 12 years).",
+  "w": "This group has high carriage and disease rates. Laboratory workers are selective, not routine.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f44",
+  "covers": [
+   "6-47"
+  ],
+  "f": "Which vaccine gives individual protection and also controls an epidemic when given during it?",
+  "a": "Meningococcal vaccine.",
+  "w": "Mass vaccination works within about 10 days and is the classic epidemic control method.",
+  "h": "",
+  "x": "",
+  "c": "Paper key marked influenza; reviewer chose meningococcal from Park. Measles outbreak vaccination is also used, so the item is imperfect.",
+  "r": ""
+ },
+ {
+  "id": "6-f45",
+  "covers": [
+   "6-48"
+  ],
+  "f": "Which older age group among travellers is the priority for seasonal influenza vaccine?",
+  "a": "50 to 60 years (older adults).",
+  "w": "Risk of complications rises with age.",
+  "h": "",
+  "x": "",
+  "c": "One paper marked 30 to 40 years; the answer is older age.",
+  "r": ""
+ },
+ {
+  "id": "6-f46",
+  "covers": [
+   "6-49"
+  ],
+  "f": "What type of vaccine is used against rabies?",
+  "a": "Killed (inactivated) vaccine.",
+  "w": "Both nerve tissue and cell culture vaccines contain inactivated virus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f47",
+  "covers": [
+   "6-50"
+  ],
+  "f": "What is the most dangerous complication of sheep brain (nerve tissue) rabies vaccine?",
+  "a": "Neuroparalytic reaction (post-vaccinal encephalomyelitis).",
+  "w": "Myelin in the vaccine can trigger autoimmune disease. WHO advises cell culture vaccines instead.",
+  "h": "",
+  "x": "",
+  "c": "Options were garbled in the source and rewritten by the reviewer.",
+  "r": ""
+ },
+ {
+  "id": "6-f48",
+  "covers": [
+   "6-51"
+  ],
+  "f": "A traveller from Bolivia arrives in Pakistan. Which vaccination certificate is checked?",
+  "a": "Yellow fever.",
+  "w": "Bolivia is in the yellow fever zone and Pakistan is receptive; the IHR require a certificate.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.103"
+ },
+ {
+  "id": "6-f49",
+  "covers": [
+   "6-52"
+  ],
+  "f": "An airport passenger from Africa has no yellow fever certificate. What is done?",
+  "a": "Quarantine (up to 6 days from last exposure).",
+  "w": "Six days is the incubation period. Vaccination now would not protect in time.",
+  "h": "6 days.",
+  "x": "Not 10 days.",
+  "c": "Source option said 10 days; Excel and IHR give 6 days.",
+  "r": "Excel Community Medicine, pdf p.103"
+ },
+ {
+  "id": "6-f50",
+  "covers": [
+   "6-53"
+  ],
+  "f": "Which vaccine certificate is required for Hajj or Umrah pilgrims travelling to Saudi Arabia?",
+  "a": "Meningococcal meningitis (quadrivalent ACWY).",
+  "w": "It is given at least 10 days before arrival. Pakistani travellers also need polio vaccine.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.138"
+ },
+ {
+  "id": "6-f51",
+  "covers": [
+   "6-54"
+  ],
+  "f": "How long before travel should oral typhoid vaccine (Ty21a) be started?",
+  "a": "At least 2 weeks (14 days).",
+  "w": "The capsules are taken on alternate days over about a week, and protection takes 1 to 2 weeks to develop.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.136"
+ },
+ {
+  "id": "6-f52",
+  "covers": [
+   "6-55"
+  ],
+  "f": "What is an absolute contraindication to a killed vaccine?",
+  "a": "Severe allergic (anaphylactic) reaction to a previous dose.",
+  "w": "Pregnancy and immunosuppression concern live vaccines, not killed ones. Mild fever is not a contraindication.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "6-f53",
+  "covers": [
+   "6-56"
+  ],
+  "f": "What is the single best field clue to BCG immunization status in a community?",
+  "a": "The BCG scar (left upper arm).",
+  "w": "Sputum and X-ray detect disease, and Mantoux is unreliable after BCG.",
+  "h": "",
+  "x": "",
+  "c": "Paper key marked sputum for AFB; the answer is BCG scar.",
+  "r": ""
+ }
+]

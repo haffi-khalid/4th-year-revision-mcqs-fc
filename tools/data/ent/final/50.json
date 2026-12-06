@@ -1,0 +1,1046 @@
+[
+ {
+  "cids": [
+   "C01461",
+   "C01317",
+   "C01419",
+   "C00017"
+  ],
+  "stem": "A 17-year-old girl has acute tonsillitis for the last 3 days. What is the most common bacterial cause of this condition?",
+  "options": {
+   "A": "Pneumococcus",
+   "B": "Haemophilus influenzae",
+   "C": "Moraxella catarrhalis",
+   "D": "Beta-haemolytic streptococcus",
+   "E": "Staphylococcus aureus"
+  },
+  "answer": "D",
+  "explanation": "Group A beta-haemolytic streptococcus (Streptococcus pyogenes) is the commonest bacterial cause of acute tonsillitis. Staphylococci, pneumococci and H. influenzae are less common causes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01318"
+  ],
+  "stem": "Which of the following is a feature of acute tonsillitis?",
+  "options": {
+   "A": "Low grade fever of gradual onset",
+   "B": "Membrane covering the tonsil and extending to the soft palate",
+   "C": "Leucopenia",
+   "D": "Tonsillectomy is indicated after two attacks in a year",
+   "E": "Odynophagia"
+  },
+  "answer": "E",
+  "explanation": "Acute tonsillitis causes painful swallowing with an abrupt high fever and leucocytosis. Gradual low grade fever with a membrane spreading to the soft palate suggests diphtheria, and two attacks a year do not justify tonsillectomy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01321",
+   "C01462"
+  ],
+  "stem": "A 14-year-old girl has severe throat pain, high grade fever and chills. Both tonsils are congested and covered with pus spots. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute catarrhal tonsillitis",
+   "B": "Acute follicular tonsillitis",
+   "C": "Acute membranous tonsillitis",
+   "D": "Pharyngeal diphtheria",
+   "E": "Agranulocytosis"
+  },
+  "answer": "B",
+  "explanation": "Pus spots at the crypt openings on congested tonsils are the hallmark of acute follicular tonsillitis. A confluent membrane would suggest membranous tonsillitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01681"
+  ],
+  "stem": "A 9-year-old child has had throat pain, inability to swallow because of pain, and high grade fever with rigors for two days. The palatal arches, uvula and pharyngeal walls are hyperaemic and swollen; the tonsils are enlarged, congested and angry looking, with a greyish white membrane on their medial surfaces. Jugulodigastric nodes are enlarged and tender and the temperature is 103 F. What is the most likely diagnosis?",
+  "options": {
+   "A": "Pharyngeal diphtheria",
+   "B": "Acute tonsillitis",
+   "C": "Candidiasis",
+   "D": "Infectious mononucleosis",
+   "E": "Retropharyngeal abscess"
+  },
+  "answer": "B",
+  "explanation": "Abrupt onset with rigors, 103 F fever, angry congested tonsils and a membrane on the medial tonsil surface is acute (membranous) tonsillitis. Diphtheria starts slowly, fever seldom exceeds 38 C and the membrane spreads beyond the tonsil onto the palate.",
+  "key_note": "Paper key marked A (pharyngeal diphtheria); correct is B, since high fever with rigors and a membrane confined to the medial tonsil surface is acute membranous tonsillitis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01879"
+  ],
+  "stem": "A 20-year-old woman has sore throat, odynophagia, malaise and joint pains. Her temperature is 38 C and her posterior pharyngeal wall is red with exudates. What is the drug of choice?",
+  "options": {
+   "A": "Amoxicillin",
+   "B": "Benzathine penicillin",
+   "C": "Ceftriaxone",
+   "D": "Ciprofloxacin",
+   "E": "Erythromycin"
+  },
+  "answer": "B",
+  "explanation": "Streptococcal pharyngitis is treated with penicillin, and a single intramuscular dose of benzathine penicillin guarantees eradication and prevents rheumatic fever, which the joint pains raise concern about. Amoxicillin should be avoided in case this is infectious mononucleosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00108"
+  ],
+  "stem": "The best available test to diagnose streptococcal pharyngitis in Pakistan is:",
+  "options": {
+   "A": "Rapid antigen detection test",
+   "B": "Blood culture",
+   "C": "Throat swab for culture",
+   "D": "RAST",
+   "E": "Antibody detection test"
+  },
+  "answer": "C",
+  "explanation": "Throat swab culture on blood agar is the gold standard and widely available test for group A streptococcal pharyngitis. Rapid antigen tests are quick but less sensitive and need culture backup when negative.",
+  "key_note": "Some paper keys marked A (rapid antigen detection test) and some C (throat swab culture); correct is C, as culture is the gold standard while RADT is only a quick screening test.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01253"
+  ],
+  "stem": "The easiest way to diagnose group A streptococcal pharyngitis in the clinic is:",
+  "options": {
+   "A": "Complete blood count",
+   "B": "Throat swab for Gram staining",
+   "C": "Rapid antigen detection test",
+   "D": "Throat swab for culture",
+   "E": "Procalcitonin levels"
+  },
+  "answer": "C",
+  "explanation": "A rapid antigen detection test gives a result within minutes at the bedside, so it is the easiest clinic test. Culture remains the gold standard but takes 24 to 48 hours.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01246"
+  ],
+  "stem": "A 15-year-old boy has odynophagia, fever and sore throat for 3 days. There is a membrane over the tonsils, with no dyspnoea and no cervical lymphadenopathy. Which test will help make the final diagnosis?",
+  "options": {
+   "A": "Throat swab Gram staining",
+   "B": "Monospot test",
+   "C": "C reactive protein",
+   "D": "Complete blood count",
+   "E": "Urine examination"
+  },
+  "answer": "A",
+  "explanation": "A membrane over the tonsils has several causes (pyogenic tonsillitis, diphtheria, Vincent angina), and a throat swab with smear and culture identifies the organism. Monospot is useful only when infectious mononucleosis is suspected.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00367",
+   "C00392",
+   "C01851",
+   "C01852"
+  ],
+  "stem": "A 15-year-old boy has recurrent sore throat, high grade fever and odynophagia, and also complains of pain in his joints. Examination shows enlarged congested tonsils and tender jugulodigastric lymph nodes. Which investigation is most appropriate to diagnose his condition?",
+  "options": {
+   "A": "ASO titre",
+   "B": "Complete blood count",
+   "C": "ESR",
+   "D": "RA factor",
+   "E": "Skeletal X-rays"
+  },
+  "answer": "A",
+  "explanation": "Streptococcal tonsillitis with joint pains suggests post-streptococcal rheumatic fever, and a raised antistreptolysin O titre is the evidence of recent streptococcal infection needed for the diagnosis. ESR and blood count are non-specific.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00213",
+   "C02007"
+  ],
+  "stem": "Post-streptococcal glomerulonephritis is a rare complication associated with streptococcal:",
+  "options": {
+   "A": "Acute otitis media",
+   "B": "Acute tonsillitis",
+   "C": "Acute adenoiditis",
+   "D": "Acute laryngitis",
+   "E": "Acute rhinosinusitis"
+  },
+  "answer": "B",
+  "explanation": "Acute glomerulonephritis and rheumatic fever follow group A beta-haemolytic streptococcal tonsillitis and pharyngitis. These are now rare complications.",
+  "key_note": "One paper version listed acute pharyngitis instead of otitis media and keyed it; both pharyngitis and tonsillitis are correct, and tonsillitis is the answer in this version.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01292"
+  ],
+  "stem": "Which of the following is not a complication of acute tonsillitis?",
+  "options": {
+   "A": "Peritonsillar abscess",
+   "B": "Bezold abscess",
+   "C": "Acute rheumatism",
+   "D": "Acute nephritis",
+   "E": "Acute infection of middle ear cleft"
+  },
+  "answer": "B",
+  "explanation": "Bezold abscess is a complication of mastoiditis, where pus breaks through the mastoid tip deep to the sternocleidomastoid. The others are recognised complications of acute tonsillitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01507"
+  ],
+  "stem": "A membrane over the tonsil is seen in:",
+  "options": {
+   "A": "Leukaemia",
+   "B": "Agranulocytosis",
+   "C": "Diphtheria",
+   "D": "All of the above"
+  },
+  "answer": "D",
+  "explanation": "Dhingra's differential diagnosis of membrane over the tonsil includes membranous tonsillitis, diphtheria, Vincent angina, infectious mononucleosis, agranulocytosis, leukaemia, aphthous ulcer, malignancy, trauma and candidiasis.",
+  "key_note": "Paper key marked C (diphtheria); correct is D, since leukaemia and agranulocytosis also produce membranes over the tonsil.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01769"
+  ],
+  "stem": "All of the following can present with a membrane in the pharynx except:",
+  "options": {
+   "A": "Diphtheria",
+   "B": "Infectious mononucleosis",
+   "C": "Acute follicular tonsillitis",
+   "D": "Ludwig angina",
+   "E": "Vincent angina"
+  },
+  "answer": "D",
+  "explanation": "Ludwig angina is cellulitis of the submandibular space with a brawny swelling of the floor of mouth; it does not form a pharyngeal membrane. In follicular tonsillitis the pus spots can coalesce into a membrane.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01629"
+  ],
+  "stem": "All of the following may cause tonsillar ulceration except:",
+  "options": {
+   "A": "Diphtheria",
+   "B": "Behcet syndrome",
+   "C": "Vincent angina",
+   "D": "Agranulocytosis",
+   "E": "Papilloma"
+  },
+  "answer": "E",
+  "explanation": "Papilloma is a benign exophytic growth on the tonsil or pillars and does not ulcerate. Diphtheria, Behcet syndrome, Vincent angina and agranulocytosis all cause ulceration.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01766",
+   "C01736",
+   "C01710",
+   "C01719",
+   "C01790",
+   "C00200",
+   "C00497",
+   "C01527"
+  ],
+  "stem": "A 10-year-old boy has severe sore throat, fever and change in voice. There is a dirty grey adherent membrane on the tonsils and soft palate which bleeds easily on removal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute follicular tonsillitis",
+   "B": "Chronic tonsillitis",
+   "C": "Diphtheria",
+   "D": "Peritonsillar abscess",
+   "E": "Parapharyngeal abscess"
+  },
+  "answer": "C",
+  "explanation": "An adherent dirty grey membrane spreading beyond the tonsil, which leaves a bleeding surface when removed, is characteristic of diphtheria. Voice change warns of laryngeal spread.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00220",
+   "C01236"
+  ],
+  "stem": "A 6-year-old child develops fever, sore throat and cervical lymph node enlargement. There is a whitish membrane over the tonsils and pharynx that bleeds on probing. The main causative organism is:",
+  "options": {
+   "A": "Streptococcus pneumoniae",
+   "B": "Corynebacterium diphtheriae",
+   "C": "Streptococcus pyogenes",
+   "D": "Haemophilus influenzae",
+   "E": "Pseudomonas aeruginosa"
+  },
+  "answer": "B",
+  "explanation": "A tenacious membrane spreading over the pharynx that bleeds when disturbed is the diphtheritic membrane, caused by Corynebacterium diphtheriae.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01415"
+  ],
+  "stem": "A child with fever and sore throat develops hoarseness, cough, inspiratory stridor and dyspnoea. Examination shows an adherent greyish white membrane over the pharynx and soft palate. What is the most likely diagnosis?",
+  "options": {
+   "A": "Laryngeal diphtheria",
+   "B": "Infectious mononucleosis",
+   "C": "Acute membranous tonsillitis",
+   "D": "Laryngomalacia",
+   "E": "Acute laryngotracheobronchitis"
+  },
+  "answer": "A",
+  "explanation": "A diphtheritic membrane spreading down from the pharynx into the larynx causes hoarseness, croupy cough and stridor, which is laryngeal diphtheria.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01636"
+  ],
+  "stem": "Which of the following is not a feature of pharyngeal diphtheria?",
+  "options": {
+   "A": "Enlarged tender cervical lymph nodes",
+   "B": "Pyrexia",
+   "C": "True membrane",
+   "D": "Toxaemia",
+   "E": "Bull neck"
+  },
+  "answer": "C",
+  "explanation": "The diphtheritic membrane is a pseudomembrane (false membrane) of fibrin, dead cells and bacilli firmly adherent to the mucosa. Mild fever, toxaemia, tender jugulodigastric nodes and bull neck are all features.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01420"
+  ],
+  "stem": "What is the mechanism of the myocardial and neurological complications of faucial diphtheria?",
+  "options": {
+   "A": "Exotoxin",
+   "B": "Endotoxin",
+   "C": "Bacterial endocarditis",
+   "D": "Rheumatic carditis",
+   "E": "Autoimmune carditis"
+  },
+  "answer": "A",
+  "explanation": "The exotoxin of Corynebacterium diphtheriae is absorbed into the blood and damages the heart (myocarditis, arrhythmias) and nerves (palatal, ocular and diaphragmatic paralysis).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01460"
+  ],
+  "stem": "A 4-year-old girl is clinically suspected to have pharyngeal diphtheria. Which complications can occur if diphtheria antitoxin is not given promptly?",
+  "options": {
+   "A": "Myocarditis and muscle paralysis",
+   "B": "Nephritis and electrolyte imbalance",
+   "C": "Peripheral neuritis and deafness",
+   "D": "Pleural effusion and pneumonia",
+   "E": "All of the above"
+  },
+  "answer": "A",
+  "explanation": "Circulating exotoxin damages the heart and nerves, causing myocarditis and paralysis of palate, ocular muscles and diaphragm. Antitoxin neutralises only free toxin, so it must be given early.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01325"
+  ],
+  "stem": "The earliest and commonest complication of diphtheria is:",
+  "options": {
+   "A": "Cardiac failure",
+   "B": "Palatal paralysis",
+   "C": "Laryngeal obstruction",
+   "D": "Acute nephritis",
+   "E": "Diplopia"
+  },
+  "answer": "C",
+  "explanation": "Local spread of the membrane into the larynx can obstruct the airway within the first days. Myocarditis follows in the first two weeks and neurological palsies such as palatal paralysis appear a few weeks later.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01326"
+  ],
+  "stem": "In diphtheria, antitoxic serum is given:",
+  "options": {
+   "A": "To neutralise the circulating toxin",
+   "B": "To neutralise the toxin already fixed to tissues",
+   "C": "To kill the diphtheria bacilli",
+   "D": "To prevent further attacks",
+   "E": "To prevent laryngeal obstruction"
+  },
+  "answer": "A",
+  "explanation": "Antitoxin neutralises free exotoxin still circulating in the blood; it cannot reverse toxin already bound to cells, so it is given on clinical suspicion without waiting for culture. Penicillin kills the bacilli.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00397",
+   "C01932"
+  ],
+  "stem": "A very toxic, febrile child presents to the emergency department with a white membrane over the right tonsil and soft palate. What is the most appropriate first step in management?",
+  "options": {
+   "A": "Diphtheria antitoxin",
+   "B": "Injectable antibiotics",
+   "C": "Throat swab",
+   "D": "Tracheostomy"
+  },
+  "answer": "A",
+  "explanation": "Diphtheria is treated on clinical suspicion: antitoxin is given at once to neutralise circulating toxin, without waiting for the swab result. Antibiotics are added, and tracheostomy is needed only for airway obstruction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01874"
+  ],
+  "stem": "A child develops fever and stridor. There is a greyish membrane extending from the soft palate down to the larynx. He looks very toxic and the stridor is getting worse. What will you do?",
+  "options": {
+   "A": "Start intravenous fluids",
+   "B": "Start antibiotics",
+   "C": "Give oxygen by mask",
+   "D": "Nebulise with salbutamol",
+   "E": "Do tracheostomy"
+  },
+  "answer": "E",
+  "explanation": "Worsening stridor from laryngeal diphtheria means progressive airway obstruction by membrane, so the airway must be secured by tracheostomy. Antitoxin and antibiotics are also given but do not relieve the obstruction quickly.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00199"
+  ],
+  "stem": "A young woman has sore throat, high grade fever, odynophagia and snoring. A greyish white membrane is seen on both tonsils. She is admitted and started on amoxicillin, and the next day develops a generalised maculopapular rash. What is the diagnosis?",
+  "options": {
+   "A": "Membranous tonsillitis",
+   "B": "Diphtheria",
+   "C": "Agranulocytosis",
+   "D": "Leukaemia",
+   "E": "Infectious mononucleosis"
+  },
+  "answer": "E",
+  "explanation": "Infectious mononucleosis (EBV) causes membranous tonsillitis in young adults, and ampicillin or amoxicillin characteristically provokes a maculopapular rash. Enlarged tonsils and adenoids explain the snoring.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01682"
+  ],
+  "stem": "A 19-year-old man has sore throat, odynophagia, fever and neck lymphadenitis for 2 weeks. The tonsils are swollen and red, neck nodes are enlarged, and the liver and spleen are enlarged. What is the single best investigation to confirm the diagnosis?",
+  "options": {
+   "A": "Blood complete picture and ESR",
+   "B": "LFTs and RFTs",
+   "C": "Throat swab",
+   "D": "Monospot test",
+   "E": "FNAC of cervical lymph nodes"
+  },
+  "answer": "D",
+  "explanation": "Tonsillitis with lymphadenopathy and hepatosplenomegaly in a young adult suggests infectious mononucleosis, confirmed by the monospot (Paul-Bunnell) test for heterophil antibodies. A blood film supports it by showing atypical lymphocytes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01637",
+   "C02021"
+  ],
+  "stem": "A 20-year-old man has had high fever for one day. Both tonsils are congested with a whitish membrane over the right tonsil, there are petechiae over the palate, and both jugulodigastric lymph nodes are palpable. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute membranous tonsillitis",
+   "B": "Infectious mononucleosis",
+   "C": "Diphtheria",
+   "D": "Quinsy",
+   "E": "Leukaemia"
+  },
+  "answer": "B",
+  "explanation": "Palatal petechiae at the junction of hard and soft palate with membranous tonsillitis and lymphadenopathy in a young adult is the classic picture of infectious mononucleosis. Diphtheria has a slow onset with low grade fever and does not cause palatal petechiae.",
+  "key_note": "Paper keys disagree: two marked C (diphtheria) and one marked B (infectious mononucleosis). B is kept because palatal petechiae are the classic clue to glandular fever and the high fever with a membrane confined to the tonsil argues against diphtheria. Dhingra does not mention palatal petechiae, and acute membranous tonsillitis remains possible, so the item is imperfect.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00431"
+  ],
+  "stem": "A young man has low grade fever and a sore throat of insidious onset. There is a membrane on the left tonsil, and when it is removed an irregular ulcer is seen beneath it. A swab for Gram staining will most likely show:",
+  "options": {
+   "A": "Streptococcus",
+   "B": "Staphylococcus",
+   "C": "Epstein-Barr virus",
+   "D": "Fusiform bacillus and spirochaetes",
+   "E": "E. coli and Pseudomonas"
+  },
+  "answer": "D",
+  "explanation": "This is Vincent angina: insidious onset, little fever, a membrane on one tonsil that peels off easily to reveal an irregular ulcer. The smear shows fusiform bacilli and spirochaetes (Borrelia vincentii).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01426"
+  ],
+  "stem": "The organisms involved in Vincent angina are a fusiform bacillus and a spirochaete named:",
+  "options": {
+   "A": "Borrelia burgdorferi",
+   "B": "Borrelia vincentii",
+   "C": "Chlamydia psittaci",
+   "D": "Mycoplasma pneumoniae",
+   "E": "Chlamydia vincentii"
+  },
+  "answer": "B",
+  "explanation": "Vincent angina is a fusospirochaetal infection by Fusobacterium with the spirochaete Borrelia vincentii. Borrelia burgdorferi causes Lyme disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00262",
+   "C00330#S2"
+  ],
+  "stem": "A 17-year-old boy has pain in the mouth and throat with high grade fever. There are multiple small superficial ulcers in the oral cavity and oropharynx and enlarged neck nodes. His neutrophil count is 1000 per cubic mm. What is the most probable diagnosis?",
+  "options": {
+   "A": "Agranulocytosis",
+   "B": "Dengue fever",
+   "C": "Diphtheria",
+   "D": "Leukaemia",
+   "E": "Oral stomatitis"
+  },
+  "answer": "A",
+  "explanation": "Agranulocytosis causes ulcerative necrotic lesions on the tonsils and elsewhere in the oropharynx with severe illness and a markedly reduced neutrophil count. Leukaemia usually shows a raised count with blast cells and anaemia.",
+  "key_note": "Some paper keys marked leukaemia; correct is agranulocytosis, because the defining finding is severe neutropenia with oropharyngeal ulcers.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00330"
+  ],
+  "stem": "A 27-year-old woman has severe odynophagia and high grade fever for 2 days. Both tonsils are congested and enlarged, with a greyish white membrane on the surface of the right tonsil. Her WBC count is 14,000 per cubic mm. What is the most probable diagnosis?",
+  "options": {
+   "A": "Agranulocytosis",
+   "B": "Faucial diphtheria",
+   "C": "Infectious mononucleosis",
+   "D": "Acute membranous tonsillitis",
+   "E": "Non-lymphocytic leukaemia"
+  },
+  "answer": "D",
+  "explanation": "Abrupt high fever, congested tonsils, a membrane confined to the tonsil surface and neutrophil leucocytosis indicate pyogenic acute membranous tonsillitis. Diphtheria has a slow onset, fever seldom above 38 C, and a membrane spreading beyond the tonsil.",
+  "key_note": "One paper marked B (faucial diphtheria) with a conflicting handwritten D; correct is D, as high fever with leucocytosis and a membrane limited to the tonsil indicates membranous tonsillitis. Another version (WBC 15,000) was keyed acute membranous tonsillitis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01704"
+  ],
+  "stem": "A 25-year-old man on chemotherapy develops throat pain and odynophagia. There are curd-like raised patches surrounded by congestion on the tonsils, pillars and buccal mucosa. Blood picture is normal. What is the most probable diagnosis?",
+  "options": {
+   "A": "Agranulocytosis",
+   "B": "Vincent angina",
+   "C": "Candidiasis",
+   "D": "Leukoplakia",
+   "E": "Submucous fibrosis"
+  },
+  "answer": "C",
+  "explanation": "Immunosuppression from chemotherapy predisposes to oral candidiasis, which forms curd-like white patches on an inflamed base that can be wiped off. A normal blood picture excludes agranulocytosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01401"
+  ],
+  "stem": "The following are signs of chronic tonsillitis except:",
+  "options": {
+   "A": "Enlarged cervical lymph nodes",
+   "B": "Inequality of the size of the tonsils",
+   "C": "Pus in the tonsillar crypts",
+   "D": "Oedema of the uvula"
+  },
+  "answer": "D",
+  "explanation": "Chronic tonsillitis shows cheesy pus in the crypts, flushing of the anterior pillars, enlarged jugulodigastric nodes and sometimes unequal tonsils. Oedema of the uvula and soft palate is a feature of acute (parenchymatous) tonsillitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01406",
+   "C01716"
+  ],
+  "stem": "All of the following are signs of chronic tonsillitis except:",
+  "options": {
+   "A": "Inequality of size",
+   "B": "Congested anterior pillars",
+   "C": "Presence of crypts over the medial tonsillar surface",
+   "D": "Enlarged cervical lymph nodes"
+  },
+  "answer": "C",
+  "explanation": "Crypts are a normal feature of every palatine tonsil, so their mere presence is not a sign of disease. Flushing of the anterior pillars, enlarged jugulodigastric nodes and unequal tonsils are signs of chronic tonsillitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01618"
+  ],
+  "stem": "Which of the following is not a feature of chronic pharyngitis?",
+  "options": {
+   "A": "Pain in throat",
+   "B": "Cough",
+   "C": "Tiredness of voice",
+   "D": "Foreign body sensation in throat",
+   "E": "Fever"
+  },
+  "answer": "E",
+  "explanation": "Chronic pharyngitis gives discomfort or pain in the throat, a foreign body sensation, irritating cough and easy tiring of the voice. Fever is a feature of acute infection, not chronic pharyngitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01718"
+  ],
+  "stem": "Which of the following is not a causative factor for chronic pharyngitis?",
+  "options": {
+   "A": "Asthma",
+   "B": "Smoking",
+   "C": "GERD",
+   "D": "Mouth breathing",
+   "E": "Deviated nasal septum"
+  },
+  "answer": "A",
+  "explanation": "Persistent irritants cause chronic pharyngitis: smoking, alcohol, reflux, sinus discharge and mouth breathing from nasal obstruction such as a deviated septum. Asthma itself is not a recognised cause.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01772"
+  ],
+  "stem": "Regarding globus pharyngeus, which statement is true?",
+  "options": {
+   "A": "It is a premalignant condition",
+   "B": "It can be investigated using an ECG",
+   "C": "It is more common in patients with cardiac conditions",
+   "D": "It is the sensation of a lump in the throat",
+   "E": "It requires pharyngectomy"
+  },
+  "answer": "D",
+  "explanation": "Globus pharyngeus is a persistent sensation of a lump or something stuck in the throat without true dysphagia, often linked with reflux and anxiety. It is benign and is not premalignant.",
+  "key_note": "Options C and D were cut off in the source and were completed by the reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01935"
+  ],
+  "stem": "A 9-year-old boy has had about three attacks of sore throat a year for 4 years. Examination shows grade IV tonsils with flushing of the anterior pillars, and chronic tonsillitis is diagnosed. What is the most common absolute indication for tonsillectomy?",
+  "options": {
+   "A": "Diphtheria carriers",
+   "B": "Obstructive sleep apnoea",
+   "C": "Peritonsillar abscess",
+   "D": "Recurrent throat infection",
+   "E": "Suspicion of malignancy"
+  },
+  "answer": "D",
+  "explanation": "Dhingra lists recurrent throat infection as the most common indication: 7 or more episodes in 1 year, 5 a year for 2 years, or 3 a year for 3 years. Sleep apnoea, peritonsillar abscess and suspected malignancy are absolute but less common, and diphtheria carriers are a relative indication.",
+  "key_note": "One mark on the paper circled B (obstructive sleep apnoea) while the red key marked D; correct is D, the most common indication.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01291",
+   "C01503"
+  ],
+  "stem": "An absolute indication for tonsillectomy is:",
+  "options": {
+   "A": "Chronic tonsillitis",
+   "B": "Diphtheria carrier",
+   "C": "Obstructive sleep apnoea",
+   "D": "Glossopharyngeal neurectomy",
+   "E": "Rheumatic fever"
+  },
+  "answer": "C",
+  "explanation": "Tonsillar hypertrophy causing airway obstruction and sleep apnoea is an absolute indication. Diphtheria carriers and chronic tonsillitis with halitosis are relative indications, and glossopharyngeal neurectomy is an operation in which tonsillectomy is part of the approach.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01424"
+  ],
+  "stem": "Which of the following is an absolute indication for tonsillectomy?",
+  "options": {
+   "A": "Chronic tonsillitis",
+   "B": "Acute tonsillitis",
+   "C": "Suspicion of malignancy",
+   "D": "Diphtheria",
+   "E": "Glossopharyngeal neurectomy"
+  },
+  "answer": "C",
+  "explanation": "A unilaterally enlarged tonsil suspicious of lymphoma or carcinoma needs excisional biopsy, an absolute indication. Acute tonsillitis and active diphtheria are contraindications to surgery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01322"
+  ],
+  "stem": "Which of the following is an accepted criterion that justifies tonsillectomy?",
+  "options": {
+   "A": "Peritonsillar abscess",
+   "B": "Crypts over the tonsils",
+   "C": "Bilateral non-obstructing hypertrophy",
+   "D": "Cleft palate",
+   "E": "Recurrent tonsillitis, 3 episodes in the last one and a half years"
+  },
+  "answer": "A",
+  "explanation": "Peritonsillar abscess is an absolute indication (in adults after a second attack, in children 4 to 6 weeks after the abscess). Three episodes in 18 months does not meet the recurrence criteria, and cleft palate is a contraindication.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01679"
+  ],
+  "stem": "A 12-year-old boy currently has acute follicular tonsillitis. He has had recurrent tonsillitis every 2 to 3 months for the last 3 to 4 years, with no mouth breathing. What should be done?",
+  "options": {
+   "A": "Tonsillectomy is not indicated",
+   "B": "Tonsillectomy straightaway under heavy antibiotic cover",
+   "C": "Conservative management now, with tonsillectomy 4 to 6 weeks later",
+   "D": "Both tonsillectomy and adenoidectomy",
+   "E": "Only broad spectrum antibiotics for 5 days"
+  },
+  "answer": "C",
+  "explanation": "His attack frequency meets the criteria for tonsillectomy, but acute infection is a contraindication because bleeding is greater. Treat the acute attack and operate after 4 to 6 weeks when the infection has settled.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01323"
+  ],
+  "stem": "Regarding tonsillectomy, which statement is most appropriate?",
+  "options": {
+   "A": "It is almost completely painless with modern techniques",
+   "B": "It is indicated in children with two episodes of acute tonsillitis",
+   "C": "It can be complicated by fatal bleeding",
+   "D": "It helps manage poor general health such as low weight or height",
+   "E": "It should now be reserved for children with immunodeficiency"
+  },
+  "answer": "C",
+  "explanation": "Primary, reactionary and secondary haemorrhage can all be severe and occasionally fatal. The operation is painful, two attacks are not an indication, and it is not done for poor growth or immunodeficiency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01331",
+   "C01762"
+  ],
+  "stem": "The most important contraindication to tonsillectomy is:",
+  "options": {
+   "A": "History of peritonsillar abscess",
+   "B": "Haemoglobin of 11 g/dl",
+   "C": "Acute upper respiratory infection",
+   "D": "Age under 6 years",
+   "E": "Fibrotic tonsils"
+  },
+  "answer": "C",
+  "explanation": "Acute infection of the upper respiratory tract, including acute tonsillitis, is a contraindication because bleeding is greater. Haemoglobin is a contraindication only below 10 g/dl, and previous peritonsillar abscess is an indication.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01400",
+   "C01395",
+   "C01854"
+  ],
+  "stem": "Tonsillectomy is absolutely contraindicated in:",
+  "options": {
+   "A": "Menstruation",
+   "B": "Upper respiratory tract infection",
+   "C": "Quinsy",
+   "D": "Bleeding disorders"
+  },
+  "answer": "D",
+  "explanation": "Uncorrected bleeding disorders such as leukaemia, purpura, aplastic anaemia and haemophilia are the absolute contraindication. Acute upper respiratory infection and menstruation only postpone the operation, and quinsy is an indication.",
+  "key_note": "Paper key marked B (upper respiratory tract infection); correct is D, because acute infection is a temporary contraindication while bleeding disorders are the absolute one.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01374"
+  ],
+  "stem": "To identify patients who will have bleeding problems with tonsillectomy, the most complete and cost-effective method is:",
+  "options": {
+   "A": "CBC, platelet count and bleeding time",
+   "B": "Platelet count",
+   "C": "Bleeding time",
+   "D": "Prothrombin time and partial thromboplastin time",
+   "E": "Careful history"
+  },
+  "answer": "E",
+  "explanation": "A careful personal and family history of abnormal bleeding (after dental extraction, cuts, menstruation, earlier surgery) detects most clinically important bleeding disorders and is cheaper than routine coagulation screening, which misses conditions such as von Willebrand disease.",
+  "key_note": "Paper key marked A (CBC, platelets and bleeding time). Dhingra lists bleeding disorders as a contraindication but gives no routine pre-operative coagulation screen, and standard teaching is that a careful bleeding history is the most complete and cost-effective screen, so E is kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01689"
+  ],
+  "stem": "Early post-tonsillectomy complications include all of the following except:",
+  "options": {
+   "A": "Oedema of uvula",
+   "B": "Secondary haemorrhage",
+   "C": "Pneumonia",
+   "D": "Referred otalgia",
+   "E": "Anaesthesia complications"
+  },
+  "answer": "B",
+  "explanation": "Secondary haemorrhage is a delayed complication occurring between the fifth and tenth days from sepsis of the tonsillar fossa. Uvular oedema, aspiration pneumonia, referred earache and anaesthetic problems occur early.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01712"
+  ],
+  "stem": "The most common complication of tonsillectomy is:",
+  "options": {
+   "A": "Primary haemorrhage",
+   "B": "Reactionary haemorrhage",
+   "C": "Secondary haemorrhage",
+   "D": "Tonsillar remnant",
+   "E": "Decreased immunity"
+  },
+  "answer": "A",
+  "explanation": "Haemorrhage is the commonest complication, and bleeding at the time of operation (primary haemorrhage) occurs to some degree in every case and is controlled by pressure, ligation or electrocoagulation.",
+  "key_note": "Loosely worded question; primary haemorrhage kept as the paper key.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00225"
+  ],
+  "stem": "The common cause of primary haemorrhage during tonsillectomy is:",
+  "options": {
+   "A": "Infection",
+   "B": "Huge tonsils",
+   "C": "Poor surgical technique",
+   "D": "Missed bleeding disorder preoperatively",
+   "E": "Unavailability of diathermy"
+  },
+  "answer": "C",
+  "explanation": "Bleeding at the time of operation mostly comes from vessels injured when dissection leaves the plane of the tonsillar capsule, so faulty surgical technique is the common cause. Undetected bleeding disorders are uncommon and are excluded by a careful history.",
+  "key_note": "Paper keys are split between C (poor surgical technique) and D (missed bleeding disorder); correct is C, as bleeding disorders are a rare cause of primary haemorrhage.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01709",
+   "C01735"
+  ],
+  "stem": "Regarding tonsillectomy, reactionary haemorrhage occurs:",
+  "options": {
+   "A": "During surgery",
+   "B": "Within 24 hours after surgery",
+   "C": "After 24 hours of surgery",
+   "D": "On the fifth postoperative day",
+   "E": "Any time after surgery"
+  },
+  "answer": "B",
+  "explanation": "Primary haemorrhage occurs at operation, reactionary haemorrhage within 24 hours, and secondary haemorrhage usually between the fifth and tenth postoperative days.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01715"
+  ],
+  "stem": "Regarding complications of tonsillectomy, secondary haemorrhage occurs:",
+  "options": {
+   "A": "During the operation",
+   "B": "Within 24 hours after operation",
+   "C": "After 24 hours of operation",
+   "D": "On the second day after operation",
+   "E": "Any time after operation"
+  },
+  "answer": "C",
+  "explanation": "Secondary haemorrhage occurs after the first 24 hours, usually between the fifth and tenth postoperative days, from infection and premature separation of the slough in the tonsillar fossa.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01678"
+  ],
+  "stem": "A 10-year-old girl underwent tonsillectomy in the morning and suddenly vomits blood in the afternoon. She looks pale, her pulse is 110/min and BP 100/60 mmHg. This is most likely:",
+  "options": {
+   "A": "Primary haemorrhage",
+   "B": "Secondary haemorrhage",
+   "C": "Tertiary haemorrhage",
+   "D": "Reactionary haemorrhage",
+   "E": "Haematemesis"
+  },
+  "answer": "D",
+  "explanation": "Bleeding within 24 hours of tonsillectomy is reactionary haemorrhage. Swallowed blood from the tonsillar fossa is vomited, which can be mistaken for true haematemesis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01411",
+   "C01404"
+  ],
+  "stem": "The usual cause of reactionary post-tonsillectomy bleeding is:",
+  "options": {
+   "A": "Slipped ligature",
+   "B": "Wound infection",
+   "C": "Tonsillar remnant",
+   "D": "Early extubation"
+  },
+  "answer": "C",
+  "explanation": "Bleeding from a tonsillar remnant left at the lower pole is a common cause of reactionary haemorrhage; a slipped ligature and a rise in blood pressure are others. Wound infection causes secondary haemorrhage.",
+  "key_note": "Flawed question: slipped ligature is also a recognised cause; paper key C kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01405"
+  ],
+  "stem": "The most serious complication following adenotonsillectomy is:",
+  "options": {
+   "A": "Reactionary haemorrhage",
+   "B": "Respiratory obstruction",
+   "C": "Respiratory infection",
+   "D": "None of the above"
+  },
+  "answer": "A",
+  "explanation": "Reactionary haemorrhage in the first 24 hours can be massive and is the major cause of death after adenotonsillectomy, especially in children with small blood volumes; it can also cause airway obstruction from aspirated blood.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01929",
+   "C00101"
+  ],
+  "stem": "A 10-year-old girl who underwent tonsillectomy nine hours ago develops oral bleeding with one episode of haematemesis. There is active bleeding from the right tonsillar fossa. What is the most appropriate management?",
+  "options": {
+   "A": "Anterior to posterior pillar knot",
+   "B": "Electrocoagulation under general anaesthesia",
+   "C": "External carotid artery ligation",
+   "D": "Hydrogen peroxide gargles",
+   "E": "Removal of clot"
+  },
+  "answer": "B",
+  "explanation": "This is reactionary haemorrhage with active bleeding. Simple measures help when bleeding has settled, but active bleeding needs return to theatre and ligation or electrocoagulation of the vessel under general anaesthesia. External carotid ligation is a last resort.",
+  "key_note": "Paper marks conflict: one mark on D (hydrogen peroxide gargles) and the red key on B; correct is B because there is active bleeding.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00002",
+   "C01816",
+   "C00417"
+  ],
+  "stem": "A 10-year-old boy was operated for chronic tonsillitis and recovered smoothly. On the 10th postoperative day he returns with severe bleeding from the throat. What is the most likely diagnosis?",
+  "options": {
+   "A": "Bleeding diathesis",
+   "B": "Haematemesis",
+   "C": "Primary haemorrhage",
+   "D": "Reactionary haemorrhage",
+   "E": "Secondary haemorrhage"
+  },
+  "answer": "E",
+  "explanation": "Bleeding between the fifth and tenth postoperative days is secondary haemorrhage, caused by infection of the tonsillar fossa and premature separation of the slough.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01270",
+   "C01385"
+  ],
+  "stem": "A 20-year-old man presents one week after tonsillectomy with bleeding from the mouth. What is the most common cause of secondary haemorrhage after tonsillectomy?",
+  "options": {
+   "A": "Slippage of ligature",
+   "B": "Damage to blood vessels",
+   "C": "Infection",
+   "D": "Bleeding disorders",
+   "E": "Trauma to soft palate"
+  },
+  "answer": "C",
+  "explanation": "Secondary haemorrhage results from sepsis of the tonsillar fossa and premature separation of the slough between the fifth and tenth days. A slipped ligature causes reactionary haemorrhage.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00329"
+  ],
+  "stem": "A 16-year-old girl underwent tonsillectomy 5 days ago. She presents with one episode of oral bleeding in the morning, and clotted blood is seen in the right tonsillar fossa. What is the most appropriate first step of management?",
+  "options": {
+   "A": "Electrocoagulation under general anaesthesia",
+   "B": "External carotid artery ligation under general anaesthesia",
+   "C": "Gargles with hydrogen peroxide solution",
+   "D": "Suture ligation under general anaesthesia"
+  },
+  "answer": "C",
+  "explanation": "This is a minor secondary haemorrhage. Simple measures such as removing the clot and applying hydrogen peroxide or dilute adrenaline usually suffice, with systemic antibiotics; electrocoagulation under anaesthesia is kept for profuse bleeding.",
+  "key_note": "One version of this question also offered removal of clot and was unmarked; the marked versions without that option keyed hydrogen peroxide gargles.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00499",
+   "C00418"
+  ],
+  "stem": "A 7-year-old child who underwent tonsillectomy 5 days ago presents to the emergency room with high grade fever and bleeding from the throat. What is the best treatment?",
+  "options": {
+   "A": "Cautery of the bleeding point",
+   "B": "Control of bleeding with tight gauze packing",
+   "C": "Ligation of the bleeding vessel",
+   "D": "Admission and antibiotics",
+   "E": "Admission, antibiotics and blood transfusion if required"
+  },
+  "answer": "E",
+  "explanation": "Secondary haemorrhage is caused by infection, so the child is admitted for systemic antibiotics and simple local measures, with transfusion according to blood loss. Ligation is difficult in friable infected tissue.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00525"
+  ],
+  "stem": "A 40-year-old woman presents with severe right-sided throat pain and right earache. Examination shows red, swollen tonsils with yellow spots. TLC is 18,000/cmm with 84% neutrophils. What is your diagnosis?",
+  "options": {
+   "A": "Acute tonsillitis",
+   "B": "Acute retropharyngeal abscess",
+   "C": "Peritonsillar abscess",
+   "D": "Diphtheria",
+   "E": "Ludwig's angina"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Red swollen tonsils with yellow spots of pus at the crypt openings are acute follicular tonsillitis; there is no trismus, uvular shift or bulge of the palate to suggest quinsy.",
+  "key_note": "One paper key marked C (Peritonsillar abscess); correct is A: the findings are of acute follicular tonsillitis with no sign of quinsy.",
+  "figure": ""
+ }
+]

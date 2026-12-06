@@ -1,0 +1,450 @@
+[
+ {
+  "id": "26-f1",
+  "f": "Most common cause of deviated nasal septum?",
+  "a": "Trauma (often unrecognised, even at birth).",
+  "w": "Developmental errors come next; hereditary and racial factors play a smaller role.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.163",
+  "covers": [
+   "26-1"
+  ]
+ },
+ {
+  "id": "26-f2",
+  "f": "What is a septal spur?",
+  "a": "A shelf-like projection, usually at the bone-cartilage junction.",
+  "w": "It can cause epistaxis from stretched vessels.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.164",
+  "covers": [
+   "26-2"
+  ]
+ },
+ {
+  "id": "26-f3",
+  "f": "Which type of DNS usually causes headache?",
+  "a": "Septal spur.",
+  "w": "It presses on the lateral nasal wall or turbinate.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.164",
+  "covers": [
+   "26-5"
+  ]
+ },
+ {
+  "id": "26-f4",
+  "f": "C-shaped septal deviation to the left: which turbinate hypertrophies?",
+  "a": "Right inferior turbinate (concave side).",
+  "w": "The wider concave side shows compensatory hypertrophy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.164",
+  "covers": [
+   "26-3"
+  ]
+ },
+ {
+  "id": "26-f5",
+  "f": "Which DNS causes more nasal obstruction, high or low?",
+  "a": "High DNS.",
+  "w": "Most inspiratory airflow passes through the upper nasal cavity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.164",
+  "covers": [
+   "26-4"
+  ]
+ },
+ {
+  "id": "26-f6",
+  "f": "Which DNS is visible without a speculum?",
+  "a": "Caudal end dislocation.",
+  "w": "The caudal septal cartilage projects into one nostril and is seen by tilting the head back.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.164",
+  "covers": [
+   "26-6"
+  ]
+ },
+ {
+  "id": "26-f7",
+  "f": "Is most deviated nasal septum treated surgically?",
+  "a": "No. Minor deviations without symptoms are common and need no treatment, so 'mostly treated surgically' is false.",
+  "w": "Surgery is indicated only for mechanical obstruction or related symptoms such as headache, sinusitis or epistaxis.",
+  "h": "",
+  "x": "",
+  "c": "Paper key marked the connective tissue disorder association; the false statement per Dhingra is that DNS is mostly treated surgically.",
+  "r": "Dhingra 6th ed, pdf p.164",
+  "covers": [
+   "26-7"
+  ]
+ },
+ {
+  "id": "26-f8",
+  "f": "Treatment of DNS in a 6-year-old?",
+  "a": "Conservative.",
+  "w": "Septal surgery is deferred until after 17 years to avoid affecting nasal growth; only severe cases get conservative septoplasty.",
+  "h": "",
+  "x": "SMR is contraindicated in children.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-8"
+  ]
+ },
+ {
+  "id": "26-f9",
+  "f": "Why is SMR contraindicated before 17 years?",
+  "a": "It retards growth of the nose.",
+  "w": "The septal cartilage is a growth centre of the nose and midface.",
+  "h": "",
+  "x": "Saddling is not the reason.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-9"
+  ]
+ },
+ {
+  "id": "26-f10",
+  "f": "DNS with external nasal deformity: operation?",
+  "a": "Septorhinoplasty.",
+  "w": "It corrects septum and external nose together; septoplasty alone leaves the deformity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.158",
+  "covers": [
+   "26-10"
+  ]
+ },
+ {
+  "id": "26-f11",
+  "f": "Septal haematoma: more common after SMR or septoplasty?",
+  "a": "After SMR.",
+  "w": "SMR raises flaps on both sides, leaving a large dead space; septoplasty usually raises one flap.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-11"
+  ]
+ },
+ {
+  "id": "26-f12",
+  "f": "What is a septal haematoma?",
+  "a": "Blood collected beneath the mucoperichondrium or periosteum of the septum.",
+  "w": "Usually bilateral, after trauma, septal surgery or a bleeding disorder. Small ones are aspirated, larger ones incised and drained.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-12"
+  ]
+ },
+ {
+  "id": "26-f13",
+  "f": "Bilateral smooth fluctuant septal swelling, afebrile, after trauma or septal surgery: diagnosis?",
+  "a": "Septal haematoma.",
+  "w": "Fever, marked pain and tenderness would instead suggest abscess.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-13",
+   "26-14",
+   "26-15"
+  ]
+ },
+ {
+  "id": "26-f14",
+  "f": "Large bilateral septal haematoma: treatment?",
+  "a": "Incision and drainage, bilateral nasal packing and antibiotics.",
+  "w": "Packing prevents reaccumulation and antibiotics prevent abscess. Aspiration suits only small ones.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-16"
+  ]
+ },
+ {
+  "id": "26-f15",
+  "f": "Long-term complication of untreated septal haematoma?",
+  "a": "Saddle nose.",
+  "w": "Loss of perichondrial blood supply or infection causes cartilage necrosis.",
+  "h": "",
+  "x": "Septal abscess is the early, not long-term, complication.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-17"
+  ]
+ },
+ {
+  "id": "26-f16",
+  "f": "Fever, severe pain and tenderness with bilateral septal swelling after trauma or septal surgery: diagnosis?",
+  "a": "Septal abscess.",
+  "w": "An infected septal haematoma, needing urgent drainage and antibiotics.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-18",
+   "26-19",
+   "26-21"
+  ]
+ },
+ {
+  "id": "26-f17",
+  "f": "Important complication of septal abscess affecting nasal shape?",
+  "a": "Saddle nose deformity.",
+  "w": "Cartilage necrosis removes dorsal support; augmentation rhinoplasty may follow 2 to 3 months later.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-20"
+  ]
+ },
+ {
+  "id": "26-f18",
+  "f": "When should a septal abscess be drained?",
+  "a": "Immediately.",
+  "w": "Pus rapidly destroys cartilage and can spread to cavernous sinus or meninges; antibiotics continue at least 10 days.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-22"
+  ]
+ },
+ {
+  "id": "26-f19",
+  "f": "Septal abscess destroys which cartilage: septal or alar?",
+  "a": "Septal (quadrilateral), not alar.",
+  "w": "Complications also include perforation, meningitis and cavernous sinus thrombosis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-23"
+  ]
+ },
+ {
+  "id": "26-f20",
+  "f": "Which is NOT a complication of septal abscess?",
+  "a": "Severe epistaxis.",
+  "w": "Real complications: saddle nose, septal perforation, meningitis, cavernous sinus thrombosis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.166",
+  "covers": [
+   "26-24"
+  ]
+ },
+ {
+  "id": "26-f21",
+  "f": "Saddle nose after septal abscess is due to necrosis of what?",
+  "a": "Septal (quadrilateral) cartilage.",
+  "w": "It supports the cartilaginous dorsum and tip.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.165",
+  "covers": [
+   "26-25"
+  ]
+ },
+ {
+  "id": "26-f22",
+  "f": "Commonest complication of SMR?",
+  "a": "Septal perforation.",
+  "w": "Opposing tears in both mucosal flaps leave a perforation; saddling needs excess dorsal strut removal.",
+  "h": "",
+  "x": "Saddle deformity is not the commonest.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.429",
+  "covers": [
+   "26-26"
+  ]
+ },
+ {
+  "id": "26-f23",
+  "f": "Which is NOT a complication of SMR: haematoma, perforation, saddling or nasal hump?",
+  "a": "Nasal hump.",
+  "w": "Removing septal framework lowers the dorsum rather than raising it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.429",
+  "covers": [
+   "26-27"
+  ]
+ },
+ {
+  "id": "26-f24",
+  "f": "Fever, drowsiness and low BP one day after SMR with packing: diagnosis?",
+  "a": "Toxic shock syndrome.",
+  "w": "A staphylococcal toxin complication of nasal packs; remove packs, give fluids, BP support and antibiotics.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.429",
+  "covers": [
+   "26-28"
+  ]
+ },
+ {
+  "id": "26-f25",
+  "f": "Flapping septum is a complication of which operation?",
+  "a": "Septoplasty (best available option here); classically SMR.",
+  "w": "Too much framework removal leaves two mucoperichondrial flaps that move with respiration.",
+  "h": "",
+  "x": "",
+  "c": "Dhingra lists flapping septum as an SMR complication, not among the options; item flagged flawed, answer kept as audited.",
+  "r": "Dhingra 6th ed, pdf p.429",
+  "covers": [
+   "26-29"
+  ]
+ },
+ {
+  "id": "26-f26",
+  "f": "Septoplasty with total turbinectomy, then foul crusts and wide nasal cavity on that side: complication?",
+  "a": "Secondary atrophic rhinitis.",
+  "w": "Total turbinectomy leaves an unduly wide cavity with crusting. A perforation would be bilateral and whistle.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.170",
+  "covers": [
+   "26-30"
+  ]
+ },
+ {
+  "id": "26-f27",
+  "f": "Commonest cause of septal perforation?",
+  "a": "Trauma (SMR, cautery, nose picking).",
+  "w": "Granulomatous diseases are less common.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.166",
+  "covers": [
+   "26-31"
+  ]
+ },
+ {
+  "id": "26-f28",
+  "f": "Which cautery practice causes anterior septal perforation?",
+  "a": "Bilateral cautery of Little's area.",
+  "w": "It devascularises the cartilage; never cauterise both sides in one sitting.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.166",
+  "covers": [
+   "26-32"
+  ]
+ },
+ {
+  "id": "26-f29",
+  "f": "Which is NOT a cause of septal perforation: trauma, TB, syphilis or allergic rhinitis?",
+  "a": "Allergic rhinitis.",
+  "w": "Perforation follows trauma and granulomatous disease like TB (cartilaginous) and syphilis (bony).",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.166",
+  "covers": [
+   "26-33"
+  ]
+ },
+ {
+  "id": "26-f30",
+  "f": "Cocaine sniffer with epistaxis and whistling: diagnosis, and which drug causes perforation?",
+  "a": "Septal perforation from cocaine.",
+  "w": "Cocaine's vasoconstriction causes ischaemic necrosis of septal cartilage; small anterior perforation whistles.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.166",
+  "covers": [
+   "26-34",
+   "26-35"
+  ]
+ },
+ {
+  "id": "26-f31",
+  "f": "Whistling after septal surgery: what is the cause?",
+  "a": "A small septal perforation.",
+  "w": "It whistles on breathing; larger ones crust and bleed instead.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.166",
+  "covers": [
+   "26-36",
+   "26-37"
+  ]
+ },
+ {
+  "id": "26-f32",
+  "f": "Crusting and epistaxis after SMR: what is the diagnosis?",
+  "a": "Large septal perforation.",
+  "w": "Crusts at the edges obstruct and bleed when removed.",
+  "h": "",
+  "x": "Crusting with bleeding after SMR points to a large perforation, not atrophic rhinitis.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.166",
+  "covers": [
+   "26-38"
+  ]
+ },
+ {
+  "id": "26-f33",
+  "f": "Perforation in the bony (posterior) septum: likely cause?",
+  "a": "Syphilis (tertiary gumma).",
+  "w": "Lupus, TB and leprosy perforate the cartilaginous septum.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.166",
+  "covers": [
+   "26-39"
+  ]
+ },
+ {
+  "id": "26-f34",
+  "f": "Can nasal carcinoma present with septal perforation?",
+  "a": "Yes; hence biopsy the edge of a perforation.",
+  "w": "Many perforations are asymptomatic and found incidentally.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.166",
+  "covers": [
+   "26-40"
+  ]
+ }
+]

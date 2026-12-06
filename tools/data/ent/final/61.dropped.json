@@ -1,0 +1,10 @@
+[
+ {
+  "cid": "C01798",
+  "reason": "Recall-list fragment (smoker with hoarseness, dyspnoea, exophytic growth, normal nodes) with no options; same question exists with full options as C00041 (carcinoma larynx) in chapter 62, and the recall answer 'papilloma' is wrong."
+ },
+ {
+  "cid": "C01850",
+  "reason": "Recall-list fragment ('interarytenoid granulation in male smoker') with no options or answer; the full question exists as C00370 (tuberculosis of larynx) in package 62."
+ }
+]

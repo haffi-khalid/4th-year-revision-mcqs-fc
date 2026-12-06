@@ -1,0 +1,985 @@
+[
+ {
+  "cids": [
+   "C01157"
+  ],
+  "stem": "According to WHO, health is defined as:",
+  "options": {
+   "A": "A state of complete physical, mental and social well-being",
+   "B": "Absence of disease",
+   "C": "Physical fitness only",
+   "D": "Ability to work",
+   "E": "Freedom from illness"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The WHO (1948) definition is a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity. Absence of disease is the narrow biomedical view.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00013",
+   "C01678"
+  ],
+  "stem": "Sickness is a state of:",
+  "options": {
+   "A": "Social dysfunction",
+   "B": "Subjective feeling of being unwell",
+   "C": "Impaired physiological function",
+   "D": "Impaired psychological function",
+   "E": "Impaired morphological function"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Disease is a physiological or psychological dysfunction, illness is the subjective state of feeling unwell, and sickness is a state of social dysfunction (the role the person takes on in society).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00123",
+   "C00137"
+  ],
+  "stem": "A disease is said to be chronic if it has a duration of more than:",
+  "options": {
+   "A": "1 month",
+   "B": "2 months",
+   "C": "3 months",
+   "D": "6 months",
+   "E": "1 year"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A chronic disease is conventionally one lasting 3 months or more. Shorter self-limiting conditions are acute.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01165"
+  ],
+  "stem": "According to the Lalonde Report framework, which of the following is considered the most important determinant of health?",
+  "options": {
+   "A": "Health care services",
+   "B": "Human biology/genetics",
+   "C": "Environment",
+   "D": "Lifestyle",
+   "E": "Political system"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The Lalonde Report (Canada, 1974) described four health fields: lifestyle, environment, human biology and health care organisation, and concluded that lifestyle has the largest impact on health.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01161"
+  ],
+  "stem": "C.E.A. Winslow's definition of public health, \"the science and art of preventing disease, prolonging life and promoting health\", achieves these goals through which of the following?",
+  "options": {
+   "A": "Individual patient care and surgery",
+   "B": "Organised community efforts",
+   "C": "Development of new pharmaceuticals",
+   "D": "Hospital-based curative services",
+   "E": "Genetic engineering"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Winslow (1920) stated that public health works through organised community efforts such as sanitation, control of communicable infections, health education and organisation of medical services.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01333"
+  ],
+  "stem": "Which of the following best describes the core principle of Community Medicine, distinguishing it from Clinical Medicine?",
+  "options": {
+   "A": "Focuses on the diagnosis and treatment of disease in the individual",
+   "B": "Focuses on the diagnosis and prevention of disease in the community",
+   "C": "Primarily involves conducting advanced surgical procedures",
+   "D": "Solely deals with curative care in a hospital setting",
+   "E": "Focuses only on laboratory research on pathogens"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Community medicine takes the community as its patient: community diagnosis, prevention and health promotion. Diagnosis and treatment of the individual is clinical medicine.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01692"
+  ],
+  "stem": "Which Sustainable Development Goal is specific to health, \"ensure healthy lives and promote well-being for all at all ages\"?",
+  "options": {
+   "A": "1st",
+   "B": "2nd",
+   "C": "3rd",
+   "D": "4th",
+   "E": "5th"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "SDG 3 is the health goal. SDG 1 is no poverty, 2 zero hunger, 4 quality education and 5 gender equality.",
+  "key_note": "Options D and E (and 2nd) written by reviewer; the source had three options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01695",
+   "C00622",
+   "C00908"
+  ],
+  "stem": "\"Health for All by 2000 AD\" means attainment of a level of health that will permit people to:",
+  "options": {
+   "A": "Be devoid of disease in future",
+   "B": "Lead a socially and economically productive life",
+   "C": "Lead an economically productive life only",
+   "D": "Be free of all disability",
+   "E": "Have access to specialist hospital care"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The Health for All goal (Alma-Ata, 1978) was a level of health that permits every person to lead a socially and economically productive life. Economic productivity alone leaves out the social part.",
+  "key_note": "The source paper marked C (economically productive life); correct is B: the WHO wording is socially and economically productive. Options D and E written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00620"
+  ],
+  "stem": "The first true epidemiologist, known as the Father of Medicine, who wrote the book \"Airs, Waters and Places\" is:",
+  "options": {
+   "A": "John Snow",
+   "B": "Hippocrates",
+   "C": "James Lind",
+   "D": "Joseph Lister",
+   "E": "William Farr"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Hippocrates related disease to environment and lifestyle in \"Airs, Waters and Places\" and is called the Father of Medicine and the first epidemiologist.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01528"
+  ],
+  "stem": "Smallpox vaccine was the first vaccine to be discovered, and smallpox is the first and only human disease to be eradicated. Smallpox vaccine was introduced in 1796 by:",
+  "options": {
+   "A": "Paul Ehrlich",
+   "B": "Robert Koch",
+   "C": "Louis Pasteur",
+   "D": "Edward Jenner",
+   "E": "William Farr"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Edward Jenner showed in 1796 that inoculation with cowpox protected against smallpox. Pasteur later developed rabies and anthrax vaccines.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01694"
+  ],
+  "stem": "Germ theory of disease was given by:",
+  "options": {
+   "A": "Robert Koch",
+   "B": "Louis Pasteur",
+   "C": "Ronald Ross",
+   "D": "Walter Reed",
+   "E": "Ambrose Pare"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Louis Pasteur established the germ theory, that specific microbes cause disease. Koch later proved specific agents (Koch's postulates), Ross worked on malaria and Reed on yellow fever.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00611",
+   "C00753"
+  ],
+  "stem": "James Lind's concept that citrus fruits can prevent scurvy is an example of:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Tertiary prevention",
+   "E": "Quaternary prevention"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Giving citrus fruit to sailors before scurvy appeared prevented the disease from occurring at all, which is primary prevention (specific protection by a nutritional measure).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00001"
+  ],
+  "stem": "Initiation of disease process in man is determined by:",
+  "options": {
+   "A": "Entry of agent in host",
+   "B": "Presence of agent in environment",
+   "C": "Presence of host in environment",
+   "D": "Presence of agent and host in environment",
+   "E": "Interaction of agent, host and environment"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "In the prepathogenesis phase agent, host and environment exist separately; disease begins only when the three interact (the epidemiological triad).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01501"
+  ],
+  "stem": "A 3-year-old child presents with night blindness. On examination the conjunctiva is dry and corneal haziness is seen. There is no history of any other disease or injury. The likely agent type is:",
+  "options": {
+   "A": "Physical",
+   "B": "Chemical",
+   "C": "Nutritional",
+   "D": "Hormonal",
+   "E": "Immunological"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Night blindness, conjunctival xerosis and corneal haziness are features of vitamin A deficiency, so the agent is nutritional (deficiency of a nutrient).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01529"
+  ],
+  "stem": "The web of causation was devised for chronic diseases but can also be applied to communicable diseases because of multifactorial causation. The theory of web of causation was given by:",
+  "options": {
+   "A": "MacMahon and Pugh",
+   "B": "Pettenkofer",
+   "C": "John Snow",
+   "D": "Louis Pasteur",
+   "E": "William Farr"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "MacMahon and Pugh proposed the web of causation, in which a disease results from many interrelated factors rather than a single cause.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00017"
+  ],
+  "stem": "The branch of science which deals with the relationship between organisms and their environment is:",
+  "options": {
+   "A": "Ergonomics",
+   "B": "Social physiology",
+   "C": "Ecology",
+   "D": "Social pathology",
+   "E": "Social therapy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Ecology is the study of relationships between living organisms and their environment. Ergonomics fits the job to the worker.",
+  "key_note": "Stem lightly reworded (source said branch of sociology).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01159"
+  ],
+  "stem": "Which model of health emphasises harmony between man and environment?",
+  "options": {
+   "A": "Ecological model",
+   "B": "Biomedical model",
+   "C": "Psychosocial model",
+   "D": "Holistic model",
+   "E": "Wellness model"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The ecological concept views health as a dynamic equilibrium (harmony) between man and his environment. The biomedical model sees health only as absence of disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00422"
+  ],
+  "stem": "A man with a family history of diabetes is exposed to environmental risk factors. What characterises the prepathogenesis stage of disease?",
+  "options": {
+   "A": "Clinical symptoms are evident",
+   "B": "Biological markers are detectable",
+   "C": "Exposure to the causal agent",
+   "D": "Occurrence of complications",
+   "E": "Immune response is activated"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In the prepathogenesis phase man is not yet affected by disease but is exposed to the agent or risk factors. Detectable markers and symptoms belong to the pathogenesis phase.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01158"
+  ],
+  "stem": "The natural history of disease begins with the:",
+  "options": {
+   "A": "Stage of susceptibility",
+   "B": "Stage of exposure",
+   "C": "Stage of disease",
+   "D": "Stage of recovery",
+   "E": "Stage of disability"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Natural history begins before man is involved, in the prepathogenesis period, which is the stage of susceptibility. It then passes through presymptomatic and clinical stages to recovery, disability or death.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01156"
+  ],
+  "stem": "A person with raised blood sugar but no symptoms is at which stage of disease?",
+  "options": {
+   "A": "Subclinical stage",
+   "B": "Clinical stage",
+   "C": "Susceptibility stage",
+   "D": "Recovery stage",
+   "E": "Disability stage"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Pathological change detectable by tests without symptoms is the subclinical (presymptomatic) stage, the part of the iceberg below the surface.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00006"
+  ],
+  "stem": "Graphic representation of variations in the manifestations of disease is called:",
+  "options": {
+   "A": "Spectrum of disease",
+   "B": "Natural history of disease",
+   "C": "Epidemiological history",
+   "D": "Disease ecology",
+   "E": "Incidence of disease"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The spectrum of disease is the graded range of manifestations from subclinical to severe and fatal. Natural history is the course of disease over time without intervention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01691",
+   "C01697",
+   "C01722",
+   "C01252",
+   "C00631",
+   "C00948"
+  ],
+  "stem": "Which one of the following represents the tip of the iceberg of disease?",
+  "options": {
+   "A": "Diagnosed cases under treatment",
+   "B": "Undiagnosed cases",
+   "C": "Presymptomatic cases",
+   "D": "Carriers",
+   "E": "Subclinical cases"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The visible tip of the iceberg is the clinical cases that the physician sees and treats. Undiagnosed, presymptomatic, subclinical cases and carriers form the hidden submerged part.",
+  "key_note": "Options combined from two source variants that each had three options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01714"
+  ],
+  "stem": "Prevention of the emergence or development of risk factors is a type of:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Health promotion",
+   "C": "Primary prevention",
+   "D": "Screening",
+   "E": "Secondary prevention"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Primordial prevention prevents risk factors from appearing in a population, e.g. discouraging children from adopting harmful lifestyles. Primary prevention acts once risk factors are present.",
+  "key_note": "One paper copy showed C (Primary prevention) in bold while A was highlighted; correct is A.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00421",
+   "C00951"
+  ],
+  "stem": "To control the rising incidence of non-communicable diseases, legislation on tobacco control is adopted to prevent the onset of the risk behaviour. This prevention will be:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Health promotion",
+   "C": "Specific protection",
+   "D": "Disability limitation",
+   "E": "Rehabilitation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Preventing the emergence of a risk behaviour (smoking) in the population is primordial prevention. Specific protection targets a particular disease agent, e.g. immunisation.",
+  "key_note": "One paper key ticked C (Specific protection); correct is A: preventing the risk factor itself from emerging is primordial prevention.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00618"
+  ],
+  "stem": "Intervention in the prepathogenesis phase of disease is:",
+  "options": {
+   "A": "Health promotion",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Specific protection",
+   "E": "Tertiary prevention"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Primary prevention is action taken before the onset of disease, in the prepathogenesis phase. Health promotion and specific protection are its two modes, so primary prevention is the best overall answer.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01160"
+  ],
+  "stem": "Health promotion is part of which level of prevention?",
+  "options": {
+   "A": "Primary prevention",
+   "B": "Secondary prevention",
+   "C": "Tertiary prevention",
+   "D": "Primordial prevention",
+   "E": "Quaternary prevention"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Primary prevention has two modes of intervention: health promotion and specific protection.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00016"
+  ],
+  "stem": "A 50-year-old obese man who is a heavy smoker visits his physician, concerned about heart disease because of a strong family history. The doctor advises regular exercise and stopping smoking. This strategy is:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Disability prevention",
+   "E": "Tertiary prevention"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The risk factors (obesity, smoking) are already present but disease has not occurred, so modifying them is primary prevention. Primordial prevention would stop the risk factors from appearing at all.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01145"
+  ],
+  "stem": "Educating people to reduce salt intake to prevent hypertension is an example of:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Tertiary prevention",
+   "E": "Quaternary prevention"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "High salt intake is an existing risk factor, and reducing it through health education is listed under primary prevention (population strategy) of hypertension. Primordial prevention aims to stop such risk factors from emerging in the first place.",
+  "key_note": "The source key gave A (Primordial prevention); correct is B: salt reduction is listed under primary prevention (population strategy) of hypertension in Excel and Park.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01142"
+  ],
+  "stem": "Administering oral polio vaccine to children is an example of which level of prevention?",
+  "options": {
+   "A": "Primary prevention",
+   "B": "Secondary prevention",
+   "C": "Tertiary prevention",
+   "D": "Primordial prevention",
+   "E": "Rehabilitation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Immunisation is specific protection, a mode of primary prevention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01021"
+  ],
+  "stem": "Prophylactic administration of vitamin K to breastfed babies is an example of:",
+  "options": {
+   "A": "Health promotion",
+   "B": "Treatment",
+   "C": "Specific protection",
+   "D": "Rehabilitation",
+   "E": "Primordial prevention"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Vitamin K at birth protects against one specific condition, haemorrhagic disease of the newborn, so it is specific protection. Health promotion is general and not disease-specific.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01698"
+  ],
+  "stem": "In an area with fluoride-rich water, defluoridation of water is which level of prevention?",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Tertiary prevention",
+   "E": "Disability limitation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Removing excess fluoride stops fluorosis from ever occurring, which is primary prevention (specific protection against an environmental hazard).",
+  "key_note": "Options rewritten by reviewer; the source had three options (Primary, Secondary, Specific).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01289"
+  ],
+  "stem": "A construction company introduces regular health check-ups, protective gear and ventilation systems to reduce worker exposure to dust. Which level of prevention is mainly being applied?",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Tertiary prevention",
+   "E": "Quaternary prevention"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Protective gear and ventilation remove exposure before disease occurs, which is primary prevention (specific protection). The check-ups add a secondary element, but the main thrust is primary.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00952"
+  ],
+  "stem": "Antenatal service for detection of diseases which may lead to complications in pregnancy is an example of:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Disability limitation",
+   "E": "Rehabilitation"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Detecting an existing disease early so that it can be treated before complications develop is early diagnosis and prompt treatment, i.e. secondary prevention.",
+  "key_note": "The source paper ticked B (Primary prevention); correct is C: the stem describes detection of existing disease, which is early diagnosis (secondary prevention).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01143"
+  ],
+  "stem": "Screening for hypertension in adults is an example of:",
+  "options": {
+   "A": "Secondary prevention",
+   "B": "Primary prevention",
+   "C": "Tertiary prevention",
+   "D": "Primordial prevention",
+   "E": "Health promotion"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Screening aims at early diagnosis and prompt treatment, which is secondary prevention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01677"
+  ],
+  "stem": "On mammography, a woman was found to have early-stage breast cancer and a total mastectomy was performed. This is an example of:",
+  "options": {
+   "A": "Health promotion",
+   "B": "Specific protection",
+   "C": "Early diagnosis and treatment",
+   "D": "Disability limitation",
+   "E": "Medical rehabilitation"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Detecting cancer at an early stage and treating it promptly is early diagnosis and treatment (secondary prevention). Disability limitation applies once disease is advanced.",
+  "key_note": "Options A and C lightly completed (source: Health Protection, Early Diagnosis).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01146"
+  ],
+  "stem": "Chemotherapy for tuberculosis is classified as:",
+  "options": {
+   "A": "Tertiary prevention",
+   "B": "Secondary prevention",
+   "C": "Primary prevention",
+   "D": "Primordial prevention",
+   "E": "Health promotion"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Treating active TB is early diagnosis and prompt treatment (secondary prevention) for the patient; it also cuts transmission, acting as primary prevention for the community. BCG or preventive isoniazid would be primary prevention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00032"
+  ],
+  "stem": "Most appropriate for tertiary level prevention:",
+  "options": {
+   "A": "Health promotion",
+   "B": "Chemoprophylaxis",
+   "C": "Early diagnosis",
+   "D": "Health education",
+   "E": "Rehabilitation"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Tertiary prevention is achieved by disability limitation and rehabilitation. Health promotion and chemoprophylaxis are primary, and early diagnosis is secondary.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01144"
+  ],
+  "stem": "Rehabilitation of a stroke patient falls under which level of prevention?",
+  "options": {
+   "A": "Tertiary prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Primordial prevention",
+   "E": "Environmental prevention"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Rehabilitation restores function and limits the effect of established disability, which is tertiary prevention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00551"
+  ],
+  "stem": "A child who has lost his hands is unable to do routine work and perform activities in the manner or within the range considered normal. This is known as:",
+  "options": {
+   "A": "Handicap",
+   "B": "Disability",
+   "C": "Impairment",
+   "D": "Rehabilitation",
+   "E": "Disease limitation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Disability is any restriction or lack of ability to perform an activity in the manner or within the range considered normal. Loss of the hands is the impairment; the resulting social disadvantage would be handicap.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00019",
+   "C01648"
+  ],
+  "stem": "A person who is unable to get a job as a result of defective vision is an example of:",
+  "options": {
+   "A": "Impairment",
+   "B": "Disability",
+   "C": "Handicap",
+   "D": "Rehabilitation",
+   "E": "Infirmity"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Handicap is the social disadvantage resulting from an impairment or disability that prevents fulfilment of a normal role, such as employment. Defective vision itself is the impairment.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00754",
+   "C00595",
+   "C00977"
+  ],
+  "stem": "Eradication is termination of all transmission of infection by extermination of the infectious agent. WHO declared global eradication of smallpox in:",
+  "options": {
+   "A": "March 1978",
+   "B": "May 1980",
+   "C": "July 1982",
+   "D": "September 1984",
+   "E": "November 1986"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The last natural case was in Somalia in 1977, the eradication was certified in December 1979, and the World Health Assembly formally declared it in May 1980.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00507",
+   "C01690"
+  ],
+  "stem": "An epidemiologist wants to study the natural course of a disease as it evolves without any intervention. This is known as:",
+  "options": {
+   "A": "Spectrum of disease",
+   "B": "Natural history of disease",
+   "C": "Clinical features of disease",
+   "D": "Epidemiology of disease",
+   "E": "Surveillance of disease"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Natural history of disease is the way a disease evolves over time, from the prepathogenesis phase to recovery, disability or death, in the absence of treatment or prevention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00666"
+  ],
+  "stem": "The phase of pathogenesis in the natural history of disease starts when:",
+  "options": {
+   "A": "Agent, host and environment interact",
+   "B": "The disease agent enters the human host",
+   "C": "Signs and symptoms appear",
+   "D": "The patient recovers",
+   "E": "Death occurs"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Prepathogenesis is the period before the agent enters man, while agent, host and environment interact; the pathogenesis phase begins with entry of the agent into the human host.",
+  "key_note": "One copy was not marked; the marked copy gives entry of the agent into the host.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00514"
+  ],
+  "stem": "According to traffic safety rules every motorcyclist should wear a helmet. This rule falls in:",
+  "options": {
+   "A": "Primordial level of prevention",
+   "B": "Primary level of prevention",
+   "C": "Secondary level of prevention",
+   "D": "Tertiary level of prevention",
+   "E": "Quaternary level of prevention"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A helmet is specific protection against head injury given before injury occurs, which is primary prevention. Primordial prevention aims to stop risk factors from arising in the first place.",
+  "key_note": "One paper marked A (Primordial) in red text with B also highlighted; correct is B: helmet use is specific protection, a primary prevention measure.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00663"
+  ],
+  "stem": "A doctor advised a 40-year-old woman to have mammography each year. This advice refers to:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Tertiary prevention",
+   "E": "Health protection"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Mammography is screening for early diagnosis of breast cancer, and early diagnosis with prompt treatment is secondary prevention.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00519"
+  ],
+  "stem": "A 55-year-old hypertensive man was admitted with a stroke. After treatment he recovered but could not move his right lower limb, and he was advised physiotherapy. This type of assistance is:",
+  "options": {
+   "A": "Health promotion",
+   "B": "Specific protection",
+   "C": "Disability limitation",
+   "D": "Rehabilitation",
+   "E": "Primary prevention"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Rehabilitation restores the person with a residual disability to the highest possible level of function, e.g. physiotherapy after a stroke. Disability limitation is treatment during the illness to prevent progression to disability.",
+  "key_note": "One copy also had a circle on C (Disability limitation); correct is D: physiotherapy for an established residual deficit is rehabilitation.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00348"
+  ],
+  "stem": "WHO has worked for a long time on poliomyelitis to remove this disease from the face of the earth. Which term best describes such a programme?",
+  "options": {
+   "A": "Disease control",
+   "B": "Disease elimination",
+   "C": "Disease surveillance",
+   "D": "Disease prevention",
+   "E": "Disease eradication"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Eradication means termination of all transmission of infection by extermination of the agent worldwide; so far only smallpox has been eradicated, and polio is the next target.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00340"
+  ],
+  "stem": "Many health organisations have worked for a long time on tuberculosis to remove the disease from large geographical areas. Which term best describes such programmes?",
+  "options": {
+   "A": "Disease control",
+   "B": "Disease elimination",
+   "C": "Disease surveillance",
+   "D": "Disease prevention",
+   "E": "Disease eradication"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Elimination is interruption of transmission of a disease from a large geographical region or area, whereas eradication means removal of the infection from the whole world.",
+  "key_note": "The paper key (typed overlay and pen circle) marked E (Eradication); correct is B: removal from large geographical areas is elimination, eradication is worldwide.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01512"
+  ],
+  "stem": "The definition 'the art and science of health promotion, disease prevention, disability limitation and rehabilitation' refers to:",
+  "options": {
+   "A": "Community medicine",
+   "B": "Family medicine",
+   "C": "Preventive medicine",
+   "D": "Social medicine",
+   "E": "Public health"
+  },
+  "answer": "C",
+  "explanation": "Modern preventive medicine has widened to cover all levels of prevention: health promotion, specific protection, disability limitation and rehabilitation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01612"
+  ],
+  "stem": "A woman brings her child to hospital with Down syndrome (mongolism). Which agent factor is responsible for this disease?",
+  "options": {
+   "A": "Bacteria",
+   "B": "Virus",
+   "C": "Nutritional factor",
+   "D": "Hormonal factor",
+   "E": "Chromosomal factor"
+  },
+  "answer": "E",
+  "explanation": "Down syndrome is due to trisomy 21, a genetic (chromosomal) agent factor. In the epidemiological triad, agents include biological, nutritional, physical, chemical and genetic factors.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00277"
+  ],
+  "stem": "The change of emphasis from 'health care for the people' to 'health care by the people' is an example of:",
+  "options": {
+   "A": "Individual responsibility",
+   "B": "Self-care in health",
+   "C": "Community responsibility",
+   "D": "State responsibility",
+   "E": "International responsibility"
+  },
+  "answer": "C",
+  "explanation": "Health care by the people means community involvement and participation, the essence of community responsibility for health under primary health care.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01676"
+  ],
+  "stem": "Iodised salt is recommended instead of common salt in populations where the soil is iodine deficient. This is an example of:",
+  "options": {
+   "A": "Health promotion",
+   "B": "Specific protection",
+   "C": "Prompt treatment",
+   "D": "Disability limitation",
+   "E": "Rehabilitation"
+  },
+  "answer": "B",
+  "explanation": "Iodisation of salt targets one specific disease (iodine deficiency disorders), so it is specific protection, a mode of primary prevention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01693"
+  ],
+  "stem": "'Father of public health' refers to:",
+  "options": {
+   "A": "John Snow",
+   "B": "Louis Pasteur",
+   "C": "Hippocrates",
+   "D": "Samuel Hahnemann",
+   "E": "Donald Acheson"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Of the people listed, John Snow, who traced the 1854 London cholera outbreak to the Broad Street pump, is honoured as a father of public health and epidemiology. Hippocrates is the father of medicine and Hahnemann founded homoeopathy.",
+  "key_note": "Park and Excel give 'Cholera' as the answer when it is offered as an option; among these options John Snow is the best answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01687"
+  ],
+  "stem": "Immunization is an example of:",
+  "options": {
+   "A": "Health promotion",
+   "B": "Specific protection",
+   "C": "Early diagnosis and treatment",
+   "D": "Disability limitation",
+   "E": "Rehabilitation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Immunization is a specific protection measure under primary prevention, as it protects against a particular disease. Health promotion is non-specific (e.g. health education, nutrition).",
+  "key_note": "Source showed only 3 options; D and E added by reviewer.",
+  "figure": ""
+ }
+]

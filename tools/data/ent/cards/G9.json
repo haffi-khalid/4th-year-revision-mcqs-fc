@@ -1,0 +1,54 @@
+[
+ {
+  "id": "G9-f1",
+  "f": "Which neurotransmitter is most important in migraine?",
+  "a": "Serotonin (5-HT)",
+  "w": "Triptans act as 5-HT1B/1D agonists to abort attacks.",
+  "h": "",
+  "x": "CGRP is a newer drug target but serotonin is the standard answer.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "G9-1"
+  ]
+ },
+ {
+  "id": "G9-f2",
+  "f": "Which drug best aborts a severe acute migraine attack?",
+  "a": "Sumatriptan",
+  "w": "It is a 5-HT1B/1D agonist.",
+  "h": "",
+  "x": "Valproate, beta blockers, topiramate and calcium channel blockers are prophylactic.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "G9-2"
+  ]
+ },
+ {
+  "id": "G9-f3",
+  "f": "Hutchinson teeth are a sign of what?",
+  "a": "Congenital syphilis",
+  "w": "Notched peg-shaped upper central incisors; part of Hutchinson's triad with interstitial keratitis and sensorineural deafness.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "G9-3"
+  ]
+ },
+ {
+  "id": "G9-f4",
+  "f": "Which test monitors warfarin therapy?",
+  "a": "Prothrombin time (INR)",
+  "w": "Warfarin blocks vitamin K dependent factors II, VII, IX and X; factor VII has the shortest half-life.",
+  "h": "",
+  "x": "APTT monitors unfractionated heparin.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "G9-4"
+  ]
+ }
+]

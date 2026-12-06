@@ -1,0 +1,587 @@
+[
+ {
+  "cids": [
+   "C00580",
+   "C01431"
+  ],
+  "stem": "The most common site of squamous cell carcinoma of the larynx is the:",
+  "options": {
+   "A": "Glottis",
+   "B": "Subglottis",
+   "C": "Supraglottis",
+   "D": "Epiglottis",
+   "E": "Arytenoids"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "In the vast majority of cases laryngeal cancer arises in the glottis; supraglottic is less frequent and subglottic only 1-2%.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01572"
+  ],
+  "stem": "A 60-year-old man has a growth on the right true vocal cord which on histopathology is squamous cell carcinoma. What is the most common site of origin of this tumour on the vocal cord?",
+  "options": {
+   "A": "Anterior half of the vocal cord",
+   "B": "Middle part of the vocal cord",
+   "C": "Posterior commissure",
+   "D": "Posterior half of the vocal cord",
+   "E": "Anterior commissure"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Glottic cancer most often arises from the free edge and upper surface of the cord in its anterior and middle thirds, that is mainly its anterior half; it may then spread to the anterior commissure.",
+  "key_note": "The paper key marked the middle part of the cord; Dhingra gives the anterior and middle thirds, which the anterior half option describes best (the middle part lies within this zone, so the item is imperfect).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01366"
+  ],
+  "stem": "The commonest malignant tumour in ENT (head and neck) is:",
+  "options": {
+   "A": "Squamous cell carcinoma",
+   "B": "Basal cell carcinoma",
+   "C": "Adenoid cystic carcinoma",
+   "D": "Adenocarcinoma",
+   "E": "Sarcoma"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The upper aerodigestive tract is lined by squamous epithelium, so squamous cell carcinoma accounts for about 90% of head and neck malignancy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01432"
+  ],
+  "stem": "Which of the following factors is NOT implicated in the causation of laryngeal carcinoma?",
+  "options": {
+   "A": "Cigarette smoking",
+   "B": "Alcohol",
+   "C": "Asbestos",
+   "D": "Radiation exposure",
+   "E": "Professional voice use"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Smoking, alcohol, asbestos and previous irradiation predispose to laryngeal cancer; voice use causes nodules and polyps, not cancer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01365"
+  ],
+  "stem": "Regarding carcinoma of the larynx, which statement is most appropriate?",
+  "options": {
+   "A": "It is commoner in women",
+   "B": "It may present with airway obstruction",
+   "C": "Histology is usually adenocarcinoma",
+   "D": "It is cured by chemotherapy",
+   "E": "Prognosis is poor for glottic carcinoma"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Enlarging growths, oedema or cord fixation cause stridor and laryngeal obstruction; it is commoner in men, usually squamous, and glottic cancer has the best prognosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01239",
+   "C01512"
+  ],
+  "stem": "The most common and earliest manifestation of carcinoma of the glottis is:",
+  "options": {
+   "A": "Hoarseness",
+   "B": "Haemoptysis",
+   "C": "Palpable cervical lymph nodes",
+   "D": "Stridor",
+   "E": "Dysphagia"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Even a small cord lesion disturbs vibration, so hoarseness appears early and glottic cancer is detected early.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01358"
+  ],
+  "stem": "Hoarseness of voice is an early feature of:",
+  "options": {
+   "A": "Bilateral recurrent laryngeal nerve paralysis",
+   "B": "Papilloma of the epiglottis",
+   "C": "Carcinoma of the pharynx",
+   "D": "Carcinoma of the glottis",
+   "E": "Carcinoma of the false vocal cords"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Glottic cancer involves the vibrating cord, so hoarseness is early; in bilateral recurrent nerve palsy the cords lie near the midline and the voice is often good, while supraglottic tumours cause hoarseness only late.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01368"
+  ],
+  "stem": "The presentation of squamous cell carcinoma of the larynx includes:",
+  "options": {
+   "A": "Non-healing ulcer",
+   "B": "Laryngeal spasm",
+   "C": "Stridor",
+   "D": "Dysphagia",
+   "E": "Wheezing"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Laryngeal squamous carcinoma typically appears as a non-healing ulcer or growth on the cord; hoarseness is the common early symptom.",
+  "key_note": "Flawed item: stridor and dysphagia also occur in advanced laryngeal cancer; the paper key A (non-healing ulcer, the classic description of squamous carcinoma) is kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01475"
+  ],
+  "stem": "Squamous cell carcinoma of the larynx can spread to regional lymph nodes. In which of the following is nodal metastasis usually late?",
+  "options": {
+   "A": "Supraglottic carcinoma",
+   "B": "Glottic carcinoma",
+   "C": "Subglottic carcinoma",
+   "D": "Transglottic carcinoma",
+   "E": "Hypopharyngeal carcinoma"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The vocal cords have very few lymphatics, so nodal metastasis is practically never seen in cordal lesions; supraglottic and hypopharyngeal cancers spread to nodes early.",
+  "key_note": "The paper key marked E (hypopharyngeal carcinoma); correct is B: hypopharyngeal cancer metastasises early, while glottic cancer has late nodal spread (Dhingra).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01434"
+  ],
+  "stem": "Lymphatic metastasis from squamous cell carcinoma of the larynx primarily involves which group of lymph nodes (of those listed)?",
+  "options": {
+   "A": "Pretracheal and paratracheal nodes",
+   "B": "Submental and submandibular nodes",
+   "C": "Mediastinal nodes",
+   "D": "Posterior triangle nodes",
+   "E": "Parotid and preauricular nodes"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Of the options, the pre- and paratracheal (level VI) nodes drain the larynx, especially glottic and subglottic tumours; supraglottic cancer spreads mainly to the upper and middle deep jugular nodes, which are not listed.",
+  "key_note": "Imperfect item: the commonest nodal spread of laryngeal cancer overall is to the deep jugular chain (levels II-III), not listed; paper key A is the best option given.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01435"
+  ],
+  "stem": "Which of the following carcinomas of the larynx does not metastasise?",
+  "options": {
+   "A": "Squamous cell carcinoma",
+   "B": "Verrucous carcinoma",
+   "C": "Transitional cell carcinoma",
+   "D": "Large cell tumour",
+   "E": "Small cell tumour"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Verrucous carcinoma is a well-differentiated, locally invasive variant of squamous carcinoma that practically never metastasises.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01433"
+  ],
+  "stem": "A malignant laryngeal tumour with vocal cord fixation is staged as:",
+  "options": {
+   "A": "T1",
+   "B": "T2",
+   "C": "T3",
+   "D": "N2",
+   "E": "T4"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Vocal cord fixation with tumour still confined to the larynx makes it T3; T2 has only impaired mobility and T4 extends beyond the larynx or through cartilage.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02074"
+  ],
+  "stem": "In TNM staging of laryngeal cancer, what constitutes a T3 glottic tumour?",
+  "options": {
+   "A": "Tumour involving the subglottis",
+   "B": "Tumour limited to the vocal cord(s) with normal mobility",
+   "C": "Tumour limited to the larynx with vocal cord fixation",
+   "D": "Tumour invading through the thyroid cartilage",
+   "E": "Tumour invading the prevertebral space"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "T3 glottic cancer is confined to the larynx with a fixed cord (or paraglottic space or inner cortex thyroid cartilage invasion); T1 has normal mobility and invasion through cartilage is T4.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01367"
+  ],
+  "stem": "A patient has squamous cell carcinoma of the larynx staged T2 N0 M1. Which statement about this tumour is correct?",
+  "options": {
+   "A": "The tumour has spread locally beyond the larynx",
+   "B": "Metastases are present in cervical lymph nodes",
+   "C": "Distant (systemic) metastases are present",
+   "D": "Curative total laryngectomy is the treatment of choice",
+   "E": "The tumour is confined to one subsite with normal cord mobility"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "M1 means distant metastasis; T2 means extension to an adjacent subsite or impaired cord mobility, N0 means no nodes, and spread beyond the larynx would be T4. Laryngectomy is contraindicated when there are distant metastases.",
+  "key_note": "Source was a select-three extended matching item (paper marked 'two sites of larynx' and 'spread beyond the larynx'); rewritten by reviewer as single best answer. Spread beyond the larynx is T4, not T2.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00041",
+   "C00579",
+   "C01543"
+  ],
+  "stem": "A 71-year-old man has hoarseness for 6 months and breathing difficulty for 1 month. He has smoked at least 20 cigarettes a day for many years. The left vocal cord is fixed with an exophytic lesion. The neck is normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Chronic laryngitis",
+   "B": "Laryngeal carcinoma",
+   "C": "Laryngeal papilloma",
+   "D": "Laryngeal tuberculosis",
+   "E": "Vocal cord polyp"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "An exophytic growth with a fixed cord in an elderly heavy smoker is carcinoma until proved otherwise; fixation means invasion of the thyroarytenoid muscle (T3).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00228"
+  ],
+  "stem": "A 70-year-old man, a chain smoker for 50 years, has hoarseness for 6 months. He has now developed respiratory distress and stridor for 2 days. What is the most likely cause?",
+  "options": {
+   "A": "Vocal cord carcinoma",
+   "B": "Vocal cord polyp",
+   "C": "Foreign body in the tracheobronchial tree",
+   "D": "Ludwig's angina",
+   "E": "Vocal cord paralysis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Progressive hoarseness followed by stridor in an elderly heavy smoker indicates a growing glottic carcinoma narrowing the airway.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00503"
+  ],
+  "stem": "A 50-year-old man who smokes 20 cigarettes a day has a 2-month history of hoarseness and dyspnoea. A mass is palpable in the right side of the neck at level III. What is the diagnosis?",
+  "options": {
+   "A": "Carcinoma of larynx",
+   "B": "Intubation granuloma",
+   "C": "Thyrotoxicosis",
+   "D": "Vocal cord nodules",
+   "E": "Vocal cord polyp"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Hoarseness and dyspnoea with a level III (middle jugular) node in a smoker indicates laryngeal cancer with nodal spread.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00517"
+  ],
+  "stem": "A 40-year-old smoker develops persistent hoarseness and a growth is seen on the right vocal cord. What is the diagnosis?",
+  "options": {
+   "A": "Vocal cord nodule",
+   "B": "Vocal cord polyp",
+   "C": "Carcinoma larynx",
+   "D": "Papilloma larynx",
+   "E": "Leukoplakia"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A unilateral growth with persistent hoarseness in a smoker must be treated as carcinoma until biopsy proves otherwise.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01576"
+  ],
+  "stem": "A 40-year-old smoker has a 1-year history of hoarseness and dysphagia for 2 months. What is the most likely diagnosis?",
+  "options": {
+   "A": "Vocal nodule",
+   "B": "Cancer larynx",
+   "C": "Recurrent laryngeal nerve palsy",
+   "D": "Acute laryngitis",
+   "E": "Vocal polyp"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Long-standing hoarseness in a smoker with recent dysphagia suggests laryngeal cancer spreading to the supraglottis or hypopharynx.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01364"
+  ],
+  "stem": "A 50-year-old singer who smokes 30 cigarettes a day has hoarseness for the last 20 days. Which condition must you rule out first?",
+  "options": {
+   "A": "Singer's nodes",
+   "B": "Carcinoma larynx",
+   "C": "Vocal cord papilloma",
+   "D": "Reinke's oedema",
+   "E": "Laryngitis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Any patient of cancer age with hoarseness for more than 3 weeks must have laryngeal examination to exclude cancer, especially a heavy smoker.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00575",
+   "C01548",
+   "C01584"
+  ],
+  "stem": "A 50-year-old smoker has had hoarseness for more than a month and has taken medicines without relief. What is the best next step?",
+  "options": {
+   "A": "Continue medical treatment and follow up",
+   "B": "Endoscopic laryngeal examination with biopsy of any lesion",
+   "C": "Voice rest and vocal rehabilitation",
+   "D": "No treatment, as it is self-limiting",
+   "E": "Total laryngectomy"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Persistent hoarseness beyond 3 weeks in a smoker of cancer age needs laryngoscopy (direct laryngoscopy and biopsy if a lesion is seen) to exclude carcinoma.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00207",
+   "C00432"
+  ],
+  "stem": "A 40-year-old male smoker has hoarseness for 3-4 months. Fibreoptic laryngoscopy shows a superficial white hyperkeratotic patch on the right vocal cord with normal cord mobility. What is the next step in management?",
+  "options": {
+   "A": "Barium swallow",
+   "B": "CT scan neck",
+   "C": "Direct laryngoscopy and excision biopsy",
+   "D": "MRI neck",
+   "E": "Voice rest"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Leukoplakia is precancerous and carcinoma in situ frequently supervenes, so the patch is stripped or excised under the microscope and sent for histology.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01625"
+  ],
+  "stem": "All of the following are investigations for laryngeal cancer EXCEPT:",
+  "options": {
+   "A": "Sputum for AFB",
+   "B": "Direct laryngoscopy",
+   "C": "Biopsy",
+   "D": "CT scan",
+   "E": "Indirect laryngoscopy"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Laryngeal cancer is assessed by laryngoscopy, biopsy and CT for extent; sputum for AFB is a test for tuberculosis.",
+  "key_note": "Option E added by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00230"
+  ],
+  "stem": "A malignant tumour of the larynx that is intrinsic in origin and has not involved the laryngeal cartilages is best treated by:",
+  "options": {
+   "A": "Irradiation",
+   "B": "Laryngofissure",
+   "C": "Total laryngectomy",
+   "D": "Total laryngectomy and radical neck dissection",
+   "E": "Radium needle implants"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Early intrinsic (cordal) cancers without cartilage invasion respond well to radiotherapy with preservation of voice; cartilage invasion makes radiotherapy unsuitable.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01723",
+   "C00504"
+  ],
+  "stem": "A 60-year-old heavy smoker has hoarseness for 7 weeks. There is a small exophytic growth the size of a maize grain in the middle of the right vocal cord. Both cords move freely and there are no neck nodes. Biopsy shows squamous cell carcinoma. What is the best treatment?",
+  "options": {
+   "A": "Radiotherapy alone",
+   "B": "Cordectomy",
+   "C": "Vertical hemilaryngectomy",
+   "D": "Total laryngectomy",
+   "E": "Chemotherapy"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "This is T1 N0 glottic cancer, for which radiotherapy is the treatment of choice; laser cordectomy is used if radiotherapy is refused or unavailable.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01487"
+  ],
+  "stem": "CO2 laser therapy is advised for a patient with squamous cell carcinoma of the larynx. In which of the following is this treatment most effective?",
+  "options": {
+   "A": "Early glottic carcinoma",
+   "B": "All stages of subglottic carcinoma",
+   "C": "Late supraglottic carcinoma",
+   "D": "Transglottic carcinoma",
+   "E": "All advanced-stage carcinoma"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Endoscopic CO2 laser excision suits small cancers of the mobile membranous cord (T1), with results equal to radiotherapy; transglottic cancers need total laryngectomy.",
+  "key_note": "The paper key marked D (transglottic carcinoma); correct is A, since transglottic cancers fixing the cord need total laryngectomy (Dhingra).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00379"
+  ],
+  "stem": "A 65-year-old man has hoarseness for 6 months and dyspnoea on exertion. There is an exophytic growth on the left vocal cord, which is immobile. Biopsy shows squamous cell carcinoma. What is the most appropriate treatment?",
+  "options": {
+   "A": "Microlaryngeal surgery",
+   "B": "Radiotherapy",
+   "C": "Total laryngectomy",
+   "D": "Tracheostomy alone",
+   "E": "Chemotherapy alone"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A fixed cord makes this T3, and Dhingra treats T3 and T4 glottic cancer by total laryngectomy (chemoradiation for organ preservation is an alternative in selected cases).",
+  "key_note": "Option E added by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01739"
+  ],
+  "stem": "Treatment of laryngeal carcinoma stage IVB is:",
+  "options": {
+   "A": "Partial laryngectomy",
+   "B": "Chemotherapy",
+   "C": "Palliative treatment",
+   "D": "Chemotherapy and partial laryngectomy",
+   "E": "Supraglottic laryngectomy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Stage IVB disease (unresectable T4b or massive N3 nodes) is not curable by partial surgery, so treatment is palliative, often with chemoradiation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01476",
+   "C01939"
+  ],
+  "stem": "After total laryngectomy for extensive carcinoma, which activities will the patient find difficult because the larynx has been removed?",
+  "options": {
+   "A": "Deep breathing, weight lifting and micturition",
+   "B": "Expiration, defecation and swallowing",
+   "C": "Inspiration, deep breathing and micturition",
+   "D": "Micturition, defecation and weight lifting",
+   "E": "Swallowing, defecation and quick breathing"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Without a larynx the glottis cannot close to fix the chest and raise intra-abdominal pressure, so straining for micturition, defecation and lifting becomes difficult.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02016"
+  ],
+  "stem": "A 60-year-old man with carcinoma larynx is planned for total laryngectomy and is worried about his voice afterwards. Which of these devices is used for voice rehabilitation after laryngectomy?",
+  "options": {
+   "A": "Electrolarynx",
+   "B": "Fibreoptic laryngoscope",
+   "C": "Balloon catheter",
+   "D": "Metallic tracheostomy tube",
+   "E": "Laryngeal mask airway"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Voice after laryngectomy is restored by oesophageal speech, an electrolarynx held against the neck, or a tracheo-oesophageal puncture with a voice prosthesis.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Source option E read 'Laryngeal prosthesis', which could mean a tracheo-oesophageal voice prosthesis (also correct), so it was replaced to leave one best answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02028"
+  ],
+  "stem": "A patient with T3N1M0 squamous cell carcinoma of the larynx undergoes total laryngectomy. Which structure vibrates to produce voice when he uses a tracheo-oesophageal puncture (TEP) prosthesis?",
+  "options": {
+   "A": "Cricothyroid",
+   "B": "Thyroarytenoid",
+   "C": "Pharyngeal constrictors (pharyngo-oesophageal segment)",
+   "D": "Sternohyoid",
+   "E": "Palatoglossus"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Lung air passes through the prosthesis into the oesophagus and vibrates the pharyngo-oesophageal segment (cricopharyngeus and lower constrictor), the new sound source.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01726"
+  ],
+  "stem": "A 35-year-old man who drinks alcohol, is a chain smoker and a non-professional singer has hoarseness for 4 months. IDL shows white patches on the vocal cords. Biopsy shows carcinoma in situ. What is the management of choice?",
+  "options": {
+   "A": "Total laryngectomy",
+   "B": "Radiotherapy",
+   "C": "Regular follow-up after complete stripping (peeling) of the cord",
+   "D": "Nothing further after stripping",
+   "E": "Chemotherapy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Carcinoma in situ is treated by endoscopic laser excision or stripping of the cord with histology; if only carcinoma in situ is confirmed, regular follow-up is needed, and radiotherapy is kept for invasive disease.",
+  "key_note": "",
+  "figure": ""
+ }
+]

@@ -1,0 +1,255 @@
+[
+ {
+  "cids": [
+   "C01451"
+  ],
+  "stem": "Regarding the pupil:",
+  "options": {
+   "A": "Sphincter pupillae is supplied by sympathetic fibres",
+   "B": "It has three intraocular muscles",
+   "C": "Dilator pupillae is supplied by sympathetic nerve fibres",
+   "D": "In third nerve palsy the pupil constricts",
+   "E": "In uveitis the pupil dilates"
+  },
+  "answer": "C",
+  "explanation": "The dilator pupillae is sympathetic and the sphincter pupillae is parasympathetic (via the third nerve), so third nerve palsy dilates the pupil and uveitis (iris inflammation) constricts it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00490"
+  ],
+  "stem": "The following are true about the pupillary reaction to light EXCEPT:",
+  "options": {
+   "A": "Secretion of acetylcholine is responsible for pupil dilatation",
+   "B": "Constriction of the pupil is mediated by nerve fibres travelling in the short ciliary nerves",
+   "C": "Dilatation of the pupil is mediated by nerve fibres travelling in the long ciliary nerves",
+   "D": "The sympathetic nerve innervates the dilator muscle",
+   "E": "The sympathetic nerve supply to the iris travels through the cavernous sinus"
+  },
+  "answer": "A",
+  "explanation": "Acetylcholine released by parasympathetic short ciliary nerves contracts the sphincter and constricts the pupil; dilatation is noradrenergic via sympathetic fibres that run with the internal carotid through the cavernous sinus and reach the eye in the long ciliary nerves.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00547"
+  ],
+  "stem": "The afferent limb of the pupillary light reflex is via:",
+  "options": {
+   "A": "CN III",
+   "B": "CN IV",
+   "C": "CN II",
+   "D": "CN VI"
+  },
+  "answer": "C",
+  "explanation": "The optic nerve (CN II) carries the afferent pupillary fibres to the pretectal nucleus; the oculomotor nerve (CN III) is the efferent limb to the sphincter pupillae.",
+  "key_note": "Paper key marked A (CN III); correct is C: CN III is the efferent limb, the afferent limb is the optic nerve.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00736",
+   "C01493"
+  ],
+  "stem": "Regarding the light reflex pathway:",
+  "options": {
+   "A": "Afferent fibres are carried by the oculomotor nerve",
+   "B": "Efferent fibres are carried by the optic nerve",
+   "C": "Fibres of the light reflex relay in the lateral geniculate body",
+   "D": "Fibres of the light reflex leave the optic tract to enter the pretectal nucleus",
+   "E": "Afferent fibres synapse directly in the Edinger-Westphal nucleus without a relay"
+  },
+  "answer": "D",
+  "explanation": "Pupillary fibres leave the optic tract before the lateral geniculate body and synapse in the pretectal nucleus, which then projects to both Edinger-Westphal nuclei. The efferent limb is the oculomotor nerve and ciliary ganglion.",
+  "key_note": "One copy circled C (relay in lateral geniculate body), and a variant asking where the fibres end was keyed E (optic tract); correct is D: Jatoi shows pupillary fibres leaving the optic tract to end in the pretectal nucleus. Option E duplicated B in the source and was rewritten by the reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01490"
+  ],
+  "stem": "Regarding the pupillary light reflex:",
+  "options": {
+   "A": "It is monosynaptic",
+   "B": "It synapses in the superior colliculus",
+   "C": "It is abolished by cocaine drops",
+   "D": "The direct and consensual responses to light are normally equal",
+   "E": "The pupillary light response is not present in the premature infant before 38 weeks' gestation"
+  },
+  "answer": "D",
+  "explanation": "Because each pretectal nucleus projects to both Edinger-Westphal nuclei, direct and consensual responses are equal. The reflex is polysynaptic, relays in the pretectal nucleus (not the superior colliculus) and appears from about 30 to 32 weeks' gestation; cocaine dilates the pupil without abolishing the reflex.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00571",
+   "C00587"
+  ],
+  "stem": "A relative afferent pupillary defect indicates:",
+  "options": {
+   "A": "Corneal ulcer",
+   "B": "Optic nerve pathology",
+   "C": "Cataract",
+   "D": "Dry eye"
+  },
+  "answer": "B",
+  "explanation": "An RAPD (Marcus Gunn pupil), shown by the swinging flashlight test, means asymmetrical afferent input, from unilateral optic nerve disease or extensive retinal disease. Media opacities such as cataract do not cause an RAPD.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00533"
+  ],
+  "stem": "A Marcus Gunn pupil (RAPD) is classically seen in:",
+  "options": {
+   "A": "Papilloedema",
+   "B": "Central retinal artery thrombosis",
+   "C": "Amblyopia",
+   "D": "Optic neuritis",
+   "E": "Optic atrophy"
+  },
+  "answer": "D",
+  "explanation": "Unilateral optic neuritis is the classic cause of a Marcus Gunn pupil. Papilloedema is bilateral with preserved early function, so it usually gives no RAPD.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00684"
+  ],
+  "stem": "A Marcus Gunn pupil is a sign of:",
+  "options": {
+   "A": "Amblyopia",
+   "B": "Bacterial keratitis",
+   "C": "Cataract",
+   "D": "Retinal detachment",
+   "E": "Anterior uveitis"
+  },
+  "answer": "D",
+  "explanation": "An RAPD (Marcus Gunn pupil) results from unilateral optic nerve disease or extensive retinal disease such as a large or total retinal detachment; amblyopia rarely gives more than a trace defect, and corneal, lens and anterior uveal disease do not reduce afferent input.",
+  "key_note": "Option C in the source was central retinal artery thrombosis, which also causes an RAPD (Jatoi lists both CRAO and retinal detachment), making two options correct; replaced by reviewer with cataract. Paper key D kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00531"
+  ],
+  "stem": "Small pupils are seen in:",
+  "options": {
+   "A": "Third nerve palsy",
+   "B": "Horner's syndrome",
+   "C": "Adie's syndrome",
+   "D": "None of the above",
+   "E": "All of the above"
+  },
+  "answer": "B",
+  "explanation": "Horner's syndrome causes miosis from loss of sympathetic supply to the dilator pupillae. Third nerve palsy and Adie's tonic pupil cause a dilated pupil.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00394"
+  ],
+  "stem": "A 5-year-old boy presents with drooping of the upper lid together with facial anhidrosis on the same side. The lesion that explains this presentation is likely to be located in which one of the following?",
+  "options": {
+   "A": "Midbrain",
+   "B": "Descending sympathetic pathway",
+   "C": "Posterior hypothalamus",
+   "D": "Superior cervical ganglion",
+   "E": "Pituitary gland"
+  },
+  "answer": "B",
+  "explanation": "Ptosis with ipsilateral facial anhidrosis is Horner's syndrome, caused by a lesion anywhere along the oculosympathetic pathway; facial anhidrosis points to a central or preganglionic lesion, before the sudomotor fibres to the face branch off with the external carotid artery.",
+  "key_note": "Superior cervical ganglion (D) is one possible site, but B is the best answer as it covers the whole sympathetic pathway that explains the syndrome.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00481"
+  ],
+  "stem": "Horner's syndrome is characterised by all of the following EXCEPT:",
+  "options": {
+   "A": "Absence of sweating",
+   "B": "Miosis",
+   "C": "Enophthalmos",
+   "D": "Ptosis",
+   "E": "Loss of accommodation"
+  },
+  "answer": "E",
+  "explanation": "Horner's syndrome gives ptosis, miosis, apparent enophthalmos and anhidrosis. Accommodation is parasympathetic (third nerve) and is unaffected.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00793"
+  ],
+  "stem": "Horner's syndrome includes all of the following EXCEPT:",
+  "options": {
+   "A": "Ptosis",
+   "B": "Proptosis",
+   "C": "Heterochromia iridis",
+   "D": "Miosis"
+  },
+  "answer": "B",
+  "explanation": "Horner's syndrome causes apparent enophthalmos, not proptosis, because the narrowed palpebral fissure makes the eye look sunken. Heterochromia occurs in congenital Horner's syndrome.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01492"
+  ],
+  "stem": "Which of the following is a feature of Horner's syndrome?",
+  "options": {
+   "A": "Mydriasis",
+   "B": "Increased sweating",
+   "C": "Hyperaesthesia",
+   "D": "Ptosis",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "Paralysis of the sympathetic Muller's muscle gives a mild (1 to 2 mm) ptosis; the pupil is small (miosis) and sweating is reduced.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00790"
+  ],
+  "stem": "A 40-year-old woman presents with reduced near vision in one eye a few days after a viral illness. She has a dilated pupil with light-near dissociation. The doctor reassures her and advises pilocarpine drops once or twice a day. The diagnosis is:",
+  "options": {
+   "A": "Argyll Robertson pupil",
+   "B": "Adie's pupil",
+   "C": "Marcus Gunn pupil",
+   "D": "Amaurotic pupil"
+  },
+  "answer": "B",
+  "explanation": "Adie's tonic pupil, from viral damage to the ciliary ganglion, is a unilateral dilated pupil in a young woman with a slow, tonic near response and impaired accommodation; it constricts with weak pilocarpine from denervation hypersensitivity. Argyll Robertson pupils are small, irregular and bilateral.",
+  "key_note": "One paper copy marked A (Argyll Robertson pupil); correct is B: a unilateral dilated pupil after a viral illness in a young woman is Adie's pupil.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01453"
+  ],
+  "stem": "Unilateral pupillary dilatation occurs with:",
+  "options": {
+   "A": "Migraine",
+   "B": "Fourth nerve palsy",
+   "C": "Sixth nerve palsy",
+   "D": "Optic nerve lesion",
+   "E": "Pilocarpine eye drops"
+  },
+  "answer": "A",
+  "explanation": "Migraine can cause episodic unilateral mydriasis. A unilateral optic nerve lesion causes an RAPD but no anisocoria because the consensual reflex keeps the pupils equal, and pilocarpine constricts the pupil.",
+  "key_note": "",
+  "figure": ""
+ }
+]

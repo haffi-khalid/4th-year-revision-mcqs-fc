@@ -1,0 +1,404 @@
+[
+ {
+  "cids": [
+   "C00372",
+   "C00325"
+  ],
+  "stem": "An event can cause great and often sudden damage and loss of life. Such an event can be labelled a calamity if the number of deaths is:",
+  "options": {
+   "A": "1 to 10",
+   "B": "11 to 25",
+   "C": "26 to 50",
+   "D": "51 to 99",
+   "E": "Above 100"
+  },
+  "answer": "E",
+  "explanation": "A calamity is a disaster on a very large scale; by the classification used in exams, an event with more than 100 deaths is called a calamity.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01725"
+  ],
+  "stem": "On 8th October 2005 an earthquake hit northern Pakistan and about 87,000 people lost their lives. This type of disaster is:",
+  "options": {
+   "A": "Meteorological",
+   "B": "Topological",
+   "C": "Tectonic",
+   "D": "Drought",
+   "E": "Terrestrial"
+  },
+  "answer": "C",
+  "explanation": "Earthquakes and volcanic eruptions are telluric (tectonic) disasters. Floods, landslides and avalanches are topological, and storms, heat waves and droughts are meteorological.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00267"
+  ],
+  "stem": "Floods are a type of:",
+  "options": {
+   "A": "Tectonic disaster",
+   "B": "Meteorological disaster",
+   "C": "Topological disaster",
+   "D": "Bio-warfare",
+   "E": "Telluric disaster"
+  },
+  "answer": "C",
+  "explanation": "In the classification of disasters by source, floods, avalanches and landslides are topological disasters.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01440"
+  ],
+  "stem": "Which one of the following is a topological disaster?",
+  "options": {
+   "A": "Cyclone",
+   "B": "Earthquake",
+   "C": "Heat wave",
+   "D": "Hurricane",
+   "E": "Landslide"
+  },
+  "answer": "E",
+  "explanation": "Landslides are topological, along with floods and avalanches. Cyclones, hurricanes and heat waves are meteorological and earthquakes are tectonic.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00849"
+  ],
+  "stem": "All of the following are topological disasters EXCEPT:",
+  "options": {
+   "A": "Avalanches",
+   "B": "Mud flows",
+   "C": "Floods",
+   "D": "Landslides",
+   "E": "Storms"
+  },
+  "answer": "E",
+  "explanation": "Storms (including cyclones and hurricanes) are meteorological disasters; floods, avalanches, landslides and mud flows are topological.",
+  "key_note": "Source option B was Cyclones, which is also meteorological (two correct answers); replaced with Mud flows so that E is the single best answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00269"
+  ],
+  "stem": "If we compare losses in floods and earthquakes, in an earthquake there are:",
+  "options": {
+   "A": "Equal deaths and injuries",
+   "B": "Less damage to civic facilities",
+   "C": "Less structural loss",
+   "D": "More deaths than injuries",
+   "E": "More injuries than deaths"
+  },
+  "answer": "E",
+  "explanation": "Earthquakes cause many deaths but an even larger number of severe injuries from collapsing buildings, with heavy structural damage; floods cause relatively few injuries.",
+  "key_note": "Some papers did not mark an answer; the marked keys agree on more injuries than deaths.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00268"
+  ],
+  "stem": "Displacement of domesticated and wild animals in a disaster increases the risk of transmission of:",
+  "options": {
+   "A": "Exotic diseases",
+   "B": "Zoonotic diseases",
+   "C": "Sporadic diseases",
+   "D": "Nosocomial infections",
+   "E": "Opportunistic infections"
+  },
+  "answer": "B",
+  "explanation": "Displaced domestic and wild animals bring zoonoses such as leptospirosis and anthrax into close contact with people and other animals.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00505"
+  ],
+  "stem": "A programme of long-term development activities whose goals are to strengthen the overall capacity and capability of a country to manage efficiently all types of emergencies is referred to as:",
+  "options": {
+   "A": "Disaster mitigation",
+   "B": "Disaster preparedness",
+   "C": "Policy development",
+   "D": "Rehabilitation",
+   "E": "Epidemiologic surveillance"
+  },
+  "answer": "B",
+  "explanation": "This is the standard definition of disaster preparedness; it should bring an orderly transition from relief through recovery back to sustained development.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00273"
+  ],
+  "stem": "The steps taken to ensure that appropriate systems and resources are in place to provide prompt, effective assistance to disaster victims, thus facilitating relief measures and rehabilitation of services, are known as:",
+  "options": {
+   "A": "Disaster preparedness",
+   "B": "Disaster mitigation",
+   "C": "Disaster reporting",
+   "D": "Disaster impact",
+   "E": "Disaster response"
+  },
+  "answer": "A",
+  "explanation": "This is the objective of disaster preparedness: having systems, procedures and resources ready before the disaster. Mitigation instead aims to prevent hazards or lessen their effects.",
+  "key_note": "One paper marked B (Disaster mitigation) with a question mark; correct is A: preparedness puts systems and resources in place for prompt assistance.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01709",
+   "C00266"
+  ],
+  "stem": "Which disaster management phase involves measures to minimise the impact of a disaster on the population and infrastructure?",
+  "options": {
+   "A": "Preparedness",
+   "B": "Recovery",
+   "C": "Mitigation",
+   "D": "Response",
+   "E": "Rehabilitation"
+  },
+  "answer": "C",
+  "explanation": "Mitigation means measures to prevent hazards from causing emergencies or to lessen their effects, such as building codes, land-use planning and flood works.",
+  "key_note": "The source had A (Preparedness) in bold and C highlighted; correct is C: mitigation lessens the impact of disasters.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00658"
+  ],
+  "stem": "After the 2019 earthquake in Mirpur, several health-related NGOs rushed to help in the immediate post-disaster phase. The first step they should take is:",
+  "options": {
+   "A": "Provision of safe drinking water and food",
+   "B": "Provision of communication measures",
+   "C": "Vaccination against diseases",
+   "D": "Providing immediate care to casualties",
+   "E": "Disposal of solid waste"
+  },
+  "answer": "D",
+  "explanation": "Most injuries occur at impact, so the greatest need in the first hours is search, rescue, first aid and care of casualties; public health measures follow.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00655"
+  ],
+  "stem": "After the October 2005 earthquake, several NGOs worked in the post-disaster phase. The most important point they considered in order of preference was:",
+  "options": {
+   "A": "Vaccination against infectious diseases",
+   "B": "Provision of safe water and food",
+   "C": "Disposal of dead bodies",
+   "D": "Vector control",
+   "E": "Disposal of solid waste"
+  },
+  "answer": "B",
+  "explanation": "Once the injured are cared for, safe water, food, shelter and sanitation are the top public health priorities. Dead bodies pose little epidemic risk, and mass vaccination is not a first priority.",
+  "key_note": "One source had C (Disposal of dead bodies) in bold; correct is B, as given by the other paper keys.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00656"
+  ],
+  "stem": "After the earthquake in Balakot many camps were set up for affected people. The latrine of choice for camps of short duration is:",
+  "options": {
+   "A": "Aqua privy",
+   "B": "Trench latrine",
+   "C": "Pit latrine",
+   "D": "Chemical closet",
+   "E": "RCA latrine"
+  },
+  "answer": "B",
+  "explanation": "Trench latrines are used in camps and temporary settlements: shallow trench for short stays and deep trench for longer ones. Aqua privy, pit and RCA latrines are permanent household types.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00546",
+   "C00743",
+   "C01012",
+   "C01441",
+   "C01474"
+  ],
+  "stem": "The principle of first come, first treated is not followed in mass emergencies. Rapidly classifying the injured on the basis of the severity of their injuries and the likelihood of their survival with prompt medical intervention is called:",
+  "options": {
+   "A": "Disaster mitigation",
+   "B": "Field care",
+   "C": "First aid",
+   "D": "Triage",
+   "E": "Tagging"
+  },
+  "answer": "D",
+  "explanation": "Triage sorts casualties by severity and chance of survival so that limited resources give maximum benefit to the greatest number. Tagging is labelling each patient with identity, triage category and treatment.",
+  "key_note": "One paper key marked First aid; correct is Triage.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01726"
+  ],
+  "stem": "Triage is a term used in disaster management; it refers to treating:",
+  "options": {
+   "A": "Victims on first come first serve basis",
+   "B": "Most serious victims on priority",
+   "C": "Victims with mild injuries on priority",
+   "D": "Victims with better prognosis on priority",
+   "E": "Victims belonging to extreme age group"
+  },
+  "answer": "B",
+  "explanation": "In triage the seriously injured whose outcome can be dramatically improved by prompt care (red tag) get the highest priority. Moribund patients with little chance of benefit get the lowest priority, so this is not simply first come first served.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00443",
+   "C00272"
+  ],
+  "stem": "After a major earthquake, rescue teams prioritise helping injured individuals using the triage approach. Triage is used for:",
+  "options": {
+   "A": "Food and shelter",
+   "B": "Immunization coverage",
+   "C": "Rehabilitation services",
+   "D": "Rescue services",
+   "E": "Selection of injured"
+  },
+  "answer": "E",
+  "explanation": "Triage means sorting (selecting) the injured according to the urgency of treatment and chance of survival.",
+  "key_note": "One student's circle was on A (Food and shelter); correct is E as given by the printed and handwritten keys.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00274"
+  ],
+  "stem": "The colour code given to high-priority treatment in triage is:",
+  "options": {
+   "A": "Blue",
+   "B": "Green",
+   "C": "Red",
+   "D": "Yellow",
+   "E": "Black"
+  },
+  "answer": "C",
+  "explanation": "International four-colour triage: red high priority, yellow medium priority, green ambulatory, black dead or moribund.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00486"
+  ],
+  "stem": "In disaster triage, a patient with airway obstruction who has a chance of survival if treated is labelled with:",
+  "options": {
+   "A": "Green tag",
+   "B": "Black tag",
+   "C": "Red tag",
+   "D": "Blue tag",
+   "E": "Yellow tag"
+  },
+  "answer": "C",
+  "explanation": "Airway obstruction is immediately life threatening but salvageable with prompt treatment, so it is red (highest priority).",
+  "key_note": "The paper had C written but E (Yellow tag) circled; correct is C: red is for salvageable life-threatening conditions.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01013"
+  ],
+  "stem": "Following an earthquake, a 25-year-old unconscious man with a massive head injury needs transfer to a tertiary care hospital. In the international triage system he would be categorised as:",
+  "options": {
+   "A": "Low priority treatment and transfer",
+   "B": "Medium priority treatment and transfer",
+   "C": "High priority treatment and transfer",
+   "D": "Need not be transferred",
+   "E": "Not applicable for any triage category"
+  },
+  "answer": "C",
+  "explanation": "Red in the international four-colour code means high-priority treatment or transfer, which covers critically injured patients needing urgent specialist care such as an unconscious head injury.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00850",
+   "C00327"
+  ],
+  "stem": "In triage, the black colour stands for:",
+  "options": {
+   "A": "Ambulatory patients (low priority)",
+   "B": "Search and rescue of victims",
+   "C": "Highest priority treatment",
+   "D": "Medium priority",
+   "E": "Dead or moribund (least priority)"
+  },
+  "answer": "E",
+  "explanation": "Black tags mark the dead or moribund, who get the lowest priority. Green is ambulatory, yellow medium priority and red highest priority.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00270",
+   "C01451"
+  ],
+  "stem": "A farmer bitten on the left ankle by a poisonous snake is brought to a basic health unit. According to standard guidelines, the most appropriate immediate first aid step is:",
+  "options": {
+   "A": "Ice packing",
+   "B": "Apply tourniquet",
+   "C": "Incise the bitten site",
+   "D": "Immobilize the bitten limb",
+   "E": "Application of herbs"
+  },
+  "answer": "D",
+  "explanation": "Reassure the patient and immobilize the bitten limb like a fracture, then transport to hospital for antivenom; this slows venom spread through lymphatics. Tourniquets, incisions, ice and herbs cause harm and are no longer advised.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01689"
+  ],
+  "stem": "The correct sequence of the disaster management cycle after a sudden onset disaster is:",
+  "options": {
+   "A": "Disaster impact, response, rehabilitation, reconstruction, mitigation, preparedness",
+   "B": "Disaster impact, reconstruction, response, rehabilitation, mitigation, preparedness",
+   "C": "Preparedness, disaster impact, mitigation, reconstruction, response, rehabilitation",
+   "D": "Response, disaster impact, preparedness, rehabilitation, mitigation, reconstruction",
+   "E": "Disaster impact, mitigation, response, reconstruction, preparedness, rehabilitation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The disaster cycle runs: impact, response (relief), rehabilitation, reconstruction, then mitigation and preparedness before the next event.",
+  "key_note": "Options written by reviewer; the source showed only two options and marked the same cycle starting from mitigation.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01591"
+  ],
+  "stem": "In which of the following disasters do injuries usually exceed deaths?",
+  "options": {
+   "A": "Earthquakes",
+   "B": "Landslides",
+   "C": "Avalanches",
+   "D": "Floods",
+   "E": "Explosions"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Earthquakes cause large numbers of crush injuries and fractures in addition to deaths. In floods, landslides and avalanches deaths far outnumber injuries.",
+  "key_note": "",
+  "figure": ""
+ }
+]

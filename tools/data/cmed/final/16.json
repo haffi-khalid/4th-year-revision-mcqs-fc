@@ -1,0 +1,1775 @@
+[
+ {
+  "cids": [
+   "C00185"
+  ],
+  "stem": "Carbohydrate present in milk is:",
+  "options": {
+   "A": "Galactose",
+   "B": "Lactose",
+   "C": "Fructose",
+   "D": "Sucrose",
+   "E": "Glucose"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Lactose (glucose plus galactose) is the sugar of milk. Galactose is only one of its components, and sucrose is cane sugar.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00375"
+  ],
+  "stem": "The cellulose in diet is dietary fiber that has an important role in prevention of many chronic illnesses. This fiber belongs to which group of macronutrients?",
+  "options": {
+   "A": "Carbohydrate",
+   "B": "Fat",
+   "C": "Mineral",
+   "D": "Protein",
+   "E": "Vitamin"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Cellulose is a non-starch polysaccharide, so dietary fibre is classed with the carbohydrates even though humans cannot digest it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00841",
+   "C00710"
+  ],
+  "stem": "An 18-year-old FSc student living in a rural area comes to the medical officer of a Basic Health Unit with anorexia, weight loss and chronic constipation. Which macronutrient would the medical officer advise him to use to overcome the constipation?",
+  "options": {
+   "A": "Protein",
+   "B": "Mineral",
+   "C": "Vitamin",
+   "D": "Cellulose",
+   "E": "Fats"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Cellulose (dietary fibre) absorbs water and adds bulk to the stool, which encourages bowel movements and relieves constipation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00845",
+   "C00373"
+  ],
+  "stem": "One gram of fat provides energy equal to:",
+  "options": {
+   "A": "4 kcal",
+   "B": "6 kcal",
+   "C": "9 kcal",
+   "D": "12 kcal",
+   "E": "7 kcal"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Fats and oils yield 9 kcal per gram, more than twice the 4 kcal per gram given by carbohydrates and proteins.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00377"
+  ],
+  "stem": "Egg yolk is a rich source of cholesterol. A 65 gram egg provides approximately how much cholesterol?",
+  "options": {
+   "A": "200 mg of cholesterol",
+   "B": "350 mg of cholesterol",
+   "C": "300 mg of cholesterol",
+   "D": "150 mg of cholesterol",
+   "E": "100 mg of cholesterol"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A whole egg of about 60-65 g contains roughly 200 mg of cholesterol (about 186 mg in a standard large egg), all of it in the yolk. 300 mg/day is the recommended upper limit of dietary cholesterol, not the content of one egg.",
+  "key_note": "Paper key marked C (300 mg), apparently confusing the egg's content with the 300 mg/day dietary limit; correct is A (200 mg). The reference book gives no figure; standard food composition data used.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00187"
+  ],
+  "stem": "Which of the following is a non-essential amino acid?",
+  "options": {
+   "A": "Leucine",
+   "B": "Lysine",
+   "C": "Threonine",
+   "D": "Arginine",
+   "E": "Phenylalanine"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Arginine is non-essential (semi-essential, needed in the diet only during growth). Leucine, lysine, threonine and phenylalanine are essential amino acids.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00192",
+   "C00374",
+   "C00840",
+   "C01270"
+  ],
+  "stem": "Pulses are a staple, cheap source of protein in Pakistani homes. A poor man who cannot afford animal protein and relies on pulses may become deficient in which essential amino acid?",
+  "options": {
+   "A": "Lysine",
+   "B": "Methionine",
+   "C": "Threonine",
+   "D": "Tryptophan",
+   "E": "Histidine"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Pulses are deficient in methionine (and cystine), while cereals are deficient in lysine; eating cereals and pulses together makes good this deficit (mutual supplementation).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00473",
+   "C00376",
+   "C00711",
+   "C00846",
+   "C01259",
+   "C01271",
+   "C01639"
+  ],
+  "stem": "The protein of which of the following foods is taken as the reference protein?",
+  "options": {
+   "A": "Milk",
+   "B": "Egg",
+   "C": "Meat",
+   "D": "Fish",
+   "E": "Cereals"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Egg protein contains all essential amino acids in ideal proportions and is used with near 100% efficiency, so it is taken as the reference protein against which other proteins are compared.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00184"
+  ],
+  "stem": "The product of digestibility coefficient and biological value of protein is:",
+  "options": {
+   "A": "Net protein utilization",
+   "B": "Protein efficiency ratio",
+   "C": "Protein absorption rate",
+   "D": "Protein utilization rate",
+   "E": "Protein supplementation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Net protein utilisation (NPU) = digestibility coefficient x biological value / 100, i.e. the percentage of ingested nitrogen retained in the body.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00190"
+  ],
+  "stem": "Daily protein requirement per kg body weight is highest during:",
+  "options": {
+   "A": "Infancy",
+   "B": "Adolescence",
+   "C": "Pregnancy",
+   "D": "Lactation",
+   "E": "Old age"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Infants need the most protein per kg body weight (about 2 g/kg/day or more) because of rapid growth; an adult needs about 1 g/kg/day.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00183"
+  ],
+  "stem": "The recommended daily caloric intake from proteins in an adult diet is:",
+  "options": {
+   "A": "2-5% of total calories",
+   "B": "5-10% of total calories",
+   "C": "10-15% of total calories",
+   "D": "20-35% of total calories",
+   "E": "35-40% of total calories"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "WHO recommends that proteins provide 10-15% of total energy, fats 15-30% and carbohydrates 55-75%.",
+  "key_note": "Source option C read 15-20%; corrected to the book figure of 10-15%, which was the intended (marked) option.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00180"
+  ],
+  "stem": "A dietician calculated the energy intake per day of an adult as: protein 15%, fat 40%, carbohydrate 45%. The correct conclusion is:",
+  "options": {
+   "A": "The protein intake is within recommended range",
+   "B": "The fat intake is within recommended range",
+   "C": "The carbohydrate intake is within recommended range",
+   "D": "This type of food intake makes balanced diet",
+   "E": "The breakup of caloric requirement in protein, fat and carbohydrate is not required to make a balanced diet"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Recommended shares of energy are protein 10-15%, fat 15-30% and carbohydrate 55-75%, so 15% protein is acceptable while 40% fat is too high and 45% carbohydrate too low; the diet is not balanced.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00379"
+  ],
+  "stem": "Basal metabolic rate (BMR) is the energy needed by an individual at complete physical and mental rest. What is the BMR of a healthy adult male with a body surface area of 1.75 square metres?",
+  "options": {
+   "A": "1680 kcal",
+   "B": "1460 kcal",
+   "C": "1800 kcal",
+   "D": "2020 kcal",
+   "E": "1900 kcal"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "BMR of an adult male is about 40 kcal per square metre per hour, so 40 x 1.75 x 24 = 1680 kcal per day.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00378"
+  ],
+  "stem": "Vitamins are classified into fat-soluble and water-soluble groups. Which of the following is a fat-soluble vitamin?",
+  "options": {
+   "A": "Biotin",
+   "B": "Niacin",
+   "C": "Pantothenic acid",
+   "D": "Pyridoxine",
+   "E": "Tocopherol"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Tocopherol is vitamin E, one of the fat-soluble vitamins A, D, E and K. Biotin, niacin, pantothenic acid and pyridoxine are B-complex (water-soluble).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00186"
+  ],
+  "stem": "Consider these manifestations of vitamin A deficiency: 1. Conjunctival xerosis 2. Corneal xerosis 3. Night blindness 4. Bitot's spots. The correct sequence of their appearance is:",
+  "options": {
+   "A": "3,4,1,2",
+   "B": "4,3,2,1",
+   "C": "4,3,1,2",
+   "D": "1,2,3,4",
+   "E": "3,1,4,2"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Vitamin A deficiency progresses as night blindness, then conjunctival xerosis, then Bitot's spots, then corneal xerosis (followed by ulceration and keratomalacia).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00842"
+  ],
+  "stem": "Which of the following is suggestive of vitamin A deficiency?",
+  "options": {
+   "A": "Keratomalacia",
+   "B": "Anaemia",
+   "C": "Diarrhoea",
+   "D": "Bone deformities",
+   "E": "Phrenoderma"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Keratomalacia (softening and melting of the cornea) is the most severe eye lesion of vitamin A deficiency. Phrenoderma is linked to essential fatty acid deficiency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00189",
+   "C01269"
+  ],
+  "stem": "A 28-year-old woman presents with poor vision at night, and Bitot's spots are seen in her eyes. She is most likely suffering from:",
+  "options": {
+   "A": "Vitamin C deficiency",
+   "B": "Protein Energy Malnutrition",
+   "C": "Vitamin E deficiency",
+   "D": "Selenium deficiency",
+   "E": "Vitamin A deficiency"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Night blindness with Bitot's spots (foamy triangular patches on the conjunctiva) is classical xerophthalmia due to vitamin A deficiency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00528"
+  ],
+  "stem": "A mother brings her 8-year-old child who cannot see properly at night and has had diarrhoea off and on. Which vitamin deficiency is most likely?",
+  "options": {
+   "A": "Vitamin A",
+   "B": "Vitamin B",
+   "C": "Vitamin D",
+   "D": "Vitamin E",
+   "E": "Vitamin K"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Night blindness is the earliest symptom of vitamin A deficiency, and recurrent diarrhoea both precipitates and results from it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00178",
+   "C00607"
+  ],
+  "stem": "A 5-year-old child has poor vision in the evening and at night. On examination there are creamy pearly spots on the conjunctiva with corneal ulceration. He is most likely to benefit from:",
+  "options": {
+   "A": "Oral antibiotics",
+   "B": "Eye drops",
+   "C": "Cod liver oil capsules",
+   "D": "Suitable eye glasses",
+   "E": "Intra ocular lens replacement"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Night blindness with Bitot's spots and corneal ulceration is xerophthalmia; the child needs vitamin A (cod liver oil is a rich source), not glasses or antibiotics.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00493"
+  ],
+  "stem": "To prevent complications arising from a measles epidemic, which vitamin should be given in the community during the polio campaign?",
+  "options": {
+   "A": "Vitamin C",
+   "B": "Vitamin A",
+   "C": "Vitamin D",
+   "D": "Vitamin E",
+   "E": "Vitamin K"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Vitamin A supplementation reduces complications and deaths from measles, and in Pakistan it is given alongside polio campaigns.",
+  "key_note": "One source had vitamin A highlighted but vitamin D in bold; correct is B (vitamin A).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01007"
+  ],
+  "stem": "In a school health education programme about micronutrient deficiencies leading to infections and high mortality, which vitamin supplement should be emphasised most to reduce children's susceptibility to infection?",
+  "options": {
+   "A": "Vitamin B1",
+   "B": "Vitamin B2",
+   "C": "Vitamin A",
+   "D": "Vitamin D",
+   "E": "Vitamin C"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Vitamin A is called the anti-infective vitamin: it maintains epithelial barriers and immunity, so its supplementation lowers infection and mortality in children.",
+  "key_note": "The paper key marked E (vitamin C), with a question mark; correct is C (vitamin A), the anti-infective vitamin.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00567"
+  ],
+  "stem": "Beriberi is caused by deficiency of vitamin:",
+  "options": {
+   "A": "B1",
+   "B": "B2",
+   "C": "B6",
+   "D": "B9",
+   "E": "B12"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Beriberi is due to deficiency of thiamine (vitamin B1), common where polished rice is the staple.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00634"
+  ],
+  "stem": "A chronic alcoholic complains of loss of appetite and pain in the lower legs. On examination his gait is ataxic. He is suffering from deficiency of:",
+  "options": {
+   "A": "Niacin",
+   "B": "Thiamine",
+   "C": "Riboflavin",
+   "D": "Folate",
+   "E": "Pantothenic acid"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Chronic alcoholics commonly develop thiamine deficiency, giving anorexia, painful peripheral neuropathy (dry beriberi) and ataxia (Wernicke encephalopathy).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00176"
+  ],
+  "stem": "The most common lesion associated with riboflavin deficiency is:",
+  "options": {
+   "A": "Cheilosis",
+   "B": "Angular stomatitis",
+   "C": "Glossitis",
+   "D": "Nasolabial dyssebacea",
+   "E": "Peripheral neuropathy"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Angular stomatitis is the most common lesion of riboflavin deficiency and is used as an index of riboflavin status in children; cheilosis, glossitis and nasolabial dyssebacea also occur.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00554"
+  ],
+  "stem": "The disease characterised by dementia, dermatitis and diarrhoea is due to deficiency of vitamin:",
+  "options": {
+   "A": "B1",
+   "B": "B2",
+   "C": "B3",
+   "D": "B6",
+   "E": "B7"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Dermatitis, diarrhoea and dementia (the 3 Ds) are pellagra, due to deficiency of niacin (vitamin B3).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01006",
+   "C00188"
+  ],
+  "stem": "A person who has eaten mainly maize for many years presents with glossitis, dermatitis, frequent attacks of diarrhoea and memory loss. The most likely condition is:",
+  "options": {
+   "A": "Pellagra",
+   "B": "Riboflavin deficiency",
+   "C": "Beri Beri",
+   "D": "Iron deficiency",
+   "E": "Vit C deficiency"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Glossitis, diarrhoea and dementia (memory loss), with dermatitis, are the features of pellagra (niacin deficiency), classically in people whose staple is maize.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00608"
+  ],
+  "stem": "A woman in South Africa presents with diarrhoea, glossitis, stomatitis and anaemia and is diagnosed with niacin deficiency. Which staple food is most likely to have caused this?",
+  "options": {
+   "A": "Legumes",
+   "B": "Maize",
+   "C": "Whole wheat",
+   "D": "Raw rice",
+   "E": "Pearl millets"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Maize is poor in available niacin (it is bound) and contains excess leucine, which interferes with niacin use, so maize eaters develop pellagra.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00549"
+  ],
+  "stem": "A patient with pulmonary tuberculosis is started on rifampicin, isoniazid, ethambutol and pyrazinamide. He should be advised to take a supplement of:",
+  "options": {
+   "A": "Niacin",
+   "B": "Pyridoxine",
+   "C": "Riboflavin",
+   "D": "Thiamine",
+   "E": "Pantothenic acid"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Isoniazid (INH) is a pyridoxine antagonist, so pyridoxine (vitamin B6) is given with anti-TB treatment to prevent peripheral neuropathy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00497"
+  ],
+  "stem": "A 20-year-old strict vegetarian has lethargy, easy fatigue and palpitations. His blood picture shows macrocytic anaemia. He is suffering from deficiency of vitamin:",
+  "options": {
+   "A": "A",
+   "B": "B1",
+   "C": "B6",
+   "D": "B12",
+   "E": "D"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Vitamin B12 is found only in animal foods, so strict vegetarians develop B12 deficiency with macrocytic (megaloblastic) anaemia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00193"
+  ],
+  "stem": "An 8-year-old child presents with ulcers at the angles of the mouth, swollen gums and bleeding from the gums. Which nutrient deficiency can lead to this problem?",
+  "options": {
+   "A": "Iron",
+   "B": "Vitamin A",
+   "C": "Vitamin C",
+   "D": "Vitamin E",
+   "E": "Zinc"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Swollen, bleeding gums are the hallmark of scurvy (vitamin C deficiency) in children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01005",
+   "C01343"
+  ],
+  "stem": "A 2-year-old child is brought to the emergency department with convulsions. Examination shows kyphoscoliosis, and X-ray shows a swollen lower end of the radius. What is the likely diagnosis?",
+  "options": {
+   "A": "Osteomalacia",
+   "B": "Keratomalacia",
+   "C": "Rickets",
+   "D": "Pellagra",
+   "E": "Osteoporosis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Convulsions (hypocalcaemic tetany), spinal deformity and a swollen lower end of the radius (widened wrist) in a 2-year-old point to rickets (vitamin D deficiency). Osteomalacia is the adult form.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00612"
+  ],
+  "stem": "The common source of vitamin K is:",
+  "options": {
+   "A": "Green vegetables",
+   "B": "Pulses",
+   "C": "Cereals",
+   "D": "Fruits",
+   "E": "Tubers"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Fresh green leafy vegetables are the main dietary source of vitamin K; it is also made by gut bacteria.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00177"
+  ],
+  "stem": "The main reason for the high prevalence of anaemia in women of reproductive age in Pakistan is:",
+  "options": {
+   "A": "Insufficient iron intake",
+   "B": "Hookworm infestation",
+   "C": "Roundworm infestation",
+   "D": "Malaria",
+   "E": "Menstrual problems"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Low dietary intake of iron (and poor bioavailability) is the main cause of anaemia in Pakistani women of reproductive age; worms and menstrual loss contribute less.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00522",
+   "C00647"
+  ],
+  "stem": "A pregnant woman presents with pallor, shortness of breath, lethargy and palpitations. Her haemoglobin is 9 g/dl. What is the most probable deficiency?",
+  "options": {
+   "A": "Iron",
+   "B": "Niacin",
+   "C": "Vitamin C",
+   "D": "Iodine",
+   "E": "Zinc"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Pallor, breathlessness and palpitations with Hb 9 g/dl in pregnancy (below 11 g/dl) is anaemia, most often due to iron deficiency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00543"
+  ],
+  "stem": "The most sensitive tool for evaluating iron status is:",
+  "options": {
+   "A": "Hemoglobin concentration",
+   "B": "Serum iron concentration",
+   "C": "Serum ferritin",
+   "D": "Serum transferrin saturation",
+   "E": "Total iron binding capacity"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Serum ferritin reflects body iron stores and falls first, making it the single most sensitive test of iron status.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00498"
+  ],
+  "stem": "A 15-year-old boy living in Murree has a swelling in the neck. Apart from weakness and constipation he has no other complaints. He is likely to be suffering from deficiency of:",
+  "options": {
+   "A": "Calcium",
+   "B": "Fluorine",
+   "C": "Iodine",
+   "D": "Iron",
+   "E": "Sodium"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A neck swelling (goitre) with weakness and constipation (hypothyroidism) in someone from a hilly area such as Murree, where soil iodine is low, indicates iodine deficiency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00182"
+  ],
+  "stem": "The most useful index for surveillance of iodine deficiency is:",
+  "options": {
+   "A": "Prevalence of goitre",
+   "B": "Prevalence of cretinism",
+   "C": "Serum T4 levels",
+   "D": "Urinary iodine excretion",
+   "E": "Infant mortality rate"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "About 90% of ingested iodine is excreted in urine, so urinary iodine excretion is the best index of recent iodine intake and of iodine deficiency surveillance.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00963"
+  ],
+  "stem": "In a region with a high prevalence of iodine deficiency, the government decides to implement a food fortification programme. Which of the following staple foods is most likely to be selected for iodine fortification?",
+  "options": {
+   "A": "Wheat flour",
+   "B": "Fresh fruits",
+   "C": "Ground nuts",
+   "D": "White rice",
+   "E": "Fresh vegetables"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Iodine fortification needs a staple eaten by everyone in steady amounts; among these options only wheat flour (used for bread) is a processed staple suitable for fortification, while fresh fruits and vegetables cannot be fortified. Salt is the usual vehicle in practice.",
+  "key_note": "The paper key marked E (fresh vegetables), with a question mark; correct is A: fresh produce cannot be fortified, and wheat flour is the only processed staple offered.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00844"
+  ],
+  "stem": "Dental caries occurs due to deficiency of:",
+  "options": {
+   "A": "Chlorine",
+   "B": "Fluorine",
+   "C": "Iodine",
+   "D": "Copper",
+   "E": "None of the above"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Fluorine (fluoride) deficiency, with drinking water fluoride below 0.5 mg/litre, is associated with dental caries; excess causes fluorosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00175",
+   "C01563"
+  ],
+  "stem": "An important clinical sign that helps to differentiate kwashiorkor from marasmus is:",
+  "options": {
+   "A": "Edema",
+   "B": "Obvious muscle wasting",
+   "C": "Severe loss of subcutaneous fat",
+   "D": "Usually good appetite",
+   "E": "Anemia"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Oedema is the defining sign of kwashiorkor and is absent in marasmus, which shows gross muscle wasting and loss of subcutaneous fat with a good appetite.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00527",
+   "C00980"
+  ],
+  "stem": "A 1-year-old child presents with muscle wasting, loss of subcutaneous fat, no oedema and weight below 60% of the WHO standard. The mother says she did not give enough protein and other nutrients after six months of age. The likely diagnosis is:",
+  "options": {
+   "A": "Kwashiorkor",
+   "B": "Marasmus",
+   "C": "Marasmus & kwashiorkor",
+   "D": "Under nutrition",
+   "E": "Growth failure"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Weight below 60% of standard with severe muscle wasting, loss of subcutaneous fat and no oedema is marasmus. Kwashiorkor has oedema with weight 60-80%.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00843"
+  ],
+  "stem": "Anthropometric measurements are:",
+  "options": {
+   "A": "Nutritional indicators",
+   "B": "Social indicators",
+   "C": "Morbidity indicators",
+   "D": "Utilization rates",
+   "E": "Health care delivery indicator"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Height, weight, mid-arm circumference and skinfold thickness are anthropometric measurements used as nutritional indicators.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00179"
+  ],
+  "stem": "Shakir's tape is used to measure:",
+  "options": {
+   "A": "Head Circumference",
+   "B": "Mid arm circumference",
+   "C": "Height / length",
+   "D": "Chest circumference",
+   "E": "Waist Hip Ratio"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Shakir's tape is a coloured (green, yellow, red) tape used to measure mid-upper arm circumference to screen children aged 1-5 years for malnutrition.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00388"
+  ],
+  "stem": "What is the normal range of BMI in a healthy adult male?",
+  "options": {
+   "A": "14.50 to 18.49",
+   "B": "18.50 to 24.99",
+   "C": "25.00 to 29.99",
+   "D": "30.00 to 34.99",
+   "E": "35.00 to 39.99"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The normal BMI range is 18.50-24.99; below 18.5 is underweight, 25-29.99 overweight and 30 or more obese.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00529"
+  ],
+  "stem": "Calculate the body mass index (BMI) of a patient whose height is 1.75 m and weight is 99 kg.",
+  "options": {
+   "A": "30",
+   "B": "31",
+   "C": "32",
+   "D": "33",
+   "E": "34"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "BMI = weight (kg) / height (m) squared = 99 / (1.75 x 1.75) = 99 / 3.0625 = 32.3, which rounds to 32 (obese).",
+  "key_note": "One paper had a handwritten C but a circle drawn on D (33); correct is C: 99 / 3.06 = 32.3.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00191"
+  ],
+  "stem": "A functional indicator for assessment of nutritional status is:",
+  "options": {
+   "A": "Skinfold thickness",
+   "B": "Hemoglobin estimation",
+   "C": "Serum albumin",
+   "D": "Structural integrity",
+   "E": "Socio economic factors"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Functional indicators of nutritional status include structural integrity (e.g. erythrocyte fragility), host defence, haemostasis and work capacity. Skinfold thickness is anthropometric, and haemoglobin and albumin are biochemical.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00544",
+   "C01401"
+  ],
+  "stem": "The process in which nutrients are added to food to maintain or improve the quality of the diet of a population is called:",
+  "options": {
+   "A": "Food adulteration",
+   "B": "Food supplementation",
+   "C": "Food mixing",
+   "D": "Food enrichment",
+   "E": "Food fortification"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Food fortification is the addition of nutrients to food to maintain or improve the quality of the diet of a population, e.g. iodised salt.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00712"
+  ],
+  "stem": "Which of the following is an example of food fortification?",
+  "options": {
+   "A": "Mixing water in milk",
+   "B": "Dipping ginger in water",
+   "C": "Mixing sugar in honey",
+   "D": "Mixing bricks in red chilli",
+   "E": "Adding iodine in salt"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Adding iodine to salt is fortification; mixing water in milk, sugar in honey or brick powder in chilli are adulteration.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00181"
+  ],
+  "stem": "In a food factory, vanilla essence is added to custard powder as a flavouring agent. This is an example of:",
+  "options": {
+   "A": "Food adulteration",
+   "B": "Food supplementation",
+   "C": "Food additive",
+   "D": "Food fortification",
+   "E": "Food marketing"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Food additives are non-nutritive substances added deliberately to improve flavour, colour, texture or keeping quality, such as vanilla essence; adding nutrients would be fortification.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01482"
+  ],
+  "stem": "1 gram of carbohydrate provides energy of:",
+  "options": {
+   "A": "2 kcal",
+   "B": "4 kcal",
+   "C": "6 kcal",
+   "D": "8 kcal",
+   "E": "10 kcal"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Carbohydrate and protein each give 4 kcal/g, fat gives 9 kcal/g and alcohol 7 kcal/g.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01275"
+  ],
+  "stem": "The carbohydrate reserves of an adult human being are approximately:",
+  "options": {
+   "A": "500 g",
+   "B": "1000 g",
+   "C": "1500 g",
+   "D": "2000 g",
+   "E": "2500 g"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Body carbohydrate is stored as glycogen, about 100 g in the liver and 400 g in muscle, roughly 500 g in total. This is enough for only about half a day of energy needs.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01348"
+  ],
+  "stem": "Basal metabolic rate (BMR) of an adult male with a body surface area of 2.25 m2 is about:",
+  "options": {
+   "A": "1280 kcal",
+   "B": "1460 kcal",
+   "C": "2160 kcal",
+   "D": "1680 kcal",
+   "E": "1900 kcal"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Adult male BMR is about 40 kcal per m2 of body surface per hour: 40 x 2.25 x 24 = 2160 kcal/day.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01257"
+  ],
+  "stem": "A 22-year-old man weighing 75 kg has a height of 1.8 metres. His BMI will be:",
+  "options": {
+   "A": "19",
+   "B": "21",
+   "C": "23",
+   "D": "28",
+   "E": "35"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "BMI = weight (kg) / height (m) squared = 75 / 3.24 = about 23, which is within the normal range of 18.5-24.9.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01355"
+  ],
+  "stem": "The recommended daily allowance of protein for an adult is:",
+  "options": {
+   "A": "0.2 g per kg body weight per day",
+   "B": "0.5 g per kg body weight per day",
+   "C": "0.6 g per kg body weight per day",
+   "D": "0.9 g per kg body weight per day",
+   "E": "1 g per kg body weight per day"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "The ICMR recommended protein allowance for an adult is 1 g/kg body weight/day (newer revisions use about 0.83 g/kg, but 1 g/kg is the textbook figure).",
+  "key_note": "Source options printed as 02, 05, 06, 09 and 01 grams; corrected to 0.2, 0.5, 0.6, 0.9 and 1 g.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01248"
+  ],
+  "stem": "Which one of the following amino acids is non-essential?",
+  "options": {
+   "A": "Lysine",
+   "B": "Proline",
+   "C": "Leucine",
+   "D": "Valine",
+   "E": "Methionine"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Proline can be synthesised in the body. Lysine, leucine, valine and methionine are essential and must come from the diet.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01484",
+   "C01278"
+  ],
+  "stem": "The best measure to assess the state of protein nutrition of the body is:",
+  "options": {
+   "A": "Serum albumin concentration",
+   "B": "Serum transferrin",
+   "C": "Creatinine height index",
+   "D": "Net protein utilization",
+   "E": "Digestibility coefficient"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Serum albumin is the standard biochemical indicator of protein nutritional status (normal about 35 g/L). Net protein utilization and digestibility coefficient measure the quality of a dietary protein, not the nutritional state of the body.",
+  "key_note": "One paper key marked D (Net protein utilization); correct is A, serum albumin, as in the Excel key; NPU measures protein quality, not body protein status.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01261"
+  ],
+  "stem": "A vegetarian population relies on cereals (wheat) and pulses (dal) for protein. What are the main limiting amino acids in cereals and pulses respectively?",
+  "options": {
+   "A": "Methionine in cereals; lysine in pulses",
+   "B": "Lysine in cereals; methionine in pulses",
+   "C": "Tryptophan in cereals; leucine in pulses",
+   "D": "Leucine in cereals; tryptophan in pulses",
+   "E": "Both are complete proteins with no limiting amino acid"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cereals lack lysine and pulses lack methionine, so eating them together (roti with dal) gives complementary protein of much better quality.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01481"
+  ],
+  "stem": "\"Poor man's meat\" is the name given to:",
+  "options": {
+   "A": "Beef",
+   "B": "Mutton",
+   "C": "Chicken",
+   "D": "Pulses",
+   "E": "Beans"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Pulses contain 20-25% protein, about twice that of cereals, and are cheap, so they are called poor man's meat.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01277",
+   "C01346"
+  ],
+  "stem": "Invisible fats are present in all of the following foods EXCEPT:",
+  "options": {
+   "A": "Eggs",
+   "B": "Milk",
+   "C": "Butter",
+   "D": "Cereals",
+   "E": "Meat"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Butter (like ghee and cooking oils) is a visible fat, separated from its natural source. Invisible fats are hidden in almost every food, such as cereals, pulses, nuts, milk, eggs and meat.",
+  "key_note": "Source stems asked about visible fats, which made eggs, milk, cereals and meat all correct; reworded to invisible fats. Papers marked C (Butter) and D (Cereals); correct is C.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01274",
+   "C00848"
+  ],
+  "stem": "The term \"invisible fats\" is used for the fats contained in:",
+  "options": {
+   "A": "Butter",
+   "B": "Ghee",
+   "C": "Vegetable cooking oil",
+   "D": "Vanaspati",
+   "E": "Cereals"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Invisible fats are not visible to the naked eye and are present in foods such as cereals, pulses, nuts, milk and eggs. Butter, ghee, cooking oils and vanaspati are visible fats.",
+  "key_note": "Distractors B to D rewritten by reviewer: one source version also listed eggs, organ meat and milk, which contain invisible fat too; another version keyed Millets (a cereal), the same answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01356"
+  ],
+  "stem": "The percentage of triglycerides in the lipid of human adipose tissue is about:",
+  "options": {
+   "A": "99%",
+   "B": "30%",
+   "C": "60%",
+   "D": "90%",
+   "E": "77%"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Triglycerides make up about 99% of the stored lipid in adipose tissue; they are the body's main energy store at 9 kcal/g.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01262"
+  ],
+  "stem": "A patient is advised to replace butter with sunflower oil to improve his lipid profile. Which statement best explains this advice?",
+  "options": {
+   "A": "Butter is a visible fat, while sunflower oil is an invisible fat",
+   "B": "Butter is rich in saturated fatty acids which raise LDL, while sunflower oil is rich in polyunsaturated fatty acids which lower LDL",
+   "C": "Both are sources of essential fatty acids, but butter provides more energy",
+   "D": "Sunflower oil is an omega-3 source, while butter is an omega-6 source",
+   "E": "Butter contains no double bonds, while sunflower oil contains one double bond"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Saturated fat in butter raises LDL cholesterol, whereas sunflower oil is rich in linoleic acid (omega-6 PUFA), which lowers it. Both are visible fats and both give 9 kcal/g.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01406"
+  ],
+  "stem": "Eating deep-fried food increases the risk of coronary heart disease. The nutrient responsible for this increased risk is:",
+  "options": {
+   "A": "Trans fatty acid",
+   "B": "Arachidonic acid",
+   "C": "Eicosapentaenoic acid",
+   "D": "Linoleic acid",
+   "E": "Linolenic acid"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Repeated heating and partial hydrogenation of oils produce trans fatty acids, which raise LDL and lower HDL. EPA, linoleic and linolenic acids are protective.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01344"
+  ],
+  "stem": "Phrynoderma is associated with deficiency of:",
+  "options": {
+   "A": "Essential amino acids",
+   "B": "Carbohydrates",
+   "C": "Minerals",
+   "D": "Essential fatty acids",
+   "E": "Vitamins"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Phrynoderma (toad skin, follicular hyperkeratosis) is classically linked to essential fatty acid deficiency, though it is also seen with vitamin A and B-complex deficiency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01405"
+  ],
+  "stem": "Which of the following foods has the lowest glycaemic index and can be recommended to diabetic patients?",
+  "options": {
+   "A": "Baked potatoes",
+   "B": "Basmati rice",
+   "C": "Corn flakes",
+   "D": "Whole grains",
+   "E": "White bread"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Whole grains are rich in fibre, which slows digestion and glucose absorption, giving a low glycaemic index. Baked potatoes, corn flakes and white bread have a high GI.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01565"
+  ],
+  "stem": "Which one of the following is NOT true regarding vitamin A?",
+  "options": {
+   "A": "It is a water soluble vitamin",
+   "B": "Its deficiency causes xerophthalmia",
+   "C": "Animal foods are sources of preformed vitamin A (retinol)",
+   "D": "Liver stores vitamin A in the form of retinyl palmitate",
+   "E": "Its deficiency also causes follicular hyperkeratosis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Vitamin A is fat soluble, along with D, E and K, and is stored mainly in the liver as retinyl palmitate.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01276"
+  ],
+  "stem": "The richest natural dietary source of vitamin A is:",
+  "options": {
+   "A": "Carrots",
+   "B": "Egg yolk",
+   "C": "Fish liver oil",
+   "D": "Mango",
+   "E": "Full cream milk"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Fish liver oils (cod and shark liver oil) are the richest natural sources of preformed vitamin A. Carrots and mango give carotene, which is less efficiently converted.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01350"
+  ],
+  "stem": "The term which covers all ocular manifestations of vitamin A deficiency (night blindness, conjunctival xerosis, Bitot's spots, corneal xerosis and keratomalacia) is:",
+  "options": {
+   "A": "Night blindness",
+   "B": "Conjunctival xerosis",
+   "C": "Corneal xerosis",
+   "D": "Keratomalacia",
+   "E": "Xerophthalmia"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "WHO uses xerophthalmia as the umbrella term for all eye signs of vitamin A deficiency, from night blindness to keratomalacia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01561"
+  ],
+  "stem": "Vitamin A deficiency is characterized by:",
+  "options": {
+   "A": "Bitot's spots",
+   "B": "Anaemia",
+   "C": "Diarrhoea",
+   "D": "Bone deformities",
+   "E": "Dermatitis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Bitot's spots are a classic sign of vitamin A deficiency. Bone deformities suggest vitamin D deficiency and dermatitis suggests niacin deficiency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01399"
+  ],
+  "stem": "An ophthalmologist finds that a child's eyes appear dry, with thick and wrinkled conjunctiva. To confirm the diagnosis he should measure the serum level of:",
+  "options": {
+   "A": "Folic acid",
+   "B": "Niacin",
+   "C": "Retinol",
+   "D": "Riboflavin",
+   "E": "Thiamine"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Dry, thickened, wrinkled conjunctiva is conjunctival xerosis due to vitamin A deficiency, confirmed by low serum retinol (below 20 mcg/dL).",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01659"
+  ],
+  "stem": "A mother brings her two-year-old child with difficulty in seeing objects at night. What is the immediate management?",
+  "options": {
+   "A": "Calcium supplementation",
+   "B": "Iron fortification",
+   "C": "Measles immunization",
+   "D": "Regular intake of green leafy vegetables",
+   "E": "Vitamin A supplementation"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Night blindness is the earliest symptom of vitamin A deficiency and needs high-dose vitamin A at once (200,000 IU for a child over one year). Green leafy vegetables help long-term prevention but are not the immediate treatment.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01254"
+  ],
+  "stem": "Which one of the following vitamins plays an important role in the absorption of calcium?",
+  "options": {
+   "A": "Vitamin A",
+   "B": "Vitamin D",
+   "C": "Vitamin E",
+   "D": "Vitamin K",
+   "E": "Vitamin C"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The active form of vitamin D (calcitriol) increases intestinal absorption of calcium and phosphorus. Deficiency causes rickets in children and osteomalacia in adults.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01478"
+  ],
+  "stem": "Newborn infants tend to be deficient in a vitamin because of minimal prothrombin stores at birth and lack of established intestinal flora. Which vitamin is given prophylactically to raise prothrombin levels?",
+  "options": {
+   "A": "Vitamin A",
+   "B": "Vitamin B",
+   "C": "Vitamin K",
+   "D": "Vitamin E",
+   "E": "Vitamin D"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A single dose of vitamin K (1 mg IM) at birth prevents haemorrhagic disease of the newborn, since gut bacteria that make vitamin K are not yet established.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01404"
+  ],
+  "stem": "Milling makes rice look white and polished, but an important nutrient is lost in the process. That nutrient is:",
+  "options": {
+   "A": "Carbohydrate",
+   "B": "Fat",
+   "C": "Potassium",
+   "D": "Protein",
+   "E": "Thiamine"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Thiamine is concentrated in the outer layers and germ of the grain, which are removed in milling; diets of polished rice cause beriberi. Parboiling before milling preserves it.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01263"
+  ],
+  "stem": "Which of the following correctly pairs a B vitamin with its deficiency disease?",
+  "options": {
+   "A": "B1 (Riboflavin): Pellagra",
+   "B": "B12 (Cyanocobalamin): Beriberi",
+   "C": "B3 (Niacin): Pellagra",
+   "D": "B6 (Pyridoxine): Scurvy",
+   "E": "B9 (Thiamine): Pernicious anaemia"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Niacin deficiency causes pellagra (dermatitis, diarrhoea, dementia, death). B1 is thiamine (beriberi), B12 deficiency causes pernicious anaemia and scurvy is due to vitamin C.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01253",
+   "C01349"
+  ],
+  "stem": "Folate deficiency causes which one of the following types of anaemia?",
+  "options": {
+   "A": "Haemolytic anaemia",
+   "B": "Aplastic anaemia",
+   "C": "Microcytic anaemia",
+   "D": "Megaloblastic anaemia",
+   "E": "Hypochromic anaemia"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Folate and vitamin B12 are needed for DNA synthesis, so their deficiency causes megaloblastic (macrocytic) anaemia. Microcytic hypochromic anaemia is typical of iron deficiency.",
+  "key_note": "One version listed both megaloblastic and macrocytic anaemia; the version without the overlapping option is used.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01351"
+  ],
+  "stem": "A 35-year-old woman restricts her diet to fruits and vegetables only to control her weight. She is most prone to deficiency of vitamin:",
+  "options": {
+   "A": "A",
+   "B": "C",
+   "C": "B6",
+   "D": "B12",
+   "E": "E"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Vitamin B12 is found only in foods of animal origin (meat, eggs, milk), so strict plant-only diets lead to B12 deficiency. Fruits and vegetables supply vitamins A (as carotene), C and E.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01249"
+  ],
+  "stem": "A micronutrient especially known for its role in iron absorption and wound healing is:",
+  "options": {
+   "A": "Pyridoxine",
+   "B": "Thiamine",
+   "C": "Ascorbic acid",
+   "D": "Biotin",
+   "E": "Niacin"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Vitamin C reduces ferric to ferrous iron, increasing non-haem iron absorption, and is needed for collagen synthesis, so deficiency delays wound healing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01352"
+  ],
+  "stem": "A two-year-old girl fed exclusively on cow's milk develops bilateral tender, painful limbs and refuses to walk. She has a diffuse haemorrhagic eruption on her legs. She is most likely suffering from:",
+  "options": {
+   "A": "Osteomyelitis",
+   "B": "Rickets",
+   "C": "Vitamin B12 deficiency",
+   "D": "Scurvy",
+   "E": "Vitamin K deficiency"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Cow's milk is poor in vitamin C; infantile scurvy causes painful subperiosteal haemorrhages (pseudoparalysis) and skin bleeding.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01403"
+  ],
+  "stem": "A 2-year-old child presents with hypotonia, myxoedematous facies, macroglossia, umbilical hernia and retarded mental and physical growth. This condition can be prevented by giving:",
+  "options": {
+   "A": "Vitamin A to the newborn within 24 hours of birth",
+   "B": "Vitamin D to the newborn within the first month of life",
+   "C": "Vitamin K to the mother in the first trimester",
+   "D": "Folic acid supplement to the mother during pregnancy",
+   "E": "Iodized salt to the mother during child bearing age"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "This is endemic cretinism from maternal iodine deficiency; universal salt iodization ensures adequate iodine before and during pregnancy.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01411"
+  ],
+  "stem": "A mother visits a rural health centre worried about the nutritional status of her child, whose age is not known. Which is the most appropriate measure to assess the child's nutritional status?",
+  "options": {
+   "A": "Chest circumference",
+   "B": "Mid upper arm circumference",
+   "C": "Weight for age",
+   "D": "Weight for height",
+   "E": "Skinfold thickness"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Mid upper arm circumference stays nearly constant (about 16 cm) between 1 and 5 years, so it can be used in the field without knowing the child's age (green above 13.5 cm, red below 12.5 cm).",
+  "key_note": "Not marked in the source paper; answer by reviewer. Weight for height is also independent of age, but MUAC is the simple field measure taught for a child of unknown age.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01416"
+  ],
+  "stem": "A 2-year-old girl is brought to the paediatric OPD because she is not eating properly. Her weight is 12 kg and her height is on the 90th percentile. The most appropriate management is:",
+  "options": {
+   "A": "Add 500 kcal to the food she is eating",
+   "B": "Advise the parents to stop worrying",
+   "C": "Advise protein and calorie rich food",
+   "D": "Investigate for intestinal parasites",
+   "E": "Investigate for malabsorption syndrome"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "12 kg is a normal weight for a 2-year-old girl and her height is good, so she is growing well; reassure the parents, as toddlers' appetite normally falls when growth slows after infancy.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01564"
+  ],
+  "stem": "Which one of the following is NOT a feature of marasmus?",
+  "options": {
+   "A": "Muscle wasting",
+   "B": "Low weight for height",
+   "C": "Hypopigmented hair",
+   "D": "Severe subcutaneous fat loss",
+   "E": "Irritability"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Hypopigmented, sparse hair (flag sign) is typical of kwashiorkor. Marasmus shows severe wasting, loss of subcutaneous fat and low weight for height.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01400"
+  ],
+  "stem": "A 4-year-old child presents with swelling of the extremities, a bulging belly and depigmentation of hair. Investigations show hypoalbuminaemia. The child is suffering from:",
+  "options": {
+   "A": "Beriberi",
+   "B": "Chronic dysentery",
+   "C": "Iron deficiency anaemia",
+   "D": "Kwashiorkor",
+   "E": "Marasmus"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Oedema with hypoalbuminaemia, hair depigmentation and a protuberant abdomen (fatty liver) are features of kwashiorkor.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01264"
+  ],
+  "stem": "A 2-year-old child has bilateral pitting oedema, a flaky paint rash, sparse discoloured hair and is apathetic but has some subcutaneous fat. A 10-month-old infant from the same village has severe muscle wasting, loss of all subcutaneous fat and is alert and hungry. These two pictures most likely represent:",
+  "options": {
+   "A": "Marasmus in the first child, kwashiorkor in the second",
+   "B": "Kwashiorkor in both children",
+   "C": "Marasmus in both children",
+   "D": "Kwashiorkor in the first child, marasmus in the second",
+   "E": "Vitamin A deficiency in the first child, zinc deficiency in the second"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Oedema, flaky paint dermatosis, hair changes and apathy with preserved fat mean kwashiorkor. Severe wasting without oedema in a younger, hungry infant means marasmus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01454"
+  ],
+  "stem": "A child with protein energy malnutrition shows loss of subcutaneous fat and weight reduction. The level of prevention appropriate at this point is:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Health promotion",
+   "C": "Specific protection",
+   "D": "Early diagnosis and prompt treatment",
+   "E": "Disability limitation and rehabilitation"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The disease is already present with signs, so secondary prevention (early diagnosis and prompt treatment) is needed to stop progression. Health promotion and specific protection are primary prevention, before disease begins.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01402",
+   "C01502"
+  ],
+  "stem": "A primigravida asks about her diet during breastfeeding. How many extra calories per day should be recommended to her?",
+  "options": {
+   "A": "150 kcal",
+   "B": "250 kcal",
+   "C": "350 kcal",
+   "D": "450 kcal",
+   "E": "550 kcal"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A lactating mother needs about 550 kcal/day extra in the first 6 months (Excel: lactation = normal + 550 kcal), compared with about 300 kcal extra in pregnancy. Newer ICMR figures give about 600 kcal.",
+  "key_note": "One version was not marked; the other version (options 450 to 850 kcal) marked 550 kcal.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01272",
+   "C01345",
+   "C01347",
+   "C00847"
+  ],
+  "stem": "Which one of the following diseases is transmitted through ingestion of infected milk?",
+  "options": {
+   "A": "Tuberculosis",
+   "B": "Shigellosis",
+   "C": "Malaria",
+   "D": "Hepatitis A",
+   "E": "Pneumonia"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Bovine tuberculosis (Mycobacterium bovis) is the classic milk-borne disease, prevented by pasteurisation. Malaria and pneumonia are not food-borne.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01255",
+   "C01354"
+  ],
+  "stem": "All of the following are milk-borne diseases EXCEPT:",
+  "options": {
+   "A": "Tuberculosis",
+   "B": "Brucellosis",
+   "C": "Typhus fever",
+   "D": "Dysentery",
+   "E": "Food poisoning"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Typhus is a rickettsial disease spread by lice, fleas and mites, not by milk. Bovine TB, brucellosis, typhoid, dysentery and staphylococcal food poisoning can all be milk-borne.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01562"
+  ],
+  "stem": "Which one of the following is a meat-borne disease?",
+  "options": {
+   "A": "Bacillus cereus infection",
+   "B": "Taeniasis",
+   "C": "Ascariasis",
+   "D": "Shigellosis",
+   "E": "Clostridium botulinum infection"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Taeniasis follows eating undercooked beef or pork containing cysticerci, the classic meat-borne parasitic disease. Bacillus cereus is linked to rice and botulism to canned foods.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01091"
+  ],
+  "stem": "A group of factory workers developed vomiting and abdominal cramps within 2-3 hours of eating egg salad prepared the previous night. Which statement best explains the mechanism of illness?",
+  "options": {
+   "A": "Invasion of the intestine by the pathogen",
+   "B": "Ingestion of heat-stable enterotoxin already present in the food",
+   "C": "Production of toxin after bacterial colonization in the gut",
+   "D": "Spore germination in the intestine",
+   "E": "Immune response to bacterial cell wall antigens"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "An incubation period of 1-6 hours means a preformed toxin; Staphylococcus aureus grows in protein-rich food left at room temperature and its enterotoxin is heat stable.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01092"
+  ],
+  "stem": "A 28-year-old man has double vision, dry mouth and difficulty swallowing. He ate home-canned vegetables the night before. The most likely diagnosis is:",
+  "options": {
+   "A": "Staphylococcal food poisoning",
+   "B": "Shigellosis",
+   "C": "Botulism",
+   "D": "Typhoid fever",
+   "E": "Listeriosis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Botulinum toxin from anaerobically preserved food blocks acetylcholine release, causing cranial nerve palsies and descending flaccid paralysis; treat with antitoxin and airway support.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01093"
+  ],
+  "stem": "During an outbreak of food poisoning at a school, stool cultures revealed multiple bacterial pathogens. Which public health intervention is most appropriate to prevent future outbreaks?",
+  "options": {
+   "A": "Mass antibiotic prophylaxis to all students",
+   "B": "Mandatory food safety training and certification for kitchen staff",
+   "C": "Routine deworming of all children",
+   "D": "Weekly chlorination of drinking water",
+   "E": "Isolation of symptomatic students only"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Several pathogens from one meal point to poor food handling, so training food handlers in hygiene and safe temperatures (above 60 C or below 5 C) tackles the root cause.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01658"
+  ],
+  "stem": "A 22 year old woman presents with a small diffuse enlargement of the thyroid gland. She is asymptomatic and her TSH, T4 and T3 are normal. What is the most important advice regarding management?",
+  "options": {
+   "A": "Get a thyroid scan done",
+   "B": "Get FNAC done",
+   "C": "Use iodized salt",
+   "D": "Ignore the swelling",
+   "E": "Eat green vegetables"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A small diffuse euthyroid goitre in a young woman is most likely due to iodine deficiency, so iodized salt is the key public health measure; FNAC is for nodules.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01632"
+  ],
+  "stem": "Eating outside the home has increased episodes of food poisoning. All of the following features are usually present in food poisoning EXCEPT:",
+  "options": {
+   "A": "Onset is with vomiting",
+   "B": "Tenesmus is present",
+   "C": "Fever is present",
+   "D": "Secondary cases occur",
+   "E": "Stools are frequent and contain blood and mucus"
+  },
+  "answer": "D",
+  "explanation": "Food poisoning affects a single group of people who shared a common meal, with no secondary cases. Secondary cases in the neighbourhood are typical of cholera, not food poisoning.",
+  "key_note": "Source key marked D with question marks beside it; D is confirmed by the standard cholera versus food poisoning table.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01672",
+   "C00713"
+  ],
+  "stem": "A 4-year-old child has oedema of the limbs, sparse blond hair and dermatosis. His weight is 70% of the standard for age. The likely condition is:",
+  "options": {
+   "A": "Nephrotic syndrome",
+   "B": "Marasmus",
+   "C": "Seborrhoeic dermatitis",
+   "D": "Wet beriberi",
+   "E": "Kwashiorkor"
+  },
+  "answer": "E",
+  "explanation": "Oedema with hair and skin changes and weight 60-80% of standard is kwashiorkor; marasmus is severe wasting below 60% without oedema.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01523"
+  ],
+  "stem": "A 30-year-old woman is brought to hospital with strong labour pains for 3 hours and no progress. She has pelvic deformities causing cephalopelvic disproportion, and the baby is delivered by caesarean section. She has most likely suffered from deficiency of:",
+  "options": {
+   "A": "Vitamin A",
+   "B": "Vitamin B",
+   "C": "Vitamin C",
+   "D": "Vitamin D",
+   "E": "Vitamin E"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Vitamin D deficiency causes rickets in childhood and osteomalacia in adults, both of which deform the pelvis and lead to contracted pelvis and obstructed labour.",
+  "key_note": "",
+  "figure": ""
+ }
+]

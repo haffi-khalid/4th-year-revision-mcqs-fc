@@ -1,0 +1,344 @@
+[
+ {
+  "cids": [
+   "C01126"
+  ],
+  "stem": "Regarding the anatomy of the sclera, which statement is correct?",
+  "options": {
+   "A": "It is a tough fibrous coat external to the neuroretina",
+   "B": "Its main function is to provide nutrition to the underlying layers",
+   "C": "It is composed of collagen fibres in an irregular arrangement that makes it opaque",
+   "D": "It is a highly vascular layer with rich anastomoses",
+   "E": "It is pierced by the optic nerve lateral to the fovea"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Scleral collagen fibres vary in size and are irregularly arranged, and the sclera is relatively hydrated, so it is opaque unlike the cornea. It is relatively avascular, protective rather than nutritive, and the optic nerve leaves about 3 mm nasal to the fovea.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01127"
+  ],
+  "stem": "From outside inwards, the anterior sclera is covered superficially by which layers?",
+  "options": {
+   "A": "Conjunctiva and Tenon's capsule",
+   "B": "Tenon's capsule and conjunctiva",
+   "C": "Orbital fascia, conjunctiva and Tenon's capsule",
+   "D": "Conjunctiva only",
+   "E": "Tenon's capsule only"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Over the anterior globe the order from outside is conjunctiva, Tenon's capsule, episclera and then sclera; posteriorly only Tenon's capsule covers it.",
+  "key_note": "The paper key marked E (Tenon's capsule only); correct is A because the question asks for the layers from outside inwards over the anterior sclera, which include the conjunctiva. E is true only behind the limbal region.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01129"
+  ],
+  "stem": "A young girl has temporal redness of the left eye for three days. There is mild to moderate congestion of superficial vessels which move easily over the surface of the sclera. No nodule is seen. What is the diagnosis?",
+  "options": {
+   "A": "Nodular episcleritis",
+   "B": "Diffuse (simple) episcleritis",
+   "C": "Nodular scleritis",
+   "D": "Pterygium",
+   "E": "Diffuse scleritis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Mobile superficial congested vessels with sectoral redness and no nodule describe simple episcleritis, which is sectoral in about 70% (Jatoi). Nodular episcleritis needs a localised movable nodule; scleritis vessels do not move.",
+  "key_note": "The paper key marked A (nodular episcleritis); no nodule is described, so B (simple episcleritis, listed as diffuse) is the better answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01130"
+  ],
+  "stem": "All of the following are common features of a case of episcleritis EXCEPT:",
+  "options": {
+   "A": "Redness",
+   "B": "Ocular discomfort",
+   "C": "Tenderness",
+   "D": "Decreased vision",
+   "E": "Spontaneous resolution"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Episcleritis is a benign, self-limiting inflammation with redness and mild discomfort; it does not reduce vision.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01138",
+   "C01137"
+  ],
+  "stem": "Which of the following drops is used to differentiate scleritis from episcleritis?",
+  "options": {
+   "A": "Pilocarpine",
+   "B": "Timolol",
+   "C": "Mydriacyl (tropicamide)",
+   "D": "Alcaine (proparacaine)",
+   "E": "Phenylephrine"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Topical phenylephrine 2.5% constricts the superficial episcleral vessels, so redness of episcleritis blanches while scleritis stays red.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00081"
+  ],
+  "stem": "Which feature differentiates scleritis from episcleritis?",
+  "options": {
+   "A": "Ulceration",
+   "B": "Secondary glaucoma",
+   "C": "Corneal and uveal involvement",
+   "D": "All of the above"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Scleritis is a deeper, destructive inflammation that spreads to the adjacent cornea (sclerosing keratitis, peripheral ulcerative keratitis) and uvea (uveitis); episcleritis does not.",
+  "key_note": "Loosely worded item: scleritis can also cause glaucoma and scleral necrosis, but the paper key C is kept as the classic distinguishing involvement.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01142"
+  ],
+  "stem": "Which of the following clinical features is more common in scleritis than episcleritis?",
+  "options": {
+   "A": "It blanches in response to topical phenylephrine, while episcleritis does not",
+   "B": "It is potentially progressively destructive and sight threatening",
+   "C": "It is simple or nodular in clinical appearance",
+   "D": "It is not associated with systemic collagen vascular disease",
+   "E": "It has minimal tenderness compared with episcleritis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Scleritis can progress to scleral necrosis, keratitis, uveitis and perforation, so it threatens sight. It does not blanch with phenylephrine, is tender, and is often linked to systemic disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01133"
+  ],
+  "stem": "A middle-aged woman has a diffusely red eye; your differential diagnosis is episcleritis or scleritis. All of the following are true about scleritis EXCEPT:",
+  "options": {
+   "A": "It usually needs oral steroids or NSAIDs",
+   "B": "It has systemic associations in a large proportion of cases",
+   "C": "Repeated episodes lead to scleral thinning",
+   "D": "It cannot be differentiated from episcleritis clinically",
+   "E": "Repeated episodes can lead to globe perforation"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Scleritis is distinguished clinically by severe boring pain, tenderness, deep violaceous redness, immobile vessels and failure to blanch with phenylephrine.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01134"
+  ],
+  "stem": "Which of the following has a systemic association in about 50% of cases?",
+  "options": {
+   "A": "Diffuse episcleritis",
+   "B": "Nodular episcleritis",
+   "C": "Trachoma",
+   "D": "Scleritis",
+   "E": "Keratitis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "About half of patients with scleritis have an underlying systemic immune disease, most often rheumatoid arthritis (Jatoi).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01128"
+  ],
+  "stem": "The most common cause of scleritis is:",
+  "options": {
+   "A": "Connective tissue (collagen vascular) disease",
+   "B": "Herpes zoster ophthalmicus",
+   "C": "Tuberculosis",
+   "D": "Leprosy",
+   "E": "Syphilis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Scleritis is usually an immune-mediated vasculitis linked with connective tissue disease, rheumatoid arthritis being by far the commonest. Infective causes are rare.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01132"
+  ],
+  "stem": "All of the following may be associated with scleritis EXCEPT:",
+  "options": {
+   "A": "Ischaemic heart disease",
+   "B": "Wegener's granulomatosis",
+   "C": "Rheumatoid arthritis",
+   "D": "Polyarteritis nodosa",
+   "E": "Relapsing polychondritis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Scleritis is associated with systemic vasculitis and connective tissue diseases: rheumatoid arthritis (commonest), granulomatosis with polyangiitis, PAN and relapsing polychondritis. Ischaemic heart disease is not linked.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01135"
+  ],
+  "stem": "Causes of scleritis include all EXCEPT:",
+  "options": {
+   "A": "Entropion",
+   "B": "Melanosis",
+   "C": "Trauma",
+   "D": "Migraine",
+   "E": "Rheumatoid arthritis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Scleritis follows connective tissue disease such as rheumatoid arthritis, infection, and trauma including surgery. Entropion is a lid malposition that does not inflame the sclera.",
+  "key_note": "Flawed item: melanosis and migraine are not recognised causes either; the paper key A is kept as the intended answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01136"
+  ],
+  "stem": "All are ocular features of rheumatoid arthritis EXCEPT:",
+  "options": {
+   "A": "Scleritis",
+   "B": "Epiphora",
+   "C": "Uveitis",
+   "D": "Corneal melting",
+   "E": "Cataract"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Rheumatoid arthritis causes dry eye (keratoconjunctivitis sicca), not watering. Scleritis, peripheral corneal melting, and cataract from steroid treatment are recognised features.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01441"
+  ],
+  "stem": "A patient with arthritis is referred from the medical ward with a painful, localised inflamed swelling 3 mm lateral to the cornea in the left eye. The most probable diagnosis is:",
+  "options": {
+   "A": "Diffuse episcleritis",
+   "B": "Nodular scleritis",
+   "C": "Pterygium",
+   "D": "Pinguecula",
+   "E": "Phlycten"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A painful, tender, immobile localised swelling in a patient with arthritis is nodular scleritis; pinguecula and pterygium are painless.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01131"
+  ],
+  "stem": "Visual impairment is the presenting complaint of which of the following?",
+  "options": {
+   "A": "Diffuse anterior scleritis",
+   "B": "Diffuse episcleritis",
+   "C": "Nodular episcleritis",
+   "D": "Nodular scleritis",
+   "E": "Posterior scleritis"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Posterior scleritis presents with reduced vision from choroidal folds, exudative retinal detachment, macular oedema or optic disc swelling, often with little external redness.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01960"
+  ],
+  "stem": "A patient with deep ocular pain and subretinal fluid is suspected of having posterior scleritis with an exudative retinal detachment. Which finding would confirm posterior scleritis?",
+  "options": {
+   "A": "Severe vitritis",
+   "B": "Vitreous haemorrhage",
+   "C": "Cystoid macular oedema",
+   "D": "Low intraocular pressure",
+   "E": "A T sign on B-scan"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "On B-scan ultrasound, fluid in thickened sub-Tenon space meeting the optic nerve shadow forms a T sign, the characteristic finding of posterior scleritis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01125"
+  ],
+  "stem": "Of the different types of scleritis, the worst is:",
+  "options": {
+   "A": "Diffuse episcleritis",
+   "B": "Nodular scleritis",
+   "C": "Necrotising scleritis",
+   "D": "Nodular episcleritis",
+   "E": "None of the above"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Necrotising scleritis is the most destructive form: severe pain, avascular patches, scleral thinning and poor visual prognosis, with high mortality from associated vasculitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00214"
+  ],
+  "stem": "A 12-year-old child has ocular pain, redness and blurred vision in the right eye 3 weeks after squint surgery. The pain does not respond to the usual postoperative analgesics. There is a necrotising process at the site of surgery that is extending outwards. What is the most likely diagnosis?",
+  "options": {
+   "A": "Bacterial conjunctivitis",
+   "B": "Bacterial endophthalmitis",
+   "C": "Necrotising scleritis",
+   "D": "Orbital myositis",
+   "E": "Orbital cellulitis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Surgically induced necrotising scleritis starts at the operative site weeks after surgery, with severe pain and spreading scleral necrosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01139"
+  ],
+  "stem": "All of the following are treatment options for a case of scleritis EXCEPT:",
+  "options": {
+   "A": "Oral steroids",
+   "B": "Oral non-steroidal anti-inflammatory drugs",
+   "C": "Combined steroids and NSAIDs",
+   "D": "Mitomycin",
+   "E": "Subconjunctival injection of steroids"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Scleritis is treated systemically with NSAIDs, steroids and immunosuppressants. Mitomycin C is an antimetabolite used in pterygium and glaucoma surgery and can itself cause scleral melting.",
+  "key_note": "",
+  "figure": ""
+ }
+]

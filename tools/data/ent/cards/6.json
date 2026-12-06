@@ -1,0 +1,123 @@
+[
+ {
+  "id": "6-f1",
+  "covers": [
+   "6-1"
+  ],
+  "f": "Which canal does the caloric test assess?",
+  "a": "The lateral (horizontal) semicircular canal",
+  "w": "The head is raised 30 degrees to make it vertical.",
+  "r": "Dhingra 6th ed, pdf p.58"
+ },
+ {
+  "id": "6-f2",
+  "covers": [
+   "6-2"
+  ],
+  "f": "In which condition is the fistula sign positive?",
+  "a": "Cholesteatoma eroding the lateral canal",
+  "w": "Erosion of the bony labyrinth is required.",
+  "r": "Dhingra 6th ed, pdf p.95"
+ },
+ {
+  "id": "6-f3",
+  "covers": [
+   "6-3"
+  ],
+  "f": "Which test best confirms a perilymph fistula?",
+  "a": "Beta-2 transferrin assay",
+  "w": "It is present in perilymph and CSF only.",
+  "x": "The fistula test, often negative.",
+  "r": ""
+ },
+ {
+  "id": "6-f4",
+  "covers": [
+   "6-4"
+  ],
+  "f": "Tullio phenomenon, Hennebert sign and a bony defect over the arcuate eminence: which canal?",
+  "a": "Superior semicircular canal",
+  "w": "Dehiscence creates a third window.",
+  "r": ""
+ },
+ {
+  "id": "6-f5",
+  "covers": [
+   "6-5",
+   "6-6",
+   "6-11"
+  ],
+  "f": "What is the commonest cause of peripheral vertigo?",
+  "a": "BPPV",
+  "w": "Brief positional vertigo with no hearing loss.",
+  "x": "Meniere's, which has fluctuating hearing loss and tinnitus.",
+  "r": ""
+ },
+ {
+  "id": "6-f6",
+  "covers": [
+   "6-7"
+  ],
+  "f": "What pathology causes BPPV?",
+  "a": "Loose calcium carbonate crystals (otoconia) in endolymph",
+  "w": "They settle on the cupula of the posterior canal.",
+  "r": "Dhingra 6th ed, pdf p.60"
+ },
+ {
+  "id": "6-f7",
+  "covers": [
+   "6-8"
+  ],
+  "f": "Which canal is most often involved in BPPV?",
+  "a": "Posterior semicircular canal",
+  "w": "It is the most dependent canal.",
+  "r": "Dhingra 6th ed, pdf p.60"
+ },
+ {
+  "id": "6-f8",
+  "covers": [
+   "6-9",
+   "6-10"
+  ],
+  "f": "What nystagmus does posterior canal BPPV cause on Dix-Hallpike?",
+  "a": "Upbeating with torsional component toward the affected ear",
+  "w": "It is latent, fatiguable and lasts under a minute.",
+  "x": "Horizontal nystagmus, which is lateral canal BPPV.",
+  "r": ""
+ },
+ {
+  "id": "6-f9",
+  "covers": [
+   "6-12"
+  ],
+  "f": "Which test diagnoses BPPV?",
+  "a": "Dix-Hallpike test",
+  "w": "Epley's manoeuvre is the treatment.",
+  "x": "Epley's manoeuvre.",
+  "r": "Dhingra 6th ed, pdf p.60"
+ },
+ {
+  "id": "6-f10",
+  "covers": [
+   "6-13"
+  ],
+  "f": "What is the treatment of BPPV?",
+  "a": "Epley's manoeuvre",
+  "w": "It repositions debris from the posterior canal into the utricle.",
+  "x": "Dix-Hallpike or reassurance.",
+  "c": "One compiled key marked reassurance; the MCQ answer is Epley.",
+  "r": "Dhingra 6th ed, pdf p.60"
+ },
+ {
+  "id": "6-f11",
+  "covers": [
+   "6-14",
+   "6-15"
+  ],
+  "f": "Severe vertigo for days after a viral illness with no hearing loss: diagnosis and site?",
+  "a": "Vestibular neuronitis; vestibular nerve",
+  "w": "Labyrinthitis would give hearing loss.",
+  "x": "Labyrinthitis.",
+  "r": "Dhingra 6th ed, pdf p.60"
+ }
+]

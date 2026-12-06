@@ -1,0 +1,86 @@
+[
+ {
+  "id": "9-f1",
+  "f": "Which tube connects the middle ear to the nasopharynx?",
+  "a": "Eustachian (pharyngotympanic) tube",
+  "w": "It ventilates the middle ear and equalises pressure.",
+  "r": "Dhingra 6th ed, pdf p.72",
+  "covers": [
+   "9-1"
+  ]
+ },
+ {
+  "id": "9-f2",
+  "f": "What is true of the infant Eustachian tube?",
+  "a": "Shorter, wider, more horizontal, with no angulation at the isthmus",
+  "w": "This favours reflux of nasopharyngeal secretions. Adult tube is 36 mm long at about 45 degrees.",
+  "x": "Adult features are not infant features.",
+  "r": "Dhingra 6th ed, pdf p.73",
+  "covers": [
+   "9-2"
+  ]
+ },
+ {
+  "id": "9-f3",
+  "f": "Length and parts of the adult Eustachian tube?",
+  "a": "About 36 mm: bony one-third (12 mm) posterolateral, cartilaginous two-thirds (24 mm) anteromedial",
+  "w": "24 mm is the length of the external canal, where the outer third is cartilaginous (the reverse).",
+  "r": "Dhingra 6th ed, pdf p.73",
+  "covers": [
+   "9-3",
+   "9-4"
+  ]
+ },
+ {
+  "id": "9-f4",
+  "f": "Which muscle opens the Eustachian tube on swallowing?",
+  "a": "Tensor veli palatini (dilator tubae)",
+  "w": "It attaches to the lateral lamina of the tube and opens it on swallowing, yawning and sneezing. Levator veli palatini only assists.",
+  "r": "Dhingra 6th ed, pdf p.73",
+  "covers": [
+   "9-5"
+  ]
+ },
+ {
+  "id": "9-f5",
+  "f": "Commonest cause of Eustachian tube dysfunction in children?",
+  "a": "Adenoids",
+  "w": "They block the tube, harbour pathogens and release inflammatory mediators.",
+  "r": "Dhingra 6th ed, pdf p.75",
+  "covers": [
+   "9-6"
+  ]
+ },
+ {
+  "id": "9-f6",
+  "f": "Effect of Eustachian tube blockage on the middle ear?",
+  "a": "Negative middle ear pressure",
+  "w": "Air is absorbed, the drum retracts and later transudation gives otitis media with effusion.",
+  "r": "Dhingra 6th ed, pdf p.75",
+  "covers": [
+   "9-7"
+  ]
+ },
+ {
+  "id": "9-f7",
+  "f": "Signs of a retracted tympanic membrane?",
+  "a": "Dull drum, broken or absent cone of light, foreshortened handle, prominent lateral process; no perforation",
+  "w": "A pearly grey shiny drum is normal.",
+  "x": "Pearly grey shiny is normal, not retracted.",
+  "r": "",
+  "covers": [
+   "9-8",
+   "9-9"
+  ]
+ },
+ {
+  "id": "9-f8",
+  "f": "Pregnant woman hears her own breathing and her drum moves with respiration. Diagnosis?",
+  "a": "Patulous Eustachian tube",
+  "w": "Autophony of voice and breath; associated with rapid weight loss, pregnancy and oral contraceptive pill.",
+  "r": "Dhingra 6th ed, pdf p.76",
+  "covers": [
+   "9-10"
+  ]
+ }
+]

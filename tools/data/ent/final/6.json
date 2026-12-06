@@ -1,0 +1,287 @@
+[
+ {
+  "cids": [
+   "C00909"
+  ],
+  "stem": "A patient in a high dependency unit needs a caloric test. The caloric test determines the function of the:",
+  "options": {
+   "A": "Posterior semicircular canal",
+   "B": "Saccule",
+   "C": "Utricle",
+   "D": "Lateral semicircular canal",
+   "E": "Superior semicircular canal"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In the Fitzgerald-Hallpike caloric test the head is raised 30 degrees to make the lateral (horizontal) canal vertical, so warm or cold water sets up convection currents in it and induces nystagmus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00701"
+  ],
+  "stem": "The fistula sign (nystagmus induced by pressure changes in the external canal) may be positive in:",
+  "options": {
+   "A": "Central drum perforation",
+   "B": "Atelectatic drum",
+   "C": "Cholesteatoma",
+   "D": "Otosclerosis",
+   "E": "Otitis media with effusion"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Fistula test is positive when the bony labyrinth is eroded, most often the lateral semicircular canal by cholesteatoma, or after fenestration or a post-stapedectomy fistula.",
+  "key_note": "Option E added by reviewer; the source paper had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02036"
+  ],
+  "stem": "Which investigation best confirms a perilymph fistula (perilymph leak)?",
+  "options": {
+   "A": "Fistula test",
+   "B": "Romberg test",
+   "C": "Beta-2 transferrin assay of middle ear fluid",
+   "D": "Electrocochleography",
+   "E": "Caloric test"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Beta-2 transferrin is found in perilymph and CSF but not in other body fluids, so detecting it in middle ear fluid confirms a leak. The fistula test is often negative even when a fistula is present.",
+  "key_note": "Source asked for the 'most sensitive' test; no test is highly sensitive for perilymph fistula, so the stem was reworded to 'best confirms', keeping the source answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02030"
+  ],
+  "stem": "A patient complains of vertigo induced by loud sounds (Tullio phenomenon) and by straining (Hennebert's sign). A CT scan shows a bony defect over the arcuate eminence. Which canal is most likely involved?",
+  "options": {
+   "A": "Posterior semicircular canal",
+   "B": "Horizontal semicircular canal",
+   "C": "Superior semicircular canal",
+   "D": "Cochlear aqueduct",
+   "E": "Vestibular aqueduct"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The superior canal lies under the arcuate eminence; dehiscence of its bony roof creates a 'third window' so sound and pressure move endolymph, causing superior canal dehiscence syndrome.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00808"
+  ],
+  "stem": "A 32-year-old woman presents with vertigo. The most common cause of peripheral vertigo is:",
+  "options": {
+   "A": "Benign paroxysmal positional vertigo",
+   "B": "Meniere's disease",
+   "C": "Acoustic neuroma",
+   "D": "Vascular occlusion of labyrinthine artery",
+   "E": "Labyrinthitis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "BPPV is the commonest cause of peripheral vestibular vertigo.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00305"
+  ],
+  "stem": "Which condition is characterised by vertigo when the head is placed in a certain critical position, without hearing loss?",
+  "options": {
+   "A": "Meniere's disease",
+   "B": "Benign paroxysmal positional vertigo",
+   "C": "Vestibulotoxic drugs",
+   "D": "Vestibulitis",
+   "E": "Acoustic neuroma"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "BPPV causes brief vertigo in a critical head position with no hearing loss or other neurological symptoms. Meniere's disease has fluctuating hearing loss and tinnitus.",
+  "key_note": "Option E added by reviewer; the source paper had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00752"
+  ],
+  "stem": "Which pathology is responsible for benign paroxysmal positional vertigo?",
+  "options": {
+   "A": "Vestibular neuronitis",
+   "B": "Acute serous labyrinthitis",
+   "C": "Acute purulent labyrinthitis",
+   "D": "Loose calcium carbonate crystals floating in endolymph",
+   "E": "Vestibulotoxic drugs"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Otoconial debris (calcium carbonate) released from the degenerating utricular macula floats in the endolymph and settles on the cupula of the posterior canal, causing vertigo in critical positions.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00338",
+   "C01968"
+  ],
+  "stem": "A 30-year-old man has recurrent attacks of vertigo, mostly with head movements during sleep, for the last 3 days. Each attack lasts seconds, with no hearing loss or tinnitus. What is the most likely site of pathology?",
+  "options": {
+   "A": "Lateral semicircular canal",
+   "B": "Posterior semicircular canal",
+   "C": "Superior semicircular canal",
+   "D": "Utricle and saccule",
+   "E": "Endolymphatic sac"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "This is BPPV, which most commonly involves the posterior semicircular canal, the most dependent canal, where otoconial debris collects.",
+  "key_note": "Option E added by reviewer; the marked source had four options. One variant was unmarked.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00449"
+  ],
+  "stem": "The nystagmus arising from the posterior semicircular canal is:",
+  "options": {
+   "A": "Purely horizontal",
+   "B": "Vertical (upbeating) with a torsional component",
+   "C": "Downbeating",
+   "D": "Horizontal geotropic",
+   "E": "Absent"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The posterior canal lies in a vertical plane, so its stimulation (as in posterior canal BPPV) gives upbeating nystagmus with a torsional component. Horizontal nystagmus comes from the lateral canal.",
+  "key_note": "Source options listed 'vertical', 'rotatory' and 'torsional' separately, which overlap; reviewer rewrote the options. Answer B matches the paper key (vertical).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02059"
+  ],
+  "stem": "Which nystagmus pattern is characteristic of posterior canal benign paroxysmal positional vertigo?",
+  "options": {
+   "A": "Geotropic horizontal nystagmus",
+   "B": "Ageotropic horizontal nystagmus",
+   "C": "Upbeating and torsional, with the upper pole beating towards the affected (lower) ear",
+   "D": "Downbeating and torsional",
+   "E": "Pure vertical nystagmus"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "On Dix-Hallpike testing posterior canal BPPV gives upbeating torsional nystagmus towards the undermost ear after a short latency, fatiguable and lasting under a minute. Horizontal patterns point to lateral canal BPPV.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00607",
+   "C00361",
+   "C00570",
+   "C00189",
+   "C00043",
+   "C01809"
+  ],
+  "stem": "A 35-year-old man has vertigo lasting a few seconds when he puts his head on the pillow. There is no hearing loss and tuning fork tests are normal. The diagnosis is:",
+  "options": {
+   "A": "Meniere's disease",
+   "B": "Acoustic neuroma",
+   "C": "Benign paroxysmal positional vertigo",
+   "D": "Labyrinthitis",
+   "E": "Vestibular neuronitis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Brief positional vertigo with normal hearing is BPPV. Meniere's lasts hours with hearing loss and tinnitus; vestibular neuronitis gives continuous vertigo for days.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00076",
+   "C00860",
+   "C00174",
+   "C00608",
+   "C01860"
+  ],
+  "stem": "Benign paroxysmal positional vertigo is vertigo provoked by a change in head position and relieved after seconds or minutes. Which clinical test helps its diagnosis?",
+  "options": {
+   "A": "Caloric test",
+   "B": "Dix-Hallpike test",
+   "C": "Fistula test",
+   "D": "HINTS test",
+   "E": "Romberg's test"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The Dix-Hallpike (positional) manoeuvre reproduces vertigo and nystagmus with latency, fatigability and fixed direction, confirming BPPV and separating it from central positional vertigo. Epley's manoeuvre is treatment, not diagnosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00266",
+   "C00908",
+   "C00595",
+   "C00088",
+   "C00599"
+  ],
+  "stem": "A middle-aged woman has vertigo when she turns her head to the right, lasting less than a minute, with no hearing loss. The most appropriate treatment is:",
+  "options": {
+   "A": "Dix-Hallpike manoeuvre",
+   "B": "Diuretics",
+   "C": "Epley's manoeuvre",
+   "D": "Vasodilators",
+   "E": "Vestibular sedatives"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Epley's canalith repositioning manoeuvre moves otoconial debris from the posterior canal back into the utricle and cures about 80% after one session. Dix-Hallpike is diagnostic; diuretics and vasodilators are for Meniere's.",
+  "key_note": "One compiled key marked Reassurance; correct is Epley's manoeuvre, which Dhingra gives as the treatment of BPPV whatever its cause, including head trauma.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00259",
+   "C00341"
+  ],
+  "stem": "A 40-year-old woman has severe vertigo for the last 5 days, with nausea and vomiting. She had a flu-like illness 1 to 2 weeks earlier. There is no hearing loss. What is the most likely diagnosis?",
+  "options": {
+   "A": "Benign paroxysmal positional vertigo",
+   "B": "Meniere's disease",
+   "C": "Suppurative labyrinthitis",
+   "D": "Cochlear otosclerosis",
+   "E": "Vestibular neuronitis"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Sudden severe vertigo lasting days after a viral illness, with no cochlear symptoms, is vestibular neuronitis (viral attack on the vestibular ganglion). Labyrinthitis would cause sensorineural hearing loss.",
+  "key_note": "Several paper keys marked Labyrinthitis or Suppurative labyrinthitis; correct is vestibular neuronitis because there is no hearing loss.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00685"
+  ],
+  "stem": "Which structure is involved in vestibular neuronitis?",
+  "options": {
+   "A": "Membranous labyrinth",
+   "B": "Scala vestibuli",
+   "C": "Scala tympani",
+   "D": "Vestibular nerve",
+   "E": "Vestibular artery"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Vestibular neuronitis is a viral inflammation of the vestibular nerve and ganglion, which is why hearing is spared.",
+  "key_note": "",
+  "figure": ""
+ }
+]

@@ -1,0 +1,148 @@
+[
+ {
+  "cids": [
+   "C00537"
+  ],
+  "stem": "All of the following are constituents of snake venom EXCEPT:",
+  "options": {
+   "A": "Hyaluronidase",
+   "B": "Phospholipase A2",
+   "C": "Transaminase",
+   "D": "Endonuclease",
+   "E": "Lipase"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Snake venom is modified saliva containing enzymes such as proteinases, phospholipases, hyaluronidase (spreading factor), nucleases and cholinesterase, plus neurotoxins and haemolysins. Transaminase is not a venom constituent.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00511",
+   "C01587"
+  ],
+  "stem": "A snakebite victim is brought to a health facility 6 hours after the bite. There is oozing of blood and swelling at the bite site, with ecchymosis and serum-filled blebs. The snake most likely involved is:",
+  "options": {
+   "A": "Viper",
+   "B": "Cobra",
+   "C": "Sea snake",
+   "D": "Krait",
+   "E": "Anaconda"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Marked local swelling, blistering and bleeding point to vasculotoxic (haemotoxic) venom of vipers such as Russell's and saw-scaled vipers. Cobra and krait are neurotoxic and sea snakes myotoxic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01067"
+  ],
+  "stem": "A 35-year-old farmer is bitten by a snake. Within an hour he develops ptosis, difficulty swallowing, generalized muscle weakness and then respiratory distress. Which type of venom is most likely responsible?",
+  "options": {
+   "A": "Cardiotoxic venom",
+   "B": "Cytotoxic venom",
+   "C": "Haemotoxic venom",
+   "D": "Myotoxic venom",
+   "E": "Neurotoxic venom"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Ptosis, bulbar palsy and respiratory failure are due to neurotoxic venom of elapids (cobra, krait), which blocks neuromuscular transmission causing descending flaccid paralysis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00536"
+  ],
+  "stem": "In cobra envenomation, death occurs due to:",
+  "options": {
+   "A": "Respiratory failure",
+   "B": "Stroke",
+   "C": "Internal haemorrhage",
+   "D": "Nephrotoxicity",
+   "E": "Cardiac failure"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Cobra venom is neurotoxic, and death results from paralysis of the respiratory muscles. Internal haemorrhage and renal failure are features of viper bites.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01069"
+  ],
+  "stem": "A 25-year-old man is bitten by a snake and has severe pain, swelling and redness at the bite site. What is the initial management?",
+  "options": {
+   "A": "Apply a tourniquet below the bite site",
+   "B": "Suction the venom out of the wound",
+   "C": "Immobilize the affected limb",
+   "D": "Administer antibiotics immediately",
+   "E": "Apply ice packs to the bite area"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Reassure the patient and immobilize the bitten limb with a splint to slow lymphatic spread of venom, then transfer for antivenom. Tight tourniquets, cutting, suction and ice are harmful.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01256",
+   "C00145"
+  ],
+  "stem": "The commonest cause of blindness in Pakistan is:",
+  "options": {
+   "A": "Retinal detachment",
+   "B": "Cataract",
+   "C": "Glaucoma",
+   "D": "Vitamin A deficiency",
+   "E": "Corneal opacity"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cataract is the leading cause of blindness in Pakistan and other developing countries, and it is curable by surgery.",
+  "key_note": "One paper marked D (Vitamin A deficiency); correct is B, cataract, the leading cause of blindness in Pakistan.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01383"
+  ],
+  "stem": "Which branch of science deals with the health care of senior citizens?",
+  "options": {
+   "A": "Biogerontology",
+   "B": "Experimental gerontology",
+   "C": "Geriatrics",
+   "D": "Psychiatric gerontology",
+   "E": "Social gerontology"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Geriatrics (clinical gerontology) is the care of the aged. Gerontology is the wider study of physical and psychological changes of ageing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01447"
+  ],
+  "stem": "Normal ageing is said to start as early as 30 years of age. After this age, there is a 7% reduction in metabolic rate over every interval of how many years?",
+  "options": {
+   "A": "5",
+   "B": "10",
+   "C": "15",
+   "D": "20",
+   "E": "25"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Metabolic rate and energy needs fall gradually with age because of loss of lean muscle mass, roughly 7% per decade after 30, so energy intake should be reduced as people age.",
+  "key_note": "Not marked in the source paper; answer by reviewer (the per-decade figure is the intended teaching point).",
+  "figure": ""
+ }
+]

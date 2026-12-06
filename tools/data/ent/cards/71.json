@@ -1,0 +1,28 @@
+[
+ {
+  "id": "71-f1",
+  "f": "Which laser is most used in ENT?",
+  "a": "CO2 laser (10,600 nm)",
+  "w": "It cuts precisely, coagulates small vessels and vaporises tissue with little damage nearby, ideal for laryngeal microsurgery.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "71-1"
+  ]
+ },
+ {
+  "id": "71-f2",
+  "f": "In cryosurgery, what freezing temperature destroys tissue?",
+  "a": "-30 C or below",
+  "w": "Rapid freezing followed by slow thawing kills cells. Probe tips reach -70 C or lower by the Joule-Thomson effect.",
+  "h": "",
+  "x": "The probe tip temperature is lower than the tissue-destroying range.",
+  "c": "The original question asked probe temperature; the key uses the tissue range.",
+  "r": "Dhingra 6th ed, pdf p.375",
+  "covers": [
+   "71-2"
+  ]
+ }
+]

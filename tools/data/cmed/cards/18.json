@@ -1,0 +1,230 @@
+[
+ {
+  "id": "18-f1",
+  "f": "Is enforcing a communication skill?",
+  "a": "No; communication skills are speaking, listening, writing and reasoning",
+  "w": "Communication is two-way exchange. Enforcing is compelling by authority.",
+  "r": "",
+  "covers": [
+   "18-1"
+  ]
+ },
+ {
+  "id": "18-f2",
+  "f": "Why were pictorial warnings put on cigarette packs for a largely illiterate population?",
+  "a": "The strategy targets the receiver, who cannot decode written messages",
+  "w": "Communication must match the receiver's level of understanding.",
+  "h": "Picture for the receiver",
+  "r": "",
+  "covers": [
+   "18-2"
+  ]
+ },
+ {
+  "id": "18-f3",
+  "f": "What is the didactic method of communication?",
+  "a": "One-way communication from sender to audience, as in a lecture",
+  "w": "There is little participation and no feedback. Films and exhibitions are also one-way.",
+  "h": "Didactic = lecture",
+  "x": "Group discussion and panels are two-way.",
+  "r": "Excel Community Medicine, pdf p.299",
+  "covers": [
+   "18-3"
+  ]
+ },
+ {
+  "id": "18-f4",
+  "f": "What is the Socratic method of teaching?",
+  "a": "Two-way, question and answer communication with active audience participation",
+  "w": "Both teacher and audience raise questions, so behaviour change is more likely.",
+  "r": "Excel Community Medicine, pdf p.299",
+  "covers": [
+   "18-4",
+   "18-23"
+  ]
+ },
+ {
+  "id": "18-f5",
+  "f": "Which of lecture, film, exhibition and panel discussion is a Socratic two-way method?",
+  "a": "Panel discussion",
+  "w": "Panelists talk and the audience then joins with questions.",
+  "r": "",
+  "covers": [
+   "18-5"
+  ]
+ },
+ {
+  "id": "18-f6",
+  "f": "Whose responsibility is health education?",
+  "a": "Every health worker",
+  "w": "It is an integral part of all health care.",
+  "r": "",
+  "covers": [
+   "18-6"
+  ]
+ },
+ {
+  "id": "18-f7",
+  "f": "Which is NOT a principle of health education: credibility, interest, participation or order?",
+  "a": "Order",
+  "w": "Recognised principles include credibility, interest, participation, motivation, comprehension and reinforcement.",
+  "r": "",
+  "covers": [
+   "18-7"
+  ]
+ },
+ {
+  "id": "18-f8",
+  "f": "What is deliberate persuasive communication that manipulates feelings and beliefs called?",
+  "a": "Propaganda",
+  "w": "Persuasion becomes propaganda when used to manipulate.",
+  "r": "Excel Community Medicine, pdf p.301",
+  "covers": [
+   "18-8"
+  ]
+ },
+ {
+  "id": "18-f9",
+  "f": "What term is the best option for giving knowledge without planned behaviour change?",
+  "a": "Publicity",
+  "w": "Education aims at behaviour change; publicity just informs.",
+  "x": "Textbook contrast is education versus propaganda; publicity is closest offered option.",
+  "r": "",
+  "covers": [
+   "18-9"
+  ]
+ },
+ {
+  "id": "18-f10",
+  "f": "What is the correct sequence of behaviour change stages?",
+  "a": "Awareness, motivation, action",
+  "w": "Adoption is part of the action stage.",
+  "h": "AMA",
+  "r": "",
+  "covers": [
+   "18-10"
+  ]
+ },
+ {
+  "id": "18-f11",
+  "f": "What is the ultimate desired outcome of a health education programme called?",
+  "a": "Goal",
+  "w": "Objectives are the specific measurable steps and targets are quantified time-bound forms.",
+  "r": "",
+  "covers": [
+   "18-11"
+  ]
+ },
+ {
+  "id": "18-f12",
+  "f": "What is the regulatory approach in health education?",
+  "a": "Implementation through law and its enforcement",
+  "w": "Examples are smoking laws, food adulteration laws and compulsory masks.",
+  "r": "",
+  "covers": [
+   "18-12"
+  ]
+ },
+ {
+  "id": "18-f13",
+  "f": "What type of approach is raising cigarette taxes?",
+  "a": "Regulatory approach",
+  "w": "Taxation and bans are legal or administrative measures.",
+  "r": "",
+  "covers": [
+   "18-13"
+  ]
+ },
+ {
+  "id": "18-f14",
+  "f": "What type of approach is a home visit?",
+  "a": "Individual approach",
+  "w": "Personal contact, home visits and letters are individual methods.",
+  "r": "Excel Community Medicine, pdf p.299",
+  "covers": [
+   "18-14"
+  ]
+ },
+ {
+  "id": "18-f15",
+  "f": "What is the recommended size of a group discussion?",
+  "a": "6 to 12 people",
+  "w": "Everyone can take part freely, with a leader. A panel has 4 to 8 experts.",
+  "r": "",
+  "covers": [
+   "18-15",
+   "18-24"
+  ]
+ },
+ {
+  "id": "18-f16",
+  "f": "Which method brings experts together over a series of meetings to produce a plan?",
+  "a": "Workshop",
+  "w": "A panel is 4 to 8 experts before an audience.",
+  "r": "Excel Community Medicine, pdf p.300",
+  "covers": [
+   "18-16"
+  ]
+ },
+ {
+  "id": "18-f17",
+  "f": "Which health communication method has the widest reach?",
+  "a": "Mass media",
+  "w": "TV, radio and newspapers reach millions but are one-way.",
+  "r": "Excel Community Medicine, pdf p.300",
+  "covers": [
+   "18-17"
+  ]
+ },
+ {
+  "id": "18-f18",
+  "f": "Which method best teaches ORS use to illiterate mothers?",
+  "a": "Role playing",
+  "w": "It shows the situation and lets them practise.",
+  "r": "",
+  "covers": [
+   "18-18"
+  ]
+ },
+ {
+  "id": "18-f19",
+  "f": "Which method best teaches home preparation of ORS?",
+  "a": "Demonstration",
+  "w": "Seeing is believing and learning by doing.",
+  "r": "Excel Community Medicine, pdf p.300",
+  "covers": [
+   "18-19"
+  ]
+ },
+ {
+  "id": "18-f20",
+  "f": "What must be known first before starting health education in a community?",
+  "a": "Local felt needs",
+  "w": "People listen only to what concerns them.",
+  "r": "",
+  "covers": [
+   "18-20"
+  ]
+ },
+ {
+  "id": "18-f21",
+  "f": "What is mumps called in Urdu?",
+  "a": "Kan pairay",
+  "w": "Using local language is the principle of comprehension.",
+  "x": "Khasra is measles, khunnak diphtheria.",
+  "r": "",
+  "covers": [
+   "18-21"
+  ]
+ },
+ {
+  "id": "18-f22",
+  "f": "How often should teeth be brushed?",
+  "a": "Twice a day",
+  "w": "It removes plaque before it hardens into tartar.",
+  "r": "",
+  "covers": [
+   "18-22"
+  ]
+ }
+]

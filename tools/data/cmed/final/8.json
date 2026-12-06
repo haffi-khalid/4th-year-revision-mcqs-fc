@@ -1,0 +1,1642 @@
+[
+ {
+  "cids": [
+   "C00447"
+  ],
+  "stem": "The science of collecting, organizing, summarizing, analysing, interpreting, presenting and disseminating data (in relation to health and vital events) is called:",
+  "options": {
+   "A": "Analytical statistics",
+   "B": "Biostatistics",
+   "C": "Descriptive statistics",
+   "D": "Statistics",
+   "E": "Vital statistics"
+  },
+  "answer": "B",
+  "explanation": "Biostatistics is the science of collection, analysis, quantification and interpretation of data in relation to vital (biological and health) events. Vital statistics is only the record of births, deaths, marriages and similar events.",
+  "key_note": "One student's pen circle was on A (Analytical statistics); the key is B: analytical statistics is only the inference part of the process.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01558"
+  ],
+  "stem": "Which of the following types of data is not measurable?",
+  "options": {
+   "A": "Nominal",
+   "B": "Ordinal",
+   "C": "Interval",
+   "D": "Continuous",
+   "E": "Discrete"
+  },
+  "answer": "A",
+  "explanation": "Nominal data are only named categories (e.g. blood group, sex) with no order or quantity, so they can be counted but not measured. Ordinal data at least have a rank order; interval, continuous and discrete data are numerical.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00059",
+   "C00944"
+  ],
+  "stem": "In a laboratory investigation report form, the variable recording the sex (gender) of the patient is an example of which type of data?",
+  "options": {
+   "A": "Nominal",
+   "B": "Ordinal",
+   "C": "Continuous",
+   "D": "Discrete",
+   "E": "Ratio"
+  },
+  "answer": "A",
+  "explanation": "Sex is divided into named categories (male/female) with no natural order, so it is nominal (categorical) data. Ordinal data have a rank order, e.g. mild, moderate, severe.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00683"
+  ],
+  "stem": "Typical demographic questions like male/female, married/unmarried and yes/no are examples of which type of variable?",
+  "options": {
+   "A": "Ordinal",
+   "B": "Numerical",
+   "C": "Discrete",
+   "D": "Nominal",
+   "E": "Continuous"
+  },
+  "answer": "D",
+  "explanation": "Categories that are only named, with no order, are nominal; when there are only two categories (yes/no) the nominal variable is called dichotomous.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00402"
+  ],
+  "stem": "An investigator divides patients into groups as HIV-positive and HIV-negative. What type of data is this?",
+  "options": {
+   "A": "Discrete",
+   "B": "Interval",
+   "C": "Nominal",
+   "D": "Ordinal",
+   "E": "Ratio"
+  },
+  "answer": "C",
+  "explanation": "HIV-positive and HIV-negative are unordered named categories, so the data are nominal (a two-category, dichotomous nominal variable).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00934"
+  ],
+  "stem": "Blood group (O, A, B, AB) is an example of:",
+  "options": {
+   "A": "Continuous data",
+   "B": "Cooked data",
+   "C": "Discrete data",
+   "D": "Nominal data",
+   "E": "Ordinal data"
+  },
+  "answer": "D",
+  "explanation": "Blood groups are named categories with no inherent order, so they are nominal data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01362"
+  ],
+  "stem": "A study was conducted to find out the proportion of black and white Americans in California. The variable chosen (race: black or white) is best described as:",
+  "options": {
+   "A": "Nominal",
+   "B": "Ordinal",
+   "C": "Continuous",
+   "D": "Discrete",
+   "E": "Dichotomous"
+  },
+  "answer": "E",
+  "explanation": "Race recorded as black or white is a nominal variable with only two categories, which is called dichotomous; dichotomous is the more specific answer.",
+  "key_note": "Flawed item: nominal (A) is also true, since a dichotomous variable is a two-category nominal variable; the paper key E is the more specific answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00401",
+   "C01493",
+   "C00933"
+  ],
+  "stem": "A physician examined a group of patients and classified the condition of each one as mild, moderate or severe. Which scale of measurement is being used?",
+  "options": {
+   "A": "Discrete",
+   "B": "Interval",
+   "C": "Nominal",
+   "D": "Ordinal",
+   "E": "Ratio"
+  },
+  "answer": "D",
+  "explanation": "Mild, moderate and severe are categories with a natural rank order but no equal, measurable distance between them, so this is an ordinal scale.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00072",
+   "C00939"
+  ],
+  "stem": "Measurement of height as short, medium or tall is an example of:",
+  "options": {
+   "A": "Discrete data",
+   "B": "Continuous data",
+   "C": "Nominal data",
+   "D": "Ordinal (ranked) data",
+   "E": "Raw data"
+  },
+  "answer": "D",
+  "explanation": "Height measured in centimetres is continuous, but once it is grouped into ranked categories (short, medium, tall) it becomes ordinal or ranked data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00571"
+  ],
+  "stem": "Level of knowledge recorded as good, average or poor is classified as:",
+  "options": {
+   "A": "Nominal data",
+   "B": "Numerical data",
+   "C": "Ordinal data",
+   "D": "Discrete data",
+   "E": "Continuous data"
+  },
+  "answer": "C",
+  "explanation": "Good, average and poor are ordered categories without equal intervals, so they are ordinal data.",
+  "key_note": "One paper key marked Nominal data; correct is C: the categories have a natural order, which makes them ordinal.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01721"
+  ],
+  "stem": "A qualitative variable whose categories have a specific order or arrangement is called:",
+  "options": {
+   "A": "Discrete variable",
+   "B": "Continuous variable",
+   "C": "Ordinal variable",
+   "D": "Nominal variable",
+   "E": "Quantitative variable"
+  },
+  "answer": "C",
+  "explanation": "Qualitative (categorical) variables are nominal when unordered and ordinal when the categories have a rank order, e.g. upper, middle and lower class.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00936"
+  ],
+  "stem": "There are four children in a family. This is an example of:",
+  "options": {
+   "A": "Nominal data",
+   "B": "Ordinal data",
+   "C": "Discrete data",
+   "D": "Continuous data",
+   "E": "Cooked data"
+  },
+  "answer": "C",
+  "explanation": "Discrete data are obtained by counting and take only whole numbers; a family cannot have 4.5 children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00943"
+  ],
+  "stem": "The number of doctors in a hospital is an example of:",
+  "options": {
+   "A": "Continuous data",
+   "B": "Cooked data",
+   "C": "Discrete data",
+   "D": "Nominal data",
+   "E": "Ordinal data"
+  },
+  "answer": "C",
+  "explanation": "Counts of whole items (doctors, live births, accidents) are discrete numerical data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00923"
+  ],
+  "stem": "A variable that can take quantitatively different values, including fractions or decimal points, is called a:",
+  "options": {
+   "A": "Discrete variable",
+   "B": "Dichotomous variable",
+   "C": "Confounding variable",
+   "D": "Continuous variable",
+   "E": "Extraneous variable"
+  },
+  "answer": "D",
+  "explanation": "A continuous variable is measured on a scale and can take any value within a range, including decimals (e.g. height, weight, blood pressure). Discrete variables take only whole-number counts.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00635"
+  ],
+  "stem": "The temperature of a patient suffering from typhoid fever is 100.2 F. What type of data is this?",
+  "options": {
+   "A": "Categorical data",
+   "B": "Ordinal data",
+   "C": "Nominal data",
+   "D": "Continuous data",
+   "E": "Technical data"
+  },
+  "answer": "D",
+  "explanation": "Temperature is measured on a scale and can take any value including decimals, so it is continuous (quantitative) data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00988"
+  ],
+  "stem": "In calculating BMI, two variables are needed: height and weight. What type of variables are both of these?",
+  "options": {
+   "A": "Discrete",
+   "B": "Continuous",
+   "C": "Qualitative",
+   "D": "Absolute",
+   "E": "Binomial"
+  },
+  "answer": "B",
+  "explanation": "Height and weight are measured on a scale and can take any value with decimals, so both are continuous quantitative variables.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00932"
+  ],
+  "stem": "The pulse rate of a patient is 72 per minute. This is an example of:",
+  "options": {
+   "A": "Continuous data",
+   "B": "Cooked data",
+   "C": "Discrete data",
+   "D": "Nominal data",
+   "E": "Ordinal data"
+  },
+  "answer": "A",
+  "explanation": "Pulse rate is measured on a scale and can take any value within a range, so it is usually classed as continuous data, as the paper key marks. Excel Community Medicine uses counting how many students have a pulse of 72/min as an example of discrete data, so read the wording carefully.",
+  "key_note": "Debatable: Excel p.151 gives a pulse-rate example under discrete data (counting students with pulse 72) and under continuous data (measuring the pulse of a class). The paper key (continuous) is kept; confirm with your teacher.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00854"
+  ],
+  "stem": "Various data measurement tools include the following, except:",
+  "options": {
+   "A": "Count",
+   "B": "Rate",
+   "C": "Ratio",
+   "D": "Range",
+   "E": "Proportion"
+  },
+  "answer": "D",
+  "explanation": "Counts, rates, ratios and proportions are the basic tools for expressing and measuring health data (frequency of events); range is a measure of dispersion, not a data measurement tool.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01699"
+  ],
+  "stem": "Frequency distribution is the arrangement of data:",
+  "options": {
+   "A": "Individually according to their magnitude",
+   "B": "In ascending or descending order",
+   "C": "Into groups along with their frequencies",
+   "D": "According to their sources",
+   "E": "In alphabetical order of the variables"
+  },
+  "answer": "C",
+  "explanation": "A frequency distribution table organizes data into groups (classes) and shows the number of observations (frequency) in each group.",
+  "key_note": "Options D and E written by reviewer; the source printed only three options (one split across two lines).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00071",
+   "C01246"
+  ],
+  "stem": "The best way of showing a frequency distribution (of continuous data) is:",
+  "options": {
+   "A": "Histogram",
+   "B": "Pictogram",
+   "C": "Pie chart",
+   "D": "Simple bar chart",
+   "E": "Multiple bar chart"
+  },
+  "answer": "A",
+  "explanation": "A histogram shows the frequency distribution of continuous data as adjacent rectangles whose area is proportional to the class frequency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00038",
+   "C01373"
+  ],
+  "stem": "The birth weights of 100 newborn babies in a hospital have been arranged in a frequency distribution table. The most appropriate way to present this data graphically is:",
+  "options": {
+   "A": "Histogram",
+   "B": "Pictogram",
+   "C": "Pie chart",
+   "D": "Simple bar chart",
+   "E": "Multiple bar chart"
+  },
+  "answer": "A",
+  "explanation": "Birth weight is a continuous variable, and a grouped frequency distribution of continuous data is best shown as a histogram. Bar charts are used for discrete or categorical data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00352"
+  ],
+  "stem": "Data from a research study were presented as a graph of data points grouped into user-specified ranges (class intervals), with adjacent bars showing the frequency of each range. What is this type of presentation called?",
+  "options": {
+   "A": "Bar chart",
+   "B": "Histogram",
+   "C": "Pictogram",
+   "D": "Pie chart",
+   "E": "Venn diagram"
+  },
+  "answer": "B",
+  "explanation": "A histogram groups continuous data into class intervals (bins) and draws adjacent rectangles for each interval's frequency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01569"
+  ],
+  "stem": "If you want to present the distribution of different ages (grouped into age classes) in a population, the best form of graphical presentation is a:",
+  "options": {
+   "A": "Pie chart",
+   "B": "Histogram",
+   "C": "Bar graph",
+   "D": "Line diagram",
+   "E": "Scatter plot"
+  },
+  "answer": "B",
+  "explanation": "Age is a continuous variable, and its frequency distribution in class intervals is shown by a histogram, as in the textbook example of ages of children admitted to hospital.",
+  "key_note": "The paper key marked C (Bar graph); correct is B: grouped continuous data such as age are shown by a histogram, while bar graphs are for discrete or categorical data.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00940"
+  ],
+  "stem": "Discrete data can be presented in any of the following forms, except:",
+  "options": {
+   "A": "Bar chart",
+   "B": "Histogram",
+   "C": "Ogive",
+   "D": "Pie chart",
+   "E": "Scatter diagram"
+  },
+  "answer": "B",
+  "explanation": "A histogram, with its touching bars, is reserved for continuous data; discrete counts are shown with separated bars or a pie chart.",
+  "key_note": "Flawed item: an ogive is also normally drawn for continuous data, but the expected exam answer is the histogram.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00444",
+   "C01700"
+  ],
+  "stem": "A student connects the midpoints of the tops of the bars of a histogram showing the frequency of flu cases. What figure does this create?",
+  "options": {
+   "A": "Cumulative frequency polygon",
+   "B": "Cumulative relative frequency polygon",
+   "C": "Dot frequency graph",
+   "D": "Frequency polygon",
+   "E": "Line diagram"
+  },
+  "answer": "D",
+  "explanation": "A frequency polygon is made by joining the midpoints of the tops of adjacent histogram rectangles with straight lines.",
+  "key_note": "One student's pen circle was on A (Cumulative frequency polygon); correct is D: a cumulative frequency polygon (ogive) plots cumulative, not simple, frequencies.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01702"
+  ],
+  "stem": "Which of the following can be used for constructing a frequency polygon?",
+  "options": {
+   "A": "Line diagram",
+   "B": "Normal distribution curve",
+   "C": "Histogram",
+   "D": "Pie chart",
+   "E": "Scatter diagram"
+  },
+  "answer": "C",
+  "explanation": "A frequency polygon is drawn by joining the midpoints of the tops of the rectangles of a histogram.",
+  "key_note": "Options D and E written by reviewer; the source printed only three options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00938"
+  ],
+  "stem": "Ogive is the name given to:",
+  "options": {
+   "A": "Cumulative frequency table",
+   "B": "Cumulative frequency polygon",
+   "C": "Cumulative relative frequency table",
+   "D": "Frequency polygon",
+   "E": "Scatter diagram"
+  },
+  "answer": "B",
+  "explanation": "An ogive is a cumulative frequency polygon (curve): cumulative frequencies plotted against the upper class limits, giving an S-shaped curve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00937"
+  ],
+  "stem": "The most powerful and popular way of presenting ordinal (ranked) data is a:",
+  "options": {
+   "A": "Cumulative frequency table",
+   "B": "Multiple bar chart",
+   "C": "Relative frequency table",
+   "D": "Pie chart",
+   "E": "Simple table"
+  },
+  "answer": "B",
+  "explanation": "Categorical data, including ordinal data, are presented with bar diagrams; a multiple bar chart lets ranked categories be compared across groups. Pie charts show the parts of one whole and do not show order.",
+  "key_note": "Poorly worded item; the paper key B is kept because bar charts are the standard way to show ordinal data.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00685",
+   "C01708"
+  ],
+  "stem": "An analysis of the race of patients who visit an emergency room shows that 40% are white, 25% are black, 20% are Native American and 15% are Asian. These data would best be depicted graphically with a:",
+  "options": {
+   "A": "Venn diagram",
+   "B": "Cumulative frequency graph",
+   "C": "Normal distribution curve",
+   "D": "Histogram",
+   "E": "Pie chart"
+  },
+  "answer": "E",
+  "explanation": "Race is nominal data, and the percentages are parts of one whole (adding to 100%), which is exactly what a pie chart shows.",
+  "key_note": "One paper printed option A (Line diagram) in bold while E was highlighted; correct is E: a line diagram shows trends over time.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00603"
+  ],
+  "stem": "In a study of post-menopausal women, 40% needed hormone replacement therapy, 20% needed only counselling and the rest needed no treatment. The best way to plot this would be a:",
+  "options": {
+   "A": "Frequency polygon",
+   "B": "Histogram",
+   "C": "Bar chart",
+   "D": "Pie chart",
+   "E": "Line graph"
+  },
+  "answer": "D",
+  "explanation": "The three categories are proportions of one whole (40%, 20% and 40%, total 100%), which is best shown as the sectors of a pie chart.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00445"
+  ],
+  "stem": "A survey in a rural village shows that 40% of residents visit doctors, 25% consult homeopaths and 35% use both services. Which is the best way to represent this overlap visually?",
+  "options": {
+   "A": "Component bar chart",
+   "B": "Multiple bar chart",
+   "C": "Pie chart",
+   "D": "Simple bar chart",
+   "E": "Venn diagram"
+  },
+  "answer": "E",
+  "explanation": "A Venn diagram uses overlapping circles to show the overlap (people using both services) between groups.",
+  "key_note": "One student's pen circle was on B (Multiple bar chart); correct is E: only a Venn diagram shows overlap between groups.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01531"
+  ],
+  "stem": "Line diagrams are used to show:",
+  "options": {
+   "A": "Trend of events with passage of time",
+   "B": "Relationship between two variables",
+   "C": "Most commonly occurring values",
+   "D": "Frequency distribution",
+   "E": "Measures of dispersion"
+  },
+  "answer": "A",
+  "explanation": "A line diagram plots time (years) on the x-axis and the events (e.g. malaria cases) on the y-axis to show trends over time.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00942"
+  ],
+  "stem": "Trends of events over a period of time (including projected future trends) are best presented by a:",
+  "options": {
+   "A": "Frequency polygon",
+   "B": "Line diagram",
+   "C": "Ogive",
+   "D": "Scatter diagram",
+   "E": "Venn diagram"
+  },
+  "answer": "B",
+  "explanation": "A line diagram shows the trend of an event over time and can be extended to show the likely future trend.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01363"
+  ],
+  "stem": "Malaria cases reported throughout the world (excluding the African region) for each year from 1971 to 1978 can best be presented by a:",
+  "options": {
+   "A": "Frequency polygon",
+   "B": "Histogram",
+   "C": "Line diagram",
+   "D": "Pictogram",
+   "E": "Scatter diagram"
+  },
+  "answer": "C",
+  "explanation": "Cases over a series of years show a trend with time, which is presented by a line diagram; the textbook uses malaria cases by year as its example.",
+  "key_note": "One paper key marked B (Histogram); correct is C: a histogram shows the frequency distribution of a continuous variable, not a trend over time.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00061"
+  ],
+  "stem": "If a researcher wants to study the relationship between two quantitative variables, the best way of presentation is a:",
+  "options": {
+   "A": "Bar chart",
+   "B": "Line diagram",
+   "C": "Scatter diagram",
+   "D": "Histogram",
+   "E": "Pie chart"
+  },
+  "answer": "C",
+  "explanation": "A scatter diagram plots one variable against the other for each individual, showing whether and how strongly they are correlated.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01250"
+  ],
+  "stem": "A scatter diagram is drawn to study:",
+  "options": {
+   "A": "Trend of a variable over a period of time",
+   "B": "Frequency of occurrence of events",
+   "C": "Mean and median values of the given data",
+   "D": "Relationship between two given variables",
+   "E": "Degree of overlap of two or more factors"
+  },
+  "answer": "D",
+  "explanation": "A scatter diagram shows the relationship (correlation) between two variables. Trends over time need a line diagram and overlap needs a Venn diagram.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00931"
+  ],
+  "stem": "All of the following are types of mean, except:",
+  "options": {
+   "A": "Arithmetic mean",
+   "B": "Geometric mean",
+   "C": "Harmonic mean",
+   "D": "Semi-arithmetic mean",
+   "E": "Weighted mean"
+  },
+  "answer": "D",
+  "explanation": "Arithmetic, geometric, harmonic and weighted means are all recognised types of mean; there is no such measure as a semi-arithmetic mean.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01559"
+  ],
+  "stem": "Which one of the following is not a measure of central tendency?",
+  "options": {
+   "A": "Mean",
+   "B": "Median",
+   "C": "Mean deviation",
+   "D": "Geometric mean",
+   "E": "Mode"
+  },
+  "answer": "C",
+  "explanation": "Mean deviation is a measure of dispersion (the average of the absolute deviations from the mean). Mean, median, mode and geometric mean are averages.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01361"
+  ],
+  "stem": "In a household survey of 10 families, the ages of the heads of families were 32, 34, 35, 36, 36, 42, 44, 46, 48 and 52 years. The mean age of the heads of families is:",
+  "options": {
+   "A": "36",
+   "B": "38.5",
+   "C": "40.5",
+   "D": "42",
+   "E": "44"
+  },
+  "answer": "C",
+  "explanation": "Mean = sum of values / number of values = 405 / 10 = 40.5 years. The median here would be (36 + 42) / 2 = 39 and the mode 36.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00945"
+  ],
+  "stem": "Which measure of central tendency is most distorted by extreme values?",
+  "options": {
+   "A": "Arithmetic mean",
+   "B": "Geometric mean",
+   "C": "Harmonic mean",
+   "D": "Weighted mean",
+   "E": "Truncated mean"
+  },
+  "answer": "A",
+  "explanation": "The arithmetic mean uses the actual value of every observation, so one very large or small value pulls it strongly. A truncated mean removes the extremes before averaging.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00045",
+   "C00460",
+   "C01520"
+  ],
+  "stem": "Which of the following is the best indicator of the central value when one or more of the lowest or highest observations are wide apart from the rest (extreme values)?",
+  "options": {
+   "A": "Mean",
+   "B": "Median",
+   "C": "Mode",
+   "D": "Mean deviation",
+   "E": "Standard deviation"
+  },
+  "answer": "B",
+  "explanation": "The median is the middle value of ordered data and depends only on rank, so extreme values do not affect it, whereas they distort the mean.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00403"
+  ],
+  "stem": "A town recorded these numbers of malaria cases over the past 10 years: 250, 320, 190, 300, 5000, 100, 260, 350, 320, 160. What is the most appropriate measure of average for these data?",
+  "options": {
+   "A": "Arithmetic mean",
+   "B": "Mode",
+   "C": "Median",
+   "D": "Mean deviation",
+   "E": "Standard deviation"
+  },
+  "answer": "C",
+  "explanation": "One extreme value (5000) pulls the mean up to 725, which represents none of the years; the median of the ordered values, (260 + 300) / 2 = 280, is the appropriate average.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01367",
+   "C01626"
+  ],
+  "stem": "In one group of premature infants, the maximum value of hexosaminidase A was replaced by a much higher value. Which of the following values remains unchanged?",
+  "options": {
+   "A": "Variance",
+   "B": "Range",
+   "C": "Standard deviation",
+   "D": "Median",
+   "E": "Mean"
+  },
+  "answer": "D",
+  "explanation": "The median depends only on the middle observation(s), so making the largest value even larger does not change it. Mean, range, variance and SD all use the extreme value.",
+  "key_note": "One paper version listed an irrelevant option (Granuloma formation) and keyed B by letter; mapped by text, all keys agree on Median.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01247"
+  ],
+  "stem": "Values are arranged in ascending or descending order to calculate the:",
+  "options": {
+   "A": "Mean",
+   "B": "Mode",
+   "C": "Median",
+   "D": "Standard deviation",
+   "E": "Variance"
+  },
+  "answer": "C",
+  "explanation": "The median is the middle value of data arranged in order of magnitude, so the data must first be ordered. Mean, mode, SD and variance do not need ordering.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00078"
+  ],
+  "stem": "The median is equivalent to the:",
+  "options": {
+   "A": "100th percentile",
+   "B": "75th percentile",
+   "C": "50th percentile",
+   "D": "25th percentile",
+   "E": "15th percentile"
+  },
+  "answer": "C",
+  "explanation": "The median divides the ordered data into two equal halves, so it is the 50th percentile (second quartile).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00568"
+  ],
+  "stem": "Eight patients entered a trial. Their ages were 20, 30, 20, 35, 40, 25, 25 and 30 years. The median age is:",
+  "options": {
+   "A": "25.5",
+   "B": "26.5",
+   "C": "27.5",
+   "D": "28.5",
+   "E": "29.5"
+  },
+  "answer": "C",
+  "explanation": "Ordered: 20, 20, 25, 25, 30, 30, 35, 40. With an even number (8) the median is the average of the 4th and 5th values: (25 + 30) / 2 = 27.5.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00858"
+  ],
+  "stem": "In a study of 8 patients, the pulse rates were 60, 64, 66, 68, 70, 72, 73 and 75 per minute. Their median pulse rate is:",
+  "options": {
+   "A": "60",
+   "B": "68",
+   "C": "69",
+   "D": "70",
+   "E": "75"
+  },
+  "answer": "C",
+  "explanation": "The values are already in order; with 8 values the median is the average of the 4th and 5th values: (68 + 70) / 2 = 69.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01653"
+  ],
+  "stem": "Out of 11 babies in a hospital, 5 weighed more than 2.5 kg, 5 weighed less than 2.5 kg and one weighed exactly 2.5 kg. The value 2.5 kg represents the:",
+  "options": {
+   "A": "Geometric mean",
+   "B": "Arithmetic mean",
+   "C": "Median",
+   "D": "Mode",
+   "E": "Mean deviation"
+  },
+  "answer": "C",
+  "explanation": "The median is the middle value of ordered data, with equal numbers of observations above and below it; with 11 babies it is the 6th value, 2.5 kg.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00589"
+  ],
+  "stem": "The most frequently repeated value in a set of statistical data is known as the:",
+  "options": {
+   "A": "Mode",
+   "B": "Mean",
+   "C": "Median",
+   "D": "Standard deviation",
+   "E": "Range"
+  },
+  "answer": "A",
+  "explanation": "The mode is the value that occurs most often in a series of observations.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00859"
+  ],
+  "stem": "The measure of central tendency used with nominal scale data is the:",
+  "options": {
+   "A": "Range",
+   "B": "Mean",
+   "C": "Variance",
+   "D": "Median",
+   "E": "Mode"
+  },
+  "answer": "E",
+  "explanation": "Nominal categories cannot be added or ordered, so neither mean nor median can be calculated; only the most frequent category (mode) can be stated.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01366"
+  ],
+  "stem": "Which of the following can have more than one value in the same data set?",
+  "options": {
+   "A": "The mean",
+   "B": "The range",
+   "C": "The mode",
+   "D": "The median",
+   "E": "Standard deviation"
+  },
+  "answer": "C",
+  "explanation": "A data set can have two or more values that occur equally often (bimodal or multimodal), so the mode can have more than one value; the others are single values.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00067"
+  ],
+  "stem": "In a statistical analysis, the dispersion of data is measured by the:",
+  "options": {
+   "A": "Weighted mean",
+   "B": "Arithmetic mean",
+   "C": "Winsorised mean",
+   "D": "Geometric mean",
+   "E": "Mean deviation"
+  },
+  "answer": "E",
+  "explanation": "Mean deviation (the average of absolute deviations from the mean) is a measure of dispersion; all the other options are measures of central tendency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00852"
+  ],
+  "stem": "All of the following are considered measures of spread, except:",
+  "options": {
+   "A": "Coefficient of variation",
+   "B": "Mean deviation",
+   "C": "Percentile",
+   "D": "Range",
+   "E": "Standard deviation"
+  },
+  "answer": "C",
+  "explanation": "A single percentile is a measure of position (location) in the data, not of spread; range, mean deviation, SD and coefficient of variation all measure dispersion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00044"
+  ],
+  "stem": "In a group of 50 women, the highest haemoglobin was 15 g/dl and the lowest 5 g/dl. The range of the data is:",
+  "options": {
+   "A": "20",
+   "B": "15",
+   "C": "10",
+   "D": "5",
+   "E": "1"
+  },
+  "answer": "C",
+  "explanation": "Range = highest value minus lowest value = 15 - 5 = 10 g/dl.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00941"
+  ],
+  "stem": "The ages of five children were recorded as 3, 5, 2, 7 and 8 years. The range of their ages is:",
+  "options": {
+   "A": "2 to 8 years",
+   "B": "5 years",
+   "C": "6 years",
+   "D": "7 years",
+   "E": "8 to 2 years"
+  },
+  "answer": "C",
+  "explanation": "Range = largest value minus smallest value = 8 - 2 = 6 years; it is expressed as a single difference, not as the two limits.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00857"
+  ],
+  "stem": "A statistic which describes the interval of scores bounded by the 25th and 75th percentiles is the:",
+  "options": {
+   "A": "Mean and mode",
+   "B": "Interquartile range",
+   "C": "Confidence interval",
+   "D": "Standard deviation",
+   "E": "Coefficient of variation"
+  },
+  "answer": "B",
+  "explanation": "The interquartile range is Q3 - Q1 (75th minus 25th percentile) and contains the middle 50% of observations; extreme values do not affect it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00935"
+  ],
+  "stem": "The sum of all the positive and negative deviations of observations from the mean is:",
+  "options": {
+   "A": "One",
+   "B": "100",
+   "C": "180",
+   "D": "360",
+   "E": "Zero"
+  },
+  "answer": "E",
+  "explanation": "By definition the deviations above and below the mean cancel out, so their algebraic sum is always zero; that is why deviations are squared (SD) or taken as absolute values (mean deviation).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00562"
+  ],
+  "stem": "In a series of data, if the sum of squared deviations from the mean is divided by the total number of values, the result is known as the:",
+  "options": {
+   "A": "Standard deviation",
+   "B": "Mean deviation",
+   "C": "Standard error",
+   "D": "Variance",
+   "E": "Coefficient of variation"
+  },
+  "answer": "D",
+  "explanation": "Variance = sum of (x - mean) squared / n; the standard deviation is the square root of this value.",
+  "key_note": "One paper key marked A (Standard deviation); correct is D: SD is obtained only after taking the square root of the variance.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00082"
+  ],
+  "stem": "Root mean square deviation refers to the:",
+  "options": {
+   "A": "Standard error",
+   "B": "Standard deviation",
+   "C": "Sampling error",
+   "D": "Mean deviation",
+   "E": "Arithmetic mean"
+  },
+  "answer": "B",
+  "explanation": "Standard deviation is the square root of the mean of the squared deviations from the mean, so it is also called the root mean square deviation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01492"
+  ],
+  "stem": "Standard deviation is obtained by taking the square root of the:",
+  "options": {
+   "A": "Coefficient of variation",
+   "B": "Sum of differences of values from the mean",
+   "C": "Mean deviation",
+   "D": "Variance",
+   "E": "Interquartile range"
+  },
+  "answer": "D",
+  "explanation": "SD = square root of variance. For example, a variance of 16 gives an SD of 4.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00577"
+  ],
+  "stem": "If the variance is 16, the standard deviation will be:",
+  "options": {
+   "A": "2",
+   "B": "4",
+   "C": "6",
+   "D": "8",
+   "E": "10"
+  },
+  "answer": "B",
+  "explanation": "Standard deviation is the square root of variance: square root of 16 = 4.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00451",
+   "C01364"
+  ],
+  "stem": "In a hospital, ten babies born on the same day all weigh exactly 2.6 kg. The standard deviation of their birth weights would be:",
+  "options": {
+   "A": "0.26",
+   "B": "Zero",
+   "C": "One",
+   "D": "1.92",
+   "E": "3.84"
+  },
+  "answer": "B",
+  "explanation": "When every value equals the mean, every deviation is zero, so the variance and SD are zero (no variability).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00446",
+   "C00040"
+  ],
+  "stem": "In a school, the mean weight of boys is 60 kg with an SD of 3 kg, and the mean weight of girls is 95 pounds with an SD of 3 pounds. To compare the variability of the weights of boys and girls, the school health officer needs to calculate the:",
+  "options": {
+   "A": "Coefficient of mean deviation",
+   "B": "Coefficient of variation",
+   "C": "Mean deviation",
+   "D": "Range",
+   "E": "Variance"
+  },
+  "answer": "B",
+  "explanation": "Different units need a unit-free measure: CV = SD / mean x 100, i.e. 3 / 60 = 5% for boys and 3 / 95 = about 3.2% for girls, so the boys' weights are relatively more variable.",
+  "key_note": "One student's pen circle was on C (Mean deviation); correct is B: mean deviation keeps the original units and cannot compare kg with pounds.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00073",
+   "C00796",
+   "C01359"
+  ],
+  "stem": "The shape of a normal distribution curve is determined mainly by the:",
+  "options": {
+   "A": "Mean and sample size",
+   "B": "Mean and standard deviation",
+   "C": "Range and sample size",
+   "D": "Median and standard deviation",
+   "E": "Mean and median"
+  },
+  "answer": "B",
+  "explanation": "A normal curve is fully defined by two parameters: the mean (its centre) and the standard deviation (its spread).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00561",
+   "C01532",
+   "C00799"
+  ],
+  "stem": "The standard normal distribution curve is an important concept in statistical calculations. Which statement about it is correct?",
+  "options": {
+   "A": "Area under the curve is 10",
+   "B": "It is an asymmetrical curve",
+   "C": "Its mean is 10",
+   "D": "Its standard deviation is 10",
+   "E": "Its mean, median and mode coincide"
+  },
+  "answer": "E",
+  "explanation": "The standard normal curve is bell-shaped and symmetrical with mean 0, SD 1 and total area 1, and its mean, median and mode coincide at the centre.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00795"
+  ],
+  "stem": "The total area under a normal distribution curve is taken as:",
+  "options": {
+   "A": "One",
+   "B": "Two",
+   "C": "Five",
+   "D": "Ten",
+   "E": "Fifty"
+  },
+  "answer": "A",
+  "explanation": "The total area under the normal curve represents the total probability (100% of observations), which is taken as 1.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01357"
+  ],
+  "stem": "The distribution of heights of girls was plotted. The most frequent value was 5 ft 2 inches, and the curve had a single peak at this point. This most important single clue suggests the distribution is:",
+  "options": {
+   "A": "Negatively skewed",
+   "B": "Positively skewed",
+   "C": "Normal",
+   "D": "Having a large standard deviation",
+   "E": "Multimodal"
+  },
+  "answer": "C",
+  "explanation": "Biological measurements such as height follow a normal distribution, which has a single peak (mode) at the centre where mean, median and mode coincide.",
+  "key_note": "Poorly framed item: one most frequent value alone shows only a unimodal curve; the paper key C (normal distribution) is kept as the intended answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00491"
+  ],
+  "stem": "In a normal distribution, the proportion of observations lying within plus or minus 1 standard deviation of the mean is about:",
+  "options": {
+   "A": "58%",
+   "B": "68%",
+   "C": "88%",
+   "D": "95%",
+   "E": "99%"
+  },
+  "answer": "B",
+  "explanation": "In a normal curve, mean plus or minus 1 SD covers 68.3% of observations, plus or minus 2 SD 95.4%, and plus or minus 3 SD 99.7%.",
+  "key_note": "One paper key marked A (58%); correct is B: 68% of values lie within 1 SD of the mean.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00056",
+   "C00068",
+   "C01488"
+  ],
+  "stem": "In a normal distribution curve, the area lying within 2 SD on either side of the mean is:",
+  "options": {
+   "A": "30.2%",
+   "B": "55.3%",
+   "C": "68.3%",
+   "D": "95.4%",
+   "E": "99.7%"
+  },
+  "answer": "D",
+  "explanation": "Mean plus or minus 2 SD covers 95.4% (about 95%) of observations; plus or minus 1 SD covers 68.3% and plus or minus 3 SD 99.7%.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00448",
+   "C00990"
+  ],
+  "stem": "Blood pressure readings in a study are normally distributed. What percentage of values lie within three standard deviations of the mean?",
+  "options": {
+   "A": "95.4%",
+   "B": "96.7%",
+   "C": "97.5%",
+   "D": "98.3%",
+   "E": "99.7%"
+  },
+  "answer": "E",
+  "explanation": "Mean plus or minus 3 SD covers 99.7% of a normal distribution, so values beyond 3 SD are very rare (0.3%).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00600"
+  ],
+  "stem": "The mean cholesterol level of a group of normal subjects is 230 mg/dl with a standard deviation of 10. The 95% limits for the population are:",
+  "options": {
+   "A": "200 and 250",
+   "B": "200 and 260",
+   "C": "210 and 240",
+   "D": "210 and 250",
+   "E": "220 and 240"
+  },
+  "answer": "D",
+  "explanation": "95% of values lie within mean plus or minus about 2 SD: 230 - 20 = 210 and 230 + 20 = 250 (exactly 1.96 SD gives 210.4 to 249.6).",
+  "key_note": "One paper key marked C (210 and 240); correct is D: the 95% limits are symmetrical about the mean, 230 plus or minus 20.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01701"
+  ],
+  "stem": "According to the normal distribution curve, the probability of a value falling outside the 95% confidence interval is:",
+  "options": {
+   "A": "1 in 10",
+   "B": "1 in 20",
+   "C": "1 in 30",
+   "D": "1 in 50",
+   "E": "1 in 100"
+  },
+  "answer": "B",
+  "explanation": "95% of values lie inside the interval, so 5% (5 in 100, i.e. 1 in 20) lie outside it; this is the basis of the p < 0.05 level of significance.",
+  "key_note": "Options D and E written by reviewer; the source printed only three options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01368"
+  ],
+  "stem": "The distribution formed by all possible values of a statistic (e.g. the means of all possible samples of a given size) is known as the:",
+  "options": {
+   "A": "Hypergeometric distribution",
+   "B": "Normal distribution",
+   "C": "Sampling distribution",
+   "D": "Binomial distribution",
+   "E": "Multinomial distribution"
+  },
+  "answer": "C",
+  "explanation": "A sampling distribution is the distribution of a statistic computed from all possible samples of the same size; its SD is the standard error.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01703"
+  ],
+  "stem": "Which of the following statements regarding standard error is true?",
+  "options": {
+   "A": "It decreases if the sample size is increased",
+   "B": "It is not affected by changing the sample size",
+   "C": "It can be corrected by increasing the sensitivity of a test",
+   "D": "It increases if the sample size is increased",
+   "E": "It is the same as the standard deviation"
+  },
+  "answer": "A",
+  "explanation": "Standard error of the mean = SD / square root of n, so a larger sample gives a smaller standard error and a more precise estimate.",
+  "key_note": "Options D and E written by reviewer; the source printed only three options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00599"
+  ],
+  "stem": "A researcher wants to estimate the population mean with 95% confidence from a sample mean. For this purpose, which of the following values are required (along with the sample size)?",
+  "options": {
+   "A": "Mean and range",
+   "B": "Mean and median",
+   "C": "Standard deviation and mean",
+   "D": "Variance and standard deviation",
+   "E": "Range and standard deviation"
+  },
+  "answer": "C",
+  "explanation": "The 95% confidence interval is sample mean plus or minus 1.96 x standard error, where SE = SD / square root of n, so the sample mean and SD are needed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00066"
+  ],
+  "stem": "Alpha (type I) error is the probability of:",
+  "options": {
+   "A": "Rejecting a false null hypothesis",
+   "B": "Rejecting a true null hypothesis",
+   "C": "Not rejecting a false null hypothesis",
+   "D": "Accepting a true null hypothesis",
+   "E": "Rejecting both the null and alternate hypotheses"
+  },
+  "answer": "B",
+  "explanation": "Type I (alpha) error is rejecting the null hypothesis when it is actually true (a false positive finding); not rejecting a false null hypothesis is type II (beta) error.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00492",
+   "C00629"
+  ],
+  "stem": "Out of the following, which p value is the most significant?",
+  "options": {
+   "A": "p < 0.05",
+   "B": "p < 0.5",
+   "C": "p < 0.1",
+   "D": "p < 1.0",
+   "E": "p < 1.5"
+  },
+  "answer": "A",
+  "explanation": "The smaller the p value, the less likely the result is due to chance; p < 0.05 is the conventional level of significance, and the others (p < 0.1 and above) are not significant.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00676"
+  ],
+  "stem": "A trial compared a treatment group with a placebo group, and the p value was > 0.05. This means that:",
+  "options": {
+   "A": "The treatment is effective",
+   "B": "The treatment has not been shown to be effective (difference not significant)",
+   "C": "The treatment is increasing the disease",
+   "D": "More treatment is required",
+   "E": "A higher dose of treatment is required"
+  },
+  "answer": "B",
+  "explanation": "p > 0.05 means the observed difference could easily be due to chance, so the null hypothesis is not rejected and the treatment has not been shown to differ from placebo.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00797"
+  ],
+  "stem": "All of the following are parametric tests, except:",
+  "options": {
+   "A": "ANOVA",
+   "B": "Pearson's correlation coefficient",
+   "C": "Wilcoxon rank test",
+   "D": "t-test",
+   "E": "z-test"
+  },
+  "answer": "C",
+  "explanation": "Parametric tests (t-test, z-test, ANOVA, Pearson's correlation) assume normally distributed numerical data; the Wilcoxon rank test uses ranks and is non-parametric.",
+  "key_note": "Option B (Fisher's exact test, also non-parametric) replaced by reviewer with Pearson's correlation to remove a second correct answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00060"
+  ],
+  "stem": "The chi-square test is used to measure the significance of:",
+  "options": {
+   "A": "Ratio",
+   "B": "Association between two (qualitative) variables",
+   "C": "Correlation between two quantitative variables",
+   "D": "Agreement between two observations",
+   "E": "Difference between two means"
+  },
+  "answer": "B",
+  "explanation": "Chi-square tests the significance of the difference between proportions, i.e. association between two qualitative (categorical) variables. Correlation is measured by r, agreement by kappa, and difference between means by the t-test.",
+  "key_note": "The paper key marked A (Ratio); correct is B: chi-square tests association between categorical variables, not a ratio.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00684"
+  ],
+  "stem": "Researchers want to compare the hepatitis B status (positive or negative) of medical and dental students. The statistical test used to analyse the data is the:",
+  "options": {
+   "A": "Chi-square test",
+   "B": "Student's t-test",
+   "C": "Correlation",
+   "D": "Linear regression",
+   "E": "Analysis of variance"
+  },
+  "answer": "A",
+  "explanation": "Both variables are qualitative (group and HBV status), so proportions are compared with the chi-square test; t-test and ANOVA compare means of numerical data.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00798"
+  ],
+  "stem": "For a chi-square test on a 3 x 5 contingency table, the degrees of freedom equal:",
+  "options": {
+   "A": "One",
+   "B": "Three",
+   "C": "Five",
+   "D": "Eight",
+   "E": "Ten"
+  },
+  "answer": "D",
+  "explanation": "Degrees of freedom = (rows - 1) x (columns - 1) = (3 - 1) x (5 - 1) = 2 x 4 = 8.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01360"
+  ],
+  "stem": "Which of the following tests of significance can be used when more than two groups (proportions) are to be compared?",
+  "options": {
+   "A": "t-test",
+   "B": "z-test",
+   "C": "Chi-square test",
+   "D": "Standard error of proportion",
+   "E": "Paired t-test"
+  },
+  "answer": "C",
+  "explanation": "The chi-square test can compare proportions in more than two groups using a larger contingency table; t-test, z-test and SE of proportion compare only two groups (means of several groups need ANOVA).",
+  "key_note": "Option E written by reviewer; the source printed only four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00077"
+  ],
+  "stem": "To find out whether there is an association (relationship) between two quantitative variables, we calculate the:",
+  "options": {
+   "A": "Coefficient of correlation",
+   "B": "Coefficient of regression",
+   "C": "Standard deviation",
+   "D": "Standard error",
+   "E": "Regression analysis"
+  },
+  "answer": "A",
+  "explanation": "The correlation coefficient (r) measures the strength and direction of the linear relationship between two quantitative variables; regression predicts one from the other.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01490"
+  ],
+  "stem": "A correlation coefficient of 0 between two variables indicates that a (linear) association between them is:",
+  "options": {
+   "A": "Low",
+   "B": "High",
+   "C": "Moderate",
+   "D": "Absent",
+   "E": "Average"
+  },
+  "answer": "D",
+  "explanation": "r ranges from -1 to +1; r = 0 means no linear correlation, while values near -1 or +1 mean a strong correlation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00924"
+  ],
+  "stem": "In order to pursue research, which of the following is required first?",
+  "options": {
+   "A": "Developing a research design",
+   "B": "Formulating a research question",
+   "C": "Deciding about data analysis",
+   "D": "Formulating a research hypothesis",
+   "E": "Designing a questionnaire"
+  },
+  "answer": "B",
+  "explanation": "The first component of a research project is selection and formulation of the research problem as a research question; the design, hypothesis, tools and analysis plan all follow from it.",
+  "key_note": "The paper key marked A (research design); correct is B: the research question comes first and decides the design.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00925"
+  ],
+  "stem": "An independent variable that is not related to the purpose of the study but may affect the dependent variable is called a(n):",
+  "options": {
+   "A": "Extraneous variable",
+   "B": "Confounder",
+   "C": "Intervening variable",
+   "D": "Control variable",
+   "E": "Moderating variable"
+  },
+  "answer": "A",
+  "explanation": "This is the textbook definition of an extraneous variable. A confounder is a particular extraneous variable that is associated with both the exposure and the outcome.",
+  "key_note": "The paper key marked B (Confounder); correct is A: the definition given is that of an extraneous variable, of which a confounder is one type.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00462"
+  ],
+  "stem": "A postgraduate resident submitted a research proposal for approval by the College of Physicians and Surgeons as a requirement to appear in the FCPS II examination. What is this proposal known as?",
+  "options": {
+   "A": "Dissertation",
+   "B": "Pilot study",
+   "C": "Synopsis",
+   "D": "Thesis",
+   "E": "Preliminary test"
+  },
+  "answer": "C",
+  "explanation": "A synopsis is the brief research proposal submitted for approval before starting; the dissertation or thesis is the completed research report submitted afterwards.",
+  "key_note": "One mark circled D (Thesis) while the handwritten key was C; correct is C: the thesis is written after the research is done.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00304"
+  ],
+  "stem": "The number of times an event occurs divided by the total number of possible occurrences is known as:",
+  "options": {
+   "A": "Chi square",
+   "B": "ANOVA",
+   "C": "Tukey's test",
+   "D": "Type 2 error",
+   "E": "Probability"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Probability is the number of times an event occurs divided by the total number of trials or possible outcomes, ranging from 0 to 1.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00336"
+  ],
+  "stem": "A student has planned a quantitative study to collect information on smoking among medical students of a college. Which data collection method is most suitable?",
+  "options": {
+   "A": "Focus groups",
+   "B": "Interviews",
+   "C": "Hospital records",
+   "D": "Structured questionnaire",
+   "E": "Tape recording"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A structured (closed ended) questionnaire gives standardised numerical data suited to quantitative research; focus groups, in-depth interviews and recordings are qualitative methods.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00311"
+  ],
+  "stem": "A questionnaire in which all questions are closed ended is known as:",
+  "options": {
+   "A": "Structured",
+   "B": "Self administered",
+   "C": "Quantitative",
+   "D": "Primary",
+   "E": "Holistic"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A structured questionnaire has fixed, closed ended questions with set response options; an unstructured one uses open ended questions.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00313"
+  ],
+  "stem": "Which part of a research proposal justifies the selection of the study topic?",
+  "options": {
+   "A": "Title",
+   "B": "Literature review",
+   "C": "Rationale",
+   "D": "Subject selection",
+   "E": "Sampling technique"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The rationale explains why the study is needed, its importance and the gap it will fill, so it justifies the choice of topic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01620"
+  ],
+  "stem": "The diastolic blood pressures (mm Hg) of 10 patients in a medical OPD were: 80, 75, 81, 79, 71, 95, 75, 77, 84 and 90. The mean of these values is approximately:",
+  "options": {
+   "A": "80",
+   "B": "81",
+   "C": "82",
+   "D": "83",
+   "E": "84"
+  },
+  "answer": "B",
+  "explanation": "Sum = 807, divided by 10 = 80.7 mm Hg, which rounds to 81.",
+  "key_note": "Exact mean is 80.7; word 'approximately' added by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01624"
+  ],
+  "stem": "Three groups of subjects were followed for five years to compare treatments for sideroblastic anaemia. The most appropriate test to compare the quantitative serological results among the three groups is:",
+  "options": {
+   "A": "Regression analysis",
+   "B": "F test (ANOVA)",
+   "C": "Correlation analysis",
+   "D": "Chi-square test",
+   "E": "t test"
+  },
+  "answer": "B",
+  "explanation": "Comparing means of a quantitative variable across three or more groups uses analysis of variance (F test). The t test compares only two means and chi-square is for qualitative data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01652"
+  ],
+  "stem": "A hypothesis stating that the mean of sample 1 is equal to the mean of sample 2 is called:",
+  "options": {
+   "A": "Null hypothesis",
+   "B": "Directional hypothesis",
+   "C": "Alternate hypothesis",
+   "D": "Causal hypothesis",
+   "E": "Complex hypothesis"
+  },
+  "answer": "A",
+  "explanation": "The null hypothesis states there is no difference between the groups; a test of significance tries to reject it.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ }
+]

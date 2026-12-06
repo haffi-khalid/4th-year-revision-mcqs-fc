@@ -1,0 +1,14 @@
+[
+ {
+  "id": "19-f1",
+  "f": "Which sign in a 1-year-old with acute respiratory infection needs hospital admission?",
+  "a": "Lower chest indrawing",
+  "w": "IMNCI classes it as severe pneumonia needing urgent referral. Fast breathing alone is pneumonia treated at home.",
+  "x": "Cough or fever alone is not a referral sign.",
+  "c": "Paper key A kept; stridor in a calm child is also a severe sign but was not the keyed option.",
+  "r": "Excel Community Medicine, pdf p.315",
+  "covers": [
+   "19-1"
+  ]
+ }
+]

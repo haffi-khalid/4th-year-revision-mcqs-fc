@@ -1,0 +1,552 @@
+[
+ {
+  "cids": [
+   "C00987"
+  ],
+  "stem": "Most common congenital anomaly of the nose is:",
+  "options": {
+   "A": "Dermoid cyst",
+   "B": "Meningocele",
+   "C": "Choanal atresia",
+   "D": "Bifid nose",
+   "E": "Glioma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Choanal atresia is the commonest congenital anomaly of the nose. Dermoids, gliomas and meningoceles are much rarer midline lesions.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00989"
+  ],
+  "stem": "Persistence of which structure results in choanal atresia?",
+  "options": {
+   "A": "Frontonasal process",
+   "B": "Median nasal process",
+   "C": "Bucconasal membrane",
+   "D": "Persistent lymphoid tissue",
+   "E": "Primitive nasal membrane"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Choanal atresia is due to persistence of the bucconasal membrane, which normally ruptures so that the nasal cavity opens into the nasopharynx.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01219"
+  ],
+  "stem": "Which of the following statements is true regarding choanal atresia?",
+  "options": {
+   "A": "The most common variety is bilateral choanal atresia",
+   "B": "90% is bony and 10% is membranous",
+   "C": "10% is bony and 90% is membranous",
+   "D": "Unilateral choanal atresia is an emergency",
+   "E": "Treatment of choice is medical"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Choanal atresia is bony in about 90% and membranous in about 10% (Dhingra). Unilateral atresia is more common and may go undiagnosed till adult life; it is bilateral atresia that is an emergency, and treatment is surgical.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01073"
+  ],
+  "stem": "An infant with bilateral choanal atresia will present with:",
+  "options": {
+   "A": "Conductive deafness",
+   "B": "Epistaxis",
+   "C": "Postnasal discharge",
+   "D": "Respiratory distress"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Newborns are obligate nose breathers, so bilateral choanal atresia causes respiratory distress and cyanosis at birth.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01224",
+   "C00988"
+  ],
+  "stem": "A newborn is cyanosed, the cyanosis subsides on crying, and this cycle keeps repeating. The baby is exhausted and in severe respiratory distress. On anterior rhinoscopy the nasal passages appear adequate. Your provisional diagnosis is:",
+  "options": {
+   "A": "Choanal atresia",
+   "B": "Deviated nasal septum",
+   "C": "Laryngeal papilloma",
+   "D": "Laryngomalacia",
+   "E": "Septal haematoma"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Cyclical cyanosis relieved by crying (mouth breathing) is classic of bilateral choanal atresia; the obstruction is at the posterior choanae, so the front of the nose looks normal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00249"
+  ],
+  "stem": "A newborn, just after delivery, becomes cyanosed and pale. Examination shows mucoid discharge in both nasal cavities with no air bubbles in it. What is the immediate, life-saving measure?",
+  "options": {
+   "A": "Endotracheal intubation",
+   "B": "Laryngeal mask",
+   "C": "Mini tracheostomy",
+   "D": "Oral airway insertion",
+   "E": "Tracheostomy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "This is bilateral choanal atresia. An oral airway (for example a feeding nipple with a large hole, McGovern technique) bypasses the nasal block and usually avoids tracheostomy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02027"
+  ],
+  "stem": "A neonate has respiratory distress that improves on crying but worsens on feeding or closing the mouth. A catheter cannot be passed through the nose. What is the definitive surgical management?",
+  "options": {
+   "A": "Tracheostomy",
+   "B": "Transnasal endoscopic repair with stenting",
+   "C": "Adenoidectomy",
+   "D": "Uvulopalatopharyngoplasty",
+   "E": "Laryngotracheal reconstruction"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "This is bilateral choanal atresia. After an oral airway, the definitive treatment is opening the atretic plate, now usually transnasal endoscopic repair (often with stents); the transpalatal route is the older alternative.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01883",
+   "C00406"
+  ],
+  "stem": "A 2-month-old baby has a unilateral lobulated mass in the nasal cavity which increases in size during crying. The rest of the ENT examination is normal. What is the most probable diagnosis?",
+  "options": {
+   "A": "Ethmoidal nasal polyp",
+   "B": "Septal papilloma",
+   "C": "Meningoencephalocele",
+   "D": "Intranasal glioma",
+   "E": "Intranasal teratoma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Expansion on crying shows intracranial communication, typical of meningoencephalocele. A glioma is a firm mass with no CSF connection, so it does not enlarge on crying.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01036"
+  ],
+  "stem": "On anterior rhinoscopy of a 6-month-old baby, a polypoidal mass is seen in the left nostril. Which condition must be excluded before labelling it a nasal polyp?",
+  "options": {
+   "A": "Aplasia of the sinuses",
+   "B": "Choanal atresia",
+   "C": "Cavernous sinus thrombosis",
+   "D": "Meningocele",
+   "E": "Hypertrophic turbinate"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A 'polyp' in an infant may be a meningocele, encephalocele or glioma; it should be aspirated and imaged before removal, otherwise CSF leak and meningitis may follow.",
+  "key_note": "One paper key marked Hypertrophic turbinate; correct is Meningocele, which Dhingra says must be excluded in any polyp in a child.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00278"
+  ],
+  "stem": "Unilateral nasal obstruction can result from all of the following except:",
+  "options": {
+   "A": "Unilateral choanal atresia",
+   "B": "Antrochoanal polyp",
+   "C": "Marked septal deviation",
+   "D": "Septal perforation",
+   "E": "Foreign body nose"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Septal perforation does not block the airway (it may cause crusting and whistling). The others are classic causes of unilateral obstruction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00982"
+  ],
+  "stem": "All of the following are causes of bilateral nasal obstruction except:",
+  "options": {
+   "A": "Adenoids",
+   "B": "Allergic rhinitis",
+   "C": "Antrochoanal polyp",
+   "D": "Ethmoidal polyp",
+   "E": "Atrophic rhinitis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "An antrochoanal polyp is single and unilateral, so it typically causes unilateral obstruction (only a very large choanal part blocks both sides). Atrophic rhinitis gives a sensation of bilateral blockage despite wide cavities.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00963",
+   "C00148",
+   "C01974",
+   "C00483",
+   "C01803",
+   "C01196",
+   "C00292",
+   "C01065",
+   "C01080",
+   "C01144",
+   "C01145",
+   "C00990",
+   "C01115",
+   "C01234",
+   "C01901"
+  ],
+  "stem": "A 3-year-old child has a unilateral, foul-smelling, blood-stained nasal discharge for 4 weeks. What is the most probable diagnosis?",
+  "options": {
+   "A": "Foreign body in the nose",
+   "B": "Nasal myiasis",
+   "C": "Nasal polyp",
+   "D": "Rhinolith",
+   "E": "Infective rhinitis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "In a toddler, a unilateral foul blood-stained discharge is a foreign body until proved otherwise. Rhinolith gives a similar picture but is usually seen in older children and adults.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01220"
+  ],
+  "stem": "A 2-year-old child has foul-smelling unilateral nasal discharge for 4 months and has been on medicines for 2 weeks. Anterior rhinoscopy shows purulent discharge. What should be done next?",
+  "options": {
+   "A": "Oral antibiotics",
+   "B": "Nasal steroids",
+   "C": "X-ray nose",
+   "D": "Examination under anaesthesia",
+   "E": "Suction and cleaning of nose"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A persistent unilateral foul discharge in a toddler not settling with medicines needs examination under general anaesthesia to find and remove a foreign body; many foreign bodies are not radio-opaque, so an X-ray may miss them.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00352#S2",
+   "C00945",
+   "C00352",
+   "C01157"
+  ],
+  "stem": "A 5-year-old child has right-sided, foul-smelling, blood-stained purulent nasal discharge for the last one and a half years, not responding to conservative treatment. Which of the following is the most probable diagnosis?",
+  "options": {
+   "A": "Atrophic rhinitis",
+   "B": "Foreign body in nose",
+   "C": "Rhinolith",
+   "D": "Wegener's granulomatosis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A foreign body left for a long time gets encrusted with calcium and magnesium salts to form a rhinolith; the very long history favours rhinolith over a fresh foreign body.",
+  "key_note": "Source versions keyed B and C, both being Rhinolith in their own option order.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01896",
+   "C00424",
+   "C01212"
+  ],
+  "stem": "Which of the following foreign bodies of the nose requires urgent removal?",
+  "options": {
+   "A": "Metal bead",
+   "B": "Plastic button",
+   "C": "Grain seed",
+   "D": "Rubber piece",
+   "E": "Button battery"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Button batteries cause rapid liquefactive (alkali) and electrical burns of the septum, so they are removed urgently. Inert objects can be removed electively.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00954"
+  ],
+  "stem": "A 3-year-old uncooperative child presents with a history of inserting a battery cell into the right nostril. The appropriate management is:",
+  "options": {
+   "A": "Immediate removal by foreign body hook under general anaesthesia",
+   "B": "Removal with forceps in the outpatient department",
+   "C": "Push it into the nasopharynx for removal through the throat",
+   "D": "Watchful waiting for spontaneous removal",
+   "E": "Removal by syringing"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A battery must be removed urgently, and in an uncooperative child this is done under general anaesthesia with a cuffed tube; a rounded object is removed with a blunt hook passed behind it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01158"
+  ],
+  "stem": "Best method of removing a rounded foreign body from the nose is with:",
+  "options": {
+   "A": "Suction",
+   "B": "Crocodile forceps",
+   "C": "Tilley's forceps",
+   "D": "Eustachian catheter (used as a blunt hook)",
+   "E": "Jobson-Horne probe"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Dhingra: a rounded foreign body is removed by passing a blunt hook beyond it and dragging it forward along the floor, and a eustachian catheter is a good instrument for this. Forceps tend to push round objects further back.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00967"
+  ],
+  "stem": "A metallic foreign body of the nose is best removed by:",
+  "options": {
+   "A": "Transantral removal",
+   "B": "Lateral rhinotomy incision",
+   "C": "Foreign body hook",
+   "D": "Syringing",
+   "E": "Suctioning"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Most nasal foreign bodies, including hard metallic ones, are removed through the nostril with a blunt hook passed behind them. External approaches are reserved for large impacted rhinoliths.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01148"
+  ],
+  "stem": "Regarding maggots in the nose, which statement is correct?",
+  "options": {
+   "A": "They are larvae of an insect",
+   "B": "They should be removed by forceps",
+   "C": "They are larvae of the housefly and are treated by suction",
+   "D": "They are fly larvae and are treated by instillation of chloroform and turpentine oil, followed by removal"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Nasal myiasis is caused by fly larvae (mainly Chrysomyia). Chloroform water and oil instillation kills or immobilises them, after which they are picked out and the nose cleared by douching or suction.",
+  "key_note": "Flawed item: option A is also strictly true; the paper key D is kept as the intended answer because it describes the full treatment (the source said housefly; the usual fly is Chrysomyia).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00284"
+  ],
+  "stem": "Most common cause of CSF rhinorrhoea is:",
+  "options": {
+   "A": "Idiopathic",
+   "B": "Iatrogenic",
+   "C": "Trauma",
+   "D": "Neoplasm",
+   "E": "Meningocele"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Most cases of CSF rhinorrhoea follow trauma, accidental (head injury) or surgical (FESS, polypectomy, pituitary surgery).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01064"
+  ],
+  "stem": "Unilateral watery nasal discharge most likely suggests a diagnosis of:",
+  "options": {
+   "A": "Acute viral rhinitis",
+   "B": "CSF rhinorrhoea",
+   "C": "Allergic rhinitis",
+   "D": "Rhinoscleroma"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Unilateral clear watery discharge, especially increasing on bending forward, suggests CSF rhinorrhoea. Viral and allergic rhinitis are bilateral.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01110"
+  ],
+  "stem": "The most characteristic (cardinal) sign of CSF rhinorrhoea is:",
+  "options": {
+   "A": "A gush of fluid from the nose on bending forward or straining",
+   "B": "A constant discharge of clear fluid from the nose",
+   "C": "A thread of fluid that can easily be sniffed back",
+   "D": "A fluid which stiffens a piece of cloth after drying",
+   "E": "A thick turbid fluid from the nose on lying supine"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "CSF drips or gushes when bending forward or straining and cannot be sniffed back; nasal mucus can be sniffed back and stiffens a handkerchief.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00334",
+   "C00485",
+   "C00991",
+   "C00946"
+  ],
+  "stem": "A 25-year-old woman complains of dribbling of clear fluid from the right side of the nose on bending forward. There is no sneezing or nasal blockage. She had a road traffic accident 2 months ago. What is the most likely diagnosis?",
+  "options": {
+   "A": "Allergic rhinitis",
+   "B": "Atrophic rhinitis",
+   "C": "CSF rhinorrhoea",
+   "D": "Vasomotor rhinitis",
+   "E": "Viral rhinitis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Unilateral clear fluid on bending forward after head trauma, without sneezing or blockage, is CSF rhinorrhoea from a skull base fracture.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01221"
+  ],
+  "stem": "A 32-year-old man with nasal polyps undergoes polypectomy. After surgery he develops unilateral watery nasal discharge. What is the probable cause?",
+  "options": {
+   "A": "Common cold",
+   "B": "Septal haematoma",
+   "C": "Acute sinusitis",
+   "D": "Allergic rhinitis",
+   "E": "CSF rhinorrhoea"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Polypectomy and endoscopic sinus surgery can breach the cribriform plate or ethmoid roof; new unilateral watery discharge afterwards is CSF rhinorrhoea until proved otherwise.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01001"
+  ],
+  "stem": "A woman undergoing septoplasty develops CSF rhinorrhoea during instrumentation. What is the most likely site of the leak?",
+  "options": {
+   "A": "Cribriform plate of ethmoid",
+   "B": "Floor of frontal sinus",
+   "C": "Roof of sphenoid sinus",
+   "D": "Lamina papyracea",
+   "E": "Roof of maxillary sinus"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Rough handling or avulsion of the perpendicular plate of the ethmoid during septal surgery can fracture the attached cribriform plate, causing a CSF leak.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00032",
+   "C01779",
+   "C00992",
+   "C00964",
+   "C01109",
+   "C00286",
+   "C00584",
+   "C00955",
+   "C01983"
+  ],
+  "stem": "A 33-year-old woman has clear watery discharge from one side of the nose, increasing on bending forward, for 1 month, along with headaches. The most appropriate investigation to confirm the diagnosis is:",
+  "options": {
+   "A": "Beta-2 transferrin",
+   "B": "CT scan nose and PNS",
+   "C": "Glucose estimation",
+   "D": "Magnetic resonance imaging (MRI)",
+   "E": "Nasal endoscopy"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The picture suggests CSF rhinorrhoea; the first step is to confirm that the fluid is CSF with beta-2 transferrin, and only then localise the leak with HRCT or MRI.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00144"
+  ],
+  "stem": "A young boy breaks his nose in a road traffic accident. The next day he notices watery fluid coming from his left nostril. Which test will you do to confirm the nature of the fluid?",
+  "options": {
+   "A": "Blood sugar",
+   "B": "Sugar in the fluid collected from the nose",
+   "C": "Leukocyte count in the fluid",
+   "D": "Biochemical analysis of the fluid compared with CSF collected by lumbar puncture",
+   "E": "Protein level in the nasal fluid"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Beta-2 transferrin is not offered here. Among these, matching the fluid's biochemistry (especially sugar) with the patient's own CSF from lumbar puncture is most reliable, because CSF sugar itself may be low, for example in meningitis (Dhingra, Table 29.1).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01926"
+  ],
+  "stem": "A 33-year-old woman has clear watery discharge from the right side of the nose, increasing on bending forward, for 1 month, with occasional headaches. CSF rhinorrhoea is suspected. The most appropriate initial investigation to find the site of the leak is:",
+  "options": {
+   "A": "Beta-2 transferrin",
+   "B": "High-resolution CT scan",
+   "C": "Intrathecal fluorescein",
+   "D": "MRI cisternography",
+   "E": "Nasal endoscopy"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Beta-2 transferrin confirms that fluid is CSF but does not localise it. HRCT with 1-2 mm coronal and axial cuts is the first imaging to show the bony defect; MRI and intrathecal fluorescein are added when needed.",
+  "key_note": "Paper marks conflict (A circled, B by red letter); correct is B, as the question asks for the site of the leak, not confirmation of CSF.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01183",
+   "C01915"
+  ],
+  "stem": "A 45-year-old woman presents with left-sided progressive nasal obstruction, blood-stained discharge and foul smell for 5 years. On examination there is a dirty greyish-white mass on the floor and inferior meatus of the left nasal cavity, stony hard with a grating sensation on probing. What is the most probable diagnosis?",
+  "options": {
+   "A": "Osteoma of maxilla",
+   "B": "Hypertrophic turbinate",
+   "C": "Malignant growth",
+   "D": "Rhinolith",
+   "E": "Choanal atresia"
+  },
+  "answer": "D",
+  "explanation": "A rhinolith is a calcified mass built around a foreign body nucleus on the nasal floor; it is stony hard and gritty on probing and causes unilateral foul blood-stained discharge.",
+  "key_note": "",
+  "figure": ""
+ }
+]

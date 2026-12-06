@@ -1,0 +1,756 @@
+[
+ {
+  "id": "12-f1",
+  "f": "Which structure is NOT part of the uvea: pars plana, choroid or Schwalbe line?",
+  "a": "Schwalbe line",
+  "w": "The uvea is iris, ciliary body (pars plicata and pars plana) and choroid. Schwalbe line is the end of Descemet membrane at the angle, a corneal landmark.",
+  "r": "",
+  "covers": [
+   "12-1"
+  ]
+ },
+ {
+  "id": "12-f2",
+  "f": "Where are Lisch nodules found?",
+  "a": "On the iris (in neurofibromatosis type 1).",
+  "w": "They are pigmented melanocytic hamartomas on the iris surface, present in almost all adults with NF1.",
+  "r": "",
+  "covers": [
+   "12-2"
+  ]
+ },
+ {
+  "id": "12-f3",
+  "f": "Anterior uveitis with a few spill-over cells just behind the lens and a clear posterior segment: how is it classified?",
+  "a": "Anterior uveitis.",
+  "w": "Classification depends on the main site of inflammation. Spill-over cells behind the lens do not make it intermediate; that needs vitreous base or pars plana inflammation.",
+  "r": "",
+  "covers": [
+   "12-3"
+  ]
+ },
+ {
+  "id": "12-f4",
+  "f": "What is uveitis called when the anterior chamber, vitreous and retina or choroid are all inflamed together?",
+  "a": "Panuveitis",
+  "w": "No single site predominates; chorioretinitis alone would not explain a marked anterior chamber reaction and synechiae.",
+  "c": "Paper key marked chorioretinitis; MCQ answer is panuveitis.",
+  "r": "",
+  "covers": [
+   "12-4"
+  ]
+ },
+ {
+  "id": "12-f5",
+  "f": "What are the main complaints in acute anterior uveitis?",
+  "a": "Pain and photophobia (with watering and blurred vision)",
+  "w": "Sudden deep pain worse at night, photophobia and lacrimation come from ciliary spasm and irritation.",
+  "x": "Floaters point to intermediate or posterior uveitis.",
+  "r": "",
+  "covers": [
+   "12-5",
+   "12-7"
+  ]
+ },
+ {
+  "id": "12-f6",
+  "f": "A young woman has recurrent red eye with photophobia and floaters. What is the likely diagnosis?",
+  "a": "Uveitis",
+  "w": "Photophobia and floaters (cells in the vitreous) do not occur in conjunctivitis.",
+  "r": "",
+  "covers": [
+   "12-6"
+  ]
+ },
+ {
+  "id": "12-f7",
+  "f": "Which slit lamp sign clinches anterior uveitis, and what is it?",
+  "a": "Keratic precipitates: inflammatory cells stuck on the corneal endothelium",
+  "w": "Together with aqueous cells and flare they define iridocyclitis. Posterior synechiae are another supporting sign.",
+  "r": "",
+  "covers": [
+   "12-8",
+   "12-9",
+   "12-10",
+   "12-11"
+  ]
+ },
+ {
+  "id": "12-f8",
+  "f": "What do cells and flare in the anterior chamber show?",
+  "a": "Breakdown of the blood-aqueous barrier from iris and ciliary body inflammation: acute anterior uveitis",
+  "w": "Cells are the active inflammatory marker; flare is leaked protein.",
+  "r": "",
+  "covers": [
+   "12-12"
+  ]
+ },
+ {
+  "id": "12-f9",
+  "f": "What is the pupil like in acute anterior uveitis?",
+  "a": "Small (miosed), irregular and sluggish",
+  "w": "Sphincter spasm and oedema make it small and posterior synechiae make it irregular.",
+  "x": "Mid-dilated fixed oval pupil means acute angle closure glaucoma.",
+  "r": "",
+  "covers": [
+   "12-13",
+   "12-14"
+  ]
+ },
+ {
+  "id": "12-f10",
+  "f": "Severe anterior uveitis with vision of 6/60: which additional sign is most likely?",
+  "a": "Corneal oedema.",
+  "w": "Inflammation affects the endothelium. IOP is usually low from ciliary shutdown, not high.",
+  "r": "",
+  "covers": [
+   "12-15"
+  ]
+ },
+ {
+  "id": "12-f11",
+  "f": "Which topical steroid is the best choice for severe anterior uveitis?",
+  "a": "Prednisolone (acetate 1%)",
+  "w": "A potent steroid is needed for intraocular inflammation. Fluorometholone is too weak, pilocarpine is harmful.",
+  "c": "",
+  "r": "Jatoi, pdf p.187",
+  "covers": [
+   "12-16"
+  ]
+ },
+ {
+  "id": "12-f12",
+  "f": "Which sign is expected in a painful red eye with corneal oedema, cells and flare, IOP 19?",
+  "a": "Keratic precipitates",
+  "w": "Cells and flare mean anterior uveitis, and KPs sit on the endothelium.",
+  "r": "",
+  "covers": [
+   "12-17"
+  ]
+ },
+ {
+  "id": "12-f13",
+  "f": "Which iris sign is NOT seen in acute (non-granulomatous) anterior uveitis?",
+  "a": "Iris nodules (Koeppe, Busacca).",
+  "w": "Iris nodules belong to granulomatous uveitis.",
+  "r": "",
+  "covers": [
+   "12-18"
+  ]
+ },
+ {
+  "id": "12-f14",
+  "f": "What is hypopyon, and is it infected in uveitis?",
+  "a": "A layer of pus (white cells) in the inferior anterior chamber; sterile in uveitis",
+  "w": "Blood in the chamber is hyphaema. In uveitis and non-perforated corneal ulcer the pus is sterile.",
+  "r": "",
+  "covers": [
+   "12-20"
+  ]
+ },
+ {
+  "id": "12-f15",
+  "f": "Which intraocular infection classically causes hypopyon?",
+  "a": "Endophthalmitis",
+  "w": "It is the best single answer; Behcet disease and fungal ulcer also cause hypopyon.",
+  "c": "Question flawed: Behcet and fungal ulcer also give hypopyon.",
+  "r": "",
+  "covers": [
+   "12-21"
+  ]
+ },
+ {
+  "id": "12-f16",
+  "f": "What causes iris bombe?",
+  "a": "A complete ring of posterior synechiae (seclusio pupillae)",
+  "w": "Aqueous is trapped behind the iris, which balloons forward. A patent iridectomy prevents it.",
+  "r": "",
+  "covers": [
+   "12-22"
+  ]
+ },
+ {
+  "id": "12-f17",
+  "f": "What is the commonest cause of acute anterior uveitis?",
+  "a": "Idiopathic (about half of cases)",
+  "w": "HLA-B27 disease is the commonest identifiable association; sarcoidosis usually gives chronic granulomatous uveitis.",
+  "c": "Paper key marked sarcoidosis; MCQ answer is idiopathic.",
+  "r": "",
+  "covers": [
+   "12-23"
+  ]
+ },
+ {
+  "id": "12-f18",
+  "f": "Which systemic disease is most often associated with acute iritis?",
+  "a": "Ankylosing spondylitis (HLA-B27)",
+  "w": "A young man with low backache and recurrent anterior uveitis points to it. Rheumatoid arthritis gives scleritis.",
+  "r": "",
+  "covers": [
+   "12-24",
+   "12-25"
+  ]
+ },
+ {
+  "id": "12-f19",
+  "f": "What type of uveitis occurs with ankylosing spondylitis?",
+  "a": "Acute, recurrent, usually unilateral, non-granulomatous",
+  "w": "AS is seronegative and affects the axial skeleton of young men.",
+  "r": "",
+  "covers": [
+   "12-26"
+  ]
+ },
+ {
+  "id": "12-f20",
+  "f": "What is the commonest ocular complication of leprosy?",
+  "a": "Uveitis (chronic iridocyclitis)",
+  "w": "It is the most sight-threatening one; lagophthalmos and madarosis are also frequent.",
+  "r": "",
+  "covers": [
+   "12-27"
+  ]
+ },
+ {
+  "id": "12-f21",
+  "f": "When are special investigations for uveitis not needed?",
+  "a": "A single mild unilateral attack of acute anterior uveitis",
+  "w": "Recurrent, bilateral, granulomatous or systemic cases need work-up.",
+  "r": "",
+  "covers": [
+   "12-28"
+  ]
+ },
+ {
+  "id": "12-f22",
+  "f": "Which X-ray is most relevant in a young man with recurrent acute anterior uveitis?",
+  "a": "X-ray of the sacroiliac joints.",
+  "w": "It looks for ankylosing spondylitis. ANA is for juvenile arthritis, ANCA for vasculitis.",
+  "c": "One paper key marked chest X-ray; the correct answer is sacroiliac X-ray.",
+  "r": "",
+  "covers": [
+   "12-29"
+  ]
+ },
+ {
+  "id": "12-f23",
+  "f": "Which test is NOT part of work-up for recurrent anterior uveitis: MRI, chest X-ray or sacroiliac X-ray?",
+  "a": "MRI orbit and brain",
+  "w": "MRI is reserved for intermediate uveitis with suspected multiple sclerosis.",
+  "r": "",
+  "covers": [
+   "12-31"
+  ]
+ },
+ {
+  "id": "12-f24",
+  "f": "Granulomatous uveitis with cough and weight loss: which test?",
+  "a": "Chest X-ray (tuberculosis or sarcoidosis)",
+  "w": "Mutton fat KPs suggest granulomatous uveitis, and the chest is the first place to look.",
+  "r": "",
+  "covers": [
+   "12-32"
+  ]
+ },
+ {
+  "id": "12-f25",
+  "f": "What is the standard treatment for acute non-granulomatous anterior uveitis?",
+  "a": "Topical steroid plus a cycloplegic (mydriatic) drop",
+  "w": "Steroid reduces inflammation; cycloplegic relieves spasm and prevents synechiae. Periocular or systemic drugs are for severe or posterior disease.",
+  "x": "Miotics worsen the disease.",
+  "r": "Jatoi, pdf p.187",
+  "covers": [
+   "12-33",
+   "12-34",
+   "12-35",
+   "12-36"
+  ]
+ },
+ {
+  "id": "12-f26",
+  "f": "Per Jatoi, what is listed as first-line drug in anterior uveitis?",
+  "a": "Topical mydriatic cycloplegics",
+  "w": "They are used in every type of uveitis; in practice steroid is started together.",
+  "c": "Defensible per Jatoi; many texts accept topical steroid as first line too.",
+  "r": "Jatoi, pdf p.187",
+  "covers": [
+   "12-37"
+  ]
+ },
+ {
+  "id": "12-f27",
+  "f": "Which cycloplegic is the drug of choice in acute anterior uveitis?",
+  "a": "Atropine 1%",
+  "w": "It relieves spasm and pain, dilates the pupil to prevent or break synechiae and reduces exudation.",
+  "r": "Jatoi, pdf p.187",
+  "covers": [
+   "12-38"
+  ]
+ },
+ {
+  "id": "12-f28",
+  "f": "Which drops prevent posterior synechiae in anterior uveitis?",
+  "a": "Mydriatic cycloplegics such as homatropine",
+  "w": "They keep the iris away from the lens.",
+  "r": "Jatoi, pdf p.187",
+  "covers": [
+   "12-39"
+  ]
+ },
+ {
+  "id": "12-f29",
+  "f": "Which topical NSAID can be used in uveitis when steroid cataract risk is a worry?",
+  "a": "Diclofenac 0.1%",
+  "w": "Other options listed are corticosteroids which risk cataract and raised IOP.",
+  "r": "",
+  "covers": [
+   "12-41"
+  ]
+ },
+ {
+  "id": "12-f30",
+  "f": "Which drug is contraindicated in anterior uveitis, including when IOP is raised?",
+  "a": "Pilocarpine (miotics)",
+  "w": "Miotics increase pain, break the blood-aqueous barrier and promote synechiae.",
+  "c": "Latanoprost is also generally avoided in active uveitis; pilocarpine is the best answer.",
+  "r": "",
+  "covers": [
+   "12-42",
+   "12-45"
+  ]
+ },
+ {
+  "id": "12-f31",
+  "f": "Do antibiotics such as quinolones have a role in non-infective anterior uveitis?",
+  "a": "No",
+  "w": "Treatment is steroid and mydriatic cycloplegic.",
+  "r": "",
+  "covers": [
+   "12-43"
+  ]
+ },
+ {
+  "id": "12-f32",
+  "f": "Which finding alone does not call for starting treatment in anterior uveitis?",
+  "a": "Aqueous flare",
+  "w": "Flare can persist from old barrier damage; cells show activity.",
+  "r": "",
+  "covers": [
+   "12-44"
+  ]
+ },
+ {
+  "id": "12-f33",
+  "f": "What is the commonest complication of recurrent iridocyclitis that causes visual loss?",
+  "a": "Complicated cataract (posterior subcapsular)",
+  "w": "Repeated inflammation and steroids cause it.",
+  "r": "Jatoi, pdf p.188",
+  "covers": [
+   "12-46"
+  ]
+ },
+ {
+  "id": "12-f34",
+  "f": "A uveitis patient has blurring, distortion, micropsia and abnormal Amsler grid. Cause?",
+  "a": "Cystoid macular oedema",
+  "w": "It is the commonest cause of visual loss in uveitis.",
+  "r": "",
+  "covers": [
+   "12-47"
+  ]
+ },
+ {
+  "id": "12-f35",
+  "f": "Which is NOT a complication of uveitis: cataract, glaucoma, myopia or CME?",
+  "a": "Myopia",
+  "w": "Uveitis causes synechiae, cataract, glaucoma, CME and retinal detachment.",
+  "r": "",
+  "covers": [
+   "12-48"
+  ]
+ },
+ {
+  "id": "12-f36",
+  "f": "Which glaucoma is NOT caused by anterior uveitis?",
+  "a": "Pseudoexfoliation glaucoma",
+  "w": "Uveitis gives open angle, pupil block (seclusio) or peripheral synechial glaucoma. Pseudoexfoliation is an age-related deposition disease.",
+  "r": "",
+  "covers": [
+   "12-49"
+  ]
+ },
+ {
+  "id": "12-f37",
+  "f": "Which is the least likely cause of poor vision in chronic anterior uveitis?",
+  "a": "Retinal detachment",
+  "w": "Cataract, glaucoma, CME and band keratopathy are the usual causes.",
+  "r": "",
+  "covers": [
+   "12-50"
+  ]
+ },
+ {
+  "id": "12-f38",
+  "f": "What are mutton fat KPs and which uveitis do they mark?",
+  "a": "Large greasy KPs of epithelioid and giant cells; granulomatous uveitis",
+  "w": "Iris nodules also occur. Non-granulomatous uveitis gives fine KPs.",
+  "r": "Jatoi, pdf p.187",
+  "covers": [
+   "12-51",
+   "12-52",
+   "12-54"
+  ]
+ },
+ {
+  "id": "12-f39",
+  "f": "Where are Koeppe and Busacca nodules?",
+  "a": "Koeppe at the pupil margin, Busacca on the iris surface; both in granulomatous uveitis",
+  "w": "Koeppe nodules may rarely occur in non-granulomatous disease.",
+  "r": "Jatoi, pdf p.187",
+  "covers": [
+   "12-53"
+  ]
+ },
+ {
+  "id": "12-f40",
+  "f": "Tuberculosis with cough and positive tuberculin test: which ocular feature?",
+  "a": "Chronic granulomatous uveitis",
+  "w": "Mutton fat KPs, iris nodules and choroidal tubercles may be seen.",
+  "r": "",
+  "covers": [
+   "12-55"
+  ]
+ },
+ {
+  "id": "12-f41",
+  "f": "Which is NOT a cause of granulomatous uveitis: TB, sarcoidosis, syphilis or Fuchs?",
+  "a": "Fuchs heterochromic uveitis",
+  "w": "Fuchs is non-granulomatous with small stellate KPs.",
+  "r": "",
+  "covers": [
+   "12-56"
+  ]
+ },
+ {
+  "id": "12-f42",
+  "f": "Which disease gives candle wax drippings on the retinal veins?",
+  "a": "Sarcoidosis",
+  "w": "Perivenous granulomatous exudate with periphlebitis.",
+  "r": "",
+  "covers": [
+   "12-57"
+  ]
+ },
+ {
+  "id": "12-f43",
+  "f": "Unilateral low grade uveitis with fine KPs over the whole cornea, lighter iris and cataract: diagnosis?",
+  "a": "Fuchs heterochromic uveitis",
+  "w": "The affected iris is lighter from stromal atrophy; there are no synechiae.",
+  "c": "One paper key marked intermediate uveitis; MCQ answer is Fuchs.",
+  "r": "",
+  "covers": [
+   "12-58",
+   "12-59"
+  ]
+ },
+ {
+  "id": "12-f44",
+  "f": "Painless floaters, vitreous cells and snowballs in the peripheral vitreous: diagnosis?",
+  "a": "Intermediate uveitis",
+  "w": "Pars planitis is the commonest form.",
+  "r": "Jatoi, pdf p.188",
+  "covers": [
+   "12-60"
+  ]
+ },
+ {
+  "id": "12-f45",
+  "f": "What is snowbanking?",
+  "a": "Grey-white exudate over the inferior pars plana in pars planitis",
+  "w": "It is the hallmark of the condition.",
+  "r": "Jatoi, pdf p.188",
+  "covers": [
+   "12-61"
+  ]
+ },
+ {
+  "id": "12-f46",
+  "f": "Intermediate uveitis is associated with which disease?",
+  "a": "Multiple sclerosis (also sarcoidosis)",
+  "w": "Ankylosing spondylitis gives acute anterior uveitis.",
+  "r": "Jatoi, pdf p.188",
+  "covers": [
+   "12-62"
+  ]
+ },
+ {
+  "id": "12-f47",
+  "f": "What is the main cause of visual loss in intermediate uveitis?",
+  "a": "Cystoid macular oedema",
+  "w": "It is the principal vision-threatening complication.",
+  "r": "Jatoi, pdf p.189",
+  "covers": [
+   "12-63"
+  ]
+ },
+ {
+  "id": "12-f48",
+  "f": "Best steroid route for unilateral intermediate uveitis with macular oedema?",
+  "a": "Posterior sub-Tenon triamcinolone injection",
+  "w": "Topical drops do not reach the posterior segment. Intravitreal is for refractory cases.",
+  "c": "Paper key for 12-64 marked intravitreal; Jatoi gives posterior sub-Tenon first.",
+  "r": "Jatoi, pdf p.189",
+  "covers": [
+   "12-64",
+   "12-65"
+  ]
+ },
+ {
+  "id": "12-f49",
+  "f": "What is the main complaint in posterior uveitis?",
+  "a": "Painless floaters and blurred vision",
+  "w": "Pain and photophobia suggest anterior uveitis.",
+  "r": "Jatoi, pdf p.189",
+  "covers": [
+   "12-66"
+  ]
+ },
+ {
+  "id": "12-f50",
+  "f": "Which sign belongs to posterior uveitis: vitreous cells, synechiae or hypopyon?",
+  "a": "Cells in the posterior vitreous",
+  "w": "Synechiae and hypopyon are anterior signs.",
+  "r": "",
+  "covers": [
+   "12-67"
+  ]
+ },
+ {
+  "id": "12-f51",
+  "f": "Vertigo, vitiligo and bilateral exudative retinal detachments: diagnosis?",
+  "a": "Vogt-Koyanagi-Harada syndrome",
+  "w": "It is bilateral granulomatous panuveitis with auditory, skin (vitiligo, poliosis) and meningeal features.",
+  "r": "",
+  "covers": [
+   "12-68"
+  ]
+ },
+ {
+  "id": "12-f52",
+  "f": "What is the definitive host of Toxoplasma gondii?",
+  "a": "The cat",
+  "w": "It sheds oocysts in faeces; humans are intermediate hosts.",
+  "x": "Toxocara comes from dogs.",
+  "r": "",
+  "covers": [
+   "12-69",
+   "12-70"
+  ]
+ },
+ {
+  "id": "12-f53",
+  "f": "What is the classic fundus sign of active toxoplasma retinochoroiditis?",
+  "a": "Headlight in the fog",
+  "w": "A white focus seen through dense vitritis.",
+  "x": "Candle wax drippings are sarcoid.",
+  "r": "",
+  "covers": [
+   "12-71"
+  ]
+ },
+ {
+  "id": "12-f54",
+  "f": "A fresh creamy macular focus next to an old pigmented scar with vitritis: diagnosis?",
+  "a": "Recurrent toxoplasma retinochoroiditis",
+  "w": "Satellite lesion beside an old scar.",
+  "r": "",
+  "covers": [
+   "12-72"
+  ]
+ },
+ {
+  "id": "12-f55",
+  "f": "Which test supports toxoplasma retinochoroiditis?",
+  "a": "Toxoplasma serology",
+  "w": "Diagnosis is clinical; a negative test largely excludes it.",
+  "r": "",
+  "covers": [
+   "12-73"
+  ]
+ },
+ {
+  "id": "12-f56",
+  "f": "Treatment of sight-threatening toxoplasma retinochoroiditis?",
+  "a": "Pyrimethamine and sulfadiazine (with folinic acid)",
+  "w": "Steroids only under antimicrobial cover, never alone.",
+  "r": "",
+  "covers": [
+   "12-75"
+  ]
+ },
+ {
+  "id": "12-f57",
+  "f": "What is the commonest cause of sympathetic ophthalmitis?",
+  "a": "Penetrating wound with uveal tissue incarceration",
+  "w": "Uveal antigens are exposed, triggering bilateral granulomatous panuveitis.",
+  "r": "",
+  "covers": [
+   "12-76"
+  ]
+ },
+ {
+  "id": "12-f58",
+  "f": "Uveitis in one eye a month after penetrating injury to the other eye: diagnosis?",
+  "a": "Sympathetic ophthalmitis",
+  "w": "Typically 2 weeks to 3 months later.",
+  "r": "",
+  "covers": [
+   "12-77"
+  ]
+ },
+ {
+  "id": "12-f59",
+  "f": "Commonest organism in acute post-cataract endophthalmitis?",
+  "a": "Staphylococcus epidermidis",
+  "w": "From the patient's own lid and conjunctival flora.",
+  "r": "",
+  "covers": [
+   "12-78"
+  ]
+ },
+ {
+  "id": "12-f60",
+  "f": "Untreated chronic dacryocystitis before cataract surgery risks which complication?",
+  "a": "Endophthalmitis",
+  "w": "The infected sac is a bacterial reservoir.",
+  "r": "",
+  "covers": [
+   "12-79"
+  ]
+ },
+ {
+  "id": "12-f61",
+  "f": "Which preoperative preparation best reduces conjunctival flora without toxicity?",
+  "a": "5% povidone-iodine",
+  "w": "10% is toxic to the surface.",
+  "r": "",
+  "covers": [
+   "12-80"
+  ]
+ },
+ {
+  "id": "12-f62",
+  "f": "Pain, hypopyon, corneal oedema and no red reflex after surgery: diagnosis?",
+  "a": "Endophthalmitis",
+  "w": "Retinal detachment gives neither pain nor hypopyon.",
+  "r": "",
+  "covers": [
+   "12-81"
+  ]
+ },
+ {
+  "id": "12-f63",
+  "f": "What is the key route or step in treating acute bacterial endophthalmitis?",
+  "a": "Intravitreal antibiotics (vancomycin plus ceftazidime), after a vitreous tap",
+  "w": "Other routes do not reach vitreous levels.",
+  "c": "12-83 slightly ambiguous: tap is done at the same sitting.",
+  "r": "",
+  "covers": [
+   "12-82",
+   "12-83"
+  ]
+ },
+ {
+  "id": "12-f64",
+  "f": "What did the EVS find for light perception vision at presentation?",
+  "a": "Immediate vitrectomy plus intravitreal antibiotics was better",
+  "w": "It applies to post-cataract endophthalmitis.",
+  "r": "",
+  "covers": [
+   "12-84"
+  ]
+ },
+ {
+  "id": "12-f65",
+  "f": "Elevated dome-shaped brown fundus mass with exudative detachment in an older adult?",
+  "a": "Choroidal melanoma",
+  "w": "The commonest primary intraocular malignancy in adults.",
+  "r": "",
+  "covers": [
+   "12-85"
+  ]
+ },
+ {
+  "id": "12-f66",
+  "f": "What type of retinal detachment does choroidal melanoma cause?",
+  "a": "Exudative",
+  "w": "Fluid leaks from the tumour under an intact retina.",
+  "r": "",
+  "covers": [
+   "12-86"
+  ]
+ },
+ {
+  "id": "12-f67",
+  "f": "Best investigation for choroidal melanoma?",
+  "a": "B-scan ultrasonography",
+  "w": "Shows a dome or collar-stud mass with low internal reflectivity.",
+  "c": "Paper key marked ERG; MCQ answer is B-scan.",
+  "r": "",
+  "covers": [
+   "12-87"
+  ]
+ },
+ {
+  "id": "12-f68",
+  "f": "Anterior uveitis with KPs, cells and flare: which drop do you choose from chloramphenicol, amethocaine, fluorescein, fluorometholone, neomycin?",
+  "a": "Fluorometholone (a topical steroid).",
+  "w": "It is the only steroid offered; the others are antibiotics, an anaesthetic or a stain. Prednisolone is preferred when available.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "12-40"
+  ]
+ },
+ {
+  "id": "12-f69",
+  "f": "Which posterior segment sign is NOT a feature of anterior uveitis?",
+  "a": "Retinal vasculitis.",
+  "w": "Anterior uveitis involves the iris and ciliary body; retinal vasculitis is a posterior segment sign.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "12-19"
+  ]
+ },
+ {
+  "id": "12-f70",
+  "f": "Which blood test supports recurrent unilateral anterior uveitis with back pain?",
+  "a": "HLA-B27.",
+  "w": "It links recurrent acute anterior uveitis with ankylosing spondylitis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "12-30"
+  ]
+ },
+ {
+  "id": "12-f71",
+  "f": "Child with a large atrophic pigmented macular scar and mild vitritis: probable cause?",
+  "a": "Toxoplasmosis (congenital).",
+  "w": "Congenital toxoplasma typically leaves a punched out pigmented macular scar.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "12-74"
+  ]
+ }
+]

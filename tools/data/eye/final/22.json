@@ -1,0 +1,1553 @@
+[
+ {
+  "cids": [
+   "C00137",
+   "C00666",
+   "C01666",
+   "C01698",
+   "C00838"
+  ],
+  "stem": "What is the primary action of the superior oblique muscle in the primary position of gaze?",
+  "options": {
+   "A": "Depression",
+   "B": "Elevation",
+   "C": "Intorsion",
+   "D": "Abduction",
+   "E": "Extorsion"
+  },
+  "answer": "C",
+  "explanation": "In the primary position the superior oblique is mainly an intortor; depression and abduction are its secondary and tertiary actions. It becomes a pure depressor only when the eye is adducted about 51 degrees.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00546",
+   "C00575"
+  ],
+  "stem": "The muscle primarily responsible for intorsion of the eye is:",
+  "options": {
+   "A": "Inferior oblique",
+   "B": "Superior rectus",
+   "C": "Superior oblique",
+   "D": "Lateral rectus",
+   "E": "Inferior rectus"
+  },
+  "answer": "C",
+  "explanation": "Intorsion is the primary action of the superior oblique (the superior rectus intorts only as a secondary action); the inferior oblique and inferior rectus are extortors.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00536"
+  ],
+  "stem": "The actions of the superior oblique muscle are:",
+  "options": {
+   "A": "Abduction, elevation, intorsion",
+   "B": "Abduction, depression, intorsion",
+   "C": "Abduction, elevation, extorsion",
+   "D": "Abduction, depression, extorsion",
+   "E": "Adduction, depression, intorsion"
+  },
+  "answer": "B",
+  "explanation": "The superior oblique intorts (primary), depresses (secondary) and abducts (tertiary). Remember: both superior muscles intort and both obliques abduct.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01692"
+  ],
+  "stem": "Extorsion of the eyeball is achieved mainly by the:",
+  "options": {
+   "A": "Superior oblique",
+   "B": "Inferior oblique",
+   "C": "Medial rectus",
+   "D": "Lateral rectus",
+   "E": "Inferior rectus"
+  },
+  "answer": "B",
+  "explanation": "Extorsion is the primary action of the inferior oblique; the inferior rectus extorts only as a secondary action, and the superior oblique is an intortor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01689"
+  ],
+  "stem": "When the eyeball is medially rotated (adducted), the prime depressor muscle is the:",
+  "options": {
+   "A": "Inferior rectus",
+   "B": "Inferior oblique",
+   "C": "Superior oblique",
+   "D": "Inferior rectus and inferior oblique",
+   "E": "Inferior rectus and superior oblique"
+  },
+  "answer": "C",
+  "explanation": "In adduction the line of pull of the superior oblique lines up with the visual axis, so it acts as a pure depressor. This is why superior oblique palsy causes diplopia on looking down and in, e.g. reading.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01689#U02316"
+  ],
+  "stem": "When the eyeball is laterally rotated (abducted), the prime depressor muscle is the:",
+  "options": {
+   "A": "Inferior rectus",
+   "B": "Inferior oblique",
+   "C": "Superior oblique",
+   "D": "Inferior rectus and inferior oblique",
+   "E": "Inferior rectus and superior oblique"
+  },
+  "answer": "A",
+  "explanation": "When the globe is abducted about 23 degrees the visual axis coincides with the pull of the vertical recti, so the inferior rectus is the only depressor. The superior oblique depresses best in adduction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01655"
+  ],
+  "stem": "Muscles of the same eye that move the eye in the same direction are called:",
+  "options": {
+   "A": "Yoke muscles",
+   "B": "Divergent muscles",
+   "C": "Antagonists",
+   "D": "Synergists",
+   "E": "Conjugate muscles"
+  },
+  "answer": "D",
+  "explanation": "Synergists act in the same direction in the same eye (e.g. superior rectus and inferior oblique as elevators). Yoke muscles are a pair, one in each eye, that move the two eyes in the same direction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00670",
+   "C01656"
+  ],
+  "stem": "Sherrington's law of reciprocal innervation states that increased innervation to an extraocular muscle is accompanied by reciprocally decreased innervation to which muscle?",
+  "options": {
+   "A": "Agonist muscle",
+   "B": "Antagonist muscle",
+   "C": "Yoke muscle",
+   "D": "Synergist muscle",
+   "E": "Ciliary muscle"
+  },
+  "answer": "B",
+  "explanation": "Sherrington's law applies within one eye: when the agonist contracts, its antagonist relaxes (e.g. right lateral rectus contracts, right medial rectus relaxes). Equal innervation to yoke muscles is Hering's law.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01979"
+  ],
+  "stem": "Hering's law of equal innervation states that during any conjugate eye movement, equal and simultaneous innervation flows to which muscles?",
+  "options": {
+   "A": "Antagonist muscles",
+   "B": "Agonist muscle only",
+   "C": "Yoke muscles",
+   "D": "Synergist muscles",
+   "E": "Both agonist and antagonist"
+  },
+  "answer": "C",
+  "explanation": "Hering's law applies to both eyes: the yoke muscles (e.g. right lateral rectus and left medial rectus) receive equal innervation, which keeps the eyes moving together.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00479",
+   "C01684"
+  ],
+  "stem": "Secondary deviation of the eye in paralytic squint is explained by:",
+  "options": {
+   "A": "Goldmann's law",
+   "B": "Hering's law",
+   "C": "Listing's law",
+   "D": "Sherrington's law",
+   "E": "Hirschberg's law"
+  },
+  "answer": "B",
+  "explanation": "When the paralysed eye fixes, extra innervation is needed for the weak muscle and, by Hering's law, the same excess goes to its yoke muscle in the normal eye. So the secondary deviation (normal eye) is larger than the primary deviation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00675",
+   "C01700"
+  ],
+  "stem": "Eye movements that are binocular, simultaneous and conjugate, in the same direction, are called:",
+  "options": {
+   "A": "Ductions",
+   "B": "Versions",
+   "C": "Vergences",
+   "D": "Nystagmus",
+   "E": "Accommodation"
+  },
+  "answer": "B",
+  "explanation": "Versions are binocular conjugate movements in the same direction (e.g. dextroversion). Ductions are movements of one eye, and vergences move the two eyes in opposite directions (convergence and divergence).",
+  "key_note": "One compiled key marked Vergences; correct is B: vergences move the eyes in opposite directions, versions in the same direction.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01670"
+  ],
+  "stem": "The cardinal positions of gaze are:",
+  "options": {
+   "A": "9 in number",
+   "B": "6 in number",
+   "C": "4 in number",
+   "D": "10 in number",
+   "E": "3 in number"
+  },
+  "answer": "B",
+  "explanation": "There are nine diagnostic positions of gaze, but only six cardinal positions, each testing one muscle of each eye as a yoke pair (e.g. dextroversion tests right lateral rectus and left medial rectus).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00478"
+  ],
+  "stem": "The superior oblique muscle is innervated by the:",
+  "options": {
+   "A": "Third cranial nerve",
+   "B": "Fourth cranial nerve",
+   "C": "Sixth cranial nerve",
+   "D": "Fifth cranial nerve",
+   "E": "Seventh cranial nerve"
+  },
+  "answer": "B",
+  "explanation": "Remember LR6 SO4: the lateral rectus is supplied by the sixth (abducent) nerve, the superior oblique by the fourth (trochlear) nerve, and all other extraocular muscles by the third nerve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01681",
+   "C00786"
+  ],
+  "stem": "Which muscle is supplied by the fourth cranial nerve (and so is affected in fourth nerve palsy)?",
+  "options": {
+   "A": "Superior rectus",
+   "B": "Superior oblique",
+   "C": "Inferior oblique",
+   "D": "Levator palpebrae superioris",
+   "E": "Inferior rectus"
+  },
+  "answer": "B",
+  "explanation": "The trochlear (fourth) nerve supplies only the superior oblique, so its palsy causes vertical diplopia worse on looking down and in. The other listed muscles are supplied by the third nerve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00642"
+  ],
+  "stem": "Which extraocular muscle is supplied by the sixth cranial nerve?",
+  "options": {
+   "A": "Superior oblique",
+   "B": "Inferior rectus",
+   "C": "Superior rectus",
+   "D": "Medial rectus",
+   "E": "Lateral rectus"
+  },
+  "answer": "E",
+  "explanation": "The abducent (sixth) nerve supplies only the lateral rectus (LR6), so its palsy limits abduction and causes esotropia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01665"
+  ],
+  "stem": "The lateral rectus muscle is supplied by which nerve?",
+  "options": {
+   "A": "Ophthalmic nerve",
+   "B": "Abducent nerve",
+   "C": "Trochlear nerve",
+   "D": "Facial nerve",
+   "E": "Oculomotor nerve"
+  },
+  "answer": "B",
+  "explanation": "The lateral rectus is supplied by the abducent (sixth) nerve; the trochlear nerve supplies the superior oblique and the oculomotor nerve the remaining extraocular muscles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00532"
+  ],
+  "stem": "The oculomotor nerve supplies:",
+  "options": {
+   "A": "Superior rectus and superior oblique",
+   "B": "Inferior rectus and lateral rectus",
+   "C": "Inferior oblique and lateral rectus",
+   "D": "All extraocular muscles except the superior oblique and lateral rectus",
+   "E": "Only levator palpebrae superioris and superior rectus"
+  },
+  "answer": "D",
+  "explanation": "The third nerve supplies the medial, superior and inferior recti, the inferior oblique and the levator, plus the pupil sphincter and ciliary muscle; the superior oblique (IV) and lateral rectus (VI) are the exceptions.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01686"
+  ],
+  "stem": "The third cranial nerve supplies all of the following extraocular muscles EXCEPT:",
+  "options": {
+   "A": "Superior rectus",
+   "B": "Superior oblique",
+   "C": "Inferior oblique",
+   "D": "Inferior rectus",
+   "E": "Medial rectus"
+  },
+  "answer": "B",
+  "explanation": "The superior oblique is supplied by the trochlear (fourth) nerve; the third nerve supplies the other listed muscles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01637",
+   "C01695"
+  ],
+  "stem": "Amblyopia is:",
+  "options": {
+   "A": "Absence of accommodation",
+   "B": "Decreased vision in the absence of any organic disease",
+   "C": "Decreased vision secondary to an optic nerve lesion",
+   "D": "Decreased vision secondary to retinal pathology",
+   "E": "Sudden loss of vision"
+  },
+  "answer": "B",
+  "explanation": "Amblyopia is a unilateral or rarely bilateral reduction of best corrected visual acuity with no identifiable organic cause in the eye or visual pathway, due to abnormal visual experience in early childhood.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01650"
+  ],
+  "stem": "Which of the following conditions will NOT result in the development of amblyopia in a child?",
+  "options": {
+   "A": "A dense cataract in one eye",
+   "B": "Minimal, equal refractive error in both eyes",
+   "C": "A very high refractive error in one eye as compared to the other eye",
+   "D": "Unilateral squint",
+   "E": "Complete ptosis of one eye"
+  },
+  "answer": "B",
+  "explanation": "Amblyopia results from strabismus, anisometropia, high bilateral refractive error or stimulus deprivation (cataract, complete ptosis, corneal opacity). Minimal, equal refractive error gives clear equal images and does not cause it.",
+  "key_note": "The source marking was ambiguous (asterisk on E, highlight on B); correct is B: complete ptosis causes stimulus deprivation amblyopia.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00147"
+  ],
+  "stem": "An 8-year-old girl presents with difficulty reading and an inward deviation of the right eye. Her visual acuity is 6/24 in the right eye and 6/6 in the left eye, with a spectacle prescription of +6 D in the right eye and +2 D in the left eye. What is the most likely cause of her poor vision?",
+  "options": {
+   "A": "Anisometropic amblyopia",
+   "B": "Meridional amblyopia",
+   "C": "Sensory amblyopia",
+   "D": "Latent amblyopia",
+   "E": "Emmetropic amblyopia"
+  },
+  "answer": "A",
+  "explanation": "A 4 D difference in hypermetropia between the eyes gives a constantly blurred image in the more hypermetropic eye, causing anisometropic amblyopia (often with an accommodative esotropia). Meridional amblyopia is due to uncorrected astigmatism.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01980",
+   "C01617",
+   "C01648"
+  ],
+  "stem": "A 5-year-old child has decreased vision in the left eye. No abnormality is found in the media or fundus. Vision is 6/6 without glasses in the right eye but only 6/12 with a correction of +2.5 D in the left eye. What is the most likely cause of the decreased vision?",
+  "options": {
+   "A": "Congenital cataract",
+   "B": "Anisometropic amblyopia",
+   "C": "Latent strabismus",
+   "D": "Corneal dystrophy",
+   "E": "Meridional amblyopia"
+  },
+  "answer": "B",
+  "explanation": "Unequal refraction (one eye emmetropic, the other +2.5 D) with reduced best corrected vision and normal media and fundus is anisometropic amblyopia; even 1 D of difference can cause it. Clear media rule out cataract and corneal dystrophy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01625"
+  ],
+  "stem": "A 7-year-old child is brought with a right cataract and right esotropia. Old photographs show that the manifest deviation was not present before one year ago. Cataract surgery with IOL implantation is done. Postoperatively the best corrected vision in the operated eye is only 6/36 and the fundus is normal. What is the most likely cause of the poor vision?",
+  "options": {
+   "A": "Stimulus deprivation (sensory) amblyopia",
+   "B": "Strabismic amblyopia",
+   "C": "Ametropic amblyopia",
+   "D": "Anisometropic amblyopia",
+   "E": "Meridional (astigmatic) amblyopia"
+  },
+  "answer": "A",
+  "explanation": "The cataract blocked image formation on the retina, so the poor vision after successful surgery with a normal fundus is stimulus deprivation amblyopia; the esotropia developed secondary to the poor vision (sensory squint).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01680"
+  ],
+  "stem": "A 7-year-old child had a right cataract with right esotropia. After cataract surgery with IOL implantation the best corrected vision in the right eye is only 6/36 with a normal fundus, a case of stimulus deprivation amblyopia. What is the immediate management?",
+  "options": {
+   "A": "Cycloplegic refraction and occlusion therapy of the left eye",
+   "B": "Refractive surgery in the right eye",
+   "C": "Cycloplegic refraction and contact lens in the right eye",
+   "D": "Atropine drops in the right eye",
+   "E": "Medial rectus resection in the right eye"
+  },
+  "answer": "A",
+  "explanation": "After the obstruction is removed, give the full refractive correction and then patch the good (left) eye to force use of the amblyopic eye; atropine, if used, is put in the good eye, not the amblyopic one.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01672"
+  ],
+  "stem": "A 1-year-old child is brought for assessment of vision. When her right eye is occluded she continues playing, but when the left eye is occluded she strongly objects and tries to remove the patch. Which statement is true?",
+  "options": {
+   "A": "Vision is equal in both eyes",
+   "B": "The left eye is amblyopic",
+   "C": "Both eyes are amblyopic",
+   "D": "No conclusion can be drawn from this test",
+   "E": "The left eye is the better eye"
+  },
+  "answer": "E",
+  "explanation": "A preverbal child objects to covering the better seeing eye. Objection to occlusion of the left eye means the left eye is the better eye and suggests reduced vision (possible amblyopia) in the right eye.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01603"
+  ],
+  "stem": "In a child with amblyopia due to a unilateral cataract, the first step in treatment is:",
+  "options": {
+   "A": "Squint correction",
+   "B": "Multivitamins",
+   "C": "Patching of the good eye",
+   "D": "Correction of refractive error",
+   "E": "Cataract surgery"
+  },
+  "answer": "E",
+  "explanation": "Amblyopia treatment follows an order: first remove any obstruction to vision (cataract, ptosis), then give full refractive correction, then occlude the good eye.",
+  "key_note": "The source stem asked only for the first step and its notes said it depends on the cause; the stem is completed with a cataract so that the key fits.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01618"
+  ],
+  "stem": "Amblyopia (after refractive correction) is treated mainly by:",
+  "options": {
+   "A": "Surgery",
+   "B": "Intraocular lens",
+   "C": "Occlusion of the good eye",
+   "D": "Drugs",
+   "E": "Orthoptic exercises alone"
+  },
+  "answer": "C",
+  "explanation": "Occlusion (patching) of the normal eye is the most effective treatment of amblyopia, used after any obstruction is removed and refractive error corrected.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01676"
+  ],
+  "stem": "Occlusion of the good eye is the therapy for:",
+  "options": {
+   "A": "Cataract",
+   "B": "Amblyopia",
+   "C": "Glaucoma",
+   "D": "Blind eye",
+   "E": "Trauma"
+  },
+  "answer": "B",
+  "explanation": "Patching the good eye forces the brain to use the amblyopic eye and so improves its vision; it works best in younger children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01636"
+  ],
+  "stem": "A 5-year-old child has a refractive error of +7.0 DS in the right eye and +3.0 DS in the left eye. With glasses he sees 6/24 in the right eye and 6/6 in the left eye. The best initial treatment option is:",
+  "options": {
+   "A": "Glasses plus squint surgery",
+   "B": "Early squint surgery",
+   "C": "Glasses plus patching of the right eye",
+   "D": "Glasses plus patching of the left eye",
+   "E": "Prism plus patching of the right eye"
+  },
+  "answer": "D",
+  "explanation": "This is anisometropic amblyopia of the right eye: give full glasses and patch the good left eye. Patching the amblyopic right eye would make things worse.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01679"
+  ],
+  "stem": "In the treatment of amblyopia all of the following are true EXCEPT:",
+  "options": {
+   "A": "Occlusion is the most effective treatment",
+   "B": "In penalisation, vision in the sound eye is blurred with pilocarpine",
+   "C": "The sensitive period in which amblyopia can develop and be reversed extends to about 8 to 9 years of age",
+   "D": "In penalisation, vision in the sound eye is blurred with atropine",
+   "E": "The younger the patient, the more rapid the improvement with treatment"
+  },
+  "answer": "B",
+  "explanation": "Penalisation uses atropine in the good eye to blur near vision and force use of the amblyopic eye; pilocarpine is not used.",
+  "key_note": "Source option C said \"until 12 years\", which is also false; it was corrected to Jatoi (amblyopia occurs below 8 to 9 years) so that B is the only false statement.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00781"
+  ],
+  "stem": "A manifest squint is called:",
+  "options": {
+   "A": "Tropia",
+   "B": "Phoria",
+   "C": "Esotropia",
+   "D": "Exotropia",
+   "E": "Pseudosquint"
+  },
+  "answer": "A",
+  "explanation": "A manifest squint (heterotropia) is present all the time with both eyes open; a latent squint (heterophoria) is kept hidden by fusion. Esotropia and exotropia are particular types of tropia.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00782",
+   "C01699"
+  ],
+  "stem": "A latent (hidden) squint is called:",
+  "options": {
+   "A": "Tropia",
+   "B": "Phoria",
+   "C": "Hypertropia",
+   "D": "Version",
+   "E": "Vergence"
+  },
+  "answer": "B",
+  "explanation": "A phoria (heterophoria) is a tendency to misalignment kept latent by fusion; it appears only when fusion is broken, e.g. on the cover-uncover test.",
+  "key_note": "One paper copy marked Tropia; correct is B: a tropia is a manifest squint, a phoria a latent one.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00535"
+  ],
+  "stem": "Exophoria is:",
+  "options": {
+   "A": "Latent convergent squint",
+   "B": "Alternate divergent squint",
+   "C": "Associated with the accommodation reflex",
+   "D": "Latent divergent squint",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "Exophoria is a latent tendency for the eyes to diverge, controlled by fusion; it is commoner in myopes, who accommodate and converge less.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01669"
+  ],
+  "stem": "Esotropia is:",
+  "options": {
+   "A": "Divergent squint",
+   "B": "Convergent squint elicited only by the cover-uncover test",
+   "C": "Manifest convergent squint",
+   "D": "Manifest divergent squint",
+   "E": "Latent divergent squint"
+  },
+  "answer": "C",
+  "explanation": "Esotropia is a manifest convergent squint; a latent convergent squint shown only by cover-uncover is esophoria.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00534"
+  ],
+  "stem": "Esotropia (convergent squint) in children is most often:",
+  "options": {
+   "A": "A divergent squint",
+   "B": "A latent convergent squint",
+   "C": "Associated with the accommodation reflex alone",
+   "D": "Associated with accommodation and hypermetropia",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "The commonest childhood esotropia is accommodative: an uncorrected hypermetrope accommodates to see clearly, and the linked accommodative convergence turns the eyes in.",
+  "key_note": "The source stem was simply 'Esotropia is:'; it is clarified so that the key (D) is the single best answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01667"
+  ],
+  "stem": "A worried mother brings her 6-month-old son with a suspected inward deviation of the right eye. He has bilateral epicanthal folds and a broad nasal bridge. On the Hirschberg test the corneal reflexes are central, and on cover-uncover and alternate cover tests there is no movement of either eye. What condition does the child have?",
+  "options": {
+   "A": "Esotropia",
+   "B": "Pseudoesotropia",
+   "C": "Esophoria",
+   "D": "Pseudoexotropia",
+   "E": "Hypertropia"
+  },
+  "answer": "B",
+  "explanation": "Prominent epicanthal folds and a broad nasal bridge hide the nasal sclera and mimic a convergent squint, but central corneal reflexes and no movement on cover testing show the eyes are straight (pseudosquint).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01691"
+  ],
+  "stem": "A patient comes to you for strabismus evaluation. The first clinical test you will perform in the OPD is:",
+  "options": {
+   "A": "Extraocular motility",
+   "B": "Head posture",
+   "C": "Hirschberg test",
+   "D": "Visual acuity test",
+   "E": "Cover-uncover test"
+  },
+  "answer": "D",
+  "explanation": "Visual acuity is always checked first in a squint work-up, because amblyopia or an organic cause of poor vision changes management; cover tests, motility and measurement follow.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00318"
+  ],
+  "stem": "On examining a child with deviation of the right eye, the examiner shines a torch light on the cornea and notes the position of the corneal light reflex. This test is called the:",
+  "options": {
+   "A": "Krimsky test",
+   "B": "Hirschberg test",
+   "C": "Photostress test",
+   "D": "After-image test",
+   "E": "Titmus test"
+  },
+  "answer": "B",
+  "explanation": "The Hirschberg test estimates the angle of squint from the displacement of the corneal light reflex (about 7 degrees per mm). The Krimsky test adds prisms to centre the reflex.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01664"
+  ],
+  "stem": "The Hirschberg test used to measure squint utilises the:",
+  "options": {
+   "A": "Corneal light reflex",
+   "B": "Retinal reflex",
+   "C": "Pupillary reflex",
+   "D": "Prisms",
+   "E": "Slit lamp examination"
+  },
+  "answer": "A",
+  "explanation": "The Hirschberg test uses the corneal reflection of a pen torch; prisms are used in the Krimsky and prism cover tests.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01673"
+  ],
+  "stem": "A child with deviation of the right eye has a Hirschberg test in which the corneal light reflex of the right eye lies at the temporal border of the limbus. The patient has:",
+  "options": {
+   "A": "Right exotropia",
+   "B": "Right esotropia",
+   "C": "Left esotropia",
+   "D": "Right exophoria",
+   "E": "Right esophoria"
+  },
+  "answer": "B",
+  "explanation": "When the eye turns in, the corneal light reflex is displaced temporally, so a temporal reflex means esotropia (a nasal reflex means exotropia). A reflex at the limbus is a large manifest deviation of about 45 degrees, so it cannot be a phoria.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00367"
+  ],
+  "stem": "A 13-year-old girl presents with deviation of the eye. On the Hirschberg (corneal reflection) test the reflex of the right eye is displaced 6 mm towards the temporal limbus. The total deviation in degrees is:",
+  "options": {
+   "A": "24",
+   "B": "30",
+   "C": "36",
+   "D": "42",
+   "E": "48"
+  },
+  "answer": "D",
+  "explanation": "Each 1 mm of decentration of the corneal reflex is about 7 degrees of deviation, so 6 mm x 7 = 42 degrees (a temporal reflex means esotropia).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01671"
+  ],
+  "stem": "All of the following tests are used for the measurement of deviation in squint EXCEPT:",
+  "options": {
+   "A": "Hirschberg test",
+   "B": "Prism cover-uncover test",
+   "C": "Pinhole test",
+   "D": "Alternate cover test",
+   "E": "Cover-uncover test"
+  },
+  "answer": "C",
+  "explanation": "The pinhole test checks whether reduced vision is due to refractive error; it has nothing to do with ocular alignment.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01675"
+  ],
+  "stem": "While using prisms to measure the angle of deviation:",
+  "options": {
+   "A": "The base of the prism is placed towards the deviation",
+   "B": "The apex of the prism is placed towards the deviation",
+   "C": "Two separate prisms are used, one for each eye",
+   "D": "The angle of deviation increases when the prism is placed in front of the deviating eye",
+   "E": "The patient experiences diplopia"
+  },
+  "answer": "B",
+  "explanation": "A prism bends light towards its base, so for measurement it is held with its apex towards the deviation (base out for esotropia, base in for exotropia) and its strength increased until no movement is seen on cover testing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00674",
+   "C01682"
+  ],
+  "stem": "A medical student is examining a patient for squint. He swiftly covers the fixating eye with an occluder and watches the other eye for any movement to take up fixation. What test is he performing?",
+  "options": {
+   "A": "Corneal light reflection test",
+   "B": "Cover test",
+   "C": "Uncover test",
+   "D": "Alternate cover test",
+   "E": "Prism cover test"
+  },
+  "answer": "B",
+  "explanation": "In the cover test the fixing eye is covered and the uncovered eye is watched: movement to take up fixation shows a manifest squint (tropia). In the uncover test the covered eye is watched as the cover is removed, which shows a phoria.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00674#U02846"
+  ],
+  "stem": "A medical student is examining a patient for squint. He covers one eye with an occluder and, after swiftly removing the occluder, watches the same eye for any movement to take up fixation. What test is he performing?",
+  "options": {
+   "A": "Corneal light reflection test",
+   "B": "Cover test",
+   "C": "Uncover test",
+   "D": "Alternate cover test",
+   "E": "Confrontation visual field"
+  },
+  "answer": "C",
+  "explanation": "Watching the eye that has just been uncovered is the uncover test; a recovery movement shows a latent squint (phoria) that drifted under the cover. The cover test watches the other, uncovered eye.",
+  "key_note": "In one paper a circle was on B (Cover test) while the handwritten key was C; correct is C.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00813"
+  ],
+  "stem": "A 15-year-old boy comes to the OPD with deviation of the right eye. The best test to rule out a tropia is the:",
+  "options": {
+   "A": "Uncover test",
+   "B": "Cover test",
+   "C": "Alternate cover test",
+   "D": "Prism cover test",
+   "E": "Pinhole test"
+  },
+  "answer": "B",
+  "explanation": "The cover test detects a manifest squint: if the uncovered eye does not move when the fixing eye is covered, there is no tropia. The uncover and alternate cover tests reveal phorias, and the prism cover test measures the angle.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00669",
+   "C01654",
+   "C01978"
+  ],
+  "stem": "Which test is used to demonstrate heterophoria and differentiate it from orthophoria?",
+  "options": {
+   "A": "Prism cover test",
+   "B": "Uncover test",
+   "C": "Hess chart test",
+   "D": "Hirschberg test",
+   "E": "Worth four-dot test"
+  },
+  "answer": "B",
+  "explanation": "Covering an eye breaks fusion so a phoria drifts; on uncovering, the eye moves back to regain fusion, which shows heterophoria. In orthophoria there is no movement.",
+  "key_note": "In one paper a pen mark was on A (Prism cover test) while the handwritten key was B; correct is B.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01674"
+  ],
+  "stem": "In a child of less than 2 years of age, cycloplegic refraction is usually carried out with:",
+  "options": {
+   "A": "Pilocarpine eye drops",
+   "B": "Atropine eye drops",
+   "C": "Homatropine eye drops",
+   "D": "Cyclopentolate eye drops",
+   "E": "Tropicamide eye drops"
+  },
+  "answer": "D",
+  "explanation": "Cyclopentolate 1% (0.5% in young infants) is the routine cycloplegic for children; atropine is reserved for heavily pigmented irides or a suspected accommodative esotropia, and tropicamide is too weak a cycloplegic for children.",
+  "key_note": "Some texts (e.g. Khurana) prefer atropine ointment in children under 5; Jatoi lists 1% cyclopentolate or 1% atropine and Kanski uses cyclopentolate routinely, so the paper key D is kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00667"
+  ],
+  "stem": "Concomitant squint can be defined as a squint in which:",
+  "options": {
+   "A": "The primary angle of deviation is less than the secondary angle",
+   "B": "The primary angle of deviation is equal to the secondary angle",
+   "C": "The primary angle of deviation is more than the secondary angle",
+   "D": "The primary angle of deviation is more than 45 degrees",
+   "E": "The primary angle of deviation is less than 45 degrees"
+  },
+  "answer": "B",
+  "explanation": "In concomitant (non-paralytic) squint the deviation is the same in all directions of gaze and whichever eye fixes, so primary and secondary deviations are equal. In paralytic squint the secondary deviation is larger.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01641",
+   "C01658"
+  ],
+  "stem": "Congenital (infantile) convergent squint is recognised to be associated with:",
+  "options": {
+   "A": "Myopia",
+   "B": "Hypermetropia",
+   "C": "Lateral rectus palsy",
+   "D": "Medial rectus overaction",
+   "E": "Prematurity"
+  },
+  "answer": "E",
+  "explanation": "Infantile esotropia appears in the first 6 months, is large and constant, and the refractive error is usually normal for age; it is commoner in premature babies and children with neurological problems. Hypermetropia causes the later-onset accommodative esotropia.",
+  "key_note": "Paper keys marked B (Hypermetropia); correct is E: Jatoi states refraction is usually normal for age in infantile esotropia, while hypermetropia causes accommodative esotropia; the prematurity link is from Kanski. One source version had 'typhoid fever' in place of prematurity.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01660"
+  ],
+  "stem": "Regarding essential infantile esotropia:",
+  "options": {
+   "A": "The angle of deviation is usually small",
+   "B": "It occurs within the first 6 months of life",
+   "C": "It is never associated with nystagmus",
+   "D": "Inferior oblique overaction is not a feature",
+   "E": "Dissociated vertical deviation is not a feature"
+  },
+  "answer": "B",
+  "explanation": "Infantile esotropia appears within the first 6 months, with a large constant angle (over 30 prism dioptres); latent nystagmus, inferior oblique overaction and dissociated vertical deviation are common associations.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01668"
+  ],
+  "stem": "In congenital (infantile) esotropia all of the following are true EXCEPT:",
+  "options": {
+   "A": "It may not be noticeable until 6 months of age",
+   "B": "It may be associated with latent nystagmus",
+   "C": "It should be treated surgically only if amblyopia develops",
+   "D": "There is poor potential for binocular single vision",
+   "E": "It is associated with dissociated vertical deviation"
+  },
+  "answer": "C",
+  "explanation": "Infantile esotropia is treated surgically in all cases, after any amblyopia has been treated, ideally by 12 months and at the latest by 2 years, to give the best chance of some binocular function.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00671#U00746"
+  ],
+  "stem": "A 1-year-old boy is brought with squinting eyes for the last 6 months. Cycloplegic refraction shows hypermetropia of 2 D in both eyes. The cover test shows a large bilateral (alternating) esotropia that does not change when the refractive correction is worn. What type of squint does the child have?",
+  "options": {
+   "A": "Congenital (infantile) esotropia",
+   "B": "Accommodative esotropia",
+   "C": "Duane syndrome",
+   "D": "Sensory esotropia",
+   "E": "Congenital sixth nerve palsy"
+  },
+  "answer": "A",
+  "explanation": "Onset in the first 6 months, a large alternating angle, low hypermetropia normal for age and no response to glasses point to infantile esotropia. Accommodative esotropia begins later (18 months to 3 years) and straightens with glasses.",
+  "key_note": "One paper key marked B (Accommodative esotropia); correct is A: the deviation is large, early and unresponsive to glasses.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01579"
+  ],
+  "stem": "Which of the following is the commonest factor in the tendency to esodeviation?",
+  "options": {
+   "A": "Primary convergence excess",
+   "B": "Hypermetropia",
+   "C": "Myopia",
+   "D": "Astigmatism",
+   "E": "Ectopia lentis"
+  },
+  "answer": "B",
+  "explanation": "A hypermetrope must accommodate to see clearly, and accommodation brings accommodative convergence with it, pushing the eyes towards esophoria or esotropia. Myopes tend towards exodeviation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01621"
+  ],
+  "stem": "Accommodative squint is caused by:",
+  "options": {
+   "A": "Hypermetropia",
+   "B": "Myopia",
+   "C": "Aphakia",
+   "D": "Astigmatism",
+   "E": "Presbyopia"
+  },
+  "answer": "A",
+  "explanation": "Refractive accommodative esotropia is caused by uncorrected (usually moderate) hypermetropia, through excessive accommodative convergence.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00368"
+  ],
+  "stem": "The most likely type of deviation seen in a 6-year-old child with a +3 D refractive error is:",
+  "options": {
+   "A": "Hypertropia",
+   "B": "Esotropia",
+   "C": "Exophoria",
+   "D": "Exotropia",
+   "E": "Hypotropia"
+  },
+  "answer": "B",
+  "explanation": "Hypermetropia demands extra accommodation and therefore extra convergence, so hypermetropic children develop convergent squint (esotropia); myopes tend to exodeviation.",
+  "key_note": "One paper marked A (Hypertropia); correct is B: hypermetropia is associated with convergent squint.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00404"
+  ],
+  "stem": "The parents of a 1-year-old boy say his right eye has seemed to deviate inwards for the past 4 months. Cycloplegic refraction shows +4.0 D in the right eye, while the left eye is emmetropic. There is a good fundal glow in both eyes. What is the most likely cause of the deviation?",
+  "options": {
+   "A": "Amblyopia",
+   "B": "Astigmatism",
+   "C": "Cataract",
+   "D": "Hypermetropia",
+   "E": "Myopia"
+  },
+  "answer": "D",
+  "explanation": "Uncorrected hypermetropia in the right eye drives accommodative convergence and an esotropia; a good red reflex rules out cataract. Amblyopia may follow but is a result, not the cause.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01877",
+   "C00405"
+  ],
+  "stem": "The parents of a 1-year-old boy say his right eye has seemed to deviate inwards for the past 4 months. Cycloplegic refraction shows +4.0 D in the right eye, while the left eye is emmetropic. There is a good fundal glow in both eyes. Which is the best initial treatment?",
+  "options": {
+   "A": "Lateral rectus resection",
+   "B": "Medial rectus recession",
+   "C": "Observation",
+   "D": "Patching of the right eye",
+   "E": "Spectacle correction"
+  },
+  "answer": "E",
+  "explanation": "In refractive accommodative esotropia full hypermetropic correction is the first treatment and may straighten the eyes completely; amblyopia therapy (patching the good left eye, not the right) and surgery for any residual angle follow.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01659"
+  ],
+  "stem": "Regarding esotropia:",
+  "options": {
+   "A": "Fully accommodative esotropia is refractive in origin",
+   "B": "Fully accommodative esotropia is not refractive in origin",
+   "C": "Essential infantile esotropia occurs at three years of age",
+   "D": "Non-accommodative esotropia can be corrected fully with glasses",
+   "E": "Esotropia never needs surgical correction"
+  },
+  "answer": "A",
+  "explanation": "Fully accommodative esotropia is caused by hypermetropia and is fully corrected by glasses. Infantile esotropia starts before 6 months, and non-accommodative or residual esotropia needs surgery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01663"
+  ],
+  "stem": "Regarding esotropia:",
+  "options": {
+   "A": "Children under 8 years should have a cycloplegic refraction",
+   "B": "Amblyopia never occurs in children",
+   "C": "Patching has no role in treatment of amblyopia",
+   "D": "Bifocals are never given to children",
+   "E": "A high AC/A ratio is not present in non-refractive cases"
+  },
+  "answer": "A",
+  "explanation": "Young children accommodate strongly, so cycloplegic refraction is essential to uncover the full hypermetropia. Bifocals are used for high AC/A (non-refractive accommodative) esotropia, and patching treats the associated amblyopia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00136"
+  ],
+  "stem": "A 6-year-old child with 6/6 vision while wearing +6 D glasses shows a 30 degree inward deviation when the glasses are removed. What is the most likely diagnosis?",
+  "options": {
+   "A": "Amblyopic esotropia",
+   "B": "Accommodative esotropia",
+   "C": "Latent esotropia",
+   "D": "Partially accommodative esotropia",
+   "E": "Infantile esotropia"
+  },
+  "answer": "B",
+  "explanation": "An esotropia that disappears with the full hypermetropic correction and returns without it is fully accommodative (refractive) esotropia.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00671"
+  ],
+  "stem": "A 3-year-old boy is brought with squinting eyes for the last 3 months. Cycloplegic refraction shows hypermetropia of 6 D in both eyes. The cover test shows a left esotropia which disappears when the refractive correction is worn. What type of squint does the child have?",
+  "options": {
+   "A": "Congenital esotropia",
+   "B": "Accommodative esotropia",
+   "C": "Duane syndrome",
+   "D": "Sensory esotropia",
+   "E": "Sixth nerve palsy"
+  },
+  "answer": "B",
+  "explanation": "Onset at 18 months to 3 years with moderate to high hypermetropia, and straightening with glasses, is refractive (fully) accommodative esotropia.",
+  "key_note": "In one paper a pen mark was on A while the handwritten key was B; correct is B.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00672"
+  ],
+  "stem": "What is the first and most important step in the treatment of accommodative esotropia?",
+  "options": {
+   "A": "Observation till adulthood",
+   "B": "Immediate surgery",
+   "C": "Occlusion of the squinting eye",
+   "D": "Cycloplegic refraction",
+   "E": "Orthoptic exercises"
+  },
+  "answer": "D",
+  "explanation": "Cycloplegic refraction finds the full hypermetropia, and prescribing it may straighten the eyes completely; surgery is only for residual deviation, and occlusion is of the good eye, not the squinting eye.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01786"
+  ],
+  "stem": "A 4-year-old child has had an inward deviation of the eyes for a few months. Visual acuity is 6/6 in both eyes and extraocular movements are full. The Hirschberg test shows an alternating esotropia that is greater for near. The rest of the examination is normal. What is the most appropriate test to confirm the diagnosis?",
+  "options": {
+   "A": "Forced duction test",
+   "B": "MRI brain",
+   "C": "Cycloplegic refraction",
+   "D": "Cover-uncover test",
+   "E": "Prism cover test"
+  },
+  "answer": "C",
+  "explanation": "An acquired esotropia at this age, worse for near, with full movements is accommodative until proven otherwise; cycloplegic refraction shows the hypermetropia (or a high AC/A ratio if refraction is normal) and guides glasses.",
+  "key_note": "The paper key marked D (Cover-uncover test); correct is C: the esotropia is already shown, and its accommodative nature is confirmed by cycloplegic refraction.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00135"
+  ],
+  "stem": "Untreated accommodative squint in childhood can lead to which of the following?",
+  "options": {
+   "A": "Phthisis bulbi",
+   "B": "Hypertrophy of ciliary muscles",
+   "C": "Stricture of extraocular muscles",
+   "D": "Diplopia",
+   "E": "Convergent squint"
+  },
+  "answer": "E",
+  "explanation": "Uncorrected hypermetropia drives excess accommodative convergence and a convergent squint (esotropia), which may become constant and lead to amblyopia; diplopia is uncommon because young children suppress the deviating eye.",
+  "key_note": "Flawed question: accommodative squint is itself convergent and amblyopia, the real complication, is not offered; E is the paper's intended answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01690",
+   "C01694",
+   "C01677"
+  ],
+  "stem": "Regarding strabismus surgery, which statement is true?",
+  "options": {
+   "A": "Recession results in weakening of the muscle",
+   "B": "Resection results in weakening of the muscle",
+   "C": "Convergent squint is corrected by lateral rectus recession",
+   "D": "Divergent squint is corrected by medial rectus recession",
+   "E": "Squint surgery in children is done under local anaesthesia"
+  },
+  "answer": "A",
+  "explanation": "Recession moves the insertion back and weakens the muscle; resection shortens it and strengthens it. Esotropia needs medial rectus recession and/or lateral rectus resection (the reverse for exotropia), and children need general anaesthesia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01678",
+   "C01940"
+  ],
+  "stem": "While performing squint surgery, which statement is true?",
+  "options": {
+   "A": "Recession is done to increase muscle action",
+   "B": "Resection is done to increase muscle action",
+   "C": "Myectomy is done to increase muscle action",
+   "D": "Recession of the medial rectus is done to treat exotropia",
+   "E": "Recession of the lateral rectus is done to treat esotropia"
+  },
+  "answer": "B",
+  "explanation": "Resection (shortening a muscle at its insertion) strengthens it; recession and myectomy weaken a muscle. Medial rectus recession treats esotropia and lateral rectus recession treats exotropia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01688",
+   "C01696"
+  ],
+  "stem": "Divergent squint can be surgically treated by:",
+  "options": {
+   "A": "Resection of the lateral rectus",
+   "B": "Resection of the medial rectus",
+   "C": "Recession of the medial rectus",
+   "D": "None of the above",
+   "E": "All of the above"
+  },
+  "answer": "B",
+  "explanation": "Exotropia is corrected by weakening the lateral rectus (recession) and/or strengthening the medial rectus (resection); resecting the lateral rectus or recessing the medial rectus would increase the divergence.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00036",
+   "C00316"
+  ],
+  "stem": "A 22-year-old woman has had deviation of the left eye since early childhood. On the Hirschberg test the light reflex is central in the right eye and falls at the medial (nasal) limbus in the left eye. Visual acuity is 6/6 right and 6/12 left with no improvement on refraction. The appropriate surgical procedure is:",
+  "options": {
+   "A": "Bilateral lateral rectus resections",
+   "B": "Left lateral rectus resection and medial rectus recession",
+   "C": "Left lateral rectus recession and medial rectus resection",
+   "D": "Right lateral rectus resection and medial rectus recession",
+   "E": "Observation only"
+  },
+  "answer": "C",
+  "explanation": "A nasally displaced reflex means the left eye is turned out (left exotropia) with long-standing amblyopia; in an adult it is corrected for cosmesis by recession of the left lateral rectus and resection of the left medial rectus.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01787"
+  ],
+  "stem": "A 12-year-old boy has had an outward deviation of the eyes since childhood. Visual acuity is 6/6 in both eyes with full extraocular movements. The Hirschberg test shows a 20 degree alternating exotropia. What is the best surgical option among the following?",
+  "options": {
+   "A": "Bilateral lateral rectus resection",
+   "B": "Right lateral rectus resection with medial rectus recession",
+   "C": "Right lateral rectus recession with medial rectus resection",
+   "D": "Bilateral lateral rectus advancement",
+   "E": "Bilateral lateral rectus posterior fixation sutures"
+  },
+  "answer": "C",
+  "explanation": "Exotropia is corrected by weakening the lateral rectus and strengthening the medial rectus; a recess-resect procedure on one eye works well when vision is equal (bilateral lateral rectus recession is the other standard choice). Resection or advancement of the lateral rectus would increase the exotropia.",
+  "key_note": "The paper key marked E (with a question mark); correct is C: posterior fixation sutures are used for convergence excess or incomitance, not for a routine exotropia.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00668",
+   "C00480"
+  ],
+  "stem": "A 65-year-old man complains of binocular diplopia of recent onset. This diplopia is the presenting complaint of which condition?",
+  "options": {
+   "A": "Paralytic squint",
+   "B": "Accommodative squint",
+   "C": "Heterophoria",
+   "D": "Exophoria",
+   "E": "Esophoria"
+  },
+  "answer": "A",
+  "explanation": "New binocular diplopia in an adult is typical of paralytic squint (cranial nerve palsy, often vascular in the elderly); accommodative squint is a childhood condition and phorias are kept latent by fusion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01657",
+   "C01693"
+  ],
+  "stem": "In a paralytic squint the secondary deviation is:",
+  "options": {
+   "A": "Equal to the primary deviation",
+   "B": "Less than the primary deviation",
+   "C": "More than the primary deviation",
+   "D": "Half of the primary deviation",
+   "E": "Absent"
+  },
+  "answer": "C",
+  "explanation": "When the paralysed eye fixes, the extra innervation sent to the weak muscle also goes to its yoke (Hering's law), so the secondary deviation exceeds the primary; this is the key sign of paralytic squint.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00537"
+  ],
+  "stem": "A face turn to the right is most likely seen in palsy of the:",
+  "options": {
+   "A": "Right lateral rectus",
+   "B": "Right medial rectus",
+   "C": "Left lateral rectus",
+   "D": "Left medial rectus",
+   "E": "None of the above"
+  },
+  "answer": "A",
+  "explanation": "Patients turn the face towards the field of action of the paralysed muscle so that the eyes look away from it. In right lateral rectus palsy the face turns right, so the eyes look left where diplopia is least.",
+  "key_note": "One compiled key marked C (Left lateral rectus); correct is A: left lateral rectus palsy causes a face turn to the left.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00737"
+  ],
+  "stem": "In oculomotor (third) cranial nerve palsy:",
+  "options": {
+   "A": "Complete palsy is not accompanied by ptosis",
+   "B": "Congenital palsy is the commonest cause",
+   "C": "Large aneurysms cannot be detected on angiography",
+   "D": "Involvement of the inferior rectus causes limitation of depression",
+   "E": "The third nerve is always involved together with the fourth nerve"
+  },
+  "answer": "D",
+  "explanation": "The inferior rectus is supplied by the third nerve, so its paralysis limits depression; complete palsy causes complete ptosis, acquired causes (vascular, aneurysm, trauma) are commoner than congenital, and aneurysms are shown on angiography.",
+  "key_note": "Two copies of this paper were not marked; the others marked D.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01454"
+  ],
+  "stem": "Regarding the oculomotor cranial nerve:",
+  "options": {
+   "A": "Its nucleus lies at the level of the inferior colliculus of the midbrain",
+   "B": "It supplies only the medial and inferior rectus muscles",
+   "C": "Surgical lesions such as aneurysms characteristically do not involve the pupil",
+   "D": "Diabetic and hypertensive palsies usually spare the pupil",
+   "E": "Benedikt syndrome occurs at the level of the cavernous sinus"
+  },
+  "answer": "D",
+  "explanation": "Pupillomotor fibres run on the surface of the nerve and are spared by ischaemic (diabetic, hypertensive) palsy but compressed early by aneurysms. The nucleus is at the superior colliculus, and Benedikt syndrome is a midbrain lesion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01456"
+  ],
+  "stem": "Third nerve palsy causes:",
+  "options": {
+   "A": "Lid retraction",
+   "B": "Lid lag",
+   "C": "Ptosis",
+   "D": "Miosis",
+   "E": "Esotropia"
+  },
+  "answer": "C",
+  "explanation": "The third nerve supplies the levator, so its palsy causes ptosis, with the eye down and out (exotropia) and a dilated pupil (mydriasis), not miosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00795",
+   "C00904"
+  ],
+  "stem": "Drooping of the eyelid occurs in:",
+  "options": {
+   "A": "Fourth nerve palsy",
+   "B": "Third nerve palsy",
+   "C": "Sixth nerve palsy",
+   "D": "Seventh nerve palsy",
+   "E": "Fifth nerve palsy"
+  },
+  "answer": "B",
+  "explanation": "The levator palpebrae superioris is supplied by the third nerve, so third nerve palsy causes ptosis; seventh nerve palsy causes inability to close the lid instead.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00783"
+  ],
+  "stem": "Ptosis and mydriasis are seen in:",
+  "options": {
+   "A": "Facial palsy",
+   "B": "Oculomotor nerve palsy",
+   "C": "Peripheral neuritis",
+   "D": "Sympathetic palsy",
+   "E": "Abducent nerve palsy"
+  },
+  "answer": "B",
+  "explanation": "The third nerve carries the levator supply and the parasympathetic fibres to the pupil sphincter, so its palsy gives ptosis with a dilated pupil. Sympathetic palsy (Horner syndrome) gives mild ptosis with a small pupil.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01455",
+   "C00043",
+   "C01768",
+   "C00851",
+   "C00896",
+   "C00673",
+   "C01683"
+  ],
+  "stem": "A 74-year-old woman with diabetes has a 3-day history of diplopia. She has a partial left ptosis, and the left eye is turned down and out. Visual acuity is 6/6 in each eye and the pupils are normal. Which nerve is affected?",
+  "options": {
+   "A": "Third cranial nerve",
+   "B": "Fourth cranial nerve",
+   "C": "Fifth cranial nerve",
+   "D": "Sixth cranial nerve",
+   "E": "Seventh cranial nerve"
+  },
+  "answer": "A",
+  "explanation": "Ptosis with a down-and-out eye is third nerve palsy; the unopposed lateral rectus (VI) and superior oblique (IV) pull the eye down and out. Sparing of the pupil suggests an ischaemic (diabetic) cause rather than an aneurysm.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00341"
+  ],
+  "stem": "A 31-year-old woman presents to the emergency department with sudden diplopia and a painful right eye. She has otherwise been well. The right eye is abducted and turned slightly down, with a dilated pupil and partial ptosis. What is the most likely diagnosis?",
+  "options": {
+   "A": "Ophthalmic migraine",
+   "B": "Pontine haemorrhage",
+   "C": "Posterior communicating artery aneurysm",
+   "D": "Subarachnoid haemorrhage",
+   "E": "Thyroid eye disease"
+  },
+  "answer": "C",
+  "explanation": "A painful third nerve palsy with a dilated pupil in a young patient is a posterior communicating artery aneurysm until proven otherwise, because it compresses the superficial pupillary fibres; it needs urgent angiography.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00751",
+   "C00134"
+  ],
+  "stem": "Regarding the trochlear nerve, which statement is correct?",
+  "options": {
+   "A": "It is the only cranial nerve that arises from the ventral surface of the brainstem",
+   "B": "It is the shortest cranial nerve",
+   "C": "It supplies the ipsilateral superior oblique muscle (in relation to its nucleus)",
+   "D": "Its nucleus is at the level of the superior colliculus",
+   "E": "It supplies the contralateral superior oblique muscle (in relation to its nucleus)"
+  },
+  "answer": "E",
+  "explanation": "The trochlear nerve is the only crossed cranial nerve: fibres from the right nucleus decussate and supply the left superior oblique. It is the only nerve to emerge from the dorsal brainstem, has the longest intracranial course, and its nucleus lies at the inferior colliculus.",
+  "key_note": "Two papers marked C (ipsilateral) and one key marked E; correct is E: Jatoi states the right fourth nerve nucleus supplies the left superior oblique. Options C and E are clarified to refer to the nucleus.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00740"
+  ],
+  "stem": "Regarding trochlear nerve palsy:",
+  "options": {
+   "A": "Horizontal diplopia occurs",
+   "B": "The commonest cause is tumours or aneurysms rather than trauma",
+   "C": "Previous photographs have no role in evaluating congenital palsies",
+   "D": "A positive Bielschowsky test is an increase in hyperdeviation with head tilt to the same side",
+   "E": "A positive Bielschowsky test is an increase in hyperdeviation with head tilt to the opposite side"
+  },
+  "answer": "D",
+  "explanation": "In superior oblique palsy the hypertropia increases when the head is tilted towards the side of the palsy (Bielschowsky head tilt test), which is why patients tilt the head to the opposite side. Diplopia is vertical, trauma is a common cause, and old photographs showing a head tilt suggest a congenital palsy.",
+  "key_note": "The compiled key marked E (contralateral tilt); correct is D: hyperdeviation increases on tilting towards the side of the palsy.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01457"
+  ],
+  "stem": "Regarding the abducent nerve:",
+  "options": {
+   "A": "It does not pass through the cavernous sinus",
+   "B": "Its nucleus is in the midbrain",
+   "C": "It supplies the medial rectus only",
+   "D": "Its nucleus is in the pons",
+   "E": "Its nucleus has no relation to the facial colliculus"
+  },
+  "answer": "D",
+  "explanation": "The sixth nerve nucleus lies in the pons, under the facial colliculus formed by the looping facial nerve fibres; the nerve runs within the cavernous sinus and supplies the lateral rectus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01458",
+   "C00138",
+   "C00752",
+   "C01754"
+  ],
+  "stem": "Regarding abducent nerve palsy:",
+  "options": {
+   "A": "There is limitation of adduction",
+   "B": "There is limitation of abduction",
+   "C": "Raised intracranial pressure never causes sixth nerve palsy",
+   "D": "Acoustic neuroma never causes sixth nerve palsy",
+   "E": "Aneurysm is the commonest cause"
+  },
+  "answer": "B",
+  "explanation": "Lateral rectus weakness limits abduction and causes esotropia with horizontal diplopia worse on looking to the affected side. Raised intracranial pressure and acoustic neuroma are well-known causes, and in adults vascular disease is the commonest.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00529",
+   "C00683"
+  ],
+  "stem": "Which cranial nerve is most commonly affected by raised intracranial pressure?",
+  "options": {
+   "A": "Third nerve",
+   "B": "Fourth nerve",
+   "C": "Fifth nerve",
+   "D": "Sixth nerve",
+   "E": "Seventh nerve"
+  },
+  "answer": "D",
+  "explanation": "The sixth nerve has a long intracranial course and is stretched over the petrous apex when the brainstem is pushed down, so it is the usual 'false localising sign' of raised intracranial pressure.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01982",
+   "C00317"
+  ],
+  "stem": "A 55-year-old hypertensive man has had diplopia for 3 days. Vision is 6/6 in both eyes. The left eye is esotropic and there is limitation of abduction in that eye. What is causing the diplopia and strabismus?",
+  "options": {
+   "A": "Myasthenia gravis",
+   "B": "Sixth nerve palsy",
+   "C": "Orbital myositis",
+   "D": "Third nerve palsy",
+   "E": "Duane syndrome"
+  },
+  "answer": "B",
+  "explanation": "Sudden esotropia with limited abduction and diplopia in a hypertensive is a microvascular sixth nerve palsy; Duane syndrome is congenital and usually causes no diplopia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01661"
+  ],
+  "stem": "Regarding Duane retraction syndrome:",
+  "options": {
+   "A": "Proptosis is a clinical feature",
+   "B": "Retraction of the globe occurs",
+   "C": "Every patient needs surgery",
+   "D": "Limitation of abduction never occurs",
+   "E": "A CT scan is indicated in every case"
+  },
+  "answer": "B",
+  "explanation": "Duane syndrome is a congenital miswiring of the lateral rectus by third nerve fibres; co-contraction of the medial and lateral recti on adduction retracts the globe and narrows the palpebral fissure. Limited abduction is typical (type 1) and most cases need no surgery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01981"
+  ],
+  "stem": "A 4-year-old girl has limited abduction in both eyes. In the right eye there is retraction of the globe and narrowing of the palpebral fissure on adduction. What is the most probable diagnosis?",
+  "options": {
+   "A": "Brown syndrome",
+   "B": "Duane syndrome",
+   "C": "Mobius syndrome",
+   "D": "Strabismus fixus",
+   "E": "Bilateral sixth nerve palsy"
+  },
+  "answer": "B",
+  "explanation": "Limited abduction with globe retraction and fissure narrowing on adduction is diagnostic of Duane retraction syndrome; sixth nerve palsy does not cause retraction, and Mobius syndrome adds facial palsy.",
+  "key_note": "In one paper a pen mark was on C while the handwritten key was B; correct is B.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01662"
+  ],
+  "stem": "Regarding Brown syndrome:",
+  "options": {
+   "A": "It never occurs in rheumatoid arthritis",
+   "B": "Damage or restriction at the trochlea (superior oblique tendon) is the usual cause",
+   "C": "Damage to the inferior oblique tendon is the commonest cause",
+   "D": "Elevation in abduction is usually limited",
+   "E": "Every case needs surgical correction"
+  },
+  "answer": "B",
+  "explanation": "Brown syndrome is a mechanical restriction of the superior oblique tendon at the trochlea, usually congenital but also acquired from trauma or rheumatoid arthritis. It limits elevation in adduction, and many cases need no surgery.",
+  "key_note": "Option B is reworded from 'trochlear damage is the commonest cause' to match standard teaching (restriction of the superior oblique tendon at the trochlea); the key is unchanged.",
+  "figure": ""
+ }
+]

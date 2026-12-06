@@ -1,0 +1,230 @@
+[
+ {
+  "id": "47-f1",
+  "f": "Where does the pharynx end?",
+  "a": "At the lower border of cricoid cartilage, level of C6",
+  "w": "It starts at the skull base and is about 12 to 14 cm long. It continues as the oesophagus.",
+  "covers": [
+   "47-1",
+   "47-2"
+  ],
+  "x": "The upper border of cricoid is wrong.",
+  "r": "Dhingra 6th ed, pdf p.253"
+ },
+ {
+  "id": "47-f2",
+  "f": "What are the limits of the nasopharynx?",
+  "a": "Base of skull above to the level of the soft palate below",
+  "w": "Its roof is basisphenoid and basiocciput. It opens into the oropharynx through the nasopharyngeal isthmus.",
+  "covers": [
+   "47-3",
+   "47-4"
+  ],
+  "r": "Dhingra 6th ed, pdf p.253"
+ },
+ {
+  "id": "47-f3",
+  "f": "Which wall of the nasopharynx carries the Eustachian tube opening?",
+  "a": "Lateral wall",
+  "w": "The torus tubarius lies behind it, then the fossa of Rosenmuller.",
+  "covers": [
+   "47-5"
+  ],
+  "r": "Dhingra 6th ed, pdf p.254"
+ },
+ {
+  "id": "47-f4",
+  "f": "Which tonsil is not found in the nasopharynx?",
+  "a": "The faucial (palatine) tonsil, which lies in the oropharynx",
+  "w": "Adenoids, tubal tonsils, tubal opening and Thornwaldt bursa are nasopharyngeal.",
+  "covers": [
+   "47-6"
+  ],
+  "r": "Dhingra 6th ed, pdf p.253"
+ },
+ {
+  "id": "47-f5",
+  "f": "What are the limits of the oropharynx?",
+  "a": "Plane of hard palate above to plane of hyoid bone below",
+  "w": "It lies opposite the oral cavity.",
+  "covers": [
+   "47-7"
+  ],
+  "r": "Dhingra 6th ed, pdf p.255"
+ },
+ {
+  "id": "47-f6",
+  "f": "Which surface of the soft palate is not part of the oropharynx?",
+  "a": "The upper (posterior) surface, which faces the nasopharynx",
+  "w": "Tonsils, base of tongue, valleculae and posterior wall opposite C2 and C3 are oropharyngeal.",
+  "covers": [
+   "47-8"
+  ],
+  "r": "Dhingra 6th ed, pdf p.255"
+ },
+ {
+  "id": "47-f7",
+  "f": "Where do the palatine tonsils lie?",
+  "a": "Lateral wall of the oropharynx, between the pillars",
+  "w": "Lingual tonsils lie in the base of tongue.",
+  "covers": [
+   "47-9"
+  ],
+  "r": "Dhingra 6th ed, pdf p.272"
+ },
+ {
+  "id": "47-f8",
+  "f": "Which is not part of Waldeyer ring?",
+  "a": "Jugulodigastric lymph node",
+  "w": "The ring has adenoids, palatine, lingual and tubal tonsils, lateral bands and posterior wall nodules.",
+  "covers": [
+   "47-10"
+  ],
+  "r": "Dhingra 6th ed, pdf p.253"
+ },
+ {
+  "id": "47-f9",
+  "f": "Which muscle forms the anterior faucial pillar?",
+  "a": "Palatoglossus",
+  "w": "It makes the palatoglossal arch.",
+  "covers": [
+   "47-11"
+  ],
+  "r": "Dhingra 6th ed, pdf p.255"
+ },
+ {
+  "id": "47-f10",
+  "f": "Which muscle forms the posterior faucial pillar?",
+  "a": "Palatopharyngeus",
+  "w": "It makes the palatopharyngeal arch.",
+  "covers": [
+   "47-12"
+  ],
+  "r": "Dhingra 6th ed, pdf p.255"
+ },
+ {
+  "id": "47-f11",
+  "f": "Where is the crypta magna of the tonsil?",
+  "a": "Near the upper pole",
+  "w": "It represents the ventral second pharyngeal pouch remnant. Tonsils are paired, encapsulated and follicular.",
+  "covers": [
+   "47-13"
+  ],
+  "r": "Dhingra 6th ed, pdf p.272"
+ },
+ {
+  "id": "47-f12",
+  "f": "What forms the bed of the palatine tonsil?",
+  "a": "Superior constrictor muscle",
+  "w": "It is lined by pharyngobasilar fascia. The pillars are formed by palatoglossus and palatopharyngeus.",
+  "covers": [
+   "47-14"
+  ],
+  "r": "Dhingra 6th ed, pdf p.272"
+ },
+ {
+  "id": "47-f13",
+  "f": "Which artery is the main supply of the tonsil, and which is not a supply?",
+  "a": "Tonsillar branch of facial artery; sphenopalatine artery does not supply it",
+  "w": "Other tonsil arteries are ascending palatine, ascending pharyngeal, dorsal lingual and descending palatine.",
+  "covers": [
+   "47-15",
+   "47-16"
+  ],
+  "x": "The sphenopalatine supplies the nose.",
+  "r": "Dhingra 6th ed, pdf p.272"
+ },
+ {
+  "id": "47-f14",
+  "f": "Which nerve gives the main sensory supply to the tonsil?",
+  "a": "Glossopharyngeal nerve",
+  "w": "Post-tonsillectomy pain is referred to the ear via its tympanic branch.",
+  "covers": [
+   "47-17"
+  ],
+  "c": "Lesser palatine nerves (V2) also supply the upper tonsil; glossopharyngeal is the best answer.",
+  "r": "Dhingra 6th ed, pdf p.272"
+ },
+ {
+  "id": "47-f15",
+  "f": "Which node drains the tonsil mainly?",
+  "a": "Jugulodigastric (tonsillar) node",
+  "w": "It lies below the angle of the mandible and enlarges in tonsillitis and tonsil cancer.",
+  "covers": [
+   "47-18"
+  ],
+  "r": "Dhingra 6th ed, pdf p.272"
+ },
+ {
+  "id": "47-f16",
+  "f": "Which nerve can be approached via the tonsillar bed?",
+  "a": "Glossopharyngeal nerve",
+  "w": "This route is used for glossopharyngeal neurectomy.",
+  "covers": [
+   "47-19"
+  ],
+  "r": "Dhingra 6th ed, pdf p.272"
+ },
+ {
+  "id": "47-f17",
+  "f": "Which cranial nerve can be tested by throat examination?",
+  "a": "Vagus nerve (with glossopharyngeal)",
+  "w": "Palatal elevation and the gag reflex test them. With vagal palsy the uvula deviates to the healthy side.",
+  "covers": [
+   "47-20"
+  ],
+  "r": ""
+ },
+ {
+  "id": "47-f18",
+  "f": "What is the origin of the inferior constrictor?",
+  "a": "Thyroid and cricoid cartilages",
+  "w": "Killian dehiscence lies between the thyropharyngeus and cricopharyngeus parts.",
+  "covers": [
+   "47-21"
+  ],
+  "r": "Dhingra 6th ed, pdf p.253"
+ },
+ {
+  "id": "47-f19",
+  "f": "What is the main function of the pharyngeal constrictors?",
+  "a": "Deglutition (propelling the bolus down)",
+  "w": "They contract sequentially during the pharyngeal phase.",
+  "covers": [
+   "47-22"
+  ],
+  "r": ""
+ },
+ {
+  "id": "47-f20",
+  "f": "Name the three subsites of the hypopharynx.",
+  "a": "Pyriform sinuses, postcricoid region and posterior pharyngeal wall",
+  "w": "The postcricoid region is the anterior wall between the borders of the cricoid lamina. Laryngeal cartilages belong to the larynx.",
+  "covers": [
+   "47-23"
+  ],
+  "r": "Dhingra 6th ed, pdf p.256"
+ },
+ {
+  "id": "47-f21",
+  "f": "Where is the pyriform fossa relative to the aryepiglottic fold?",
+  "a": "Lateral to it",
+  "w": "The internal laryngeal nerve in its wall explains referred otalgia.",
+  "covers": [
+   "47-24"
+  ],
+  "r": "Dhingra 6th ed, pdf p.256"
+ },
+ {
+  "id": "47-f22",
+  "f": "Epiglottis or pyriform fossa: which is not part of the hypopharynx?",
+  "a": "Epiglottis (laryngeal)",
+  "w": "Pyriform fossa, postcricoid region and posterior wall are hypopharyngeal.",
+  "covers": [
+   "47-25"
+  ],
+  "x": "Valleculae are also not hypopharynx, but epiglottis is the best answer.",
+  "c": "Dhingra places valleculae in the oropharynx, so option D is also wrong; the keyed answer is epiglottis.",
+  "r": "Dhingra 6th ed, pdf p.256"
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "cids": [
+   "C01050",
+   "C01491",
+   "C00506",
+   "C00510"
+  ],
+  "stem": "Which type of laser is most commonly used in ENT practice?",
+  "options": {
+   "A": "Argon laser",
+   "B": "Nd:YAG laser",
+   "C": "CO2 laser",
+   "D": "KTP-532 laser",
+   "E": "Er:YAG laser"
+  },
+  "answer": "C",
+  "explanation": "The CO2 laser (10,600 nm) is the workhorse laser of ENT: it cuts precisely, coagulates small bleeders and vaporises tissue with little damage to adjacent tissue, which suits laryngeal microsurgery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01051"
+  ],
+  "stem": "In cryosurgery, tissue destruction requires rapid freezing of the tissue to a temperature of:",
+  "options": {
+   "A": "+30 C",
+   "B": "-30 C or below",
+   "C": "+20 C",
+   "D": "0 C",
+   "E": "+40 C"
+  },
+  "answer": "B",
+  "explanation": "Rapid freezing to -30 C or below followed by slow thawing destroys cells. Modern cryoprobes work on the Joule-Thomson effect and reach a tip temperature of -70 C or lower.",
+  "key_note": "Stem reworded by reviewer: the original asked for the cryoprobe temperature; tissue freezing to -30 C and below is the destructive range, probe tips themselves reach -70 C or lower.",
+  "figure": ""
+ }
+]

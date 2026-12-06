@@ -1,0 +1,802 @@
+[
+ {
+  "cids": [
+   "C00421#U00457",
+   "C00421#U01531"
+  ],
+  "stem": "Enophthalmos is a term denoting:",
+  "options": {
+   "A": "Absent eyeball",
+   "B": "Absent adnexa",
+   "C": "Small eyeball",
+   "D": "Sunken eyeball",
+   "E": "Protruding eyeball"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Enophthalmos is backward displacement (sinking) of the globe within the orbit. A small eyeball is microphthalmos and a protruding one is proptosis or exophthalmos.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00421#U02080"
+  ],
+  "stem": "Exophthalmos is a term denoting:",
+  "options": {
+   "A": "Absent eyeball",
+   "B": "Absent adnexa",
+   "C": "Small eyeball",
+   "D": "Sunken eyeball",
+   "E": "Protruding eyeball"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Exophthalmos is forward protrusion of the globe; the term is often used for proptosis due to thyroid eye disease. A sunken eyeball is enophthalmos.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01497",
+   "C01503"
+  ],
+  "stem": "All of the following are signs of orbital disease EXCEPT:",
+  "options": {
+   "A": "Proptosis",
+   "B": "Ophthalmoplegia",
+   "C": "Neovascularization",
+   "D": "Optic nerve atrophy",
+   "E": "Dystopia"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Orbital masses and inflammation displace the globe (proptosis, dystopia), restrict movements and compress the optic nerve, leading to atrophy. Neovascularization is a feature of retinal ischaemia, not of orbital disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01519"
+  ],
+  "stem": "Enophthalmos is seen in:",
+  "options": {
+   "A": "Orbital tumours",
+   "B": "Orbital haemorrhage",
+   "C": "Myopia",
+   "D": "Orbital cellulitis",
+   "E": "Fracture of the floor of the orbit"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A blow-out fracture of the orbital floor lets orbital contents herniate into the maxillary sinus, so the globe sinks back once swelling settles. Tumours, haemorrhage and cellulitis increase orbital volume and cause proptosis; high myopia gives apparent proptosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00784"
+  ],
+  "stem": "Proptosis is present in the following conditions EXCEPT:",
+  "options": {
+   "A": "Horner's syndrome",
+   "B": "Orbital cellulitis",
+   "C": "Thyroid ophthalmopathy",
+   "D": "Cavernous sinus thrombosis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Horner's syndrome gives ptosis and slight elevation of the lower lid, producing apparent enophthalmos, not proptosis. The other three increase orbital volume or venous congestion and push the globe forward.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00144",
+   "C00778"
+  ],
+  "stem": "The most common cause of proptosis is:",
+  "options": {
+   "A": "Orbital infection",
+   "B": "Orbital haemorrhage",
+   "C": "Orbital tumour",
+   "D": "Orbital pseudotumour",
+   "E": "Thyroid ophthalmopathy"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Thyroid eye disease is the commonest cause of both unilateral and bilateral proptosis in adults (Jatoi), so it must be excluded first even when only one eye is affected. Orbital cellulitis is the commonest cause in children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01510",
+   "C01516"
+  ],
+  "stem": "Exophthalmos occurs due to:",
+  "options": {
+   "A": "Blow-out fracture of the orbit",
+   "B": "Thyrotoxicosis",
+   "C": "Hypotony",
+   "D": "Phthisis bulbi",
+   "E": "Microphthalmos"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Thyroid eye disease causes exophthalmos through swelling of the extraocular muscles and orbital fat. Blow-out fracture, a soft shrunken globe (hypotony, phthisis) and a small eye all give enophthalmos or a sunken appearance.",
+  "key_note": "One version asked 'all EXCEPT' with these options and keyed E (Microphthalmos); that form is flawed because only thyrotoxicosis causes exophthalmos, so it is kept in this positive form.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01513"
+  ],
+  "stem": "Exophthalmos is seen in:",
+  "options": {
+   "A": "Horner's syndrome",
+   "B": "Phthisis bulbi",
+   "C": "Myopia",
+   "D": "Orbital cellulitis",
+   "E": "Fracture of the floor of the orbit"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Orbital cellulitis fills the orbit with inflammatory oedema and pus, pushing the globe forward. Floor fracture and phthisis cause enophthalmos, Horner's gives apparent enophthalmos, and high myopia only gives pseudo-proptosis.",
+  "key_note": "The source options A and B were orbital tumours and orbital haemorrhage, which also cause exophthalmos; they were replaced by reviewer so only one answer is correct. Paper key D kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00743",
+   "C01505"
+  ],
+  "stem": "Proptosis can be the presenting feature of:",
+  "options": {
+   "A": "Intracranial tumours",
+   "B": "Optic nerve tumours",
+   "C": "Glaucoma",
+   "D": "Uveitis",
+   "E": "Meningitis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Optic nerve glioma and meningioma lie inside the muscle cone and characteristically present with axial proptosis and visual loss. Glaucoma, uveitis and meningitis do not cause proptosis.",
+  "key_note": "Not marked in one source; another keyed B. Option A is also partly true (a sphenoid wing meningioma can extend into the orbit), but optic nerve tumour is the best answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01512"
+  ],
+  "stem": "All of the following are causes of exophthalmos EXCEPT:",
+  "options": {
+   "A": "Arteriovenous aneurysm",
+   "B": "Neurofibromatosis",
+   "C": "Optic nerve glioma",
+   "D": "Haemangioma",
+   "E": "Coloboma of the iris"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Iris coloboma is a developmental gap in the iris and has nothing to do with orbital volume. Carotid-cavernous fistula, neurofibromatosis (orbital plexiform neurofibroma or absent sphenoid wing), optic nerve glioma and haemangioma all cause proptosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01507"
+  ],
+  "stem": "All of the following cause axial proptosis EXCEPT:",
+  "options": {
+   "A": "Cavernous haemangioma",
+   "B": "Dysthyroid eye disease",
+   "C": "Optic nerve glioma",
+   "D": "Lacrimal gland tumours",
+   "E": "Optic nerve meningioma"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Lesions inside the muscle cone push the globe straight forward (axial proptosis). A lacrimal gland tumour lies in the superotemporal orbit and displaces the globe downwards and medially (eccentric proptosis).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00291",
+   "C00945"
+  ],
+  "stem": "A 60-year-old man presents with a firm, rapidly growing mass in the temporal part of the orbit, displacing the globe downwards and medially. Which orbital structure is most likely involved?",
+  "options": {
+   "A": "Lacrimal sac",
+   "B": "Lacrimal canaliculi",
+   "C": "Lacrimal common canaliculus",
+   "D": "Lacrimal gland",
+   "E": "Levator palpebrae superioris"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The lacrimal gland sits in the lacrimal fossa of the superotemporal orbit, so its tumours push the globe down and in. The sac and canaliculi lie medially and cause a medial canthal swelling.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00143"
+  ],
+  "stem": "What is the most common primary orbital malignancy in children?",
+  "options": {
+   "A": "Rhabdomyosarcoma",
+   "B": "Lymphangioma",
+   "C": "Retinoblastoma",
+   "D": "Age-related macular degeneration"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Rhabdomyosarcoma is the commonest primary orbital malignancy of childhood, presenting around age 7 with rapidly progressive proptosis. Retinoblastoma is the commonest intraocular malignancy, and lymphangioma is benign.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00420"
+  ],
+  "stem": "A swelling at the inner or outer canthus of the eye that increases on coughing and is reducible is most likely a:",
+  "options": {
+   "A": "Dermoid",
+   "B": "Teratoma",
+   "C": "Meningo-encephalocele",
+   "D": "Fibroma",
+   "E": "Glioma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A meningo-encephalocele communicates with the cranial cavity through a bony defect, so it transmits a cough impulse, may pulsate and can be reduced. A dermoid is a firm, non-reducible cyst, usually at the superotemporal rim.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00458",
+   "C01520"
+  ],
+  "stem": "The commonest cause of pulsating exophthalmos is:",
+  "options": {
+   "A": "Arteriovenous aneurysm (carotid-cavernous fistula)",
+   "B": "Neurofibromatosis",
+   "C": "Optic nerve glioma",
+   "D": "Haemangioma",
+   "E": "Meningioma"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A carotid-cavernous fistula (arteriovenous communication) is the commonest cause of pulsating proptosis, with bruit and thrill. Neurofibromatosis with absent greater sphenoid wing gives pulsation without a bruit.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00145"
+  ],
+  "stem": "A young man with a recent head injury has severe chemosis and pulsatile proptosis in one eye, with a bruit and a thrill. What is the likely diagnosis?",
+  "options": {
+   "A": "Cavernous sinus thrombosis",
+   "B": "Carotid-cavernous fistula",
+   "C": "Orbital varices",
+   "D": "Meningoencephalocele"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Head trauma can tear the internal carotid artery within the cavernous sinus, giving the triad of pulsatile proptosis, chemosis and a whooshing bruit that is abolished by ipsilateral carotid compression. Cavernous sinus thrombosis follows infection and is not pulsatile.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00616"
+  ],
+  "stem": "Which anatomical structure differentiates preseptal cellulitis from orbital cellulitis?",
+  "options": {
+   "A": "Orbital septum",
+   "B": "Tarsal plate",
+   "C": "Orbital fat",
+   "D": "Levator aponeurosis",
+   "E": "Grey line"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The orbital septum, running from the orbital rim to the tarsal plates, is the barrier: infection in front of it is preseptal, behind it is orbital cellulitis with proptosis, painful restricted movements and possible visual loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00026",
+   "C01502"
+  ],
+  "stem": "A 20-year-old woman has pain and swelling of the left upper lid for 2 days. It began as a small painful nodule at the medial lid margin. The lid is droopy, warm, tender and oedematous. Gently opening the lid shows a clear cornea, normal conjunctiva and round, regular, reactive pupils. What is the likely diagnosis?",
+  "options": {
+   "A": "Acute dacryoadenitis",
+   "B": "Acute dacryocystitis",
+   "C": "Orbital cellulitis",
+   "D": "Preseptal cellulitis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A stye spreading into the lid tissues with a quiet, normal globe means infection anterior to the orbital septum. Orbital cellulitis would add proptosis, chemosis and painful restricted movements.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00330"
+  ],
+  "stem": "A child is brought to the emergency department after a wasp sting on the upper eyelid. The lids are extremely swollen and red and he has a raised temperature. With difficulty the lids are separated: the globe is normal, eye movements are full and the pupillary reflexes are normal. Which statement best describes the situation?",
+  "options": {
+   "A": "This is a case of orbital cellulitis.",
+   "B": "The infection at present is anterior to the orbital septum.",
+   "C": "Suppurative chalazion is the diagnosis.",
+   "D": "Preseptal cellulitis always needs intravenous antibiotic cover.",
+   "E": "Orbital tumours come in the differential diagnosis."
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Swollen lids after an insect sting with a normal globe, full movements and normal pupils is preseptal cellulitis, which lies in front of the orbital septum. Mild to moderate cases are treated with oral antibiotics; IV treatment is reserved for severe cases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01831",
+   "C00459",
+   "C00613"
+  ],
+  "stem": "A labourer presents with fever, swelling and pain in the right eye for 2 days. He has severe periorbital oedema, conjunctival congestion and chemosis. Vision is 6/36, ocular movements are restricted and there is an RAPD. Which is the most common predisposing factor for this disease?",
+  "options": {
+   "A": "Orbital surgery",
+   "B": "Infection from adjacent sinuses",
+   "C": "Deep penetrating injuries",
+   "D": "Necrotic orbital tumours",
+   "E": "Systemic bacterial infections"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Fever, chemosis, restricted movements and optic nerve involvement indicate orbital cellulitis, which most commonly spreads from the ethmoid sinus. Trauma, surgery and bacteraemia are less common routes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01517"
+  ],
+  "stem": "The organism most commonly responsible for orbital cellulitis in adults is:",
+  "options": {
+   "A": "Proteus mirabilis",
+   "B": "Staphylococcus aureus",
+   "C": "Pseudomonas aeruginosa",
+   "D": "Escherichia coli"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Staphylococcus aureus, with streptococci (S. pneumoniae, S. pyogenes), is the commonest cause of orbital cellulitis in adults; Haemophilus influenzae was important in young children before vaccination. Gram-negative bowel organisms are rare causes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01884",
+   "C00557",
+   "C00583",
+   "C00018"
+  ],
+  "stem": "A patient has had pain and redness in the left eye for 3 days, with proptosis and lid oedema, and a temperature of 101 F. Extraocular movements are restricted, the pupillary reflex is absent and vision is reduced. He has chronic sinusitis. What is the most probable diagnosis?",
+  "options": {
+   "A": "Preseptal cellulitis",
+   "B": "Orbital cellulitis",
+   "C": "Adenoviral conjunctivitis",
+   "D": "Allergic conjunctivitis",
+   "E": "Thyroid ophthalmopathy"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Proptosis, restricted movements, reduced vision and an afferent pupil defect with fever after sinusitis are orbital cellulitis. Preseptal cellulitis spares the globe, its movements and vision.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00281",
+   "C00406"
+  ],
+  "stem": "A 25-year-old man has severe pain in the right eye. Vision is 6/36 right and 6/6 left, with right proptosis and chemosis and limited extraocular movements. What is the investigation of choice?",
+  "options": {
+   "A": "B-scan ultrasound",
+   "B": "X-ray",
+   "C": "CT scan",
+   "D": "Blood complete picture",
+   "E": "Erythrocyte sedimentation rate"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "CT of the orbits and sinuses confirms orbital cellulitis, shows the sinus source and detects a subperiosteal or orbital abscess needing drainage. Blood tests support but do not localise the disease.",
+  "key_note": "Option E was garbled in the source and was rewritten by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00094",
+   "C00749"
+  ],
+  "stem": "In which of these conditions is hospital admission mandatory?",
+  "options": {
+   "A": "Preseptal cellulitis",
+   "B": "Dermoid",
+   "C": "Dysthyroid ophthalmopathy",
+   "D": "Orbital cellulitis",
+   "E": "Orbital myositis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Orbital cellulitis is an ophthalmic and medical emergency that threatens sight and life, so it needs admission, IV antibiotics and close monitoring. Mild preseptal cellulitis can be treated with oral antibiotics at home.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00720",
+   "C00570",
+   "C00586",
+   "C00378"
+  ],
+  "stem": "A 16-year-old boy has had fever, sudden protrusion of the right eye, painful eye movements and reduced vision for 3 days. He had a tooth extracted 7 days ago. Vision is counting fingers with severe proptosis, conjunctival chemosis and optic disc swelling on the right. What is the treatment?",
+  "options": {
+   "A": "Intravenous antibiotics",
+   "B": "Intravenous steroids",
+   "C": "Oral antibiotics",
+   "D": "Oral steroids",
+   "E": "Topical antibiotics"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "This is orbital cellulitis spreading from a dental source, threatening the optic nerve, so urgent admission with intravenous broad-spectrum antibiotics is required. Steroids alone would worsen the infection.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00721"
+  ],
+  "stem": "A 13-year-old girl has sudden reduced vision in the left eye for 4 days, with proptosis, painful eye movements and fever. There is lid swelling, periocular and conjunctival oedema, proptosis and choroidal folds. Which is a life-threatening complication of this condition?",
+  "options": {
+   "A": "Brain abscess",
+   "B": "Brain tumour",
+   "C": "Dental abscess",
+   "D": "Panophthalmitis",
+   "E": "Subperiosteal abscess"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Orbital cellulitis can spread intracranially to cause meningitis, brain abscess or cavernous sinus thrombosis, which can be fatal. A subperiosteal abscess is an orbital complication that threatens sight rather than life.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00626"
+  ],
+  "stem": "What is the pathogenetic cause of proptosis in thyroid eye disease?",
+  "options": {
+   "A": "Sympathetic overstimulation",
+   "B": "Upper lid retraction",
+   "C": "Extraocular muscle fibrosis",
+   "D": "Extraocular muscle swelling",
+   "E": "Optic nerve swelling"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Autoimmune inflammation enlarges the extraocular muscle bellies up to 4 to 8 times with oedema and glycosaminoglycans, with expansion of orbital fat, pushing the globe forward. Fibrosis comes later and causes restriction, not proptosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00624",
+   "C00725",
+   "C01518",
+   "C01685"
+  ],
+  "stem": "Which extraocular muscle is most commonly the first to be involved in thyroid ophthalmopathy?",
+  "options": {
+   "A": "Levator palpebrae superioris",
+   "B": "Inferior rectus",
+   "C": "Medial rectus",
+   "D": "Lateral rectus",
+   "E": "Superior rectus"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The inferior rectus is the first and most often involved muscle, followed by the medial rectus. Its fibrosis tethers the globe and causes the typical limitation of elevation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00419"
+  ],
+  "stem": "Exophthalmos associated with thyroid ophthalmopathy has the following clinical signs EXCEPT:",
+  "options": {
+   "A": "Proptosis",
+   "B": "Ptosis",
+   "C": "Lid retraction",
+   "D": "Conjunctival chemosis",
+   "E": "Extraocular muscle thickening"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Thyroid eye disease causes upper lid retraction, the opposite of ptosis. Proptosis, chemosis and enlarged muscle bellies are all typical.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00641",
+   "C01511"
+  ],
+  "stem": "Which clinical condition is NOT associated with thyroid eye disease?",
+  "options": {
+   "A": "Limitation of ocular movements",
+   "B": "Periorbital swelling",
+   "C": "Cataract",
+   "D": "Optic neuropathy",
+   "E": "Exophthalmos"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Thyroid eye disease causes lid, soft tissue, proptosis, muscle and optic nerve changes, and can raise intraocular pressure; cataract is not a feature. One version listed glaucoma as an option, which is also associated through raised pressure in restrictive myopathy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00617"
+  ],
+  "stem": "What is the peculiar stare with retraction of the upper eyelid in the primary position in thyroid disease called?",
+  "options": {
+   "A": "Kocher's sign",
+   "B": "Dalrymple's sign",
+   "C": "Moebius's sign",
+   "D": "Munson sign",
+   "E": "Von Graefe's sign"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Dalrymple's sign is upper lid retraction in the primary position, giving a staring look; it is the commonest sign of thyroid eye disease. Von Graefe's sign is lid lag on downgaze, Kocher's is a frightened stare on attentive fixation, and Moebius's is weak convergence.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00719",
+   "C01988"
+  ],
+  "stem": "A 50-year-old man has red eyes, watering, photophobia and retrobulbar discomfort in both eyes. He has a staring look, upper lid retraction and bilateral axial proptosis. What is the cause of the lid retraction (and lid lag) in this patient?",
+  "options": {
+   "A": "Over-action of orbicularis oculi",
+   "B": "Over-action of levator muscle",
+   "C": "Over-action of superior rectus muscle",
+   "D": "Over-action of Muller muscle",
+   "E": "Under-action of levator muscle"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In thyroid eye disease raised thyroid hormone causes sympathetic over-action of Muller's smooth muscle, retracting the upper lid and producing lid lag. Fibrosis of the levator contributes later.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00636",
+   "C01851"
+  ],
+  "stem": "In thyroid eye disease, why does the upper lid follow the globe downwards slowly or not at all?",
+  "options": {
+   "A": "Fibrosis of levator muscle",
+   "B": "Evaporative dry eye",
+   "C": "Over-action of Muller muscle",
+   "D": "Inflammation of inferior rectus",
+   "E": "Axial proptosis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Lid lag (von Graefe's sign) results from sympathetic over-activity of Muller's muscle keeping the lid up as the eye looks down. One version offered medial rectus, superior oblique, superior rectus and levator as distractors; the answer is the same.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00358"
+  ],
+  "stem": "A 40-year-old man has watering and a gritty sensation in his eyes. He reports rapid unintentional weight loss and has raised serum thyroxine. Which additional sign is most likely?",
+  "options": {
+   "A": "Anisocoria",
+   "B": "Corneal opacification",
+   "C": "Enophthalmos",
+   "D": "Lagophthalmos",
+   "E": "Lid lag"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Thyrotoxicosis with eye irritation suggests thyroid eye disease, in which lid retraction and lid lag are the commonest early signs. Lagophthalmos occurs only with marked proptosis, and enophthalmos is the opposite of what happens.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01987"
+  ],
+  "stem": "A 50-year-old man has red eyes, watering, photophobia and retrobulbar discomfort in both eyes. He has a staring look, upper lid retraction and bilateral axial proptosis. CT of the orbits shows enlargement of the medial and lateral recti in both eyes. What is the likely cause?",
+  "options": {
+   "A": "Orbital cellulitis",
+   "B": "Thyroid eye disease",
+   "C": "Myasthenia gravis",
+   "D": "Orbital pseudotumour",
+   "E": "Carotid-cavernous fistula"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Bilateral lid retraction, axial proptosis and enlarged extraocular muscles on CT are typical of thyroid eye disease. Orbital cellulitis and pseudotumour are usually unilateral and painful, and myasthenia causes ptosis without proptosis.",
+  "key_note": "One pen mark on the paper was on A (Orbital cellulitis); the handwritten key B is correct.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01506"
+  ],
+  "stem": "Decreased vision in early dysthyroid ophthalmopathy is due to:",
+  "options": {
+   "A": "Uveitis",
+   "B": "Cataract",
+   "C": "Corneal exposure keratopathy",
+   "D": "Vitreous haemorrhage",
+   "E": "Hyphaema"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Early on, lid retraction and proptosis expose the cornea, causing punctate exposure keratopathy and blurred vision. Optic neuropathy is a later and less common cause of visual loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00722",
+   "C01989",
+   "C01522"
+  ],
+  "stem": "A 35-year-old hyperthyroid woman complains of protrusion of both eyes and reduced vision in the right eye. There is bilateral axial proptosis and a right RAPD. Best corrected vision is 6/60 right and 6/9 left. CT of the orbits shows enlarged medial and lateral recti in both eyes. What is the cause of the RAPD in the right eye?",
+  "options": {
+   "A": "Compressive optic neuropathy",
+   "B": "Exposure keratitis",
+   "C": "Inflammatory myopathy",
+   "D": "Optic neuritis",
+   "E": "Restrictive myopathy"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Enlarged recti crowd the orbital apex and compress the optic nerve (dysthyroid optic neuropathy), giving an RAPD, reduced vision and colour loss. Exposure keratitis reduces vision but never causes an RAPD.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00724"
+  ],
+  "stem": "Which sequela of thyroid eye disease is the most common cause of permanent visual disability?",
+  "options": {
+   "A": "Incomitant restrictive strabismus",
+   "B": "Raised intraocular pressure",
+   "C": "Proptosis with corneal exposure",
+   "D": "Spontaneous choroidal detachment",
+   "E": "Progressive optic nerve damage"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Dysthyroid optic neuropathy, from compression at the orbital apex, is the main cause of permanent visual loss; it may be subtle because proptosis can be mild. Exposure keratopathy is usually treatable with lubricants and lid measures.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01500",
+   "C01508",
+   "C01941",
+   "C01521",
+   "C01850"
+  ],
+  "stem": "A 40-year-old woman presents with bilateral proptosis and normal visual acuity. Which investigation is of particular importance?",
+  "options": {
+   "A": "X-ray orbit",
+   "B": "T3, T4 and TSH",
+   "C": "Antithyroid antibody levels",
+   "D": "Glycosylated haemoglobin",
+   "E": "Complete blood count"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Bilateral proptosis in an adult is thyroid eye disease until proved otherwise, so thyroid function tests (T3, T4, TSH) are the key first investigation. Antibodies and orbital imaging are supportive.",
+  "key_note": "One recall source gave only the answer (TFTs); merged here.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01856"
+  ],
+  "stem": "A 40-year-old man has watering and a gritty sensation in his eyes, with rapid unintentional weight loss and raised serum thyroxine. Which orbital imaging technique will be most helpful in evaluating him?",
+  "options": {
+   "A": "CT",
+   "B": "MRI",
+   "C": "Colour Doppler imaging",
+   "D": "Ultrasound",
+   "E": "X-ray"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "MRI shows the enlarged extraocular muscle bellies and orbital soft tissue in thyroid eye disease without radiation, and fat-suppressed sequences show whether the disease is still active.",
+  "key_note": "Paper key B kept as defensible; CT is also widely used, especially to plan orbital decompression, and is acceptable if your examiner prefers it.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01501",
+   "C01509"
+  ],
+  "stem": "A 30-year-old woman has bilateral protrusion of the eyes, conjunctival congestion and restricted ocular movements. Serum T3 and T4 are raised. Which medicine is useful for this eye disease?",
+  "options": {
+   "A": "Prednisolone",
+   "B": "Timolol",
+   "C": "Acetazolamide",
+   "D": "Ciprofloxacin",
+   "E": "Low dose aspirin"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Active thyroid eye disease is an autoimmune inflammation, so systemic corticosteroids reduce orbital oedema and congestion. Timolol and acetazolamide lower intraocular pressure and do not reduce proptosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00618"
+  ],
+  "stem": "A 30-year-old woman has bilateral protrusion of the globes, conjunctival congestion and restricted ocular movements. Serum T3 and T4 are raised. Which treatment will NOT help her proptosis?",
+  "options": {
+   "A": "Oral acetazolamide",
+   "B": "Radiotherapy",
+   "C": "Intravenous prednisolone",
+   "D": "Surgical decompression",
+   "E": "Oral prednisolone"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Proptosis in thyroid eye disease is reduced by steroids (oral or IV), orbital radiotherapy or surgical decompression. Acetazolamide lowers intraocular pressure and has no effect on orbital volume.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00723"
+  ],
+  "stem": "A 55-year-old smoker with known thyrotoxicosis cannot close his eyelids completely. His eyes have been protruding increasingly over 2 months, and he has severe conjunctival congestion and bilateral proptosis. What is the treatment of choice?",
+  "options": {
+   "A": "Intravenous antibiotics alone",
+   "B": "Intravenous plus oral steroids",
+   "C": "Intravenous plus oral antibiotics",
+   "D": "Oral antibiotics only",
+   "E": "Oral steroids only"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Severe active thyroid eye disease with exposure is treated with pulsed IV methylprednisolone followed by oral steroids, which works better and with fewer side effects than oral steroids alone. Antibiotics have no role as this is not infective.",
+  "key_note": "One paper also had a pen mark on E (Oral steroids only); the handwritten key B is correct.",
+  "figure": ""
+ }
+]

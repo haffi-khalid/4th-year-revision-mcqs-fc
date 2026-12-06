@@ -1,0 +1,609 @@
+[
+ {
+  "cids": [
+   "C00807"
+  ],
+  "stem": "A patient came to the OPD with decreased vision. His vision was checked with a chart placed at 6 metres. What is the chart called?",
+  "options": {
+   "A": "Snellen's chart",
+   "B": "Ishihara chart",
+   "C": "Amsler grid",
+   "D": "Hess chart"
+  },
+  "answer": "A",
+  "explanation": "Distance visual acuity is tested with the Snellen chart at 6 metres, where light rays are effectively parallel. Ishihara tests colour vision, Amsler grid tests the central 10 degrees, and Hess chart plots ocular motility.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01340"
+  ],
+  "stem": "Keratic precipitates are best seen with:",
+  "options": {
+   "A": "Loupe",
+   "B": "Slit lamp",
+   "C": "Direct ophthalmoscope",
+   "D": "Keratometer",
+   "E": "Placido disc"
+  },
+  "answer": "B",
+  "explanation": "Keratic precipitates are small cellular deposits on the corneal endothelium, best seen on slit lamp biomicroscopy, which gives a magnified, stereoscopic optical section of the cornea.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01177"
+  ],
+  "stem": "You are evaluating a 70-year-old man in the OPD for cataract. The definitive test to distinguish the morphological type of cataract is:",
+  "options": {
+   "A": "Torch examination",
+   "B": "Direct ophthalmoscopy",
+   "C": "Distant direct ophthalmoscopy",
+   "D": "B-scan",
+   "E": "Slit lamp examination"
+  },
+  "answer": "E",
+  "explanation": "Slit lamp biomicroscopy with a dilated pupil shows the exact layer of lens opacity (nuclear, cortical, posterior subcapsular). Distant direct ophthalmoscopy only shows opacities against the red reflex.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01215"
+  ],
+  "stem": "An ophthalmologist is examining a patient with a slit lamp biomicroscope, a 90D lens and an applanation tonometer. All of the following examinations are possible EXCEPT:",
+  "options": {
+   "A": "Examination of macula",
+   "B": "Assessment of depth of anterior chamber",
+   "C": "Gonioscopy",
+   "D": "Intraocular pressure measurement",
+   "E": "Vitreous examination"
+  },
+  "answer": "C",
+  "explanation": "Gonioscopy needs a gonioscopy lens with a mirror or prism because the angle is hidden by total internal reflection at the cornea. The 90D lens shows the vitreous and macula, the slit beam assesses AC depth and the applanation tonometer measures IOP.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00339"
+  ],
+  "stem": "Which of the following instruments is used to examine the fundus of the eye when you see a direct (erect) image with a magnification of about 15X?",
+  "options": {
+   "A": "Retinoscope",
+   "B": "Direct ophthalmoscope",
+   "C": "Keratoscope",
+   "D": "Indirect ophthalmoscope",
+   "E": "Keratometer"
+  },
+  "answer": "B",
+  "explanation": "Direct ophthalmoscopy gives a virtual, erect image magnified about 15 times with a small field. Indirect ophthalmoscopy gives an inverted, less magnified (about 2 to 5X) image with a wide field; the retinoscope measures refraction, not the fundus.",
+  "key_note": "Two paper keys marked A (Retinoscope); correct is B: Jatoi describes direct ophthalmoscopy as giving an upright image magnified about 15 times.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01385"
+  ],
+  "stem": "To see the fundus of the eye, which of the following instruments is used?",
+  "options": {
+   "A": "Retinoscope",
+   "B": "Ophthalmoscope",
+   "C": "Keratometer",
+   "D": "Pachymeter",
+   "E": "Keratoscope"
+  },
+  "answer": "B",
+  "explanation": "The ophthalmoscope (direct or indirect) illuminates and views the retina and optic disc. Keratometer and keratoscope study the cornea, the pachymeter measures corneal thickness and the retinoscope assesses refraction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01383"
+  ],
+  "stem": "All of the following are used to examine the fundus EXCEPT:",
+  "options": {
+   "A": "Direct ophthalmoscope",
+   "B": "Indirect ophthalmoscope",
+   "C": "Slit lamp biomicroscope with Hruby lens",
+   "D": "Slit lamp biomicroscope with 90D lens",
+   "E": "Slit lamp biomicroscope with Goldmann goniolens"
+  },
+  "answer": "E",
+  "explanation": "The Hruby lens (a high minus lens of about -58.6D) and the 90D lens let the slit lamp view the fundus, as do direct and indirect ophthalmoscopes. A goniolens uses a mirror to view the anterior chamber angle, not the fundus.",
+  "key_note": "Paper key marked C (Hruby lens); correct is E: the Hruby lens is a recognised slit lamp fundus lens, whereas a goniolens is for viewing the angle.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00056"
+  ],
+  "stem": "A 66-year-old woman complains of difficulty in seeing the edges of stairs, especially in dim light. She is pseudophakic in both eyes and her visual acuity is 6/9. Which of the following tests is relevant to diagnose her condition?",
+  "options": {
+   "A": "Automated perimetry",
+   "B": "Biometry",
+   "C": "Distant direct ophthalmoscopy",
+   "D": "Retinoscopy"
+  },
+  "answer": "A",
+  "explanation": "Trouble with stair edges and dim light despite near-normal central acuity points to peripheral visual field loss, for example from glaucoma, which is documented by automated perimetry. Biometry is for IOL power before surgery and retinoscopy for refractive error.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00313"
+  ],
+  "stem": "A 70-year-old patient with high myopia gives a history of flashes, floaters and loss of the peripheral field of vision in the right eye. Which method of fundus examination is ideal to diagnose and assess the condition?",
+  "options": {
+   "A": "Distant direct ophthalmoscopy",
+   "B": "Gonioscopy",
+   "C": "Binocular indirect ophthalmoscopy",
+   "D": "Direct ophthalmoscopy",
+   "E": "Slit lamp examination"
+  },
+  "answer": "C",
+  "explanation": "Flashes, floaters and a field defect in a high myope suggest rhegmatogenous retinal detachment. Binocular indirect ophthalmoscopy gives a wide stereoscopic view out to the ora serrata (with scleral indentation) to find peripheral breaks; the direct ophthalmoscope only shows the posterior pole.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00703",
+   "C00205",
+   "C01193",
+   "C01194",
+   "C01391",
+   "C01392"
+  ],
+  "stem": "A myopic patient comes to the eye clinic with flashes and floaters in the right eye for one week. He has a mature cataract with no view of the retina. How can the posterior segment be assessed in such a case?",
+  "options": {
+   "A": "Indirect ophthalmoscopy",
+   "B": "B-scan ultrasonography",
+   "C": "Three mirror examination",
+   "D": "Fundus photography",
+   "E": "Direct ophthalmoscopy"
+  },
+  "answer": "B",
+  "explanation": "When the media are opaque (dense cataract, vitreous haemorrhage) light-based methods cannot see the retina, but sound waves pass through, so B-scan ultrasonography shows retinal detachment, tumours and vitreous pathology.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00712"
+  ],
+  "stem": "Which investigation is used to assess macular oedema in retinal vascular diseases?",
+  "options": {
+   "A": "Corneal topography",
+   "B": "Visual fields",
+   "C": "Optical coherence tomography",
+   "D": "Fluorescein angiography",
+   "E": "B-scan ultrasound"
+  },
+  "answer": "C",
+  "explanation": "OCT gives cross-sectional images of the retina and measures central macular thickness, so it is the standard test to detect and monitor macular oedema. FFA shows leakage but does not quantify retinal thickness.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01855",
+   "C00356"
+  ],
+  "stem": "A 65-year-old diabetic man complains of gradual, painless loss of vision in the right eye over several years. His visual acuity is reduced. Which one of the following is the next logical step in the assessment of this patient?",
+  "options": {
+   "A": "A-scan biometry",
+   "B": "Applanation tonometry",
+   "C": "Ophthalmoscopy",
+   "D": "Keratometry",
+   "E": "Visual field assessment"
+  },
+  "answer": "C",
+  "explanation": "Gradual painless visual loss in an elderly diabetic is most often due to cataract or diabetic retinopathy, and ophthalmoscopy (red reflex and fundus) distinguishes these. Biometry and keratometry come later, only once cataract surgery is planned.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00801"
+  ],
+  "stem": "The colour of fluorescein dye is:",
+  "options": {
+   "A": "Green",
+   "B": "Orange",
+   "C": "Red",
+   "D": "Blue"
+  },
+  "answer": "B",
+  "explanation": "Sodium fluorescein is an orange-yellow dye. It absorbs blue light (about 490 nm) and emits green fluorescence (about 530 nm), which is why stained areas look green under cobalt blue light.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00326"
+  ],
+  "stem": "Under cobalt blue light, a raw (de-epithelialised) corneal surface stained with fluorescein appears:",
+  "options": {
+   "A": "Blue",
+   "B": "Green",
+   "C": "Yellow",
+   "D": "Purple",
+   "E": "Violet"
+  },
+  "answer": "B",
+  "explanation": "Fluorescein pools in areas where epithelium is lost and, excited by cobalt blue light, fluoresces bright green; Jatoi notes that fluorescein absorbs blue light and emits green light. The dye itself is orange-yellow, which is the tempting distractor.",
+  "key_note": "Most paper keys marked Yellow (one printed garbled text); correct is B: an epithelial defect stains bright green with fluorescein.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01042",
+   "C00598",
+   "C00564"
+  ],
+  "stem": "Sodium fluorescein eye drops or strips are used to:",
+  "options": {
+   "A": "Confirm corneal ulcer",
+   "B": "Treat bacterial conjunctivitis",
+   "C": "Treat keratitis",
+   "D": "Treat allergic conjunctivitis",
+   "E": "Dilate pupil"
+  },
+  "answer": "A",
+  "explanation": "Fluorescein is a diagnostic dye with no therapeutic or mydriatic action; it stains areas of epithelial loss green, confirming a corneal ulcer or abrasion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01043"
+  ],
+  "stem": "Which of the following drops is used to confirm a corneal ulcer?",
+  "options": {
+   "A": "Atropine",
+   "B": "Gentamicin",
+   "C": "Benoxinate",
+   "D": "Fluorescein",
+   "E": "Chloramphenicol"
+  },
+  "answer": "D",
+  "explanation": "Fluorescein stains the ulcer bed green under cobalt blue light. Benoxinate is a topical anaesthetic, atropine a cycloplegic, and gentamicin and chloramphenicol are antibiotics used for treatment.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01044"
+  ],
+  "stem": "How will you confirm a dendritic ulcer?",
+  "options": {
+   "A": "Schirmer test",
+   "B": "Fluorescein staining test",
+   "C": "Applanation tonometry",
+   "D": "Gonioscopy",
+   "E": "Tear break-up time"
+  },
+  "answer": "B",
+  "explanation": "The herpes simplex dendritic ulcer shows as a branching line with terminal bulbs when stained with fluorescein (the edges also take up rose bengal). Schirmer and TBUT are dry eye tests.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01084",
+   "C01063"
+  ],
+  "stem": "A young boy presents to the emergency department with watering and photophobia in the right eye after he scratched it with his fingernail while rubbing it. Which test is appropriate?",
+  "options": {
+   "A": "Schirmer test",
+   "B": "Tear film break-up time",
+   "C": "Fluorescein staining of the cornea",
+   "D": "Applanation tonometry",
+   "E": "Fluorescein dye disappearance test"
+  },
+  "answer": "C",
+  "explanation": "A fingernail injury typically causes a corneal abrasion, which is shown by fluorescein staining under cobalt blue light. The dye disappearance test checks lacrimal drainage and Schirmer and TBUT test tear secretion and stability.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01041"
+  ],
+  "stem": "Curvature of the cornea is measured by:",
+  "options": {
+   "A": "Placido disc",
+   "B": "Pachymeter",
+   "C": "Keratometer",
+   "D": "Keratoscope",
+   "E": "Slit lamp"
+  },
+  "answer": "C",
+  "explanation": "The keratometer (ophthalmometer) measures the radius of curvature, and hence power, of the central anterior cornea. The pachymeter measures corneal thickness and the Placido disc (keratoscope) only gives a qualitative picture of surface regularity.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01039"
+  ],
+  "stem": "The Placido disc (keratoscope) is used to examine which feature of the cornea?",
+  "options": {
+   "A": "Endothelium",
+   "B": "Regularity of the anterior surface",
+   "C": "Curvature (keratometric power)",
+   "D": "Size",
+   "E": "Thickness"
+  },
+  "answer": "B",
+  "explanation": "Concentric rings reflected from the Placido disc show whether the anterior corneal surface is regular; distorted rings indicate irregular astigmatism or keratoconus. Quantitative curvature is measured by the keratometer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00517",
+   "C00338",
+   "C01196"
+  ],
+  "stem": "The axial length of the eye may be measured by:",
+  "options": {
+   "A": "Keratometry",
+   "B": "Exophthalmometry",
+   "C": "Ophthalmoscopy",
+   "D": "A-scan ultrasound",
+   "E": "Calipers"
+  },
+  "answer": "D",
+  "explanation": "A-scan ultrasound (or optical biometry) measures the axial length of the globe from the cornea to the retina, which is needed with keratometry to calculate IOL power. Exophthalmometry measures proptosis, not globe length.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01160"
+  ],
+  "stem": "The measurement of axial length and corneal power before cataract surgery is called:",
+  "options": {
+   "A": "Tonometry",
+   "B": "Biometry",
+   "C": "Keratometry",
+   "D": "Perimetry",
+   "E": "Exophthalmometry"
+  },
+  "answer": "B",
+  "explanation": "Biometry combines axial length (A-scan or optical) and keratometry readings in a formula such as SRK to calculate the IOL power. Keratometry alone measures only corneal power.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01189"
+  ],
+  "stem": "In biometry:",
+  "options": {
+   "A": "Thickness of cornea is measured",
+   "B": "Intraocular lens power is calculated",
+   "C": "Refraction is done",
+   "D": "Intraocular pressure is measured",
+   "E": "General anaesthesia is required"
+  },
+  "answer": "B",
+  "explanation": "The purpose of biometry is to calculate the power of the intraocular lens to be implanted from the axial length and corneal curvature. It is done under topical anaesthesia, or none for optical biometry.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01285",
+   "C00766"
+  ],
+  "stem": "The best (gold standard) instrument to measure IOP is:",
+  "options": {
+   "A": "Digital tonometry",
+   "B": "Schiotz tonometry",
+   "C": "Non-contact tonometry",
+   "D": "Pulse air tonometry",
+   "E": "Goldmann applanation tonometry"
+  },
+  "answer": "E",
+  "explanation": "Goldmann applanation tonometry is the gold standard because it is little affected by ocular rigidity, unlike Schiotz indentation tonometry. Digital tonometry is only a rough estimate and air-puff tonometers are screening tools.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01287",
+   "C01261"
+  ],
+  "stem": "The Goldmann applanation tonometer is used to measure:",
+  "options": {
+   "A": "Curvature of anterior corneal surface",
+   "B": "Curvature of posterior corneal surface",
+   "C": "Intraocular pressure",
+   "D": "Axial length of the eye",
+   "E": "Corneal thickness"
+  },
+  "answer": "C",
+  "explanation": "The applanation tonometer measures IOP by the force needed to flatten a fixed area (3.06 mm diameter) of the central cornea (Imbert-Fick principle).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01219"
+  ],
+  "stem": "Before applanation tonometry, which one of the following eye drops is instilled first?",
+  "options": {
+   "A": "Anti-inflammatory eye drops",
+   "B": "Antibiotic eye drops",
+   "C": "Fluorescein eye drops",
+   "D": "Proparacaine eye drops",
+   "E": "5% povidone iodine"
+  },
+  "answer": "D",
+  "explanation": "Applanation is a contact procedure, so the cornea is first anaesthetised with a topical anaesthetic such as proparacaine; fluorescein is then added to see the tear meniscus mires.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00767"
+  ],
+  "stem": "The dye used for staining the cornea while measuring the IOP by the applanation method is:",
+  "options": {
+   "A": "Fluorescein",
+   "B": "Rose bengal",
+   "C": "Lissamine green",
+   "D": "Trypan blue"
+  },
+  "answer": "A",
+  "explanation": "Fluorescein in the tear film makes the two semicircular mires visible as green rings under cobalt blue light, so the end point can be read. Trypan blue stains the anterior capsule in cataract surgery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01190"
+  ],
+  "stem": "Fluorescein dye is used in which one of the following?",
+  "options": {
+   "A": "Phacoemulsification",
+   "B": "YAG capsulotomy",
+   "C": "Direct ophthalmoscopy",
+   "D": "Biometry",
+   "E": "Tonometry"
+  },
+  "answer": "E",
+  "explanation": "Fluorescein is needed in Goldmann applanation tonometry to see the green semicircles whose inner edges are aligned to read the IOP.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01342",
+   "C01157",
+   "C01292"
+  ],
+  "stem": "The angle of the anterior chamber can be visualised by which method?",
+  "options": {
+   "A": "Tonometry",
+   "B": "Gonioscopy",
+   "C": "Ophthalmoscopy",
+   "D": "Corneal topography",
+   "E": "Specular microscopy"
+  },
+  "answer": "B",
+  "explanation": "Light from the angle undergoes total internal reflection at the cornea, so a gonioscopy lens with a mirror or prism is needed to see angle structures. Specular microscopy images the endothelium.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01749"
+  ],
+  "stem": "The angle of the anterior chamber can be assessed by which instrument?",
+  "options": {
+   "A": "Direct ophthalmoscope",
+   "B": "Goldmann three mirror lens",
+   "C": "Retinoscope",
+   "D": "High condensing lens on slit lamp",
+   "E": "B-scan ultrasound"
+  },
+  "answer": "B",
+  "explanation": "The Goldmann three mirror lens has a semicircular gonio mirror for the angle, as well as mirrors for the peripheral retina and a central lens for the posterior pole. A condensing lens such as 90D on the slit lamp shows the fundus, not the angle.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01220"
+  ],
+  "stem": "If a patient presents with angle closure glaucoma, how will you confirm the diagnosis?",
+  "options": {
+   "A": "Perimetry",
+   "B": "Gonioscopy",
+   "C": "Fundoscopy",
+   "D": "Torch examination of the eye",
+   "E": "Fundus fluorescein angiography"
+  },
+  "answer": "B",
+  "explanation": "Gonioscopy directly shows whether the angle is open or closed and is the defining test for angle closure. Perimetry and fundoscopy show glaucomatous damage but not the mechanism.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01216"
+  ],
+  "stem": "All of the following are important screening tests for glaucoma EXCEPT:",
+  "options": {
+   "A": "Optic disc examination",
+   "B": "Measurement of intraocular pressure",
+   "C": "Anterior chamber depth evaluation",
+   "D": "Visual field evaluation",
+   "E": "Macular function test"
+  },
+  "answer": "E",
+  "explanation": "Glaucoma screening relies on IOP, optic disc cupping, visual fields and anterior chamber depth or angle assessment. Macular function tests assess central retinal disease, not glaucoma.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01217"
+  ],
+  "stem": "To diagnose glaucoma, which of the following tests would be necessary?",
+  "options": {
+   "A": "Keratometry",
+   "B": "Biometry",
+   "C": "Tonometry",
+   "D": "Retinoscopy",
+   "E": "B-scan"
+  },
+  "answer": "C",
+  "explanation": "Tonometry measures the intraocular pressure, the main risk factor in glaucoma, and is part of every glaucoma work-up. The other tests measure corneal power, IOL power, refraction or posterior segment structure.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01218"
+  ],
+  "stem": "A patient with suspected glaucoma is found to have an IOP of 40 mmHg on applanation tonometry. Which further examination would you request to assess for glaucomatous visual field defects?",
+  "options": {
+   "A": "Keratometry",
+   "B": "A-scan",
+   "C": "Perimetry",
+   "D": "Gonioscopy",
+   "E": "B-scan"
+  },
+  "answer": "C",
+  "explanation": "Perimetry maps and documents glaucomatous field loss such as arcuate scotomas and nasal steps, and is used for follow-up. Gonioscopy classifies the angle but does not assess the field.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01481",
+   "C01444"
+  ],
+  "stem": "The clinical investigation of measuring the visual field for assessing nerve damage is called:",
+  "options": {
+   "A": "Tonometry",
+   "B": "Perimetry",
+   "C": "Keratoplasty",
+   "D": "Topography",
+   "E": "B-scan ultrasonography"
+  },
+  "answer": "B",
+  "explanation": "Perimetry (for example Humphrey or Goldmann) measures the extent and sensitivity of the visual field, showing damage anywhere from the retina and optic nerve to the visual cortex.",
+  "key_note": "",
+  "figure": ""
+ }
+]

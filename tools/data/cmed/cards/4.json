@@ -1,0 +1,2020 @@
+[
+ {
+  "id": "4-f1",
+  "f": "Which term covers any infection acquired during a hospital stay that was not present or incubating at admission?",
+  "a": "Nosocomial (hospital acquired) infection",
+  "w": "It is a new disorder acquired during treatment and stay in hospital or a chronic care facility.",
+  "h": "Nosocomial = Nosocomium, the hospital.",
+  "x": "If the stem names a procedure (endoscopy, transfusion) as the cause, the best answer is iatrogenic, not nosocomial.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.358",
+  "covers": [
+   "4-1"
+  ]
+ },
+ {
+  "id": "4-f83",
+  "covers": [
+   "4-2"
+  ],
+  "f": "Hepatitis B following an endoscopy is which type of infection?",
+  "a": "Iatrogenic infection.",
+  "w": "Iatrogenic disease is any harm resulting from a preventive, diagnostic or therapeutic procedure by a health professional.",
+  "h": "",
+  "x": "Nosocomial is the broader term; when a procedure is named as the cause, choose iatrogenic.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.53"
+ },
+ {
+  "id": "4-f2",
+  "f": "What is the commonest hospital acquired (nosocomial) infection overall, and its main cause?",
+  "a": "Urinary tract infection, mostly due to urinary catheterisation.",
+  "w": "UTI makes up about one third of hospital acquired infections, and catheters cause most of them.",
+  "h": "Catheter = UTI, Ventilator = pneumonia.",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.358",
+  "covers": [
+   "4-159"
+  ]
+ },
+ {
+  "id": "4-f84",
+  "covers": [
+   "4-3"
+  ],
+  "f": "What is the most common hospital acquired infection in a patient on a ventilator?",
+  "a": "Pneumonia (ventilator associated pneumonia).",
+  "w": "The tube bypasses airway defences, so pneumonia leads in ventilated ICU patients.",
+  "h": "",
+  "x": "UTI is commonest overall, not in a ventilated patient.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.358"
+ },
+ {
+  "id": "4-f3",
+  "f": "Which organism is a classic multidrug resistant cause of hospital acquired pneumonia?",
+  "a": "Pseudomonas aeruginosa",
+  "w": "It thrives in moist hospital environments and ventilator circuits and is often resistant to many antibiotics.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-160"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f4",
+  "f": "What is the single most effective way to prevent nosocomial infection?",
+  "a": "Hand washing.",
+  "w": "Health workers' hands are the commonest vehicle of cross infection between patients.",
+  "x": "Antibiotics are not the answer; their misuse breeds resistant hospital strains.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-4"
+  ],
+  "h": ""
+ },
+ {
+  "id": "4-f85",
+  "covers": [
+   "4-5"
+  ],
+  "f": "What is best hand hygiene practice when hands are not visibly soiled and soap is not at hand?",
+  "a": "An alcohol hand rub with at least 60% alcohol.",
+  "w": "At 60% or more alcohol, rubs kill most pathogens quickly.",
+  "h": "",
+  "x": "Water alone or low alcohol products are not enough.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f5",
+  "f": "Which hospital committee sets and monitors policy on hospital acquired infections?",
+  "a": "Infection control committee",
+  "w": "It frames prevention policy, runs surveillance and audits compliance with infection control practices.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-161"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f6",
+  "f": "For which persons are hospital isolation rooms reserved?",
+  "a": "Infectious persons (cases of communicable disease).",
+  "w": "Isolation separates the sick from the healthy for the period of communicability.",
+  "h": "Isolation = the sick; quarantine = the exposed well.",
+  "x": "Healthy exposed contacts are quarantined, not isolated.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.56",
+  "covers": [
+   "4-6"
+  ]
+ },
+ {
+  "id": "4-f86",
+  "covers": [
+   "4-7"
+  ],
+  "f": "Which droplet spread disease in the list (diphtheria) clearly requires isolation of the patient?",
+  "a": "Diphtheria.",
+  "w": "Cases are isolated until two consecutive nose and throat cultures are negative.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f7",
+  "f": "What is restriction of the activities of a healthy exposed contact for the longest incubation period called?",
+  "a": "Quarantine.",
+  "w": "Quarantine applies to well persons who may be incubating the disease; isolation is for cases.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.56",
+  "covers": [
+   "4-8"
+  ]
+ },
+ {
+  "id": "4-f87",
+  "covers": [
+   "4-9"
+  ],
+  "f": "For which disease was quarantine first applied?",
+  "a": "Plague.",
+  "w": "Ships were held for forty days (quaranta giorni) in 14th century Venice and Ragusa during plague epidemics.",
+  "h": "Quarantine = 40 days = plague ships.",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f8",
+  "f": "Which process destroys all microbial life, including spores?",
+  "a": "Sterilization.",
+  "w": "Sterilization kills spores too, unlike disinfection.",
+  "x": "Disinfection and antisepsis do not reliably kill spores.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-10"
+  ],
+  "h": ""
+ },
+ {
+  "id": "4-f88",
+  "covers": [
+   "4-164"
+  ],
+  "f": "What temperature and time are used for sterilisation in a hot air oven?",
+  "a": "160 to 180 C for one hour.",
+  "w": "Dry heat at this level kills spores; it is used for glassware and metal instruments.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.389"
+ },
+ {
+  "id": "4-f9",
+  "f": "What is a substance applied to living tissue to stop microbial growth called?",
+  "a": "Antiseptic",
+  "w": "Antiseptics are used on skin and wounds. A disinfectant is for inanimate objects.",
+  "h": "Anti-septic on the body, dis-infectant on things.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-11"
+  ],
+  "x": ""
+ },
+ {
+  "id": "4-f10",
+  "f": "A school child's healthy brother is kept away from school during the mumps incubation period. Which kind of carrier could he be?",
+  "a": "Incubatory carrier",
+  "w": "An incubatory carrier sheds the agent during the incubation period before symptoms, as in mumps, measles and polio.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.54",
+  "covers": [
+   "4-12"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f11",
+  "f": "Which common disease in the list is a zoonosis: anthrax, typhoid, cholera or tetanus?",
+  "a": "Anthrax",
+  "w": "Zoonoses are naturally transmitted from vertebrate animals to man, for example anthrax, rabies, plague and hydatid disease.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.53",
+  "covers": [
+   "4-13"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f12",
+  "f": "What is the secondary attack rate of measles among susceptible household contacts?",
+  "a": "Over 80%.",
+  "w": "Measles is one of the most infectious diseases, spread by droplets and droplet nuclei.",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-14"
+  ],
+  "h": ""
+ },
+ {
+  "id": "4-f89",
+  "covers": [
+   "4-15"
+  ],
+  "f": "At what age does measles mostly occur in developing countries?",
+  "a": "6 months to 3 years.",
+  "w": "Maternal antibody wanes after about 6 months, leaving young children exposed.",
+  "h": "",
+  "x": "In developed countries it shifts to older children.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f13",
+  "f": "Which sign, small bluish white spots on a red base opposite the molars, is diagnostic of measles, and in which stage does it appear?",
+  "a": "Koplik's spots, in the pre-eruptive (prodromal) stage.",
+  "w": "They appear a day or two before the rash, alongside fever, coryza and conjunctivitis.",
+  "h": "Koplik before the rash.",
+  "x": "They are not seen after the rash is established.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.76",
+  "covers": [
+   "4-16",
+   "4-92"
+  ]
+ },
+ {
+  "id": "4-f14",
+  "f": "How is measles best prevented in a community with many cases?",
+  "a": "Vaccination with live attenuated measles vaccine.",
+  "w": "The vaccine gives long lasting immunity and can protect contacts if given within 3 days of exposure.",
+  "h": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.77",
+  "covers": [
+   "4-17"
+  ],
+  "x": ""
+ },
+ {
+  "id": "4-f90",
+  "covers": [
+   "4-94"
+  ],
+  "f": "What is the WHO strategy for measles elimination called?",
+  "a": "Catch up, keep up and follow up.",
+  "w": "Catch up is a one time wide age campaign, keep up is high routine coverage, follow up is periodic campaigns for new susceptible children.",
+  "h": "Catch, Keep, Follow.",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f15",
+  "f": "Which supplement is given to all measles cases in areas with high case fatality?",
+  "a": "Vitamin A",
+  "w": "Measles depletes vitamin A, and supplementation lowers complications such as blindness and death.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-18"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f16",
+  "f": "For how long should a child with measles be isolated after the rash appears?",
+  "a": "About one week",
+  "w": "Excel advises isolation for 7 days after the rash appears; the child is infectious until a few days after rash onset.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.77",
+  "covers": [
+   "4-93"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f17",
+  "f": "In which months of pregnancy does rubella cause the most congenital malformations?",
+  "a": "The first trimester, especially the 1st and 2nd months.",
+  "w": "The earlier the infection, the more severe and frequent the damage; risk falls sharply after about 16 weeks.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-97"
+  ]
+ },
+ {
+  "id": "4-f91",
+  "covers": [
+   "4-96"
+  ],
+  "f": "A newborn has cataract, deafness and patent ductus arteriosus. Which maternal infection, and when?",
+  "a": "Rubella in the first trimester (congenital rubella syndrome).",
+  "w": "This is the classic triad of congenital rubella.",
+  "h": "Gregg: eyes, ears, heart.",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f92",
+  "covers": [
+   "4-95"
+  ],
+  "f": "A woman 8 weeks pregnant is exposed to a child with a rash that began behind the ears. Which disease poses the greatest fetal risk?",
+  "a": "Rubella.",
+  "w": "Rubella in early pregnancy can cause congenital rubella syndrome.",
+  "h": "",
+  "x": "Do not choose measles just because the rash starts behind the ears.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f18",
+  "f": "From roughly which week of pregnancy does rubella carry no major risk of congenital malformation?",
+  "a": "About the 20th week onward",
+  "w": "Major defects arise with infection in early gestation, so counselling at 20 weeks and later reassures about malformations.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-19"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f19",
+  "f": "Which childhood disease has a 'dew drop on a rose petal' rash that starts on the trunk and spreads to the limbs?",
+  "a": "Chickenpox.",
+  "w": "The vesicular rash is centripetal, denser on the trunk than on the limbs, with lesions at different stages.",
+  "h": "Chickenpox is centripetal; smallpox centrifugal.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-20"
+  ],
+  "x": ""
+ },
+ {
+  "id": "4-f93",
+  "covers": [
+   "4-21"
+  ],
+  "f": "A boy in a school hostel develops chickenpox. What is the best step?",
+  "a": "Isolate the boy until all lesions have crusted (about 6 days after the rash).",
+  "w": "Chickenpox spreads by droplets and droplet nuclei until the lesions crust.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f20",
+  "f": "Which prophylaxis is given within 72 hours to an immunosuppressed child exposed to chickenpox?",
+  "a": "Varicella zoster immunoglobulin (VZIG)",
+  "w": "Passive immunity is used because live varicella vaccine is not safe in immunosuppressed people.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-99"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f21",
+  "f": "Which glands does mumps mainly affect?",
+  "a": "The parotid glands.",
+  "w": "Painful swelling below and behind the angle of the jaw lifts the ear lobe.",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-22",
+   "4-23"
+  ],
+  "h": ""
+ },
+ {
+  "id": "4-f94",
+  "covers": [
+   "4-98"
+  ],
+  "f": "What is the most common complication of mumps in a post pubertal male?",
+  "a": "Orchitis.",
+  "w": "It occurs in about 20 to 30% of post pubertal males and is usually unilateral.",
+  "h": "",
+  "x": "Meningitis is the commonest CNS complication, not the commonest in adult men.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f22",
+  "f": "Influenza virus belongs to which virus family?",
+  "a": "Orthomyxovirus.",
+  "w": "Its segmented RNA genome allows antigenic shift and drift.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-24"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f95",
+  "covers": [
+   "4-25"
+  ],
+  "f": "Which influenza strain caused the 2009 swine flu pandemic?",
+  "a": "Influenza A H1N1.",
+  "w": "H5N1 and H7N9 are avian influenza strains.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f23",
+  "f": "What is the most common complication of influenza?",
+  "a": "Pneumonia.",
+  "w": "It may be primary viral or secondary bacterial pneumonia.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-26"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f96",
+  "covers": [
+   "4-27"
+  ],
+  "f": "Which organism classically causes bronchopneumonia secondary to influenza?",
+  "a": "Staphylococcus aureus.",
+  "w": "It is the classic secondary bacterial invader after influenza damages the airway.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f24",
+  "f": "Which virus causes SARS?",
+  "a": "A coronavirus (SARS-CoV).",
+  "w": "SARS spread by droplets and close contact in 2002 to 2003.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-28"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f97",
+  "covers": [
+   "4-104"
+  ],
+  "f": "What is the most important public health measure for a suspected SARS case?",
+  "a": "Isolation of cases and quarantine of their close contacts.",
+  "w": "There was no vaccine or specific antiviral, so breaking droplet and contact spread was the strategy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f25",
+  "f": "Which disease causes a greyish adherent membrane on the tonsil that bleeds on removal, with cervical nodes?",
+  "a": "Diphtheria.",
+  "w": "The exotoxin forms a pseudomembrane that cannot be wiped away; severe cases give a bull neck.",
+  "h": "",
+  "x": "A follicular tonsillitis exudate wipes off easily.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.67",
+  "covers": [
+   "4-29"
+  ]
+ },
+ {
+  "id": "4-f98",
+  "covers": [
+   "4-101"
+  ],
+  "f": "How many consecutive negative nose and throat cultures, 24 hours apart, declare a diphtheria patient non-infectious?",
+  "a": "Two.",
+  "w": "Isolation continues until two consecutive cultures are negative.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f99",
+  "covers": [
+   "4-163"
+  ],
+  "f": "A positive Schick test shows susceptibility to which disease?",
+  "a": "Diphtheria.",
+  "w": "The test injects a small dose of diphtheria toxin; a red flush means no protective antitoxin.",
+  "h": "Schick positive = susceptible.",
+  "x": "Positive Schick means susceptible, not immune.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.67"
+ },
+ {
+  "id": "4-f26",
+  "f": "A pilgrim back from Hajj has fever, headache, vomiting and neck stiffness. What is the likely diagnosis?",
+  "a": "Meningococcal meningitis.",
+  "w": "Mass gatherings such as Hajj favour droplet spread of meningococci.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-30"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f100",
+  "covers": [
+   "4-162"
+  ],
+  "f": "What is the approximate case fatality of typical untreated meningococcal meningitis?",
+  "a": "About 80%.",
+  "w": "Prompt antibiotic treatment brings it down to about 10%.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f27",
+  "f": "Which disease is most likely in a family of 12 in a two room slum house?",
+  "a": "Tuberculosis",
+  "w": "Overcrowding and poor ventilation favour airborne spread from an open case.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-31"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f28",
+  "f": "Which test best measures the prevalence of TB infection in a community?",
+  "a": "Tuberculin (Mantoux) test.",
+  "w": "A positive tuberculin test shows infection, including latent infection, not necessarily disease.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-32"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f101",
+  "covers": [
+   "4-33"
+  ],
+  "f": "The number of people with sputum positive for tubercle bacilli indicates what?",
+  "a": "Prevalence of the disease.",
+  "w": "Sputum positive counts give the infectious pool at a point in time.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f29",
+  "f": "At what induration is a Mantoux test positive in a healthy adult?",
+  "a": "10 mm or more",
+  "w": "5 mm is the cut off only in HIV positive or severely immunocompromised people.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-34"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f30",
+  "f": "What is the main cause of drug resistant TB, and why must the full course be completed?",
+  "a": "Incomplete, inadequate and irregular treatment. To stop relapse and resistance.",
+  "w": "Stopping early leaves persisting bacilli and selects resistant mutants, hence supervised DOTS.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-35",
+   "4-108"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f31",
+  "f": "Which anti-TB drug turns urine orange?",
+  "a": "Rifampicin",
+  "w": "Harmless, but warn the patient. Ethambutol causes optic neuritis; isoniazid causes neuropathy.",
+  "h": "Rifampicin = red/orange.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-36"
+  ],
+  "x": ""
+ },
+ {
+  "id": "4-f32",
+  "f": "What is the commonest mode of transmission of tuberculosis?",
+  "a": "Droplet infection (droplet nuclei).",
+  "w": "An open case coughs out droplet nuclei that stay airborne and are inhaled.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.55",
+  "covers": [
+   "4-105"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f102",
+  "covers": [
+   "4-106"
+  ],
+  "f": "In a person with latent TB infection, which condition carries the greatest risk of progression to active TB?",
+  "a": "HIV infection.",
+  "w": "HIV destroys CD4 cells and drives reactivation of latent TB.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f33",
+  "f": "What is the best strategy recommended by WHO for control of pulmonary tuberculosis?",
+  "a": "Early case detection and prompt treatment (DOTS).",
+  "w": "Treating infectious cases quickly removes the source of infection.",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-107"
+  ],
+  "h": ""
+ },
+ {
+  "id": "4-f103",
+  "covers": [
+   "4-58"
+  ],
+  "f": "What is the best strategy recommended by WHO for the control of malaria?",
+  "a": "Early case detection and prompt treatment.",
+  "w": "Treating cases quickly reduces deaths and removes the source of infection for mosquitoes.",
+  "h": "",
+  "x": "If the question asks for the best method or personal protection in endemic areas, the answer is insecticide treated nets.",
+  "c": "Another item keys insecticide treated bed nets as the best WHO method in endemic areas; read the wording.",
+  "r": ""
+ },
+ {
+  "id": "4-f104",
+  "covers": [
+   "4-170",
+   "4-59",
+   "4-144"
+  ],
+  "f": "What is the most effective personal protection against malaria in endemic areas?",
+  "a": "Insecticide (pyrethroid) treated bed nets.",
+  "w": "They block and kill night biting Anopheles and are cheap and practical, even in refugee camps.",
+  "h": "",
+  "x": "Mass chemoprophylaxis and fogging alone are not the best answers.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f34",
+  "f": "MDR TB is resistance to at least which two drugs?",
+  "a": "Rifampicin and isoniazid",
+  "w": "These are the two most powerful first line drugs.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-109"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f35",
+  "f": "Which rapid test is WHO endorsed as first test in suspected MDR TB or HIV associated TB?",
+  "a": "GeneXpert MTB/RIF",
+  "w": "A cartridge PCR that detects TB and rifampicin resistance within about 2 hours.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-166"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f36",
+  "f": "Where does poliovirus multiply in the body?",
+  "a": "In the intestinal (and pharyngeal) cells.",
+  "w": "It multiplies in the gut lining and is shed in stool for weeks.",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-37"
+  ],
+  "h": ""
+ },
+ {
+  "id": "4-f105",
+  "covers": [
+   "4-167"
+  ],
+  "f": "How is polio transmitted?",
+  "a": "Mainly faeco-oral, with droplet spread early in infection.",
+  "w": "Virus is shed in the throat for about a week and in stool for weeks.",
+  "h": "",
+  "x": "Polio is not mainly a droplet disease.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f37",
+  "f": "Which of these is NOT mainly spread by droplets: chickenpox, measles, mumps, polio?",
+  "a": "Poliomyelitis",
+  "w": "Polio is mainly faeco-oral; pharyngeal spread occurs only early.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-100"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f38",
+  "f": "What is the main reservoir keeping polio going in Pakistan?",
+  "a": "Subclinical (inapparent) cases.",
+  "w": "Man is the only reservoir, and silent infections shed virus without being noticed.",
+  "h": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-38"
+  ],
+  "x": ""
+ },
+ {
+  "id": "4-f106",
+  "covers": [
+   "4-110"
+  ],
+  "f": "In children, about how many subclinical polio infections occur for every clinical case?",
+  "a": "About 1000.",
+  "w": "In adults the ratio is about 75 to 1; the hidden infections form the submerged iceberg.",
+  "h": "Iceberg: 1000 submerged.",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f39",
+  "f": "Which factor is NOT a reason polio is eradicable?",
+  "a": "Host susceptibility",
+  "w": "Eradicable because man is the only reservoir, there is no long term carrier and the virus survives briefly outside, with a good vaccine.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-39"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f40",
+  "f": "A child in a community has confirmed polio. What is the most important step to prevent spread?",
+  "a": "A mass (mop up) polio vaccination campaign.",
+  "w": "One paralytic case means many silent infections around it.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-40"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f107",
+  "covers": [
+   "4-111"
+  ],
+  "f": "A 2 year old in a polio endemic area develops acute flaccid paralysis. What is the immediate step?",
+  "a": "Collect stool samples for virological testing.",
+  "w": "Two stool samples, 24 to 48 hours apart, within 14 days of onset.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f108",
+  "covers": [
+   "4-112"
+  ],
+  "f": "What is the most effective polio eradication strategy in a high risk area with low coverage?",
+  "a": "Repeated mass OPV campaigns with AFP surveillance.",
+  "w": "Campaigns raise immunity quickly and surveillance finds any remaining transmission.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f41",
+  "f": "What is the commonest cause of diarrhoea in infants and young children?",
+  "a": "Rotavirus",
+  "w": "Vomiting, watery diarrhoea and low fever in a child under 2 years is rotavirus until proven otherwise.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-41",
+   "4-42"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f42",
+  "f": "What is the estimated fluid deficit in severe dehydration?",
+  "a": "About 100 ml/kg.",
+  "w": "Severe dehydration means a loss of over 10% of body weight.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-43"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f109",
+  "covers": [
+   "4-118"
+  ],
+  "f": "A man with rice water diarrhoea is lethargic with sunken eyes and a weak pulse. What is the immediate treatment?",
+  "a": "Start IV fluids (Ringer lactate) and monitor.",
+  "w": "This is severe dehydration (Plan C), which needs rapid IV rehydration.",
+  "h": "",
+  "x": "ORS alone is not enough when the patient is lethargic with a weak pulse.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f43",
+  "f": "What is the most important measure to contain a cholera epidemic?",
+  "a": "Safe water supply and sanitation.",
+  "w": "Cholera spreads through faecally contaminated water and food.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-44"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f110",
+  "covers": [
+   "4-45"
+  ],
+  "f": "Where did Vibrio cholerae O139 first appear?",
+  "a": "India (Chennai/Madras), in 1992.",
+  "w": "It was the first non O1 strain to cause epidemic cholera.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f111",
+  "covers": [
+   "4-117"
+  ],
+  "f": "How does cholera toxin cause watery diarrhoea?",
+  "a": "It raises cAMP in intestinal cells, causing chloride and water secretion.",
+  "w": "The result is painless rice water stools.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f44",
+  "f": "What is the most critical public health measure against spread of enteric fever?",
+  "a": "Improving water supply and sanitation.",
+  "w": "Typhoid is water and food borne, spread by the faeco-oral route.",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-46"
+  ],
+  "h": ""
+ },
+ {
+  "id": "4-f112",
+  "covers": [
+   "4-121"
+  ],
+  "f": "What is the most common cause of enteric fever?",
+  "a": "Salmonella Typhi.",
+  "w": "Paratyphi A and B cause milder paratyphoid fever.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f113",
+  "covers": [
+   "4-47"
+  ],
+  "f": "Chronic typhoid carriers excrete bacilli for more than how long after the attack?",
+  "a": "12 months (one year).",
+  "w": "Chronic carriers usually harbour the organism in the gall bladder.",
+  "h": "",
+  "x": "Convalescent carriers excrete for less than a year.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f114",
+  "covers": [
+   "4-122"
+  ],
+  "f": "Intestinal bleeding in the third week of typhoid is due to what?",
+  "a": "Ulceration of Peyer's patches in the ileum.",
+  "w": "Necrosis of the lymphoid patches can cause bleeding or perforation.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f115",
+  "covers": [
+   "4-123"
+  ],
+  "f": "How long is a typhoid patient kept in isolation?",
+  "a": "Until three consecutive stool cultures are negative.",
+  "w": "This confirms he is no longer shedding bacilli.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f45",
+  "f": "How long is a shigellosis food handler excluded?",
+  "a": "Until two consecutive stool cultures are negative",
+  "w": "Cultures at least 24 hours apart and 48 hours after stopping antibiotics.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-48"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f46",
+  "f": "What is the incubation period of hepatitis A?",
+  "a": "15 to 45 days.",
+  "w": "It is usually about 25 to 30 days.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-49"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f116",
+  "covers": [
+   "4-50",
+   "4-113"
+  ],
+  "f": "What is the route of spread of hepatitis A?",
+  "a": "Faeco-oral; it is mainly a water borne disease.",
+  "w": "Contaminated water and food, such as a school canteen, spread it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f117",
+  "covers": [
+   "4-114"
+  ],
+  "f": "Which hepatitis infects about 90% of children before 10 years of age in places with poor sanitation?",
+  "a": "Hepatitis A.",
+  "w": "Childhood infection is usually mild and gives lifelong immunity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f47",
+  "f": "How is hepatitis A prevented among children in an urban slum?",
+  "a": "Proper disposal of human excreta (with safe water).",
+  "w": "It is a faeco-oral virus, so sanitation breaks the chain.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-51"
+  ],
+  "x": "Disposable syringes and antibiotics do not help.",
+  "h": ""
+ },
+ {
+  "id": "4-f118",
+  "covers": [
+   "4-115"
+  ],
+  "f": "What is the first step in managing a hepatitis A outbreak after a festival?",
+  "a": "Investigate the source and improve water and food hygiene.",
+  "w": "Finding and removing the common source stops further cases.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f48",
+  "f": "Which hepatitis is lethal in pregnancy?",
+  "a": "Hepatitis E",
+  "w": "About 20% case fatality in the third trimester from fulminant hepatitis.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-52"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f49",
+  "f": "Which index best measures the endemicity of malaria in a community?",
+  "a": "Spleen rate.",
+  "w": "It is the percentage of children aged 2 to 10 years with an enlarged spleen; adults are excluded.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.74",
+  "covers": [
+   "4-53"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f119",
+  "covers": [
+   "4-54"
+  ],
+  "f": "Fever with rigors and ring forms of a protozoon on the blood film: what is the diagnosis?",
+  "a": "Malaria.",
+  "w": "Ring forms are the early trophozoites of Plasmodium in red cells.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f120",
+  "covers": [
+   "4-55"
+  ],
+  "f": "What is the gold standard test for diagnosing malaria?",
+  "a": "Blood smear microscopy (Giemsa stained thick and thin films).",
+  "w": "Thick films detect parasites and thin films identify the species.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f50",
+  "f": "Which malaria parasite causes blackwater fever and what is the mechanism?",
+  "a": "P. falciparum. Massive intravascular haemolysis with haemoglobinuria.",
+  "w": "Often linked with quinine use or G6PD deficiency.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-56",
+   "4-143"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f51",
+  "f": "Which Anopheles transmits malaria?",
+  "a": "Only the female",
+  "w": "The male feeds on plant juices.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-57"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f52",
+  "f": "Which form propagates malaria to mosquitoes and why does it matter?",
+  "a": "Gametocytes. The carrier remains infective to Anopheles.",
+  "w": "They are the sexual stage and cause no symptoms.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-140",
+   "4-141"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f53",
+  "f": "Why does P. vivax relapse after chloroquine and what is added?",
+  "a": "Dormant liver hypnozoites. Primaquine.",
+  "w": "Chloroquine does not kill hypnozoites; primaquine gives radical cure.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-142"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f54",
+  "f": "Which chemoprophylaxis is for a pregnant traveller going to a chloroquine resistant area?",
+  "a": "Mefloquine weekly, starting 2 weeks before travel",
+  "w": "Doxycycline and primaquine are contraindicated.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-145"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f55",
+  "f": "How is dengue prevented and what is the best measure around homes?",
+  "a": "Protection from Aedes bites plus vector control. Cover water containers and remove stagnant water.",
+  "w": "Aedes aegypti breeds in clean stored water; source reduction is the most sustainable.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.65",
+  "covers": [
+   "4-60",
+   "4-128"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f56",
+  "f": "Which features define classical dengue fever?",
+  "a": "High fever, body aches, retro-orbital pain and rash.",
+  "w": "Classical (breakbone) dengue has abrupt fever, headache, pain behind the eyes, myalgia and a transient rash.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.65",
+  "covers": [
+   "4-124"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f121",
+  "covers": [
+   "4-125"
+  ],
+  "f": "Which tests are best on day 4 of suspected dengue?",
+  "a": "Dengue NS1 antigen and IgM antibodies.",
+  "w": "NS1 is positive in the first 5 to 7 days and IgM appears from about day 4 to 5.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.65"
+ },
+ {
+  "id": "4-f57",
+  "f": "What is the mechanism of plasma leakage in dengue haemorrhagic fever?",
+  "a": "Immune mediated cytokine release that increases vascular permeability (a host factor).",
+  "w": "Rising haematocrit, effusions and ascites show leakage; it is typical of a second infection with another serotype.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-126",
+   "4-127"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f122",
+  "covers": [
+   "4-169"
+  ],
+  "f": "Sudden high fever, headache, retro-orbital pain, myalgia and mild bleeding in dengue: which stage?",
+  "a": "Febrile stage.",
+  "w": "The febrile stage comes before the critical (leakage) stage and the recovery stage.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f58",
+  "f": "Which Aedes borne infection gives severe small joint polyarthralgia with rash and a normal platelet count?",
+  "a": "Chikungunya.",
+  "w": "Joint pain dominates and can last months; normal platelets help separate it from dengue.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-129"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f123",
+  "covers": [
+   "4-130"
+  ],
+  "f": "What is the primary mode of transmission of Zika virus?",
+  "a": "Mosquito bite (Aedes).",
+  "w": "Sexual and mother to fetus spread are secondary routes.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f59",
+  "f": "How is yellow fever transmitted?",
+  "a": "By the bite of an infected Aedes mosquito; not person to person.",
+  "w": "Aedes aegypti is the vector in both jungle and urban cycles.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.103",
+  "covers": [
+   "4-61",
+   "4-131"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f124",
+  "covers": [
+   "4-63"
+  ],
+  "f": "Why is Pakistan called a yellow fever receptive area?",
+  "a": "Yellow fever is absent but Aedes aegypti is present, so the disease could spread if introduced.",
+  "w": "The only missing link in Pakistan is the virus itself.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.103"
+ },
+ {
+  "id": "4-f60",
+  "f": "How long is a traveller from a yellow fever area without a valid certificate quarantined?",
+  "a": "6 days.",
+  "w": "Quarantine covers the longest incubation period of yellow fever (3 to 6 days).",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.103",
+  "covers": [
+   "4-62"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f125",
+  "covers": [
+   "4-137"
+  ],
+  "f": "From when is a yellow fever vaccination certificate valid?",
+  "a": "From 10 days after vaccination.",
+  "w": "A traveller vaccinated less than 10 days before arrival is quarantined.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.103"
+ },
+ {
+  "id": "4-f126",
+  "covers": [
+   "4-136"
+  ],
+  "f": "Below what level should the Aedes aegypti index be kept to prevent yellow fever transmission?",
+  "a": "Below 1%.",
+  "w": "WHO uses the Aedes aegypti index for surveillance around ports and airports.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.103"
+ },
+ {
+  "id": "4-f61",
+  "f": "What is Faget's sign in yellow fever?",
+  "a": "High fever with a relatively slow or normal pulse (relative bradycardia).",
+  "w": "It is seen in the first (infection) phase, along with myalgia and back pain.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-132",
+   "4-133"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f127",
+  "covers": [
+   "4-135"
+  ],
+  "f": "In yellow fever, which phase brings jaundice, bleeding and oliguria after a brief remission?",
+  "a": "Period of intoxication (toxic phase).",
+  "w": "About 15% of patients enter this phase, which carries high mortality.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f128",
+  "covers": [
+   "4-134"
+  ],
+  "f": "A traveller from Brazilian forests has fever, myalgia, jaundice and conjunctival suffusion. Which virus is likely?",
+  "a": "Yellow fever virus.",
+  "w": "It is a flavivirus spread by mosquitoes in the jungle cycle of South America and Africa.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f62",
+  "f": "Which disease follows a tsetse fly bite?",
+  "a": "Sleeping sickness (African trypanosomiasis)",
+  "w": "Trypanosoma brucei is transmitted by Glossina.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-64"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f63",
+  "f": "Which disease has a case fatality of 100% once clinical?",
+  "a": "Rabies",
+  "w": "Prevention by prophylaxis is the only hope.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-65"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f64",
+  "f": "What does treatment of a rabies exposure include?",
+  "a": "Wound care plus anti-rabies vaccine and rabies immunoglobulin.",
+  "w": "Vaccine gives active immunity; immunoglobulin gives immediate passive cover in severe (category III) bites.",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-66"
+  ],
+  "h": ""
+ },
+ {
+  "id": "4-f129",
+  "covers": [
+   "4-67"
+  ],
+  "f": "A fully vaccinated person (titre above 0.5 IU/ml) has a deep dog bite. What is advised?",
+  "a": "Wound care and two booster doses of vaccine (days 0 and 3); no immunoglobulin.",
+  "w": "Previously vaccinated people already have immune memory, so RIG is not needed.",
+  "h": "",
+  "x": "Do not give RIG or a full course.",
+  "c": "Older texts (Park, Excel) advise three booster doses on days 0, 3 and 7 for severe bites or unknown titre.",
+  "r": ""
+ },
+ {
+  "id": "4-f130",
+  "covers": [
+   "4-150"
+  ],
+  "f": "How is rabies primarily transmitted to humans?",
+  "a": "Bite or scratch of a rabid animal.",
+  "w": "Virus in saliva enters through broken skin or mucosa.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f131",
+  "covers": [
+   "4-151"
+  ],
+  "f": "What is the post exposure schedule after a deep (category III) stray dog bite in an unvaccinated man?",
+  "a": "Vaccine on days 0, 3, 7, 14 and 28 plus rabies immunoglobulin on day 0.",
+  "w": "Immunoglobulin covers the gap until the vaccine induces antibodies.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f132",
+  "covers": [
+   "4-152"
+  ],
+  "f": "What is the dose of human rabies immunoglobulin?",
+  "a": "20 IU/kg body weight.",
+  "w": "As much as possible is infiltrated into and around the wound.",
+  "h": "",
+  "x": "Equine RIG is 40 IU/kg.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f65",
+  "f": "How many clinical types of anthrax are there?",
+  "a": "Four: cutaneous, inhalation, gastrointestinal and injection.",
+  "w": "Cutaneous anthrax is the commonest.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-68"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f133",
+  "covers": [
+   "4-69"
+  ],
+  "f": "Which form of anthrax follows handling of animal hides or wool, with cough and respiratory distress?",
+  "a": "Inhalation anthrax (wool sorters' disease).",
+  "w": "Spores from hides or wool are inhaled.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f66",
+  "f": "Which disease is caused by Yersinia pestis and called the Black Death?",
+  "a": "Plague",
+  "w": "Spread by Xenopsylla cheopis from rodents.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-70",
+   "4-71",
+   "4-72",
+   "4-153"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f67",
+  "f": "What is the usual incubation period of tetanus?",
+  "a": "6 to 10 days.",
+  "w": "Shorter incubation means more severe disease.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-73"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f134",
+  "covers": [
+   "4-74"
+  ],
+  "f": "What is the characteristic feature of tetanus?",
+  "a": "Muscle spasm (rigidity), such as lockjaw.",
+  "w": "Tetanospasmin blocks inhibitory nerve signals, causing spasms.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f135",
+  "covers": [
+   "4-75"
+  ],
+  "f": "When do first symptoms of neonatal tetanus usually appear?",
+  "a": "At about one week of life.",
+  "w": "It follows cord infection; the baby stops sucking around day 5 to 7.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f136",
+  "covers": [
+   "4-76"
+  ],
+  "f": "Lockjaw, body stiffness and foul vaginal discharge after an abortion: what is this?",
+  "a": "Puerperal tetanus.",
+  "w": "Spores enter the genital tract through unsafe abortion or delivery.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f137",
+  "covers": [
+   "4-77"
+  ],
+  "f": "What is given to a man with a penetrating wound and unknown tetanus immunity?",
+  "a": "A full course of tetanus toxoid plus tetanus immunoglobulin (TIG).",
+  "w": "TIG gives immediate protection and toxoid builds lasting immunity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f138",
+  "covers": [
+   "4-165"
+  ],
+  "f": "What is the most effective way to prevent neonatal tetanus?",
+  "a": "Immunising pregnant women with tetanus toxoid.",
+  "w": "Maternal antibodies cross the placenta and protect the newborn; clean delivery and cord care also help.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f68",
+  "f": "Multiple small painful genital vesicles and ulcers with fever: what is the diagnosis?",
+  "a": "Genital herpes simplex.",
+  "w": "Primary herpes gives painful grouped vesicles that ulcerate, often with fever.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-78"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f139",
+  "covers": [
+   "4-79"
+  ],
+  "f": "A painful vulval ulcer with irregular undermined edges and tender inguinal nodes: what is it?",
+  "a": "Chancroid (Haemophilus ducreyi).",
+  "w": "Chancroid ulcers are soft and painful, unlike the painless hard chancre of syphilis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f69",
+  "f": "How does HIV act in the human body?",
+  "a": "It breaks down the immune system by destroying CD4 T cells.",
+  "w": "Loss of CD4 cells leads to opportunistic infections and tumours.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-80"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f140",
+  "covers": [
+   "4-81"
+  ],
+  "f": "What is the greatest threat of HIV infection?",
+  "a": "Once infected, a person remains infected for life.",
+  "w": "There is no cure, and the infected person can transmit the virus for life.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f141",
+  "covers": [
+   "4-157"
+  ],
+  "f": "What is the incubation period of HIV infection?",
+  "a": "Uncertain (months to many years).",
+  "w": "The median time to AIDS is about 10 years without treatment.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f70",
+  "f": "In which age group is HIV incidence highest?",
+  "a": "20 to 24 years.",
+  "w": "Most infections occur in young sexually active adults aged 20 to 44.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-82"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f142",
+  "covers": [
+   "4-83"
+  ],
+  "f": "What is the most prevalent mode of HIV transmission in Pakistan?",
+  "a": "Injecting drug use (sharing needles).",
+  "w": "Pakistan has a concentrated epidemic driven by people who inject drugs.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f143",
+  "covers": [
+   "4-84"
+  ],
+  "f": "Which malignancy is most commonly associated with AIDS?",
+  "a": "Kaposi sarcoma.",
+  "w": "It is caused by human herpesvirus 8 in immunosuppressed people.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f71",
+  "f": "What is the reservoir of hepatitis B virus?",
+  "a": "Man.",
+  "w": "Cases and carriers are the only reservoir.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-85"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f144",
+  "covers": [
+   "4-86"
+  ],
+  "f": "Which hepatitis virus is associated with hepatocellular carcinoma (in the exam item)?",
+  "a": "Hepatitis B.",
+  "w": "Chronic HBV infection is a leading cause of liver cancer; the HBV vaccine is called the first anticancer vaccine.",
+  "h": "",
+  "x": "Hepatitis C also causes it, but B is the classic answer.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f145",
+  "covers": [
+   "4-87"
+  ],
+  "f": "Which hepatitis virus belongs to the flavivirus family?",
+  "a": "Hepatitis C virus.",
+  "w": "HAV is a picornavirus, HBV a hepadnavirus and HEV a hepevirus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f146",
+  "covers": [
+   "4-88"
+  ],
+  "f": "Which viral hepatitis is prevented by a vaccine in Pakistan's routine EPI schedule?",
+  "a": "Hepatitis B.",
+  "w": "It is given at birth and in the pentavalent vaccine.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f147",
+  "covers": [
+   "4-89"
+  ],
+  "f": "Which intervention best reduces hepatitis B transmission in a high prevalence community?",
+  "a": "Vaccination of newborns.",
+  "w": "Most chronic carriers are infected at birth or in early childhood.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f72",
+  "f": "An unvaccinated health worker has a needle stick from an HBsAg positive patient. What is given?",
+  "a": "Hepatitis B immunoglobulin plus starting hepatitis B vaccination.",
+  "w": "HBIG gives immediate protection while the vaccine builds lasting immunity.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-90"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f148",
+  "covers": [
+   "4-91"
+  ],
+  "f": "For which group is HBIG prophylaxis NOT recommended?",
+  "a": "Patients needing multiple blood transfusions (they need vaccine).",
+  "w": "HBIG is for acute exposures such as needle sticks, sexual contacts and babies of HBsAg positive mothers.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f149",
+  "covers": [
+   "4-158"
+  ],
+  "f": "Which screening test identifies people chronically infected with hepatitis B?",
+  "a": "HBsAg (hepatitis B surface antigen).",
+  "w": "HBsAg persisting beyond 6 months defines chronic infection.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f73",
+  "f": "What is the usual incubation period of pertussis?",
+  "a": "7 to 14 days.",
+  "w": "The range is up to about 21 days.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-102"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f150",
+  "covers": [
+   "4-103"
+  ],
+  "f": "A child with paroxysmal cough and subconjunctival haemorrhage most likely has what?",
+  "a": "Whooping cough (pertussis).",
+  "w": "Violent coughing raises venous pressure and causes the haemorrhage.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f74",
+  "f": "Best combination to cut childhood diarrhoea deaths?",
+  "a": "Hand washing, ORS and safe drinking water",
+  "w": "Breaks faeco-oral spread and prevents death from dehydration.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-116"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f75",
+  "f": "Bloody diarrhoea with motile trophozoites and RBCs: what is the best long term control?",
+  "a": "Drainage and sanitation (amoebiasis)",
+  "w": "Spread faeco-orally.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-119"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f76",
+  "f": "A floppy infant fed honey: diagnosis?",
+  "a": "Infant botulism",
+  "w": "Spores germinate in the infant gut. Never give honey under one year.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-120"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f77",
+  "f": "How is Crimean-Congo haemorrhagic fever (CCHF) transmitted in Pakistan?",
+  "a": "Bite of an infected Hyalomma tick or contact with blood of infected livestock.",
+  "w": "Cases peak around Eid ul Adha among butchers and animal handlers.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-138"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f151",
+  "covers": [
+   "4-139"
+  ],
+  "f": "What is the key measure for a patient with Ebola virus disease?",
+  "a": "Isolation with strict barrier nursing.",
+  "w": "Ebola spreads by contact with blood and body fluids, so carers need full protection.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f78",
+  "f": "Which vector transmits Leishmania?",
+  "a": "Sandfly",
+  "w": "Female phlebotomine sandfly bites in the evening.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-146"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f79",
+  "f": "Which organism causes louse borne (epidemic) typhus in crowded camps?",
+  "a": "Rickettsia prowazekii.",
+  "w": "The human body louse spreads it in overcrowded, unhygienic settings such as refugee camps.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-147"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f152",
+  "covers": [
+   "4-148"
+  ],
+  "f": "Fever, rash and a dark scab (eschar) at a chigger bite site: what is the diagnosis?",
+  "a": "Scrub typhus (Orientia tsutsugamushi).",
+  "w": "Trombiculid mite larvae (chiggers) transmit it; the eschar is the clue.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f153",
+  "covers": [
+   "4-149"
+  ],
+  "f": "Fever after a tick bite with a bull's eye rash: what is the diagnosis?",
+  "a": "Lyme disease (Borrelia burgdorferi).",
+  "w": "Ixodes ticks transmit it; the expanding rash is erythema migrans.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f80",
+  "f": "Commonest traveller route for leptospirosis?",
+  "a": "Contaminated water",
+  "w": "Animal urine, entry via skin or mucosa.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-154"
+  ],
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "4-f81",
+  "f": "What is the commonest mode of transmission of scabies?",
+  "a": "Direct (close skin) contact.",
+  "w": "The mite passes by prolonged skin to skin contact, less often by fomites.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-155"
+  ],
+  "x": "",
+  "h": ""
+ },
+ {
+  "id": "4-f154",
+  "covers": [
+   "4-156"
+  ],
+  "f": "Several students in a school have scabies. What is the most appropriate action?",
+  "a": "Give anti-scabies treatment to all affected students (and their close contacts).",
+  "w": "Treating cases and contacts together stops reinfection.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "4-f82",
+  "f": "Best measure to cut childhood pneumonia?",
+  "a": "Full routine vaccination including pneumococcal and Hib",
+  "w": "Pneumococcus and Hib are leading bacterial causes.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-168"
+  ],
+  "h": "",
+  "x": ""
+ }
+]

@@ -1,0 +1,967 @@
+[
+ {
+  "cids": [
+   "C01079"
+  ],
+  "stem": "The reproductive health concept was introduced as a paradigm shift at the Cairo conference in 1994. A short list of indicators was selected by WHO for global monitoring of reproductive health. How many indicators are on this short list?",
+  "options": {
+   "A": "13",
+   "B": "14",
+   "C": "15",
+   "D": "16",
+   "E": "17"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "WHO selected a short list of 17 indicators for global monitoring of reproductive health, covering maternal and newborn health, family planning, STIs/HIV and related areas.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00720"
+  ],
+  "stem": "Safe motherhood has four pillars given by WHO, which rest on the foundation of equity for women and are delivered through primary health care. Which of the following is one of the four pillars?",
+  "options": {
+   "A": "Essential obstetric care",
+   "B": "Emergency obstetric care",
+   "C": "Essential postnatal care",
+   "D": "Emergency neonatal care",
+   "E": "Essential neonatal care"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The four pillars of safe motherhood are family planning, antenatal care, clean and safe delivery, and essential obstetric care, resting on primary health care and equity for women.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01566"
+  ],
+  "stem": "Which one of the following is not included in the four pillars of safe motherhood?",
+  "options": {
+   "A": "Family planning",
+   "B": "Antenatal care",
+   "C": "Clean delivery",
+   "D": "Essential obstetric care",
+   "E": "Female literacy"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "The four pillars are family planning, antenatal care, clean and safe delivery, and essential obstetric care. Female literacy helps reduce maternal mortality but is not one of the pillars.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01078"
+  ],
+  "stem": "According to the old version, the Safe Motherhood programme was based on four pillars. Because maternal mortality is still not controlled in developing countries such as Pakistan, the new version of the Safe Motherhood programme consists of:",
+  "options": {
+   "A": "5 pillars",
+   "B": "6 pillars",
+   "C": "7 pillars",
+   "D": "8 pillars",
+   "E": "9 pillars"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The expanded safe motherhood model has six pillars: the original four (family planning, antenatal care, clean and safe delivery, essential obstetric care) plus postnatal care and post-abortion care.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00202",
+   "C01409"
+  ],
+  "stem": "The most common cause of maternal mortality in developing countries is:",
+  "options": {
+   "A": "Infection",
+   "B": "Malnutrition",
+   "C": "Toxaemia of pregnancy",
+   "D": "Haemorrhage",
+   "E": "Multiple pregnancy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Haemorrhage (antepartum and especially postpartum) is the leading direct cause of maternal death, followed by hypertensive disorders (toxaemia) and sepsis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00320",
+   "C00722"
+  ],
+  "stem": "What is the denominator of the maternal mortality ratio?",
+  "options": {
+   "A": "Total number of pregnant women in the same year",
+   "B": "Total number of deliveries in the same year",
+   "C": "Total number of live births in the same year",
+   "D": "Total number of women in the reproductive age group",
+   "E": "Total number of live births and stillbirths"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Maternal mortality ratio = maternal deaths per 100,000 live births in the same year. The maternal mortality rate, by contrast, uses women of reproductive age (15-49 years) as the denominator.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01283"
+  ],
+  "stem": "A woman comes to the MCH centre for her first antenatal check-up during the first trimester. What is the most important test during this visit?",
+  "options": {
+   "A": "Blood haemoglobin level",
+   "B": "Blood grouping",
+   "C": "Pregnancy test",
+   "D": "Blood Rh factor",
+   "E": "Urine routine examination"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The first antenatal visit, ideally before 12 weeks, is primarily to confirm the pregnancy; baseline tests such as haemoglobin, blood group, Rh and urine follow once pregnancy is confirmed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00651",
+   "C01524",
+   "C01418"
+  ],
+  "stem": "An 8 weeks pregnant woman from a remote area comes to the gynae OPD for her first antenatal visit. She says it is not possible for her to come for monthly antenatal visits. The minimum number of essential antenatal visits she should make is:",
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "6",
+   "E": "8"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The standard teaching is a minimum of 4 antenatal visits: before 12 weeks, at 24 weeks, at 32-34 weeks and at 36 weeks. WHO's 2016 model now recommends at least 8 contacts, but 4 remains the minimum essential number in the core text.",
+  "key_note": "One variant was not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01308"
+  ],
+  "stem": "According to the current WHO (2016) antenatal care model, what is the minimum recommended number of antenatal contacts during pregnancy?",
+  "options": {
+   "A": "4",
+   "B": "3",
+   "C": "6",
+   "D": "8",
+   "E": "12"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The WHO 2016 antenatal care model recommends a minimum of 8 contacts to reduce perinatal deaths and improve women's experience of care. The older focused antenatal care model, still quoted in local texts, had 4 visits.",
+  "key_note": "Stem clarified to specify the 2016 WHO model; if a question asks for the minimum number of essential visits per the local textbook, the answer is 4.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00830"
+  ],
+  "stem": "A 16 weeks pregnant woman from a remote area of Punjab comes to the obstetric OPD for her first antenatal visit. As she cannot come monthly for antenatal visits, the doctor should advise her to come for the next visit at:",
+  "options": {
+   "A": "18th week",
+   "B": "20th week",
+   "C": "24th week",
+   "D": "32nd week",
+   "E": "38th week"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In the minimum 4-visit schedule, the second visit is at 24 weeks, followed by 32-34 weeks and 36 weeks.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01641",
+   "C01313"
+  ],
+  "stem": "An examination which is not part of antenatal care during each visit is:",
+  "options": {
+   "A": "Weight of the woman",
+   "B": "Blood pressure",
+   "C": "Blood grouping",
+   "D": "Urine examination",
+   "E": "Fetal examination"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Blood group and Rh factor do not change, so they are tested once at booking; weight, blood pressure, urine for sugar and albumin, and fetal examination are repeated at every visit.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00360",
+   "C01031"
+  ],
+  "stem": "A gynaecologist providing antenatal care is checking the weight of a normal healthy pregnant woman. What is the expected average weight gain during pregnancy?",
+  "options": {
+   "A": "5 kg",
+   "B": "7 kg",
+   "C": "12 kg",
+   "D": "18 kg",
+   "E": "22 kg"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A healthy woman gains on average 10-12 kg during pregnancy, about 60,000 kcal in total.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01567"
+  ],
+  "stem": "The average weight gain during pregnancy for a woman with a BMI of 20-25 should be:",
+  "options": {
+   "A": "4 to 8 kg",
+   "B": "8 to 12 kg",
+   "C": "12 to 16 kg",
+   "D": "16 to 20 kg",
+   "E": "20 to 24 kg"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The core text gives an average weight gain of 10-12 kg for a normal-weight woman, which falls in the 8-12 kg band. (Newer US IOM guidance gives 11.5-16 kg, but the exam key follows the textbook.)",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00637"
+  ],
+  "stem": "A weight-conscious pregnant woman wants information about her calorie requirement per day during pregnancy. You suggest an increase of:",
+  "options": {
+   "A": "250 kcal",
+   "B": "450 kcal",
+   "C": "350 kcal",
+   "D": "550 kcal",
+   "E": "650 kcal"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "An extra 350 kcal/day is recommended during pregnancy (second and third trimesters), compared with about 550-600 kcal/day extra during lactation.",
+  "key_note": "Two variants were not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00530"
+  ],
+  "stem": "How many calories should a woman eat each day during pregnancy?",
+  "options": {
+   "A": "Less than 200 kcal extra",
+   "B": "An additional 200-300 kcal in the third trimester only",
+   "C": "An additional 200-300 kcal in the second and third trimesters",
+   "D": "An additional 200-300 kcal throughout pregnancy",
+   "E": "No change from pre-pregnant levels"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Energy needs barely change in the first trimester; the extra roughly 300 kcal/day is needed in the second and third trimesters when fetal growth is rapid.",
+  "key_note": "One paper key had a handwritten D (throughout pregnancy) but circled C; correct is C: extra calories are needed only in the second and third trimesters.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01072",
+   "C00316"
+  ],
+  "stem": "The antenatal clinic in a primary health centre aims to identify all high-risk pregnancies. Which one of the following conditions has only a remote chance of risk?",
+  "options": {
+   "A": "Malpresentation",
+   "B": "Short stature",
+   "C": "Elderly primigravida",
+   "D": "Third gravida",
+   "E": "Antepartum haemorrhage"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A third pregnancy is not high risk by itself; grand multiparity (more than 5) is. Malpresentation, short stature, elderly primigravida and antepartum haemorrhage are all high-risk conditions.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01419"
+  ],
+  "stem": "A 21-year-old primigravida attends an antenatal clinic. Her weight is 51 kg, height 134 cm, BP 120/70 mmHg and haemoglobin 12 g/dl. The doctor labels her as a high-risk pregnancy. Which parameter prompted this conclusion?",
+  "options": {
+   "A": "Blood pressure",
+   "B": "Haemoglobin",
+   "C": "Weight",
+   "D": "Height",
+   "E": "Parity"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Short stature (under about 145-150 cm, or under 5 feet) in a primigravida is a high-risk factor because of the risk of cephalopelvic disproportion. Her BP, haemoglobin (above 11 g/dl) and age are normal.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00654"
+  ],
+  "stem": "A primigravida at 30 weeks of gestation visits the OPD for a routine check-up. Her BP is 160/90 mmHg. The doctor advises her to report immediately if she develops:",
+  "options": {
+   "A": "Abdominal pain",
+   "B": "Vaginal bleeding",
+   "C": "Tinnitus",
+   "D": "Swelling of the feet",
+   "E": "Fever"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "In severe pre-eclampsia, upper abdominal (epigastric) pain is a warning sign of impending eclampsia, HELLP syndrome or abruption and needs urgent attention. Swelling of the feet is common and not by itself alarming.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00318"
+  ],
+  "stem": "A woman in the first trimester of pregnancy presents with mild fever, rash, sore throat and enlarged cervical lymph nodes. After history, examination and necessary investigations, the doctor decides to terminate the pregnancy because of the danger of severe congenital malformations. What is the most likely infection?",
+  "options": {
+   "A": "HIV",
+   "B": "HBV",
+   "C": "Herpes simplex",
+   "D": "Malaria",
+   "E": "Rubella"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Rubella in the first trimester carries a very high risk of congenital rubella syndrome (cataract, deafness, heart defects), so termination is offered.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01570"
+  ],
+  "stem": "Which one of the following gestational infections can result in congenital anomaly?",
+  "options": {
+   "A": "Chickenpox",
+   "B": "Candidiasis",
+   "C": "Typhoid",
+   "D": "Pneumonia",
+   "E": "Cholera"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Maternal varicella in early pregnancy can cause congenital varicella syndrome (limb hypoplasia, skin scarring, eye and brain defects); the other infections are not teratogenic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00650"
+  ],
+  "stem": "A primigravida with O negative blood group comes to the labour room in labour. Her husband's blood group is O positive. To avoid Rh isoimmunisation in future pregnancies, the measure to be taken is:",
+  "options": {
+   "A": "Administer anti-D (Rh) immunoglobulin after delivery",
+   "B": "Serial ultrasonography",
+   "C": "Chorionic villus biopsy",
+   "D": "Amniocentesis",
+   "E": "Beta hCG monitoring"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Anti-D immunoglobulin given to an Rh negative mother after delivery of an Rh positive baby destroys fetal red cells before she becomes sensitised, protecting future pregnancies.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01503"
+  ],
+  "stem": "Rh isoimmunisation causing haemolytic disease of the newborn occurs if the baby is Rh positive and the mother is Rh negative. To prevent Rh sensitisation, anti-D immunoglobulin is given to the mother within:",
+  "options": {
+   "A": "14 hours of delivery",
+   "B": "20 hours of delivery",
+   "C": "32 hours of delivery",
+   "D": "36 hours of delivery",
+   "E": "72 hours of delivery"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Anti-D should be given within 72 hours of delivery (or of any sensitising event) to clear fetal Rh positive cells before maternal antibodies form.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00356"
+  ],
+  "stem": "A gynaecologist provides care from the onset of labour until the birth of the baby and delivery of the placenta. This care falls under:",
+  "options": {
+   "A": "Antenatal care",
+   "B": "Early postpartum care",
+   "C": "Intrapartum care",
+   "D": "Late postpartum care",
+   "E": "Postnatal care"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Intrapartum (intranatal) care covers labour and delivery, from onset of labour to delivery of the placenta; postpartum care starts after that.",
+  "key_note": "One variant was not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00317",
+   "C01281"
+  ],
+  "stem": "Puerperal sepsis is a common complication, particularly under unhygienic conditions. In which period does this condition occur?",
+  "options": {
+   "A": "Antenatal",
+   "B": "Intranatal",
+   "C": "Postnatal",
+   "D": "Postmenopausal",
+   "E": "Menstrual"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Puerperal sepsis is infection of the genital tract after delivery, within the puerperium (6 weeks), and is classed as a postnatal complication, although organisms are often introduced during an unclean delivery.",
+  "key_note": "One AI-generated variant (options with both Post natal and Puerperium) marked Intra natal; correct is C: puerperal sepsis is a postnatal complication, by definition occurring in the puerperium.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00357"
+  ],
+  "stem": "A 35-year-old woman had a spontaneous abortion and developed high-grade fever. She was diagnosed with puerperal sepsis. In which period did she acquire the infection?",
+  "options": {
+   "A": "Antenatal",
+   "B": "Early postpartum",
+   "C": "Intranatal",
+   "D": "Late postpartum",
+   "E": "Postnatal"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Puerperal sepsis after abortion or delivery usually develops in the first days to week afterwards, i.e. the early postpartum period, typically from organisms introduced during an unclean procedure.",
+  "key_note": "One paper key had a handwritten E (Post-natal) although B was circled; B (early postpartum) is the keyed answer, as sepsis typically sets in within the first week.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01407"
+  ],
+  "stem": "The Apgar score of a newborn at 5 minutes of age is 4. What does this signify?",
+  "options": {
+   "A": "The infant is at risk and prompt action is needed",
+   "B": "The infant is in good health and there is nothing to worry about",
+   "C": "The mother is at risk of postpartum haemorrhage",
+   "D": "The score was taken too early so it is not valid",
+   "E": "The weight of the child is within normal range"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "An Apgar of 7-10 is good, 4-6 moderately depressed and 0-3 severely depressed; a 5-minute score of 4 means the baby needs prompt resuscitation and close monitoring.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00361",
+   "C01032"
+  ],
+  "stem": "A gynaecologist delivers a newborn baby who is completely pink, with slow irregular respiration, heart rate below 100/min, good muscle tone and good response to external stimuli. What is the Apgar score?",
+  "options": {
+   "A": "8",
+   "B": "5",
+   "C": "6",
+   "D": "7",
+   "E": "10"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Colour completely pink 2, slow irregular respiration 1, heart rate below 100/min 1, good muscle tone 2, good reflex response 2: total 8.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00212"
+  ],
+  "stem": "Rooming-in means:",
+  "options": {
+   "A": "To walk near the baby",
+   "B": "To provide sufficient space to the baby",
+   "C": "To feed the baby",
+   "D": "To keep the baby's crib by the side of the mother's bed",
+   "E": "To give honey to the newborn baby"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Rooming-in means keeping the baby's crib beside the mother's bed day and night; it promotes bonding and breastfeeding on demand.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01413"
+  ],
+  "stem": "It is recommended to keep the crib of a newborn by the side of the mother's bed. This practice is known as:",
+  "options": {
+   "A": "Domiciliary care",
+   "B": "Infancy adjustment",
+   "C": "Maternal bonding",
+   "D": "Rooming-in",
+   "E": "Social adjustment"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Keeping the baby's crib beside the mother's bed is rooming-in; bonding is a benefit of it, not its name.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00719"
+  ],
+  "stem": "A woman delivers a dead baby at 30 weeks of gestation. This death will be categorised as:",
+  "options": {
+   "A": "Early neonatal",
+   "B": "Late neonatal",
+   "C": "Post-neonatal",
+   "D": "Infant",
+   "E": "Perinatal"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A fetal death after 28 weeks is a stillbirth (late fetal death), and perinatal mortality includes late fetal deaths plus early neonatal deaths (first 7 days). Neonatal and infant deaths apply only to live-born babies.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00721"
+  ],
+  "stem": "Neonatal mortality is very high in developing countries. The neonatal period is:",
+  "options": {
+   "A": "The first week of life",
+   "B": "The first 4 weeks of life",
+   "C": "The first 6 weeks of life",
+   "D": "The first 8 weeks of life",
+   "E": "The first year of life"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The neonatal period is the first 28 days (4 weeks) of life; the first 7 days are the early neonatal period.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00485",
+   "C00366",
+   "C01037"
+  ],
+  "stem": "The best indicator of the quality of MCH services in a community is:",
+  "options": {
+   "A": "Infant mortality rate",
+   "B": "Perinatal mortality rate",
+   "C": "Crude birth rate",
+   "D": "Neonatal mortality rate",
+   "E": "Under-5 mortality rate"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "IMR is the most sensitive overall indicator of MCH services and community health. Perinatal mortality rate is the more specific index of obstetric and perinatal care, but for MCH services as a whole IMR is the standard answer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01412"
+  ],
+  "stem": "Which disease is mostly responsible for high mortality in children under 5 years of age in developing countries?",
+  "options": {
+   "A": "Neonatal tetanus",
+   "B": "Pneumonia",
+   "C": "Malaria",
+   "D": "Measles",
+   "E": "Marasmus"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Pneumonia (acute respiratory infection) is the leading infectious killer of under-5 children worldwide, followed by diarrhoea.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00210"
+  ],
+  "stem": "Preterm babies are those:",
+  "options": {
+   "A": "Born after 42 completed weeks of gestation",
+   "B": "Whose weight is below the 10th percentile for gestational age",
+   "C": "Born before the end of 37 weeks of gestation",
+   "D": "Born between 37 completed weeks and less than 42 completed weeks of gestation",
+   "E": "Whose weight is between 2 and 2.5 kg"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Preterm means born before 37 completed weeks; term is 37 to under 42 weeks, post-term is 42 weeks or more, and weight below the 10th percentile defines small for date.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00582",
+   "C00831",
+   "C01245",
+   "C01414"
+  ],
+  "stem": "Low birth weight means a birth weight of less than:",
+  "options": {
+   "A": "1.5 kg",
+   "B": "2.0 kg",
+   "C": "2.5 kg",
+   "D": "3.0 kg",
+   "E": "3.5 kg"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "WHO defines low birth weight as less than 2500 g regardless of gestational age; very low birth weight is under 1500 g and extremely low under 1000 g.",
+  "key_note": "Two variants were not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00833"
+  ],
+  "stem": "Which maternal risk factor does not result in low birth weight babies?",
+  "options": {
+   "A": "Malnutrition",
+   "B": "Obesity",
+   "C": "Infections",
+   "D": "Unregulated fertility",
+   "E": "Anaemia"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Maternal obesity, especially with gestational diabetes, tends to produce large babies (macrosomia), whereas malnutrition, infections, closely spaced pregnancies and anaemia all cause LBW.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00775"
+  ],
+  "stem": "A 30-year-old primigravida from a distant village delivers a baby boy weighing 1.6 kg at term in a THQ hospital. Her BP was 120/90 mmHg on admission. She smoked huqqa throughout her pregnancy. This fetal outcome is most likely related to:",
+  "options": {
+   "A": "Maternal age",
+   "B": "First pregnancy",
+   "C": "Hypertension",
+   "D": "Smoking",
+   "E": "Residence in a remote area"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Tobacco smoking in pregnancy causes fetal growth restriction through nicotine-induced vasoconstriction and carbon monoxide hypoxia; a 1.6 kg term baby is small for date, and smoking is the dominant risk here.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01307"
+  ],
+  "stem": "What is the commonest cause of death in a baby with a birth weight of less than 1.5 kg?",
+  "options": {
+   "A": "Atelectasis",
+   "B": "Diarrhoea",
+   "C": "Hypotension",
+   "D": "Pneumonia",
+   "E": "Pulmonary haemorrhage"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Very low birth weight babies are usually extremely premature and lack surfactant, so respiratory distress with atelectasis is the leading cause of death; pulmonary haemorrhage, intracranial bleeding and pneumonia follow.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00393"
+  ],
+  "stem": "A premature newborn with low birth weight is at risk of long-term disabilities. What is the most appropriate early intervention?",
+  "options": {
+   "A": "Administer antibiotics",
+   "B": "Refer to tertiary care",
+   "C": "Initiate Kangaroo Mother Care",
+   "D": "Provide multivitamin supplements",
+   "E": "Begin physiotherapy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Kangaroo Mother Care (continuous skin-to-skin contact with exclusive breastfeeding) prevents hypothermia and infection and lowers mortality in stable LBW babies.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01309"
+  ],
+  "stem": "Which of the following conditions is associated with a greater than normal risk for a neonate?",
+  "options": {
+   "A": "Birth weight of 2 kg",
+   "B": "Birth after 37 weeks of gestation",
+   "C": "Primigravida mother with no other obvious risk",
+   "D": "Second birth order delivered at home",
+   "E": "Less than normal weight gain of the mother"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Birth weight below 2.5 kg is the first criterion of an at-risk infant; a 2 kg baby is low birth weight with higher risk of hypothermia, infection and death. A term birth, a primigravida aged 18-35 with no other risk, and second birth order are not high-risk.",
+  "key_note": "The source key marked C (Primigravida with no other obvious risks); correct is A: low birth weight (under 2.5 kg) is the classic at-risk criterion, while a primigravida with no other risk is not.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00319",
+   "C00358",
+   "C00659",
+   "C00198"
+  ],
+  "stem": "A mother brings her six-month-old child to a BHU because she is worried about the child's growth. What is the best single measure for assessing physical growth at this age?",
+  "options": {
+   "A": "Chest circumference",
+   "B": "Mid-arm circumference",
+   "C": "Weight for age",
+   "D": "Height for age",
+   "E": "Head circumference"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Weight for age, plotted on the growth chart, is the single best and most sensitive routine measure of growth in infants and under-5 children; height changes too slowly to detect recent faltering.",
+  "key_note": "Some variants were not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00194",
+   "C00201"
+  ],
+  "stem": "The weight of a child falls in the red zone of the growth chart. The interpretation is:",
+  "options": {
+   "A": "Normal growth",
+   "B": "Mild malnutrition",
+   "C": "Moderate malnutrition",
+   "D": "Severe malnutrition",
+   "E": "Over-nutrition"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "On the growth chart, green is normal, yellow (between -2 and -3 SD) is moderate malnutrition, and red (below -3 SD) is severe malnutrition needing urgent action.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01282"
+  ],
+  "stem": "Below what percentage of the expected weight for age is an infant labelled as at risk?",
+  "options": {
+   "A": "Below 90%",
+   "B": "Below 85%",
+   "C": "Below 80%",
+   "D": "Below 75%",
+   "E": "Below 70%"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A weight below 70% of the expected weight for age (second and third degree malnutrition) is one of the criteria for an at-risk child.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01294"
+  ],
+  "stem": "Which hormone causes the milk ejection (let-down) reflex?",
+  "options": {
+   "A": "Oestrogen",
+   "B": "Oxytocin",
+   "C": "Prolactin",
+   "D": "Thyroxine",
+   "E": "Growth hormone"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Suckling releases oxytocin from the posterior pituitary, which contracts myoepithelial cells to eject milk; prolactin from the anterior pituitary drives milk production.",
+  "key_note": "Option E written by reviewer; the source had only four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00203",
+   "C00219",
+   "C01568"
+  ],
+  "stem": "Regarding breastfeeding, which one of the following is true?",
+  "options": {
+   "A": "Feeding of the newborn should commence two days after birth",
+   "B": "Colostrum contains antibodies",
+   "C": "Breastfeeding is contraindicated in mothers with tuberculosis",
+   "D": "Bottle-fed babies have higher immunity than breastfed babies",
+   "E": "Feeding should be discontinued if the infant cannot suck"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Colostrum is rich in secretory IgA and other anti-infective factors. Breastfeeding starts within the first hour, continues in maternal TB (with treatment and INH prophylaxis for the baby), and expressed milk is given if the baby cannot suck.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00363",
+   "C01034",
+   "C01305"
+  ],
+  "stem": "Colostrum is the best food for a newborn. Which vitamin is present in high concentration in the colostrum of a normal woman?",
+  "options": {
+   "A": "Vitamin A",
+   "B": "Vitamin B",
+   "C": "Vitamin C",
+   "D": "Vitamin D",
+   "E": "Vitamin K"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Colostrum is rich in vitamin A (beta-carotene gives its yellow colour), protein and antibodies. Breast milk is low in vitamin K, which is why newborns are given vitamin K at birth.",
+  "key_note": "One variant was not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00364",
+   "C01035",
+   "C01295"
+  ],
+  "stem": "A woman has given birth to a healthy baby and is advised to breastfeed. What is the ideal time to start breastfeeding?",
+  "options": {
+   "A": "Within half an hour of birth",
+   "B": "Within an hour of birth",
+   "C": "Within 2 hours of birth",
+   "D": "Within 3 hours of birth",
+   "E": "Within 7 days of birth"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The Baby Friendly Hospital Initiative and Pakistan's national breastfeeding policy say the newborn should be put to the breast within 30 minutes of a normal birth; WHO's broader standard is within the first hour.",
+  "key_note": "Some variants were not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00211",
+   "C00610"
+  ],
+  "stem": "Breastfeeding should be started within ______ of birth:",
+  "options": {
+   "A": "1 hour",
+   "B": "2 hours",
+   "C": "24 hours",
+   "D": "36 hours",
+   "E": "72 hours"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "WHO recommends early initiation of breastfeeding within the first hour of birth, which improves neonatal survival and ensures the baby receives colostrum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00526",
+   "C00714"
+  ],
+  "stem": "A mother has given birth to a healthy baby girl and wants optimal nutrition for her baby. What is the WHO-recommended duration of exclusive breastfeeding?",
+  "options": {
+   "A": "3 months",
+   "B": "6 months",
+   "C": "9 months",
+   "D": "12 months",
+   "E": "15 months"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "WHO recommends exclusive breastfeeding for the first 6 months, then complementary foods with continued breastfeeding up to 2 years or beyond.",
+  "key_note": "One variant was not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01479",
+   "C01540"
+  ],
+  "stem": "Complementary feeding (weaning) is the slow and gradual introduction of semi-solid food into the infant's diet along with breast milk. It should be started at the age of:",
+  "options": {
+   "A": "3 months",
+   "B": "4 months",
+   "C": "6 months",
+   "D": "9 months",
+   "E": "12 months"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Complementary feeding starts at 6 months, when breast milk alone no longer meets the infant's energy, iron and other needs; breastfeeding continues alongside.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00365",
+   "C01036",
+   "C01280"
+  ],
+  "stem": "WHO and UNICEF have recommended Baby Friendly Hospital programmes to improve child health and reduce infant mortality. What is the primary purpose of these programmes?",
+  "options": {
+   "A": "Increase contraceptive prevalence",
+   "B": "Better care of the newborn",
+   "C": "Promote breastfeeding",
+   "D": "Improve vaccination",
+   "E": "Control of infections"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The Baby Friendly Hospital Initiative aims to protect, promote and support breastfeeding through hospital practices such as early initiation, rooming-in and no formula or bottles.",
+  "key_note": "Some variants were not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01660"
+  ],
+  "stem": "The mother of a one-week-old baby, delivered by lower segment caesarean section, comes to your clinic. Which ONE of the following is the most appropriate advice regarding breastfeeding?",
+  "options": {
+   "A": "Breastfeed every two hours or on demand",
+   "B": "Breastfeed the child every 4-5 hours",
+   "C": "Do not breastfeed until the wound is healed",
+   "D": "Do not take any cold beverages while breastfeeding",
+   "E": "Mother's nutritional status has no relation with breastfeeding"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Caesarean section is no reason to delay or restrict breastfeeding; the baby should be fed on demand, about 8-12 times in 24 hours.",
+  "key_note": "",
+  "figure": ""
+ }
+]

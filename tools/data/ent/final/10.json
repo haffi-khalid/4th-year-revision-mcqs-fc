@@ -1,0 +1,604 @@
+[
+ {
+  "cids": [
+   "C00659"
+  ],
+  "stem": "What is the most common age group for acute suppurative otitis media?",
+  "options": {
+   "A": "Newborn",
+   "B": "Early childhood",
+   "C": "Teenagers",
+   "D": "Old age",
+   "E": "Middle age"
+  },
+  "answer": "B",
+  "explanation": "Acute suppurative otitis media is commonest in infants and young children, usually following a viral upper respiratory tract infection.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00757"
+  ],
+  "stem": "Acute suppurative otitis media is more common in children because:",
+  "options": {
+   "A": "They have a short, wide and more horizontal Eustachian tube",
+   "B": "They have low immunity",
+   "C": "They live in a close community",
+   "D": "They are more prone to infection",
+   "E": "They put their finger in the ear"
+  },
+  "answer": "A",
+  "explanation": "The infant Eustachian tube is shorter, wider and more horizontal, so nasopharyngeal secretions and organisms reach the middle ear easily.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00663",
+   "C00839"
+  ],
+  "stem": "What is the commonest route of infection in acute otitis media?",
+  "options": {
+   "A": "Arterial spread",
+   "B": "Venous spread",
+   "C": "Eustachian tube",
+   "D": "Grommets",
+   "E": "Tympanic membrane perforation"
+  },
+  "answer": "C",
+  "explanation": "Infection usually ascends from the nasopharynx through the Eustachian tube after an upper respiratory tract infection; entry through a perforation or grommet is less common.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00086",
+   "C00832"
+  ],
+  "stem": "A 22-year-old man presents with sudden right earache for 4 days, preceded by an upper respiratory tract infection. The right tympanic membrane is congested with a leash of blood vessels along the handle of the malleus, and tuning fork tests show right conductive hearing loss. Which organism is most commonly implicated?",
+  "options": {
+   "A": "Bacteroides fragilis",
+   "B": "E. coli",
+   "C": "Pseudomonas aeruginosa",
+   "D": "Staphylococcus aureus",
+   "E": "Streptococcus pneumoniae"
+  },
+  "answer": "E",
+  "explanation": "This is acute otitis media, and Streptococcus pneumoniae is its commonest bacterial cause, followed by H. influenzae and Moraxella catarrhalis. Pseudomonas and anaerobes belong to chronic otitis media.",
+  "key_note": "Merged variant: Source option E was 'All of the above' and other listed organisms can also cause the disease; reworded to ask for the commonest organism, which the paper key (Strep. pneumoniae) intends.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00300"
+  ],
+  "stem": "A 5-year-old boy has severe right earache and fever since last night. The right tympanic membrane is bulging and congested. What are the common organisms responsible?",
+  "options": {
+   "A": "Staph, E. coli and Proteus",
+   "B": "Staph, Moraxella and E. coli",
+   "C": "Strep pneumoniae, H. influenzae and M. catarrhalis",
+   "D": "Streptococci, Staph and Pseudomonas",
+   "E": "Staph, Bacteroides and fungus"
+  },
+  "answer": "C",
+  "explanation": "The three classic pathogens of acute otitis media are Streptococcus pneumoniae, Haemophilus influenzae and Moraxella catarrhalis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00848"
+  ],
+  "stem": "All of the following organisms are involved in acute otitis media EXCEPT:",
+  "options": {
+   "A": "Streptococcus pneumoniae",
+   "B": "Haemophilus influenzae",
+   "C": "Pseudomonas aeruginosa",
+   "D": "Moraxella catarrhalis",
+   "E": "Streptococcus pyogenes"
+  },
+  "answer": "C",
+  "explanation": "Pseudomonas aeruginosa is typical of chronic suppurative otitis media and otitis externa, not acute otitis media.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00662"
+  ],
+  "stem": "A 6-year-old girl is diagnosed with acute otitis media. What is the usual early symptom with which she presents?",
+  "options": {
+   "A": "Hearing loss",
+   "B": "Ear discharge",
+   "C": "Pain",
+   "D": "Tinnitus",
+   "E": "Vertigo"
+  },
+  "answer": "C",
+  "explanation": "Earache is the main early symptom, from tubal occlusion and inflamed, bulging drum; discharge appears only after perforation, when pain is relieved.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00003",
+   "C00162",
+   "C00342",
+   "C01815",
+   "C01907",
+   "C00905"
+  ],
+  "stem": "A 4-year-old child presents with severe right earache and high-grade fever following a runny nose. Examination shows a congested right tympanic membrane. What is the most appropriate diagnosis?",
+  "options": {
+   "A": "Acute mastoiditis",
+   "B": "Acute otitis media",
+   "C": "Chronic otitis media",
+   "D": "Otitis externa",
+   "E": "Otitis media with effusion"
+  },
+  "answer": "B",
+  "explanation": "Acute onset earache with fever after an upper respiratory infection and a congested drum is acute otitis media. OME is painless and afebrile; mastoiditis needs postauricular signs.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00554"
+  ],
+  "stem": "A 12-year-old presents with earache and decreased hearing for 3 days. Otoscopy shows a cartwheel appearance of the tympanic membrane. What is the clinical diagnosis?",
+  "options": {
+   "A": "Acute otitis media",
+   "B": "Furunculosis",
+   "C": "Diffuse otitis externa",
+   "D": "Chronic otitis media",
+   "E": "Otomycosis"
+  },
+  "answer": "A",
+  "explanation": "Cartwheel appearance (dilated radial vessels on the drum) is the presuppuration stage of acute otitis media.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00829"
+  ],
+  "stem": "A 22-year-old man presents with sudden right earache for 4 days after an upper respiratory tract infection. The right tympanic membrane is congested with a leash of blood vessels along the handle of the malleus, and there is right conductive hearing loss. The most likely diagnosis is:",
+  "options": {
+   "A": "Acute otitis media",
+   "B": "Serous otitis media",
+   "C": "Fungal otitis externa",
+   "D": "Tuberculous otitis media",
+   "E": "Bullous myringitis"
+  },
+  "answer": "A",
+  "explanation": "Prominent vessels along the malleus handle and pars tensa are the early (presuppuration) stage of acute otitis media.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00737",
+   "C00915"
+  ],
+  "stem": "A 5-year-old boy has 3 days of fever, pain and hearing loss in the right ear. One day ago there was some bleeding and discharge from the ear, after which pain and fever subsided. There is no canal tenderness or oedema; there is mucopurulent discharge in the canal and a small tympanic membrane perforation. What is the diagnosis?",
+  "options": {
+   "A": "Boil of the ear",
+   "B": "Acute suppurative otitis media",
+   "C": "Subperiosteal abscess",
+   "D": "Bezold abscess",
+   "E": "CSF otorrhoea"
+  },
+  "answer": "B",
+  "explanation": "Relief of pain and fever when the drum ruptures and discharges is the stage of suppuration of acute suppurative otitis media.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02078"
+  ],
+  "stem": "The 'lighthouse sign' (pulsating discharge seen through a small perforation) on otoscopy is characteristic of:",
+  "options": {
+   "A": "Glomus jugulare",
+   "B": "Acute otitis media",
+   "C": "Aberrant carotid artery",
+   "D": "Suppurative labyrinthitis",
+   "E": "Bezold abscess"
+  },
+  "answer": "B",
+  "explanation": "In acute otitis media with a small perforation, pus pulsates through the hole with each heartbeat, the lighthouse sign. Glomus tumours give a pulsation (Brown) sign of a red mass.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00468"
+  ],
+  "stem": "A 5-year-old boy has sudden ear pain with high-grade fever. The drum is congested. What is the treatment of choice?",
+  "options": {
+   "A": "Gentamicin",
+   "B": "Acyclovir",
+   "C": "Mastoid exploration",
+   "D": "Oral amoxicillin and analgesics",
+   "E": "Myringotomy"
+  },
+  "answer": "D",
+  "explanation": "Uncomplicated acute otitis media is treated with oral amoxicillin, analgesics and decongestants; surgery is kept for bulging drums or complications.",
+  "key_note": "Some paper keys marked C (mastoid exploration); correct is D, as there is no mastoiditis and early AOM is treated medically.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00615",
+   "C00075",
+   "C00196",
+   "C00657",
+   "C01946",
+   "C00831"
+  ],
+  "stem": "A 3-year-old child has fever and right earache for 48 hours not relieved by medication. Otoscopy shows a congested tympanic membrane with a slight bulge and cartwheel appearance. What is the treatment of choice?",
+  "options": {
+   "A": "Myringotomy with broad spectrum antibiotics",
+   "B": "Myringotomy with grommet and antibiotics",
+   "C": "Only antibiotics and analgesics",
+   "D": "Wait and observe",
+   "E": "Self-limiting, no treatment required"
+  },
+  "answer": "A",
+  "explanation": "A bulging drum with pain not settling on medical treatment is an indication for myringotomy to drain pus, combined with antibiotics; a grommet is not needed for a single acute episode.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00661"
+  ],
+  "stem": "Which of the following, if not treated properly, can lead to tubotympanic type of CSOM?",
+  "options": {
+   "A": "Acute otitis media",
+   "B": "Cholesteatoma",
+   "C": "Mastoiditis",
+   "D": "Otitis externa",
+   "E": "Myringitis bullosa"
+  },
+  "answer": "A",
+  "explanation": "Tubotympanic CSOM is usually the sequel of a perforation left by acute otitis media that failed to heal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00724"
+  ],
+  "stem": "Otitis media with effusion is caused by:",
+  "options": {
+   "A": "Obstruction of the Eustachian tube",
+   "B": "Ascending infection from the upper respiratory tract",
+   "C": "Water entering through a perforated drum",
+   "D": "Blood-borne infection",
+   "E": "Spread of infection through fractures"
+  },
+  "answer": "A",
+  "explanation": "A blocked Eustachian tube fails to ventilate and drain the middle ear, creating negative pressure and an effusion behind an intact drum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00725"
+  ],
+  "stem": "The fluid in otitis media with effusion is:",
+  "options": {
+   "A": "An inflammatory exudate",
+   "B": "Secreted by minor salivary glands",
+   "C": "Produced by bacteria in the middle ear",
+   "D": "A transudate from dilated vessels due to negative intratympanic pressure",
+   "E": "Water entering from the canal while bathing"
+  },
+  "answer": "D",
+  "explanation": "Negative middle ear pressure from tubal block draws a transudate from the mucosal vessels; later the mucosa becomes secretory and the fluid thickens to glue.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00164",
+   "C00911",
+   "C00098"
+  ],
+  "stem": "What is the most common cause of acquired conductive deafness in children?",
+  "options": {
+   "A": "Glue ear (otitis media with effusion)",
+   "B": "Wax",
+   "C": "Rubella",
+   "D": "Aminoglycosides",
+   "E": "Atresia of the external auditory canal"
+  },
+  "answer": "A",
+  "explanation": "Otitis media with effusion is the commonest cause of acquired conductive hearing loss in school-age children. Rubella and aminoglycosides cause sensorineural loss; atresia is congenital.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00301",
+   "C00784",
+   "C00356",
+   "C00384",
+   "C00791"
+  ],
+  "stem": "A 7-year-old has fluctuating hearing loss, occasional mild earache and falling school performance for several months, with no ear discharge. Both tympanic membranes are dull, opaque and immobile. The most probable diagnosis is:",
+  "options": {
+   "A": "Acute mastoiditis",
+   "B": "Acute otitis media",
+   "C": "CSOM",
+   "D": "Otitis media with effusion",
+   "E": "Chronic otitis externa"
+  },
+  "answer": "D",
+  "explanation": "A dull, immobile intact drum with fluctuating deafness and no discharge is otitis media with effusion (glue ear).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00299",
+   "C00865"
+  ],
+  "stem": "A 5-year-old mouth breather snores at night and has impaired hearing. Pure tone audiometry shows bilateral conductive deafness and tympanometry shows a flat (type B) curve. The most likely diagnosis is:",
+  "options": {
+   "A": "Acute otitis media",
+   "B": "Otitis media with effusion",
+   "C": "Ossicular discontinuity",
+   "D": "Perforation of the tympanic membrane",
+   "E": "Otosclerosis"
+  },
+  "answer": "B",
+  "explanation": "Adenoid hypertrophy blocks the Eustachian tube and causes OME; a flat type B tympanogram means fluid in the middle ear. Ossicular discontinuity gives type Ad.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00642",
+   "C00561"
+  ],
+  "stem": "The mother of a 5-year-old reports impaired hearing for about a month, with no pain or discharge but with mouth breathing. Both tympanic membranes are dull and show air bubbles. What is the cause of the hearing loss?",
+  "options": {
+   "A": "CSOM",
+   "B": "Acute otitis media",
+   "C": "Otitis media with effusion",
+   "D": "Wax in the ears",
+   "E": "Otosclerosis"
+  },
+  "answer": "C",
+  "explanation": "Air bubbles or a fluid level behind a dull intact drum are characteristic of otitis media with effusion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00245",
+   "C00470",
+   "C01948",
+   "C00085",
+   "C00624",
+   "C00641",
+   "C00012"
+  ],
+  "stem": "A 4-year-old has decreased hearing for 2 months with recurrent URTI. Otoscopy shows a dull tympanic membrane and otitis media with effusion is suspected. What is the best investigation to confirm it?",
+  "options": {
+   "A": "Brainstem evoked response audiometry",
+   "B": "Pure tone audiometry",
+   "C": "Tuning fork tests",
+   "D": "Tympanometry",
+   "E": "Speech audiometry"
+  },
+  "answer": "D",
+  "explanation": "Tympanometry confirms middle ear fluid with a flat type B curve and needs no cooperation from a young child.",
+  "key_note": "One paper key marked A (BERA); correct is D: BERA tests neural thresholds, not middle ear fluid.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00310"
+  ],
+  "stem": "A 45-year-old man presents with persistent unilateral middle ear effusion. The most important management principle is to:",
+  "options": {
+   "A": "Screen and treat any nasal allergy",
+   "B": "Exclude nasopharyngeal carcinoma",
+   "C": "Perform myringotomy with long-stay ventilation tube",
+   "D": "Provide a hearing aid and reassure",
+   "E": "Give long-term decongestants and antihistamines"
+  },
+  "answer": "B",
+  "explanation": "Unilateral serous otitis media in an adult must be assumed to be due to a nasopharyngeal tumour blocking the tube until proved otherwise (Dhingra).",
+  "key_note": "Some paper keys marked C (ventilation tube); correct is B: nasopharyngeal carcinoma must be excluded before treating the effusion.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00800"
+  ],
+  "stem": "The most common complication (sequel) of chronic otitis media with effusion among these is:",
+  "options": {
+   "A": "Acute otitis media",
+   "B": "Adhesive otitis media",
+   "C": "Otitis externa",
+   "D": "Tympanosclerosis",
+   "E": "Cholesterol granuloma"
+  },
+  "answer": "D",
+  "explanation": "Long-standing effusion leads to atrophic drum, retraction, ossicular necrosis and tympanosclerosis (chalky hyalinised deposits on the drum and ossicles); tympanosclerosis is the accepted key.",
+  "key_note": "Several options are recognised sequelae of OME; tympanosclerosis is the accepted answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00799",
+   "C00318",
+   "C00772",
+   "C00819",
+   "C00550",
+   "C00726"
+  ],
+  "stem": "A 5-year-old has had persistent serous effusions in both ears for 6 months after an acute middle ear infection, with 40 dB conductive loss and school problems. What is the best treatment?",
+  "options": {
+   "A": "Observe for another 3 months",
+   "B": "Broad spectrum antibiotics for 3 days",
+   "C": "Hearing aid",
+   "D": "Ventilation tubes in both ears",
+   "E": "Topical ear drops and follow up"
+  },
+  "answer": "D",
+  "explanation": "Bilateral effusion beyond 3 months with significant hearing loss affecting school is an indication for ventilation tubes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00160",
+   "C00605"
+  ],
+  "stem": "Myringotomy with grommet insertion is the ideal surgical treatment for:",
+  "options": {
+   "A": "Acute otitis media",
+   "B": "Serous otitis media (otitis media with effusion)",
+   "C": "Adhesive otitis media",
+   "D": "Retracted tympanic membrane",
+   "E": "Cholesteatoma"
+  },
+  "answer": "B",
+  "explanation": "Grommets provide long-term ventilation of the middle ear, which is what persistent OME needs.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00609",
+   "C00675"
+  ],
+  "stem": "The commonest indication for myringotomy is:",
+  "options": {
+   "A": "Myringitis bullosa",
+   "B": "Serous otitis media",
+   "C": "CSOM",
+   "D": "Mastoiditis",
+   "E": "Otosclerosis"
+  },
+  "answer": "B",
+  "explanation": "Fluid in the middle ear from serous otitis media is the commonest reason for myringotomy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00707"
+  ],
+  "stem": "Myringotomy is indicated in:",
+  "options": {
+   "A": "Secretory otitis media",
+   "B": "Acute otitis media with bulging drum",
+   "C": "Otitic barotrauma",
+   "D": "All of the above",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "Myringotomy drains fluid in serous otitis media, pus in acute otitis media with bulging drum, and blood or fluid in barotrauma that does not resolve.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00275",
+   "C00669"
+  ],
+  "stem": "In a child with otitis media with effusion, grommet insertion is planned. Which quadrant of the tympanic membrane is preferred?",
+  "options": {
+   "A": "Anteroinferior",
+   "B": "Anterosuperior",
+   "C": "Attic (pars flaccida)",
+   "D": "Posteroinferior",
+   "E": "Posterosuperior"
+  },
+  "answer": "A",
+  "explanation": "Grommets are placed in the anteroinferior quadrant, away from the ossicles and where they stay longer.",
+  "key_note": "One paper key marked B (anterosuperior); correct is A: the anteroinferior quadrant is the standard site for a grommet.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00755"
+  ],
+  "stem": "Regarding myringotomy, choose the best answer:",
+  "options": {
+   "A": "It is done in the anterosuperior quadrant",
+   "B": "It is done in the posterosuperior quadrant",
+   "C": "It is done in the posteroinferior quadrant",
+   "D": "It is done in the anteroinferior quadrant",
+   "E": "It is done in the pars flaccida"
+  },
+  "answer": "C",
+  "explanation": "In acute suppurative otitis media the incision is circumferential in the posteroinferior quadrant; in serous otitis media a radial incision may be posteroinferior or anteroinferior. Posterosuperior is avoided because of the incudostapedial joint.",
+  "key_note": "Source key starred both C and D; Dhingra uses the posteroinferior quadrant for all myringotomies, with anteroinferior also used for serous otitis media and grommets.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00004"
+  ],
+  "stem": "A 7-year-old child with bilateral serous otitis media is planned for myringotomy and grommet insertion. Which structure is at risk if the incision is placed posterosuperiorly?",
+  "options": {
+   "A": "Incudomalleal joint",
+   "B": "Incudostapedial joint",
+   "C": "Body of incus",
+   "D": "Tympanic annulus",
+   "E": "Handle of malleus"
+  },
+  "answer": "B",
+  "explanation": "The long process of incus and the incudostapedial joint lie just behind the posterosuperior quadrant, so incisions there are avoided.",
+  "key_note": "One paper version had no marked answer and also listed chorda tympani, which lies in the same area; option E written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00718"
+  ],
+  "stem": "During flying, otitic barotrauma occurs:",
+  "options": {
+   "A": "During ascent",
+   "B": "During descent",
+   "C": "During both",
+   "D": "At cruising altitude",
+   "E": "None of the above"
+  },
+  "answer": "B",
+  "explanation": "On descent ambient pressure rises and, if the tube fails to open, negative middle ear pressure locks the tube; on ascent air escapes passively.",
+  "key_note": "Option D written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00474",
+   "C00622",
+   "C00643",
+   "C00081",
+   "C00161",
+   "C00193",
+   "C00546"
+  ],
+  "stem": "A man with an upper respiratory tract infection travels by air. During landing he develops sudden severe right ear pain and hearing loss. He is afebrile, and blood and air bubbles are seen behind an intact tympanic membrane. The diagnosis is:",
+  "options": {
+   "A": "Barotrauma",
+   "B": "Acute suppurative otitis media",
+   "C": "Secretory otitis media",
+   "D": "Ossicular chain disruption",
+   "E": "Fracture of the petrous bone"
+  },
+  "answer": "A",
+  "explanation": "Haemorrhagic effusion with air bubbles behind an intact drum after flying is typical of otitic barotrauma.",
+  "key_note": "",
+  "figure": ""
+ }
+]

@@ -1,0 +1,387 @@
+[
+ {
+  "cids": [
+   "C00561"
+  ],
+  "stem": "Atropine causes:",
+  "options": {
+   "A": "Miosis",
+   "B": "Mydriasis and cycloplegia",
+   "C": "IOP reduction",
+   "D": "Tear secretion"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Atropine blocks muscarinic receptors in the sphincter pupillae and ciliary muscle, giving pupil dilatation and paralysis of accommodation. It can raise IOP in narrow angles and reduces tear secretion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00640"
+  ],
+  "stem": "Which of the following drugs has no cycloplegic action?",
+  "options": {
+   "A": "Phenylephrine",
+   "B": "Homatropine",
+   "C": "Cyclopentolate",
+   "D": "Atropine",
+   "E": "Tropicamide"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Phenylephrine is an alpha-1 agonist that dilates the pupil through the dilator pupillae but does not affect the ciliary muscle. All the others are antimuscarinics and cause cycloplegia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01338"
+  ],
+  "stem": "Which of the following has the longest cycloplegic effect?",
+  "options": {
+   "A": "Cyclopentolate",
+   "B": "Tropicamide",
+   "C": "Atropine",
+   "D": "Pilocarpine",
+   "E": "Phenylephrine"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Atropine cycloplegia lasts 7 to 14 days, compared with about 24 hours for cyclopentolate and 4 to 6 hours for tropicamide.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01337"
+  ],
+  "stem": "A long-acting mydriatic is:",
+  "options": {
+   "A": "Atropine eye drops",
+   "B": "Tropicamide (Mydriacyl) eye drops",
+   "C": "Homatropine eye drops",
+   "D": "Pilocarpine eye drops",
+   "E": "Chloramphenicol eye drops"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Atropine is the longest-acting mydriatic and cycloplegic, lasting up to two weeks. Homatropine lasts a few days and tropicamide only hours.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01339"
+  ],
+  "stem": "A short-acting mydriatic is:",
+  "options": {
+   "A": "Atropine eye drops",
+   "B": "Tropicamide (Mydriacyl) eye drops",
+   "C": "Homatropine eye drops",
+   "D": "Pilocarpine eye drops",
+   "E": "Chloramphenicol eye drops"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Tropicamide acts within 20 to 30 minutes and wears off in 4 to 6 hours, making it the shortest-acting antimuscarinic mydriatic. Pilocarpine constricts the pupil.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01496",
+   "C01494"
+  ],
+  "stem": "Which drug is routinely used as a mydriatic for fundus examination in the outpatient department?",
+  "options": {
+   "A": "Atropine",
+   "B": "Cyclopentolate",
+   "C": "Homatropine",
+   "D": "Tropicamide",
+   "E": "Scopolamine"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Tropicamide (often with phenylephrine) is the most frequently used drug to dilate the pupil for fundoscopy because it is quick in onset and short in action.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00252"
+  ],
+  "stem": "A 55-year-old man with bilateral cataract is planned for phacoemulsification. Which drops would you prescribe for operative mydriasis during cataract surgery?",
+  "options": {
+   "A": "Topical tropicamide 1%",
+   "B": "Topical cyclopentolate 1%",
+   "C": "Topical atropine 1%",
+   "D": "Topical NSAID 1%",
+   "E": "Topical proparacaine 1%"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Tropicamide (usually combined with phenylephrine) gives rapid, adequate, short-lived mydriasis for cataract surgery. Atropine is avoided because its effect lasts up to two weeks.",
+  "key_note": "One paper had a pen circle on C (atropine) beside the key A; correct is A: a short-acting mydriatic is preferred for routine surgery.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00371"
+  ],
+  "stem": "A 7-year-old is brought to the eye clinic for evaluation of vision. He reads 6/18 with both eyes unaided, and his refraction is about -3.0 dioptre sphere. Which drug should be used for cycloplegic refraction in this patient?",
+  "options": {
+   "A": "Atropine",
+   "B": "Cyclopentolate",
+   "C": "Phenylephrine",
+   "D": "Tropicamide",
+   "E": "Scopolamine"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cyclopentolate 1% gives adequate cycloplegia for refraction in school-age children within an hour. Atropine is kept for young children with high hypermetropia or squint; phenylephrine has no cycloplegic action.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01038",
+   "C01580",
+   "C01581"
+  ],
+  "stem": "Which of the following drops is used as a topical anaesthetic?",
+  "options": {
+   "A": "Proparacaine (Alcaine)",
+   "B": "Diclofenac",
+   "C": "Neomycin",
+   "D": "Gentamicin",
+   "E": "Timolol"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Proparacaine 0.5% is the standard topical anaesthetic drop in the eye clinic. Diclofenac is an NSAID and timolol a beta blocker.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00832"
+  ],
+  "stem": "Local anaesthetic drops are used in all of the following EXCEPT:",
+  "options": {
+   "A": "Removal of sutures",
+   "B": "Removal of corneal foreign body",
+   "C": "Treatment of corneal ulcer",
+   "D": "Applanation tonometry",
+   "E": "Gonioscopy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Topical anaesthetics are used for short procedures but never prescribed as treatment, because repeated use delays epithelial healing and can cause toxic keratopathy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00833"
+  ],
+  "stem": "Ciprofloxacin is:",
+  "options": {
+   "A": "Antiglaucoma drug",
+   "B": "Antibiotic",
+   "C": "Mydriatic",
+   "D": "Antifungal",
+   "E": "None of the above"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Ciprofloxacin is a fluoroquinolone antibiotic widely used as eye drops for bacterial conjunctivitis and keratitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00289"
+  ],
+  "stem": "Which of the following antibiotics does NOT inhibit bacterial cell wall synthesis?",
+  "options": {
+   "A": "Benzylpenicillin",
+   "B": "Vancomycin",
+   "C": "Cephalosporins",
+   "D": "Ciprofloxacin",
+   "E": "Bacitracin"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Ciprofloxacin inhibits bacterial DNA gyrase. Penicillins, cephalosporins, vancomycin and bacitracin all act on peptidoglycan cell wall synthesis.",
+  "key_note": "One paper key marked E (Bacitracin) and a handwritten 'e' was seen on another; correct is D: bacitracin blocks peptidoglycan synthesis, so it is a cell wall inhibitor.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01332"
+  ],
+  "stem": "All of the following are modes of ocular steroid administration EXCEPT:",
+  "options": {
+   "A": "Topical drops",
+   "B": "Intravitreal",
+   "C": "Peribulbar",
+   "D": "Sublingual",
+   "E": "Topical ointments"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Ocular steroids are given as drops, ointment, periocular (sub-Tenon or peribulbar) and intravitreal injections, or systemically by mouth or vein. The sublingual route is not used.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00830"
+  ],
+  "stem": "Topical steroids are contraindicated in:",
+  "options": {
+   "A": "Uveitis",
+   "B": "Dendritic ulcer",
+   "C": "Glaucoma",
+   "D": "Myopia",
+   "E": "Hypermetropia"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Steroids enhance herpes simplex replication and can turn a dendritic ulcer into a large geographic ulcer or perforation. They are the mainstay of treatment for anterior uveitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01248",
+   "C00418",
+   "C01308",
+   "C01356"
+  ],
+  "stem": "The most common side effect of topical steroids is:",
+  "options": {
+   "A": "Fungal infections",
+   "B": "Corneal melting",
+   "C": "Raised intraocular pressure",
+   "D": "Serous retinal detachment",
+   "E": "Optic neuropathy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Topical steroids raise IOP in steroid responders within weeks by reducing trabecular outflow, so IOP must be monitored during treatment.",
+  "key_note": "A merged variant's papers disagreed between glaucoma and cataract; raised IOP is kept as the commonest effect of topical steroids.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00560",
+   "C00580",
+   "C00594"
+  ],
+  "stem": "Long-term steroid use may cause:",
+  "options": {
+   "A": "Hypotony",
+   "B": "Cataract",
+   "C": "Mydriasis",
+   "D": "Retinal tear"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Prolonged steroid therapy causes posterior subcapsular cataract; steroid-induced glaucoma is the other major complication. Steroids do not cause hypotony, mydriasis or retinal tears.",
+  "key_note": "Not marked in some source papers; answer by reviewer. A two-option version offered cataract and steroid-induced glaucoma, both of which are true.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00249",
+   "C00049"
+  ],
+  "stem": "A 30-year-old man has gradually decreasing vision for 6 months, worse in bright sunlight. He has used topical steroid drops for allergic conjunctivitis (spring catarrh) on and off for many years. On distant direct ophthalmoscopy the red reflex is obscured. What is the most likely diagnosis?",
+  "options": {
+   "A": "Macular degeneration",
+   "B": "Iritis",
+   "C": "Scleritis",
+   "D": "Posterior subcapsular cataract",
+   "E": "Amblyopia"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Long-term steroid use causes posterior subcapsular cataract, which lies on the visual axis, causes glare in bright light (pupil constricts) and dims the red reflex.",
+  "key_note": "One paper had a pen circle on A (Macular degeneration) and another mark fell on a different letter because of reordered options; correct is D: Jatoi lists posterior subcapsular cataract as a steroid side effect.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00288",
+   "C00025"
+  ],
+  "stem": "A 30-year-old woman complains of bilateral loss of vision. VA is 6/18 right and 6/24 left, with defective colour vision and a normal fundus. Which drug is most likely to cause this?",
+  "options": {
+   "A": "Chloramphenicol",
+   "B": "Oral steroid",
+   "C": "Penicillin",
+   "D": "Tetracycline",
+   "E": "Ethambutol"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Bilateral reduced acuity with impaired colour vision and a normal fundus suggests a toxic optic neuropathy, classically from ethambutol.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00735"
+  ],
+  "stem": "A 25-year-old woman has drooping of both eyelids that worsens towards the evening. The ptosis increases with fatigue, and muscle power is normal at baseline but weakens with exercise. Which medication is most likely to worsen her condition?",
+  "options": {
+   "A": "Spironolactone",
+   "B": "Azathioprine",
+   "C": "Gentamicin",
+   "D": "Pyridostigmine",
+   "E": "Ceftriaxone"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "This is myasthenia gravis, and aminoglycosides such as gentamicin impair neuromuscular transmission and can precipitate a crisis. Pyridostigmine and azathioprine are treatments.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01059"
+  ],
+  "stem": "Which statement is true regarding ophthalmic preparations?",
+  "options": {
+   "A": "Eye drops can cause systemic adverse effects from the administered drug",
+   "B": "Eye ointments are best reserved for daytime use",
+   "C": "In the community all eye drops should be discarded 2 months after opening",
+   "D": "Children tolerate eye drops better than ointment",
+   "E": "A cold drop from the fridge irritates the eye more than one at room temperature"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Drops drain through the nasolacrimal duct into the nasal mucosa and are absorbed systemically, so timolol can cause bronchospasm or bradycardia. Ointments blur vision and are best used at night, and opened drops are usually discarded after 4 weeks.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01606"
+  ],
+  "stem": "What is the effect of cycloplegic eye drops on accommodation?",
+  "options": {
+   "A": "Spasm of accommodation",
+   "B": "Paralysis of accommodation",
+   "C": "No effect",
+   "D": "Attenuation of accommodation",
+   "E": "Alternating spasm and paralysis"
+  },
+  "answer": "B",
+  "explanation": "Cycloplegics such as atropine and cyclopentolate block the muscarinic receptors of the ciliary muscle and paralyse accommodation, which is why they are used for cycloplegic refraction.",
+  "key_note": "",
+  "figure": ""
+ }
+]

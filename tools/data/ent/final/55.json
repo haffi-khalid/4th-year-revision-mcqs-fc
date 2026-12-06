@@ -1,0 +1,35 @@
+[
+ {
+  "cids": [
+   "C01508"
+  ],
+  "stem": "All of the following conditions are associated with snoring except:",
+  "options": {
+   "A": "Angiofibroma",
+   "B": "Laryngeal papillomatosis",
+   "C": "Antrochoanal polyp",
+   "D": "Adenoids"
+  },
+  "answer": "B",
+  "explanation": "Snoring comes from vibration of soft tissues in the nose, nasopharynx and oropharynx during sleep, so nasal and nasopharyngeal obstruction (adenoids, angiofibroma, antrochoanal polyp) cause it. Laryngeal papillomatosis presents with hoarseness and stridor rather than snoring.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00374"
+  ],
+  "stem": "A 34-year-old man presents with snoring, recurrent sore throats and sleep apnoea for the last 6 months. He is obese with a short neck. Oropharyngeal examination shows an enlarged uvula and bilateral grade III tonsillar hypertrophy. What is the most appropriate treatment?",
+  "options": {
+   "A": "Reassurance and speech therapy",
+   "B": "Weight reduction and sleep exercises",
+   "C": "Weight reduction and tonsillectomy",
+   "D": "Continuous positive airway pressure",
+   "E": "Weight reduction and uvulopalatopharyngoplasty (UPPP)"
+  },
+  "answer": "E",
+  "explanation": "Obesity must be addressed, and the obstruction here is at both the tonsils and the long uvula and soft palate. Uvulopalatopharyngoplasty removes the tonsils and trims the uvula and palate, so it treats both sites, whereas tonsillectomy alone leaves the palatal component.",
+  "key_note": "Source option read \"uvulopalatoplasty\"; reworded to UPPP, which is the operation that removes tonsils and trims the uvula and palate.",
+  "figure": ""
+ }
+]

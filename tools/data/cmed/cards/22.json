@@ -1,0 +1,65 @@
+[
+ {
+  "id": "22-f1",
+  "f": "What is consanguinity?",
+  "a": "Marriage between blood relatives such as first cousins",
+  "w": "It raises the risk of autosomal recessive disorders.",
+  "r": "",
+  "covers": [
+   "22-1"
+  ]
+ },
+ {
+  "id": "22-f2",
+  "f": "Which ethical principle supports a patient's right to choose or refuse treatment?",
+  "a": "Autonomy",
+  "w": "A terminal patient choosing comfort care is exercising autonomy.",
+  "r": "",
+  "covers": [
+   "22-2",
+   "22-7"
+  ]
+ },
+ {
+  "id": "22-f3",
+  "f": "Which principle guides a DNR order in a hopeless prognosis?",
+  "a": "Non-maleficence",
+  "w": "Resuscitation would cause suffering without benefit.",
+  "x": "Beneficence is doing good.",
+  "r": "",
+  "covers": [
+   "22-3"
+  ]
+ },
+ {
+  "id": "22-f4",
+  "f": "Which principle protects medical records and research data?",
+  "a": "Confidentiality",
+  "w": "Records are shared on a need-to-know basis with consent.",
+  "r": "",
+  "covers": [
+   "22-4",
+   "22-5"
+  ]
+ },
+ {
+  "id": "22-f5",
+  "f": "Which principle includes the right to withdraw from research at any time?",
+  "a": "Informed consent",
+  "w": "It puts autonomy into practice.",
+  "r": "",
+  "covers": [
+   "22-6"
+  ]
+ },
+ {
+  "id": "22-f6",
+  "f": "What is implied consent?",
+  "a": "Consent inferred from the patient's conduct, such as coming to the doctor",
+  "w": "It covers only routine non-invasive examination.",
+  "r": "",
+  "covers": [
+   "22-8"
+  ]
+ }
+]

@@ -1,0 +1,388 @@
+[
+ {
+  "id": "52-f1",
+  "f": "Which neck space runs from skull base to coccyx?",
+  "a": "Prevertebral space.",
+  "w": "It lies between vertebral bodies and prevertebral fascia; the retropharyngeal space ends at the tracheal bifurcation.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-1"
+  ]
+ },
+ {
+  "id": "52-f2",
+  "f": "Which space is called Lincoln's highway?",
+  "a": "Carotid sheath space.",
+  "w": "It runs from skull base to mediastinum so infection travels down it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "52-2"
+  ]
+ },
+ {
+  "id": "52-f3",
+  "f": "Pus between the tonsil capsule and superior constrictor is called?",
+  "a": "Quinsy (peritonsillar abscess) in the peritonsillar space.",
+  "w": "Pus lateral to the constrictor would be a parapharyngeal abscess.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.279",
+  "covers": [
+   "52-3",
+   "52-4",
+   "52-5",
+   "52-6"
+  ]
+ },
+ {
+  "id": "52-f4",
+  "f": "Which age group does quinsy mostly affect?",
+  "a": "Adults.",
+  "w": "It is rare in children even though tonsillitis is commoner in them.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.279",
+  "covers": [
+   "52-7"
+  ]
+ },
+ {
+  "id": "52-f5",
+  "f": "Where does pus collect in quinsy?",
+  "a": "Near the upper pole of the tonsil.",
+  "w": "This explains bulge of the soft palate and anterior pillar and is where it is drained.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-8"
+  ]
+ },
+ {
+  "id": "52-f6",
+  "f": "What differentiates peritonsillar abscess from acute tonsillitis?",
+  "a": "Trismus.",
+  "w": "Pterygoid spasm shows spread into the peritonsillar space; sore throat and fever occur in both.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-9",
+   "52-10"
+  ]
+ },
+ {
+  "id": "52-f7",
+  "f": "Which muscle spasm causes trismus in quinsy?",
+  "a": "Medial pterygoid.",
+  "w": "It lies just lateral to the superior constrictor and is irritated by inflammation.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-11"
+  ]
+ },
+ {
+  "id": "52-f8",
+  "f": "Which condition has a hot potato voice?",
+  "a": "Peritonsillar abscess.",
+  "w": "Swollen soft palate and pillars muffle speech; cleft palate gives hypernasal speech.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.279",
+  "covers": [
+   "52-12"
+  ]
+ },
+ {
+  "id": "52-f9",
+  "f": "Presenting symptom of quinsy so severe saliva dribbles?",
+  "a": "Odynophagia.",
+  "w": "Pain prevents swallowing of saliva; referred earache may occur too.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.279",
+  "covers": [
+   "52-13"
+  ]
+ },
+ {
+  "id": "52-f10",
+  "f": "Hot potato voice, trismus, uvula pushed to the opposite side, unilateral throat pain and otalgia: diagnosis and pus site?",
+  "a": "Peritonsillar abscess; pus between tonsil capsule and superior constrictor.",
+  "w": "Earache is referred through CN IX and the jugulodigastric node is tender.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-14",
+   "52-15"
+  ]
+ },
+ {
+  "id": "52-f11",
+  "f": "Where can a peritonsillar abscess extend laterally and posteriorly?",
+  "a": "Into the parapharyngeal space.",
+  "w": "Pus can break through the superior constrictor.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-16"
+  ]
+ },
+ {
+  "id": "52-f12",
+  "f": "Quinsy not responding to oral antibiotics: treatment?",
+  "a": "Incision and drainage with IV antibiotics.",
+  "w": "An established abscess needs drainage at the point of maximum bulge.",
+  "h": "",
+  "x": "",
+  "c": "Needle aspiration is an alternative in some centres; the exam key is incision and drainage.",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-17"
+  ]
+ },
+ {
+  "id": "52-f13",
+  "f": "Where is quinsy incised?",
+  "a": "At the junction of a horizontal line through the base of the uvula and a vertical line along the anterior pillar.",
+  "w": "This is the point of maximum bulge above the upper pole.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-18"
+  ]
+ },
+ {
+  "id": "52-f14",
+  "f": "Advice after drainage of quinsy in a young adult?",
+  "a": "Interval tonsillectomy after about 4 to 6 weeks.",
+  "w": "Quinsy recurs; surgery waits for inflammation to settle.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-19"
+  ]
+ },
+ {
+  "id": "52-f15",
+  "f": "Ludwig angina involves which space?",
+  "a": "Submandibular space (sublingual plus submaxillary and submental compartments).",
+  "w": "It is cellulitis rather than a localised abscess.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.278",
+  "covers": [
+   "52-20",
+   "52-22"
+  ]
+ },
+ {
+  "id": "52-f16",
+  "f": "Commonest cause of Ludwig angina?",
+  "a": "Dental infection, usually of lower molars.",
+  "w": "Their roots lie below the mylohyoid line; about 80% of cases.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.278",
+  "covers": [
+   "52-21"
+  ]
+ },
+ {
+  "id": "52-f17",
+  "f": "Why does Ludwig angina obstruct the airway?",
+  "a": "Floor of mouth swelling pushes the tongue up and back.",
+  "w": "Laryngeal oedema may add to it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.279",
+  "covers": [
+   "52-23"
+  ]
+ },
+ {
+  "id": "52-f18",
+  "f": "Lower molar infection, indurated non-fluctuant submandibular swelling, swollen floor of mouth, tongue pushed back: diagnosis?",
+  "a": "Ludwig angina.",
+  "w": "Brawny cellulitis rather than frank pus is typical.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.279",
+  "covers": [
+   "52-24"
+  ]
+ },
+ {
+  "id": "52-f19",
+  "f": "Emergency treatment of Ludwig angina with trismus and breathing difficulty?",
+  "a": "Tracheostomy (under local anaesthesia).",
+  "w": "Intubation is difficult and dangerous with a swollen floor of mouth and trismus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.279",
+  "covers": [
+   "52-25"
+  ]
+ },
+ {
+  "id": "52-f20",
+  "f": "Mainstay of treatment in Ludwig angina?",
+  "a": "High-dose systemic antibiotics.",
+  "w": "Incision and drainage and tracheostomy are added when needed.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.279",
+  "covers": [
+   "52-26"
+  ]
+ },
+ {
+  "id": "52-f21",
+  "f": "Most common complication of Ludwig angina (exam key)?",
+  "a": "Spread to the parapharyngeal space.",
+  "w": "Dhingra lists spread to the parapharyngeal and retropharyngeal spaces first. Airway obstruction is the most dangerous.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.279",
+  "covers": [
+   "52-27"
+  ]
+ },
+ {
+  "id": "52-f22",
+  "f": "Fever, trismus, tonsil pushed medially, neck swelling behind jaw angle after molar extraction: diagnosis?",
+  "a": "Parapharyngeal abscess.",
+  "w": "Medial tonsil prolapse with swelling behind the angle of the jaw is typical.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.282",
+  "covers": [
+   "52-28"
+  ]
+ },
+ {
+  "id": "52-f23",
+  "f": "Beck's triad is seen in which abscess?",
+  "a": "Parapharyngeal abscess (tonsil prolapse, trismus, swelling behind jaw angle).",
+  "w": "It arises from the anterior compartment of the space.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.282",
+  "covers": [
+   "52-29"
+  ]
+ },
+ {
+  "id": "52-f24",
+  "f": "Which neck abscess is mostly under 3 years of age, and what is its picture?",
+  "a": "Acute retropharyngeal abscess: toxic toddler, dysphagia, noisy breathing, torticollis, unilateral posterior pharyngeal bulge.",
+  "w": "Retropharyngeal nodes atrophy by 3 to 4 years.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.281",
+  "covers": [
+   "52-30",
+   "52-31"
+  ]
+ },
+ {
+  "id": "52-f25",
+  "f": "Treatment of acute retropharyngeal abscess with airway compromise?",
+  "a": "Incision and drainage with systemic antibiotics.",
+  "w": "Done transorally with head low and suction ready.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.281",
+  "covers": [
+   "52-32"
+  ]
+ },
+ {
+  "id": "52-f26",
+  "f": "Which space leads infection straight to the mediastinum?",
+  "a": "The danger space (behind the retropharyngeal space).",
+  "w": "A retropharyngeal abscess can rupture into it and track to the diaphragm.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.283",
+  "covers": [
+   "52-33"
+  ]
+ },
+ {
+  "id": "52-f27",
+  "f": "Most feared complication of retropharyngeal abscess?",
+  "a": "Mediastinitis.",
+  "w": "Pus tracks down behind the oesophagus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.280",
+  "covers": [
+   "52-34"
+  ]
+ },
+ {
+  "id": "52-f28",
+  "f": "Cause and association of chronic retropharyngeal abscess?",
+  "a": "Tuberculosis, associated with cervical spine caries.",
+  "w": "It affects adults, with slow onset, evening fever and anorexia.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.281",
+  "covers": [
+   "52-35",
+   "52-36",
+   "52-37"
+  ]
+ },
+ {
+  "id": "52-f29",
+  "f": "Treatment of chronic retropharyngeal abscess?",
+  "a": "Incision and drainage through the neck, with antituberculous therapy.",
+  "w": "Drain along sternomastoid, never through the mouth.",
+  "h": "",
+  "x": "Acute type is drained orally; chronic type is drained through the neck.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.282",
+  "covers": [
+   "52-38"
+  ]
+ }
+]

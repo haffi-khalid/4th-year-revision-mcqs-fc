@@ -1,0 +1,32 @@
+{"sections": [
+ {"code": "S1", "title": "Concepts and epidemiology", "chapters": [
+  ["1", "Basic definitions and concepts of health and disease"],
+  ["3", "Epidemiology: measures, study designs, investigation of epidemics"],
+  ["7", "Screening and sampling"],
+  ["8", "Biostatistics and research methodology"],
+  ["9", "Demography"]]},
+ {"code": "S2", "title": "Communicable and non-communicable diseases", "chapters": [
+  ["4", "Communicable diseases"],
+  ["6", "Immunology, vaccines and EPI"],
+  ["5", "Non-communicable diseases"],
+  ["24", "Medical parasitology and entomology"]]},
+ {"code": "S3", "title": "Health systems and services", "chapters": [
+  ["10", "Primary health care and health systems"],
+  ["18", "Communication and health education"],
+  ["19", "IMNCI"],
+  ["20", "Disaster management"],
+  ["21", "School health services"],
+  ["22", "Social and behavioural sciences"],
+  ["23", "Community mental health"]]},
+ {"code": "S4", "title": "Environment, occupation and nutrition", "chapters": [
+  ["11", "Environment and health (water, air, housing, sanitation)"],
+  ["12", "Hospital waste management"],
+  ["13", "Occupational health"],
+  ["16", "Nutrition"],
+  ["17", "Radiation"]]},
+ {"code": "S5", "title": "Reproductive and child health", "chapters": [
+  ["14", "Reproductive, maternal and child health"],
+  ["15", "Family planning"]]},
+ {"code": "S6", "title": "Other", "chapters": [
+  ["G9", "Miscellaneous"]]}],
+ "notes": "Routing rules: 1) Incidence, prevalence, rates, risk measures (RR, OR, attributable risk), study designs, bias, outbreak investigation steps, carriers and modes of transmission in general go to 3. 2) Sensitivity, specificity, predictive values, screening criteria, sampling methods go to 7. 3) Mean, median, mode, SD, tests of significance, p values, data types, graphs, sample size go to 8. 4) Birth, death and fertility rates, population pyramid, demographic transition, growth rate, IMR/MMR definitions go to 9. 5) Specific infectious diseases (TB, malaria, cholera, typhoid, polio, measles, rabies, HIV, hepatitis, dengue, leprosy) and their control go to 4, except the vaccine itself (type, storage, cold chain, schedule, EPI) which goes to 6. 6) Diabetes, hypertension, CHD, cancer, obesity, accidents, smoking go to 5. 7) Vectors, insecticides, mosquito/fly/flea control, helminths go to 24. 8) Alma Ata, PHC elements, LHW programme, BHU/RHC, health indicators, health planning go to 10. 9) Water purification, chlorination, residual chlorine, air pollution, housing, excreta disposal, noise go to 11. 10) Hospital waste categories and disposal go to 12. 11) Pneumoconiosis, occupational diseases, ESI/workers' compensation, ergonomics go to 13. 12) Antenatal care, maternal mortality, low birth weight, breastfeeding, growth charts, under-5 care go to 14; contraception methods, Pearl index, eligible couples go to 15. 13) Protein energy malnutrition, vitamins, iodine, anaemia, food fortification, food poisoning and food hygiene go to 16. 14) IMNCI classifications and colour coding go to 19. 15) Health education methods, communication, counselling go to 18. 16) Earthquakes, floods, triage, mass casualties go to 20. 17) Social classes, culture, sociology, medical ethics go to 22. 18) Mental health, substance abuse go to 23. 19) ENT, eye or other off-subject questions go to G9."}

@@ -1,0 +1,381 @@
+[
+ {
+  "id": "7-f1",
+  "f": "Who should be chosen for a screening test?",
+  "a": "Persons without an apparent illness.",
+  "w": "Screening is a search for unrecognised disease in apparently healthy people. People with overt illness need diagnosis and treatment.",
+  "covers": [
+   "7-1"
+  ],
+  "r": "Excel Community Medicine, pdf p.142"
+ },
+ {
+  "id": "7-f2",
+  "f": "Which feature favours screening for a disease?",
+  "a": "High prevalence of the disease.",
+  "w": "A suitable disease is important, with a known natural history, a latent stage, confirmatory tests and effective treatment.",
+  "covers": [
+   "7-2"
+  ],
+  "r": "Excel Community Medicine, pdf p.143"
+ },
+ {
+  "id": "7-f3",
+  "f": "Which type of screening targets high risk groups and gives the best balance of cost and yield?",
+  "a": "High risk (selective) screening.",
+  "w": "It targets those most likely to have disease, so yield per test is highest and cost lowest.",
+  "covers": [
+   "7-3",
+   "7-4",
+   "7-5"
+  ],
+  "x": "Calling it mass screening.",
+  "r": "Excel Community Medicine, pdf p.390"
+ },
+ {
+  "id": "7-f4",
+  "f": "What is application of two or more screening tests together at one time to a group called?",
+  "a": "Multiphasic screening.",
+  "w": "Examples are Mantoux, chest X-ray and sputum done together, or blood pressure with urine albumin.",
+  "covers": [
+   "7-6",
+   "7-7"
+  ],
+  "x": "Calling it high risk screening.",
+  "r": "Excel Community Medicine, pdf p.143"
+ },
+ {
+  "id": "7-f5",
+  "f": "What are the two components of validity of a screening test?",
+  "a": "Sensitivity and specificity.",
+  "w": "Validity is the ability to separate diseased from non-diseased. Repeatability is reliability, a different criterion.",
+  "covers": [
+   "7-8"
+  ],
+  "x": "Choosing repeatability.",
+  "r": "Excel Community Medicine, pdf p.144"
+ },
+ {
+  "id": "7-f6",
+  "f": "What is the ability of a test to correctly identify those with the disease called?",
+  "a": "Sensitivity.",
+  "w": "Sensitivity = true positives / (true positives + false negatives) x 100.",
+  "covers": [
+   "7-9"
+  ],
+  "x": "Confusing with specificity.",
+  "r": "Excel Community Medicine, pdf p.144"
+ },
+ {
+  "id": "7-f7",
+  "f": "What does high sensitivity of a test imply?",
+  "a": "Few false negatives, so most diseased are detected and a negative result rules disease out (SnNout).",
+  "w": "A test with 95% sensitivity misses only 5 of 100 diseased. The cost is more false positives, needing confirmation.",
+  "covers": [
+   "7-10",
+   "7-11",
+   "7-12"
+  ],
+  "h": "SnNout: sensitive, negative, rules out.",
+  "x": "Confusing it with specificity, which rules a disease in (SpPin).",
+  "r": "Excel Community Medicine, pdf p.144"
+ },
+ {
+  "id": "7-f8",
+  "f": "Which has higher specificity for typhoid, Widal or blood culture, and why?",
+  "a": "Blood culture; it has few false positives and confirms the diagnosis (SpPin).",
+  "w": "Widal is often positive in unrelated fevers, so it has many false positives.",
+  "covers": [
+   "7-13"
+  ],
+  "h": "SpPin: specific, positive, rules in.",
+  "r": ""
+ },
+ {
+  "id": "7-f9",
+  "f": "In a two-step serial screening protocol, which combination suits cervical cancer?",
+  "a": "A high sensitivity test followed by a high specificity test.",
+  "w": "The first test catches nearly all cases, the second removes false positives before costly follow-up.",
+  "covers": [
+   "7-14"
+  ],
+  "x": "Putting the specific test first.",
+  "r": ""
+ },
+ {
+  "id": "7-f10",
+  "f": "What is the confirmatory test for hidden diabetes found in the community?",
+  "a": "Oral glucose tolerance test.",
+  "w": "Urine and blood sugar are screening tests. A 2 hour plasma glucose of 11.1 mmol/l or more after 75 g glucose confirms.",
+  "covers": [
+   "7-15"
+  ],
+  "x": "Choosing urinary glucose.",
+  "c": "The source marked urinary glucose; urine glucose is only a crude screening test.",
+  "r": ""
+ },
+ {
+  "id": "7-f11",
+  "f": "What is the interval between diagnosis at screening and the usual diagnosis at symptom appearance?",
+  "a": "Lead time.",
+  "w": "It is the advantage gained by screening.",
+  "covers": [
+   "7-16"
+  ],
+  "x": "Choosing incubation period.",
+  "r": "Excel Community Medicine, pdf p.390"
+ },
+ {
+  "id": "7-f12",
+  "f": "What bias makes survival look longer after screening without any real gain in survival time?",
+  "a": "Lead time bias.",
+  "w": "The survival clock starts earlier at screening, but death is not delayed.",
+  "covers": [
+   "7-17"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f13",
+  "f": "What is the amount of previously unrecognised disease diagnosed by screening called?",
+  "a": "Yield.",
+  "w": "It depends on test sensitivity, disease prevalence and participation. Screening high risk groups increases it.",
+  "covers": [
+   "7-18"
+  ],
+  "r": "Excel Community Medicine, pdf p.145"
+ },
+ {
+  "id": "7-f14",
+  "f": "What is the whole group from which a sample is drawn and about which conclusions are made?",
+  "a": "The population.",
+  "w": "The sample should carry the essential characteristics of the population so results can be generalised.",
+  "covers": [
+   "7-19",
+   "7-20"
+  ],
+  "r": "Excel Community Medicine, pdf p.145"
+ },
+ {
+  "id": "7-f15",
+  "f": "What is the group to which study results can be generalised called?",
+  "a": "Target population.",
+  "w": "The study population is the group from which the sample is actually drawn.",
+  "covers": [
+   "7-21"
+  ],
+  "x": "Choosing study population.",
+  "r": ""
+ },
+ {
+  "id": "7-f16",
+  "f": "The mean of a sample is called a what?",
+  "a": "Statistic.",
+  "w": "A value from a sample is a statistic, and the matching value for the whole population is a parameter.",
+  "covers": [
+   "7-22"
+  ],
+  "h": "Sample = statistic, population = parameter.",
+  "r": ""
+ },
+ {
+  "id": "7-f17",
+  "f": "Why is sampling used to study a population?",
+  "a": "It is time efficient (also saves money and manpower).",
+  "w": "Studying a sample instead of everyone is quicker and cheaper.",
+  "covers": [
+   "7-23"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f18",
+  "f": "What is a sample called that over-represents some population characteristics?",
+  "a": "Biased sample.",
+  "w": "It is not representative of the population.",
+  "covers": [
+   "7-24"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f19",
+  "f": "What does increasing sample size do to sampling error?",
+  "a": "It reduces it.",
+  "w": "Standard error is proportional to 1 divided by the square root of n.",
+  "covers": [
+   "7-25"
+  ],
+  "r": "Excel Community Medicine, pdf p.147"
+ },
+ {
+  "id": "7-f20",
+  "f": "What is sampling called when every unit has a known, equal chance of being selected?",
+  "a": "Probability sampling.",
+  "w": "Selection is by chance, so sampling error can be estimated and results generalised.",
+  "covers": [
+   "7-26"
+  ],
+  "x": "Calling convenience sampling random.",
+  "r": "Excel Community Medicine, pdf p.145"
+ },
+ {
+  "id": "7-f21",
+  "f": "What is a benefit of simple random sampling?",
+  "a": "We can calculate the accuracy of the results.",
+  "w": "Selection by chance lets sampling error be estimated. It still needs a full sampling frame.",
+  "covers": [
+   "7-28"
+  ],
+  "r": "Excel Community Medicine, pdf p.146"
+ },
+ {
+  "id": "7-f22",
+  "f": "For which kind of population is simple random sampling not appropriate?",
+  "a": "A heterogeneous population.",
+  "w": "It may miss small subgroups, so stratified sampling is used.",
+  "covers": [
+   "7-29"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f23",
+  "f": "Selecting every 10th person is which sampling method?",
+  "a": "Systematic random sampling.",
+  "w": "Every kth unit is chosen after a random start, with k = population size / sample size.",
+  "covers": [
+   "7-30"
+  ],
+  "x": "Calling it stratified.",
+  "r": "Excel Community Medicine, pdf p.146"
+ },
+ {
+  "id": "7-f24",
+  "f": "Which sampling divides a heterogeneous population into homogeneous strata and randomly samples each, such as religious groups in a village?",
+  "a": "Stratified random sampling.",
+  "w": "Every subgroup is represented. Used when subgroups differ in the characteristic studied.",
+  "covers": [
+   "7-31",
+   "7-32",
+   "7-33"
+  ],
+  "x": "Choosing cluster sampling.",
+  "c": "One school-caries MCQ was keyed stratified as per the paper; cluster sampling of schools is also defensible for that loosely worded stem.",
+  "r": "Excel Community Medicine, pdf p.390"
+ },
+ {
+  "id": "7-f25",
+  "f": "What is sampling in proportion to group size with a fixed quota but without random selection?",
+  "a": "Quota sampling.",
+  "w": "If selection within groups were random it would become stratified sampling.",
+  "covers": [
+   "7-34"
+  ],
+  "x": "Choosing stratified.",
+  "r": "Excel Community Medicine, pdf p.147"
+ },
+ {
+  "id": "7-f26",
+  "f": "Lanes of a village are chosen at random and all households in them are surveyed. Which sampling is this?",
+  "a": "Cluster random sampling.",
+  "w": "Natural groups are clusters, and all units in selected clusters are studied.",
+  "covers": [
+   "7-35"
+  ],
+  "x": "Calling it stratified.",
+  "r": "Excel Community Medicine, pdf p.146"
+ },
+ {
+  "id": "7-f27",
+  "f": "Which sampling does WHO recommend for EPI immunisation coverage surveys?",
+  "a": "Cluster sampling (30 clusters x 7 children).",
+  "w": "It needs no complete list of children.",
+  "covers": [
+   "7-36"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f28",
+  "f": "Sampling schools, then sections, then students is called what?",
+  "a": "Multistage sampling.",
+  "w": "Sampling is done in successive stages.",
+  "covers": [
+   "7-37"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f29",
+  "f": "How are subjects selected in non-probability sampling?",
+  "a": "Deliberately (not by chance).",
+  "w": "They are chosen on purpose or by convenience. Lottery and random number tables belong to random sampling.",
+  "covers": [
+   "7-38"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f30",
+  "f": "Which sampling reaches hidden or hard-to-reach groups, such as transgender people or drug users, through referrals?",
+  "a": "Snowball sampling.",
+  "w": "No sampling frame exists, so each participant refers others like them.",
+  "covers": [
+   "7-39",
+   "7-40",
+   "7-42"
+  ],
+  "x": "Choosing quota sampling.",
+  "r": "Excel Community Medicine, pdf p.147"
+ },
+ {
+  "id": "7-f31",
+  "f": "Which parameter best shows the usefulness of a clinical sign such as an ear lobe crease for heart disease?",
+  "a": "Positive predictive value.",
+  "w": "PPV is the probability that a person with a positive sign actually has the disease.",
+  "covers": [
+   "7-41"
+  ],
+  "x": "Choosing sensitivity.",
+  "r": "Excel Community Medicine, pdf p.144"
+ },
+ {
+  "id": "7-f32",
+  "f": "In a screening 2 x 2 table, what does A + C mean?",
+  "a": "The total number of diseased.",
+  "w": "True positives plus false negatives are all with disease, the denominator of sensitivity.",
+  "covers": [
+   "7-43"
+  ],
+  "r": "Excel Community Medicine, pdf p.144"
+ },
+ {
+  "id": "7-f33",
+  "f": "A negative result in a person who actually has the disease is called what?",
+  "a": "A false negative.",
+  "w": "A high false negative rate means low sensitivity.",
+  "covers": [
+   "7-44"
+  ],
+  "r": "Excel Community Medicine, pdf p.144"
+ },
+ {
+  "id": "7-f34",
+  "f": "What is the specificity of a test?",
+  "a": "The ability to correctly identify those without the disease: true negatives / (true negatives + false positives) x 100.",
+  "w": "A highly specific test has few false positives.",
+  "covers": [],
+  "r": "Excel Community Medicine, pdf p.144"
+ },
+ {
+  "id": "7-f35",
+  "f": "What is the basic probability sampling method in which each unit has an equal chance, using a table of random numbers?",
+  "a": "Simple random sampling.",
+  "w": "Each unit in the sampling frame is numbered and random numbers decide who is included.",
+  "covers": [
+   "7-27"
+  ],
+  "r": "Excel Community Medicine, pdf p.146"
+ }
+]

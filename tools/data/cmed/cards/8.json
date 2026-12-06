@@ -1,0 +1,904 @@
+[
+ {
+  "id": "8-f1",
+  "covers": [
+   "8-1"
+  ],
+  "f": "What is biostatistics?",
+  "a": "The science of collecting, analysing, interpreting and presenting data on biological and health events.",
+  "w": "It applies statistics to health and vital events, and covers the whole process from collection to presentation.",
+  "h": "",
+  "x": "Vital statistics is only the record of births, deaths and similar events, and analytical statistics is only the inference part.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f2",
+  "covers": [
+   "8-2"
+  ],
+  "f": "Which type of data is not measurable (only named)?",
+  "a": "Nominal data.",
+  "w": "Nominal data are just names or categories with no numerical scale, so nothing is measured.",
+  "h": "",
+  "x": "Ordinal, interval and ratio data all have some measurable order or scale.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.151"
+ },
+ {
+  "id": "8-f3",
+  "covers": [
+   "8-3",
+   "8-4",
+   "8-5",
+   "8-6"
+  ],
+  "f": "Sex, blood group, married/unmarried, yes/no and HIV positive/negative are which type of data?",
+  "a": "Nominal (categorical) data.",
+  "w": "These are unordered categories with no rank, so they are nominal.",
+  "h": "Nominal = Names only.",
+  "x": "Two-category variables such as yes/no are called dichotomous, which is still nominal.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.151"
+ },
+ {
+  "id": "8-f4",
+  "covers": [
+   "8-7"
+  ],
+  "f": "A variable with only two categories (for example race: black or white, or male/female) is called what?",
+  "a": "Dichotomous variable.",
+  "w": "A dichotomous variable is the most specific name for a two-category variable; it is a type of nominal variable.",
+  "h": "",
+  "x": "If both Nominal and Dichotomous appear, choose Dichotomous as the more specific answer.",
+  "c": "The item is flawed because nominal is also true; the exam key is dichotomous.",
+  "r": "Excel Community Medicine, pdf p.151"
+ },
+ {
+  "id": "8-f5",
+  "covers": [
+   "8-8",
+   "8-9",
+   "8-10",
+   "8-11"
+  ],
+  "f": "Mild/moderate/severe, short/medium/tall and good/average/poor are which type of data?",
+  "a": "Ordinal (ranked) data.",
+  "w": "The categories have a natural order but the gaps between them are not equal.",
+  "h": "Ordinal = Order.",
+  "x": "Do not call good/average/poor nominal; the order makes it ordinal.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.151"
+ },
+ {
+  "id": "8-f6",
+  "covers": [
+   "8-12",
+   "8-13"
+  ],
+  "f": "The number of children in a family or number of doctors in a hospital is which type of data?",
+  "a": "Discrete data.",
+  "w": "Counts are whole numbers and cannot take fractional values.",
+  "h": "",
+  "x": "A count can never be 2.5 children, which is the clue for discrete.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.151"
+ },
+ {
+  "id": "8-f7",
+  "covers": [
+   "8-14",
+   "8-15",
+   "8-16"
+  ],
+  "f": "Which type of variable can take fractions or decimal values, such as temperature, height and weight?",
+  "a": "Continuous variable.",
+  "w": "Measured quantities can fall anywhere on a scale, including decimals, so they are continuous.",
+  "h": "",
+  "x": "Temperature 100.2 F, height and weight (used for BMI) are all continuous.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.151"
+ },
+ {
+  "id": "8-f8",
+  "covers": [
+   "8-17"
+  ],
+  "f": "Is a pulse rate of 72 per minute usually classed as discrete or continuous data?",
+  "a": "Continuous data (the usual exam key)",
+  "w": "Pulse rate is measured on a scale and can take any value in a range.",
+  "h": "",
+  "x": "It looks like a count, which tempts people to say discrete.",
+  "c": "Excel p.151 also uses counting students with a pulse of 72/min as an example of discrete data; confirm with your teacher.",
+  "r": "Excel Community Medicine, pdf p.151"
+ },
+ {
+  "id": "8-f9",
+  "covers": [
+   "8-18"
+  ],
+  "f": "Which of these is NOT a data measurement tool: count, rate, ratio, range, proportion?",
+  "a": "Range.",
+  "w": "Count, rate, ratio and proportion are ways of measuring data, while range is a measure of dispersion.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f10",
+  "covers": [
+   "8-19"
+  ],
+  "f": "What is a frequency distribution?",
+  "a": "Arrangement of data into groups (classes) along with their frequencies.",
+  "w": "It condenses raw data by showing how many observations fall in each group.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.153"
+ },
+ {
+  "id": "8-f11",
+  "covers": [
+   "8-20",
+   "8-21",
+   "8-22"
+  ],
+  "f": "What is the best graph for the frequency distribution of continuous data such as birth weight?",
+  "a": "Histogram.",
+  "w": "A histogram has adjacent bars over class intervals, with bar height showing the frequency of each interval.",
+  "h": "Histogram = continuous, bars touching.",
+  "x": "Bar charts have gaps and are for discrete or categorical data.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.155"
+ },
+ {
+  "id": "8-f12",
+  "covers": [
+   "8-23"
+  ],
+  "f": "What is the best way to show the distribution of grouped ages in a population?",
+  "a": "Histogram.",
+  "w": "Age grouped into classes is continuous data, so a histogram is used.",
+  "h": "",
+  "x": "Bar graph is the tempting wrong choice; it is for discrete or categorical data.",
+  "c": "The paper key had bar graph, but a histogram is correct for grouped continuous data.",
+  "r": "Excel Community Medicine, pdf p.155"
+ },
+ {
+  "id": "8-f13",
+  "covers": [
+   "8-24"
+  ],
+  "f": "Which of these is NOT used for discrete data: bar chart, histogram, ogive, pie chart, scatter diagram?",
+  "a": "Histogram.",
+  "w": "Histogram is for continuous data; discrete data go in bar charts, pie charts and similar.",
+  "h": "",
+  "x": "",
+  "c": "Item is flawed since an ogive is also normally continuous, but the exam answer is histogram.",
+  "r": "Excel Community Medicine, pdf p.154"
+ },
+ {
+  "id": "8-f14",
+  "covers": [
+   "8-25",
+   "8-26"
+  ],
+  "f": "Which figure is made by joining the midpoints of the tops of histogram bars?",
+  "a": "Frequency polygon.",
+  "w": "Joining the midpoints of the bar tops of a histogram gives the frequency polygon, which can also be built from the histogram.",
+  "h": "",
+  "x": "Cumulative frequency polygon (ogive) plots cumulative, not simple, frequencies.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.155"
+ },
+ {
+  "id": "8-f15",
+  "covers": [
+   "8-27"
+  ],
+  "f": "What is an ogive?",
+  "a": "A cumulative frequency polygon (curve).",
+  "w": "It is drawn by plotting cumulative frequencies against class limits.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f16",
+  "covers": [
+   "8-28"
+  ],
+  "f": "What is a popular way to present ordinal (ranked) data?",
+  "a": "Bar chart (for example a multiple bar chart).",
+  "w": "Bar charts show the frequency of each ordered category clearly.",
+  "h": "",
+  "x": "",
+  "c": "Poorly worded item; key is multiple bar chart.",
+  "r": "Excel Community Medicine, pdf p.154"
+ },
+ {
+  "id": "8-f17",
+  "covers": [
+   "8-29",
+   "8-30"
+  ],
+  "f": "Which diagram best shows how a whole is divided into percentage parts, such as race groups or treatment groups?",
+  "a": "Pie chart.",
+  "w": "A pie chart shows the proportion of each category as a slice of one total of 100%.",
+  "h": "",
+  "x": "Line diagram shows trends over time, not parts of a whole.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.154"
+ },
+ {
+  "id": "8-f18",
+  "covers": [
+   "8-31"
+  ],
+  "f": "Which diagram shows overlap between groups, for example people using doctors, homeopaths and both?",
+  "a": "Venn diagram.",
+  "w": "Only a Venn diagram shows the overlapping area between two or more groups.",
+  "h": "",
+  "x": "Multiple bar chart compares groups but cannot show overlap.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f19",
+  "covers": [
+   "8-32",
+   "8-33",
+   "8-34"
+  ],
+  "f": "Which diagram shows the trend of events over time (including projected trends)?",
+  "a": "Line diagram.",
+  "w": "A line diagram plots values against time, such as yearly malaria cases.",
+  "h": "",
+  "x": "A histogram shows frequency distribution of a continuous variable, not a trend over time.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.155"
+ },
+ {
+  "id": "8-f20",
+  "covers": [
+   "8-35",
+   "8-36"
+  ],
+  "f": "Which diagram shows the relationship between two quantitative variables?",
+  "a": "Scatter diagram.",
+  "w": "Each subject appears as a point plotted for two variables, showing how they relate (correlation).",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.155"
+ },
+ {
+  "id": "8-f21",
+  "covers": [
+   "8-37"
+  ],
+  "f": "Which of these is NOT a type of mean: arithmetic, geometric, harmonic, semi-arithmetic, weighted?",
+  "a": "Semi-arithmetic mean.",
+  "w": "The recognised means are arithmetic, geometric, harmonic and weighted.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f22",
+  "covers": [
+   "8-38"
+  ],
+  "f": "Which of these is NOT a measure of central tendency: mean, median, mean deviation, geometric mean, mode?",
+  "a": "Mean deviation.",
+  "w": "Mean deviation measures spread (dispersion), not the centre.",
+  "h": "Centre: mean, median, mode.",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f23",
+  "covers": [
+   "8-39",
+   "8-93"
+  ],
+  "f": "How do you calculate the arithmetic mean, and what is the mean of 32, 34, 35, 36, 36, 42, 44, 46, 48, 52?",
+  "a": "Sum of all values divided by their number: 405 / 10 = 40.5.",
+  "w": "Add all the values and divide by the count. For the diastolic BP series (80, 75, 81, 79, 71, 95, 75, 77, 84, 90) the sum is 807, so the mean is 80.7, about 81.",
+  "h": "",
+  "x": "Do not confuse mean with median or mode.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.156"
+ },
+ {
+  "id": "8-f24",
+  "covers": [
+   "8-40"
+  ],
+  "f": "Which measure of central tendency is most distorted by extreme values?",
+  "a": "Arithmetic mean.",
+  "w": "Every value enters the mean, so one very large or small value pulls it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.156"
+ },
+ {
+  "id": "8-f25",
+  "covers": [
+   "8-41",
+   "8-42",
+   "8-43"
+  ],
+  "f": "Which average is best when there are extreme values or outliers (for example malaria cases of 250, 320, 190, 300, 5000, 100...)?",
+  "a": "Median.",
+  "w": "The median depends on position, not size, so extreme values do not affect it.",
+  "h": "Median is resistant to outliers.",
+  "x": "Replacing the maximum value changes mean, range, variance and SD but not the median.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.156"
+ },
+ {
+  "id": "8-f26",
+  "covers": [
+   "8-44",
+   "8-45"
+  ],
+  "f": "For which average must the values first be arranged in ascending or descending order?",
+  "a": "The median.",
+  "w": "The median is the middle value of the ordered data, so the data must be sorted first.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.156"
+ },
+ {
+  "id": "8-f63",
+  "covers": [
+   "8-45"
+  ],
+  "f": "The median is equivalent to which percentile?",
+  "a": "The 50th percentile.",
+  "w": "Half of the ordered values lie below the median and half above it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f27",
+  "covers": [
+   "8-46",
+   "8-47"
+  ],
+  "f": "How do you find the median of an even number of observations, for example ages 20, 20, 25, 25, 30, 30, 35, 40?",
+  "a": "Average of the two middle values after sorting: 27.5. (Pulse series 60 to 75 gives 69.)",
+  "w": "With an even number of values the median is the mean of the two middle ones, here (25+30)/2.",
+  "h": "",
+  "x": "Always sort the data first; ages were given unsorted.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.156"
+ },
+ {
+  "id": "8-f28",
+  "covers": [
+   "8-48"
+  ],
+  "f": "In 11 babies, 5 weigh more than 2.5 kg, 5 weigh less and one weighs exactly 2.5 kg. What is 2.5 kg?",
+  "a": "The median.",
+  "w": "It is the middle (6th) value with equal numbers above and below.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f29",
+  "covers": [
+   "8-49"
+  ],
+  "f": "What is the mode?",
+  "a": "The most frequently occurring value in a data set.",
+  "w": "It is the value with the highest frequency.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.156"
+ },
+ {
+  "id": "8-f30",
+  "covers": [
+   "8-50",
+   "8-51"
+  ],
+  "f": "Which measure of central tendency is used with nominal scale data?",
+  "a": "Mode.",
+  "w": "Nominal categories can only be counted, so the most frequent category (mode) is the only usable average.",
+  "h": "",
+  "x": "Mean and median need numbers or an order, which nominal data lack.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f64",
+  "covers": [
+   "8-51"
+  ],
+  "f": "Which average can have more than one value in the same data set?",
+  "a": "The mode.",
+  "w": "Two or more values can tie for the highest frequency, giving bimodal or multimodal data.",
+  "h": "",
+  "x": "Mean and median always have a single value.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.156"
+ },
+ {
+  "id": "8-f31",
+  "covers": [
+   "8-52",
+   "8-53"
+  ],
+  "f": "Which of these measures dispersion of data: mean, median, mode or mean deviation?",
+  "a": "Mean deviation.",
+  "w": "Mean deviation is the average of deviations from the mean; with range and SD it is a measure of dispersion.",
+  "h": "",
+  "x": "Mean, median and mode are measures of central tendency.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.157"
+ },
+ {
+  "id": "8-f65",
+  "covers": [
+   "8-53"
+  ],
+  "f": "Which is NOT a measure of spread: range, SD, mean deviation, coefficient of variation or percentile?",
+  "a": "Percentile.",
+  "w": "A percentile marks a position in the ordered data; spread is measured by range, mean deviation, variance, SD, coefficient of variation and interquartile range.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f32",
+  "covers": [
+   "8-54",
+   "8-55"
+  ],
+  "f": "How do you calculate the range, and what is it for ages 3, 5, 2, 7, 8?",
+  "a": "Highest value minus lowest value: 8 - 2 = 6. (Hb 15 and 5 gives 10.)",
+  "w": "The range is a single number, the difference between the extremes, not 'from 2 to 8'.",
+  "h": "",
+  "x": "The range is a single figure, not the pair of values.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.157"
+ },
+ {
+  "id": "8-f33",
+  "covers": [
+   "8-56"
+  ],
+  "f": "Which statistic describes the interval bounded by the 25th and 75th percentiles?",
+  "a": "Interquartile range.",
+  "w": "It covers the middle 50% of the data.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f34",
+  "covers": [
+   "8-57"
+  ],
+  "f": "What is the sum of all positive and negative deviations from the mean?",
+  "a": "Zero.",
+  "w": "Deviations above and below the mean cancel exactly, which is why they are squared for variance.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f35",
+  "covers": [
+   "8-58",
+   "8-60",
+   "8-61"
+  ],
+  "f": "What is variance, and how is SD related to it?",
+  "a": "Variance is the mean of squared deviations from the mean; SD is its square root (variance 16 gives SD 4).",
+  "w": "SD is obtained only after taking the square root of the variance.",
+  "h": "SD = root of variance.",
+  "x": "Dividing the sum of squared deviations by n gives variance, not SD.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.158"
+ },
+ {
+  "id": "8-f36",
+  "covers": [
+   "8-59"
+  ],
+  "f": "What is another name for standard deviation?",
+  "a": "Root mean square deviation.",
+  "w": "It is the square root of the mean of the squared deviations.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.157"
+ },
+ {
+  "id": "8-f37",
+  "covers": [
+   "8-62"
+  ],
+  "f": "Ten babies all weigh exactly 2.6 kg. What is the SD?",
+  "a": "Zero.",
+  "w": "There is no variation, so no deviation from the mean.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f38",
+  "covers": [
+   "8-63"
+  ],
+  "f": "How do you compare the variability of two series measured in different units, such as kg and pounds?",
+  "a": "Coefficient of variation (SD / mean x 100).",
+  "w": "It is a unitless relative measure, so it allows comparison across different units.",
+  "h": "",
+  "x": "Mean deviation and SD keep the original units and cannot compare kg with pounds.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.158"
+ },
+ {
+  "id": "8-f39",
+  "covers": [
+   "8-64"
+  ],
+  "f": "What two values determine the shape of a normal distribution curve?",
+  "a": "Mean and standard deviation.",
+  "w": "The mean fixes the centre and the SD fixes the spread.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f40",
+  "covers": [
+   "8-65",
+   "8-66"
+  ],
+  "f": "What are the main properties of the standard normal curve?",
+  "a": "Symmetrical, mean = median = mode, mean 0, SD 1, and total area under the curve 1.",
+  "w": "The bell shape is symmetrical, so the three averages coincide, and the total area is one (100%).",
+  "h": "",
+  "x": "The mean is 0 and SD is 1, not 10.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.160"
+ },
+ {
+  "id": "8-f41",
+  "covers": [
+   "8-67"
+  ],
+  "f": "A distribution of girls' heights has a single peak at the most frequent value. Which distribution is suggested?",
+  "a": "Normal distribution.",
+  "w": "A single central peak is the intended clue for a normal bell-shaped curve.",
+  "h": "",
+  "x": "",
+  "c": "Poorly framed item; key is normal.",
+  "r": ""
+ },
+ {
+  "id": "8-f42",
+  "covers": [
+   "8-68",
+   "8-69",
+   "8-70"
+  ],
+  "f": "What percentage of values lie within 1, 2 and 3 SD of the mean in a normal distribution?",
+  "a": "About 68%, 95% and 99.7%.",
+  "w": "These are the standard coverage figures of the normal curve (2 SD is 95.4%).",
+  "h": "68-95-99.7.",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.160"
+ },
+ {
+  "id": "8-f43",
+  "covers": [
+   "8-71",
+   "8-72"
+  ],
+  "f": "A mean of 230 with SD 10: what are the 95% limits, and what is the chance of falling outside them?",
+  "a": "Mean plus or minus 2 SD = 210 to 250; chance outside is 5% (1 in 20).",
+  "w": "95% of values lie within 2 SD of the mean, leaving 5% outside.",
+  "h": "",
+  "x": "The limits are symmetrical around the mean.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.161"
+ },
+ {
+  "id": "8-f44",
+  "covers": [
+   "8-73"
+  ],
+  "f": "What is a sampling distribution?",
+  "a": "The distribution of all possible values of a statistic (such as the means of all samples of one size).",
+  "w": "It describes how a statistic varies from sample to sample.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f45",
+  "covers": [
+   "8-74"
+  ],
+  "f": "How does standard error change as sample size increases?",
+  "a": "It decreases.",
+  "w": "Standard error is SD divided by the square root of n, so larger samples give smaller error.",
+  "h": "",
+  "x": "Standard error is not the same as standard deviation.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.161"
+ },
+ {
+  "id": "8-f46",
+  "covers": [
+   "8-75"
+  ],
+  "f": "What is needed, along with sample size, to estimate a population mean with 95% confidence?",
+  "a": "The sample mean and standard deviation.",
+  "w": "The confidence interval is mean plus or minus 1.96 x (SD / root n).",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f47",
+  "covers": [
+   "8-76"
+  ],
+  "f": "What is alpha (type I) error?",
+  "a": "Rejecting a true null hypothesis.",
+  "w": "It is a false positive finding, and its probability is the significance level (p value).",
+  "h": "Type I = false alarm.",
+  "x": "Not rejecting a false null hypothesis is type II (beta) error.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.162"
+ },
+ {
+  "id": "8-f48",
+  "covers": [
+   "8-77",
+   "8-78"
+  ],
+  "f": "Among several p values, which shows the greatest statistical significance?",
+  "a": "The smallest p value (in the exam item, p < 0.05).",
+  "w": "The smaller the p value, the stronger the evidence that the result is not due to chance.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.161"
+ },
+ {
+  "id": "8-f66",
+  "covers": [
+   "8-78"
+  ],
+  "f": "A treatment versus placebo trial gives p > 0.05. What does this mean?",
+  "a": "The difference is not statistically significant, so the treatment has not been shown to be effective.",
+  "w": "By convention only p of 0.05 or less is called significant.",
+  "h": "",
+  "x": "Not significant does not prove the treatment is useless; an effect has just not been shown.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.161"
+ },
+ {
+  "id": "8-f49",
+  "covers": [
+   "8-79"
+  ],
+  "f": "Which of these is NOT a parametric test: ANOVA, Pearson's correlation, Wilcoxon rank test, t-test, z-test?",
+  "a": "Wilcoxon rank test.",
+  "w": "It is a non-parametric rank test; the others assume a normal distribution.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f50",
+  "covers": [
+   "8-80",
+   "8-81",
+   "8-83"
+  ],
+  "f": "Which test checks association between two qualitative (categorical) variables, or compares several proportions?",
+  "a": "Chi-square test.",
+  "w": "It tests association between categories, for example hepatitis B positive/negative among medical and dental students.",
+  "h": "",
+  "x": "Chi-square is not for a ratio or for comparing means.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.158"
+ },
+ {
+  "id": "8-f51",
+  "covers": [
+   "8-82"
+  ],
+  "f": "How do you calculate degrees of freedom for a chi-square test?",
+  "a": "(Rows - 1) x (columns - 1); for a 3 x 5 table it is 2 x 4 = 8.",
+  "w": "Degrees of freedom depend on the table size.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.159"
+ },
+ {
+  "id": "8-f52",
+  "covers": [
+   "8-84",
+   "8-85"
+  ],
+  "f": "Which statistic tells whether there is a relationship between two quantitative variables?",
+  "a": "Coefficient of correlation (r).",
+  "w": "Correlation gives the strength and direction of a linear relationship, from -1 to +1.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f67",
+  "covers": [
+   "8-85"
+  ],
+  "f": "What does a correlation coefficient of 0 mean?",
+  "a": "No linear association between the two variables.",
+  "w": "r runs from -1 (perfect negative) through 0 (none) to +1 (perfect positive).",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f53",
+  "covers": [
+   "8-86"
+  ],
+  "f": "What is required first when pursuing research?",
+  "a": "Formulating a research question.",
+  "w": "The question decides the design, hypothesis and analysis.",
+  "h": "",
+  "x": "Research design comes after the question.",
+  "c": "The paper key had research design, but the research question comes first.",
+  "r": ""
+ },
+ {
+  "id": "8-f54",
+  "covers": [
+   "8-87"
+  ],
+  "f": "What is an independent variable unrelated to the study purpose that may still affect the dependent variable?",
+  "a": "Extraneous variable.",
+  "w": "A confounder is one particular type of extraneous variable.",
+  "h": "",
+  "x": "",
+  "c": "The paper key had confounder; the definition given matches extraneous variable.",
+  "r": ""
+ },
+ {
+  "id": "8-f55",
+  "covers": [
+   "8-88"
+  ],
+  "f": "What is the research proposal submitted before a postgraduate thesis (for example FCPS II) called?",
+  "a": "Synopsis.",
+  "w": "The synopsis is the plan submitted for approval; the thesis is written after the research is done.",
+  "h": "",
+  "x": "Thesis and dissertation come after the study.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f56",
+  "covers": [
+   "8-89"
+  ],
+  "f": "How do you define probability?",
+  "a": "Number of times an event occurs divided by the total possible occurrences.",
+  "w": "It is a value from 0 to 1.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.161"
+ },
+ {
+  "id": "8-f57",
+  "covers": [
+   "8-90",
+   "8-91"
+  ],
+  "f": "Which tool suits a quantitative survey, and what is a questionnaire with all closed-ended questions called?",
+  "a": "Structured questionnaire; a fully closed-ended questionnaire is structured.",
+  "w": "Closed questions give standard answers that are easy to count.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f58",
+  "covers": [
+   "8-92"
+  ],
+  "f": "Which part of a research proposal justifies the choice of study topic?",
+  "a": "Rationale.",
+  "w": "The rationale explains why the study is needed.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f59",
+  "covers": [
+   "8-94"
+  ],
+  "f": "Which test compares quantitative results among three or more groups?",
+  "a": "F test (ANOVA).",
+  "w": "t test is for two groups; ANOVA is for more than two.",
+  "h": "",
+  "x": "Do not use repeated t tests or chi-square for this.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f60",
+  "covers": [
+   "8-95"
+  ],
+  "f": "A hypothesis that two sample means are equal is called what?",
+  "a": "Null hypothesis.",
+  "w": "It states there is no difference, which is tested and either rejected or not.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.162"
+ },
+ {
+  "id": "8-f61",
+  "covers": [],
+  "f": "What does a p value of 0.05 mean as a cutoff?",
+  "a": "A 5% chance of a result this extreme arising by chance if the null hypothesis is true.",
+  "w": "Below 0.05 the result is called statistically significant by convention.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.161"
+ },
+ {
+  "id": "8-f62",
+  "covers": [],
+  "f": "Which test compares two means?",
+  "a": "Student's t-test (z-test for large samples).",
+  "w": "Use t-test for two means, ANOVA for three or more.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.159"
+ }
+]

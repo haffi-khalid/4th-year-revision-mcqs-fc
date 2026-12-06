@@ -1,0 +1,289 @@
+[
+ {
+  "id": "61-f1",
+  "covers": [
+   "61-1",
+   "61-6"
+  ],
+  "f": "Where on the vocal cord do vocal nodules and polyps arise?",
+  "a": "Junction of the anterior one-third and posterior two-thirds of the cord.",
+  "w": "This is the point of maximum vibration of the membranous cord, so vocal abuse traumatises it most.",
+  "r": ""
+ },
+ {
+  "id": "61-f2",
+  "covers": [
+   "61-2"
+  ],
+  "f": "How do long-standing vocal nodules look?",
+  "a": "Bilateral and greyish white.",
+  "w": "Early nodules are soft, red and oedematous, but with time they become hyalinised and fibrosed.",
+  "r": ""
+ },
+ {
+  "id": "61-f3",
+  "covers": [
+   "61-3",
+   "61-4",
+   "61-7"
+  ],
+  "f": "A teacher has hoarseness worse after voice use, with bilateral small swellings on the cords. What is the diagnosis?",
+  "a": "Vocal nodules.",
+  "w": "Voice abuse in professional voice users produces bilateral, symmetrical, round swellings at the classic site.",
+  "h": "Singer's or teacher's nodules.",
+  "x": "A polyp is usually unilateral and Reinke's oedema is a diffuse swelling.",
+  "r": ""
+ },
+ {
+  "id": "61-f4",
+  "covers": [
+   "61-5"
+  ],
+  "f": "A loud, boisterous child has hoarseness and tiny symmetrical swellings at the junction of anterior and middle thirds of both cords. What is the diagnosis?",
+  "a": "Vocal nodules (screamer's nodules).",
+  "w": "They occur in assertive, talkative children from voice abuse.",
+  "x": "Papillomas look warty and irregular.",
+  "r": ""
+ },
+ {
+  "id": "61-f5",
+  "covers": [
+   "61-8",
+   "61-9"
+  ],
+  "f": "Which statements about vocal nodules are true?",
+  "a": "They are benign, non-neoplastic, usually bilateral and symmetrical lesions, commoner in women and children.",
+  "w": "They are pin-head to half-pea sized and caused by vocal abuse; early ones settle with voice therapy.",
+  "r": ""
+ },
+ {
+  "id": "61-f6",
+  "covers": [
+   "61-10"
+  ],
+  "f": "What is the treatment of early small vocal nodules?",
+  "a": "Voice rest and speech therapy.",
+  "w": "Early nodules are soft and reversible with correct voice use.",
+  "r": ""
+ },
+ {
+  "id": "61-f7",
+  "covers": [
+   "61-11",
+   "61-12",
+   "61-13"
+  ],
+  "f": "What is the treatment of long-standing vocal nodules in an adult?",
+  "a": "Microlaryngeal excision (cold instruments or laser) followed by speech therapy.",
+  "w": "Fibrosed nodules do not resolve with rest, and speech therapy is essential to prevent recurrence.",
+  "r": ""
+ },
+ {
+  "id": "61-f8",
+  "covers": [
+   "61-14"
+  ],
+  "f": "What complication is specific to laser surgery in the airway?",
+  "a": "Fire in the endotracheal tube.",
+  "w": "Laser energy can ignite an ordinary tube in an oxygen-rich airway, so laser-safe tubes and low oxygen concentration are used.",
+  "r": ""
+ },
+ {
+  "id": "61-f9",
+  "covers": [
+   "61-15",
+   "61-16",
+   "61-18"
+  ],
+  "f": "A smooth red swelling on only one vocal cord in a young male smoker or voice abuser is what? Is it bilateral?",
+  "a": "Vocal polyp; it is usually unilateral.",
+  "w": "It follows haemorrhage and submucosal oedema from vocal abuse and is excised under the microscope; large ones may cause dyspnoea.",
+  "h": "One cord = polyp, two cords = nodules.",
+  "r": ""
+ },
+ {
+  "id": "61-f10",
+  "covers": [
+   "61-17"
+  ],
+  "f": "Who most commonly gets a vocal polyp?",
+  "a": "Smokers, mostly men aged 30 to 50 years.",
+  "w": "Vocal abuse, smoking and allergy are contributing factors.",
+  "x": "Trumpet players and weight lifters are prone to laryngocele, not polyps.",
+  "r": ""
+ },
+ {
+  "id": "61-f11",
+  "covers": [
+   "61-19"
+  ],
+  "f": "What is diffuse symmetrical swelling of both vocal cords from fluid in Reinke's space called?",
+  "a": "Reinke's oedema (polypoid corditis).",
+  "w": "It is usually due to smoking and vocal abuse.",
+  "r": ""
+ },
+ {
+  "id": "61-f12",
+  "covers": [
+   "61-20"
+  ],
+  "f": "Which investigation is ordered in a slightly overweight young woman with hoarseness and bilateral cord oedema?",
+  "a": "Serum TSH.",
+  "w": "Weight gain and cord oedema suggest hypothyroidism (myxoedema).",
+  "r": ""
+ },
+ {
+  "id": "61-f13",
+  "covers": [
+   "61-21"
+  ],
+  "f": "Which lesion is NOT caused by voice abuse?",
+  "a": "Laryngeal papilloma.",
+  "w": "It is caused by human papilloma virus; nodules, polyps, Reinke's oedema and chronic laryngitis relate to voice misuse.",
+  "r": ""
+ },
+ {
+  "id": "61-f14",
+  "covers": [
+   "61-22"
+  ],
+  "f": "Hoarseness is an early symptom of which lesion?",
+  "a": "Lesions of the true vocal cord, such as nodules.",
+  "w": "They disturb cord vibration directly, whereas epiglottic and subglottic lesions cause hoarseness only late.",
+  "r": ""
+ },
+ {
+  "id": "61-f15",
+  "covers": [
+   "61-23"
+  ],
+  "f": "A trumpet player has a reducible neck swelling at the thyroid cartilage that enlarges on coughing. What is the diagnosis?",
+  "a": "Laryngocele (external).",
+  "w": "The saccule herniates through the thyrohyoid membrane and fills with air on raised pressure.",
+  "h": "Trumpet player or glass blower.",
+  "x": "A saccular cyst is mucus filled and not reducible.",
+  "r": "Dhingra 6th ed, pdf p.320"
+ },
+ {
+  "id": "61-f16",
+  "covers": [
+   "61-24"
+  ],
+  "f": "What is a laryngocele?",
+  "a": "An air-filled dilatation of the laryngeal saccule.",
+  "w": "It may be internal, external or combined.",
+  "x": "A retention cyst is a blocked gland duct, not a laryngocele.",
+  "r": ""
+ },
+ {
+  "id": "61-f17",
+  "covers": [
+   "61-25"
+  ],
+  "f": "What is the commonest benign true neoplasm of the larynx?",
+  "a": "Squamous papilloma.",
+  "w": "It makes up about 80% of benign laryngeal neoplasms. Nodules and polyps are commoner but are not true neoplasms.",
+  "r": "Dhingra 6th ed, pdf p.320"
+ },
+ {
+  "id": "61-f18",
+  "covers": [
+   "61-26"
+  ],
+  "f": "What causes recurrent respiratory papillomatosis?",
+  "a": "Human papilloma virus types 6 and 11.",
+  "w": "The infection is often acquired at birth from the mother's genital tract.",
+  "r": "Dhingra 6th ed, pdf p.320"
+ },
+ {
+  "id": "61-f19",
+  "covers": [
+   "61-27",
+   "61-28"
+  ],
+  "f": "A young child has hoarseness, stridor and warty laryngeal growths that recur after surgery. What is the diagnosis?",
+  "a": "Juvenile (recurrent respiratory) papillomatosis.",
+  "w": "It typically presents at 3 to 5 years and is the commonest benign laryngeal neoplasm of children.",
+  "r": "Dhingra 6th ed, pdf p.320"
+ },
+ {
+  "id": "61-f20",
+  "covers": [
+   "61-29",
+   "61-30"
+  ],
+  "f": "Which statements about juvenile laryngeal papillomatosis are false?",
+  "a": "That it affects only the glottis, and that its malignant transformation rate is high.",
+  "w": "It involves the supraglottis and glottis and may spread to the subglottis, trachea and bronchi; it recurs often but rarely turns malignant.",
+  "r": "Dhingra 6th ed, pdf p.320"
+ },
+ {
+  "id": "61-f21",
+  "covers": [
+   "61-31"
+  ],
+  "f": "What is the best treatment of laryngeal papillomatosis causing stridor?",
+  "a": "Endoscopic CO2 laser excision (or microdebrider).",
+  "w": "It relieves the airway; tracheostomy is avoided because it seeds papillomas into the trachea and stoma. Interferon is only adjuvant.",
+  "r": ""
+ },
+ {
+  "id": "61-f22",
+  "covers": [
+   "61-32"
+  ],
+  "f": "A young woman suddenly cannot speak after stress. The cords look normal and fail to adduct on phonation but cough is normal. What is the diagnosis?",
+  "a": "Functional (hysterical) aphonia.",
+  "w": "Normal adduction on coughing excludes paralysis or joint fixation.",
+  "h": "Cough normal, voice absent = functional.",
+  "r": ""
+ },
+ {
+  "id": "61-f23",
+  "covers": [
+   "61-33"
+  ],
+  "f": "What is the treatment of functional aphonia or dysphonia?",
+  "a": "Reassurance and psychotherapy.",
+  "w": "The larynx is normal, so explanation of normal function plus psychological support restores the voice.",
+  "r": ""
+ },
+ {
+  "id": "61-f24",
+  "covers": [
+   "61-34"
+  ],
+  "f": "A shy young man has a high-pitched voice with normal physical development. What is the diagnosis?",
+  "a": "Puberphonia (mutational falsetto).",
+  "w": "The childhood voice persists after puberty; it is treated by voice therapy.",
+  "r": ""
+ },
+ {
+  "id": "61-f25",
+  "covers": [
+   "61-35"
+  ],
+  "f": "How is acute laryngitis from vocal overuse treated?",
+  "a": "Voice rest and steam inhalation.",
+  "w": "The congestion is non-infective, so antibiotics are not needed.",
+  "r": ""
+ },
+ {
+  "id": "61-f26",
+  "covers": [
+   "61-36"
+  ],
+  "f": "What kind of speech does palatal paralysis cause, and what does rhinolalia clausa mean?",
+  "a": "Palatal paralysis causes hypernasal speech (rhinolalia aperta); rhinolalia clausa is hyponasal speech.",
+  "w": "Hyponasal speech results from nasal or nasopharyngeal obstruction such as adenoids, polyps or allergic rhinitis.",
+  "r": ""
+ },
+ {
+  "id": "61-f27",
+  "covers": [],
+  "f": "Why is a tracheostomy avoided in laryngeal papillomatosis when possible?",
+  "a": "It spreads papillomas to the trachea and stoma.",
+  "w": "Implantation of virus-laden tissue in the lower airway worsens the disease.",
+  "r": "Dhingra 6th ed, pdf p.320"
+ }
+]

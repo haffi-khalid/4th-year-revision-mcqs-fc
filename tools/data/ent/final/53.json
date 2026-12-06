@@ -1,0 +1,281 @@
+[
+ {
+  "cids": [
+   "C01506"
+  ],
+  "stem": "The postcricoid area is a subsite of the:",
+  "options": {
+   "A": "Subglottis",
+   "B": "Hypopharynx",
+   "C": "Nasopharynx",
+   "D": "Supraglottis",
+   "E": "Oropharynx"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The postcricoid region, the anterior wall of the laryngopharynx between the upper and lower borders of the cricoid lamina, is one of the three hypopharyngeal subsites with the pyriform sinus and posterior pharyngeal wall.",
+  "key_note": "Option E written by reviewer; the source paper gave four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01066"
+  ],
+  "stem": "One of the predisposing factors for postcricoid carcinoma is:",
+  "options": {
+   "A": "Plummer-Vinson syndrome",
+   "B": "Vitamin E deficiency",
+   "C": "Vitamin D deficiency",
+   "D": "Chronic tonsillitis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Plummer-Vinson (Paterson-Kelly) syndrome, with iron deficiency anaemia, dysphagia and a postcricoid web, predisposes middle-aged women to postcricoid carcinoma.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01443"
+  ],
+  "stem": "Which of the following is an important aetiological factor in postcricoid carcinoma?",
+  "options": {
+   "A": "Corrosive burns",
+   "B": "Chronic gastro-oesophageal reflux",
+   "C": "Iron deficiency anaemia",
+   "D": "Chronic obstructive pulmonary disease",
+   "E": "Cystic fibrosis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Long-standing iron deficiency anaemia, as part of Plummer-Vinson syndrome, is the classic predisposing factor for postcricoid carcinoma, typically in women. Corrosive burns predispose to oesophageal carcinoma at the stricture site.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01245"
+  ],
+  "stem": "A 77-year-old woman presents with dysphagia and 8 kg weight loss over 3 months. Indirect laryngoscopy shows pooling of saliva in the right pyriform sinus with a swollen right arytenoid. What is the most likely diagnosis?",
+  "options": {
+   "A": "Adenocarcinoma of pyriform sinus",
+   "B": "Squamous cell carcinoma of pyriform sinus",
+   "C": "Squamous cell carcinoma of posterior pharyngeal wall",
+   "D": "Squamous cell carcinoma of larynx",
+   "E": "Squamous cell carcinoma of postcricoid region"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Unilateral pooling of saliva in the pyriform fossa with oedema of the adjacent arytenoid suggests a growth in that pyriform sinus, and almost all hypopharyngeal cancers are squamous cell carcinomas. Postcricoid tumours cause bilateral pooling.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01531"
+  ],
+  "stem": "A 45-year-old woman presents with progressive dysphagia, a right-sided neck swelling, weight loss and right earache. She is anaemic and emaciated. A 3 cm right neck node is palpable, and flexible endoscopy shows pooling of saliva in both pyriform fossae and an exophytic growth in the right pyriform sinus. What is the probable diagnosis?",
+  "options": {
+   "A": "Carcinoma larynx",
+   "B": "Carcinoma oesophagus",
+   "C": "Carcinoma hypopharynx",
+   "D": "Laryngeal tuberculosis",
+   "E": "Plummer-Vinson syndrome"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A growth in the pyriform sinus is a hypopharyngeal carcinoma; it presents late with dysphagia, neck nodes and referred otalgia via the internal laryngeal and vagus nerves. Early nodal metastasis is common because the region is rich in lymphatics.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01755"
+  ],
+  "stem": "A 50-year-old woman has relative dysphagia for solids and weight loss for 6 months. Indirect laryngoscopy shows an ulcerative lesion in the right pyriform fossa. What is the most appropriate investigation to reach the diagnosis?",
+  "options": {
+   "A": "Barium swallow",
+   "B": "CT scan neck",
+   "C": "Direct laryngoscopy and biopsy",
+   "D": "Flexible laryngoscopy",
+   "E": "X-ray neck soft tissue"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Diagnosis of a suspected hypopharyngeal carcinoma needs tissue, obtained by direct laryngoscopy (endoscopy) under anaesthesia with biopsy, which also maps the extent. Barium swallow and CT help staging but do not confirm histology.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00042",
+   "C00263"
+  ],
+  "stem": "A 48-year-old man has a persistent sore throat, more on the right side, for 2 months that has not responded to antibiotics. There is an ulcer on the right tonsil, and the right jugulodigastric lymph node is enlarged, firm and non-tender. Which is the best investigation to confirm the diagnosis?",
+  "options": {
+   "A": "Throat swab for smear examination and culture",
+   "B": "Blood CP and ESR",
+   "C": "Biopsy and histopathology of lesion",
+   "D": "Bone marrow biopsy",
+   "E": "CT scan"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A non-healing unilateral tonsillar ulcer with a firm, non-tender jugulodigastric node in a middle-aged man suggests carcinoma tonsil, which is confirmed only by biopsy and histopathology. CT stages the disease but cannot confirm it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01441"
+  ],
+  "stem": "What is the surgical treatment of an advanced squamous cell carcinoma of the palatine tonsil invading bone?",
+  "options": {
+   "A": "Tonsillectomy",
+   "B": "Tonsillectomy with excision of uvula and anterior pillar",
+   "C": "Tonsillectomy with excision of base of tongue",
+   "D": "Commando operation",
+   "E": "Laser evaporation"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Larger tonsillar cancers and those invading bone need wide excision with hemimandibulectomy and neck dissection, the commando (composite) operation. Simple tonsillectomy is enough only for small superficial lesions.",
+  "key_note": "Stem clarified by reviewer to 'advanced ... invading bone' because tonsillectomy alone suits early superficial lesions.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01617"
+  ],
+  "stem": "Killian's dehiscence is seen in the:",
+  "options": {
+   "A": "Oropharynx",
+   "B": "Nasopharynx",
+   "C": "Cricopharynx",
+   "D": "Hypopharynx",
+   "E": "Vocal cords"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Killian's dehiscence is the weak area in the posterior hypopharyngeal wall between the thyropharyngeus and cricopharyngeus parts of the inferior constrictor. It lies just above the cricopharyngeus, not within it.",
+  "key_note": "One paper keyed C (cricopharynx); best answer is D: the dehiscence lies in the hypopharyngeal wall above the cricopharyngeal sphincter.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01386"
+  ],
+  "stem": "A pharyngeal (Zenker's) diverticulum herniates through the:",
+  "options": {
+   "A": "Superior constrictor muscle",
+   "B": "Middle constrictor muscle",
+   "C": "Inferior constrictor muscle",
+   "D": "Palatopharyngeus muscle"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Zenker's diverticulum is a pulsion diverticulum through Killian's dehiscence, the gap between the two parts of the inferior constrictor (thyropharyngeus and cricopharyngeus).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01410",
+   "C01991"
+  ],
+  "stem": "In Zenker's diverticulum, the pharyngeal mucosa herniates through which structure?",
+  "options": {
+   "A": "Thyrohyoid membrane",
+   "B": "Pyriform sinus",
+   "C": "Anterior wall of oesophagus",
+   "D": "Killian's dehiscence",
+   "E": "Superior constrictor muscle"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Incoordination or spasm of the cricopharyngeal sphincter raises pressure during swallowing, pushing mucosa posteriorly through Killian's dehiscence. Herniation through the thyrohyoid membrane is a laryngocele route, not a pouch.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01616"
+  ],
+  "stem": "A barium swallow in a 60-year-old man shows a pharyngeal pouch. Which part of the pharynx is its site of origin?",
+  "options": {
+   "A": "Oropharynx",
+   "B": "Nasopharynx",
+   "C": "Hypopharynx",
+   "D": "Vocal cords",
+   "E": "Cervical oesophagus"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A pharyngeal pouch is a hypopharyngeal diverticulum arising posteriorly through Killian's dehiscence, then usually extending down to the left side of the neck.",
+  "key_note": "Option E written by reviewer; the source repeated 'Nasopharynx' as two options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01600",
+   "C00375",
+   "C00400",
+   "C01547",
+   "C01252",
+   "C01549",
+   "C00028",
+   "C01829",
+   "C01930"
+  ],
+  "stem": "A 68-year-old man has dysphagia of gradual onset and a soft swelling on the left side of the neck that can be reduced with a gurgling noise. He also regurgitates undigested food. What is the diagnosis?",
+  "options": {
+   "A": "Pharyngeal pouch",
+   "B": "Carcinoma hypopharynx",
+   "C": "Laryngocele",
+   "D": "Carcinoma oesophagus",
+   "E": "Cardiac achalasia"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A reducible, gurgling left neck swelling with regurgitation of undigested food in an elderly man is a pharyngeal pouch. Carcinoma causes progressive dysphagia and weight loss without a reducible swelling.",
+  "key_note": "One recall list suggested achalasia cardia or carcinoma oesophagus for a version of this question; correct is pharyngeal pouch.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01598",
+   "C00250"
+  ],
+  "stem": "A 68-year-old man has dysphagia of gradual onset and a soft swelling on the left side of the neck that can be reduced with a gurgling noise. He also regurgitates undigested food. What is the first single best diagnostic investigation?",
+  "options": {
+   "A": "Rigid endoscopy",
+   "B": "Plain X-ray neck",
+   "C": "Barium swallow",
+   "D": "CT scan",
+   "E": "MRI"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Barium swallow shows the pouch, its size and level and is the first investigation for a suspected pharyngeal pouch. Blind rigid endoscopy first risks perforating the pouch.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01442"
+  ],
+  "stem": "What is the indication for Dohlman's procedure?",
+  "options": {
+   "A": "Pharyngeal pouch",
+   "B": "Postcricoid tumour",
+   "C": "Tumour of pyriform sinus",
+   "D": "Laryngocele",
+   "E": "Branchial fistula"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "In Dohlman's procedure the partition wall between the pouch and oesophagus is divided endoscopically by diathermy, suited to poor-risk patients with pharyngeal pouch. Endoscopic stapling or CO2 laser division works on the same principle.",
+  "key_note": "",
+  "figure": ""
+ }
+]

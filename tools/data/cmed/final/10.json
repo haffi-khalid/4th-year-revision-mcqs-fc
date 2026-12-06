@@ -1,0 +1,1730 @@
+[
+ {
+  "cids": [
+   "C00002"
+  ],
+  "stem": "Comprehensive health care is the delivery of:",
+  "options": {
+   "A": "Basic and personal health services",
+   "B": "Personal and impersonal health services",
+   "C": "Selective and personal health services",
+   "D": "Critical and impersonal health services",
+   "E": "Essential and basic health services"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Comprehensive health care is the provision of both personal services (MCH, school health, occupational health) and impersonal services (water supply, sanitation, housing, vector control) to the community.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00021"
+  ],
+  "stem": "Impersonal health services as a part of comprehensive health care include:",
+  "options": {
+   "A": "Maternal and child health care",
+   "B": "Vector control measures",
+   "C": "Regular checkup of workers in industries",
+   "D": "Provision of medication to school children",
+   "E": "Immunization of children"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Impersonal services act on the environment and indirectly affect individual health, e.g. water supply, sanitation, drainage, housing and vector control. The other options are personal services delivered directly to individuals.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01713"
+  ],
+  "stem": "Impersonal health services include:",
+  "options": {
+   "A": "MCH services",
+   "B": "School health services",
+   "C": "Occupational health services",
+   "D": "Water supply",
+   "E": "Child welfare"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Water supply is an impersonal service because it improves the environment rather than serving an individual directly. MCH, school health, occupational health and child welfare are personal health services.",
+  "key_note": "Source paper bolded B (School health services) and C (Occupational health services); correct is D: per Excel these are personal services, and water supply is impersonal.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01686"
+  ],
+  "stem": "'Health for all by the year 2000' means:",
+  "options": {
+   "A": "Medical care for everybody in the world for all their ailments",
+   "B": "By the year 2000 communicable diseases will be controlled",
+   "C": "By the year 2000 non-communicable diseases will be controlled",
+   "D": "Even distribution of available health resources among the population",
+   "E": "Free hospital treatment for every citizen"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Health for All implies bringing health within reach of everyone, with available health resources evenly distributed among the whole population. It never promised to eliminate disease or provide unlimited medical care.",
+  "key_note": "Source showed only 3 options (truncated) and no mark; options completed and answer by reviewer, per Excel.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01684"
+  ],
+  "stem": "'Health for All by 2000' is a:",
+  "options": {
+   "A": "Target",
+   "B": "Objective",
+   "C": "Goal",
+   "D": "Intention",
+   "E": "Aim"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Health for All was a social goal set by WHO in 1977; the targets (e.g. 5% of GNP on health, IMR below 50) were specific measurable steps towards that goal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01683"
+  ],
+  "stem": "The Alma Ata Declaration on primary health care was made in the year:",
+  "options": {
+   "A": "1978",
+   "B": "1980",
+   "C": "1992",
+   "D": "1994",
+   "E": "1996"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The WHO-UNICEF International Conference on Primary Health Care at Alma Ata (Kazakhstan), 6-12 September 1978, declared PHC the key to achieving Health for All.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00007",
+   "C00670"
+  ],
+  "stem": "The minimum expenditure on health care out of the total GNP/GDP of a country, as recommended by WHO to achieve the goal of 'Health for All', should be:",
+  "options": {
+   "A": "3%",
+   "B": "5%",
+   "C": "7%",
+   "D": "8%",
+   "E": "10%"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "One of the global targets for Health for All by 2000 was that at least 5% of each country's GNP be spent on health.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01680"
+  ],
+  "stem": "Primary health care is an approach integrating all the factors required for improving the health status of the population at the level of:",
+  "options": {
+   "A": "Community",
+   "B": "Environment",
+   "C": "Health system",
+   "D": "Individual",
+   "E": "Country"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "PHC is essential health care made accessible to individuals and families in the community, through their full participation; it operates at community level, the first point of contact with the health system.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00382"
+  ],
+  "stem": "Almost all the health agencies of the world agree that primary health care is the best strategy for health care because it is based on the principle of:",
+  "options": {
+   "A": "Community participation",
+   "B": "Community sanitation",
+   "C": "Economic development",
+   "D": "Equal health budget for all the poor people",
+   "E": "Provision of international aid"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Community participation is one of the four principles of PHC (with equity, intersectoral coordination and appropriate technology). Sanitation is an element of PHC, not a principle.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00018"
+  ],
+  "stem": "The principles of primary health care are:",
+  "options": {
+   "A": "Equity + community participation + control of endemic diseases",
+   "B": "Equity + multisectoral approach + community participation + appropriate technology",
+   "C": "Equity + appropriate treatment of common diseases + multisectoral approach + community participation",
+   "D": "Equality + multisectoral approach + community participation + appropriate technology",
+   "E": "Equity + multipurpose approach + community participation + appropriate technology"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The four principles of PHC are equity (equitable distribution), community participation, intersectoral (multisectoral) coordination and appropriate technology. Control of endemic diseases and treatment of common diseases are elements, and equality is not the same as equity.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01267"
+  ],
+  "stem": "The principles of PHC include:",
+  "options": {
+   "A": "Interprovincial coordination",
+   "B": "International coordination",
+   "C": "Intersectoral coordination",
+   "D": "Regional coordination",
+   "E": "Interdistrict coordination"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Intersectoral coordination means health works with other sectors such as education, agriculture, housing, water and public works, because health cannot be achieved by the health sector alone.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01268"
+  ],
+  "stem": "WHO is a strong advocate of primary health care. Which one of the following is a principle (rather than an element) of PHC?",
+  "options": {
+   "A": "Provision of safe water",
+   "B": "Adequate nutrition",
+   "C": "Appropriate technology",
+   "D": "Health education",
+   "E": "Affordability"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Appropriate technology is one of the four principles of PHC. Safe water, nutrition and health education are elements (components) of PHC.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01265"
+  ],
+  "stem": "Which one of the following is NOT included among the principles of primary health care?",
+  "options": {
+   "A": "Appropriate technology",
+   "B": "Community participation",
+   "C": "Equality",
+   "D": "Equity",
+   "E": "Multisectoral approach"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "PHC is based on equity, meaning distribution according to need, not equality (giving everyone the same). The other options are true PHC principles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00906"
+  ],
+  "stem": "Which one of the following is NOT a principle of primary health care?",
+  "options": {
+   "A": "Cost effectiveness",
+   "B": "Appropriate technology",
+   "C": "Community participation",
+   "D": "Equity",
+   "E": "Intersectoral coordination"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The four principles of PHC are equity, community participation, intersectoral coordination and appropriate technology; cost effectiveness is a management concept, not a PHC principle.",
+  "key_note": "Option D read 'Equality' in the source, which would also not be a PHC principle; corrected to 'Equity' so that only A is the answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00984"
+  ],
+  "stem": "Health equity refers to:",
+  "options": {
+   "A": "Right to fair distribution of health services",
+   "B": "Disparities in health status among individuals",
+   "C": "Discrimination inherent in health care",
+   "D": "Statistical differences in health between groups",
+   "E": "Right to equal distribution of health services"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Equity means fair distribution of health services according to need, irrespective of ability to pay. Equal (identical) distribution is equality, which is a different concept.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00029"
+  ],
+  "stem": "Provision of iodized salt specifically in the recognized areas of iodine deficiency is an example of:",
+  "options": {
+   "A": "Monitoring",
+   "B": "Equality",
+   "C": "Equity",
+   "D": "Affordability",
+   "E": "Efficiency"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Equity means resources are allocated according to need, so iodine-deficient areas get iodized salt first. Equality would give the same to everyone regardless of need.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00028"
+  ],
+  "stem": "The government runs poverty alleviation schemes alongside a safe water supply programme to ensure economic stability and health. This reflects:",
+  "options": {
+   "A": "Multisectoral collaboration",
+   "B": "Equality",
+   "C": "Equity",
+   "D": "Community participation",
+   "E": "Efficiency"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Health gains here come from several sectors (finance, social welfare, water supply) working together with health, which is intersectoral or multisectoral collaboration.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00037"
+  ],
+  "stem": "The Water and Power Development Authority and the Public Health Engineering department are working with the health department to control diarrhoeal and gastrointestinal diseases in Rawalpindi District. This is an example of:",
+  "options": {
+   "A": "Equity in distribution",
+   "B": "Equality of resources",
+   "C": "Sustainability of programme",
+   "D": "Appropriate technology",
+   "E": "Intersectoral collaboration"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Non-health sectors (water and engineering) cooperating with health to tackle a health problem is intersectoral collaboration, a core PHC principle.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00035",
+   "C00457"
+  ],
+  "stem": "Use of oral rehydration salt for the treatment of watery diarrhoea is an example of:",
+  "options": {
+   "A": "Community participation",
+   "B": "Appropriate technology",
+   "C": "Intersectoral collaboration",
+   "D": "Equality",
+   "E": "Equity"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "ORS is cheap, simple, acceptable and scientifically sound, fulfilling the 4 A's of appropriate technology (available, affordable, accessible, acceptable).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00907",
+   "C01266"
+  ],
+  "stem": "Elements (components) of primary health care include all of the following EXCEPT:",
+  "options": {
+   "A": "Promotion of food supply and proper nutrition",
+   "B": "Provision of basic sanitation",
+   "C": "Adequate supply of safe water",
+   "D": "Provision of formal primary or higher education",
+   "E": "Provision of essential drugs"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The eight elements of PHC include education concerning prevailing health problems (health education), not formal schooling. Formal and girls' education are social determinants handled through intersectoral coordination.",
+  "key_note": "One source version asked the same point with 'girl higher secondary education' as the answer and only 3 options; merged here.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01545"
+  ],
+  "stem": "Which of the following is NOT included in the elements of primary health care?",
+  "options": {
+   "A": "Immunization services",
+   "B": "Family planning services",
+   "C": "Specialized services",
+   "D": "Health education regarding water and sanitation",
+   "E": "Provision of essential drugs"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Specialized services belong to secondary and tertiary care. Immunization, MCH and family planning, health education, sanitation and essential drugs are all PHC elements.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00011"
+  ],
+  "stem": "Provision of safe water supply is one of the elements of PHC. The safe water source should be within a maximum walking distance from the household of:",
+  "options": {
+   "A": "5 minutes",
+   "B": "10 minutes",
+   "C": "15 minutes",
+   "D": "20 minutes",
+   "E": "25 minutes"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "WHO considers a population to have reasonable access to safe water when the source is within 15 minutes' walking distance of the home.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00439"
+  ],
+  "stem": "A government health worker is explaining a programme that focuses only on growth monitoring of children, oral rehydration, breastfeeding promotion, immunization and family planning. What type of primary health care approach is this?",
+  "options": {
+   "A": "Basic",
+   "B": "Essential",
+   "C": "Exclusive",
+   "D": "Partial",
+   "E": "Selective"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "This is UNICEF's GOBI-FFF package, the classic example of selective primary health care: a limited set of targeted child health interventions rather than the full comprehensive PHC package.",
+  "key_note": "Paper keys marked B (Essential) and A (Basic); correct is E: per Excel, GOBI-FFF is UNICEF's selective PHC approach.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01662"
+  ],
+  "stem": "The GOBI strategy for improving child health includes growth monitoring, oral rehydration, breastfeeding and immunization. This is a campaign of:",
+  "options": {
+   "A": "WHO",
+   "B": "UNICEF",
+   "C": "USAID",
+   "D": "UNDP",
+   "E": "SIDA"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "GOBI (later GOBI-FFF, adding family planning, female education and food supplementation) was launched by UNICEF as its child survival revolution.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00660"
+  ],
+  "stem": "Experts recommend that health services should have an optimum combination of preventive, curative and promotional services. This criterion is known as:",
+  "options": {
+   "A": "Accessibility",
+   "B": "Adequacy",
+   "C": "Appropriateness",
+   "D": "Availability",
+   "E": "Comprehensiveness"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Comprehensiveness means the service provides a balanced mix of promotive, preventive, curative and rehabilitative care. Adequacy refers to sufficient volume, and accessibility to ease of reaching the service.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00036"
+  ],
+  "stem": "A woman travelled a long way from a remote village to a family planning centre and found a male doctor dealing with the clients. She decided to go back. The most likely reason for this decision is lack of:",
+  "options": {
+   "A": "Acceptability",
+   "B": "Affordability",
+   "C": "Efficiency",
+   "D": "Efficacy",
+   "E": "Effectiveness"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The service was available but not culturally acceptable to her, since she was not comfortable with a male provider. Acceptability is one of the 4 A's of appropriate technology and health care.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00022"
+  ],
+  "stem": "Community participation plays an essential role in providing quality health services. To ensure maximum community participation, which level of the health care system should be strengthened?",
+  "options": {
+   "A": "Primary",
+   "B": "Secondary",
+   "C": "Tertiary",
+   "D": "Ancillary",
+   "E": "Rehabilitative"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The primary level is the first point of contact between the community and the health system, where PHC with community participation is delivered (BHU, RHC, LHWs).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00661"
+  ],
+  "stem": "WHO recommends that member countries adopt primary health care in its true spirit. For strengthening the primary health care system, the main emphasis should be on:",
+  "options": {
+   "A": "Management and leadership",
+   "B": "Integration of services",
+   "C": "Human resource management",
+   "D": "Organization of referral system",
+   "E": "Monitoring and accountability"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "PHC is delivered as integrated basic health services, combining preventive, promotive and curative care in one package at first-contact level; integrated health services are the core of PHC revitalization (Astana 2018).",
+  "key_note": "Not marked in the source paper; answer by reviewer. The question is loosely worded and other options are also important, so check with your teacher.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00752"
+  ],
+  "stem": "According to WHO, the first level care facility includes:",
+  "options": {
+   "A": "Basic Health Unit",
+   "B": "Tehsil Headquarter hospital",
+   "C": "District Headquarter hospital",
+   "D": "Tertiary care hospital",
+   "E": "Specialized health care hospital"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "First level care facilities are where first contact with a health professional occurs: BHU, RHC, dispensaries, MCH centres and hospital OPDs. THQ and DHQ hospitals are secondary level.",
+  "key_note": "Other papers asked the secondary level version (where THQ and DHQ are both correct); that point is covered by the district hospital question.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00023"
+  ],
+  "stem": "Secondary level of health care delivery includes:",
+  "options": {
+   "A": "Family planning centres",
+   "B": "Basic Health Units",
+   "C": "District hospitals",
+   "D": "Rural centres",
+   "E": "Teaching hospitals"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In Pakistan, secondary care is provided at THQ and DHQ hospitals, which handle more complex problems and support the primary level. BHUs and RHCs are primary level, teaching hospitals tertiary.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00034"
+  ],
+  "stem": "In the health care system, the first level care facility provides:",
+  "options": {
+   "A": "In-patient care",
+   "B": "OPD and emergency care",
+   "C": "Diagnostic care",
+   "D": "Intensive care",
+   "E": "Rehabilitative care"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "First level care facilities (BHU, RHC, dispensaries, hospital OPDs) give first-contact outpatient and emergency care; in-patient, intensive and specialized care are offered at higher levels.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00456"
+  ],
+  "stem": "A 35-year-old farmer living in a village is suffering from chills, high grade fever and vomiting. Which level of health care should he approach first?",
+  "options": {
+   "A": "Basic Health Unit",
+   "B": "Rural Health Centre",
+   "C": "Tehsil Headquarter hospital",
+   "D": "District Headquarter hospital",
+   "E": "Tertiary care hospital"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "For a common acute illness, a villager should first contact the nearest first level care facility, the BHU in his union council, which refers onwards if needed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00588"
+  ],
+  "stem": "Which of the following is a service offered by a super tertiary care hospital?",
+  "options": {
+   "A": "Diarrhoeal disease control",
+   "B": "Malaria control",
+   "C": "Family planning",
+   "D": "Cardiac bypass surgery",
+   "E": "Immunization through EPI"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Tertiary (teaching) hospitals provide highly specialized services such as cardiac surgery and neurosurgery. The other options are PHC programmes delivered at first level facilities.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00024",
+   "C01661"
+  ],
+  "stem": "A Basic Health Unit generally serves a population of:",
+  "options": {
+   "A": "5,000-10,000",
+   "B": "15,000-20,000",
+   "C": "25,000-30,000",
+   "D": "35,000-40,000",
+   "E": "45,000-50,000"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Each union council has one BHU covering 5,000-10,000 people; 5-10 BHUs are linked to an RHC serving 50,000-100,000.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00811"
+  ],
+  "stem": "All of the following are true about a Basic Health Unit EXCEPT:",
+  "options": {
+   "A": "It is the first level care facility of a union council",
+   "B": "It caters to a population of 5,000 to 10,000",
+   "C": "It provides only outdoor treatment, with no admission",
+   "D": "One medical officer is posted in the BHU",
+   "E": "Patients are referred to the RHC in the BHU's own ambulance"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A BHU has one medical officer, serves 5,000-10,000 people and has no admission facility (only 1-2 emergency beds), but it has no ambulance; ambulances are available from the RHC upwards.",
+  "key_note": "Paper key marked B (5,000 to 10,000 population); correct is E: Excel states a BHU covers 5,000-10,000 people and has no ambulance. Options A and E lightly reworded for clarity.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00010"
+  ],
+  "stem": "The main function of a BHU is:",
+  "options": {
+   "A": "10% preventive and 90% curative",
+   "B": "30% preventive and 70% curative",
+   "C": "50% preventive and 50% curative",
+   "D": "80% preventive and 20% curative",
+   "E": "100% preventive and no curative"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The BHU is a PHC facility whose work is mainly preventive and promotive (EPI, MCH, family planning, sanitation, health education) with a smaller curative share.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00812"
+  ],
+  "stem": "All of the following are true about a Rural Health Centre (RHC) EXCEPT:",
+  "options": {
+   "A": "It caters to a population of 50,000 to 100,000",
+   "B": "It has four medical officers and a dental surgeon",
+   "C": "It is a first level care facility",
+   "D": "5 to 10 BHUs are attached to an RHC",
+   "E": "20 to 25 beds are available in an RHC"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "An RHC serves 50,000-100,000 people, is linked to 5-10 BHUs and has 20-25 beds; its doctors are a senior MO, an MO and a woman MO (three, not four) plus a dentist.",
+  "key_note": "Option A read 25,000 to 100,000 and option C 'It is rural health center' in the source; aligned with Excel so that only B is false.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00392"
+  ],
+  "stem": "In an area there is no school for deaf children. What is the most appropriate first step for the Community Based Rehabilitation (CBR) programme team to ensure proper educational services for deaf children?",
+  "options": {
+   "A": "Refer deaf children to a special school nearby",
+   "B": "Local training of teachers to support deaf children",
+   "C": "Provide hearing aids and recommend home-based schooling",
+   "D": "Build a separate school for children with disabilities",
+   "E": "Start a home tutoring programme for the deaf"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "CBR uses local community resources and aims at inclusion, so training local teachers to support deaf children in ordinary schools is the most appropriate and sustainable first step.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00409",
+   "C01391",
+   "C00458",
+   "C00669"
+  ],
+  "stem": "Pakistan is attached to which regional office of the World Health Organization?",
+  "options": {
+   "A": "African Region (AFRO)",
+   "B": "Region of the Americas (AMRO)",
+   "C": "Eastern Mediterranean Region (EMRO)",
+   "D": "South East Asia Region (SEARO)",
+   "E": "Western Pacific Region (WPRO)"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Pakistan belongs to WHO's Eastern Mediterranean Region, whose regional office is in Cairo, Egypt. India and Bangladesh are in SEARO, a common trap.",
+  "key_note": "Some paper keys marked South East Asia (SEARO); correct is EMRO.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00587",
+   "C01452"
+  ],
+  "stem": "The headquarters of the WHO Eastern Mediterranean Regional Office (EMRO) is in:",
+  "options": {
+   "A": "Egypt",
+   "B": "India",
+   "C": "Lebanon",
+   "D": "Pakistan",
+   "E": "Sudan"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "EMRO is based in Cairo, Egypt. SEARO is in New Delhi, India, and WHO headquarters is in Geneva, Switzerland.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01682"
+  ],
+  "stem": "The headquarters of the WHO South East Asia Regional Office (SEARO) is in:",
+  "options": {
+   "A": "Egypt",
+   "B": "United Kingdom",
+   "C": "Switzerland",
+   "D": "Singapore",
+   "E": "India"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "SEARO is in New Delhi, India. EMRO, to which Pakistan belongs, is in Cairo, Egypt.",
+  "key_note": "Same source cluster also asked the EMRO headquarters version (answer Egypt), covered by the EMRO question.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01546",
+   "C01681"
+  ],
+  "stem": "WHO, the specialized non-political health agency of the United Nations, has its headquarters in:",
+  "options": {
+   "A": "Switzerland",
+   "B": "France",
+   "C": "United States of America",
+   "D": "United Kingdom",
+   "E": "Egypt"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "WHO headquarters is in Geneva, Switzerland. Egypt (Cairo) hosts only the Eastern Mediterranean regional office.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00591",
+   "C01685"
+  ],
+  "stem": "World Health Day is celebrated on:",
+  "options": {
+   "A": "1st February",
+   "B": "7th April",
+   "C": "21st May",
+   "D": "14th June",
+   "E": "28th October"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "World Health Day is celebrated on 7 April each year, marking WHO's founding in 1948.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01390"
+  ],
+  "stem": "Which one of the following was the theme of World Health Day on 7 April 2024?",
+  "options": {
+   "A": "Halt the rise, beat diabetes",
+   "B": "Depression, let's talk",
+   "C": "Health for All",
+   "D": "Our planet, our health",
+   "E": "My health, my right"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "2024: My health, my right. 2023 (WHO's 75th year) was Health for All, 2022 Our planet, our health, 2017 Depression, let's talk, and 2016 Beat diabetes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01715"
+  ],
+  "stem": "The International Red Cross was founded by:",
+  "options": {
+   "A": "Rockefeller",
+   "B": "Henri Dunant",
+   "C": "John Ford",
+   "D": "Cliff Holtz",
+   "E": "Gilbert Huong"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The Red Cross was founded in 1863 by the Swiss businessman Henri Dunant after he witnessed the suffering at the battle of Solferino.",
+  "key_note": "Source key marked A (Rockefeller); correct is B: Henri Dunant founded the Red Cross (Excel key agrees).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00030",
+   "C01727",
+   "C01679"
+  ],
+  "stem": "The characteristic of a health indicator that it should actually measure what it is supposed to measure is called:",
+  "options": {
+   "A": "Feasibility",
+   "B": "Reliability",
+   "C": "Validity",
+   "D": "Sensitivity",
+   "E": "Specificity"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Validity is the ability to measure what it is supposed to measure. Reliability is giving the same result on repeated measurement, and sensitivity is responsiveness to change.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00009",
+   "C00545"
+  ],
+  "stem": "The most universally accepted indicator of the health status of a whole population is:",
+  "options": {
+   "A": "Crude death rate",
+   "B": "Infant mortality rate",
+   "C": "Crude birth rate",
+   "D": "Disease notification rate",
+   "E": "Case fatality rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "IMR is universally accepted as the most sensitive indicator of the health status of a whole population, and it also reflects the level of living (socioeconomic development, nutrition, sanitation and health care) of the community.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01507"
+  ],
+  "stem": "Mortality indicators include:",
+  "options": {
+   "A": "Notification rate",
+   "B": "Life expectancy",
+   "C": "Disability rate",
+   "D": "Prevalence rate",
+   "E": "Incidence rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Life expectancy is derived from age-specific death rates and is a mortality indicator. Incidence, prevalence and notification rates are morbidity indicators, and disability rates are a separate group.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01728"
+  ],
+  "stem": "Which of the following is best regarded as a measure of morbidity rather than mortality?",
+  "options": {
+   "A": "Neonatal mortality rate",
+   "B": "Life expectancy",
+   "C": "Perinatal mortality rate",
+   "D": "Maternal mortality rate",
+   "E": "Disability rate"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "All the other options are mortality-based indicators; disability rates (e.g. bed-disability days) measure the burden of illness in the living. Park lists disability rates as a group beside morbidity indicators.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00012"
+  ],
+  "stem": "Duration of stay of patients in a hospital is a type of ________ indicator:",
+  "options": {
+   "A": "Mortality",
+   "B": "Morbidity",
+   "C": "Nutritional status",
+   "D": "Environmental",
+   "E": "Social"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Morbidity indicators include incidence, prevalence, notification rates, OPD attendance, admission and discharge rates, and duration of stay in hospital.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00020"
+  ],
+  "stem": "An indicator of the provision of health care is:",
+  "options": {
+   "A": "Prevalence of disease",
+   "B": "Literacy rate",
+   "C": "Utilization of health services",
+   "D": "Income distribution",
+   "E": "Incidence of disease"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Health care delivery and utilization indicators (e.g. proportion of population using services, immunization coverage) show how well health care is provided. Incidence and prevalence are morbidity indicators.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00033"
+  ],
+  "stem": "Doctor-population ratio and population-bed ratio are examples of:",
+  "options": {
+   "A": "Health care delivery indicators",
+   "B": "Utilization rates",
+   "C": "Health policy indicators",
+   "D": "Indicators of quality of life",
+   "E": "Indicators of social and mental health"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Health care delivery indicators include doctor-population, nurse-population, population-bed and population per health centre ratios; they show availability of services.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00949"
+  ],
+  "stem": "All of the following are socioeconomic indicators EXCEPT:",
+  "options": {
+   "A": "Family size",
+   "B": "Housing",
+   "C": "GNP per capita",
+   "D": "Life expectancy at birth",
+   "E": "Literacy rate"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Socioeconomic indicators include per capita GNP, literacy, family size, housing (persons per room), unemployment and dependency ratio. Life expectancy at birth is a mortality indicator.",
+  "key_note": "Option A read 'Family size adjusted life expectancy' in the source, an extraction merge; corrected to 'Family size'.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00031",
+   "C00585",
+   "C00665"
+  ],
+  "stem": "A public health expert measured the quality of life of a community using infant mortality rate, life expectancy at age one year and literacy rate. The combination of these three indicators is known as:",
+  "options": {
+   "A": "Quality Adjusted Life Year (QALY)",
+   "B": "Disability Adjusted Life Year (DALY)",
+   "C": "Human Development Index (HDI)",
+   "D": "Physical Quality of Life Index (PQLI)",
+   "E": "Sullivan's index"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "PQLI consolidates infant mortality, life expectancy at age one and literacy, each scaled 0-100. HDI uses life expectancy at birth, education and income.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01453"
+  ],
+  "stem": "The Physical Quality of Life Index (PQLI) consists of:",
+  "options": {
+   "A": "IMR, per capita calorie intake and life expectancy",
+   "B": "IMR, literacy and life expectancy at 1 year",
+   "C": "IMR, MMR and life expectancy at birth",
+   "D": "IMR, CDR and life expectancy at 5 years",
+   "E": "MMR, literacy and life expectancy at 1 year"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "PQLI = infant mortality rate + life expectancy at age one + literacy. It does not include MMR or income.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00026"
+  ],
+  "stem": "The Human Development Index (HDI) takes into account which of the following indicators?",
+  "options": {
+   "A": "Infant mortality rate",
+   "B": "Adult literacy rate",
+   "C": "Incidence rate",
+   "D": "Growth rate",
+   "E": "Disability rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "HDI combines life expectancy at birth, education (adult literacy and schooling) and income (GDP/GNI per capita). IMR belongs to PQLI, not HDI.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00986"
+  ],
+  "stem": "Life expectancy calculated by subtracting the probable duration of bed disability and inability to perform major activities is called:",
+  "options": {
+   "A": "Disability adjusted life years",
+   "B": "Health adjusted life years",
+   "C": "Health related quality of life",
+   "D": "Physical quality of life index",
+   "E": "Sullivan's index"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Sullivan's index is life expectancy minus the probable duration of bed disability and inability to perform major activities, i.e. expectation of life free of disability.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00014"
+  ],
+  "stem": "Years of life lost to premature death plus years lived with disability, adjusted for its severity, is known as:",
+  "options": {
+   "A": "HALE",
+   "B": "DALY",
+   "C": "Sullivan's index",
+   "D": "HDI",
+   "E": "Morbidity indicator"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "One DALY is one lost year of healthy life; DALY = YLL (premature mortality) + YLD (years lived with disability weighted for severity).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00005",
+   "C01696"
+  ],
+  "stem": "Which of the following is the best measure of the burden of disease in a defined population and of the effectiveness of interventions?",
+  "options": {
+   "A": "Sullivan's index",
+   "B": "Disability adjusted life year (DALY)",
+   "C": "Smith's index",
+   "D": "Physical quality of life index (PQLI)",
+   "E": "Bed disability index"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "DALY combines mortality and disability in a single measure, so it expresses the burden of disease and the health gain from interventions.",
+  "key_note": "One source version (3 options, Park's index and activities of daily living index as distractors) was unmarked; same answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00910"
+  ],
+  "stem": "The Millennium Development Goals were to be achieved by the year:",
+  "options": {
+   "A": "2010",
+   "B": "2012",
+   "C": "2015",
+   "D": "2018",
+   "E": "2020"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The 8 MDGs were adopted at the UN Millennium Summit in 2000 with a target date of 2015; they were followed by the SDGs (2016-2030).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00909"
+  ],
+  "stem": "Which one of the following statements is NOT included in the MDGs?",
+  "options": {
+   "A": "To eradicate extreme poverty and hunger",
+   "B": "To achieve universal higher secondary education",
+   "C": "To reduce child mortality",
+   "D": "To improve maternal health",
+   "E": "To ensure environmental sustainability"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "MDG 2 was to achieve universal primary education, not higher secondary education. The other options are MDGs 1, 4, 5 and 7.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01718"
+  ],
+  "stem": "Which one is the fourth Millennium Development Goal?",
+  "options": {
+   "A": "Eradicate extreme poverty",
+   "B": "Improve maternal health",
+   "C": "Combat HIV/AIDS",
+   "D": "Achieve universal primary education",
+   "E": "Reduce child mortality"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "MDG 4 was to reduce child mortality (by two thirds). MDG 1 poverty and hunger, 2 primary education, 5 maternal health, 6 HIV/AIDS, malaria and other diseases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01710"
+  ],
+  "stem": "The fifth MDG, a direct health related goal, was:",
+  "options": {
+   "A": "Achieving universal primary education",
+   "B": "Combating HIV/AIDS and malaria",
+   "C": "Improving maternal health",
+   "D": "Reduction of child mortality",
+   "E": "Poverty eradication"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "MDG 5 was to improve maternal health (reduce MMR by three quarters and achieve universal access to reproductive health). MDG 4 was child mortality and MDG 6 HIV/AIDS and malaria.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01729"
+  ],
+  "stem": "To improve the health of nations, the Millennium Development Goals mainly focused on:",
+  "options": {
+   "A": "Women education",
+   "B": "Fertility regulation",
+   "C": "Health system research",
+   "D": "HMIS",
+   "E": "Quality of life"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Several MDGs targeted women and girls: universal primary education, gender equality and empowerment of women (eliminating gender disparity in education) and maternal health; the other options were not MDG themes.",
+  "key_note": "The question is loosely worded; the source key A is kept as the best available option.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01664"
+  ],
+  "stem": "The SDGs are:",
+  "options": {
+   "A": "A set of 14 goals for the world's future, through 2050",
+   "B": "A set of 15 goals for the world's future, through 2030",
+   "C": "A set of 17 goals for the world's future, through 2020",
+   "D": "A set of 17 goals for the world's future, through 2030",
+   "E": "A set of 17 goals for the world's future, through 2025"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The Sustainable Development Goals are 17 goals adopted by the UN in 2015 to be achieved by 2030; SDG 3 is good health and well-being.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00911"
+  ],
+  "stem": "Which one of the following is NOT included in the SDGs?",
+  "options": {
+   "A": "Decent work and economic growth",
+   "B": "Industry, innovation and infrastructure",
+   "C": "To achieve universal postgraduate education",
+   "D": "Sustainable cities and communities",
+   "E": "Responsible consumption and production"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "SDG 4 is quality education (inclusive, equitable education and lifelong learning); it does not aim at universal postgraduate education. The other options are SDGs 8, 9, 11 and 12.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00912"
+  ],
+  "stem": "The total number of targets of the SDGs is:",
+  "options": {
+   "A": "77",
+   "B": "99",
+   "C": "176",
+   "D": "155",
+   "E": "169"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "The 17 SDGs are broken down into 169 targets.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00913"
+  ],
+  "stem": "The total number of indicators of the SDGs is:",
+  "options": {
+   "A": "232",
+   "B": "199",
+   "C": "176",
+   "D": "155",
+   "E": "169"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The SDG framework has about 232 unique indicators to track the 169 targets (17 goals, 169 targets, 232 indicators).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01081"
+  ],
+  "stem": "Which one of the following is regarded as a pillar of community medicine?",
+  "options": {
+   "A": "Speaking",
+   "B": "Listening",
+   "C": "PHC and Health for All",
+   "D": "Writing",
+   "E": "Reasoning"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Primary health care, as the strategy for achieving Health for All, is the foundation of community medicine; the other options are general communication skills.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01024",
+   "C00283"
+  ],
+  "stem": "Our rural masses are facing many health problems. One of the best approaches to provide health care to them is:",
+  "options": {
+   "A": "Basic health services",
+   "B": "Health education",
+   "C": "Safe water supply and sanitation",
+   "D": "Free medical care",
+   "E": "Primary health care"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Primary health care is the internationally agreed strategy for providing essential, accessible and affordable care to rural populations. Safe water, sanitation and health education are only elements within PHC.",
+  "key_note": "One paper key marked C (Safe water supply and sanitation); correct is E: PHC is the overall approach and water and sanitation is only one of its elements.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00291"
+  ],
+  "stem": "Planning is defined as:",
+  "options": {
+   "A": "Setting an organization's objectives and the means of achieving them",
+   "B": "The core activity of planners and planning departments",
+   "C": "Getting work done through others",
+   "D": "A specific activity for achieving an objective",
+   "E": "The ultimate desire of the programme"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Planning is the process of setting objectives and deciding the means (resources and actions) to achieve them. 'Getting work done through others' defines management.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00744",
+   "C01527",
+   "C01445",
+   "C00484"
+  ],
+  "stem": "Health planning is a part of national planning and is needed for economical use of material, manpower and financial resources. The first step of the health planning cycle is:",
+  "options": {
+   "A": "Assessment of resources",
+   "B": "Evaluation",
+   "C": "Implementation",
+   "D": "Setting objectives",
+   "E": "Analysis of the health situation (situation analysis)"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "The planning cycle starts with analysis of the health situation, then establishment of objectives, assessment of resources, fixing priorities, writing the plan, programming and implementation, and finally monitoring and evaluation.",
+  "key_note": "One version was unmarked; another (first and most critical step, answer worded as identification of the problem) had conflicting marks, circle on identification of objectives and handwritten identification of the problem; correct is situation analysis (problem identification).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00974"
+  ],
+  "stem": "In the context of health planning, the term 'needs assessment' refers to:",
+  "options": {
+   "A": "Evaluating the success of a programme",
+   "B": "Identifying health requirements of a population",
+   "C": "Allocating financial resources",
+   "D": "Allocating human resources",
+   "E": "Developing SMART objectives"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Needs assessment is the systematic identification of a population's health needs and gaps, which forms the basis for setting priorities and objectives.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00643"
+  ],
+  "stem": "The most appropriate parameter for setting priorities among the health problems of an area, in general, is:",
+  "options": {
+   "A": "Feasibility of control",
+   "B": "Prevalence of the health problem",
+   "C": "Seriousness of the problem",
+   "D": "People's demand and attitude",
+   "E": "The government's objectives"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Priorities are set mainly by the magnitude of the problem (how many people are affected, i.e. prevalence), then its seriousness and the feasibility of control.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Seriousness and feasibility are also criteria, so check with your teacher.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01329"
+  ],
+  "stem": "A health officer sets a plan to reduce malnutrition. She analyses the situation, implements action and conducts regular checks to see whether goals are met, using the results to guide future planning. Which step of the planning cycle is she focusing on?",
+  "options": {
+   "A": "Setting objectives",
+   "B": "Situation analysis only",
+   "C": "Direct implementation",
+   "D": "Monitoring and evaluation",
+   "E": "Budget estimation"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Regular checks during the programme are monitoring, and judging whether goals were met to guide future plans is evaluation; together they are the last step of the planning cycle.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00834",
+   "C00973"
+  ],
+  "stem": "Assessment of the achievement of the stated objectives of a programme, comparing actual results with intended goals, is called:",
+  "options": {
+   "A": "Monitoring",
+   "B": "Evaluation",
+   "C": "Management",
+   "D": "Analysis",
+   "E": "Implementation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Evaluation measures the extent to which objectives have been achieved. Monitoring is the day-to-day follow up of activities to ensure they proceed as planned.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00293"
+  ],
+  "stem": "The first step in evaluation is:",
+  "options": {
+   "A": "Planning the methodology",
+   "B": "Gathering information",
+   "C": "Determining what is to be evaluated",
+   "D": "Establishment of standards and criteria",
+   "E": "Planning the planning"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Steps of evaluation: determine what is to be evaluated, establish standards and criteria, plan the methodology, gather information, analyse results, take action and re-evaluate.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00835"
+  ],
+  "stem": "The president of an NGO has given all responsibility for decision making and problem solving to his subordinates heading the individual projects. This leadership style is termed:",
+  "options": {
+   "A": "Coaching",
+   "B": "Supportive",
+   "C": "Delegating",
+   "D": "Directing",
+   "E": "Authoritative"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In the delegating style (situational leadership) the leader hands over decisions and problem solving to competent, committed subordinates. Directing gives close supervision, and coaching and supporting are intermediate styles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00288"
+  ],
+  "stem": "A Gantt chart depicts the project activities in relation to:",
+  "options": {
+   "A": "Manpower",
+   "B": "Finances",
+   "C": "Time",
+   "D": "Transport",
+   "E": "Material"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A Gantt (bar) chart shows each activity as a bar along a time scale, showing when it starts and ends.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00294"
+  ],
+  "stem": "A management technique in which a critical review and evaluation of a programme is made and represented in the form of a network diagram is termed:",
+  "options": {
+   "A": "Work sampling",
+   "B": "Network analysis",
+   "C": "Information system",
+   "D": "Programme evaluation and review technique",
+   "E": "System analysis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "PERT (Programme Evaluation and Review Technique) represents the programme as a network diagram of activities and events to plan and review it. PERT is itself a type of network analysis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00295"
+  ],
+  "stem": "PERT is a management technique of:",
+  "options": {
+   "A": "System analysis",
+   "B": "Work sampling",
+   "C": "Input-output analysis",
+   "D": "Network analysis",
+   "E": "Cost effectiveness analysis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Network analysis techniques include PERT and CPM (critical path method), which map the sequence of activities and their time requirements.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01392"
+  ],
+  "stem": "You are managing a public health project to improve vaccination in underserved areas. Which method is most appropriate for estimating the time required for each phase by analysing the sequence of tasks and their dependencies?",
+  "options": {
+   "A": "Work sampling",
+   "B": "Input-output analysis",
+   "C": "Network analysis",
+   "D": "Systems analysis",
+   "E": "Decision making"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Network analysis (PERT, CPM) maps tasks, their sequence and dependencies to estimate time and identify the critical path.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01444",
+   "C01022"
+  ],
+  "stem": "A new drug was developed for treatment of typhoid. The financial cost of the therapy was compared with the outcome in the form of the number of patients cured. This type of analysis is known as:",
+  "options": {
+   "A": "Cost benefit analysis",
+   "B": "Cost effectiveness analysis",
+   "C": "Cost utility analysis",
+   "D": "Cost accounting",
+   "E": "System analysis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cost effectiveness analysis relates cost to outcomes in natural units (patients cured, lives saved). Cost benefit analysis expresses outcomes in money, and cost utility analysis in QALYs or DALYs.",
+  "key_note": "One version (estimating lives saved by a new vaccine, stem cut off in the source) asked the same point; the typhoid version was unmarked in its source.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00292"
+  ],
+  "stem": "Which ISO certification standard is used for hospital quality management in Pakistan?",
+  "options": {
+   "A": "ISO 9000",
+   "B": "ISO 9001",
+   "C": "ISO 9002",
+   "D": "ISO 9003",
+   "E": "ISO 9004"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "ISO 9001 is the certifiable standard for quality management systems used by hospitals; ISO 9000 gives fundamentals and vocabulary, and 9002/9003 are obsolete.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00749"
+  ],
+  "stem": "'A set of components and procedures organized with the objective of generating information which will improve health care management decisions at all levels of the health system' describes:",
+  "options": {
+   "A": "Health management and international system",
+   "B": "Health management information system",
+   "C": "Health management and initiative system",
+   "D": "Health management and indirect system",
+   "E": "Health management and integrated system"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "This is the WHO definition of a health management information system (HMIS).",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01446"
+  ],
+  "stem": "Which of the following is a prerequisite for a well-designed management information system?",
+  "options": {
+   "A": "A tertiary care hospital",
+   "B": "A well-equipped laboratory",
+   "C": "Highly qualified staff",
+   "D": "Quick reporting of minor diseases",
+   "E": "Data standardization"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "An information system can only combine and compare data if definitions, formats and reporting tools are standardized across all facilities.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00400"
+  ],
+  "stem": "Data transfer from primary health care facilities to the HMIS is delayed and incomplete. What is the most likely cause?",
+  "options": {
+   "A": "Lack of trained workers",
+   "B": "Poor infrastructure",
+   "C": "Data privacy concerns",
+   "D": "Inadequate drug supplies",
+   "E": "High turnover of staff"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The commonest reason for late and incomplete HMIS reporting at first level facilities is staff who are not trained in recording and reporting.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00474"
+  ],
+  "stem": "The Ministry of Health needs accurate data on disease incidence to implement a new programme to reduce urban communicable diseases. Which health information source should it consult?",
+  "options": {
+   "A": "Monthly consolidated health report",
+   "B": "Demographic and Health Survey",
+   "C": "District Health Information System (DHIS) reports",
+   "D": "Immunization registry",
+   "E": "Population census"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "DHIS is Pakistan's routine facility-based health information system, reporting disease occurrence from all public facilities. An immunization registry covers only vaccination, and DHS and census are periodic surveys.",
+  "key_note": "Paper marks conflicted (handwritten D, Immunization registry; circle on C); correct is C.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01623"
+  ],
+  "stem": "The average number of additional years a person could expect to live if the current age specific death rates prevailed for the rest of his life is best expressed by:",
+  "options": {
+   "A": "Survival index",
+   "B": "Probability of dying",
+   "C": "Life expectancy",
+   "D": "Crude death rate",
+   "E": "Age specific death rate"
+  },
+  "answer": "C",
+  "explanation": "Life expectancy, derived from a life table, is the average number of years a person of a given age is expected to live at current age specific mortality rates.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01647"
+  ],
+  "stem": "Pakistan has included rotavirus vaccine in the EPI to protect children from fatal diarrhoeal disease. Which type of health indicator best shows that the vaccine is being availed by the population?",
+  "options": {
+   "A": "Morbidity",
+   "B": "Mortality",
+   "C": "Health care delivery",
+   "D": "Utilisation",
+   "E": "Environmental"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Utilisation rates (e.g. vaccination coverage) show the proportion of people who actually use a service. Health care delivery indicators show availability, such as staff or facilities per population.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00287"
+  ],
+  "stem": "The best tool for monitoring the budget of an organization is:",
+  "options": {
+   "A": "Monthly statement",
+   "B": "Excess statement",
+   "C": "Accounting",
+   "D": "Pre-audit",
+   "E": "Audit objectives"
+  },
+  "answer": "D",
+  "explanation": "Pre-audit checks each expenditure against the sanctioned budget before payment is made, so overspending is prevented while the budget is running.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00281"
+  ],
+  "stem": "The prime function of a management information system is:",
+  "options": {
+   "A": "Disease control",
+   "B": "Health promotion",
+   "C": "Reporting",
+   "D": "Decision making",
+   "E": "Monitoring and evaluation"
+  },
+  "answer": "D",
+  "explanation": "A management information system exists to provide timely information for decision making by managers; monitoring and evaluation is one of the uses of that information.",
+  "key_note": "Paper key marked E (Monitoring and evaluation); the prime purpose of an MIS is to support decision making, so D is correct.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00290"
+  ],
+  "stem": "The application of the scientific method of investigation to the study of complex human organizations and services is:",
+  "options": {
+   "A": "Network analysis",
+   "B": "Operational research",
+   "C": "Public health research",
+   "D": "System analysis",
+   "E": "Community research"
+  },
+  "answer": "B",
+  "explanation": "Operational research applies scientific methods to the study of complex human organisations and services to improve their efficiency. Network analysis (PERT, CPM) is a planning tool for scheduling activities.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00662"
+  ],
+  "stem": "A village had a high incidence of diarrhoea. People had to travel a long distance to fetch water from the river. The health care providers decided to build a small sanitary well, which was financially more feasible. This reflects:",
+  "options": {
+   "A": "Equality",
+   "B": "Efficiency",
+   "C": "Community participation",
+   "D": "Appropriate technology",
+   "E": "Prioritization"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Appropriate technology is technology that is scientifically sound, acceptable, simple and affordable to the community, such as a sanitary well instead of a piped scheme. It is one of the principles of primary health care.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01663"
+  ],
+  "stem": "The most important component of community participation is:",
+  "options": {
+   "A": "Decision making",
+   "B": "Felt needs",
+   "C": "Monitoring and evaluation",
+   "D": "Management",
+   "E": "Utilisation of services"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Genuine community participation means involving people in decisions about planning and running their own health services; simply using services is passive participation.",
+  "key_note": "The paper key marked E (Utilisation of services); correct is A: involvement in decision making is the core of community participation, while using services is passive.",
+  "figure": ""
+ }
+]

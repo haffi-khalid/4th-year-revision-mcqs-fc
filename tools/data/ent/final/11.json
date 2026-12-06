@@ -1,0 +1,473 @@
+[
+ {
+  "cids": [
+   "C00730",
+   "C00803"
+  ],
+  "stem": "Cholesteatoma of the middle ear is:",
+  "options": {
+   "A": "A sac of keratin debris lined by keratinising squamous epithelium",
+   "B": "A benign tumour of fat and cholesterol cells",
+   "C": "A collection of cholesterol crystals",
+   "D": "A granuloma formed around cholesterol crystals",
+   "E": "A benign growth of middle ear mucosa"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Cholesteatoma is skin in the wrong place: keratinising stratified squamous epithelium (matrix) with a central mass of keratin debris. It contains no cholesterol; a granuloma around cholesterol crystals is a cholesterol granuloma.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00734"
+  ],
+  "stem": "Which of the following theories is NOT proposed for the formation of a middle ear cholesteatoma?",
+  "options": {
+   "A": "Negative pressure and retraction pocket",
+   "B": "Basal cell hyperplasia",
+   "C": "Epithelial invasion along the margins of a perforation",
+   "D": "Congenital epithelial cell rests",
+   "E": "Long-standing otosclerosis"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Accepted theories are congenital rests, invagination of retraction pockets, epithelial invasion through a marginal perforation, squamous metaplasia and basal cell hyperplasia. Otosclerosis is a disease of the otic capsule bone and has no role.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00534"
+  ],
+  "stem": "The most common bacteria causing chronic suppurative otitis media are:",
+  "options": {
+   "A": "Pseudomonas and Streptococcus",
+   "B": "Haemophilus influenzae and Staphylococcus aureus",
+   "C": "Pseudomonas and Staphylococcus aureus",
+   "D": "Streptococcus pneumoniae and anaerobes",
+   "E": "Anaerobes and Streptococcus"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Common aerobes in CSOM are Pseudomonas aeruginosa, Proteus, E. coli and Staphylococcus aureus. Streptococcus pneumoniae and H. influenzae are the organisms of acute otitis media.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00720",
+   "C00796",
+   "C02067"
+  ],
+  "stem": "Which ossicle, or part of an ossicle, is most commonly eroded first in chronic suppurative otitis media with cholesteatoma?",
+  "options": {
+   "A": "Handle of malleus",
+   "B": "Long process of incus",
+   "C": "Body of incus",
+   "D": "Stapes superstructure",
+   "E": "Head of malleus"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The long process of incus has a tenuous blood supply and lies in the path of posterosuperior disease, so it is the first part to necrose. The stapes superstructure is the next most commonly destroyed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00056",
+   "C00445"
+  ],
+  "stem": "An adolescent girl presents with reduced hearing. Her tympanic membrane shows a large plaque of tympanosclerosis. Tympanosclerosis is usually caused by:",
+  "options": {
+   "A": "Barotrauma",
+   "B": "Infection",
+   "C": "Paget's disease",
+   "D": "Physical trauma",
+   "E": "Surgery"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Tympanosclerosis is hyalinisation and calcification of the fibrous layer after healed middle ear inflammation, so previous otitis media is the usual cause. It is also seen after ventilation tube insertion, but infection remains the commonest cause.",
+  "key_note": "One paper key marked Physical trauma; correct is B: Dhingra describes tympanosclerosis as a sequel of otitis media (and of ventilation tubes), not of physical trauma.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00558"
+  ],
+  "stem": "Regarding the tubotympanic type of chronic suppurative otitis media, choose the best answer.",
+  "options": {
+   "A": "Discharge is scanty",
+   "B": "Cholesteatoma is common",
+   "C": "Mastoid X-ray shows bone destruction",
+   "D": "Complications are common",
+   "E": "Perforation is in the pars tensa"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Tubotympanic (safe, mucosal) disease has a central perforation of the pars tensa with profuse mucoid discharge. Scanty discharge, cholesteatoma, bone destruction and complications are features of atticoantral disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00660",
+   "C00704"
+  ],
+  "stem": "What is the main symptom of patients with the tubotympanic type of chronic suppurative otitis media?",
+  "options": {
+   "A": "Blood-stained ear discharge",
+   "B": "Mucopurulent ear discharge",
+   "C": "Scanty ear discharge",
+   "D": "Foul-smelling ear discharge",
+   "E": "Vertigo"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Mucosal disease produces profuse, non-offensive mucoid or mucopurulent discharge. Scanty, foul-smelling, blood-stained discharge points to cholesteatoma and granulations of atticoantral disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00852"
+  ],
+  "stem": "All of the following may be seen in the tubotympanic type of chronic suppurative otitis media EXCEPT:",
+  "options": {
+   "A": "Mucopurulent otorrhoea",
+   "B": "Central perforation of the tympanic membrane",
+   "C": "Marginal perforation of the tympanic membrane",
+   "D": "Profuse otorrhoea",
+   "E": "Conductive hearing loss"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Tubotympanic disease has a central perforation with profuse mucopurulent discharge. A marginal perforation reaches the annulus and is a hallmark of atticoantral disease.",
+  "key_note": "Source option E (cholesteatoma pearls in the attic) was also not a feature of tubotympanic disease, giving two answers; reviewer replaced it with conductive hearing loss so the paper key C stands alone.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00628"
+  ],
+  "stem": "A patient presents with mucoid, odourless, profuse ear discharge for the last 1 year. What otoscopic finding is expected in this case?",
+  "options": {
+   "A": "Attic perforation",
+   "B": "Retraction pocket",
+   "C": "Marginal perforation",
+   "D": "Congested tympanic membrane",
+   "E": "Central perforation"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Profuse odourless mucoid discharge is typical of tubotympanic disease, which has a central perforation of the pars tensa. Attic and marginal perforations and retraction pockets go with atticoantral disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00185",
+   "C00889"
+  ],
+  "stem": "A 20-year-old man presents with bilateral ear discharge for the last 3 years. The discharge is profuse and not foul smelling or blood stained. Otoscopy shows a central perforation of the pars tensa in both ears. The most appropriate diagnosis is:",
+  "options": {
+   "A": "Atticoantral disease",
+   "B": "Tubotympanic disease",
+   "C": "Secretory otitis media",
+   "D": "Acute otitis media",
+   "E": "Carcinoma of middle ear"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Long-standing profuse non-offensive discharge with a central pars tensa perforation is tubotympanic (safe) CSOM. Atticoantral disease gives scanty foul discharge with an attic or marginal perforation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00892"
+  ],
+  "stem": "An 18-year-old woman has intermittent discharge and hearing loss in her right ear for 5 years. Examination shows copious, odourless mucopurulent discharge coming through a small perforation in the anteroinferior segment of the pars tensa, close to the margin but not involving the annulus. What is the diagnosis?",
+  "options": {
+   "A": "Acute mastoiditis",
+   "B": "Chronic suppurative otitis media, unspecified",
+   "C": "Acute suppurative otitis media",
+   "D": "Chronic suppurative otitis media (tubotympanic)",
+   "E": "Chronic suppurative otitis media (atticoantral)"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Copious odourless mucopurulent discharge through an anteroinferior pars tensa perforation is safe tubotympanic CSOM. Atticoantral disease involves the attic or the posterosuperior margin with scanty foul discharge.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00559",
+   "C00258"
+  ],
+  "stem": "A 45-year-old woman from a low socioeconomic background with a large family has had cough and low-grade fever for 5 years. For the last 2 years she has had purulent left ear discharge. Otoscopy shows multiple perforations in the tympanic membrane. The likely diagnosis is:",
+  "options": {
+   "A": "CSOM, tubotympanic type",
+   "B": "CSOM, atticoantral type",
+   "C": "Tuberculous otitis media",
+   "D": "Wegener granulomatosis",
+   "E": "Carcinoma of middle ear"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Chronic cough and fever suggest pulmonary tuberculosis, and multiple tympanic membrane perforations are characteristic of tuberculous otitis media.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00637"
+  ],
+  "stem": "Which perforation is typically associated with the atticoantral type of chronic suppurative otitis media?",
+  "options": {
+   "A": "Anteroinferior central perforation",
+   "B": "Central kidney-shaped perforation",
+   "C": "Pinhole perforation in the pars tensa",
+   "D": "Posterosuperior marginal perforation",
+   "E": "Posterior central perforation"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Atticoantral disease produces attic (pars flaccida) or posterosuperior marginal perforations, through which cholesteatoma forms. Central perforations of any shape indicate tubotympanic disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00667",
+   "C00853"
+  ],
+  "stem": "Examination of a 30-year-old woman shows an attic perforation with granulations in her right ear. Which type of discharge is expected?",
+  "options": {
+   "A": "Mucopurulent and blood stained",
+   "B": "Mucopurulent and non foul smelling",
+   "C": "Profuse and blood stained",
+   "D": "Scanty, foul smelling and blood stained",
+   "E": "No ear discharge at all"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Atticoantral disease with cholesteatoma and granulations gives scanty, foul-smelling discharge; bleeding from granulations makes it blood stained. Mucoid discharge requires mucosal disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00862"
+  ],
+  "stem": "Scanty, foul-smelling, painless discharge from the ear is a characteristic feature of:",
+  "options": {
+   "A": "Acute suppurative otitis media",
+   "B": "Cholesteatoma",
+   "C": "Otitis externa",
+   "D": "Herpes zoster oticus",
+   "E": "Otitis media with effusion"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Painless, scanty, foul-smelling otorrhoea is the hallmark of atticoantral CSOM with cholesteatoma. Otitis externa and herpes zoster oticus are painful; OME has no discharge.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00790"
+  ],
+  "stem": "Regarding chronic suppurative otitis media, which statement is INCORRECT?",
+  "options": {
+   "A": "Cholesteatoma, granulations and foul-smelling discharge are features of the unsafe type",
+   "B": "Rinne's test will be negative in the diseased ear",
+   "C": "A positive fistula test indicates erosion of the bony labyrinth with exposure of endosteum",
+   "D": "Schwartze sign is always present",
+   "E": "Mastoiditis, facial paralysis and brain abscess are recognised complications"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Schwartze sign (flamingo pink flush on the promontory) is a feature of active otosclerosis, not CSOM. The other statements are true of chronic otitis media.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00598"
+  ],
+  "stem": "A 20-year-old man presents with bilateral ear discharge for the last 3 years. The discharge is profuse and not foul smelling or blood stained. Otoscopy shows a central perforation of the pars tensa in both ears. The best initial treatment in this patient is:",
+  "options": {
+   "A": "Topical antibiotic ear drops",
+   "B": "Myringotomy with grommet insertion",
+   "C": "Mastoid exploration",
+   "D": "Antiallergics and nasal decongestants",
+   "E": "Oral antibiotics"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Active tubotympanic CSOM is first treated with aural toilet and topical antibiotic-steroid drops to dry the ear; repair of the perforation follows once the ear is dry. Mastoid exploration is for unsafe disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00089",
+   "C00553",
+   "C01868"
+  ],
+  "stem": "A 24-year-old soldier has deafness and intermittent discharge from the left ear for 3 years. He now has a medium-sized central perforation in the left ear that has been dry for 3 months. Audiogram shows 30 dB conductive hearing loss in the left ear. What is the treatment of choice?",
+  "options": {
+   "A": "Hearing aid",
+   "B": "Conservative treatment",
+   "C": "Myringoplasty",
+   "D": "Radical mastoidectomy with tympanoplasty",
+   "E": "Myringotomy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A dry central perforation of safe CSOM with a modest conductive loss (intact ossicles) is closed by myringoplasty, which stops recurrent infection and improves hearing. Mastoid surgery is reserved for unsafe disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01963",
+   "C00306"
+  ],
+  "stem": "A 30-year-old man has a chronically discharging left ear with hearing loss. After microsuction his ENT surgeon sees a medium-sized central perforation and plans tympanoplasty once the ear is dry. Which graft is most likely to be used to repair the perforation?",
+  "options": {
+   "A": "Fascia lata",
+   "B": "Ear lobule fat",
+   "C": "Temporalis fascia",
+   "D": "Dura",
+   "E": "Mastoid bone"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Temporalis fascia is the standard graft for myringoplasty and type I tympanoplasty: it is thin, strong, has low metabolic demand and lies in the same operative field. Tragal perichondrium is the common alternative.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00896"
+  ],
+  "stem": "A 35-year-old professional deep sea diver has a large dry central perforation in his right ear of six months' duration. The right ear is totally deaf and the left ear is normal. His livelihood depends on diving. What is the single best advice?",
+  "options": {
+   "A": "Change of profession",
+   "B": "Use ear plugs when diving",
+   "C": "Myringoplasty",
+   "D": "Cochlear implant on the right side",
+   "E": "Combined approach tympanoplasty with ossiculoplasty"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Closing the perforation by myringoplasty protects the middle ear from water entry and infection, which a diver needs even though that ear is dead. Hearing reconstruction is pointless in a dead ear, and ear plugs are unreliable under diving pressure.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00181",
+   "C01651",
+   "C00867"
+  ],
+  "stem": "A 20-year-old man has right ear discharge and deafness for 12 years. The discharge is persistent, scanty, foul smelling and occasionally blood stained. Otoscopy shows pearly white keratin in the pars flaccida. The best treatment option is:",
+  "options": {
+   "A": "Mastoid exploration",
+   "B": "Myringotomy",
+   "C": "Oral antibiotics",
+   "D": "Topical antibiotic drops",
+   "E": "Tympanoplasty"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Keratin in the pars flaccida with scanty foul blood-stained discharge is attic cholesteatoma; it requires mastoid exploration (usually modified radical mastoidectomy). Antibiotics only reduce discharge temporarily.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01953",
+   "C00035",
+   "C01831",
+   "C01840",
+   "C00337",
+   "C00611",
+   "C01793",
+   "C00479",
+   "C00627",
+   "C00556"
+  ],
+  "stem": "A 35-year-old woman has scanty, foul-smelling right ear discharge. Examination shows a posterosuperior perforation of the right tympanic membrane, and CT temporal bone suggests cholesteatoma in the right attic and mastoid. What is the best management plan?",
+  "options": {
+   "A": "Regular ear microsuction",
+   "B": "Right modified radical mastoidectomy",
+   "C": "Pus culture and oral antibiotics",
+   "D": "Right tympanoplasty",
+   "E": "IV antibiotics according to culture report"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cholesteatoma extending into the attic and mastoid needs surgical clearance by modified radical mastoidectomy. Antibiotics and suction do not remove the matrix, and tympanoplasty alone does not address mastoid disease.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00668",
+   "C00760"
+  ],
+  "stem": "A CT scan of a patient with chronic suppurative otitis media shows extensive cholesteatoma with erosion of the ossicular chain. Which surgery should be planned?",
+  "options": {
+   "A": "Atticotomy",
+   "B": "Cortical mastoidectomy",
+   "C": "Ossiculoplasty",
+   "D": "Radical or modified radical mastoidectomy",
+   "E": "Tympanoplasty"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Extensive cholesteatoma with ossicular erosion requires a canal wall down (radical or modified radical) mastoidectomy to clear disease; ossicular reconstruction may be staged later.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00712"
+  ],
+  "stem": "Radical mastoidectomy is indicated in:",
+  "options": {
+   "A": "Adhesive otitis media",
+   "B": "Unsafe (atticoantral) chronic otitis media with a dead ear",
+   "C": "Secretory otitis media",
+   "D": "Dry central perforation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Radical mastoidectomy removes the middle ear contents without attempt to preserve hearing, so it suits unsafe disease in an ear that is already dead, or disease that cannot otherwise be cleared.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00721"
+  ],
+  "stem": "Radical mastoidectomy is indicated in all of the following EXCEPT:",
+  "options": {
+   "A": "Cholesteatoma with a dead ear",
+   "B": "Chronic specific otitis media",
+   "C": "Cholesteatoma with brain abscess",
+   "D": "Acute mastoiditis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Acute (coalescent or masked) mastoiditis is treated by cortical mastoidectomy, which preserves the middle ear. Extensive chronic disease, including chronic otitis media causing brain abscess, may need radical mastoidectomy.",
+  "key_note": "Paper keys marked B (Chronic specific otitis media); correct is D: Dhingra lists acute coalescent and masked mastoiditis as indications for cortical, not radical, mastoidectomy.",
+  "figure": ""
+ }
+]

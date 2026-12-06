@@ -1,0 +1,1298 @@
+[
+ {
+  "cids": [
+   "C01050"
+  ],
+  "stem": "The first modern population census in the world was carried out in the year:",
+  "options": {
+   "A": "1730",
+   "B": "1770",
+   "C": "1790",
+   "D": "1880",
+   "E": "1801"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The United States held the first regular national census in 1790 and has repeated it every 10 years since; England's first census was in 1801.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01476"
+  ],
+  "stem": "Usually a population census is carried out after every:",
+  "options": {
+   "A": "4 years",
+   "B": "6 years",
+   "C": "8 years",
+   "D": "10 years",
+   "E": "12 years"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Most countries, including Pakistan, aim to hold a census every 10 years (decennial census).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00861"
+  ],
+  "stem": "Pakistan's sixth population census was carried out in the year:",
+  "options": {
+   "A": "1998",
+   "B": "2007",
+   "C": "2013",
+   "D": "2017",
+   "E": "2019"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The sixth census was held in 2017 (the fifth was in 1998); the seventh, Pakistan's first digital census, followed in 2023.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00438",
+   "C00278"
+  ],
+  "stem": "A public health officer in Pakistan needs detailed demographic data for planning vaccination drives. What source will provide the most comprehensive information?",
+  "options": {
+   "A": "Cantonment boards",
+   "B": "Census",
+   "C": "Municipal committees",
+   "D": "Social security",
+   "E": "Union council"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The census counts every person in the country at one time and gives age, sex, residence and social data, so it is the most comprehensive source of demographic data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00707",
+   "C01638"
+  ],
+  "stem": "Mr. Allah-Ditta is a permanent resident of Johar Town, Lahore. He works in Islamabad, and yesterday the census team came to his office in Islamabad and recorded his data there. This type of census is known as:",
+  "options": {
+   "A": "Pre-enumeration",
+   "B": "Post-enumeration",
+   "C": "Just-enumeration",
+   "D": "De facto",
+   "E": "De jure"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In a de facto census a person is counted where he is found at the time of the census; a de jure census counts him at his usual (permanent) residence.",
+  "key_note": "One paper had the handwritten key De facto but De jure circled in pen; correct is de facto, counting people where they are found.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00860"
+  ],
+  "stem": "A 50 year old man is a permanent resident of a house in Johar Town, Lahore. Yesterday the census team came to his house and recorded his data at his permanent address. This type of census was:",
+  "options": {
+   "A": "Pre-enumeration",
+   "B": "Post-enumeration",
+   "C": "Just-enumeration",
+   "D": "De facto (present address)",
+   "E": "De jure (permanent address)"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A de jure census counts each person at his usual place of residence, which is what happened here; de facto counts people wherever they are found on census day.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00279"
+  ],
+  "stem": "Census, registration of vital events, sample registration system, notification of diseases, hospital records, disease registers and population surveys are all sources of:",
+  "options": {
+   "A": "Health management information system",
+   "B": "Health education management system",
+   "C": "Health communication system",
+   "D": "Health advisory system",
+   "E": "Program planning management system"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "These are the standard sources of health information that feed a health management information system (HMIS), used for planning and evaluating health services.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01303"
+  ],
+  "stem": "Which of the following information is obtained from demographic surveys rather than from the census?",
+  "options": {
+   "A": "Male: female ratio",
+   "B": "Life expectancy",
+   "C": "Contraceptive prevalence rate",
+   "D": "Dependency ratio",
+   "E": "Birth rate"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Contraceptive prevalence is behavioural information collected by sample surveys such as the Demographic and Health Survey; sex ratio and dependency ratio come from census age-sex counts.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00162",
+   "C00171"
+  ],
+  "stem": "To show the age and sex composition (structure) of the population of a country, the best method is to draw a:",
+  "options": {
+   "A": "Multiple bar chart",
+   "B": "Component bar chart",
+   "C": "Pie chart",
+   "D": "Population pyramid",
+   "E": "Pictogram"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A population pyramid shows the population by age group and sex at one point in time, males on one side and females on the other.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00475",
+   "C00827",
+   "C01306",
+   "C01342"
+  ],
+  "stem": "To give a visual picture of the demography of an area, data are presented in the form of a population (demographic) pyramid. What type of statistical presentation is a demographic pyramid?",
+  "options": {
+   "A": "Bar chart",
+   "B": "Histogram",
+   "C": "Pictogram",
+   "D": "Pie chart",
+   "E": "Venn diagram"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Age is continuous grouped data, so the pyramid is a pair of back-to-back histograms with age class intervals on the vertical axis and population on the horizontal axis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00154"
+  ],
+  "stem": "The left side of a population pyramid is used to show the:",
+  "options": {
+   "A": "Female population",
+   "B": "Male population",
+   "C": "Birth rate",
+   "D": "Mortality rate",
+   "E": "Morbidity rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "By convention males are shown on the left and females on the right; children form the base and the elderly the tip.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00157"
+  ],
+  "stem": "In a standard population pyramid, the age range of each bar is:",
+  "options": {
+   "A": "5 years",
+   "B": "10 years",
+   "C": "15 years",
+   "D": "20 years",
+   "E": "25 years"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Population pyramids are drawn with 5 year age groups (0-4, 5-9, 10-14 and so on).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00552",
+   "C01522"
+  ],
+  "stem": "Keeping in mind the population pyramid of Pakistan, which of the following features is most obvious?",
+  "options": {
+   "A": "Population momentum",
+   "B": "Low migration",
+   "C": "Higher female mortality",
+   "D": "High literacy",
+   "E": "Increased life expectancy"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Pakistan has a broad-based triangular pyramid with a very large young population; these future parents keep the population growing for decades even if fertility falls, which is population momentum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01244",
+   "C01339"
+  ],
+  "stem": "Most demographic information can be obtained from a demographic pyramid, but it fails to provide some important information. Which of the following can NOT be obtained from a population pyramid?",
+  "options": {
+   "A": "Male: female ratio",
+   "B": "Life expectancy indicator",
+   "C": "Contraceptive prevalence rate",
+   "D": "Dependency ratio",
+   "E": "Birth and death rate"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A pyramid shows only age-sex structure, from which sex ratio and dependency ratio can be calculated and birth, death and longevity trends inferred; contraceptive use is behavioural survey data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01335",
+   "C01341"
+  ],
+  "stem": "A demographic pyramid is a very useful tool to determine important demographic variables. Which one of the following variables can NOT be determined from a demographic pyramid?",
+  "options": {
+   "A": "Age-sex distribution",
+   "B": "Sex ratio",
+   "C": "Birth rate",
+   "D": "Literacy rate",
+   "E": "Fertility"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A pyramid displays age and sex only; literacy is a social characteristic that has to come from census or survey questions.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00158"
+  ],
+  "stem": "The relationship between the economically active population and the non-working population is known as the:",
+  "options": {
+   "A": "Employment ratio",
+   "B": "Economic ratio",
+   "C": "Dependency ratio",
+   "D": "Critical ratio",
+   "E": "Fertility ratio"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Dependency ratio = (population under 15 + population 65 and above) / population 15-64 x 100; it shows the burden on the working-age group.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01000"
+  ],
+  "stem": "The dependency ratio is the ratio of which one of the following?",
+  "options": {
+   "A": "Young to middle aged people",
+   "B": "Old to middle aged people",
+   "C": "Young to working-aged people",
+   "D": "Young to old people",
+   "E": "Young and old to working-aged people"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Both dependent groups, children under 15 and adults 65 and over, form the numerator and the working-age population 15-64 forms the denominator.",
+  "key_note": "The paper's handwritten answer is blotted and unreadable; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00979"
+  ],
+  "stem": "Dependency ratio is the proportion of economically dependent people to economically independent people and is about 68 for Pakistan. In calculating the dependency ratio, the numerator is:",
+  "options": {
+   "A": "Population under 10 years and 60 years and above",
+   "B": "Population under 10 years and 65 years and above",
+   "C": "Population under 15 years and 60 years and above",
+   "D": "Population under 10 years and 55 years and above",
+   "E": "Population under 15 years and 65 years and above"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "The numerator is the dependent population, those under 15 plus those 65 and over; the denominator is the 15-64 year working-age group.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00483",
+   "C01340",
+   "C00161",
+   "C00169"
+  ],
+  "stem": "What is the denominator for calculating the age dependency ratio?",
+  "options": {
+   "A": "Population 0-14 years",
+   "B": "Population 15-45 years",
+   "C": "Population 65+ years",
+   "D": "Population 15-64 years",
+   "E": "Population 15-49 years"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The denominator is the economically productive age group, 15-64 years; 0-14 and 65+ together form the numerator.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00557",
+   "C01521"
+  ],
+  "stem": "In a country many women are educated and independent and work to earn their livelihood. When the number of males is expressed in relation to 100 females, this is the:",
+  "options": {
+   "A": "Sex ratio",
+   "B": "Sex rate",
+   "C": "Dependency ratio",
+   "D": "Literacy rate",
+   "E": "Working women ratio"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Sex ratio is usually expressed as males per 100 females; India is the exception, expressing it as females per 1000 males.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01001"
+  ],
+  "stem": "The average number of persons living per square kilometre of land is a measure of:",
+  "options": {
+   "A": "Population growth",
+   "B": "Urban growth",
+   "C": "Rural growth",
+   "D": "Population density",
+   "E": "Population change"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Population density is the number of persons per unit area (square kilometre or square mile).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00164"
+  ],
+  "stem": "A vital index of less than 100 means:",
+  "options": {
+   "A": "Births and deaths are increasing",
+   "B": "Births and deaths are equal",
+   "C": "Births are more than deaths",
+   "D": "Births are less than deaths",
+   "E": "Births and deaths are decreasing"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Vital index = live births / deaths x 100; below 100 means deaths exceed births and the population is falling.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01301"
+  ],
+  "stem": "Which of the following is the indicator of quality of life and health in an area?",
+  "options": {
+   "A": "Birth rate",
+   "B": "Death rate",
+   "C": "Life expectancy",
+   "D": "In-migration of population",
+   "E": "Out-migration of population"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Life expectancy at birth summarises mortality at all ages and reflects overall health and socio-economic development; crude death rate is distorted by age structure.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00476",
+   "C01243",
+   "C00826"
+  ],
+  "stem": "What is the formula for calculating the natural increase in population of any area?",
+  "options": {
+   "A": "Births - Deaths, excluding migration",
+   "B": "Births - Deaths - Out-migration",
+   "C": "Births + In-migration - Out-migration",
+   "D": "In-migration - Out-migration",
+   "E": "Previous population + In-migration"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Natural increase is births minus deaths only; adding net migration (in-migration minus out-migration) gives the total population growth.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00362",
+   "C01033"
+  ],
+  "stem": "What is the formula to calculate the gross increase in population of an area during a specified time period?",
+  "options": {
+   "A": "Total population + Births - Deaths",
+   "B": "Total population + Births + In-migrations",
+   "C": "Births + In-migration - Out-migration",
+   "D": "Births + In-migration - Deaths",
+   "E": "In-migrations - Out-migrations"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Total population change = (Births - Deaths) + (In-migration - Out-migration); options A and B add the existing population, so they give a population size, not an increase.",
+  "key_note": "Paper keys disagree (A on one typed overlay; D handwritten and pen-circled elsewhere) and the question is flawed: no option gives the full balancing equation, and D is the closest intended answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00321",
+   "C01073"
+  ],
+  "stem": "What is the combined (resulting) effect of immigration and emigration on the population of an area?",
+  "options": {
+   "A": "Gross migration",
+   "B": "Net migration",
+   "C": "Population dynamics",
+   "D": "Urbanization",
+   "E": "Demographic transition"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Net migration = in-migration minus out-migration, the overall effect of people moving in and out; gross migration is their sum and measures turnover only.",
+  "key_note": "Some paper keys marked A (Gross migration); correct is B: the combined effect is net migration (IM - OM).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00839"
+  ],
+  "stem": "300 Syrian refugees arrived in Canada and were granted permanent resident status by September 2015. This addition to the total population of Canada is termed:",
+  "options": {
+   "A": "Net migration",
+   "B": "Emigration",
+   "C": "In-migration",
+   "D": "Out-migration",
+   "E": "Urbanization"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "People moving into an area for permanent residence are in-migrants (immigrants); emigration and out-migration describe people leaving.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01075",
+   "C01336"
+  ],
+  "stem": "The size of the population of any country depends on several factors. Which one of the following has no direct effect on population growth?",
+  "options": {
+   "A": "Birth rate",
+   "B": "Out-migration of population",
+   "C": "Life expectancy",
+   "D": "In-migration of population",
+   "E": "Death rate"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Growth = (births - deaths) + (in-migration - out-migration); life expectancy is a summary of mortality, not a component of the growth equation.",
+  "key_note": "One version listed social mobility (change of social class) as an option, which also has no effect on growth; that version's key was C.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00159"
+  ],
+  "stem": "A country will face a population explosion if its annual growth rate is:",
+  "options": {
+   "A": "Less than 1%",
+   "B": "1%",
+   "C": "1.5%",
+   "D": "2%",
+   "E": "More than 2%"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Growth above 2% a year doubles a population in under 35 years and is described as explosive; Pakistan's growth has long been around 2%.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00163"
+  ],
+  "stem": "If the crude birth rate is 42 and the crude death rate is 31 per 1000 population, the annual growth rate will be:",
+  "options": {
+   "A": "7.3%",
+   "B": "5.5%",
+   "C": "2.5%",
+   "D": "1.1%",
+   "E": "0.5%"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Growth rate = CBR - CDR = 42 - 31 = 11 per 1000 = 1.1% per year (ignoring migration).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00615"
+  ],
+  "stem": "In 2005, Pakistan's crude birth rate was 36 per 1000 population and the crude death rate was 9 per 1000 population. What was the population growth rate that year, assuming no in- or out-migration?",
+  "options": {
+   "A": "2.9%",
+   "B": "2.8%",
+   "C": "2.7%",
+   "D": "2.6%",
+   "E": "2.5%"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Growth rate = CBR - CDR = 36 - 9 = 27 per 1000 = 2.7%. (One paper version used CBR 30, giving 30 - 9 = 21 per 1000 = 2.1%.)",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00477",
+   "C01304",
+   "C01337"
+  ],
+  "stem": "Doubling time of the population of a country provides a basis for future planning. How is the doubling time calculated?",
+  "options": {
+   "A": "A constant divided by the growth rate",
+   "B": "Birth rate divided by death rate",
+   "C": "Birth rate minus death rate",
+   "D": "Growth rate divided by the constant",
+   "E": "Growth rate multiplied by a constant"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Doubling time = 70 / annual growth rate (%), the rule of 70; for example 70 / 2 = 35 years. Birth rate minus death rate gives the natural growth rate.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00353",
+   "C00706",
+   "C00828",
+   "C01028",
+   "C00173"
+  ],
+  "stem": "The population of an area in 2019 is 1,800,000 and its annual growth rate is 2%. At this growth rate the population will double in about:",
+  "options": {
+   "A": "70 years",
+   "B": "35 years",
+   "C": "23 years",
+   "D": "17 years",
+   "E": "14 years"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Doubling time = 70 / growth rate = 70 / 2 = 35 years; the starting population size does not matter.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00166"
+  ],
+  "stem": "Doubling time is another way of expressing population growth. If the growth rate of a country remains constant at 0.5%, its population would double in about:",
+  "options": {
+   "A": "80 years",
+   "B": "100 years",
+   "C": "140 years",
+   "D": "180 years",
+   "E": "240 years"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Doubling time = 70 / 0.5 = 140 years.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00167"
+  ],
+  "stem": "Doubling time is another way of expressing population growth. If the growth rate of Poland remains constant at 0.08%, its population would double in:",
+  "options": {
+   "A": "800 years",
+   "B": "870 years",
+   "C": "875 years",
+   "D": "880 years",
+   "E": "890 years"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Doubling time = 70 / 0.08 = 875 years.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00708"
+  ],
+  "stem": "Crude birth rate and crude death rate are both high and cancel each other out. This describes which stage of the demographic cycle?",
+  "options": {
+   "A": "High stationary",
+   "B": "Early expanding",
+   "C": "Late expanding",
+   "D": "Low stationary",
+   "E": "Declining stage"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Stage 1, high stationary: high births balanced by high deaths, so the population stays stationary.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00172"
+  ],
+  "stem": "The high stationary stage of demographic transition has:",
+  "options": {
+   "A": "Birth rate lower than death rate",
+   "B": "High birth rate and high death rate",
+   "C": "Low birth rate and high death rate",
+   "D": "Low death rate and high birth rate",
+   "E": "Low birth rate and low death rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "In stage 1 both rates are high and cancel each other; low birth and low death rates mark the low stationary stage.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01296",
+   "C01302"
+  ],
+  "stem": "Which of the following statements explains the early expanding stage of demographic transition?",
+  "options": {
+   "A": "The death rate begins to rise, while the birth rate starts falling",
+   "B": "The death rate begins to rise, while the birth rate remains the same",
+   "C": "The death rate remains the same, while the birth rate starts rising",
+   "D": "Both the death rate and the birth rate remain the same",
+   "E": "The death rate begins to decline, while the birth rate remains the same"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "In stage 2 public health measures cut the death rate while the birth rate stays high, so the population grows rapidly.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00168"
+  ],
+  "stem": "A country has a decreasing death rate while its birth rate stays high (rising). In which stage of demographic transition is it placed?",
+  "options": {
+   "A": "Stage I",
+   "B": "Stage II",
+   "C": "Stage III",
+   "D": "Stage IV",
+   "E": "Stage V"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Falling deaths with an unchanged high birth rate define stage II, early expanding; in stage III (late expanding) the birth rate also starts to fall.",
+  "key_note": "The original stem said this describes Pakistan; Pakistan is now usually placed in stage III (late expanding), but the rates described fit stage II, which the paper marked.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00156"
+  ],
+  "stem": "The late expanding stage of demographic transition is characterized by:",
+  "options": {
+   "A": "CBR and CDR both high",
+   "B": "CBR same and CDR declining",
+   "C": "CBR declining and CDR same",
+   "D": "CBR and CDR both declining",
+   "E": "CBR increasing and CDR same"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In stage 3 the death rate declines further and the birth rate also starts to fall, but births still exceed deaths so the population keeps growing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00354",
+   "C00165",
+   "C01003",
+   "C00174",
+   "C00496"
+  ],
+  "stem": "Recent demographic statistics of Pakistan show an overall decline in both birth and death rates, but the birth rate is still higher than the death rate. Keeping in view the stages of demographic transition, Pakistan falls in which stage?",
+  "options": {
+   "A": "High stationary",
+   "B": "Early expanding",
+   "C": "Late expanding",
+   "D": "Low stationary",
+   "E": "Declining"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Both rates falling with births still above deaths defines stage 3, late expanding, which Pakistan has entered.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01543",
+   "C01500"
+  ],
+  "stem": "The theory of demographic transition describes 5 stages through which a stagnant population passes into rapid growth and then returns to slow, stationary and finally negative growth. Pakistan is currently in the 3rd stage of demographic transition, known as:",
+  "options": {
+   "A": "High stationary",
+   "B": "Low stationary",
+   "C": "Early expanding",
+   "D": "Late expanding",
+   "E": "Declining"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The stages are 1 high stationary, 2 early expanding, 3 late expanding, 4 low stationary, 5 declining.",
+  "key_note": "One paper key marked C (Early expanding); correct is D: the 3rd stage is late expanding (early expanding is the 2nd).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00155"
+  ],
+  "stem": "When the total number of live births is expressed against the total (mid-year) population of a given place during a given period, we are referring to the:",
+  "options": {
+   "A": "General fertility rate",
+   "B": "Crude birth rate",
+   "C": "Total fertility rate",
+   "D": "Specific birth rate",
+   "E": "Gross reproduction rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "CBR = live births in a year / mid-year population x 1000; it is 'crude' because the denominator includes men, children and the elderly who are not at risk of giving birth.",
+  "key_note": "One paper key marked D (Specific birth rate); correct is B: births per total population is the crude birth rate.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00160"
+  ],
+  "stem": "In a community with a population of 10,000 there are 200 live births in a year. The crude birth rate per 1000 population will be:",
+  "options": {
+   "A": "1",
+   "B": "10",
+   "C": "20",
+   "D": "100",
+   "E": "200"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "CBR = 200 / 10,000 x 1000 = 20 per 1000 population.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00170"
+  ],
+  "stem": "The number of children aged 0-4 years per 1000 women of child bearing age defines the:",
+  "options": {
+   "A": "General fertility rate",
+   "B": "Total fertility rate",
+   "C": "Gross reproduction rate",
+   "D": "Child-woman ratio",
+   "E": "Birth rate"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Child-woman ratio = children 0-4 years / women 15-44 (or 49) years x 1000, estimated from census data where birth registration is poor; GFR instead uses live births in a year as the numerator.",
+  "key_note": "The paper key marked A (General fertility rate); correct is D: children 0-4 per 1000 women of child bearing age is the child-woman ratio.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00709"
+  ],
+  "stem": "Which of the following indicators is computed by summing the age-specific fertility rates for all ages?",
+  "options": {
+   "A": "General fertility rate",
+   "B": "Total fertility rate",
+   "C": "Gross reproduction rate",
+   "D": "Net reproduction rate",
+   "E": "Specific fertility rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "TFR = sum of the age-specific fertility rates (x 5 when 5 year age groups are used); it is the average number of children a woman would bear over her reproductive life.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01002"
+  ],
+  "stem": "Which one of the following is the most reliable indicator of fertility in a country?",
+  "options": {
+   "A": "Growth rate",
+   "B": "Total fertility rate",
+   "C": "General fertility rate",
+   "D": "Natural increase rate",
+   "E": "Crude birth rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "TFR is free of the age-sex structure of the population and gives the completed family size, so it is the best single measure of fertility; CBR is the crudest.",
+  "key_note": "One paper key marked Crude birth rate; correct is Total fertility rate.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00206",
+   "C00559"
+  ],
+  "stem": "The approximate magnitude of completed family size can be obtained from the:",
+  "options": {
+   "A": "Pregnancy rate",
+   "B": "General marital fertility rate",
+   "C": "Gross reproduction rate",
+   "D": "Total fertility rate",
+   "E": "Age specific fertility rate"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "TFR is the average number of children a woman would have by the end of her reproductive years, so it approximates completed family size (about 3.2 in Pakistan).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00593"
+  ],
+  "stem": "The number of daughters a newborn girl will bear during her lifetime, assuming fixed age-specific fertility and mortality rates, is known as the:",
+  "options": {
+   "A": "Age specific fertility rate",
+   "B": "Gross reproduction rate",
+   "C": "Net reproduction rate",
+   "D": "Total fertility rate",
+   "E": "General fertility rate"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "NRR counts daughters and allows for mortality; GRR counts daughters assuming no mortality. NRR of 1 corresponds roughly to the two-child norm.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01499"
+  ],
+  "stem": "Mortality experience is taken into consideration when defining the:",
+  "options": {
+   "A": "Gross reproduction rate",
+   "B": "Net reproduction rate",
+   "C": "General fertility rate",
+   "D": "Total fertility rate",
+   "E": "Age specific fertility rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "NRR adjusts for the death of some girls before or during their reproductive years; all the other fertility measures ignore mortality.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00853",
+   "C00341"
+  ],
+  "stem": "The denominator for the crude death rate is the:",
+  "options": {
+   "A": "Average monthly population",
+   "B": "Mid-year population",
+   "C": "Population at the end of observation",
+   "D": "Population at the start of observation",
+   "E": "Total annual population"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "CDR = deaths in a year / mid-year population x 1000; the mid-year population estimates the average population at risk over the year.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01300",
+   "C01338"
+  ],
+  "stem": "Which rate is calculated when the number of deaths during the year is divided by the mid-year population and multiplied by 1000?",
+  "options": {
+   "A": "Case fatality rate",
+   "B": "Crude death rate",
+   "C": "Specific death rate",
+   "D": "Standardized death rate",
+   "E": "Proportionate mortality rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "That is the definition of crude death rate; case fatality uses the number of cases and proportional mortality uses total deaths as denominator.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01023"
+  ],
+  "stem": "About 2500 deaths were reported in road accidents during a year. If the number of deaths due to accidents is expressed against the mid-year population, it will give the:",
+  "options": {
+   "A": "Crude death rate",
+   "B": "Age specific death rate",
+   "C": "Cause specific death rate",
+   "D": "Case fatality rate",
+   "E": "Mortality rate"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Deaths from one cause per mid-year population (x 1000 or 100,000) is a cause-specific death rate; crude death rate counts deaths from all causes.",
+  "key_note": "The paper key marked A (Crude death rate); correct is C: deaths from a single cause over the mid-year population give a cause-specific death rate.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00689"
+  ],
+  "stem": "If the number of deaths due to coronary heart disease is expressed in relation to total deaths, it is called the:",
+  "options": {
+   "A": "Cause-specific death rate",
+   "B": "Crude death rate",
+   "C": "Age-specific death rate",
+   "D": "Case fatality rate",
+   "E": "Proportional mortality rate"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Proportional mortality = deaths from a cause / total deaths x 100; a cause-specific death rate would use the mid-year population as denominator.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01560"
+  ],
+  "stem": "The number of deaths among people above 65 years expressed as a percentage of total deaths of all age groups is known as the:",
+  "options": {
+   "A": "Expectation of life at 65 years",
+   "B": "Proportional mortality rate",
+   "C": "Crude death rate",
+   "D": "Specific death rate",
+   "E": "Adjusted death rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Any group's deaths as a percentage of all deaths is a proportional mortality rate; the classic example is Swaroop's index (deaths at 50 years and over).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01544"
+  ],
+  "stem": "To compare the death rate of India with that of Pakistan, the most appropriate measure is a comparison of:",
+  "options": {
+   "A": "Age specific mortality rates",
+   "B": "Crude death rates",
+   "C": "Maternal mortality rates",
+   "D": "Standardized mortality rates",
+   "E": "Vital index"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Crude rates are distorted by different age structures; age standardization removes this confounding and gives a single comparable rate.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01617"
+  ],
+  "stem": "In a coal mine the expected number of deaths among coal workers was 7, while the deaths that actually occurred were 9. The standardized mortality ratio for coal workers is:",
+  "options": {
+   "A": "100",
+   "B": "109",
+   "C": "11",
+   "D": "5",
+   "E": "129"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "SMR = observed / expected deaths x 100 = 9 / 7 x 100 = 128.6, about 129; above 100 means the occupation carries excess mortality.",
+  "key_note": "The paper key marked D (5); correct is E: 9 / 7 x 100 = 129.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00359",
+   "C01030",
+   "C00829"
+  ],
+  "stem": "A health authority plans a study to measure the infant mortality rate in a community. What is the denominator for calculating this rate?",
+  "options": {
+   "A": "Total number of pregnant women in the same year",
+   "B": "Total number of deliveries in the same year",
+   "C": "Total number of live births in the same year",
+   "D": "Total number of live births weighing over 1000 g at birth",
+   "E": "Total number of live births and still births"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "IMR uses live births in the same year as denominator; live births plus stillbirths is the denominator for perinatal mortality.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00199"
+  ],
+  "stem": "Out of 4000 live births in a year, 200 infants died in the first year of life. The infant mortality rate per 1000 live births will be:",
+  "options": {
+   "A": "10",
+   "B": "15",
+   "C": "20",
+   "D": "25",
+   "E": "50"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "IMR = 200 / 4000 x 1000 = 50 per 1000 live births.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00213"
+  ],
+  "stem": "In a city, out of 4000 live births, 50 babies died in the first 7 days while another 150 died later within the first 28 days. The neonatal mortality rate per 1000 live births will be:",
+  "options": {
+   "A": "10",
+   "B": "20",
+   "C": "50",
+   "D": "75",
+   "E": "80"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Neonatal deaths (first 28 days) = 50 + 150 = 200; NMR = 200 / 4000 x 1000 = 50 per 1000 live births.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01074"
+  ],
+  "stem": "Neonatal mortality is very high in developing countries. Which of the following durations of life of a newborn is the neonatal period?",
+  "options": {
+   "A": "First week of life",
+   "B": "2 weeks of life",
+   "C": "4 weeks of life",
+   "D": "6 weeks of life",
+   "E": "8 weeks of life"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The neonatal period is the first 28 days (4 weeks) of life; the first 7 days are the early neonatal period.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00355",
+   "C01029"
+  ],
+  "stem": "A woman delivered a full-term baby who died on the sixth day after birth. This mortality will be categorized as:",
+  "options": {
+   "A": "Early neonatal mortality",
+   "B": "Late neonatal mortality",
+   "C": "Post neonatal mortality",
+   "D": "Infant mortality",
+   "E": "Perinatal mortality"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Death within the first 7 days is early neonatal; it is also counted in perinatal and infant mortality, but early neonatal is the most specific category.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01310",
+   "C01640"
+  ],
+  "stem": "If a child dies on the 8th day after birth, this death is labelled as a:",
+  "options": {
+   "A": "Early neonatal death",
+   "B": "Late neonatal death",
+   "C": "Post neonatal death",
+   "D": "Still birth",
+   "E": "Perinatal death"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Early neonatal is the first 7 days and late neonatal from day 7 to day 28; post neonatal is from 28 days to 1 year.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01279",
+   "C00315"
+  ],
+  "stem": "A woman delivered a dead baby at 30 weeks of gestation. In which category will this death be counted?",
+  "options": {
+   "A": "Early neonatal mortality",
+   "B": "Late neonatal mortality",
+   "C": "Post neonatal mortality",
+   "D": "Infant mortality",
+   "E": "Perinatal mortality"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A fetal death after 28 weeks of gestation is a stillbirth, and perinatal mortality includes stillbirths plus early neonatal deaths; neonatal and infant rates count only live-born babies.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00197"
+  ],
+  "stem": "Perinatal mortality includes:",
+  "options": {
+   "A": "Deaths of children under 1 year",
+   "B": "Deaths of fetuses after 28 weeks of gestation and of newborns in the first 7 days after birth",
+   "C": "Deaths of neonates within one month",
+   "D": "Deaths of children before 2 years",
+   "E": "Still births only"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The perinatal period runs from 28 weeks of gestation to the first 7 days after birth, so it includes both late fetal deaths and early neonatal deaths.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00207",
+   "C00832"
+  ],
+  "stem": "The denominator in the maternal mortality ratio is:",
+  "options": {
+   "A": "Total number of live births",
+   "B": "Total births",
+   "C": "Total number of neonates",
+   "D": "1000 live births",
+   "E": "Total number of maternal deaths in child birth"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "MMR = maternal deaths / total live births in the same year x 100,000; 100,000 is the multiplier, not the denominator.",
+  "key_note": "The paper key marked D (1000 live births); correct is A: the denominator is total live births, and MMR is expressed per 100,000 live births.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01408"
+  ],
+  "stem": "In a village there were 1000 live births in one year and 10 deaths of mothers due to complications of pregnancy. In the same year, 200 infants died. Choose the most appropriate equation to find the maternal mortality ratio.",
+  "options": {
+   "A": "(10/1000) x 100,000",
+   "B": "(100/100,000) x 1000",
+   "C": "(500/10,000) x 1000",
+   "D": "(1000/100,000) x 100",
+   "E": "(2000/100,000) x 100"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "MMR = maternal deaths / live births x 100,000 = 10 / 1000 x 100,000 = 1000 per 100,000 live births; the 200 infant deaths are irrelevant here.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01622"
+  ],
+  "stem": "A higher crude annual death rate in a developing country than in a developed country is mostly due to:",
+  "options": {
+   "A": "Incorrect record keeping",
+   "B": "A younger age distribution",
+   "C": "An inaccurate census of the population",
+   "D": "A more stressful lifestyle",
+   "E": "Greater exposure to occupational hazards"
+  },
+  "answer": "B",
+  "explanation": "Crude death rates depend on age structure: developing countries have a large share of infants and young children, who have very high mortality there, which raises the crude rate.",
+  "key_note": "Poorly framed item: a young population usually lowers the crude death rate; the paper key B is kept because the point tested is that crude rates reflect age structure.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01657"
+  ],
+  "stem": "Which stage of the demographic transition is reached when the birth rate falls below the death rate?",
+  "options": {
+   "A": "High stationary",
+   "B": "Early expanding",
+   "C": "Late expanding",
+   "D": "Low stationary",
+   "E": "Declining"
+  },
+  "answer": "E",
+  "explanation": "In the fifth (declining) stage the birth rate falls below the death rate, so the population shrinks, as in some European countries.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01637"
+  ],
+  "stem": "The population of an area in 2023 is 1,800,000 and the annual growth rate is 3.5%. At this rate the population will double in about:",
+  "options": {
+   "A": "70 years",
+   "B": "35 years",
+   "C": "20 years",
+   "D": "17 years",
+   "E": "14 years"
+  },
+  "answer": "C",
+  "explanation": "Doubling time is about 70 divided by the growth rate in percent: 70 / 3.5 = 20 years.",
+  "key_note": "",
+  "figure": ""
+ }
+]

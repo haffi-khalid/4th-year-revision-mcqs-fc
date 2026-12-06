@@ -1,0 +1,277 @@
+[
+ {
+  "id": "56-f1",
+  "covers": [
+   "56-1"
+  ],
+  "f": "When does the larynx begin to develop?",
+  "a": "About the 4th week of intrauterine life",
+  "w": "The laryngotracheal groove appears in the foregut floor at about 4 weeks. Mucosa is endodermal while cartilages and muscles come from the 4th and 6th arch mesenchyme.",
+  "r": ""
+ },
+ {
+  "id": "56-f2",
+  "covers": [
+   "56-2"
+  ],
+  "f": "Where does the infant glottis lie during swallowing?",
+  "a": "Opposite C1 to C2",
+  "w": "The infant larynx sits high (C3-C4 at rest) and rises further on swallowing, so the epiglottis meets the soft palate and breathing and suckling can go together.",
+  "x": "C3-C4 is the resting level, not the swallowing level.",
+  "c": "Not marked in the source paper; answer set by reviewer.",
+  "r": "Dhingra 6th ed, pdf p.300"
+ },
+ {
+  "id": "56-f3",
+  "covers": [
+   "56-3"
+  ],
+  "f": "Which laryngeal cartilage is a complete ring?",
+  "a": "Cricoid",
+  "w": "The cricoid is the only complete cartilaginous ring of the airway, narrow in front and broad behind. It is the key landmark of the subglottis.",
+  "h": "Cricoid = complete ring.",
+  "r": ""
+ },
+ {
+  "id": "56-f4",
+  "covers": [
+   "56-4"
+  ],
+  "f": "Which cartilage forms the Adam's apple?",
+  "a": "Thyroid cartilage",
+  "w": "The two thyroid laminae meet in front at about 90 degrees in males and 120 degrees in females, forming the laryngeal prominence.",
+  "r": ""
+ },
+ {
+  "id": "56-f5",
+  "covers": [
+   "56-5"
+  ],
+  "f": "Which cartilage lies in the aryepiglottic fold?",
+  "a": "Cuneiform (cartilage of Wrisberg)",
+  "w": "The rod-shaped cuneiforms support the fold. The corniculates sit on the apices of the arytenoids.",
+  "x": "Corniculate sits on the arytenoid, not in the fold.",
+  "r": "Dhingra 6th ed, pdf p.297"
+ },
+ {
+  "id": "56-f6",
+  "covers": [
+   "56-6"
+  ],
+  "f": "Which part of the epiglottis hides the anterior commissure on indirect laryngoscopy?",
+  "a": "The tubercle (cushion)",
+  "w": "The tubercle is a bulge on the lower posterior surface of the epiglottis and blocks the view of the front of the cords.",
+  "x": "The petiole is the stalk and is not seen.",
+  "c": "A paper key marked petiole; the audited answer is tubercle.",
+  "r": ""
+ },
+ {
+  "id": "56-f7",
+  "covers": [
+   "56-7"
+  ],
+  "f": "Which laryngeal cartilage never calcifies or ossifies?",
+  "a": "Epiglottis",
+  "w": "Only the hyaline cartilages (thyroid, cricoid, most of arytenoids) ossify with age. The epiglottis is elastic fibrocartilage.",
+  "h": "Elastic stays soft.",
+  "c": "Flawed question: cuneiform is also elastic; epiglottis is the expected best answer.",
+  "r": ""
+ },
+ {
+  "id": "56-f8",
+  "covers": [
+   "56-8"
+  ],
+  "f": "Which cartilage may ossify and show calcification on a lateral neck X-ray in later life?",
+  "a": "Cricoid (hyaline cartilages: thyroid, cricoid, arytenoid)",
+  "w": "Hyaline cartilages ossify from about 25 years, complete by about 65. The calcification can mimic a foreign body on X-ray.",
+  "x": "Cuneiform, corniculate and epiglottis are elastic and do not ossify.",
+  "c": "One paper key marked cuneiform; the audited answer is cricoid.",
+  "r": ""
+ },
+ {
+  "id": "56-f9",
+  "covers": [
+   "56-9"
+  ],
+  "f": "What is the subepithelial space of the membranous vocal cord called?",
+  "a": "Reinke's space",
+  "w": "It is a potential space with loose tissue under the cord epithelium. Oedema here produces Reinke's oedema.",
+  "r": ""
+ },
+ {
+  "id": "56-f10",
+  "covers": [
+   "56-10",
+   "56-11"
+  ],
+  "f": "Which part of the larynx is lined by stratified squamous epithelium?",
+  "a": "The true vocal cords",
+  "w": "Most of the larynx is ciliated columnar, but the cords are squamous to resist vibration trauma.",
+  "x": "False cords and subglottis are ciliated columnar.",
+  "c": "A paper key marked epiglottis for one version; the audited answer is vocal cords.",
+  "r": ""
+ },
+ {
+  "id": "56-f11",
+  "covers": [
+   "56-12"
+  ],
+  "f": "What is the normal colour of the true vocal cords?",
+  "a": "Pearly white",
+  "w": "Squamous epithelium over avascular, gland-free tissue gives a pearly white look. The false cords are pink.",
+  "r": ""
+ },
+ {
+  "id": "56-f12",
+  "covers": [
+   "56-13"
+  ],
+  "f": "Which is NOT a subsite of the supraglottis?",
+  "a": "True vocal cords",
+  "w": "True cords form the glottis. The supraglottis includes the epiglottis, aryepiglottic folds, arytenoids, false cords and ventricles.",
+  "r": ""
+ },
+ {
+  "id": "56-f13",
+  "covers": [
+   "56-14"
+  ],
+  "f": "Which is the narrowest part of the adult laryngeal airway?",
+  "a": "The glottis (rima glottidis)",
+  "w": "In adults the glottis is narrowest. In infants the cricoid ring makes the subglottis narrowest.",
+  "h": "Adult glottis, child subglottis.",
+  "c": "Stem was specified as adult by the reviewer.",
+  "r": ""
+ },
+ {
+  "id": "56-f14",
+  "covers": [
+   "56-15"
+  ],
+  "f": "What is true of lymphatic drainage of the vocal cords?",
+  "a": "They have practically no lymphatics",
+  "w": "This is why early glottic cancer seldom spreads to nodes and has a good prognosis.",
+  "x": "Supraglottic region is rich in lymphatics, the glottis is not.",
+  "r": ""
+ },
+ {
+  "id": "56-f15",
+  "covers": [
+   "56-16"
+  ],
+  "f": "Which nerve gives sensation to the larynx above the vocal cords?",
+  "a": "Internal branch of the superior laryngeal nerve",
+  "w": "It is sensory to the supraglottis and glottis. The recurrent laryngeal nerve supplies sensation below the cords.",
+  "h": "Superior above, recurrent below.",
+  "r": ""
+ },
+ {
+  "id": "56-f16",
+  "covers": [
+   "56-17"
+  ],
+  "f": "Which nerve gives sensation to the larynx below the vocal cords?",
+  "a": "Recurrent laryngeal nerve",
+  "w": "The recurrent laryngeal nerve supplies the subglottic mucosa. Above the cords the internal laryngeal nerve does.",
+  "r": ""
+ },
+ {
+  "id": "56-f17",
+  "covers": [
+   "56-18"
+  ],
+  "f": "Through which structure does the internal laryngeal nerve enter the larynx?",
+  "a": "Thyrohyoid membrane",
+  "w": "It pierces the thyrohyoid membrane with the superior laryngeal vessels. Supraglottic lymphatics leave by the same route.",
+  "r": ""
+ },
+ {
+  "id": "56-f18",
+  "covers": [
+   "56-19",
+   "56-20"
+  ],
+  "f": "Which intrinsic laryngeal muscle is supplied by the external laryngeal nerve, not the recurrent nerve?",
+  "a": "Cricothyroid",
+  "w": "All other intrinsic muscles come from the recurrent laryngeal nerve. Injury to the external nerve in thyroidectomy gives a weak voice that cannot reach high pitch.",
+  "h": "Cricothyroid is the odd one out.",
+  "r": ""
+ },
+ {
+  "id": "56-f19",
+  "covers": [
+   "56-21"
+  ],
+  "f": "Which is the only abductor of the vocal cords?",
+  "a": "Posterior cricoarytenoid",
+  "w": "It rotates the arytenoids outward to open the glottis. Bilateral paralysis leaves both cords near the midline with stridor.",
+  "h": "Posterior opens the door.",
+  "r": ""
+ },
+ {
+  "id": "56-f20",
+  "covers": [
+   "56-22"
+  ],
+  "f": "Which is NOT a function of the larynx: protection, airflow control, phonation, resonance, or raising intrathoracic pressure?",
+  "a": "Resonance of speech",
+  "w": "Resonance comes from the pharynx, mouth, nose and chest. The larynx protects the airway, regulates breathing, makes voice and fixes the chest against a closed glottis.",
+  "r": ""
+ },
+ {
+  "id": "56-f21",
+  "covers": [
+   "56-23"
+  ],
+  "f": "When do both vocal cords lie near the midline?",
+  "a": "During speaking (phonation)",
+  "w": "The cords are fully adducted in phonation so air can vibrate them. In respiration they abduct on inspiration and only partly adduct on expiration.",
+  "x": "Expiration is not the answer.",
+  "c": "A paper key marked expiration; the audited answer is speaking.",
+  "r": ""
+ },
+ {
+  "id": "56-f22",
+  "covers": [
+   "56-24"
+  ],
+  "f": "An adolescent boy has a high-pitched feminine voice. Changing it to a male voice needs the cords to be made what?",
+  "a": "Longer",
+  "w": "At puberty male cords lengthen and the pitch drops. Puberphonia is failure of this change; long heavy cords vibrate slower.",
+  "x": "Short or thin cords raise pitch.",
+  "c": "Paper marks disagreed; the key answer long was restored on the basis of Dhingra.",
+  "r": ""
+ },
+ {
+  "id": "56-f23",
+  "covers": [
+   "56-25"
+  ],
+  "f": "Which symptom is NOT typical of laryngeal disease?",
+  "a": "Wheezing",
+  "w": "Laryngeal disease causes hoarseness, stridor, dyspnoea, cough and, in supraglottic lesions, dysphagia. Wheeze arises from lower airways.",
+  "x": "Dysphagia can occur in laryngeal disease.",
+  "c": "A paper key marked difficulty in swallowing; the audited answer is wheezing.",
+  "r": ""
+ },
+ {
+  "id": "56-f24",
+  "covers": [
+   "56-26"
+  ],
+  "f": "Why is laryngeal obstruction quickly fatal unless treated?",
+  "a": "The larynx is the narrowest part of the upper airway, so only an alternative airway (intubation, cricothyrotomy or tracheostomy) relieves it",
+  "w": "Supraglottic lesions may not cause hoarseness, and the cords adduct, not abduct, to protect the airway.",
+  "x": "Do not claim all laryngeal disease causes hoarseness.",
+  "r": ""
+ },
+ {
+  "id": "56-f25",
+  "covers": [],
+  "f": "What is the shape and angle difference of the thyroid laminae in men and women?",
+  "a": "About 90 degrees in men and about 120 degrees in women",
+  "w": "The sharper male angle makes the Adam's apple prominent.",
+  "r": ""
+ }
+]

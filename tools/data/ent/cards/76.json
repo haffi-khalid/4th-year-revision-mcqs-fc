@@ -1,0 +1,125 @@
+[
+ {
+  "id": "76-f1",
+  "f": "Focal length of the head mirror?",
+  "a": "About 25 cm",
+  "w": "It is a concave mirror reflecting light from the Bull eye lamp.",
+  "r": "",
+  "covers": [
+   "76-1"
+  ]
+ },
+ {
+  "id": "76-f2",
+  "f": "Why is the pinna pulled upwards and backwards in adult otoscopy?",
+  "a": "It straightens the canal",
+  "w": "Outer and inner parts are brought in line.",
+  "r": "",
+  "covers": [
+   "76-2"
+  ]
+ },
+ {
+  "id": "76-f3",
+  "f": "Bright triangular reflection in the anteroinferior quadrant of the drum?",
+  "a": "Cone of light",
+  "w": "Its apex is at the umbo.",
+  "r": "",
+  "covers": [
+   "76-3"
+  ]
+ },
+ {
+  "id": "76-f4",
+  "f": "What does the Cottle test assess?",
+  "a": "Nasal valve obstruction",
+  "w": "Improved breathing when the cheek is drawn laterally is positive.",
+  "r": "",
+  "covers": [
+   "76-4"
+  ]
+ },
+ {
+  "id": "76-f5",
+  "f": "Definitive diagnosis of a unilateral nasal mass in an adult?",
+  "a": "Biopsy for histopathology",
+  "w": "CT or MRI is done first to exclude encephalocele or a vascular lesion.",
+  "r": "",
+  "covers": [
+   "76-5"
+  ]
+ },
+ {
+  "id": "76-f6",
+  "f": "Which palpation finding of the larynx is normal?",
+  "a": "Laryngeal crepitus",
+  "w": "Grating on moving the larynx sideways.",
+  "r": "Dhingra 6th ed, pdf p.297",
+  "covers": [
+   "76-6",
+   "76-7"
+  ]
+ },
+ {
+  "id": "76-f7",
+  "f": "Loss of laryngeal crepitus suggests what?",
+  "a": "Post-cricoid carcinoma or retrolaryngeal mass",
+  "w": "A postcricoid or retropharyngeal mass lies between the larynx and the spine, so the normal grating is lost.",
+  "r": "Dhingra 6th ed, pdf p.289",
+  "covers": [
+   "76-8"
+  ]
+ },
+ {
+  "id": "76-f8",
+  "f": "Best method to assess vocal cord movement in hoarseness?",
+  "a": "Flexible laryngoscopy",
+  "w": "Awake under topical anaesthesia; direct laryngoscopy needs GA.",
+  "r": "",
+  "covers": [
+   "76-9"
+  ]
+ },
+ {
+  "id": "76-f9",
+  "f": "Best plain X-ray for acute maxillary sinusitis?",
+  "a": "Occipitomental (Water) view",
+  "w": "Shows the maxillary antra.",
+  "r": "",
+  "covers": [
+   "76-10",
+   "76-11"
+  ]
+ },
+ {
+  "id": "76-f10",
+  "f": "Which sinus is not seen on Water view with the mouth closed?",
+  "a": "Sphenoid sinus",
+  "w": "Seen only if the mouth is open.",
+  "c": "Some papers marked ethmoid; sphenoid kept.",
+  "r": "",
+  "covers": [
+   "76-12"
+  ]
+ },
+ {
+  "id": "76-f11",
+  "f": "Best radiological investigation for the maxillary sinus?",
+  "a": "CT scan",
+  "w": "Replaces plain films.",
+  "r": "",
+  "covers": [
+   "76-13"
+  ]
+ },
+ {
+  "id": "76-f12",
+  "f": "Which structure is not seen on lateral neck X-ray?",
+  "a": "Maxillary sinus",
+  "w": "It shows soft tissues, larynx, trachea and cervical spine.",
+  "r": "",
+  "covers": [
+   "76-14"
+  ]
+ }
+]

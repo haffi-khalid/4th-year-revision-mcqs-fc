@@ -1,0 +1,72 @@
+[
+ {
+  "cids": [
+   "C00757",
+   "C00112"
+  ],
+  "stem": "Which statement about the vitreous humour is correct?",
+  "options": {
+   "A": "It consists of about 50% water",
+   "B": "It does not contain any collagen",
+   "C": "It is firmly attached throughout life to the ciliary epithelium",
+   "D": "It includes the hyaloid canal (Cloquet's canal), which is present throughout life",
+   "E": "It comprises about two-thirds of the volume of the globe"
+  },
+  "answer": "E",
+  "explanation": "The vitreous is a 4 ml gel of about 99% water held in a collagen and hyaluronic acid framework, filling roughly two-thirds to four-fifths of the globe. Its firmest attachment is the vitreous base straddling the ora serrata, and the hyaloid artery that runs in Cloquet's canal regresses before birth.",
+  "key_note": "One paper marked D (Cloquet's canal present throughout life); correct is E, as the hyaloid system regresses before birth (Jatoi).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01394",
+   "C01486"
+  ],
+  "stem": "A Weiss ring seen in posterior vitreous detachment forms when the vitreous separates from its normal adhesion to which structure?",
+  "options": {
+   "A": "Vitreous base",
+   "B": "Retinal blood vessels",
+   "C": "Optic disc",
+   "D": "Internal limiting membrane",
+   "E": "Fovea"
+  },
+  "answer": "C",
+  "explanation": "The vitreous is firmly attached around the optic disc margin; when it detaches, this peripapillary glial ring floats in front of the disc as a Weiss ring, the hallmark of a complete PVD. The vitreous base never separates.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00474"
+  ],
+  "stem": "Flashes of light (photopsia) are due to:",
+  "options": {
+   "A": "Haemorrhage into the vitreous",
+   "B": "Traction of the vitreous on the optic disc",
+   "C": "Traction of the vitreous on the retina",
+   "D": "Subluxation of the lens",
+   "E": "Corneal irregularity"
+  },
+  "answer": "C",
+  "explanation": "Mechanical traction of the vitreous on the retina stimulates photoreceptors and is perceived as flashes, typically in acute PVD or before a retinal tear. Vitreous haemorrhage causes floaters, not flashes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00197"
+  ],
+  "stem": "Which one of the following is the most common cause of spontaneous vitreous haemorrhage?",
+  "options": {
+   "A": "Retinal tear without detachment",
+   "B": "Proliferative diabetic retinopathy",
+   "C": "Rhegmatogenous retinal detachment",
+   "D": "Posterior vitreous detachment",
+   "E": "Ischaemic vein occlusion"
+  },
+  "answer": "B",
+  "explanation": "Fragile new vessels of proliferative diabetic retinopathy bleed easily into the vitreous, making PDR the commonest cause of spontaneous vitreous haemorrhage; PVD with a retinal tear is the next most common.",
+  "key_note": "",
+  "figure": ""
+ }
+]

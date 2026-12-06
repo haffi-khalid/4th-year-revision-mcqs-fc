@@ -1,0 +1,53 @@
+[
+ {
+  "id": "21-f1",
+  "f": "Which school health service is most emphasised?",
+  "a": "Immunization of every child",
+  "w": "Routine blood, urine or chest X-ray for all is not recommended.",
+  "r": "",
+  "covers": [
+   "21-1"
+  ]
+ },
+ {
+  "id": "21-f2",
+  "f": "How many school children does one school health team serve?",
+  "a": "Up to 5000",
+  "w": "The team includes a medical officer, public health nurse and helpers.",
+  "r": "Excel Community Medicine, pdf p.324",
+  "covers": [
+   "21-2"
+  ]
+ },
+ {
+  "id": "21-f3",
+  "f": "Who is the key person for health education in school?",
+  "a": "The school teacher",
+  "w": "Teachers have daily contact and influence.",
+  "r": "Excel Community Medicine, pdf p.326",
+  "covers": [
+   "21-3"
+  ]
+ },
+ {
+  "id": "21-f4",
+  "f": "Which desk prevents kyphosis in school children?",
+  "a": "Minus desk",
+  "w": "The desk edge overhangs the seat so the child sits erect.",
+  "x": "Plus desks make the child bend forward.",
+  "r": "Excel Community Medicine, pdf p.327",
+  "covers": [
+   "21-4"
+  ]
+ },
+ {
+  "id": "21-f5",
+  "f": "What minimum door plus window area is needed in a classroom?",
+  "a": "25 percent of floor area",
+  "w": "Windows are about 2.5 feet above the floor.",
+  "r": "",
+  "covers": [
+   "21-5"
+  ]
+ }
+]

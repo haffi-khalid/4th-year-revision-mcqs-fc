@@ -1,0 +1,665 @@
+[
+ {
+  "id": "10-f1",
+  "covers": [
+   "10-1",
+   "10-2",
+   "10-3"
+  ],
+  "f": "Comprehensive health care delivers which two kinds of services?",
+  "a": "Personal and impersonal services",
+  "w": "Personal services reach individuals (MCH, school health, occupational health); impersonal services act on the environment (water, sanitation, housing, vector control).",
+  "h": "Personal = person, impersonal = place.",
+  "x": "Water supply is impersonal; school and occupational health are personal.",
+  "c": "Key corrected for Q3: water supply, not school or occupational health.",
+  "r": "Excel Community Medicine, pdf p.3"
+ },
+ {
+  "id": "10-f2",
+  "covers": [
+   "10-4"
+  ],
+  "f": "What does 'Health for All by 2000' mean?",
+  "a": "Even distribution of available health resources among the whole population",
+  "w": "It meant bringing health within reach of everyone, not abolishing disease or giving unlimited care.",
+  "x": "Not 'no disease' or 'free unlimited treatment'.",
+  "r": ""
+ },
+ {
+  "id": "10-f3",
+  "covers": [
+   "10-5",
+   "10-7"
+  ],
+  "f": "Is 'Health for All' a goal or a target, and what was the GNP spending target?",
+  "a": "It is a social goal; one target was at least 5% of GNP on health",
+  "w": "WHO set the goal in 1977; specific measurable targets (5% GNP on health, IMR below 50) were steps toward it.",
+  "h": "Goal = destination, targets = steps.",
+  "x": "Do not call HFA a strategy; the strategy is PHC.",
+  "r": "Excel Community Medicine, pdf p.178"
+ },
+ {
+  "id": "10-f4",
+  "covers": [
+   "10-6"
+  ],
+  "f": "When was the Alma Ata Declaration on primary health care made?",
+  "a": "1978",
+  "w": "The WHO-UNICEF conference at Alma Ata (Kazakhstan) in September 1978 declared PHC the key to Health for All.",
+  "h": "Alma Ata 78, HFA goal 77.",
+  "x": "1977 is when HFA was set as a goal, 1978 is Alma Ata.",
+  "r": "Excel Community Medicine, pdf p.177"
+ },
+ {
+  "id": "10-f5",
+  "covers": [
+   "10-8",
+   "10-69",
+   "10-70"
+  ],
+  "f": "What is the approach that is the key to Health for All and the best way to reach rural masses?",
+  "a": "Primary health care",
+  "w": "PHC is essential care made accessible to individuals and families at community level, and is the foundation of community medicine.",
+  "x": "Safe water and sanitation are only elements within PHC, not the overall approach.",
+  "c": "Key corrected for Q70: PHC, not safe water and sanitation.",
+  "r": "Excel Community Medicine, pdf p.178"
+ },
+ {
+  "id": "10-f6",
+  "covers": [
+   "10-9",
+   "10-10",
+   "10-11"
+  ],
+  "f": "Name the four principles of primary health care.",
+  "a": "Equity, community participation, intersectoral coordination, appropriate technology",
+  "w": "These four principles underlie PHC delivery; control of endemic disease and treatment of common illness are elements, not principles.",
+  "h": "ECIA: Equity, Community, Intersectoral, Appropriate tech.",
+  "x": "Elements (water, nutrition, health education) are not principles.",
+  "r": "Excel Community Medicine, pdf p.176"
+ },
+ {
+  "id": "10-f7",
+  "covers": [
+   "10-12"
+  ],
+  "f": "Which of these is a principle of PHC, not an element: appropriate technology or safe water?",
+  "a": "Appropriate technology",
+  "w": "Safe water, nutrition and health education are elements (components) of PHC.",
+  "x": "Principle versus element confusion.",
+  "r": "Excel Community Medicine, pdf p.176"
+ },
+ {
+  "id": "10-f8",
+  "covers": [
+   "10-13",
+   "10-14",
+   "10-15",
+   "10-16"
+  ],
+  "f": "Which concept, not equality, is a PHC principle, and what does it mean?",
+  "a": "Equity: fair distribution of services according to need",
+  "w": "Equality gives everyone the same; equity gives according to need, e.g. iodized salt first in iodine deficient areas. Cost effectiveness is not a PHC principle.",
+  "h": "Equity = need, equality = same.",
+  "x": "Equality is not a PHC principle.",
+  "c": "Q14 option D was corrected to 'Equity' so that cost effectiveness is the only non-principle.",
+  "r": "Excel Community Medicine, pdf p.177"
+ },
+ {
+  "id": "10-f9",
+  "covers": [
+   "10-17",
+   "10-18"
+  ],
+  "f": "Health, water and engineering departments jointly controlling diarrhoea illustrates which PHC principle?",
+  "a": "Intersectoral (multisectoral) coordination",
+  "w": "Health cannot be achieved by the health sector alone; education, water, agriculture, housing and public works must cooperate.",
+  "r": "Excel Community Medicine, pdf p.177"
+ },
+ {
+  "id": "10-f10",
+  "covers": [
+   "10-19",
+   "10-94"
+  ],
+  "f": "ORS for watery diarrhoea or a small sanitary well for a village are examples of which PHC principle?",
+  "a": "Appropriate technology",
+  "w": "Technology that is scientifically sound, simple, affordable and acceptable to the community.",
+  "h": "4 A's: available, affordable, accessible, acceptable.",
+  "r": "Excel Community Medicine, pdf p.177"
+ },
+ {
+  "id": "10-f11",
+  "covers": [
+   "10-20",
+   "10-21"
+  ],
+  "f": "Which of these is NOT an element of PHC: formal education or health education?",
+  "a": "Formal primary or higher education (and specialized services) are not PHC elements",
+  "w": "Health education about prevailing problems is an element; formal schooling is handled through intersectoral coordination, and specialized services belong to secondary and tertiary care.",
+  "x": "Health education is an element but formal education is not.",
+  "r": "Excel Community Medicine, pdf p.176"
+ },
+ {
+  "id": "10-f12",
+  "covers": [
+   "10-22"
+  ],
+  "f": "Within what walking time should safe water be from the household?",
+  "a": "15 minutes",
+  "w": "WHO treats safe water within 15 minutes' walk as reasonable access.",
+  "h": "15 minutes to water.",
+  "r": ""
+ },
+ {
+  "id": "10-f13",
+  "covers": [
+   "10-23",
+   "10-24"
+  ],
+  "f": "Which UNICEF package (GOBI-FFF) is the classic example of selective PHC?",
+  "a": "GOBI-FFF: growth monitoring, ORS, breastfeeding, immunization plus family planning, female education, food supplementation",
+  "w": "UNICEF launched it as its child survival revolution; it is a limited set of targeted interventions rather than comprehensive PHC.",
+  "h": "GOBI then FFF.",
+  "x": "Selective, not essential or basic PHC.",
+  "c": "Key corrected for Q23: selective PHC (E), not essential or basic.",
+  "r": "Excel Community Medicine, pdf p.185"
+ },
+ {
+  "id": "10-f14",
+  "covers": [
+   "10-25"
+  ],
+  "f": "Which criterion of a health service means an optimum mix of preventive, curative and promotive care?",
+  "a": "Comprehensiveness",
+  "w": "Adequacy is sufficient volume and accessibility is ease of reaching the service.",
+  "r": ""
+ },
+ {
+  "id": "10-f15",
+  "covers": [
+   "10-26"
+  ],
+  "f": "A woman returned from a family planning centre because only a male doctor was present. Which criterion was lacking?",
+  "a": "Acceptability",
+  "w": "The service was available but not culturally acceptable to her.",
+  "x": "Not availability or accessibility.",
+  "r": ""
+ },
+ {
+  "id": "10-f16",
+  "covers": [
+   "10-27"
+  ],
+  "f": "Which level of care should be strengthened for maximum community participation?",
+  "a": "Primary level (BHU, RHC, LHWs)",
+  "w": "It is the first point of contact between community and health system.",
+  "r": ""
+ },
+ {
+  "id": "10-f17",
+  "covers": [
+   "10-28"
+  ],
+  "f": "What is the main emphasis in strengthening a PHC system?",
+  "a": "Integration of services",
+  "w": "PHC is delivered as integrated basic services combining preventive, promotive and curative care at first contact level.",
+  "c": "Question loosely worded; key kept as answered by reviewer, check with teacher.",
+  "r": ""
+ },
+ {
+  "id": "10-f18",
+  "covers": [
+   "10-29",
+   "10-31",
+   "10-32"
+  ],
+  "f": "Which facilities are first level care, and what do they provide?",
+  "a": "BHU, RHC, dispensaries, MCH centres and hospital OPDs: first contact OPD and emergency care",
+  "w": "A villager with a common acute illness should go first to the BHU; in-patient and specialized care are at higher levels.",
+  "x": "THQ and DHQ are not first level.",
+  "r": "Excel Community Medicine, pdf p.180"
+ },
+ {
+  "id": "10-f19",
+  "covers": [
+   "10-30"
+  ],
+  "f": "Which facilities are secondary level of care in Pakistan?",
+  "a": "THQ and DHQ (district) hospitals",
+  "w": "They handle more complex problems and back up the primary level; teaching hospitals are tertiary.",
+  "x": "BHU and RHC are primary.",
+  "r": "Excel Community Medicine, pdf p.180"
+ },
+ {
+  "id": "10-f20",
+  "covers": [
+   "10-33"
+  ],
+  "f": "Cardiac bypass surgery is delivered at which level of care?",
+  "a": "Tertiary (super tertiary) hospitals",
+  "w": "Highly specialized services such as cardiac surgery and neurosurgery sit at the top of the pyramid.",
+  "r": "Excel Community Medicine, pdf p.180"
+ },
+ {
+  "id": "10-f21",
+  "covers": [
+   "10-34",
+   "10-35",
+   "10-36"
+  ],
+  "f": "What population does a BHU serve, and what is its main work?",
+  "a": "5,000-10,000 people (one per union council); about 80% preventive and 20% curative",
+  "w": "It has one medical officer and no admission beds apart from 1-2 emergency beds, and has no ambulance.",
+  "h": "BHU = union council.",
+  "x": "A BHU has no own ambulance for referral.",
+  "c": "Key corrected for Q35: ambulance statement is the false one (E).",
+  "r": "Excel Community Medicine, pdf p.181"
+ },
+ {
+  "id": "10-f22",
+  "covers": [
+   "10-37"
+  ],
+  "f": "What are the population, linkage and staffing of an RHC?",
+  "a": "50,000-100,000 people, linked to 5-10 BHUs, 20-25 beds, three doctors plus a dentist",
+  "w": "RHC doctors are a senior MO, an MO and a woman MO, not four.",
+  "h": "RHC = 10 BHUs.",
+  "x": "'Four medical officers' is the false statement.",
+  "r": "Excel Community Medicine, pdf p.182"
+ },
+ {
+  "id": "10-f23",
+  "covers": [
+   "10-38"
+  ],
+  "f": "What is the best first step for a CBR programme when there is no school for deaf children?",
+  "a": "Local training of teachers to support deaf children",
+  "w": "CBR uses local resources and aims at inclusion, making local training sustainable.",
+  "r": ""
+ },
+ {
+  "id": "10-f24",
+  "covers": [
+   "10-39",
+   "10-40",
+   "10-41",
+   "10-42"
+  ],
+  "f": "Which WHO regional office covers Pakistan and where are the regional and global headquarters?",
+  "a": "EMRO (Cairo, Egypt); SEARO is New Delhi, India; WHO headquarters is Geneva, Switzerland",
+  "w": "Pakistan is in the Eastern Mediterranean Region; India and Bangladesh are in SEARO.",
+  "x": "Pakistan is not in SEARO.",
+  "c": "Some paper keys wrongly gave SEARO for Pakistan.",
+  "r": ""
+ },
+ {
+  "id": "10-f25",
+  "covers": [
+   "10-43",
+   "10-44"
+  ],
+  "f": "When is World Health Day and what was its 2024 theme?",
+  "a": "7 April; 2024 theme 'My health, my right'",
+  "w": "7 April marks WHO's founding in 1948. 2023 was Health for All and 2022 Our planet, our health.",
+  "r": "Excel Community Medicine, pdf p.364"
+ },
+ {
+  "id": "10-f26",
+  "covers": [
+   "10-45"
+  ],
+  "f": "Who founded the International Red Cross?",
+  "a": "Henri Dunant (1863)",
+  "w": "He acted after witnessing the suffering at the battle of Solferino.",
+  "x": "Not Rockefeller.",
+  "c": "Source key wrongly marked Rockefeller.",
+  "r": "Excel Community Medicine, pdf p.364"
+ },
+ {
+  "id": "10-f27",
+  "covers": [
+   "10-46"
+  ],
+  "f": "What is the validity of a health indicator?",
+  "a": "Ability to measure what it is supposed to measure",
+  "w": "Reliability is the same result on repeat measurement and sensitivity is responsiveness to change.",
+  "r": ""
+ },
+ {
+  "id": "10-f28",
+  "covers": [
+   "10-47"
+  ],
+  "f": "Which is the most universally accepted indicator of the health status of a whole population?",
+  "a": "Infant mortality rate",
+  "w": "IMR is the most sensitive indicator and also reflects the level of living of the community.",
+  "r": "Excel Community Medicine, pdf p.18"
+ },
+ {
+  "id": "10-f29",
+  "covers": [
+   "10-48",
+   "10-89"
+  ],
+  "f": "Is life expectancy a mortality or a morbidity indicator, and how is it defined?",
+  "a": "Mortality indicator: average further years of life at current age specific death rates",
+  "w": "It is derived from a life table.",
+  "x": "Incidence, prevalence and notification rates are morbidity indicators.",
+  "r": "Excel Community Medicine, pdf p.18"
+ },
+ {
+  "id": "10-f30",
+  "covers": [
+   "10-49",
+   "10-50"
+  ],
+  "f": "Which indicators are morbidity measures rather than mortality?",
+  "a": "Incidence, prevalence, notification rate, OPD attendance, admission rates, hospital stay duration; disability rates sit beside them",
+  "w": "Disability rates (e.g. bed disability days) measure burden of illness in the living.",
+  "x": "Duration of hospital stay is a morbidity indicator.",
+  "r": "Excel Community Medicine, pdf p.18"
+ },
+ {
+  "id": "10-f31",
+  "covers": [
+   "10-52",
+   "10-90"
+  ],
+  "f": "Which indicator type shows the availability of services, and which shows their actual use?",
+  "a": "Availability: health care delivery indicators (doctor-population, population-bed ratios); use: utilization rates (e.g. vaccine coverage)",
+  "w": "Delivery indicators show availability; utilization shows how many actually use a service.",
+  "h": "Delivery = availability, utilization = uptake.",
+  "x": "Incidence and prevalence are morbidity, not delivery.",
+  "r": "Excel Community Medicine, pdf p.19"
+ },
+ {
+  "id": "10-f32",
+  "covers": [
+   "10-53"
+  ],
+  "f": "Which of these is NOT a socioeconomic indicator: life expectancy at birth, GNP, literacy or family size?",
+  "a": "Life expectancy at birth (it is a mortality indicator)",
+  "w": "Socioeconomic indicators include per capita GNP, literacy, family size, housing and dependency ratio.",
+  "c": "Q53 option A corrected to 'Family size'.",
+  "r": "Excel Community Medicine, pdf p.19"
+ },
+ {
+  "id": "10-f33",
+  "covers": [
+   "10-54",
+   "10-55"
+  ],
+  "f": "What three indicators make up the PQLI?",
+  "a": "Infant mortality rate, life expectancy at age one, literacy",
+  "w": "Each is scaled 0-100.",
+  "h": "PQLI: I-L-L.",
+  "x": "Not MMR or income.",
+  "r": "Excel Community Medicine, pdf p.20"
+ },
+ {
+  "id": "10-f34",
+  "covers": [
+   "10-56"
+  ],
+  "f": "Which indicators does the HDI combine?",
+  "a": "Life expectancy at birth, education (literacy and schooling) and income (GDP/GNI per capita)",
+  "w": "IMR belongs to PQLI, not HDI.",
+  "r": "Excel Community Medicine, pdf p.20"
+ },
+ {
+  "id": "10-f35",
+  "covers": [
+   "10-57"
+  ],
+  "f": "What is life expectancy minus the probable duration of bed disability called?",
+  "a": "Sullivan's index",
+  "w": "It is the expectation of life free of disability.",
+  "r": "Excel Community Medicine, pdf p.18"
+ },
+ {
+  "id": "10-f36",
+  "covers": [
+   "10-58",
+   "10-59"
+  ],
+  "f": "Define DALY.",
+  "a": "Years of life lost to premature death (YLL) plus years lived with disability (YLD) weighted for severity",
+  "w": "One DALY is one lost healthy year; it is the best measure of disease burden and intervention effect.",
+  "r": "Excel Community Medicine, pdf p.18"
+ },
+ {
+  "id": "10-f37",
+  "covers": [
+   "10-60",
+   "10-61",
+   "10-62",
+   "10-63",
+   "10-64"
+  ],
+  "f": "By which year were the MDGs to be achieved, and which goals are MDG 2, 4 and 5?",
+  "a": "2015; MDG 2 universal primary education, MDG 4 reduce child mortality, MDG 5 improve maternal health",
+  "w": "There were 8 goals adopted in 2000. MDG 1 poverty and hunger, MDG 6 HIV, malaria and other diseases.",
+  "h": "Even numbers: 4 child, 5 mother, 6 HIV.",
+  "x": "MDG 2 is primary, not higher secondary, education.",
+  "c": "Q64 is loosely worded; key (women education) kept.",
+  "r": "Excel Community Medicine, pdf p.21"
+ },
+ {
+  "id": "10-f38",
+  "covers": [
+   "10-65",
+   "10-66",
+   "10-67",
+   "10-68"
+  ],
+  "f": "State the SDG numbers: goals, targets, indicators and end year.",
+  "a": "17 goals, 169 targets, 232 indicators, to be achieved by 2030",
+  "w": "Adopted by the UN in 2015; SDG 3 is good health and well-being and SDG 4 quality education.",
+  "h": "17-169-232.",
+  "x": "No SDG aims at universal postgraduate education.",
+  "r": ""
+ },
+ {
+  "id": "10-f39",
+  "covers": [
+   "10-71"
+  ],
+  "f": "Define planning.",
+  "a": "Setting an organization's objectives and the means of achieving them",
+  "w": "'Getting work done through others' defines management.",
+  "r": ""
+ },
+ {
+  "id": "10-f40",
+  "covers": [
+   "10-72"
+  ],
+  "f": "What is the first step of the health planning cycle?",
+  "a": "Analysis of the health situation (situation analysis)",
+  "w": "Then come objectives, resources, priorities, writing the plan, implementation, and monitoring and evaluation.",
+  "r": ""
+ },
+ {
+  "id": "10-f41",
+  "covers": [
+   "10-73"
+  ],
+  "f": "What is a needs assessment?",
+  "a": "Identifying the health requirements of a population",
+  "w": "It identifies needs and gaps and is the basis for objectives and priorities.",
+  "r": ""
+ },
+ {
+  "id": "10-f42",
+  "covers": [
+   "10-74"
+  ],
+  "f": "Which parameter is generally used first to set priorities among health problems?",
+  "a": "Prevalence (magnitude) of the problem",
+  "w": "Seriousness and feasibility of control are also considered.",
+  "c": "Seriousness and feasibility also count; reviewer noted to check with teacher.",
+  "r": ""
+ },
+ {
+  "id": "10-f43",
+  "covers": [
+   "10-75",
+   "10-76"
+  ],
+  "f": "Which final planning step involves regular checks and judging whether objectives were achieved?",
+  "a": "Monitoring and evaluation; evaluation is the assessment of achievement of stated objectives",
+  "w": "Monitoring is day to day follow up that activities proceed as planned.",
+  "h": "Monitor = ongoing, evaluate = outcome.",
+  "r": ""
+ },
+ {
+  "id": "10-f44",
+  "covers": [
+   "10-77"
+  ],
+  "f": "What is the first step in evaluation?",
+  "a": "Determining what is to be evaluated",
+  "w": "Next come standards and criteria, methodology, gathering information, analysis, action and re-evaluation.",
+  "r": ""
+ },
+ {
+  "id": "10-f45",
+  "covers": [
+   "10-78"
+  ],
+  "f": "Which leadership style hands decision making to competent subordinates?",
+  "a": "Delegating",
+  "w": "Directing gives close supervision; coaching and supporting are intermediate.",
+  "r": ""
+ },
+ {
+  "id": "10-f46",
+  "covers": [
+   "10-79"
+  ],
+  "f": "What does a Gantt chart show?",
+  "a": "Project activities against time",
+  "w": "Each activity appears as a bar along a time scale.",
+  "r": ""
+ },
+ {
+  "id": "10-f47",
+  "covers": [
+   "10-80",
+   "10-81",
+   "10-82"
+  ],
+  "f": "PERT is a technique of which kind, and what does it stand for?",
+  "a": "Network analysis; Programme Evaluation and Review Technique (with CPM)",
+  "w": "It maps task sequence and dependencies to estimate time and find the critical path.",
+  "r": ""
+ },
+ {
+  "id": "10-f48",
+  "covers": [
+   "10-83"
+  ],
+  "f": "Cost compared with patients cured is which analysis?",
+  "a": "Cost effectiveness analysis",
+  "w": "Cost benefit uses money outcomes; cost utility uses QALYs or DALYs.",
+  "r": ""
+ },
+ {
+  "id": "10-f49",
+  "covers": [
+   "10-84"
+  ],
+  "f": "Which ISO standard is used for hospital quality management?",
+  "a": "ISO 9001",
+  "w": "It is the certifiable quality management standard; ISO 9000 gives fundamentals and vocabulary.",
+  "r": ""
+ },
+ {
+  "id": "10-f50",
+  "covers": [
+   "10-85",
+   "10-92"
+  ],
+  "f": "What is an HMIS and what is the prime function of a management information system?",
+  "a": "A system generating information to improve management decisions at all levels; its prime function is decision making",
+  "w": "Monitoring and evaluation is only one use of the information.",
+  "x": "Not monitoring and evaluation.",
+  "c": "Paper key E corrected to decision making for Q92.",
+  "r": ""
+ },
+ {
+  "id": "10-f51",
+  "covers": [
+   "10-86"
+  ],
+  "f": "What is a prerequisite for a well designed management information system?",
+  "a": "Data standardization",
+  "w": "Definitions, formats and tools must be uniform across facilities.",
+  "r": ""
+ },
+ {
+  "id": "10-f52",
+  "covers": [
+   "10-87"
+  ],
+  "f": "What is the commonest cause of delayed, incomplete HMIS data from first level facilities?",
+  "a": "Lack of trained workers",
+  "w": "Staff are not trained in recording and reporting.",
+  "r": ""
+ },
+ {
+  "id": "10-f53",
+  "covers": [
+   "10-88"
+  ],
+  "f": "Which source gives accurate routine disease incidence data in Pakistan?",
+  "a": "DHIS (District Health Information System) reports",
+  "w": "DHIS routinely reports disease occurrence from public facilities; DHS and census are periodic.",
+  "x": "Immunization registry covers vaccination only.",
+  "r": ""
+ },
+ {
+  "id": "10-f54",
+  "covers": [
+   "10-91"
+  ],
+  "f": "Which is the best tool for monitoring an organization's budget?",
+  "a": "Pre-audit",
+  "w": "It checks each expenditure against the sanctioned budget before payment.",
+  "r": ""
+ },
+ {
+  "id": "10-f55",
+  "covers": [
+   "10-93"
+  ],
+  "f": "What is operational research?",
+  "a": "Applying the scientific method to the study of complex human organizations and services",
+  "w": "It aims to improve efficiency; network analysis is a scheduling tool.",
+  "r": "Excel Community Medicine, pdf p.413"
+ },
+ {
+  "id": "10-f56",
+  "covers": [
+   "10-95"
+  ],
+  "f": "What is the most important component of community participation?",
+  "a": "Decision making",
+  "w": "Involving people in planning and running services; mere use of services is passive.",
+  "x": "Utilisation of services is not the core.",
+  "c": "Paper key E corrected to A.",
+  "r": ""
+ },
+ {
+  "id": "10-f57",
+  "covers": [
+   "10-51"
+  ],
+  "f": "Among prevalence, literacy, income and utilization of services, which reflects the provision of health care?",
+  "a": "Utilization of health services",
+  "w": "How far people actually use services (for example immunization coverage) shows how well care is being provided. Prevalence and incidence are morbidity indicators; literacy and income are socioeconomic.",
+  "x": "Prevalence and incidence measure disease, not care.",
+  "r": "Excel Community Medicine, pdf p.19"
+ }
+]

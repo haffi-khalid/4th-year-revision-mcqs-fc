@@ -1,0 +1,664 @@
+[
+ {
+  "cids": [
+   "C01483",
+   "C01354",
+   "C01746"
+  ],
+  "stem": "Laryngoscopy of a 45-year-old patient shows bilateral nodular thickenings on the true vocal cords. What is the most likely location of vocal nodules on the true vocal cords?",
+  "options": {
+   "A": "Junction of anterior one-third and posterior two-thirds",
+   "B": "Junction of anterior two-thirds and posterior one-third",
+   "C": "Junction of middle one-third and posterior one-third",
+   "D": "Close to the anterior commissure",
+   "E": "Close to the posterior commissure"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "This junction is the area of maximum vibration of the membranous cord, so vocal abuse traumatises it most.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01573"
+  ],
+  "stem": "A 32-year-old female school teacher presents with gradually progressive hoarseness for 2 years. Direct laryngoscopy shows nodular lesions on the true vocal cords. What is the most likely appearance of these lesions?",
+  "options": {
+   "A": "Unilateral and purplish red",
+   "B": "Bilateral and purplish red",
+   "C": "Unilateral and greyish white",
+   "D": "Bilateral and greyish white",
+   "E": "Bilateral and bluish"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Vocal nodules are symmetrical (bilateral); early ones are soft, red and oedematous but long-standing nodules become greyish white from hyalinisation and fibrosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00107",
+   "C00232",
+   "C00581",
+   "C01550",
+   "C01577"
+  ],
+  "stem": "A 45-year-old teacher develops roughness of voice for the last 3 months. On examination there are bilateral round swellings over the vocal cords. What is the most appropriate diagnosis?",
+  "options": {
+   "A": "Vocal polyp",
+   "B": "Vocal nodules",
+   "C": "Reinke's oedema",
+   "D": "Vocal papillomatosis",
+   "E": "Carcinoma of larynx"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Bilateral, round, symmetrical swellings in a professional voice user are vocal nodules; a polyp is usually unilateral and Reinke's oedema is a diffuse, not round, swelling of the whole cord.",
+  "key_note": "One paper key marked C (Reinke's oedema); correct is B: discrete round bilateral swellings in a teacher are nodules, while Reinke's oedema is diffuse swelling of the cords.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01477"
+  ],
+  "stem": "A 35-year-old female primary school teacher complains of hoarseness for the last few months, usually worst after returning from school, with no other significant complaint. What is the most probable diagnosis?",
+  "options": {
+   "A": "Laryngeal diphtheria",
+   "B": "Vocal nodules",
+   "C": "Laryngomalacia",
+   "D": "Vocal cord paralysis",
+   "E": "Intubation granuloma"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Hoarseness that worsens with voice use in a teacher suggests vocal nodules, which form at the junction of the anterior one-third and posterior two-thirds where vibration is maximal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01377"
+  ],
+  "stem": "A boisterous (loud, noisy) 5-year-old boy has a 3-month history of hoarseness and is found to have tiny swellings at the junction of the anterior and middle thirds of both vocal cords. Both his parents are smokers. What is the diagnosis?",
+  "options": {
+   "A": "Granulomatous laryngitis",
+   "B": "Vocal nodules",
+   "C": "Vocal polyps",
+   "D": "Respiratory papillomas",
+   "E": "Chondrosarcoma of the larynx"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Screamer's nodules occur in assertive, talkative children at the classic site; papillomas are warty and irregular, not tiny symmetrical swellings.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00346"
+  ],
+  "stem": "A 45-year-old male smoker presents with hoarseness for the last 4 months. On examination a small, smooth mass is seen at the junction of the anterior one-third and posterior two-thirds of both vocal cords. What is the most likely diagnosis?",
+  "options": {
+   "A": "Juvenile papilloma",
+   "B": "Squamous cell carcinoma",
+   "C": "Vocal cord nodule",
+   "D": "Vocal cord polyp",
+   "E": "Squamous papilloma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Small smooth lesions on both cords at the junction of the anterior one-third and posterior two-thirds are nodules; a polyp arises from the same site but is typically unilateral.",
+  "key_note": "Both paper keys marked Vocal cord polyp; correct is vocal cord nodule because the lesions are bilateral, while Dhingra describes a polyp as typically unilateral (if the exam meant one cord in a male smoker, polyp would be the answer).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01522"
+  ],
+  "stem": "A 30-year-old female teacher complains of change of voice for 6 months with vocal fatigue and pain in the neck on prolonged phonation. Her tonsils and posterior pharyngeal wall are congested. IDL shows a reddish oedematous swelling at the junction of the anterior one-third and posterior two-thirds of the right vocal cord. What is your diagnosis?",
+  "options": {
+   "A": "Vocal cord polyp",
+   "B": "Carcinoma larynx",
+   "C": "Contact ulcer",
+   "D": "Vocal nodule",
+   "E": "Reinke's oedema"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Vocal fatigue and neck pain on prolonged phonation in a teacher are classic of vocal nodules, which in early stages look soft, red and oedematous; a polyp is a smooth, often pedunculated mass usually seen in men.",
+  "key_note": "Option E added by reviewer (source had 4 options). Imperfect stem: a unilateral red swelling also suggests a polyp, but the symptoms and occupation match the paper key, nodule.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01276",
+   "C01595"
+  ],
+  "stem": "A 25-year-old patient has persistent hoarseness and nodular swellings on both vocal cords. Which of the following is true about these lesions?",
+  "options": {
+   "A": "They are often seen in men",
+   "B": "They are mostly bilateral",
+   "C": "They are mostly treated surgically",
+   "D": "They are rarely associated with vocal abuse",
+   "E": "Smoking is the main cause"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Vocal nodules are symmetrical and bilateral, commoner in women and children, caused by vocal abuse, and early ones settle with voice therapy rather than surgery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01631"
+  ],
+  "stem": "Which statement is CORRECT regarding vocal nodules?",
+  "options": {
+   "A": "They are benign lesions",
+   "B": "They tend to be larger than laryngeal polyps",
+   "C": "They develop at the middle of the vocal cords",
+   "D": "They seldom develop bilaterally",
+   "E": "They can be prevented by immunisation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Nodules are benign non-neoplastic lesions, pin-head to half a pea in size, bilateral, at the junction of anterior one-third and posterior two-thirds.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00396"
+  ],
+  "stem": "A 30-year-old female teacher has hoarseness for 3 months which gets worse on talking. Small, smooth masses are seen at the junction of the anterior one-third and posterior two-thirds of both vocal cords. What is the most appropriate treatment?",
+  "options": {
+   "A": "CO2 laser excision",
+   "B": "Oral steroids",
+   "C": "Radiotherapy",
+   "D": "Voice rest and speech therapy",
+   "E": "Total laryngectomy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Early small nodules are treated conservatively by voice rest and re-education in proper voice use; surgery is kept for large or long-standing nodules.",
+  "key_note": "Option E added by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00345"
+  ],
+  "stem": "A 30-year-old female teacher has hoarseness for the last 6 months which gets worse on talking. Small, smooth masses are seen at the junction of the anterior one-third and posterior two-thirds of both vocal cords. What is the most appropriate treatment?",
+  "options": {
+   "A": "Anti-inflammatory drugs",
+   "B": "CO2 laser excision",
+   "C": "Microlaryngeal surgery",
+   "D": "Speech therapy",
+   "E": "Antibiotics"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Long-standing nodules in adults need excision under the operating microscope (microlaryngeal surgery) followed by speech therapy; very early, soft nodules may settle with speech therapy alone.",
+  "key_note": "Option E added by reviewer (source had 4 options). Debatable item: speech therapy is first line for early small nodules, but at 6 months the paper key (microlaryngeal surgery) is defensible.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00514"
+  ],
+  "stem": "A 25-year-old talkative woman has persistent hoarseness for 3 months. IDL shows nodular swellings on the vocal cords at the junction of the anterior one-third and posterior two-thirds. What is the treatment?",
+  "options": {
+   "A": "Total laryngectomy",
+   "B": "Steam inhalation and antibiotics",
+   "C": "Steam inhalation and speech therapy",
+   "D": "Speech therapy and use of laser",
+   "E": "Speech therapy and microlaryngeal surgery"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Established nodules are excised under the microscope with cold instruments or laser, and speech therapy is essential to stop recurrence.",
+  "key_note": "Flawed item: Dhingra allows excision with cold instruments or laser, so E is equally correct; the paper key D is kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01594"
+  ],
+  "stem": "A 32-year-old shopkeeper has a 5-year history of hoarseness that sometimes improves. He has no dysphagia and has never smoked. IDL shows small nodules on both vocal cords. Which of the following is the appropriate treatment?",
+  "options": {
+   "A": "Voice rest and steam inhalation alone",
+   "B": "Coagulation diathermy of the nodules",
+   "C": "Microlaryngoscopic excision and voice rehabilitation",
+   "D": "Radiotherapy",
+   "E": "Oral antibiotics and corticosteroids"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Nodules of long standing in adults need precise microlaryngoscopic excision, and voice re-education is essential to prevent recurrence; rest and steam alone will not reverse fibrosed nodules.",
+  "key_note": "The paper key marked A (voice rest and steam inhalation alone); correct is C because 5-year-old nodules in an adult need excision plus voice therapy (Dhingra).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01938"
+  ],
+  "stem": "An adult school teacher with bilateral vocal cord nodules is scheduled for direct laryngoscopy and LASER removal of the nodules. Which of the following is a complication specific to LASER surgery in the airway?",
+  "options": {
+   "A": "Trauma to teeth",
+   "B": "Haemorrhage",
+   "C": "Severe postoperative pain",
+   "D": "Fire in the endotracheal tube",
+   "E": "Glottic stenosis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Laser energy can ignite a standard endotracheal tube in an oxygen-rich airway, so laser-safe tubes and low oxygen concentration are used.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00576"
+  ],
+  "stem": "A 28-year-old man who smokes has change in voice and discomfort in the throat. Indirect laryngoscopy shows a well-circumscribed red swelling on the medial surface of the right vocal cord only. Neck examination is unremarkable. What is your clinical diagnosis?",
+  "options": {
+   "A": "Vocal nodules",
+   "B": "Vocal polyp",
+   "C": "Laryngeal papilloma",
+   "D": "Reinke's oedema",
+   "E": "Post-cricoid carcinoma"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A unilateral, smooth, red swelling on the free edge of one cord in a young male smoker is a vocal polyp; nodules are bilateral.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01752"
+  ],
+  "stem": "A 28-year-old school teacher has progressive hoarseness for 6 months. IDL shows congested vocal cords with a smooth-surfaced mass on the left vocal cord. What is the most probable diagnosis?",
+  "options": {
+   "A": "Carcinoma larynx",
+   "B": "Chronic laryngitis",
+   "C": "Laryngeal tuberculosis",
+   "D": "Vocal cord nodule",
+   "E": "Vocal cord polyp"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A single smooth mass on one cord is a vocal polyp, which follows vocal abuse; nodules are bilateral and symmetrical.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01745"
+  ],
+  "stem": "A vocal polyp is most commonly seen in:",
+  "options": {
+   "A": "Smokers",
+   "B": "Singers",
+   "C": "Trumpet players",
+   "D": "Teachers",
+   "E": "Weight lifters"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Vocal polyps mostly affect men aged 30-50 years, with vocal abuse, smoking and allergy as contributing factors; trumpet players and weight lifters are prone to laryngocele.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01560"
+  ],
+  "stem": "Regarding vocal cord polyp, which of the following is NOT correct?",
+  "options": {
+   "A": "It forms due to submucosal oedema",
+   "B": "It is usually bilateral",
+   "C": "Hoarseness, choking, stridor and dyspnoea can occur",
+   "D": "Treatment is surgical removal"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A vocal polyp is typically unilateral; it follows haemorrhage and submucosal oedema and is excised under the microscope, while a large one may cause dyspnoea or choking.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02014"
+  ],
+  "stem": "A 40-year-old man has hoarseness for 3 months. Fibreoptic laryngoscopy shows diffuse swelling of both vocal cords. What is the most likely diagnosis?",
+  "options": {
+   "A": "Vocal nodule",
+   "B": "Vocal polyp",
+   "C": "Laryngomalacia",
+   "D": "Vocal cord hypertrophy",
+   "E": "Reinke's oedema"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Reinke's oedema (bilateral diffuse polyposis) is fluid in Reinke's space giving diffuse symmetrical swelling of both cords, usually from smoking and vocal abuse.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01873"
+  ],
+  "stem": "A slightly overweight young woman has recently developed hoarseness. Indirect laryngoscopy reveals oedema of both vocal cords. Which investigation will you order?",
+  "options": {
+   "A": "Complete blood count",
+   "B": "CT scan neck",
+   "C": "Neck ultrasound",
+   "D": "Serum thyroid stimulating hormone (TSH)",
+   "E": "Serum growth hormone"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Bilateral cord oedema with weight gain suggests hypothyroidism (myxoedema), so TSH is the right test; CT adds nothing for a mucosal oedema.",
+  "key_note": "One paper key marked B (CT scan neck); correct is D, as hypothyroidism is a known cause of bilateral vocal cord oedema.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01281",
+   "C01361"
+  ],
+  "stem": "A 25-year-old hawker presents with hoarseness of voice. All of the following are caused by voice abuse EXCEPT:",
+  "options": {
+   "A": "Vocal nodules",
+   "B": "Reinke's oedema",
+   "C": "Vocal cord polyp",
+   "D": "Papilloma larynx",
+   "E": "Chronic hypertrophic laryngitis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Laryngeal papilloma is caused by human papilloma virus types 6 and 11, not by vocal abuse; nodules, polyps, Reinke's oedema and chronic laryngitis all relate to voice misuse.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01362"
+  ],
+  "stem": "Hoarseness occurs in:",
+  "options": {
+   "A": "Tumour of the epiglottis",
+   "B": "Swelling of the vestibular fold",
+   "C": "Haemangioma of the subglottis",
+   "D": "Vocal nodules",
+   "E": "Bronchitis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Hoarseness comes from lesions that disturb vibration of the true cords, such as nodules; epiglottic and subglottic lesions cause hoarseness only late.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01430",
+   "C00347",
+   "C01721",
+   "C01266"
+  ],
+  "stem": "A 35-year-old trumpet player complains of hoarseness, cough and occasional respiratory obstruction. There is a reducible swelling on the left side of the neck at the level of the thyroid cartilage which increases in size with coughing and Valsalva. What is the most likely diagnosis?",
+  "options": {
+   "A": "Saccular cyst",
+   "B": "Laryngocele",
+   "C": "Metastatic lymph node",
+   "D": "Solitary thyroid nodule",
+   "E": "Cricothyroid bursitis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "An external laryngocele herniates through the thyrohyoid membrane and gives a reducible neck swelling that grows on coughing or Valsalva; a saccular cyst is filled with mucus, not air, and is not reducible.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01523"
+  ],
+  "stem": "Which of the following is most correct regarding laryngocele?",
+  "options": {
+   "A": "It is the most common benign neoplasm of the larynx",
+   "B": "It presents in the neck as a hard, fixed, non-reducible swelling",
+   "C": "It is a retention cyst due to blockage of mucinous glands in the laryngeal mucosa",
+   "D": "It commonly affects children",
+   "E": "It is an air-filled cystic swelling due to dilatation of the saccule"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A laryngocele is an air-filled dilatation of the laryngeal saccule; a retention cyst from blocked glands is a ductal cyst.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02065"
+  ],
+  "stem": "Which of the following is the most common benign tumour (true neoplasm) of the larynx?",
+  "options": {
+   "A": "Haemangioma",
+   "B": "Papilloma",
+   "C": "Chondroma",
+   "D": "Fibroma",
+   "E": "Granular cell tumour"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Squamous papillomas make up about 80% of benign laryngeal neoplasms; nodules and polyps are commoner but are not true neoplasms.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01097",
+   "C01168",
+   "C01486"
+  ],
+  "stem": "The aetiology of recurrent respiratory papillomatosis is:",
+  "options": {
+   "A": "Fungal infection",
+   "B": "Gram-positive bacteria",
+   "C": "Mycobacterium tuberculosis",
+   "D": "Human papilloma virus",
+   "E": "Autoimmune laryngitis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Recurrent respiratory papillomatosis is caused by human papilloma virus types 6 and 11, often acquired at birth from the mother's genital tract.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00238"
+  ],
+  "stem": "A 4-year-old child has difficulty in breathing and hoarseness for 1 month. Fibreoptic laryngoscopy shows a warty growth in the larynx. What is the probable diagnosis?",
+  "options": {
+   "A": "Lipoma",
+   "B": "Lymphoma",
+   "C": "Haemangioma",
+   "D": "Respiratory papillomatosis",
+   "E": "Vocal polyp"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Juvenile papillomatosis typically presents at 3-5 years with hoarseness and respiratory difficulty, and looks like warty growths on laryngoscopy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00395",
+   "C00344"
+  ],
+  "stem": "A 5-year-old afebrile child has hoarseness for 2 years and stridor for the last few days. He had surgery for the same disease 5 months ago. What is the most appropriate diagnosis?",
+  "options": {
+   "A": "Juvenile papilloma",
+   "B": "Laryngeal carcinoma",
+   "C": "Laryngeal diphtheria",
+   "D": "Adult-type squamous papilloma",
+   "E": "Vocal nodules"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Recurrent laryngeal disease needing repeated surgery in a young child is juvenile (recurrent respiratory) papillomatosis, the commonest benign laryngeal neoplasm of children.",
+  "key_note": "Option E added by reviewer (source had 4 options).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01392",
+   "C01402"
+  ],
+  "stem": "In multiple (juvenile) laryngeal papillomata, all of the following are true EXCEPT:",
+  "options": {
+   "A": "They occur in children",
+   "B": "They affect only the glottic area",
+   "C": "Recurrence is common",
+   "D": "They are best treated by laser surgery"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Papillomas mostly affect the supraglottis and glottis but can spread to the subglottis, trachea and bronchi; they recur often and are removed by laser or microdebrider.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01529"
+  ],
+  "stem": "Which statement is NOT true regarding juvenile laryngeal papillomatosis?",
+  "options": {
+   "A": "It is the most common benign neoplasm of the larynx in children",
+   "B": "It is caused by human papilloma virus 6 and 11",
+   "C": "It mostly affects the supraglottic and glottic regions",
+   "D": "Treatment is microlaryngeal surgery and CO2 laser",
+   "E": "Its malignant transformation rate is very high"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Juvenile papillomas recur often but rarely undergo malignant change.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02015"
+  ],
+  "stem": "A 13-year-old boy presents with breathing difficulty and stridor. Fibreoptic laryngoscopy shows papillomatous growth over the entire supraglottis. Which is the best treatment option?",
+  "options": {
+   "A": "Emergency tracheostomy",
+   "B": "Laser excision",
+   "C": "Interferon",
+   "D": "Propranolol",
+   "E": "Endotracheal intubation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Papillomas are removed endoscopically with CO2 laser (or microdebrider), which also relieves the airway; tracheostomy is avoided where possible because it seeds papillomas into the trachea and stoma. Interferon is only an adjuvant.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00256",
+   "C00208",
+   "C00314",
+   "C01730"
+  ],
+  "stem": "A 25-year-old woman with a troubled married life is brought to emergency with a 3-hour history of inability to speak. She is otherwise conscious. IDL shows normal-appearing vocal cords that fail to adduct on attempted phonation. Her cough is normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Bilateral abductor palsy",
+   "B": "Vocal cord nodules",
+   "C": "Myasthenia gravis",
+   "D": "Functional aphonia",
+   "E": "Fixation of cricoarytenoid joint"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In functional aphonia the cords fail to adduct on phonation but adduct normally on coughing, so the cough is normal; this excludes paralysis or joint fixation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00255"
+  ],
+  "stem": "A 14-year-old girl develops hoarseness after hearing that she failed her examination. Her cough is normal and both vocal cords look normal on indirect laryngoscopy. What is the best line of treatment?",
+  "options": {
+   "A": "Antibiotics and antipyretics",
+   "B": "Medialisation of one cord",
+   "C": "Psychotherapy",
+   "D": "Speech therapy",
+   "E": "Voice rest and steam inhalation"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "This is functional (hysterical) aphonia; Dhingra advises reassurance about normal laryngeal function and psychotherapy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01740"
+  ],
+  "stem": "A mother brings her shy college-going son because he does not have a normal masculine voice. He has no other physical problem. What is the diagnosis?",
+  "options": {
+   "A": "Vocal cord palsy",
+   "B": "Vocal nodule",
+   "C": "Vocal polyp",
+   "D": "Puberphonia",
+   "E": "Functional aphonia"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Puberphonia (mutational falsetto) is persistence of the high-pitched childhood voice after puberty in a normally developed male; it is treated by voice therapy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00239"
+  ],
+  "stem": "A 35-year-old motivational speaker has hoarseness and throat discomfort. On IDL there is marked congestion of the larynx. How will you treat him?",
+  "options": {
+   "A": "Antibiotics",
+   "B": "Intravenous steroids",
+   "C": "Voice rest and steam inhalation",
+   "D": "Speech therapy",
+   "E": "Proton pump inhibitors"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Acute laryngitis from vocal overuse settles with strict voice rest and steam inhalation; antibiotics are not needed for non-infective congestion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01139"
+  ],
+  "stem": "Rhinolalia clausa (hyponasal speech) is associated with all of the following except",
+  "options": {
+   "A": "Allergic rhinitis",
+   "B": "Palatal paralysis",
+   "C": "Adenoids",
+   "D": "Nasal polyps"
+  },
+  "answer": "B",
+  "explanation": "Hyponasal speech (rhinolalia clausa) results from nasal or nasopharyngeal obstruction such as adenoids, polyps or allergic rhinitis. Palatal paralysis causes the opposite, hypernasal speech (rhinolalia aperta), from air escape into the nose.",
+  "key_note": "Source stem read 'Rhinophyma', an evident misprint for rhinolalia clausa; paper key B kept.",
+  "figure": ""
+ }
+]

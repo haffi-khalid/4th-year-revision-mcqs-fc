@@ -1,0 +1,2855 @@
+[
+ {
+  "cids": [
+   "C00003"
+  ],
+  "stem": "Malaria is considered to be an endemic disease in Pakistan because of its:",
+  "options": {
+   "A": "Occurrence clearly in excess of normal expectancy",
+   "B": "Constant presence in a given population group",
+   "C": "Cyclic pattern of 5 years",
+   "D": "Haphazard and irregular pattern",
+   "E": "Vehicle borne spread"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Endemic means the constant presence of a disease or infectious agent within a given geographic area or population group. Occurrence clearly in excess of normal expectancy defines an epidemic, and a haphazard irregular pattern is sporadic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00489"
+  ],
+  "stem": "The condition when a disease is constantly present in a community at a high incidence and prevalence rate and affects all age groups equally is known as:",
+  "options": {
+   "A": "Hyper-endemic",
+   "B": "Epidemic",
+   "C": "Pandemic",
+   "D": "Endemic",
+   "E": "Sporadic"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Hyperendemic describes a disease that is constantly present at a high incidence and prevalence and affects all age groups equally. Endemic is simply the constant usual presence of a disease, without the high level and uniform age involvement.",
+  "key_note": "One paper also had a tick on D (Endemic) beside the handwritten A; correct is A: high, constant occurrence in all age groups is hyperendemic.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00015"
+  ],
+  "stem": "Occurrence of cases of measles irregularly, haphazardly from time to time and generally infrequently is called:",
+  "options": {
+   "A": "Epidemic",
+   "B": "Endemic",
+   "C": "Pandemic",
+   "D": "Sporadic",
+   "E": "Mesoendemic"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Sporadic means scattered: cases occur irregularly, haphazardly from time to time and generally infrequently. Sporadic cases may be the starting point of an epidemic if conditions favour spread.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00516"
+  ],
+  "stem": "An outbreak of brucellosis in cattle is reported, threatening the health of the human population. This outbreak is:",
+  "options": {
+   "A": "Epizootic",
+   "B": "Epornithic",
+   "C": "Enzootic",
+   "D": "Exotic",
+   "E": "Epidemic"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "An epizootic is an outbreak (epidemic) of disease in an animal population, as with brucellosis in cattle. Enzootic is an endemic occurring in animals and epornithic is an outbreak in birds.",
+  "key_note": "One paper had D (Epidemic) in bold as well as A highlighted; correct is A: an outbreak in animals is an epizootic.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00027",
+   "C00136"
+  ],
+  "stem": "Infection by an organism that is not normally pathogenic but can cause disease when the host's resistance is lowered is called:",
+  "options": {
+   "A": "Exotic infection",
+   "B": "Nosocomial infection",
+   "C": "Opportunistic infection",
+   "D": "Latent infection",
+   "E": "Iatrogenic infection"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Opportunistic infection is caused by organisms that do not normally cause disease but do so when host defences are impaired, as in AIDS or on immunosuppressive drugs. Nosocomial means hospital acquired and iatrogenic means caused by medical intervention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00004"
+  ],
+  "stem": "A man suffering from AIDS developed toxoplasmosis due to lowered resistance. This type of infection is called:",
+  "options": {
+   "A": "Nosocomial",
+   "B": "Opportunistic",
+   "C": "Iatrogenic",
+   "D": "Epizootic",
+   "E": "Enzootic"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Toxoplasma rarely causes serious disease in healthy people but does so when immunity falls, as in AIDS, so it is an opportunistic infection.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00343"
+  ],
+  "stem": "A person was infected with Herpes simplex virus type 1 and now neither has disease nor sheds any virus. This type of infection is labelled as:",
+  "options": {
+   "A": "Clinical infection",
+   "B": "Iatrogenic infection",
+   "C": "Latent infection",
+   "D": "Opportunistic infection",
+   "E": "Subclinical infection"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In latent infection the agent lies dormant in the host without symptoms and is not shed, as with Herpes simplex in sensory ganglia. A subclinical case, by contrast, is inapparent but can still shed the agent.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00592"
+  ],
+  "stem": "The condition in which the infecting virus lies dormant in the host and the host does not shed the infectious agent is known as:",
+  "options": {
+   "A": "Latent infection",
+   "B": "Subclinical infection",
+   "C": "Overt illness",
+   "D": "Covert illness",
+   "E": "Inapparent case"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Latent (hidden) infection means the agent persists in the host without multiplying or being shed, e.g. Herpes simplex, Brill-Zinsser disease. Subclinical and inapparent infections, by contrast, can still shed the agent and spread infection.",
+  "key_note": "One copy had C (Overt illness) in bold as well as A highlighted; correct is A: dormant infection with no shedding is latent infection.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00338"
+  ],
+  "stem": "In typhoid fever a person can act as a carrier. Which criterion should a person fulfil to be labelled as a carrier?",
+  "options": {
+   "A": "Agent is absent in excretions",
+   "B": "Does not harbour the agent",
+   "C": "Has obvious symptoms",
+   "D": "Can infect other people",
+   "E": "Shows signs of disease"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A carrier harbours a specific infectious agent without discernible clinical disease and serves as a potential source of infection for others. The other options describe either no infection or a clinical case.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00440"
+  ],
+  "stem": "While conducting a study on rabies, a researcher identifies dogs as the primary host in which the rabies virus lives and multiplies and from which it is transmitted to humans. The dog, in this context, is known as the:",
+  "options": {
+   "A": "Carrier",
+   "B": "Clinical case",
+   "C": "Reservoir",
+   "D": "Sub-clinical case",
+   "E": "Vector"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A reservoir is any person, animal, arthropod, plant or substance in which an infectious agent lives and multiplies and on which it depends for survival, so that it can be transmitted; dogs are the main reservoir of rabies. A carrier is an infected host without disease, which is not the point of the stem.",
+  "key_note": "The paper key (typed overlay and pen circle) marked A (Carrier); correct is C: the animal in which the agent lives and multiplies is the reservoir.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00437"
+  ],
+  "stem": "During an investigation into a cholera outbreak in a community, health officials note that contaminated water is central to the spread of disease. This water source acts as a/an:",
+  "options": {
+   "A": "Agent",
+   "B": "Carrier",
+   "C": "Reservoir",
+   "D": "Vector",
+   "E": "Vehicle"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Water, food, milk and blood that carry the agent to the host are vehicles of indirect (vehicle-borne) transmission; the reservoir of cholera is man, as cases and carriers. A vector is a living carrier such as an insect.",
+  "key_note": "The paper key (typed overlay and pen circle) marked C (Reservoir); correct is E: contaminated water carries cholera vibrios to people, so it is a vehicle, while the reservoir is man.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00339",
+   "C00900"
+  ],
+  "stem": "Measles is spread by the indirect, airborne mode of transmission. Which of the following is the means of spread of this disease?",
+  "options": {
+   "A": "Contact with soil",
+   "B": "Dog bite",
+   "C": "Droplet nuclei",
+   "D": "Transplacental",
+   "E": "Sexual transmission"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Droplet nuclei are tiny (1-10 micron) residues of evaporated droplets that stay suspended in air and carry measles, chickenpox and TB. Contact with soil, bites, transplacental and sexual spread are direct modes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00129"
+  ],
+  "stem": "As a criterion for direct contact spread of a disease, each patient infects on average:",
+  "options": {
+   "A": "2 other persons",
+   "B": "7 other persons",
+   "C": "3 other persons",
+   "D": "5 other persons",
+   "E": "9 other persons"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The paper key holds that in direct person to person spread each case infects on average about three others, which keeps the chain of transmission and the epidemic going.",
+  "key_note": "This figure is not found in the reference book; the paper key C is kept, so check it with your teacher.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00450"
+  ],
+  "stem": "A healthcare worker is discussing the transmission of chickenpox within a household. If one child has the illness, the likelihood of other susceptible family members getting infected is around:",
+  "options": {
+   "A": "80%",
+   "B": "85%",
+   "C": "90%",
+   "D": "95%",
+   "E": "100%"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Chickenpox is highly infectious: the secondary attack rate among susceptible household contacts is about 90%.",
+  "key_note": "In one copy the student pen circle was on D (95%) while the printed key said C; correct is C: household secondary attack rate of chickenpox is about 90%.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00118",
+   "C00513"
+  ],
+  "stem": "The time interval between invasion by an infectious agent and the appearance of the first sign or symptom of the disease in question is known as:",
+  "options": {
+   "A": "Communicable period",
+   "B": "Generation time",
+   "C": "Incubation period",
+   "D": "Latent period",
+   "E": "Infectious period"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Incubation period runs from invasion by the agent to the first sign or symptom. Generation time is from receipt of infection to maximal infectivity, and latent period is the corresponding term for non-infectious diseases.",
+  "key_note": "One paper ticked B (Generation time); correct is C: invasion to first sign or symptom is the incubation period.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00508"
+  ],
+  "stem": "The time interval between receipt of infection by a host and maximal infectivity of that host is called:",
+  "options": {
+   "A": "Communicable period",
+   "B": "Generation time",
+   "C": "Incubation period",
+   "D": "Latent period",
+   "E": "Period of infectivity"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Generation time is the interval from receipt of infection to maximal infectivity of the host; it is roughly equal to the incubation period but differs because maximal infectivity may come before or after the onset of symptoms.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00553"
+  ],
+  "stem": "The gap in time between the onset of the primary case and the secondary case is called:",
+  "options": {
+   "A": "Generation time",
+   "B": "Median incubation period",
+   "C": "Latent period",
+   "D": "Serial interval",
+   "E": "Communicable period"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Serial interval is the gap between onset of the primary case and onset of the secondary case; studying it helps estimate the incubation period when the time of infection is unknown.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00570"
+  ],
+  "stem": "The number of exposed persons developing the disease within the range of the incubation period following exposure to the primary case refers to:",
+  "options": {
+   "A": "Prevalence rate",
+   "B": "Attack rate",
+   "C": "Secondary attack rate",
+   "D": "Infection rate",
+   "E": "Communicability rate"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Secondary attack rate is the number of exposed susceptible contacts who develop disease within the incubation period after exposure to a primary case, divided by the total exposed susceptible contacts; the primary case is excluded. It measures communicability.",
+  "key_note": "One paper marked D (Infection rate) in bold; correct is C: this is the definition of secondary attack rate.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00046"
+  ],
+  "stem": "For calculating incidence, the denominator is taken as:",
+  "options": {
+   "A": "Mid-year population",
+   "B": "Population at risk",
+   "C": "Total number of cases",
+   "D": "Total number of deaths",
+   "E": "Exposed susceptibles"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Incidence rate is the number of new cases during a given period divided by the population at risk during that period. Mid-year population is the denominator for crude birth and death rates.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00564"
+  ],
+  "stem": "To calculate the incidence rate of malaria in children of 1 to 5 years of age in a village in one year, the denominator should be:",
+  "options": {
+   "A": "Total population of the village in the same year",
+   "B": "Total number of infants of the village in the same year",
+   "C": "Total number of live births in the village in the same year",
+   "D": "Total number of children 1 to 5 years of age in the village in the same year",
+   "E": "Total number of children up to ten years of age"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The denominator of an incidence rate is the population at risk, here the children aged 1 to 5 years in that village during that year. Using the whole population or other age groups would dilute the rate.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00627"
+  ],
+  "stem": "During a cross-sectional study, a researcher finds the total number of cases of pulmonary tuberculosis at a given point of time in an urban slum population. This is known as:",
+  "options": {
+   "A": "Disease incidence",
+   "B": "Disease prevalence",
+   "C": "Mean duration of disease",
+   "D": "Disease distribution",
+   "E": "Disease surveillance"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Point prevalence counts all current cases, old and new, at a given point in time. Incidence counts only new cases over a period.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00079"
+  ],
+  "stem": "If P is prevalence, I is incidence and D is mean duration of illness, the relationship between prevalence and incidence is expressed as:",
+  "options": {
+   "A": "P = I x D",
+   "B": "I = P x D",
+   "C": "P = I / D",
+   "D": "D = P x I",
+   "E": "I = D x P"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Prevalence equals incidence multiplied by mean duration (P = I x D), so I = P / D and D = P / I. A disease of long duration builds up a high prevalence even with low incidence.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00048",
+   "C01004"
+  ],
+  "stem": "With the introduction of antiretroviral therapy for HIV/AIDS, mortality has been reduced and the lives of those affected have been prolonged, without complete recovery. This results in:",
+  "options": {
+   "A": "Increase in incidence",
+   "B": "Increase in prevalence",
+   "C": "Decrease in incidence",
+   "D": "Decrease in prevalence",
+   "E": "Increase in crude death rate"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Since P = I x D, a treatment that prolongs life without cure increases the duration of disease and therefore increases prevalence, while incidence (new infections) is not directly changed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00070",
+   "C01548"
+  ],
+  "stem": "An outbreak of measles occurred in a village of Punjab with a population of 40,000. A total of 150 cases occurred, out of which only 10 survived. The appropriate rate to comment on the killing power of the disease is:",
+  "options": {
+   "A": "Incidence",
+   "B": "Prevalence",
+   "C": "Attack rate",
+   "D": "Case fatality rate",
+   "E": "Crude death rate"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Case fatality rate (deaths from a disease divided by cases of that disease, x 100) measures the killing power of a disease; here it is 140/150 = 93.3%. Crude death rate relates deaths to the whole population and does not reflect severity.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00112"
+  ],
+  "stem": "Out of 200 measles cases in a village, 40 died in a year. The case fatality rate will be:",
+  "options": {
+   "A": "12%",
+   "B": "20%",
+   "C": "34%",
+   "D": "41%",
+   "E": "50%"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Case fatality rate = deaths due to the disease / cases of the disease x 100 = 40/200 x 100 = 20%.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00454",
+   "C00555"
+  ],
+  "stem": "In an outbreak of cholera in a village of 2,000 population, 20 cases occurred and 5 died. The case fatality rate is:",
+  "options": {
+   "A": "0.25%",
+   "B": "1%",
+   "C": "5%",
+   "D": "10%",
+   "E": "25%"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Case fatality rate = 5 deaths / 20 cases x 100 = 25%; the village population is not used. 0.25% is the cause-specific death rate (5/2,000) and 1% is the attack rate (20/2,000).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00043"
+  ],
+  "stem": "In a village there were many cases of diarrhoea due to consumption of contaminated water from a well. This type of epidemic is called:",
+  "options": {
+   "A": "Point source",
+   "B": "Multiple exposure",
+   "C": "Propagated",
+   "D": "Seasonal",
+   "E": "Cyclic"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A contaminated well is a common source to which people are exposed continuously or repeatedly, giving a common source, continuous (multiple) exposure epidemic. A point source epidemic follows a single brief exposure such as one contaminated meal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00008"
+  ],
+  "stem": "An epidemic of hepatitis A is an example of:",
+  "options": {
+   "A": "Single exposure epidemic",
+   "B": "Multiple exposure epidemic",
+   "C": "Cyclic trend",
+   "D": "Propagated epidemic",
+   "E": "Slow (modern) epidemic"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Hepatitis A, like polio and measles, typically spreads from person to person, producing a propagated epidemic with a gradual rise, multiple peaks and a long tail.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00349"
+  ],
+  "stem": "A cholera epidemic broke out in an area and was successfully managed. However, the epidemic curve showed a long tail. This tail is most likely due to:",
+  "options": {
+   "A": "Continuation of transmission through contacts",
+   "B": "Drug resistance of the cholera organism",
+   "C": "Presence of the causative agent in the environment",
+   "D": "Presence of the infectious agent in an animal reservoir",
+   "E": "Virulence of the causative agent"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A long tail on an epidemic curve means secondary cases from continued person to person spread to contacts, the feature of a propagated phase. Man is the only reservoir of cholera, so an animal reservoir is wrong.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00664"
+  ],
+  "stem": "An epidemic is declared over in an area if no new case is reported for:",
+  "options": {
+   "A": "The time until the last secondary case recovers",
+   "B": "One incubation period since the last case",
+   "C": "Twice the incubation period since the last case",
+   "D": "Three times the incubation period since the last case",
+   "E": "Six months since the last case"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "An epidemic is considered over when no new case has occurred for twice the longest incubation period after the last case.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00515",
+   "C00668",
+   "C00904",
+   "C01147",
+   "C01665"
+  ],
+  "stem": "An unusual occurrence of cases of diarrhoea with blood in the stool was reported in a city of Sindh. A team of field epidemiologists was called to investigate. Which action will the team take first?",
+  "options": {
+   "A": "Making a spot map of the area",
+   "B": "Confirmation of existence of the epidemic",
+   "C": "Verification of diagnosis",
+   "D": "Hypothesis testing",
+   "E": "Water testing"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The first step in investigating an epidemic is verification of the diagnosis, followed by confirmation that an epidemic exists, defining the population at risk, rapid search for cases, data analysis and hypothesis formulation and testing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00560"
+  ],
+  "stem": "A researcher wants to find the missing cases of a disease in a community, to supplement notified cases. The method for identifying these missing cases is known as:",
+  "options": {
+   "A": "Final checking",
+   "B": "High risk strategy",
+   "C": "Monitoring",
+   "D": "Secondary prevention",
+   "E": "Sentinel surveillance"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Sentinel surveillance is a method for identifying the missing cases and so supplementing the notified cases, to estimate the true burden of disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00025"
+  ],
+  "stem": "Restriction of the activities of apparently healthy contacts of an infectious disease is labelled as:",
+  "options": {
+   "A": "Isolation",
+   "B": "Elimination",
+   "C": "Limitation",
+   "D": "Quarantine",
+   "E": "Notification"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Quarantine is the limitation of freedom of movement of well persons or animals exposed to a communicable disease, for a period equal to the longest incubation period. Isolation applies to the sick.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00455"
+  ],
+  "stem": "Dr John Snow is known as a father of public health. In the 19th century John Snow:",
+  "options": {
+   "A": "Proved that malaria is spread by mosquitoes",
+   "B": "Proved that cholera spreads through contaminated water",
+   "C": "Hypothesised that cholera is mainly due to malnutrition",
+   "D": "Was the first to develop a vaccine against smallpox",
+   "E": "Proved that TB is caused by Mycobacterium"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "John Snow showed in London (1854) that cholera was spread by water from the Broad Street pump, long before the vibrio was identified. Ross linked malaria to mosquitoes, Jenner developed smallpox vaccination and Koch identified the tubercle bacillus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00541"
+  ],
+  "stem": "A researcher studying a chronic disease observed changes in its occurrence over a long period of time, that is, over decades. This time trend is known as:",
+  "options": {
+   "A": "Periodic trend",
+   "B": "Secular trend",
+   "C": "Cyclic trend",
+   "D": "Seasonal trend",
+   "E": "Incidence trend"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Secular (long term) trends are changes in occurrence of disease over a long period, years or decades, e.g. the rise in coronary heart disease. Cyclic and seasonal trends are recurrent short term fluctuations.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00604"
+  ],
+  "stem": "The type of epidemiological study which deals with identifying the underlying causes of disease and testing an aetiological hypothesis is:",
+  "options": {
+   "A": "Descriptive",
+   "B": "Analytical",
+   "C": "Experimental",
+   "D": "Observational",
+   "E": "Cross-sectional"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Analytical epidemiology (case control and cohort studies) tests aetiological hypotheses about the causes of disease; descriptive studies only generate hypotheses. Experimental studies are used mainly to confirm causation and evaluate interventions.",
+  "key_note": "The paper key ticked C (Experimental); correct is B: Excel's own MCQ key gives analytical for testing aetiological hypotheses.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00076",
+   "C00512"
+  ],
+  "stem": "Usually the first approach for testing an aetiological hypothesis is:",
+  "options": {
+   "A": "Cross-sectional study",
+   "B": "Cohort study",
+   "C": "Case control study",
+   "D": "Clinical trial",
+   "E": "Double blind study"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A case control study is usually the first approach to testing a causal hypothesis, because it is quick, cheap and suits rare diseases; a cohort study follows if the association is confirmed.",
+  "key_note": "One copy was not marked; all marked copies give case control study.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00047",
+   "C00672",
+   "C00347",
+   "C01606",
+   "C00296"
+  ],
+  "stem": "The most suitable study design to find out the prevalence of anxiety disorders among working women is:",
+  "options": {
+   "A": "Experimental",
+   "B": "Cohort",
+   "C": "Case control",
+   "D": "Cross-sectional",
+   "E": "Case series"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A cross-sectional (prevalence) study measures disease and characteristics at one point in time, so it gives prevalence. Cohort studies give incidence.",
+  "key_note": "In one paper copy a student had circled Case control; the correct answer is Cross-sectional, because prevalence is measured by a cross-sectional study.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00632"
+  ],
+  "stem": "Natural history of disease refers to the progression of a disease process in an individual over time, in the absence of treatment. Natural history of disease is best studied by a:",
+  "options": {
+   "A": "Cross-sectional study",
+   "B": "Randomized controlled trial",
+   "C": "Case control study",
+   "D": "Cohort study",
+   "E": "Case report"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A cohort study follows people forward in time and so shows how disease develops and progresses; this is why longitudinal studies are used to study natural history.",
+  "key_note": "One paper marked A (Cross-sectional study) in bold; correct is D: following people over time (cohort, longitudinal) shows natural history, a one-time survey cannot.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00601"
+  ],
+  "stem": "In epidemiology, longitudinal studies:",
+  "options": {
+   "A": "Help to study the natural history of disease",
+   "B": "Cannot help to identify risk factors for disease",
+   "C": "Are ideal for finding the prevalence rate",
+   "D": "Are easier to conduct than cross-sectional studies",
+   "E": "Are less time consuming than cross-sectional studies"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Longitudinal studies observe the same people repeatedly over time, so they show the natural history of disease and give incidence and risk factors. They are harder and slower than cross-sectional studies, which give prevalence.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00041"
+  ],
+  "stem": "In comparison to a cohort study, a case control study is:",
+  "options": {
+   "A": "Inappropriate for rare diseases",
+   "B": "Economical",
+   "C": "An incidence study",
+   "D": "Prospective",
+   "E": "Dependent on long follow up"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Case control studies are relatively cheap, quick, need fewer subjects and suit rare diseases. They are retrospective and do not give incidence, which needs a cohort.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00069"
+  ],
+  "stem": "In comparison to a cohort study, a case control study:",
+  "options": {
+   "A": "Is inappropriate for rare diseases",
+   "B": "Is expensive",
+   "C": "Yields incidence rates",
+   "D": "Is prospective",
+   "E": "Yields quick results"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A case control study starts from disease and looks back at exposure, so it gives quick results without follow up. It is cheap, suits rare diseases and cannot give incidence.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00057"
+  ],
+  "stem": "A study compared 150 children with a particular disease with 300 disease-free children to examine past experiences that may have contributed to the illness. This study design is:",
+  "options": {
+   "A": "Cohort study",
+   "B": "Case control study",
+   "C": "Case series",
+   "D": "Randomized controlled trial",
+   "E": "Case report"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Starting with people who have the disease (cases) and without it (controls) and looking back at past exposures, from effect to cause, is a case control study. Here there are 2 controls per case.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00080"
+  ],
+  "stem": "A total of 3500 patients with thyroid cancer are identified and surveyed by patient interviews about past exposure to radiation. The study design this most appropriately illustrates is:",
+  "options": {
+   "A": "Case series report",
+   "B": "Case control study",
+   "C": "Case report",
+   "D": "Clinical trial",
+   "E": "Surveillance"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Starting from people with the disease and enquiring backwards about past exposure proceeds from effect to cause, which is the case control approach; Excel's own MCQ key gives case control study for this question.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00677",
+   "C00301",
+   "C00890"
+  ],
+  "stem": "A researcher wants to investigate the relationship between lung cancer and smoking. The most appropriate study design he should prefer among the following is:",
+  "options": {
+   "A": "Case series",
+   "B": "Case control",
+   "C": "Clinical trial",
+   "D": "Cohort study",
+   "E": "Cross-sectional"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Lung cancer is a relatively rare disease with a long latency, so a case control study comparing smoking histories of cases and controls is the appropriate first design, as in the classic Doll and Hill study. A clinical trial of smoking would be unethical.",
+  "key_note": "Not marked in the source paper (only an unclear pen mark near E); answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00350",
+   "C00889"
+  ],
+  "stem": "A student designed a study of the association of a high fat diet with colonic adenocarcinoma and calculated an odds ratio for analysis. What type of study design is this?",
+  "options": {
+   "A": "Case control",
+   "B": "Cohort",
+   "C": "Cross-sectional",
+   "D": "Non-randomized trial",
+   "E": "Randomized controlled trial"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The odds ratio is the measure of association in a case control study, where incidence is unknown. Cohort studies give relative risk.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00309"
+  ],
+  "stem": "A study based on comparative recall and set within an ongoing longitudinal (cohort) study is often called a:",
+  "options": {
+   "A": "Unmatched case control study",
+   "B": "Quasi experimental study",
+   "C": "Exploratory study",
+   "D": "Nested case control study",
+   "E": "Retrospective cohort study"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In a nested case control study, cases arising in an existing cohort are compared with controls selected from the same cohort, combining the efficiency of case control analysis with cohort data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00300"
+  ],
+  "stem": "What is the maximum number of controls usually selected per case in a case control study?",
+  "options": {
+   "A": "5",
+   "B": "6",
+   "C": "3",
+   "D": "4",
+   "E": "10"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Up to 4 controls per case improves the power of a case control study; beyond a ratio of 1:4 there is little further gain, so more controls are not worthwhile.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00306"
+  ],
+  "stem": "Matching is an important characteristic of:",
+  "options": {
+   "A": "Cohort studies",
+   "B": "Case control studies",
+   "C": "Ecological studies",
+   "D": "Case series",
+   "E": "Cross-sectional studies"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Matching, selecting controls similar to cases for variables such as age and sex, is a basic step of a case control study to remove confounding.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00049"
+  ],
+  "stem": "A group of researchers studied the association between carcinoma of the pancreas and coffee intake. They selected a group of people who drank coffee and followed them for 10 years. This study is:",
+  "options": {
+   "A": "Cross-sectional",
+   "B": "Case control",
+   "C": "Randomized controlled trial",
+   "D": "Cohort",
+   "E": "Case series"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Selecting people by exposure (coffee drinkers) and following them forward to see who develops disease proceeds from cause to effect, which is a cohort study.",
+  "key_note": "One copy had Case control in bold as well as Cohort highlighted; correct is cohort: the study starts with exposure and follows forward in time.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00675"
+  ],
+  "stem": "A researcher was advised to conduct a study of the association between obesity and breast cancer that proceeds from cause to effect. The type of study he should conduct is:",
+  "options": {
+   "A": "Case control",
+   "B": "Cohort",
+   "C": "Cross-sectional",
+   "D": "Case series",
+   "E": "Interventional"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A cohort study proceeds from cause to effect: exposed (obese) and unexposed women are followed to compare the incidence of breast cancer. A case control study proceeds from effect to cause.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00310",
+   "C01025",
+   "C00895",
+   "C01596"
+  ],
+  "stem": "Which of the following is the most appropriate study design to find out the incidence of CCHF in a community of animal handlers?",
+  "options": {
+   "A": "Case control",
+   "B": "RCT",
+   "C": "Ecological",
+   "D": "Cohort",
+   "E": "Cross-sectional"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Incidence (new cases over time) can be measured directly only by following a disease-free group forward, i.e. a cohort study.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00574"
+  ],
+  "stem": "A cohort study is also known as a prospective study. One of its advantages is that:",
+  "options": {
+   "A": "It is suitable for rare diseases",
+   "B": "It involves fewer subjects",
+   "C": "There is no attrition problem",
+   "D": "Incidence rate can be calculated",
+   "E": "Prevalence rate can be calculated"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Because a cohort study follows disease-free people forward, it gives incidence and relative risk directly. It needs large numbers, suffers loss to follow up (attrition) and is unsuitable for rare diseases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00370",
+   "C01485"
+  ],
+  "stem": "A study measured the relative risk of breast cancer in women taking calcium supplements compared with those who did not. This is an example of which study type?",
+  "options": {
+   "A": "Case control",
+   "B": "Cohort",
+   "C": "Cross-sectional",
+   "D": "Descriptive",
+   "E": "Non-randomized controlled trial"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Relative risk (incidence in exposed divided by incidence in unexposed) is measured in cohort studies, which compare exposed and unexposed groups over time.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00597"
+  ],
+  "stem": "To test the hypothesis that job stress in school teachers is a risk factor for diabetes, an investigator selected 100 teachers and 100 non-teacher controls matched for age and gender, then followed both groups to see how many developed diabetes. The appropriate measure of risk for this study is:",
+  "options": {
+   "A": "Relative risk",
+   "B": "Prevalence rate",
+   "C": "Odds ratio",
+   "D": "Attack rate",
+   "E": "Secondary attack rate"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Groups chosen by exposure and followed forward form a cohort study, so incidence in each group is known and relative risk is the measure of association. The odds ratio is used in case control studies.",
+  "key_note": "One paper marked C (Odds ratio); correct is A: following exposed and unexposed groups forward is a cohort design, which gives relative risk.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00074"
+  ],
+  "stem": "The strength of the relationship between an exposure and an outcome is best measured by:",
+  "options": {
+   "A": "Prevalence rate",
+   "B": "Incidence density",
+   "C": "Cumulative incidence",
+   "D": "Relative risk",
+   "E": "Risk difference"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Relative risk (incidence in exposed / incidence in unexposed) is the direct measure of the strength of association. Risk difference (attributable risk) measures the amount of disease due to the exposure, not the strength.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00111"
+  ],
+  "stem": "In a study of lung cancer and smoking, the incidence in the exposed is 40 and the incidence in the non-exposed is 10. The relative risk will be:",
+  "options": {
+   "A": "2",
+   "B": "4",
+   "C": "5",
+   "D": "8",
+   "E": "9"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Relative risk = incidence in exposed / incidence in non-exposed = 40/10 = 4. The attributable risk would be (40 - 10)/40 = 75%.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00598"
+  ],
+  "stem": "While investigating a point source food poisoning epidemic among 120 students who ate five different foods (meat burgers, fried fish, steak, rice and fruit salad), the relative risk was calculated for each food. It was concluded that fish was not responsible for the epidemic. The relative risk of fish is most likely:",
+  "options": {
+   "A": "0.7",
+   "B": "1.2",
+   "C": "1.7",
+   "D": "2.2",
+   "E": "2.7"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A relative risk above 1 means higher attack rate in those who ate the food, i.e. a possible cause; a value of 1 or less means no excess risk. 0.7 is the only option below 1, so it fits a food that was not responsible.",
+  "key_note": "Not marked in the source paper; answer by reviewer. 1.2 is also close to no association, but 0.7 is the only value that shows no excess risk.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00609"
+  ],
+  "stem": "Among 10 women with cervical cancer, medical records confirm a past history of Herpes simplex type II infection in 8. The relative risk of cervical cancer in women with a history of HSV type II infection is taken as:",
+  "options": {
+   "A": "8/10",
+   "B": "10/8",
+   "C": "8/2",
+   "D": "2/8",
+   "E": "2/10"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The expected exam answer compares exposed with unexposed cases, 8/2 = 4. Strictly, true relative risk needs incidence in exposed and unexposed groups, so it cannot be calculated from cases alone.",
+  "key_note": "Flawed question: with only cases and no comparison group a true relative risk cannot be calculated; the paper key 8/2 is kept as the expected exam answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00055",
+   "C00671",
+   "C00344",
+   "C01491"
+  ],
+  "stem": "A researcher wants to test whether a new vaccine against influenza is more effective than the vaccine currently in use. The most appropriate study design is:",
+  "options": {
+   "A": "Cross-sectional",
+   "B": "Case control",
+   "C": "Cohort",
+   "D": "Quasi experimental",
+   "E": "Randomized controlled trial"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Efficacy of a vaccine or drug is established by a randomized controlled trial, in which random allocation makes the groups comparable so that any difference is due to the intervention.",
+  "key_note": "One paper with a COVID-19 vaccine version was not marked; all marked copies give RCT.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00673",
+   "C01518"
+  ],
+  "stem": "The type of epidemiological study considered the most reliable means of showing an association between a suspected factor and a disease is:",
+  "options": {
+   "A": "Case control",
+   "B": "Cohort study",
+   "C": "Experimental",
+   "D": "Quasi experimental",
+   "E": "Cross-sectional"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Experimental studies (randomized controlled trials) give the strongest evidence for a causal association because the investigator controls the exposure and randomization balances other factors. Among observational designs a cohort study is stronger than a case control study.",
+  "key_note": "Not marked in the source paper (only an unclear pen mark near A); answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00351",
+   "C00824"
+  ],
+  "stem": "An epidemic of gastroenteritis broke out in a small community. After the initial inquiry the community was advised to drink boiled water. After a month, a second set of data was collected to complete the report. What type of study design is this?",
+  "options": {
+   "A": "Case control",
+   "B": "Case series",
+   "C": "Classic cohort",
+   "D": "Descriptive",
+   "E": "Interventional"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "The investigators introduced an intervention (boiling water) and then measured its effect, which makes it an interventional (experimental, community trial) study.",
+  "key_note": "One copy also had a circle on C (Classic cohort) beside the handwritten E; correct is E: an intervention was applied and its effect measured.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00050",
+   "C01614"
+  ],
+  "stem": "In a clinical trial neither the researcher nor the participants were aware of group allocation and treatment received. This would be:",
+  "options": {
+   "A": "Single blinding",
+   "B": "Double blinding",
+   "C": "Triple blinding",
+   "D": "Randomization",
+   "E": "Matching"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "In double blinding neither the participant nor the investigator knows the allocation. In single blinding only the participant does not know, and in triple blinding the person analysing the data is also unaware.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00064"
+  ],
+  "stem": "Research participants can be switched between groups during the course of the study in:",
+  "options": {
+   "A": "Cross-sectional study",
+   "B": "Quasi experimental study",
+   "C": "Case control study",
+   "D": "Cohort study",
+   "E": "Clinical trials"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "In a crossover clinical trial each participant receives one treatment and then, after a washout period, is switched to the other, so each acts as his own control.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00540",
+   "C01517"
+  ],
+  "stem": "The epidemiological study with the most ethical considerations is:",
+  "options": {
+   "A": "Descriptive",
+   "B": "Case control",
+   "C": "Cohort",
+   "D": "Experimental",
+   "E": "Ecological"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In an experimental study the investigator deliberately gives or withholds an intervention, so ethical problems are greatest; this is why RCTs need informed consent and ethics approval. Observational studies only observe.",
+  "key_note": "The paper key ticked C (Cohort); correct is D: deliberate intervention in experimental studies raises the most ethical problems.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00075"
+  ],
+  "stem": "Concurrence of two variables more often than would be expected by chance is:",
+  "options": {
+   "A": "Association",
+   "B": "Matching",
+   "C": "Confounding",
+   "D": "Effect modification",
+   "E": "Randomization"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Association is the occurrence of two variables together more often than expected by chance. Association does not by itself prove causation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00590"
+  ],
+  "stem": "Children born in hospital are usually found to have a higher perinatal mortality rate than children born at home. This type of association is known as:",
+  "options": {
+   "A": "Direct association",
+   "B": "Indirect association",
+   "C": "One-to-one causal association",
+   "D": "Spurious association",
+   "E": "Temporal association"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "This is a spurious (non-causal) association: hospitals receive more high risk deliveries, so the higher death rate reflects the selection of cases, not harm from hospital delivery.",
+  "key_note": "One copy was not marked; the marked copy gives spurious association.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00054"
+  ],
+  "stem": "The combined effect of malnutrition and measles on the risk of mortality is an example of:",
+  "options": {
+   "A": "Spurious association",
+   "B": "Temporal association",
+   "C": "Effect modification",
+   "D": "Gradient of infection",
+   "E": "Halo effect"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Effect modification (interaction, synergism) means the effect of one factor differs by the level of another: measles is far more deadly in malnourished children than in well nourished ones.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00042"
+  ],
+  "stem": "A factor associated with both the exposure and the disease, distributed unequally in the study and control groups, and able to distort the results is:",
+  "options": {
+   "A": "Matching",
+   "B": "Confounding",
+   "C": "Randomization",
+   "D": "Blinding",
+   "E": "Berkesonian bias"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A confounder is associated with the exposure and independently with the disease, and if unequally distributed between groups it distorts the observed association. Matching and randomization are ways to control it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00081",
+   "C00345",
+   "C00891"
+  ],
+  "stem": "Confounding bias in a case control study can be removed by:",
+  "options": {
+   "A": "Double blinding",
+   "B": "Properly recalling events",
+   "C": "Matching",
+   "D": "Selecting a representative population",
+   "E": "Avoiding blinding"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Matching controls to cases for confounding variables such as age and sex removes their distorting effect; Excel's own MCQ key also gives matching. Blinding reduces observer bias, not confounding.",
+  "key_note": "One paper marked A (Double blinding) in bold; correct is C: matching controls confounding, blinding controls observer bias.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00058"
+  ],
+  "stem": "In an analytical study, matching is done to avoid:",
+  "options": {
+   "A": "Selection bias",
+   "B": "Recall bias",
+   "C": "Observer bias",
+   "D": "Hawthorne effect",
+   "E": "Measurement bias"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Matching is done during selection of controls so that cases and controls are comparable for factors such as age and sex; its real aim is to control confounding, and of these options it relates to selection of the study groups.",
+  "key_note": "Imperfect question: matching controls confounding, which is not an option; selection bias is the best of the options given.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00346",
+   "C00899"
+  ],
+  "stem": "Plastic surgeons designed a study to compare a new surgical procedure with the standard one. Which method should they employ to minimise bias in such a study?",
+  "options": {
+   "A": "Manipulation",
+   "B": "Pilot studies",
+   "C": "Preliminary test runs",
+   "D": "Randomization",
+   "E": "Triple blinding"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Randomization allocates participants to groups by chance, removing selection bias and balancing confounders, and is the best single method to minimise bias when comparing treatments.",
+  "key_note": "The source stem called it an observational study, but randomization implies an experimental design; stem reworded so the paper key D fits.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01162"
+  ],
+  "stem": "In the context of malaria, the Anopheles mosquito represents which component of the epidemiological triad?",
+  "options": {
+   "A": "Agent",
+   "B": "Host",
+   "C": "Environment",
+   "D": "Vector",
+   "E": "Fomite"
+  },
+  "answer": "C",
+  "explanation": "The triad has only three components: agent (Plasmodium), host (man) and environment. The vector is not a separate arm of the triad and is counted as part of the biological environment.",
+  "key_note": "Option D (Vector) is tempting but is not one of the three components of the triad; answer per standard teaching is Environment.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01607"
+  ],
+  "stem": "A 40 year old man weighing 75 kg came for a routine check-up. His serum cholesterol was 230 mg/dL and he was diagnosed as hypertensive. Raised serum cholesterol as a disease agent is classified as:",
+  "options": {
+   "A": "Physical",
+   "B": "Chemical",
+   "C": "Biological",
+   "D": "Nutritive",
+   "E": "Mechanical"
+  },
+  "answer": "B",
+  "explanation": "Agents produced inside the body, such as urea, ketones, bilirubin and serum cholesterol, are endogenous chemical agents. Nutrient agents refer to an excess or deficiency of dietary intake such as PEM or goitre.",
+  "key_note": "Stem lightly reworded to say what is being classified.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01613"
+  ],
+  "stem": "A man brought his child with fever, diarrhoea and abdominal pain. They live in an unhygienic small house near a factory area, and his three other children have had the same complaints off and on. Which component of the environment is most likely responsible?",
+  "options": {
+   "A": "Physical",
+   "B": "Chemical",
+   "C": "Social",
+   "D": "Psychological",
+   "E": "Occupational"
+  },
+  "answer": "A",
+  "explanation": "Housing, water supply, sanitation and waste disposal make up the physical environment; poor housing and sanitation lead to recurrent faeco-oral infection.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00903"
+  ],
+  "stem": "Risk factors are classified as modifiable and non-modifiable; preventive measures apply to modifiable factors. All of the following risk factors are modifiable EXCEPT:",
+  "options": {
+   "A": "Smoking",
+   "B": "Genetic",
+   "C": "Hypertension",
+   "D": "Obesity",
+   "E": "Inactivity"
+  },
+  "answer": "B",
+  "explanation": "Age, sex and genetic make-up cannot be changed. Smoking, hypertension, obesity and physical inactivity can all be modified.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01717"
+  ],
+  "stem": "The proportion of clinical cases resulting in severe clinical manifestations (including death) is the definition of:",
+  "options": {
+   "A": "Infectivity",
+   "B": "Pathogenicity",
+   "C": "Virulence",
+   "D": "Illness",
+   "E": "Disease"
+  },
+  "answer": "C",
+  "explanation": "Virulence measures severity: the proportion of clinical cases that become severe or fatal, and it is closely reflected by the case fatality rate. Pathogenicity is the proportion of infected persons who develop clinical disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01164"
+  ],
+  "stem": "The iceberg phenomenon of disease is most applicable to which of the following conditions?",
+  "options": {
+   "A": "Rabies",
+   "B": "Tetanus",
+   "C": "Hypertension",
+   "D": "Pancreatic cancer",
+   "E": "Measles"
+  },
+  "answer": "C",
+  "explanation": "Hypertension, diabetes and similar chronic diseases have a large hidden mass of undiagnosed cases beneath the few diagnosed ones. Rabies, tetanus and measles produce almost no subclinical cases, so nearly all cases are visible.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00950"
+  ],
+  "stem": "Prognosis is the prediction of:",
+  "options": {
+   "A": "Cause of illness",
+   "B": "Complication of disease",
+   "C": "Course of illness",
+   "D": "Onset of illness",
+   "E": "Outcome of illness"
+  },
+  "answer": "E",
+  "explanation": "Prognosis is the prediction of the probable outcome of a disease (recovery, disability or death). It covers the course too, but the outcome is what is being forecast, which is why both papers keyed it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01609"
+  ],
+  "stem": "A patient with severe diarrhoea and dehydration was given an intravenous infusion and discharged after 2 days. Two months later he returned with jaundice and was HBsAg positive, with no other history of exposure. This hepatitis infection may be labelled as:",
+  "options": {
+   "A": "Subclinical",
+   "B": "Idiopathic",
+   "C": "Opportunistic",
+   "D": "Cross infection",
+   "E": "Iatrogenic"
+  },
+  "answer": "E",
+  "explanation": "An infection caused by a medical procedure (here the IV infusion) is iatrogenic. Cross infection means spread from one patient to another in hospital, which is not the mechanism described.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00886"
+  ],
+  "stem": "A person will be labelled a carrier if he has the following elements EXCEPT:",
+  "options": {
+   "A": "Presence of the disease agent in the body",
+   "B": "Absence of recognisable symptoms and signs of disease",
+   "C": "Shedding of the disease agent in discharges or excretions",
+   "D": "May not have suffered the concerned disease",
+   "E": "Must have a recent history of the concerned disease"
+  },
+  "answer": "E",
+  "explanation": "The three elements of a carrier state are presence of the agent, absence of clinical illness and shedding of the agent. Healthy carriers never had overt disease, so a past history of the disease is not required.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00928"
+  ],
+  "stem": "'Typhoid Mary', who gave rise to more than 1300 cases in her lifetime, is a good example of a:",
+  "options": {
+   "A": "Convalescent carrier",
+   "B": "Incubatory carrier",
+   "C": "Chronic carrier",
+   "D": "Temporary carrier",
+   "E": "Contact carrier"
+  },
+  "answer": "C",
+  "explanation": "Chronic carriers excrete the agent for indefinite periods, often for years, as in typhoid (gall bladder) and hepatitis B. Typhoid Mary shed Salmonella Typhi for decades.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01469"
+  ],
+  "stem": "Gall bladder disease is associated with chronic carriage of which infection?",
+  "options": {
+   "A": "Typhoid fever",
+   "B": "Malaria",
+   "C": "Hepatitis B",
+   "D": "Amoebic dysentery",
+   "E": "Cholera"
+  },
+  "answer": "A",
+  "explanation": "In chronic typhoid carriers Salmonella Typhi persists in the gall bladder, especially with gallstones or chronic cholecystitis, and is shed in faeces for years.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00893"
+  ],
+  "stem": "The first case of a communicable disease introduced into the population being studied is called the:",
+  "options": {
+   "A": "Index case",
+   "B": "Primary case",
+   "C": "Secondary case",
+   "D": "Contact case",
+   "E": "Carrier"
+  },
+  "answer": "B",
+  "explanation": "The primary case is the first case actually introduced into the population. The index case is the first case to come to the investigator's attention and is not always the primary case.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01149"
+  ],
+  "stem": "During an epidemic investigation, the first case to come to the attention of the investigator is called the:",
+  "options": {
+   "A": "Index case",
+   "B": "Primary case",
+   "C": "Secondary case",
+   "D": "Carrier case",
+   "E": "Suspect case"
+  },
+  "answer": "A",
+  "explanation": "The index case is the first case identified or reported to the investigator. The primary case is the first case that actually occurred, which may be identified only later.",
+  "key_note": "Stem lightly reworded for clarity.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00688"
+  ],
+  "stem": "In infectious disease epidemiology, a secondary case means a case that is:",
+  "options": {
+   "A": "Second to be diagnosed in an epidemic",
+   "B": "Having less serious disease",
+   "C": "Infected from the primary case",
+   "D": "Of less importance in the study",
+   "E": "Studied at secondary level of care"
+  },
+  "answer": "C",
+  "explanation": "Secondary cases are those developing from contact with the primary case within the incubation period; they are the basis of the secondary attack rate.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00898"
+  ],
+  "stem": "A person, animal, object or substance from which an infectious agent passes or is disseminated to the host is called the:",
+  "options": {
+   "A": "Homologous reservoir",
+   "B": "Obligate host",
+   "C": "Reservoir",
+   "D": "Source",
+   "E": "Susceptible host"
+  },
+  "answer": "D",
+  "explanation": "Source of infection is where the agent passes directly to the host. Reservoir is where the agent normally lives and multiplies; the two may be the same (typhoid) or different (tetanus: reservoir soil).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00887"
+  ],
+  "stem": "Droplet infection is a direct mode of transmission and needs close proximity between case and host. The distance should be less than about:",
+  "options": {
+   "A": "60 cm",
+   "B": "75 cm",
+   "C": "80 cm",
+   "D": "90 cm",
+   "E": "85 cm"
+  },
+  "answer": "A",
+  "explanation": "Droplet spray is projected directly onto the conjunctiva, nose or mouth of a contact within about 30-60 cm. Beyond this the large droplets fall to the ground; droplet nuclei that travel further count as airborne (indirect) spread.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01530"
+  ],
+  "stem": "Rabies is not present in England, but if it were imported into the country it would be known as an:",
+  "options": {
+   "A": "Exotic disease",
+   "B": "Pandemic disease",
+   "C": "Sporadic disease",
+   "D": "Endemic disease",
+   "E": "Hypo-endemic disease"
+  },
+  "answer": "A",
+  "explanation": "Exotic diseases are those imported into a country in which they do not otherwise occur, for example rabies into the UK.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01163"
+  ],
+  "stem": "Which of the following statements is correct regarding disease control terminology?",
+  "options": {
+   "A": "Polio has been eradicated globally",
+   "B": "Eradication refers to reduction of disease incidence to zero in a defined geographical area",
+   "C": "Smallpox is the only human disease to have been successfully eradicated",
+   "D": "Elimination means reducing the prevalence of a disease to a negligible level",
+   "E": "Measles has been eradicated globally"
+  },
+  "answer": "C",
+  "explanation": "Eradication is permanent reduction of worldwide incidence to zero, achieved so far only for smallpox. Interruption of transmission in a defined area is elimination; wild polio and measles still circulate.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00985"
+  ],
+  "stem": "A continuous scrutiny of the factors that determine the occurrence and distribution of disease and other conditions of ill health in a community, to provide information on new and changing trends, is known as:",
+  "options": {
+   "A": "Monitoring",
+   "B": "Surveillance",
+   "C": "Disease control",
+   "D": "System analysis",
+   "E": "Evaluation"
+  },
+  "answer": "B",
+  "explanation": "Surveillance is continuous scrutiny of disease occurrence and its determinants, with information fed back for action. Monitoring is the routine checking of performance of an activity against plans.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01026"
+  ],
+  "stem": "Which one of the following is an example of a ratio?",
+  "options": {
+   "A": "Prevalence of diabetes in Saudi Arabia",
+   "B": "Crude birth rate",
+   "C": "Incidence of influenza in the Hajj season",
+   "D": "Number of men per 100 women",
+   "E": "Proportion of elderly in the population"
+  },
+  "answer": "D",
+  "explanation": "A ratio compares two separate quantities where the numerator is not part of the denominator, as in the sex ratio. Prevalence and proportions include the numerator in the denominator, and incidence and birth rates are rates.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00905"
+  ],
+  "stem": "Incidence is a very important epidemiological tool. It is the:",
+  "options": {
+   "A": "Calculation of the number of diseased",
+   "B": "Early detection of disease",
+   "C": "Estimation of the number of new cases",
+   "D": "Evaluation of preventive measures",
+   "E": "Identification of health problems"
+  },
+  "answer": "C",
+  "explanation": "Incidence is the number of new cases occurring in a defined population during a specified period. Prevalence counts all existing (old plus new) cases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01610"
+  ],
+  "stem": "A cross-sectional study at a medical college in 2006 measured the period prevalence of smoking among 105 students. Five were already smokers and 15 started smoking during 2006. The period prevalence for 2006 is:",
+  "options": {
+   "A": "22%",
+   "B": "19%",
+   "C": "15%",
+   "D": "11%",
+   "E": "10%"
+  },
+  "answer": "B",
+  "explanation": "Period prevalence counts existing plus new cases during the period: (5 + 15) / 105 x 100 = 19.0%.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01601"
+  ],
+  "stem": "In an epidemiological study the incidence of a disease in females is higher than in males, but the prevalence is equal in both. This indicates that:",
+  "options": {
+   "A": "Case fatality is higher in females",
+   "B": "Mortality in males is higher",
+   "C": "The disease is of shorter duration in males",
+   "D": "Females harbour the disease for a longer duration",
+   "E": "Males harbour the disease for a longer duration"
+  },
+  "answer": "E",
+  "explanation": "Prevalence = incidence x mean duration. If female incidence is higher but prevalence is equal, the mean duration of disease must be longer in males (shorter in females, whether from faster recovery or higher fatality).",
+  "key_note": "Paper key marked A (case fatality higher in females); that is only one possible reason, while E follows directly from P = I x D, so E is the best answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01547"
+  ],
+  "stem": "Which one of the following gives the strength of association between a suspected cause and a disease?",
+  "options": {
+   "A": "Prevalence of disease",
+   "B": "Case fatality rate",
+   "C": "Adjusted rate",
+   "D": "Incidence rate",
+   "E": "Disease index"
+  },
+  "answer": "D",
+  "explanation": "Strength of association is measured by relative risk, which is the ratio of incidence rates in exposed and unexposed groups, so incidence is the basic measure behind it. Prevalence is affected by duration and cannot measure risk.",
+  "key_note": "Flawed option set: relative risk, the true measure, is not offered; incidence rate is the best available answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00686"
+  ],
+  "stem": "The most important measure of mortality in acute communicable diseases is the:",
+  "options": {
+   "A": "Age specific death rate",
+   "B": "Case fatality rate",
+   "C": "Crude death rate",
+   "D": "Proportional mortality rate",
+   "E": "Standardised mortality rate"
+  },
+  "answer": "B",
+  "explanation": "Case fatality rate (deaths among cases of the disease) shows the killing power of an acute infection and is used mainly for acute communicable diseases.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01599",
+   "C01605"
+  ],
+  "stem": "If the number of deaths from tuberculosis is expressed in relation to the total mid-year population, it is the:",
+  "options": {
+   "A": "Case fatality rate",
+   "B": "Age specific death rate",
+   "C": "Proportionate mortality rate",
+   "D": "Crude death rate",
+   "E": "Cause specific death rate"
+  },
+  "answer": "E",
+  "explanation": "Cause specific death rate = deaths from a particular cause / mid-year population x 1000 (or 100,000). Case fatality uses cases as the denominator and proportionate mortality uses total deaths.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01618"
+  ],
+  "stem": "A cement industry is suspected of having more deaths among its workers than expected. The measure used to assess whether mortality in this industrial group is higher than expected is the:",
+  "options": {
+   "A": "Age specific death rate",
+   "B": "Standardised mortality ratio",
+   "C": "Cause specific death rate",
+   "D": "Proportionate mortality",
+   "E": "Case fatality rate"
+  },
+  "answer": "B",
+  "explanation": "SMR = observed deaths / expected deaths x 100 (expected from standard population rates); a value above 100 means excess mortality. It is the classic measure for occupational groups.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01510"
+  ],
+  "stem": "In which of the following diseases would determining the secondary attack rate be appropriate?",
+  "options": {
+   "A": "Lung cancer",
+   "B": "Diabetes",
+   "C": "Coronary heart disease",
+   "D": "Protein energy malnutrition",
+   "E": "Measles"
+  },
+  "answer": "E",
+  "explanation": "Secondary attack rate measures spread of an infectious disease from a primary case to susceptible contacts within one incubation period, so it applies only to communicable diseases like measles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01486"
+  ],
+  "stem": "An epidemic means that the cases of a disease are:",
+  "options": {
+   "A": "Seasonal",
+   "B": "Constant",
+   "C": "Absent",
+   "D": "Secular",
+   "E": "Excessive"
+  },
+  "answer": "E",
+  "explanation": "An epidemic is the occurrence of a disease clearly in excess of normal expectancy in a community or region. A constant presence is endemic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01020",
+   "C01594"
+  ],
+  "stem": "Influenza pandemics occur at intervals of about 7-10 years. This kind of time distribution of disease is called:",
+  "options": {
+   "A": "Secular trend",
+   "B": "Short time fluctuation",
+   "C": "Cyclical trend",
+   "D": "Seasonal trend",
+   "E": "Endemicity"
+  },
+  "answer": "C",
+  "explanation": "Recurrence of a disease in cycles of days to years (measles every 2-3 years, influenza pandemics every 7-10 years) is a cyclic trend, due to build-up of susceptibles. Secular trend is a progressive change over decades.",
+  "key_note": "Paper key marked A (Secular trend); correct is C: the book gives influenza pandemics every 7-10 years as its example of a cyclic trend. Stem start was cut off in the source and completed by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01615"
+  ],
+  "stem": "Mortality from tuberculosis in England showed a steady fall from 1855 to 1965 and thereafter a gradual rise in incidence. This type of time trend in disease occurrence is termed a:",
+  "options": {
+   "A": "Epidemic trend",
+   "B": "Cyclical trend",
+   "C": "Seasonal trend",
+   "D": "Secular trend",
+   "E": "Pandemic trend"
+  },
+  "answer": "D",
+  "explanation": "Secular trends are progressive changes in disease occurrence over long periods, years or decades, such as the long decline in tuberculosis mortality.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01148"
+  ],
+  "stem": "In an epidemic curve, a single sharp peak usually indicates a:",
+  "options": {
+   "A": "Point source epidemic",
+   "B": "Propagated epidemic",
+   "C": "Mixed epidemic",
+   "D": "Cyclic trend",
+   "E": "Seasonal variation"
+  },
+  "answer": "A",
+  "explanation": "A single exposure of a group at one time gives cases within one incubation period, so the curve rises and falls sharply with one peak. Propagated epidemics show successive, progressively taller peaks.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01602"
+  ],
+  "stem": "The Bhopal gas tragedy is an example of a:",
+  "options": {
+   "A": "Slow epidemic",
+   "B": "Continuous epidemic",
+   "C": "Point source epidemic",
+   "D": "Propagated epidemic",
+   "E": "Accident which did not warrant an emergency"
+  },
+  "answer": "C",
+  "explanation": "Bhopal (methyl isocyanate leak, 1984) was a single brief exposure of many people to one source, the classic point source epidemic, like Chernobyl.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00992"
+  ],
+  "stem": "Ten days after a measles case appeared in a city, several elementary school children became symptomatic. Subsequently additional cases were found among friends and families of the infected students. This epidemic is known as:",
+  "options": {
+   "A": "Point source",
+   "B": "Propagative",
+   "C": "Common source",
+   "D": "Vector borne",
+   "E": "Sporadic"
+  },
+  "answer": "B",
+  "explanation": "Person-to-person spread through successive generations of cases separated by the incubation period gives a propagated epidemic, typical of measles.",
+  "key_note": "Stem lightly reworded for clarity.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01325"
+  ],
+  "stem": "A community reports increasing typhoid cases each week for over a month, mostly among people with close social contact. The epidemic curve shows a progressive rise in cases over time. What type of epidemic is this?",
+  "options": {
+   "A": "Point source epidemic",
+   "B": "Common continuous source epidemic",
+   "C": "Propagated epidemic",
+   "D": "Sporadic cluster",
+   "E": "Mixed outbreak"
+  },
+  "answer": "C",
+  "explanation": "Person-to-person spread with a progressive rise over several incubation periods indicates a propagated epidemic. A continuous common source gives a plateau and a point source gives one sharp peak.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00892#U01029"
+  ],
+  "stem": "Which of the following studies is NOT included among analytical epidemiological studies?",
+  "options": {
+   "A": "Historical cohort study",
+   "B": "Cohort study",
+   "C": "Case control study",
+   "D": "Cross-sectional study",
+   "E": "Experimental study"
+  },
+  "answer": "E",
+  "explanation": "Analytical (observational) studies include ecological, cross-sectional, case control and cohort (including historical cohort) studies. Experimental studies form a separate category because the investigator intervenes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00892#U02028"
+  ],
+  "stem": "Which one of the following is NOT an analytical epidemiological study?",
+  "options": {
+   "A": "Historical cohort study",
+   "B": "Cohort study",
+   "C": "Case control study",
+   "D": "Case report",
+   "E": "Experimental study"
+  },
+  "answer": "D",
+  "explanation": "A case report is a descriptive study of a single patient and tests no hypothesis. Experimental studies are classed separately from observational analytical studies but do test hypotheses, so case report is the best answer.",
+  "key_note": "Option set differs from the other version of this question (case report present), so the paper key D is kept; strictly experimental studies are also a separate category.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00991"
+  ],
+  "stem": "Study of the time, place and person distribution of health related events is carried out through which study design?",
+  "options": {
+   "A": "Descriptive studies",
+   "B": "Experimental studies",
+   "C": "Analytical studies",
+   "D": "Clinical studies",
+   "E": "Cohort studies"
+  },
+  "answer": "A",
+  "explanation": "Describing disease by time, place and person is the primary purpose of descriptive epidemiology.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00897"
+  ],
+  "stem": "The end result of a descriptive study is the:",
+  "options": {
+   "A": "Odds ratio",
+   "B": "Relative risk",
+   "C": "Hypothesis",
+   "D": "Incidence",
+   "E": "Prevalence"
+  },
+  "answer": "C",
+  "explanation": "Descriptive studies describe disease distribution and end by formulating an aetiological hypothesis, which analytical studies then test.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01595"
+  ],
+  "stem": "If the age incidence curve of leukaemia shows two peaks, it is suggestive of bimodality. Bimodality usually signifies:",
+  "options": {
+   "A": "Non-homogeneity",
+   "B": "Cluster sampling",
+   "C": "Large number of observations",
+   "D": "Accuracy",
+   "E": "Short duration of disease"
+  },
+  "answer": "A",
+  "explanation": "Two peaks suggest the cases come from two different groups or different causal factors (non-homogeneity), as in Hodgkin's disease and leukaemia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01597"
+  ],
+  "stem": "Health statistics showed that sales of anti-asthma drugs were higher in countries where asthma deaths were higher. This association may prove wrong when individual based study designs are conducted. This is an example of:",
+  "options": {
+   "A": "Ecological fallacy",
+   "B": "Berksonian bias",
+   "C": "Indirect association",
+   "D": "Temporal association",
+   "E": "Specific association"
+  },
+  "answer": "A",
+  "explanation": "An association seen with group (country level) data that does not hold for individuals is the ecological fallacy. Berksonian bias arises from differing hospital admission rates.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01704"
+  ],
+  "stem": "Which of the following statements is true about cross-sectional studies?",
+  "options": {
+   "A": "Based on multiple examinations over an extended period of time",
+   "B": "More useful for chronic diseases",
+   "C": "Provide information about the natural history of disease",
+   "D": "Provide the incidence of disease",
+   "E": "Best design to establish temporal sequence"
+  },
+  "answer": "B",
+  "explanation": "A cross-sectional study is a single snapshot that measures prevalence, so it suits chronic diseases of long duration. It gives no incidence, natural history or temporal sequence.",
+  "key_note": "Options D and E written by reviewer; the source had three options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01603"
+  ],
+  "stem": "Residents of three villages with three different types of water supply were asked to take part in a study to identify cholera carriers, because several cholera deaths had occurred recently. Virtually everyone was examined, and the proportion of carriers in each village was computed and compared. This study is a:",
+  "options": {
+   "A": "Cross-sectional study",
+   "B": "Case-control study",
+   "C": "Concurrent cohort study",
+   "D": "Non-concurrent cohort study",
+   "E": "Retrospective cohort study"
+  },
+  "answer": "A",
+  "explanation": "Everyone was examined once at a single point in time and the proportion (prevalence) of carriers compared, which is a cross-sectional study. There was no selection by disease status (case control) and no follow-up (cohort).",
+  "key_note": "One paper key marked B (Case-control study); correct is A because the whole population was examined once and prevalence compared.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00888"
+  ],
+  "stem": "All of the following are attributes of a case control study EXCEPT:",
+  "options": {
+   "A": "Ethical problems are minimal",
+   "B": "It is best for rare diseases",
+   "C": "It requires few subjects",
+   "D": "It is very expensive",
+   "E": "Recall bias"
+  },
+  "answer": "D",
+  "explanation": "Case control studies are relatively quick, cheap, need few subjects, suit rare diseases and raise few ethical issues; recall bias is a known drawback.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01515"
+  ],
+  "stem": "Which statement about a case control study is correct?",
+  "options": {
+   "A": "Both exposure and outcome have occurred before the start of the study",
+   "B": "It is a costly study",
+   "C": "The study proceeds from cause to effect",
+   "D": "Usually no control group is required",
+   "E": "Incidence rate is found in the study"
+  },
+  "answer": "A",
+  "explanation": "In a case control study both exposure and disease have already occurred; the study proceeds backwards from effect to cause. It is cheap, needs controls and cannot give incidence.",
+  "key_note": "Stem lightly reworded into a question.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00989"
+  ],
+  "stem": "A study is conducted on hypertension. The disease status may alter the likelihood that the sufferer recalls an exposure. This recall bias is a problem mainly in which type of study?",
+  "options": {
+   "A": "Cohort",
+   "B": "Case control",
+   "C": "Experimental",
+   "D": "Case report",
+   "E": "Randomised controlled trial"
+  },
+  "answer": "B",
+  "explanation": "Case control studies collect exposure history after the disease has occurred, so cases and controls may recall past exposures differently. Cohort and experimental studies record exposure before the outcome.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01150"
+  ],
+  "stem": "The best study design for investigating a food poisoning outbreak is:",
+  "options": {
+   "A": "Case-control study",
+   "B": "Cohort study",
+   "C": "Cross-sectional study",
+   "D": "Experimental study",
+   "E": "Ecological study"
+  },
+  "answer": "A",
+  "explanation": "In an acute outbreak, comparing food histories of ill persons and well controls is quick and efficient. A retrospective cohort can be used when the whole exposed group (for example a party list) is known.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01706"
+  ],
+  "stem": "In epidemiological studies, the important criterion for the control group is that:",
+  "options": {
+   "A": "It is age and socioeconomic status matched",
+   "B": "It is equal in number to the cases",
+   "C": "The factor to be studied should be absent",
+   "D": "It is selected only from hospital patients",
+   "E": "It is exposed to the suspected factor"
+  },
+  "answer": "C",
+  "explanation": "Controls must be free of the disease (or factor) under study but otherwise as similar to cases as possible. Matching and equal numbers are desirable but not essential.",
+  "key_note": "Options D and E written by reviewer; the source had three options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01516"
+  ],
+  "stem": "In case control studies, the cross product of data in a 2 x 2 contingency table (ad/bc) is known as the:",
+  "options": {
+   "A": "Odds ratio",
+   "B": "Relative risk",
+   "C": "Risk difference",
+   "D": "Risk ratio",
+   "E": "Attributable risk"
+  },
+  "answer": "A",
+  "explanation": "The odds ratio is the cross-product ratio ad/bc of the 2 x 2 table. Relative risk (risk ratio) needs incidence, which a case control study cannot give.",
+  "key_note": "One source marked B (Relative risk); correct is A: the cross-product ratio is the odds ratio.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01489"
+  ],
+  "stem": "Which of the following, in case control studies, ascertains whether there is an association between exposure status and occurrence of disease?",
+  "options": {
+   "A": "Attributable risk",
+   "B": "Odds ratio",
+   "C": "Prevalence",
+   "D": "Relative risk",
+   "E": "Correlation"
+  },
+  "answer": "B",
+  "explanation": "Analysis of a case control study compares exposure rates in cases and controls and estimates the disease risk associated with exposure by the odds ratio.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01600"
+  ],
+  "stem": "In a study of 500 cases of a disease and 500 controls, the suspected aetiological factor is found in 400 cases and 100 controls. The absolute risk (incidence) of disease in persons with the factor is:",
+  "options": {
+   "A": "80%",
+   "B": "40%",
+   "C": "16%",
+   "D": "20%",
+   "E": "Cannot be computed from the data given"
+  },
+  "answer": "E",
+  "explanation": "This is a case control study, so incidence (absolute risk) cannot be calculated. Only the odds ratio can: (400 x 400) / (100 x 100) = 16, which is why 16% is a trap.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00896"
+  ],
+  "stem": "The basic steps of a cohort study are:",
+  "options": {
+   "A": "Selection of study and comparison groups; matching; obtaining data on exposure; analysis",
+   "B": "Selection of study and comparison groups; matching; measurement of exposure; analysis",
+   "C": "Selection of cases and controls; matching; measurement of exposure; analysis",
+   "D": "Selection of study and comparison groups; obtaining data; follow-up; analysis",
+   "E": "Selection of study and comparison groups; matching; obtaining data on exposure; interpretation"
+  },
+  "answer": "D",
+  "explanation": "Cohort study steps: select study subjects and comparison groups, obtain data on exposure, follow up for the outcome, then analyse. Follow-up is the defining step; matching belongs to case control studies.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01650"
+  ],
+  "stem": "Researchers investigating health effects of a nuclear power plant accident followed employees, classified them by their exposure to ionising radiation and ascertained outcomes after 10 years. Which study design is this?",
+  "options": {
+   "A": "Cross-sectional",
+   "B": "Case control",
+   "C": "Cohort",
+   "D": "Randomised controlled trial",
+   "E": "Case cohort"
+  },
+  "answer": "C",
+  "explanation": "Grouping people by exposure and following them forward for outcomes is a cohort study.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01514"
+  ],
+  "stem": "Regarding cohort studies, which statement is correct?",
+  "options": {
+   "A": "Selection of a comparison group is quite easy",
+   "B": "The study itself may alter people's behaviour",
+   "C": "It involves a small number of people",
+   "D": "It usually takes a short time to complete",
+   "E": "It is a type of experimental study"
+  },
+  "answer": "B",
+  "explanation": "Being observed over a long period may make participants change their behaviour (Hawthorne effect), a known drawback of cohort studies. They are large, long, observational and finding comparable comparison groups is difficult.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01705"
+  ],
+  "stem": "A study conducted on babies born between 1st January 1970 and 31st December 1970 would be:",
+  "options": {
+   "A": "Retrospective",
+   "B": "Case control",
+   "C": "Cohort study",
+   "D": "Cross-sectional study",
+   "E": "Experimental study"
+  },
+  "answer": "A",
+  "explanation": "The book keys this as retrospective: the study looks back at a group whose births (and exposures) have already occurred, i.e. a historical cohort study.",
+  "key_note": "Options D and E written by reviewer; the source had three options. Answer follows the Excel Community Medicine key; a birth cohort could also be argued.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01513"
+  ],
+  "stem": "Experimental epidemiology deals with:",
+  "options": {
+   "A": "Epidemics",
+   "B": "Intervention",
+   "C": "Screening of disease",
+   "D": "Early treatment",
+   "E": "Disease limitation"
+  },
+  "answer": "B",
+  "explanation": "In experimental studies the investigator deliberately intervenes (manipulates exposure) and measures the effect.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00901"
+  ],
+  "stem": "An experimental study is similar in approach to a cohort study EXCEPT that it:",
+  "options": {
+   "A": "Requires a large sample size",
+   "B": "Is a forward-looking study",
+   "C": "Requires a control group",
+   "D": "Is expensive",
+   "E": "Involves an intervention"
+  },
+  "answer": "E",
+  "explanation": "Both designs are prospective, large, costly and use comparison groups, but in an experimental study the investigator deliberately applies the intervention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00902"
+  ],
+  "stem": "Of the following steps of an experimental study, the most important step, called its 'heart', is:",
+  "options": {
+   "A": "Selection of reference and experimental populations",
+   "B": "Randomisation",
+   "C": "Manipulation or intervention",
+   "D": "Follow up",
+   "E": "Assessment of outcome"
+  },
+  "answer": "B",
+  "explanation": "Randomisation is the heart of a controlled trial: it eliminates selection bias and makes study and control groups comparable for known and unknown factors.",
+  "key_note": "One paper key marked Manipulation or intervention; correct is Randomisation, which the book calls the heart of a controlled trial.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00679"
+  ],
+  "stem": "The method of concealing knowledge of treatment assignments in clinical trials is known as:",
+  "options": {
+   "A": "Matching",
+   "B": "Validity",
+   "C": "Reliability",
+   "D": "Randomisation",
+   "E": "Blinding"
+  },
+  "answer": "E",
+  "explanation": "Blinding keeps participants, observers or analysts unaware of group allocation so that outcome assessment is not biased.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01666"
+  ],
+  "stem": "Epidemiological measures of effect assess the ______ between an exposure and an outcome.",
+  "options": {
+   "A": "Strength of the causal mechanism",
+   "B": "Strength of reversibility",
+   "C": "Strength of the association",
+   "D": "Strength of a confounding factor",
+   "E": "Strength of correlation"
+  },
+  "answer": "C",
+  "explanation": "Measures of effect such as relative risk, odds ratio and attributable risk quantify the strength of the association between exposure and outcome.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01627"
+  ],
+  "stem": "Smokers have a risk of lung cancer four times that of non-smokers. If smoking is causally associated, this characteristic shows:",
+  "options": {
+   "A": "Specificity",
+   "B": "Strength of association",
+   "C": "Coherence",
+   "D": "Consistency",
+   "E": "Temporal sequence"
+  },
+  "answer": "B",
+  "explanation": "A relative risk of 4 reflects the strength of association: the larger the relative risk, the stronger the case for causation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01467"
+  ],
+  "stem": "In the mid nineteenth century an epidemiologist suggested that cholera was caused by drinking water containing an invisible agent. This type of association gives:",
+  "options": {
+   "A": "Biological plausibility",
+   "B": "Consistency",
+   "C": "Gradient",
+   "D": "Specificity",
+   "E": "Temporal sequence"
+  },
+  "answer": "A",
+  "explanation": "Proposing a credible biological mechanism (an agent in water causing cholera, John Snow) is the criterion of biological plausibility.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00894"
+  ],
+  "stem": "The amount of disease that might be eliminated if the risk factor under study could be controlled is indicated by the:",
+  "options": {
+   "A": "Odds ratio",
+   "B": "Cross product ratio",
+   "C": "Relative risk",
+   "D": "Attributable risk",
+   "E": "Population risk"
+  },
+  "answer": "D",
+  "explanation": "Attributable risk (incidence in exposed minus incidence in unexposed) shows how much disease is due to the exposure and could be prevented by removing it. Relative risk shows strength of association.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01549"
+  ],
+  "stem": "The difference in incidence rate of a disease between the exposed group and the non-exposed group is the:",
+  "options": {
+   "A": "Attributable fraction",
+   "B": "Relative risk",
+   "C": "Attributable risk",
+   "D": "Prevalence rate",
+   "E": "Odds ratio"
+  },
+  "answer": "C",
+  "explanation": "Attributable risk (risk difference) = incidence among exposed minus incidence among non-exposed. Relative risk is their ratio.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00987"
+  ],
+  "stem": "While investigating a point source epidemic, it was found that 120 teenagers ate five different food items at a birthday party. Relative risk was calculated for each item, and it was concluded that fried fish was not responsible. Which of the following could be the relative risk for fried fish?",
+  "options": {
+   "A": "1.0",
+   "B": "1.7",
+   "C": "2.7",
+   "D": "3.7",
+   "E": "4.7"
+  },
+  "answer": "A",
+  "explanation": "A relative risk of 1 means the attack rate is the same in those who ate and did not eat the item, i.e. no association. Any value above 1 (such as 1.7) implies increased risk.",
+  "key_note": "Paper key marked B (1.7); correct is A: a relative risk of 1.0 indicates no association.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01260"
+  ],
+  "stem": "A study consistently overestimates blood pressure because the sphygmomanometer was not calibrated. This error, which follows a pattern and affects all measurements in the same direction, is best described as:",
+  "options": {
+   "A": "Chance",
+   "B": "Random error",
+   "C": "Bias",
+   "D": "Confounding",
+   "E": "Effect modification"
+  },
+  "answer": "C",
+  "explanation": "Bias is systematic error that pushes results consistently in one direction and reduces accuracy (here measurement bias from a faulty instrument). Random error varies unpredictably.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00678",
+   "C01673"
+  ],
+  "stem": "A confounding variable is associated with both the exposure and the disease. In a study, such a variable would be responsible for:",
+  "options": {
+   "A": "Spurious association",
+   "B": "Temporal association",
+   "C": "Causal association",
+   "D": "Direct association",
+   "E": "Indirect association"
+  },
+  "answer": "E",
+  "explanation": "An indirect association is a statistical association between a factor and a disease produced by a third common factor, the confounder. Spurious association arises from bias, such as selection bias.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01291"
+  ],
+  "stem": "Researchers note a correlation between screen time and childhood obesity, but analysis shows that sedentary behaviour, rather than screen time itself, is the actual risk factor. This is an example of:",
+  "options": {
+   "A": "Causal association",
+   "B": "Direct association",
+   "C": "Non-causal association",
+   "D": "Indirect association",
+   "E": "Spurious association"
+  },
+  "answer": "D",
+  "explanation": "Screen time is linked to obesity only through a third, common factor (sedentary behaviour), which is an indirect association.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01027"
+  ],
+  "stem": "Coffee consumption has been wrongly associated with a higher risk of ischaemic heart disease, because people who drink coffee are usually heavy smokers. In this association, smoking is which type of variable?",
+  "options": {
+   "A": "Dependent",
+   "B": "Confounding",
+   "C": "Categorical",
+   "D": "Continuous",
+   "E": "Independent"
+  },
+  "answer": "B",
+  "explanation": "Smoking is linked both to coffee drinking (exposure) and to heart disease (outcome), so it confounds the apparent coffee-disease association.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Stem cut off at the scan edge and completed by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01511"
+  ],
+  "stem": "The basic tool of measurement in epidemiology is:",
+  "options": {
+   "A": "Mean",
+   "B": "Rate",
+   "C": "Range",
+   "D": "Standard deviation",
+   "E": "Mean deviation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Epidemiology measures disease frequency mainly by rates (with ratios and proportions), which relate events to the population at risk.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01611"
+  ],
+  "stem": "In a village of population 10,000, 250 cases of hepatitis B were present in the month of July. The prevalence of hepatitis B per thousand population is:",
+  "options": {
+   "A": "20",
+   "B": "25",
+   "C": "30",
+   "D": "50",
+   "E": "100"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Prevalence = cases / population x 1000 = 250 / 10,000 x 1000 = 25 per 1000.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01649"
+  ],
+  "stem": "John Snow's investigation of cholera is considered a model for epidemiological field investigations because it included a:",
+  "options": {
+   "A": "Heat map",
+   "B": "Pie chart",
+   "C": "Spot map",
+   "D": "Bar graph",
+   "E": "Pictogram"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Snow plotted cholera deaths on a spot map of Soho (1854), which pointed to the Broad Street pump as the source.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00303"
+  ],
+  "stem": "The process of allocating study participants to two or more intervention groups in a clinical trial, so that each participant has an equal chance of being in either group, is called:",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Randomisation",
+   "C": "Respondent driven sampling",
+   "D": "Intervention",
+   "E": "Stratification"
+  },
+  "answer": "B",
+  "explanation": "Randomisation allocates participants to groups by chance, removing selection bias and balancing known and unknown confounders. Random sampling selects who enters the study; randomisation decides which group they join.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00308"
+  ],
+  "stem": "Which study type provides the most scientifically valid evidence out of the following?",
+  "options": {
+   "A": "Systematic review",
+   "B": "Randomised controlled trial",
+   "C": "Meta-analysis",
+   "D": "Narrative review",
+   "E": "Case control study"
+  },
+  "answer": "C",
+  "explanation": "Meta-analysis statistically pools results of several good studies and sits at the top of the evidence hierarchy, above single RCTs and case control studies.",
+  "key_note": "Systematic reviews also sit at the top of the hierarchy; meta-analysis is the expected answer as the quantitative pooling of studies.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00305"
+  ],
+  "stem": "To identify the risk factors for gender-based violence, which of the following is the most appropriate study design?",
+  "options": {
+   "A": "Cohort",
+   "B": "Quasi-experimental",
+   "C": "Case control",
+   "D": "Randomised controlled trial",
+   "E": "Focus group discussion"
+  },
+  "answer": "C",
+  "explanation": "A case control study compares past exposures of cases and controls and can examine many risk factors at once; it is quick and suits outcomes that cannot ethically be assigned.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00299"
+  ],
+  "stem": "Cohort studies are also known as:",
+  "options": {
+   "A": "Retrospective studies",
+   "B": "Recall studies",
+   "C": "Longitudinal studies",
+   "D": "Homologous studies",
+   "E": "Prevalence studies"
+  },
+  "answer": "C",
+  "explanation": "Cohort studies follow people forward from exposure to outcome over time, so they are also called longitudinal, prospective or incidence studies. Prevalence studies are cross-sectional.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00825"
+  ],
+  "stem": "A trial is planned so that the participants, the investigator and the person analysing the data are all unaware of group allocation (study or control). This is called:",
+  "options": {
+   "A": "Double blinding",
+   "B": "Single blinding",
+   "C": "Triple blinding",
+   "D": "All of the above",
+   "E": "None of the above"
+  },
+  "answer": "C",
+  "explanation": "Single blinding hides allocation from participants, double blinding also from the investigator, and triple blinding also from the person analysing the data.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00312"
+  ],
+  "stem": "When information about the past is gathered from study participants, the most common type of bias encountered is:",
+  "options": {
+   "A": "Instrument bias",
+   "B": "Observer bias",
+   "C": "Recall bias",
+   "D": "Berksonian bias",
+   "E": "Confounding"
+  },
+  "answer": "C",
+  "explanation": "Participants remember past exposures inaccurately or selectively (cases often remember more than controls), which is recall (memory) bias, typical of case control studies.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01619"
+  ],
+  "stem": "A hospital's annual report shows 200 cases of myocardial infarction, 35 of cholecystitis, 105 of pneumonia and 350 of acute gastroenteritis. These results cannot be generalised to the total population of the town on account of:",
+  "options": {
+   "A": "Confounding bias",
+   "B": "Memory bias",
+   "C": "Selection bias",
+   "D": "Berksonian bias",
+   "E": "Interviewer bias"
+  },
+  "answer": "D",
+  "explanation": "Hospital patients differ from the general population because of different admission rates for different diseases; this hospital-based selection bias is Berksonian (Berkson's) bias.",
+  "key_note": "Berkson's bias is a special type of selection bias (C), but D is the more specific expected answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00314"
+  ],
+  "stem": "A study was conducted to identify coffee drinking as a potential risk factor for pancreatic cancer. Which of the following subject characteristics is most likely to act as a confounder?",
+  "options": {
+   "A": "Type of coffee",
+   "B": "Smoking",
+   "C": "Oral hygiene",
+   "D": "Diabetes",
+   "E": "Sedentary lifestyle"
+  },
+  "answer": "B",
+  "explanation": "Smoking is associated with coffee drinking and is an independent risk factor for pancreatic cancer, so it can distort the coffee and cancer association; this is the classic confounder example.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00337"
+  ],
+  "stem": "Noman was diagnosed with measles. Later his brother Akbar and two younger sisters were also infected. How would you label Akbar?",
+  "options": {
+   "A": "Convalescent case",
+   "B": "Index case",
+   "C": "Primary case",
+   "D": "Secondary case",
+   "E": "Tertiary case"
+  },
+  "answer": "D",
+  "explanation": "Noman is the primary (and index) case; those who catch the infection from the primary case within one incubation period are secondary cases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01598",
+   "C01723"
+  ],
+  "stem": "When the number of educated females is expressed as a percentage of the total females present in a village, it is known as a:",
+  "options": {
+   "A": "Proportion",
+   "B": "Rate",
+   "C": "Ratio",
+   "D": "Frequency",
+   "E": "Cumulative frequency"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "In a proportion the numerator is part of the denominator (educated females out of all females); a ratio compares two separate quantities and a rate includes time.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01604"
+  ],
+  "stem": "In a village of 1 lakh population, among 20,000 people exposed to smoking 200 developed cancer, and among 40,000 unexposed people 40 developed cancer. The relative risk of smoking for cancer is:",
+  "options": {
+   "A": "20",
+   "B": "10",
+   "C": "5",
+   "D": "15",
+   "E": "25"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Incidence in exposed = 200 / 20,000 = 10 per 1000; in unexposed = 40 / 40,000 = 1 per 1000; RR = 10 / 1 = 10.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01616"
+  ],
+  "stem": "A survey in the 1960s concluded that asthma deaths increased with increased use of pressurized aerosol bronchodilators, although the deaths were really due to the greater severity of disease in those using them. This association is:",
+  "options": {
+   "A": "Spurious",
+   "B": "Temporal",
+   "C": "Indirect",
+   "D": "Consistency",
+   "E": "Coherence"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The association is not real: sicker patients both used more inhalers and died more, just as hospital births show higher perinatal mortality than home births because hospitals attract high-risk women.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00342"
+  ],
+  "stem": "A study was planned so that the participants were not aware of group allocation (control or study), while the observer and the analyst were aware of it. This is an example of:",
+  "options": {
+   "A": "Double blinding",
+   "B": "Randomization",
+   "C": "Single blinding",
+   "D": "Triangulation",
+   "E": "Triple blinding"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Only the participant is blind, so it is single blinding; double blinding also hides allocation from the investigator, and triple blinding from the analyst as well.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01608"
+  ],
+  "stem": "Acute haemorrhagic conjunctivitis affected a large proportion of the population over a wide geographic area, across many countries, in 1971 and 1981. This spread of disease is called:",
+  "options": {
+   "A": "Epidemic",
+   "B": "Sporadic",
+   "C": "Pandemic",
+   "D": "Endemic",
+   "E": "Opportunistic"
+  },
+  "answer": "C",
+  "explanation": "A pandemic is an epidemic spreading over a wide area, usually several countries or continents, affecting a large proportion of the population. Acute haemorrhagic conjunctivitis in 1971 and 1981 is a classic textbook example.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01628"
+  ],
+  "stem": "During a cholera epidemic, a doctor visits the affected village. On the first day he identifies the first patient, Raheem, as suffering from cholera. In his report he labels him as the:",
+  "options": {
+   "A": "Primary case",
+   "B": "Secondary case",
+   "C": "Index case",
+   "D": "Carrier",
+   "E": "Reservoir"
+  },
+  "answer": "C",
+  "explanation": "The index case is the first case to come to the attention of the investigator. The primary case is the first case of the disease in the community, which may not be the one first detected.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00335"
+  ],
+  "stem": "The Framingham Study follows a group of individuals over time to determine the natural history of certain diseases and identify factors that explain their development. Such a study design is labelled as:",
+  "options": {
+   "A": "Case control study",
+   "B": "Cross-sectional study",
+   "C": "Cohort study",
+   "D": "Randomised trial",
+   "E": "Non-randomised trial"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Framingham is the classic prospective cohort study, following a defined population forward in time to measure incidence of heart disease in relation to risk factors.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00326"
+  ],
+  "stem": "Ten cases of food poisoning were reported in a hospital: two developed mild gastrointestinal symptoms, four developed moderate dehydration but recovered and two died. Which characteristic of the organism determines the severest form of the disease?",
+  "options": {
+   "A": "Infectivity",
+   "B": "Communicability",
+   "C": "Virulence",
+   "D": "Pathogenicity",
+   "E": "Resistibility"
+  },
+  "answer": "C",
+  "explanation": "Virulence is the ability to cause severe disease or death, measured by case fatality. Pathogenicity is the ability to cause clinical disease at all, and infectivity is the ability to infect.",
+  "key_note": "",
+  "figure": ""
+ }
+]

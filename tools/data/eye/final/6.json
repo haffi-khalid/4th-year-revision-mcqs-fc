@@ -1,0 +1,1158 @@
+[
+ {
+  "cids": [
+   "C00082",
+   "C00408",
+   "C00602"
+  ],
+  "stem": "Which gland is primarily responsible for producing the aqueous layer of the tear film?",
+  "options": {
+   "A": "Meibomian gland",
+   "B": "Lacrimal gland",
+   "C": "Gland of Moll",
+   "D": "Crypts of Henle",
+   "E": "Gland of Zeiss"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The aqueous layer is secreted by the main lacrimal gland, helped by the accessory glands of Krause and Wolfring. Meibomian and Zeis glands give the lipid layer, and goblet cells with the crypts of Henle and glands of Manz give mucin.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00856"
+  ],
+  "stem": "The accessory lacrimal glands are called:",
+  "options": {
+   "A": "Glands of Zeis",
+   "B": "Glands of Krause",
+   "C": "Glands of Moll",
+   "D": "Orbital gland",
+   "E": "Lacrimal gland"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The accessory lacrimal glands are the glands of Krause (in the conjunctival fornices) and Wolfring (at the borders of the tarsal plates). Zeis and Moll are sebaceous and sweat glands of the lid margin.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00918"
+  ],
+  "stem": "Which gland does NOT contribute to the aqueous layer of the tear film?",
+  "options": {
+   "A": "Glands of Krause",
+   "B": "Glands of Wolfring",
+   "C": "Accessory lacrimal glands",
+   "D": "Main lacrimal gland",
+   "E": "Meibomian gland"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Meibomian glands secrete the outer lipid layer that slows evaporation. The main lacrimal gland and the accessory glands of Krause and Wolfring produce the aqueous layer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00621",
+   "C00834"
+  ],
+  "stem": "The lipid layer of the tear film is mainly secreted by which glands?",
+  "options": {
+   "A": "Glands of Manz",
+   "B": "Glands of Krause",
+   "C": "Crypts of Henle",
+   "D": "Meibomian glands",
+   "E": "Lacrimal glands"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The meibomian glands are the main source of the oily outer layer, with a minor contribution from the glands of Zeis. Manz and Henle produce mucin, while Krause and the lacrimal gland produce aqueous tears.",
+  "key_note": "Option list taken from one paper version; another version had Glands of Zeis and Moll as distractors.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00828",
+   "C00837"
+  ],
+  "stem": "Which of the following structures produces the mucin component of the tear film?",
+  "options": {
+   "A": "Lacrimal gland",
+   "B": "Meibomian gland",
+   "C": "Goblet cells",
+   "D": "Gland of Zeis",
+   "E": "Gland of Moll"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Mucin is produced mainly by conjunctival goblet cells, with help from the crypts of Henle and glands of Manz. It makes the hydrophobic corneal epithelium wettable.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00934"
+  ],
+  "stem": "The precorneal tear film is composed of:",
+  "options": {
+   "A": "One layer",
+   "B": "Two layers",
+   "C": "Three layers",
+   "D": "Four layers",
+   "E": "Five layers"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Classically the tear film has three layers: outer lipid, middle aqueous and inner mucin.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00829",
+   "C00942"
+  ],
+  "stem": "Which is the innermost layer of the tear film?",
+  "options": {
+   "A": "Lipid layer",
+   "B": "Aqueous layer",
+   "C": "Collagenous layer",
+   "D": "Mucin layer",
+   "E": "Connective tissue layer"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The mucin layer lies directly on the corneal epithelium and converts its hydrophobic surface to hydrophilic. Lipid is outermost and aqueous is the thick middle layer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00943"
+  ],
+  "stem": "The lacrimal drainage system is composed of which structures, in sequence?",
+  "options": {
+   "A": "Puncta, nasolacrimal duct, canaliculi",
+   "B": "Puncta, lacrimal sac, locus lacrimalis",
+   "C": "Puncta, lacrimal canaliculi, lacrimal sac, nasolacrimal duct",
+   "D": "Ampulla, horizontal canaliculi, nasolacrimal duct",
+   "E": "Lacrimal gland, puncta, nasolacrimal duct"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Tears enter the puncta, pass through the canaliculi (usually via the common canaliculus) into the lacrimal sac, and then down the nasolacrimal duct to the inferior meatus. The lacrimal gland is secretory, not part of drainage.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00410",
+   "C00932"
+  ],
+  "stem": "The nasolacrimal duct opens into the:",
+  "options": {
+   "A": "Middle meatus of nose",
+   "B": "Inferior meatus of nose",
+   "C": "Spheno-ethmoidal recess",
+   "D": "Vestibule of mouth",
+   "E": "Superior meatus"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The nasolacrimal duct (15-18 mm) runs from the lacrimal sac to open in the inferior meatus, guarded by the valve of Hasner.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00937"
+  ],
+  "stem": "The direction of the nasolacrimal duct is:",
+  "options": {
+   "A": "Downwards, inwards and medially",
+   "B": "Downwards, laterally and forwards",
+   "C": "Downwards, laterally and backwards",
+   "D": "Upwards and internally",
+   "E": "Upwards and externally"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The nasolacrimal duct runs downwards, backwards and slightly laterally from the sac to the inferior meatus, which matters when passing a probe.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00941"
+  ],
+  "stem": "A swelling of the lacrimal sac (as in a mucocele) usually lies:",
+  "options": {
+   "A": "Below the medial palpebral ligament",
+   "B": "Above the medial palpebral ligament",
+   "C": "Medial to the medial palpebral ligament",
+   "D": "Lateral to the medial palpebral ligament",
+   "E": "Superior to the lateral palpebral ligament"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Most of the sac lies below the medial palpebral (canthal) ligament, so a sac swelling bulges below it. A swelling above the ligament suggests another cause such as an ethmoidal or frontal mucocele.",
+  "key_note": "The paper key marked C (medial to the palpebral ligament); correct is A: most of the sac lies below the medial palpebral ligament, so sac swellings bulge below it (standard teaching; Jatoi places the sac behind the medial canthal tendon).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01792"
+  ],
+  "stem": "What is the last portion of the lacrimal drainage system to canalize?",
+  "options": {
+   "A": "The upper punctum",
+   "B": "Horizontal canaliculus",
+   "C": "The nasolacrimal duct (its lower end)",
+   "D": "Common canaliculus",
+   "E": "The lower punctum"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Canalization of the lower end of the nasolacrimal duct at the valve of Hasner is the last step and is often incomplete at birth. Its delay is the cause of congenital nasolacrimal duct obstruction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01888"
+  ],
+  "stem": "A 45-year-old man presents with fever and pain in the upper outer part of the orbit. On examination there is an S-shaped ptosis, proptosis, tender regional lymphadenopathy and limitation of ocular motility. What is the most likely diagnosis?",
+  "options": {
+   "A": "Dacryocystitis",
+   "B": "Dacryoadenitis",
+   "C": "Canaliculitis",
+   "D": "Mucocele",
+   "E": "Dermoid cyst"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Acute dacryoadenitis inflames the lacrimal gland in the upper outer orbit, giving an S-shaped lid margin, a globe pushed down and in, and tender preauricular nodes. Dacryocystitis is at the medial canthus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00619",
+   "C01729",
+   "C01918"
+  ],
+  "stem": "Which of the following is the most common cause of non-Sjogren aqueous deficient dry eye?",
+  "options": {
+   "A": "Vitamin A deficiency",
+   "B": "Conjunctival scarring",
+   "C": "Rheumatoid arthritis",
+   "D": "Thyroid eye disease",
+   "E": "Age related hyposecretion"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Primary age related hyposecretion is the commonest non-Sjogren cause. Rheumatoid arthritis causes dry eye as secondary Sjogren syndrome, so it is not a non-Sjogren cause.",
+  "key_note": "One paper key marked D (Thyroid eye disease); correct is E: age related hyposecretion is the commonest non-Sjogren cause.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00948"
+  ],
+  "stem": "Which one is the most common cause of dry eye in elderly patients?",
+  "options": {
+   "A": "Sjogren syndrome",
+   "B": "Hypersecretion of tears",
+   "C": "Lid malposition",
+   "D": "Posterior blepharitis (meibomian gland dysfunction)",
+   "E": "Diabetes"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Meibomian gland dysfunction (posterior blepharitis) is very common in older people and is the leading cause of evaporative dry eye, and of dry eye overall. Lid malposition is a less common cause.",
+  "key_note": "The paper key marked C (Lid malposition); correct is D: meibomian gland dysfunction is the commonest cause of dry eye in the elderly.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01730"
+  ],
+  "stem": "Which one of these is the most common cause of evaporative dry eye?",
+  "options": {
+   "A": "Primary age related hyposecretion",
+   "B": "Meibomian gland dysfunction",
+   "C": "Lacrimal gland destruction",
+   "D": "Refractive surgery and contact lens use",
+   "E": "Vitamin A deficiency"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Meibomian gland dysfunction thins the lipid layer so tears evaporate faster and is the commonest evaporative cause. Contact lens wear and vitamin A deficiency are less common extrinsic causes, and options A and C cause aqueous deficiency.",
+  "key_note": "Stem changed to 'most common cause' because contact lens use and vitamin A deficiency can also cause evaporative dry eye; keyed answer B unchanged.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00629",
+   "C01919",
+   "C00999"
+  ],
+  "stem": "Which systemic disease is most commonly associated with secondary Sjogren keratoconjunctivitis sicca?",
+  "options": {
+   "A": "Rheumatoid arthritis",
+   "B": "Dermatomyositis",
+   "C": "Crohn's disease",
+   "D": "Sarcoidosis",
+   "E": "Polyarteritis nodosa"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Secondary Sjogren syndrome is dry eye and dry mouth with a connective tissue disease, most often rheumatoid arthritis, followed by SLE.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01949"
+  ],
+  "stem": "What is the most common ocular complication in patients with rheumatoid arthritis?",
+  "options": {
+   "A": "Nodular episcleritis",
+   "B": "Keratoconjunctivitis sicca",
+   "C": "Necrotizing scleritis",
+   "D": "Acute anterior uveitis",
+   "E": "Marginal keratitis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Keratoconjunctivitis sicca (secondary Sjogren syndrome) is the commonest eye problem in rheumatoid arthritis. Scleritis is more serious but less common, and acute anterior uveitis is linked to HLA-B27 disease, not RA.",
+  "key_note": "One paper also had a pen mark on D (Acute anterior uveitis); correct is B as the handwritten key shows.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00913",
+   "C00052"
+  ],
+  "stem": "A middle-aged woman with rheumatoid arthritis presents with foreign body sensation and irritation in both eyes. Her symptoms get worse in the evening and with wind and prolonged reading. What is the likely diagnosis?",
+  "options": {
+   "A": "Trachoma",
+   "B": "Stevens-Johnson syndrome",
+   "C": "Keratoconjunctivitis sicca",
+   "D": "Viral conjunctivitis",
+   "E": "UV light damage"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Rheumatoid arthritis with gritty eyes worse later in the day and with wind and reading is classic keratoconjunctivitis sicca from secondary Sjogren syndrome.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00244"
+  ],
+  "stem": "A 23-year-old woman with a history of excessive screen use presents with foreign body sensation and irritation in both eyes. Her symptoms get worse in the evening and are exacerbated by wind and prolonged reading. What is the most likely diagnosis?",
+  "options": {
+   "A": "Aqueous deficiency dry eye",
+   "B": "Stevens-Johnson syndrome",
+   "C": "Xerophthalmia",
+   "D": "Evaporative dry eye",
+   "E": "Computer light damage"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Screen use and reading reduce the blink rate, so tears evaporate faster; symptoms worse with wind fit evaporative dry eye. Aqueous deficiency would be expected with Sjogren or older age, and screen light itself does not damage the eye.",
+  "key_note": "Paper keys disagreed (one marked E, Computer light damage; another marked A, Aqueous deficiency dry eyes); correct is D: screen-related reduced blinking causes evaporative dry eye.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00402"
+  ],
+  "stem": "A medical student returns to on-campus classes after a prolonged period of online sessions, with gritty sensation, watering, generalized redness and foreign body sensation. These symptoms are most likely due to which one of the following?",
+  "options": {
+   "A": "Acute allergic conjunctivitis",
+   "B": "Computer vision syndrome",
+   "C": "Poor lid hygiene",
+   "D": "Poor sleeping habits",
+   "E": "Staphylococcal infection of lid margin"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Long screen use lowers the blink rate and causes evaporative dry eye with grittiness and reflex watering, the main eye feature of computer vision syndrome.",
+  "key_note": "Another paper version listed 'Dry eyes' instead of Computer vision syndrome and keyed it; both describe the same screen-related dry eye.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00914"
+  ],
+  "stem": "Corneal filaments are a sign of:",
+  "options": {
+   "A": "Dry eye",
+   "B": "Blocked nasolacrimal duct",
+   "C": "Uveitis",
+   "D": "Glaucoma",
+   "E": "Complicated cataract surgery"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Filaments are strands of mucus and epithelium attached to the cornea, typical of moderate to severe dry eye; they stain with rose bengal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00915"
+  ],
+  "stem": "All of the following signs are seen on slit lamp examination in dry eye EXCEPT:",
+  "options": {
+   "A": "Punctate epithelial erosions",
+   "B": "Decreased tear break-up time",
+   "C": "Frothy tears",
+   "D": "Mucus strands and filaments",
+   "E": "Normal tear meniscus"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Dry eye shows a reduced (thin) marginal tear meniscus. Punctate erosions, short break-up time, frothy tears from meibomian disease and mucus filaments are all features.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00645"
+  ],
+  "stem": "Which of the following is NOT a sign of tear film dysfunction?",
+  "options": {
+   "A": "Dry and lustreless cornea",
+   "B": "Vascularized cornea",
+   "C": "Mucus filaments",
+   "D": "High tear meniscus",
+   "E": "Increased tear film debris"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Dry eye gives a low tear meniscus; a high meniscus suggests poor drainage (epiphora).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00916"
+  ],
+  "stem": "How do you measure tear secretion?",
+  "options": {
+   "A": "Fluorescein dye test",
+   "B": "Schirmer test",
+   "C": "Regurgitation test",
+   "D": "Confrontation test",
+   "E": "Bielschowsky test"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The Schirmer test measures aqueous tear production by the wetting of a filter paper strip in the lower fornix over 5 minutes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00920"
+  ],
+  "stem": "If the Schirmer test shows tear secretion of less than 5 mm in 5 minutes, the patient has:",
+  "options": {
+   "A": "Dry eye syndrome",
+   "B": "Epiphora",
+   "C": "Conjunctivitis",
+   "D": "Keratoconus",
+   "E": "Pterygium"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Wetting of 5 mm or less in 5 minutes indicates aqueous tear deficiency, that is dry eye; normal is more than 10 mm.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00243",
+   "C00919",
+   "C00015"
+  ],
+  "stem": "A 55-year-old postmenopausal woman with a history of joint pains complains of sore and dry eyes. What is the best test to confirm the diagnosis?",
+  "options": {
+   "A": "Regurgitation test",
+   "B": "Schirmer test",
+   "C": "Fluorescein clearance (disappearance) test",
+   "D": "Tear break-up time",
+   "E": "Fluorescein staining test"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Arthritis with dry eyes suggests aqueous deficiency from secondary Sjogren syndrome, and the Schirmer test directly measures aqueous tear production. Fluorescein staining shows surface damage but does not quantify secretion.",
+  "key_note": "One paper had an extra pen circle on E (Fluorescein staining test); correct is B: the Schirmer test measures aqueous tear secretion.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01889"
+  ],
+  "stem": "A 45-year-old woman has had watering and a burning sensation in both eyes for many years, treated on and off. Slit lamp examination suggests dry eye. What is the most appropriate test to confirm the diagnosis?",
+  "options": {
+   "A": "Regurgitation test",
+   "B": "Probing and syringing",
+   "C": "Tear break-up time",
+   "D": "Fundoscopy",
+   "E": "Digital tonometry"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Tear break-up time tests tear film stability and is shortened (under 10 seconds) in dry eye; watering here is reflex. The other options test drainage or unrelated structures.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01929"
+  ],
+  "stem": "The tear break-up time (TBUT) measures the time it takes for the tear film to break up after a blink. What is the objective of performing TBUT in dry eye patients?",
+  "options": {
+   "A": "To assess tear film volume",
+   "B": "To classify keratoconjunctivitis sicca",
+   "C": "To evaluate tear film stability",
+   "D": "To test tear film composition",
+   "E": "To decide treatment of dry eyes"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "TBUT measures tear film stability; normal is 15-20 seconds and less than 10 seconds suggests dry eye, often from lipid or mucin deficiency. Tear volume is assessed with the Schirmer test.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00353"
+  ],
+  "stem": "The tear film report of a 45-year-old woman shows tear film break-up time 11 seconds, Schirmer test 3 mm of wetting after 5 minutes, and a negative regurgitation test. These findings are most likely indicative of:",
+  "options": {
+   "A": "Blockage of nasolacrimal duct",
+   "B": "Goblet cell destruction",
+   "C": "Infiltration of lacrimal gland",
+   "D": "Inflammation of meibomian glands",
+   "E": "Poor blink reflex"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A very low Schirmer result with a near normal break-up time means aqueous deficiency, as with lymphocytic infiltration of the lacrimal gland in Sjogren syndrome. Meibomian gland inflammation or goblet cell loss would mainly shorten the break-up time.",
+  "key_note": "One paper key marked D (Inflammation of meibomian glands); correct is C: a low Schirmer with near normal TBUT points to aqueous deficiency from lacrimal gland infiltration.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00917"
+  ],
+  "stem": "The following dyes or tests are used to investigate dry eye EXCEPT:",
+  "options": {
+   "A": "Rose bengal",
+   "B": "Fluorescein",
+   "C": "Lissamine green",
+   "D": "Methylene blue",
+   "E": "Schirmer test"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Fluorescein, rose bengal and lissamine green stain damaged or devitalised surface cells, and the Schirmer test measures secretion. Methylene blue is not used in dry eye assessment.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00981"
+  ],
+  "stem": "Regarding the dry eye syndrome:",
+  "options": {
+   "A": "It is more common in the warm season",
+   "B": "It is characterized by keratoconjunctivitis sicca",
+   "C": "It is usually due to excessive drainage of tears",
+   "D": "It should always be treated with local steroids",
+   "E": "It should always raise suspicion of a systemic disease"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Dry eye syndrome is keratoconjunctivitis sicca, a tear film disorder from reduced production or increased evaporation. Most cases are age related or meibomian, not systemic, and steroids are only an occasional adjunct.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00922"
+  ],
+  "stem": "A patient with dry eye is to be treated with tear substitute drops. Which of the following is a tear substitute?",
+  "options": {
+   "A": "Chloramphenicol eye drops",
+   "B": "Hydroxypropyl methylcellulose eye drops",
+   "C": "Diclofenac eye drops",
+   "D": "Fluorescein eye drops",
+   "E": "Novesin (oxybuprocaine) eye drops"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cellulose derivatives such as hydroxypropyl methylcellulose are artificial tears, the mainstay of dry eye treatment. Chloramphenicol is an antibiotic, diclofenac an NSAID, fluorescein a diagnostic dye and Novesin a local anaesthetic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00921"
+  ],
+  "stem": "All of the following can be used for the management of severe dry eye EXCEPT:",
+  "options": {
+   "A": "Amniotic membrane transplant",
+   "B": "Autologous serum eye drops",
+   "C": "Occlusion of lacrimal puncta",
+   "D": "Lateral tarsorrhaphy",
+   "E": "Radiation to lacrimal gland"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Severe dry eye is treated by preserving and supplementing tears and protecting the surface. Radiation would destroy the lacrimal gland and worsen dryness.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00940"
+  ],
+  "stem": "In babies, the most common abnormality of the lacrimal passage is obstruction at the:",
+  "options": {
+   "A": "Nasolacrimal duct",
+   "B": "Common canaliculus",
+   "C": "Canaliculus",
+   "D": "Punctum",
+   "E": "Lacrimal sac"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Congenital obstruction is almost always at the lower end of the nasolacrimal duct, where a membrane at the valve of Hasner has failed to canalize.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00625",
+   "C00951"
+  ],
+  "stem": "What is the most common cause of watering of the eye with recurrent infections in children?",
+  "options": {
+   "A": "Nasolacrimal duct obstruction",
+   "B": "Refractive errors",
+   "C": "Punctal agenesis",
+   "D": "Posterior blepharitis",
+   "E": "Congenital glaucoma"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Congenital nasolacrimal duct obstruction causes stasis in the sac, so watering is accompanied by sticky discharge and recurrent infection. Congenital glaucoma waters without discharge and has a large cornea.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00238",
+   "C00099",
+   "C00755",
+   "C00293",
+   "C00427"
+  ],
+  "stem": "A 6-month-old child is brought with epiphora in the left eye since birth. He has matted eyelashes, a positive regurgitation test, normal corneal diameter and normal fundus examination. What is the most likely explanation for this condition?",
+  "options": {
+   "A": "Delayed canalization of the nasolacrimal duct",
+   "B": "Congenital glaucoma",
+   "C": "Corneal tear from forceps delivery",
+   "D": "Persisting neonatal conjunctivitis",
+   "E": "Reflex tearing with a normal lacrimal system"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A positive regurgitation test means the sac is obstructed below, and normal corneal diameter excludes congenital glaucoma. This is congenital nasolacrimal duct obstruction from delayed canalization.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00936",
+   "C01165"
+  ],
+  "stem": "Watering from the eye of an infant occurs in all of the following EXCEPT:",
+  "options": {
+   "A": "Congenital dacryocystitis",
+   "B": "Buphthalmos",
+   "C": "Corneal ulcer",
+   "D": "Corneal foreign body",
+   "E": "Congenital cataract"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Congenital cataract presents with leukocoria and poor vision, not watering. Dacryocystitis blocks drainage, while buphthalmos, ulcer and foreign body cause reflex lacrimation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00953"
+  ],
+  "stem": "Which of the following is treated by finger massage below the medial canthal area?",
+  "options": {
+   "A": "Acute dacryocystitis",
+   "B": "Acute dacryoadenitis",
+   "C": "Chronic dacryocystitis",
+   "D": "Neonatal conjunctivitis",
+   "E": "Congenital nasolacrimal duct obstruction"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Hydrostatic (Crigler) massage over the sac raises pressure in it and can rupture the membrane at the lower end of the nasolacrimal duct. Massage is contraindicated in acute dacryocystitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00927",
+   "C00734"
+  ],
+  "stem": "Regarding lacrimal sac massage for congenital nasolacrimal duct obstruction, which instruction would you give the mother?",
+  "options": {
+   "A": "Gentle downward massage, 10 strokes 4 times a day",
+   "B": "Upward massage",
+   "C": "Alternate upward and downward massage",
+   "D": "Downward massage once daily",
+   "E": "Round and round massage of the sac"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The finger is placed over the common canaliculus to block reflux and stroked firmly downwards over the sac, about 10 strokes four times daily, to push fluid against the membrane at the valve of Hasner.",
+  "key_note": "Source marks disagreed (asterisk on C, Alternate upward and downward massage; bold on A); correct is A: the massage is downward, 10 strokes 4 times a day.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00928"
+  ],
+  "stem": "A 6-month-old infant with congenital nasolacrimal duct obstruction and sticky mucopurulent discharge has been started on lacrimal sac massage. Which topical medication would you add?",
+  "options": {
+   "A": "Gentamicin eye drops",
+   "B": "Betnesol-N (steroid with antibiotic) eye drops",
+   "C": "Fluorescein eye drops",
+   "D": "Diclofenac eye drops",
+   "E": "Normal saline eye drops"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Topical antibiotic drops control the secondary infection while waiting for the duct to open. Steroid combinations are not needed and carry risk.",
+  "key_note": "Stem rewritten to stand alone (source referred to the previous question).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00944"
+  ],
+  "stem": "Regarding nasolacrimal duct blockage in infants, which statement is correct?",
+  "options": {
+   "A": "Probing of the canaliculi should be done as soon as possible",
+   "B": "DCR should be done at the age of 12 months",
+   "C": "Digital massage of the sac is important",
+   "D": "Topical medication alone is sufficient",
+   "E": "Topical medication and digital massage are always required"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Hydrostatic massage of the sac is the key first line treatment and many ducts open with it. Antibiotic drops are added only when there is discharge, early probing is not needed, and DCR is deferred to about 5-6 years.",
+  "key_note": "Source marks disagreed (asterisk on C, bold on E); C is the best answer because topical antibiotics are only needed when there is discharge.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00606",
+   "C00954",
+   "C00952",
+   "C00062",
+   "C00808",
+   "C00400",
+   "C00242"
+  ],
+  "stem": "A 6-month-old child is brought with watering, medial canthal swelling and mucopurulent discharge. A diagnosis of congenital nasolacrimal duct obstruction is made. What is the most appropriate intervention at this age?",
+  "options": {
+   "A": "Observation",
+   "B": "Lacrimal massage",
+   "C": "Probing and syringing",
+   "D": "Topical steroids",
+   "E": "Dacryocystorhinostomy"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Most congenital obstructions resolve by 9-12 months, so the first line is hydrostatic lacrimal sac massage with topical antibiotic for discharge. Probing is for failure of conservative treatment and DCR is not done in infants.",
+  "key_note": "One paper copy had a handwritten E (Dacryocystorhinostomy) while the same paper's clean scan marked B; correct is B: lacrimal massage is first line at this age.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01890",
+   "C00929",
+   "C00068"
+  ],
+  "stem": "A one and a half year old child presents with epiphora of the right eye since birth with matted lashes. What is the best treatment option at this stage?",
+  "options": {
+   "A": "Digital massage",
+   "B": "Topical broad spectrum antibiotic",
+   "C": "Probing and syringing",
+   "D": "Dacryocystorhinostomy",
+   "E": "Observation"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Congenital nasolacrimal duct obstruction that persists beyond about 1 year despite conservative care is treated by probing and syringing; DCR is not done at this age.",
+  "key_note": "Source stem said the regurgitation test was 'normal'; removed as unclear, it does not change the answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00923"
+  ],
+  "stem": "An adult with watering of the eye has a positive regurgitation test. What is the diagnosis?",
+  "options": {
+   "A": "Pterygium",
+   "B": "Chronic dacryocystitis",
+   "C": "Chalazion",
+   "D": "Stye",
+   "E": "Conjunctivitis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Reflux of mucopurulent material from the puncta on pressing the sac means pus in a sac whose outflow is blocked, that is chronic dacryocystitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00924"
+  ],
+  "stem": "A positive regurgitation test from both the upper and lower puncta means:",
+  "options": {
+   "A": "The whole lacrimal system is patent",
+   "B": "The puncta are closed",
+   "C": "The nasolacrimal duct is closed",
+   "D": "The upper and lower canaliculi are blocked",
+   "E": "Over secretion of the lacrimal gland"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Reflux through both puncta shows the canaliculi and sac are patent but the outflow below the sac, the nasolacrimal duct, is blocked.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00239",
+   "C00083"
+  ],
+  "stem": "A 55-year-old woman has had a swelling at the right medial canthus for one year, with watering and discharge from the right eye. Which simple test would you perform first to confirm the diagnosis?",
+  "options": {
+   "A": "Dacryocystography",
+   "B": "Lacrimal scintillography",
+   "C": "Regurgitation test",
+   "D": "Lacrimal gland scan",
+   "E": "Jones dye test"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Chronic dacryocystitis is confirmed at the bedside by pressing over the sac and seeing mucopurulent reflux from the puncta. Imaging is not the first step.",
+  "key_note": "One paper (option letters misprinted) marked D (Lacrimal gland scan); correct is C, as the other keys show: the regurgitation test is the simple first test.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00925"
+  ],
+  "stem": "Probing and syringing is an important test for evaluating the lacrimal passage. Which statement about it is true?",
+  "options": {
+   "A": "It is recommended in acute dacryocystitis to see the site of obstruction",
+   "B": "It gives an idea about the probable site of obstruction",
+   "C": "It is helpful in understanding the normal physiology of tear secretion",
+   "D": "It differentiates partial blockage from primary hypersecretion of tears",
+   "E": "It does not help in deciding the type of surgery for lacrimal obstruction"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Where saline goes (regurgitation through the same or the opposite punctum, or into the nose) shows the likely level of block. It is contraindicated in acute dacryocystitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01726",
+   "C01917"
+  ],
+  "stem": "While performing probing and irrigation, saline fails to reach the nose. What is the most likely diagnosis?",
+  "options": {
+   "A": "No obstruction of the nasolacrimal duct",
+   "B": "Partial obstruction of the nasolacrimal duct",
+   "C": "Hypersecretion of tears",
+   "D": "Total obstruction of the nasolacrimal duct",
+   "E": "Lacrimal pump failure"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "If no saline reaches the nose and it refluxes from the puncta, the passage is completely blocked. In partial obstruction or pump failure, saline still passes with pressure.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00240"
+  ],
+  "stem": "A 35-year-old woman presents with epiphora and a negative regurgitation test. On probing and syringing the system irrigates successfully, but fluid reaches the nose with a little delay. Which test will best evaluate this situation?",
+  "options": {
+   "A": "Dacryocystography",
+   "B": "Jones dye test",
+   "C": "Repeat probing and syringing",
+   "D": "Tear film break-up time",
+   "E": "Lacrimal sac CT scan"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Patent but slow irrigation suggests partial obstruction or pump failure, and the Jones dye tests are indicated only for suspected partial obstruction; they are of no value in total obstruction.",
+  "key_note": "One paper also had a pen circle on A (Dacryocystography); correct is B: the Jones dye test evaluates suspected partial obstruction.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01913",
+   "C01727",
+   "C01793",
+   "C00426"
+  ],
+  "stem": "An elderly patient recovering from facial nerve palsy now has adequate lid closure without lid malposition or inflammation, but still complains of watering from the eye. What is the most likely reason?",
+  "options": {
+   "A": "Nasolacrimal duct blockage",
+   "B": "Lacrimal pump failure",
+   "C": "Canalicular block",
+   "D": "Persisting epithelial defect",
+   "E": "Evaporative dry eye"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "With lid position restored and no inflammation, persisting watering after facial palsy is from residual orbicularis weakness, that is lacrimal pump failure. An epithelial defect would cause pain and redness, which the stem excludes.",
+  "key_note": "Paper keys disagreed: some marked D (Persisting epithelial defect); correct is B: weak orbicularis after facial palsy causes lacrimal pump failure.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00939"
+  ],
+  "stem": "Occlusion of the canaliculus may result from:",
+  "options": {
+   "A": "Foreign body",
+   "B": "Inflammation",
+   "C": "Eyelash",
+   "D": "All of the above",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The canaliculus can be blocked by a foreign body such as an impacted eyelash, by inflammation (canaliculitis, trachoma, herpes) and by trauma, so all are causes.",
+  "key_note": "The paper key marked B (Inflammation); correct is D: foreign bodies including eyelashes and inflammation can all occlude the canaliculus.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01725"
+  ],
+  "stem": "Which one of these is the most likely cause of secondary punctal stenosis?",
+  "options": {
+   "A": "Chronic blepharitis",
+   "B": "Involutional ectropion",
+   "C": "Irradiation of lid tumour",
+   "D": "Cicatrizing conjunctivitis",
+   "E": "Systemic cytotoxic drugs"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Chronic blepharitis is the commonest cause of acquired punctal stenosis. Irradiation, cicatrizing conjunctivitis and cytotoxic drugs such as 5-fluorouracil also cause it, but much less often.",
+  "key_note": "Flawed question: several options cause punctal stenosis; paper marks disagreed (one marked B, Lid malposition, another A); A is the best answer as the commonest cause.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00370"
+  ],
+  "stem": "Which structure is most likely to be damaged in a medial canthal laceration, resulting in subsequent epiphora?",
+  "options": {
+   "A": "Puncta",
+   "B": "Canaliculi",
+   "C": "Lacrimal sac",
+   "D": "Nasolacrimal duct",
+   "E": "Inferior meatus of nose"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The canaliculi run superficially in the medial lid margins and are easily torn in medial canthal lacerations; they must be repaired over a stent to prevent epiphora.",
+  "key_note": "One paper had no answer marked; the others keyed B.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00946"
+  ],
+  "stem": "What is the most common cause of chronic dacryocystitis?",
+  "options": {
+   "A": "Bacterial infection",
+   "B": "Fungal infection",
+   "C": "Viral infection",
+   "D": "Nasolacrimal duct obstruction",
+   "E": "Punctal stenosis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Obstruction of the nasolacrimal duct causes stasis of tears in the sac, which then becomes secondarily infected. Infection is the consequence, not the root cause.",
+  "key_note": "Source listed six options including a duplicate 'Infection'; reduced to five.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01930"
+  ],
+  "stem": "What is the most common underlying pathology behind recurrent acute dacryocystitis?",
+  "options": {
+   "A": "Bacterial conjunctivitis",
+   "B": "Allergic conjunctivitis",
+   "C": "Conjunctival scarring",
+   "D": "Nasolacrimal duct obstruction",
+   "E": "Primary punctal stenosis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Acute dacryocystitis usually occurs on top of nasolacrimal duct obstruction, where stagnant tears in the sac become infected; it recurs until the obstruction is bypassed by DCR.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01770",
+   "C00926",
+   "C00949"
+  ],
+  "stem": "A 60-year-old woman has had a medial canthal swelling for many months with watering on the same side. The regurgitation test is positive from both upper and lower puncta. What is the most appropriate treatment?",
+  "options": {
+   "A": "Topical and oral antibiotics",
+   "B": "Dacryocystorhinostomy",
+   "C": "Topical lubrication",
+   "D": "Incision and drainage",
+   "E": "Punctal dilatation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Long-standing sac swelling or pus on pressure with positive regurgitation in an adult is chronic dacryocystitis from nasolacrimal duct obstruction. The cure is DCR, which bypasses the blocked duct; probing does not cure adult obstruction (Jatoi).",
+  "key_note": "One paper version of this question keyed probing with syringing; correct is dacryocystorhinostomy, since probing does not cure adult chronic dacryocystitis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00950",
+   "C00931"
+  ],
+  "stem": "During dacryocystorhinostomy (DCR), a passage is created to drain tears directly into the nose. Between which two structures is this passage created?",
+  "options": {
+   "A": "Lacrimal sac and superior meatus",
+   "B": "Lacrimal sac and ethmoidal air cells",
+   "C": "Lacrimal sac and middle meatus",
+   "D": "Lacrimal sac and inferior meatus",
+   "E": "Lacrimal sac and maxillary sinus"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In DCR a bony ostium is made through the lacrimal fossa and the sac is joined to the nasal mucosa of the middle meatus. The inferior meatus is where the normal duct opens.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00930"
+  ],
+  "stem": "All of the following are contraindications to dacryocystorhinostomy EXCEPT:",
+  "options": {
+   "A": "Atrophic rhinitis",
+   "B": "Lepromatous dacryocystitis",
+   "C": "Malignancy of the lacrimal sac",
+   "D": "Rhinolith"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Atrophic rhinitis, specific infections such as leprosy or tuberculosis of the sac, and sac tumours are contraindications, so dacryocystectomy or excision is done instead. A stone (rhinolith or dacryolith) is removed and does not prevent DCR.",
+  "key_note": "Source marks disagreed (asterisk on C, Malignancy of the sac; highlight on B); correct is D: malignancy of the sac is a definite contraindication; the question is weak and probably meant dacryolith.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00241",
+   "C00103",
+   "C00457",
+   "C00933",
+   "C01769",
+   "C01817"
+  ],
+  "stem": "A 50-year-old woman presents with severe pain and swelling in the medial canthal area after 7 months of epiphora. There is a firm, tender swelling over the lacrimal sac and the regurgitation test is negative. What is the best management?",
+  "options": {
+   "A": "Cold compresses and observation",
+   "B": "Probing and syringing",
+   "C": "Topical antibiotic drops alone",
+   "D": "Urgent dacryocystorhinostomy",
+   "E": "Broad spectrum antibiotics, then dacryocystorhinostomy after the acute stage resolves"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "This is acute dacryocystitis on chronic duct obstruction. Systemic antibiotics control the infection, and DCR is done once the inflammation settles to cure the obstruction; probing is contraindicated.",
+  "key_note": "One paper marked C (Topical antibiotic drops); correct is E: systemic antibiotics first, then DCR after the acute phase.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01728"
+  ],
+  "stem": "A 30-year-old woman presents with pain at the medial canthus after long-standing epiphora. There is a very tender red swelling at the medial canthus with abscess formation. Which treatment is NOT appropriate?",
+  "options": {
+   "A": "Warm compresses",
+   "B": "Oral antibiotics",
+   "C": "Lacrimal massage",
+   "D": "Incision and drainage",
+   "E": "Dacryocystorhinostomy (after the acute phase)"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Massaging an acutely infected sac is painful and can spread infection, so it is contraindicated. Warm compresses, systemic antibiotics and drainage of the abscess are appropriate, with DCR after the acute phase.",
+  "key_note": "Paper keys disagreed (others marked A, Warm compresses, and B, Oral antibiotics); correct is C: hot fomentation and antibiotics are standard treatment, while massage is contraindicated.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00401"
+  ],
+  "stem": "The mother of a 6-month-old baby says the child's left eye has watered since birth, and mucoid discharge can be expressed by pressure below the medial canthus. Four weeks later the child returns with matting of the lashes and a purulent discharge. Which one of the following eye drops is the best treatment?",
+  "options": {
+   "A": "Tobramycin",
+   "B": "Moxifloxacin",
+   "C": "Chloramphenicol",
+   "D": "Proparacaine",
+   "E": "Tropicamide"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Congenital nasolacrimal duct obstruction with secondary bacterial infection is treated with a topical antibiotic (with continued lacrimal sac massage); tobramycin is a safe broad-spectrum choice in infants. Proparacaine is an anaesthetic and tropicamide a mydriatic.",
+  "key_note": "Moxifloxacin and chloramphenicol are also antibiotics, so the question is loosely worded; the paper key Tobramycin is kept.",
+  "figure": ""
+ }
+]

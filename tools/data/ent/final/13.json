@@ -1,0 +1,498 @@
+[
+ {
+  "cids": [
+   "C00680"
+  ],
+  "stem": "Which part of the ear is diseased in otosclerosis?",
+  "options": {
+   "A": "Membranous labyrinth",
+   "B": "Otic capsule",
+   "C": "Saccule",
+   "D": "Utricle",
+   "E": "Semicircular canals"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Otosclerosis is a primary disease of the bony labyrinth (otic capsule) in which foci of spongy vascular bone replace the dense enchondral layer, most often in front of the oval window fixing the stapes footplate.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00759"
+  ],
+  "stem": "Which of the following statements is true regarding otosclerosis?",
+  "options": {
+   "A": "It is a disease of infants",
+   "B": "It is a disease of children",
+   "C": "It is a disease of 20 to 30 year olds",
+   "D": "It is a disease of 30 to 40 year olds",
+   "E": "It is a disease of 40 to 50 year olds"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Hearing loss in otosclerosis usually starts between 20 and 30 years of age and is rare before 10 and after 40.",
+  "key_note": "Paper keys marked D (30 to 40 years); correct is C: Dhingra gives onset between 20 and 30 years. Option C was garbled in the source as '20 to 10' and has been corrected.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00907"
+  ],
+  "stem": "The following are features of a patient with otosclerosis except:",
+  "options": {
+   "A": "Tympanic membrane is normal",
+   "B": "Rinne test is negative with a 512 Hz tuning fork",
+   "C": "Both sexes are affected equally",
+   "D": "Audiogram shows an air bone gap",
+   "E": "Paracusis willisii and tinnitus"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Females are affected about twice as often as males. The drum is normal, Rinne becomes negative as stapes fixation progresses, and the audiogram shows an air bone gap.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00681"
+  ],
+  "stem": "A lady who is a diagnosed case of otosclerosis becomes pregnant. What will be the effect of pregnancy on her ear symptoms?",
+  "options": {
+   "A": "Symptoms will remain the same",
+   "B": "Symptoms will reduce",
+   "C": "Symptoms will disappear altogether",
+   "D": "Symptoms will increase",
+   "E": "Symptoms will increase on one side only"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Otosclerosis may be initiated or made worse by pregnancy, so hearing loss and tinnitus typically increase; deafness may also worsen at menopause.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00747"
+  ],
+  "stem": "In paracusis willisii a patient:",
+  "options": {
+   "A": "Feels pain with loud sounds",
+   "B": "Feels disequilibrium with loud sounds",
+   "C": "Hears better in a quiet environment",
+   "D": "Hears better in a noisy environment",
+   "E": "Hears loud sounds but cannot understand them"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "In paracusis willisii the patient hears better in noise because people around raise their voices above the background, which a conductively deaf ear filters out.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00683",
+   "C02020",
+   "C00451"
+  ],
+  "stem": "The phenomenon of paracusis willisii (hearing better in noisy surroundings) is noted in:",
+  "options": {
+   "A": "Otitis media with effusion",
+   "B": "CSOM atticoantral type",
+   "C": "CSOM tubotympanic type",
+   "D": "Ossicular disruption",
+   "E": "Otosclerosis"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Paracusis willisii is a classic symptom of otosclerosis, where the conductive loss masks background noise while speakers raise their voices.",
+  "key_note": "One source variant listed different distractors (otic syphilis, Meniere's disease, cholesteatoma, acoustic neuroma) with the same answer; merged here.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00715"
+  ],
+  "stem": "Schwartze sign may be positive in:",
+  "options": {
+   "A": "Atelectatic ear",
+   "B": "Otitic barotrauma",
+   "C": "Secretory otitis media",
+   "D": "Otosclerosis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Schwartze sign is a reddish hue on the promontory seen through a normal drum, indicating an active, vascular otosclerotic focus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00789"
+  ],
+  "stem": "The most appropriate statement regarding otosclerosis is:",
+  "options": {
+   "A": "Bluish tinge on the tympanic membrane",
+   "B": "Sensorineural deafness",
+   "C": "Normal tympanic membrane",
+   "D": "Audiometric dip at 4000 Hz",
+   "E": "Occurs mostly in children"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The tympanic membrane is normal and mobile in otosclerosis; the loss is conductive, the bone conduction dip (Carhart's notch) is at 2000 Hz and onset is in the twenties.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00191"
+  ],
+  "stem": "A 28-year-old pregnant woman complains of bilateral hearing loss for 3 months. Pure tone audiogram shows 30 dB bilateral conductive hearing loss, and her elder sister has the same problem. What is the most appropriate diagnosis?",
+  "options": {
+   "A": "Meniere's disease",
+   "B": "Otosclerosis",
+   "C": "Serous otitis media",
+   "D": "Chronic otitis media",
+   "E": "Acoustic neuroma"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Bilateral conductive deafness in a young woman, a positive family history and onset or worsening in pregnancy point to otosclerosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00827",
+   "C00303",
+   "C01954"
+  ],
+  "stem": "A 32-year-old man has gradual progressive hearing loss in both ears for 2 years, but hears better in noisy than in quiet surroundings. There is no history of ear discharge, trauma or noise exposure. His father developed hearing loss in his third decade and uses a hearing aid. Both tympanic membranes are intact, Rinne is negative bilaterally and Weber is lateralised to the right. What is the most likely diagnosis?",
+  "options": {
+   "A": "Chronic suppurative otitis media",
+   "B": "Otosclerosis",
+   "C": "Serous otitis media",
+   "D": "Impacted wax",
+   "E": "Presbycusis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Bilateral conductive loss with intact drums, paracusis willisii and autosomal dominant family history is otosclerosis; Weber lateralises to the worse conductive ear.",
+  "key_note": "Merged variant: Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00159"
+  ],
+  "stem": "A 45-year-old woman presents with progressive bilateral hearing loss and attacks of tinnitus. On otoscopy both tympanic membranes are normal looking. Family history is positive. Audiogram shows a dip at 2 kHz. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acoustic neuroma",
+   "B": "Meniere's disease",
+   "C": "Otosclerosis",
+   "D": "Vestibular neuronitis",
+   "E": "Ossicular chain discontinuity"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A bone conduction dip at 2 kHz (Carhart's notch) with progressive bilateral loss, normal drums and positive family history is diagnostic of otosclerosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00298",
+   "C00385"
+  ],
+  "stem": "A 40-year-old woman has left hearing loss. Rinne test is negative on the left and the tympanogram is type As. What is the diagnosis?",
+  "options": {
+   "A": "Left secretory otitis media",
+   "B": "Left otosclerosis",
+   "C": "Left tympanosclerosis",
+   "D": "Left Eustachian tube dysfunction",
+   "E": "Left ossicular disruption"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Type As (shallow, stiff) tympanogram with conductive loss means a stiff ossicular chain as in otosclerosis; ossicular disruption gives type Ad and effusion gives type B.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00679"
+  ],
+  "stem": "A 25-year-old woman complains of progressive hearing loss in both ears for about 10 years with no history of discharge, earache or trauma. Both ear drums are intact, Rinne is negative in both ears and the tympanogram is within normal limits. What is the most likely diagnosis?",
+  "options": {
+   "A": "Otitis media with effusion",
+   "B": "CSOM",
+   "C": "Ossicular disruption",
+   "D": "Otosclerosis",
+   "E": "Adhesive otitis media"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Bilateral conductive loss with an intact drum is otosclerosis; tympanometry may be normal in early cases before it becomes type As.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00746"
+  ],
+  "stem": "The audiogram of a patient with otosclerosis shows a characteristic:",
+  "options": {
+   "A": "Roll-over phenomenon",
+   "B": "Carhart's notch",
+   "C": "Low frequency mixed hearing loss",
+   "D": "High frequency sensorineural hearing loss",
+   "E": "Poor speech discrimination score"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Carhart's notch is a dip in the bone conduction curve, maximum at 2000 Hz, due to stapes fixation; it disappears after successful stapedectomy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00073"
+  ],
+  "stem": "Carhart's notch is a dip in bone conduction seen in otosclerosis. It is usually present at:",
+  "options": {
+   "A": "1 kHz",
+   "B": "3 kHz",
+   "C": "2 kHz",
+   "D": "5 kHz",
+   "E": "6 kHz"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The bone conduction dip is maximal (about 15 dB) at 2000 Hz; a 4 kHz dip suggests noise-induced hearing loss instead.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01964"
+  ],
+  "stem": "A 30-year-old woman has tinnitus and hearing loss. The tympanic membrane appears normal and PTA shows conductive hearing loss with a dip at 2 kHz. Which tympanometry curve do you expect?",
+  "options": {
+   "A": "Type B",
+   "B": "Type C",
+   "C": "Type As",
+   "D": "Type Ad",
+   "E": "Type A"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Stapes fixation stiffens the chain, giving a normal pressure peak of reduced height (type As); it may be normal very early in the disease.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02029"
+  ],
+  "stem": "A 50-year-old man presents with unilateral hearing loss. Tympanometry shows a type As curve, acoustic reflexes are absent and CT of the temporal bone shows a 'double ring sign' around the cochlea. What is the diagnosis?",
+  "options": {
+   "A": "Otosclerosis",
+   "B": "Ossicular discontinuity",
+   "C": "Tympanosclerosis",
+   "D": "Meniere's disease",
+   "E": "Superior canal dehiscence"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The double ring (halo) sign is demineralised otospongiotic bone around the cochlea in cochlear otosclerosis; together with type As tympanogram and absent reflexes it confirms otosclerosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00054",
+   "C00444",
+   "C00357"
+  ],
+  "stem": "A young lady complains of reduced hearing in her right ear. She hears better in a noisy environment, otoscopy shows a flamingo flush on the ear drum and pure tone audiogram shows conductive hearing loss. What is the medical treatment for her?",
+  "options": {
+   "A": "Antibiotics",
+   "B": "Betahistine",
+   "C": "Sodium fluoride",
+   "D": "Vitamin B12",
+   "E": "Vitamin D"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A flamingo flush (Schwartze sign) indicates an active otosclerotic focus; sodium fluoride is the drug tried to hasten maturity of the active focus and arrest cochlear loss, though it does not cure the disease.",
+  "key_note": "A second source item asked directly for the medical treatment of otosclerosis with the same options and answer; merged here.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00708"
+  ],
+  "stem": "Stapedectomy is the operation of choice in:",
+  "options": {
+   "A": "Atelectatic middle ear",
+   "B": "Meniere's disease",
+   "C": "Otosclerosis",
+   "D": "Secretory otitis media"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Stapedectomy replaces the fixed otosclerotic stapes with a prosthesis; Meniere's disease is actually a contraindication because of the risk of sensorineural loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00359",
+   "C00045",
+   "C00408",
+   "C00702",
+   "C00552",
+   "C00082"
+  ],
+  "stem": "A 25-year-old woman presents with progressively increasing left-sided hearing loss for 3 years. Both tympanic membranes are normal looking and the tympanogram shows decreased compliance. What is the most appropriate treatment?",
+  "options": {
+   "A": "Cochlear implant",
+   "B": "Hearing aid",
+   "C": "Mastoid exploration",
+   "D": "Stapedectomy",
+   "E": "Sodium fluoride therapy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Progressive conductive loss with a normal drum and a stiff tympanogram is otosclerosis, and stapedectomy or stapedotomy is the treatment of choice; a hearing aid is reserved for those unfit for or refusing surgery.",
+  "key_note": "Some paper keys marked B (Hearing aid); correct is D, as marked in other papers: Dhingra gives stapedectomy/stapedotomy as the treatment of choice. Merged variant: One paper key marked C (Sodium fluoride); correct is E, as marked in the other papers: stapes surgery is the treatment of choice.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01957"
+  ],
+  "stem": "A young lady presents with bilateral decreased hearing and tinnitus. On otoscopy the tympanic membrane shows a reddish hue, and PTA shows conductive hearing loss with a dip at 2 kHz. What is the most appropriate surgical option?",
+  "options": {
+   "A": "Stapedotomy",
+   "B": "Vestibular nerve section",
+   "C": "Tympanoplasty",
+   "D": "Mastoid exploration",
+   "E": "Cochlear implant"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Conductive loss with Carhart's notch and Schwartze sign is otosclerosis, and the surgical option is stapedotomy; ideally surgery is planned once the active (red) focus has matured.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00745"
+  ],
+  "stem": "Which of the following is not a treatment option for otosclerosis?",
+  "options": {
+   "A": "Hearing aids",
+   "B": "Stapedectomy",
+   "C": "Stapedotomy",
+   "D": "Chemical labyrinthectomy",
+   "E": "Sodium fluoride"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Chemical labyrinthectomy (intratympanic gentamicin) destroys vestibular function and is used for intractable Meniere's disease, not otosclerosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00748"
+  ],
+  "stem": "Which of the following is not a contraindication to stapedectomy?",
+  "options": {
+   "A": "Meniere's disease",
+   "B": "Young children under 10 years",
+   "C": "Individuals working in airlines",
+   "D": "Sea divers",
+   "E": "Patients with a good speech discrimination score"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A good speech discrimination score is a requirement for stapes surgery, not a contraindication. Associated Meniere's disease, young children, the only hearing ear and professions such as pilots and divers are contraindications.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00749"
+  ],
+  "stem": "In a stapedectomy operation:",
+  "options": {
+   "A": "A prosthesis is not used",
+   "B": "The footplate of the stapes is removed",
+   "C": "The footplate is left intact",
+   "D": "The stapedius tendon is left intact",
+   "E": "The lateral semicircular canal is fenestrated"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "In stapedectomy the stapes superstructure and all or part of the footplate are removed and a prosthesis placed from incus to oval window; in stapedotomy only a small hole is made in the footplate. Fenestrating the lateral canal was the old fenestration operation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02052"
+  ],
+  "stem": "During a stapedectomy the patient complains of sudden vertigo when the prosthesis is placed. This is most likely because a prosthesis that is too long is irritating which structure?",
+  "options": {
+   "A": "Saccule",
+   "B": "Utricle",
+   "C": "Cochlear duct",
+   "D": "Horizontal semicircular canal",
+   "E": "Facial nerve"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The saccule lies closest to the inner surface of the stapes footplate in the vestibule, so an over-long prosthesis impinges on it and causes vertigo.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00302",
+   "C02071"
+  ],
+  "stem": "A patient who has had a stapedectomy complains of intermittent vertigo and sensorineural hearing loss, especially after sneezing, which he did not have before surgery. What is the most probable diagnosis?",
+  "options": {
+   "A": "Meniere's disease",
+   "B": "Labyrinthine concussion",
+   "C": "Perilymph fistula",
+   "D": "Acute labyrinthitis",
+   "E": "Vestibular nerve damage"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A leak of perilymph around the prosthesis at the oval window is a late complication of stapedectomy; pressure rises such as sneezing provoke vertigo and fluctuating sensorineural loss, and the fistula test may be positive.",
+  "key_note": "A second source item described sudden hearing loss and vertigo after a sneeze with a positive fistula test, same answer; merged here.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00849"
+  ],
+  "stem": "The type of hearing loss in otosclerosis may be:",
+  "options": {
+   "A": "Conductive",
+   "B": "Sensorineural",
+   "C": "Mixed",
+   "D": "All of the above"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Stapedial otosclerosis gives conductive loss, cochlear otosclerosis gives sensorineural loss and the two together give mixed loss.",
+  "key_note": "",
+  "figure": ""
+ }
+]

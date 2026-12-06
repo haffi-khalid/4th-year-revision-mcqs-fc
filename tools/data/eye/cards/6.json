@@ -1,0 +1,468 @@
+[
+ {
+  "id": "6-f1",
+  "covers": [
+   "6-1",
+   "6-3"
+  ],
+  "f": "Which gland produces most of the aqueous layer of the tear film?",
+  "a": "The main lacrimal gland (with accessory glands of Krause and Wolfring).",
+  "w": "The aqueous layer is the thick middle layer. Meibomian glands do not contribute to it.",
+  "x": "Meibomian gland is the usual wrong pick; it makes lipid.",
+  "r": "Jatoi, pdf p.67"
+ },
+ {
+  "id": "6-f2",
+  "covers": [
+   "6-2"
+  ],
+  "f": "Name the accessory lacrimal glands.",
+  "a": "Glands of Krause (fornices) and Wolfring (tarsal borders).",
+  "w": "They give basal aqueous tears. Zeis and Moll are lid margin sebaceous and sweat glands.",
+  "r": ""
+ },
+ {
+  "id": "6-f3",
+  "covers": [
+   "6-4"
+  ],
+  "f": "Which glands secrete the lipid layer of the tear film?",
+  "a": "Meibomian glands (minor help from glands of Zeis).",
+  "w": "The oily outer layer slows evaporation of tears.",
+  "r": "Jatoi, pdf p.67"
+ },
+ {
+  "id": "6-f4",
+  "covers": [
+   "6-5"
+  ],
+  "f": "Which cells produce the mucin component of tears?",
+  "a": "Conjunctival goblet cells (plus crypts of Henle and glands of Manz).",
+  "w": "Mucin makes the hydrophobic corneal epithelium wettable.",
+  "r": "Jatoi, pdf p.67"
+ },
+ {
+  "id": "6-f5",
+  "covers": [
+   "6-6",
+   "6-7"
+  ],
+  "f": "How many layers does the precorneal tear film have, and which is innermost?",
+  "a": "Three layers: lipid (outer), aqueous (middle), mucin (inner, on the epithelium).",
+  "w": "Mucin sits directly on the corneal epithelium and spreads the aqueous.",
+  "h": "LAM from outside in: Lipid, Aqueous, Mucin.",
+  "r": "Jatoi, pdf p.67"
+ },
+ {
+  "id": "6-f6",
+  "covers": [
+   "6-8"
+  ],
+  "f": "State the order of the lacrimal drainage pathway.",
+  "a": "Puncta, canaliculi, lacrimal sac, nasolacrimal duct.",
+  "w": "The gland is secretory and is not part of drainage.",
+  "r": ""
+ },
+ {
+  "id": "6-f7",
+  "covers": [
+   "6-9",
+   "6-10"
+  ],
+  "f": "Where and in which direction does the nasolacrimal duct open?",
+  "a": "Inferior meatus of the nose; the duct runs downwards, backwards and slightly laterally.",
+  "w": "It is guarded at its lower end by the valve of Hasner. Direction matters when passing a probe.",
+  "r": "Jatoi, pdf p.67"
+ },
+ {
+  "id": "6-f8",
+  "covers": [
+   "6-11"
+  ],
+  "f": "A lacrimal sac swelling lies in relation to the medial palpebral ligament how?",
+  "a": "Below the ligament.",
+  "w": "Most of the sac lies below the ligament, so sac swellings bulge below it. A swelling above it points to another cause.",
+  "r": ""
+ },
+ {
+  "id": "6-f9",
+  "covers": [
+   "6-12",
+   "6-37"
+  ],
+  "f": "Which part of the lacrimal passage is the last to canalize, and what does its delay cause?",
+  "a": "Lower end of the nasolacrimal duct (valve of Hasner); delay causes congenital nasolacrimal duct obstruction.",
+  "w": "Incomplete canalization at birth gives epiphora and sticky discharge with a positive regurgitation test in a child with normal corneal size.",
+  "r": "Jatoi, pdf p.67"
+ },
+ {
+  "id": "6-f10",
+  "covers": [
+   "6-13"
+  ],
+  "f": "Fever, upper outer orbital pain, S-shaped ptosis, tender nodes: what is the diagnosis?",
+  "a": "Acute dacryoadenitis.",
+  "w": "The inflamed lacrimal gland sits in the upper outer orbit and bends the lid margin into an S shape.",
+  "x": "Dacryocystitis is at the medial canthus, not here.",
+  "r": ""
+ },
+ {
+  "id": "6-f11",
+  "covers": [
+   "6-14"
+  ],
+  "f": "Most common cause of non-Sjogren aqueous deficient dry eye?",
+  "a": "Age related hyposecretion.",
+  "w": "Rheumatoid arthritis causes secondary Sjogren, so it is not a non-Sjogren cause.",
+  "r": ""
+ },
+ {
+  "id": "6-f12",
+  "covers": [
+   "6-15",
+   "6-16"
+  ],
+  "f": "Most common cause of evaporative dry eye (and of dry eye in the elderly)?",
+  "a": "Meibomian gland dysfunction (posterior blepharitis).",
+  "w": "A thin lipid layer lets tears evaporate quickly.",
+  "r": ""
+ },
+ {
+  "id": "6-f13",
+  "covers": [
+   "6-17"
+  ],
+  "f": "Which systemic disease most often underlies secondary Sjogren syndrome?",
+  "a": "Rheumatoid arthritis.",
+  "w": "Secondary Sjogren is dry eye and dry mouth with a connective tissue disease, most often rheumatoid arthritis, then SLE.",
+  "r": ""
+ },
+ {
+  "id": "6-f14",
+  "covers": [
+   "6-19"
+  ],
+  "f": "Middle-aged woman with RA, gritty eyes worse in evening, wind and reading: diagnosis?",
+  "a": "Keratoconjunctivitis sicca (secondary Sjogren).",
+  "w": "Dry eye symptoms worsen as the day goes on and with wind or prolonged reading.",
+  "r": ""
+ },
+ {
+  "id": "6-f15",
+  "covers": [
+   "6-20",
+   "6-21"
+  ],
+  "f": "Gritty, watery, red eyes after heavy screen use: what is the mechanism?",
+  "a": "Evaporative dry eye from reduced blinking (computer vision syndrome).",
+  "w": "Fewer blinks lets the tear film evaporate and the surface then waters reflexly.",
+  "r": ""
+ },
+ {
+  "id": "6-f16",
+  "covers": [
+   "6-22"
+  ],
+  "f": "Corneal filaments suggest which condition?",
+  "a": "Dry eye.",
+  "w": "They are mucus and epithelial strands stuck to the cornea in moderate to severe dry eye, staining with rose bengal.",
+  "r": ""
+ },
+ {
+  "id": "6-f17",
+  "covers": [
+   "6-23",
+   "6-24"
+  ],
+  "f": "What happens to the tear meniscus in dry eye?",
+  "a": "It is low or thin; a high meniscus suggests poor drainage (epiphora).",
+  "w": "Normal meniscus is not a feature of dry eye.",
+  "r": ""
+ },
+ {
+  "id": "6-f18",
+  "covers": [
+   "6-25",
+   "6-26"
+  ],
+  "f": "Which test measures tear secretion, and what value indicates dry eye?",
+  "a": "Schirmer test; 5 mm or less wetting in 5 minutes.",
+  "w": "Normal is more than 10 mm. It measures aqueous production.",
+  "r": ""
+ },
+ {
+  "id": "6-f19",
+  "covers": [
+   "6-27"
+  ],
+  "f": "Postmenopausal woman with joint pains and dry eyes: best confirmatory test?",
+  "a": "Schirmer test.",
+  "w": "Suspected secondary Sjogren causes aqueous deficiency, which Schirmer quantifies.",
+  "r": ""
+ },
+ {
+  "id": "6-f20",
+  "covers": [
+   "6-28",
+   "6-29"
+  ],
+  "f": "What does tear break-up time test, and what is abnormal?",
+  "a": "Tear film stability; under 10 seconds is abnormal (normal 15 to 20).",
+  "w": "Watering in dry eye is reflex. Volume is tested by Schirmer, not TBUT.",
+  "r": ""
+ },
+ {
+  "id": "6-f21",
+  "covers": [
+   "6-30"
+  ],
+  "f": "Schirmer 3 mm, TBUT 11 s, regurgitation negative: what is the likely lesion?",
+  "a": "Lymphocytic infiltration of the lacrimal gland (Sjogren).",
+  "w": "Very low Schirmer with near normal TBUT means aqueous deficiency.",
+  "r": ""
+ },
+ {
+  "id": "6-f22",
+  "covers": [
+   "6-31"
+  ],
+  "f": "Which is NOT used to assess dry eye: fluorescein, rose bengal, lissamine green or methylene blue?",
+  "a": "Methylene blue.",
+  "w": "The other three stain the damaged ocular surface.",
+  "r": ""
+ },
+ {
+  "id": "6-f23",
+  "covers": [
+   "6-32"
+  ],
+  "f": "Dry eye syndrome is another name for what?",
+  "a": "Keratoconjunctivitis sicca.",
+  "w": "It is a tear film disorder from reduced production or increased evaporation.",
+  "r": ""
+ },
+ {
+  "id": "6-f24",
+  "covers": [
+   "6-33"
+  ],
+  "f": "Which drug group is the standard tear substitute in dry eye?",
+  "a": "Cellulose derivatives such as hydroxypropyl methylcellulose.",
+  "w": "They are artificial tears and the mainstay of treatment.",
+  "r": ""
+ },
+ {
+  "id": "6-f25",
+  "covers": [
+   "6-34"
+  ],
+  "f": "Which is NOT used in severe dry eye: punctal plugs, lubricants, or radiation to the lacrimal gland?",
+  "a": "Radiation to the lacrimal gland.",
+  "w": "It would destroy the gland and worsen dryness.",
+  "r": ""
+ },
+ {
+  "id": "6-f26",
+  "covers": [
+   "6-35",
+   "6-36"
+  ],
+  "f": "What is the commonest site of congenital lacrimal obstruction, and its typical presentation?",
+  "a": "Lower end of the nasolacrimal duct (valve of Hasner); watering with sticky discharge and recurrent infection.",
+  "w": "Congenital glaucoma waters without discharge and has a large cornea.",
+  "r": "Jatoi, pdf p.68"
+ },
+ {
+  "id": "6-f27",
+  "covers": [
+   "6-38"
+  ],
+  "f": "Which does NOT cause watering in an infant: buphthalmos, corneal ulcer, foreign body or congenital cataract?",
+  "a": "Congenital cataract.",
+  "w": "It presents with leukocoria and poor vision, not tearing.",
+  "r": ""
+ },
+ {
+  "id": "6-f28",
+  "covers": [
+   "6-39",
+   "6-40",
+   "6-42",
+   "6-43"
+  ],
+  "f": "First line treatment of congenital nasolacrimal duct obstruction in a 6-month-old?",
+  "a": "Lacrimal sac (hydrostatic) massage: gentle downward strokes, about 10 times, 4 times a day.",
+  "w": "Pressure over the sac raises hydrostatic pressure and can burst the membrane at the duct's lower end. About 90% open by 6 months and 95% by 9 months, so probing and DCR are not first line.",
+  "x": "Massage is contraindicated in acute dacryocystitis.",
+  "r": "Jatoi, pdf p.68"
+ },
+ {
+  "id": "6-f29",
+  "covers": [
+   "6-41",
+   "6-62"
+  ],
+  "f": "Infant with CNLDO and purulent discharge: what drops are added to massage?",
+  "a": "Topical antibiotic such as tobramycin or gentamicin.",
+  "w": "They control secondary infection while the duct opens. Steroid combinations are not needed.",
+  "r": "Jatoi, pdf p.68"
+ },
+ {
+  "id": "6-f30",
+  "covers": [
+   "6-44"
+  ],
+  "f": "CNLDO persisting at 1.5 years: treatment?",
+  "a": "Probing and syringing.",
+  "w": "Done after failure of conservative care beyond about 1 year. DCR is deferred.",
+  "r": ""
+ },
+ {
+  "id": "6-f31",
+  "covers": [
+   "6-45",
+   "6-47"
+  ],
+  "f": "Adult with epiphora, medial canthal swelling and mucopurulent reflux on pressing the sac: diagnosis and first test?",
+  "a": "Chronic dacryocystitis; regurgitation test.",
+  "w": "Pus refluxes because the outflow below the sac is blocked.",
+  "r": ""
+ },
+ {
+  "id": "6-f32",
+  "covers": [
+   "6-46"
+  ],
+  "f": "Regurgitation from both puncta indicates what?",
+  "a": "Nasolacrimal duct is blocked.",
+  "w": "Canaliculi and sac are patent, so fluid refluxes via the other punctum.",
+  "r": ""
+ },
+ {
+  "id": "6-f33",
+  "covers": [
+   "6-48",
+   "6-49"
+  ],
+  "f": "What does probing and syringing tell you, and what if saline does not reach the nose?",
+  "a": "It localizes the likely level of obstruction; no saline in the nose with reflux means total nasolacrimal duct block.",
+  "w": "It is contraindicated in acute dacryocystitis.",
+  "r": ""
+ },
+ {
+  "id": "6-f34",
+  "covers": [
+   "6-50"
+  ],
+  "f": "Syringing passes but is slow, regurgitation negative: which test next?",
+  "a": "Jones dye test.",
+  "w": "It is used for partial obstruction or pump failure, not total obstruction.",
+  "r": ""
+ },
+ {
+  "id": "6-f35",
+  "covers": [
+   "6-51"
+  ],
+  "f": "Epiphora after facial palsy with good lid closure and no inflammation: cause?",
+  "a": "Lacrimal pump failure (orbicularis weakness).",
+  "w": "Poor muscle tone prevents tears being pumped into the canaliculi.",
+  "r": ""
+ },
+ {
+  "id": "6-f36",
+  "covers": [
+   "6-52"
+  ],
+  "f": "What can occlude the lacrimal canaliculus?",
+  "a": "Foreign body (including an impacted eyelash), inflammation (canaliculitis, trachoma, herpes) and trauma.",
+  "w": "Any of these can block the narrow canaliculus and cause epiphora.",
+  "r": ""
+ },
+ {
+  "id": "6-f37",
+  "covers": [
+   "6-54"
+  ],
+  "f": "Structure damaged in medial canthal laceration causing epiphora?",
+  "a": "Canaliculi.",
+  "w": "They lie superficially in the medial lid margin and need stent repair.",
+  "r": ""
+ },
+ {
+  "id": "6-f38",
+  "covers": [
+   "6-55",
+   "6-56"
+  ],
+  "f": "Commonest cause of chronic and recurrent acute dacryocystitis?",
+  "a": "Nasolacrimal duct obstruction.",
+  "w": "Stagnant tears in the sac get secondarily infected; infection is the consequence.",
+  "r": ""
+ },
+ {
+  "id": "6-f39",
+  "covers": [
+   "6-57"
+  ],
+  "f": "Treatment of chronic dacryocystitis in an adult?",
+  "a": "Dacryocystorhinostomy (DCR).",
+  "w": "It bypasses the blocked duct. Probing does not cure adult obstruction.",
+  "r": ""
+ },
+ {
+  "id": "6-f40",
+  "covers": [
+   "6-58"
+  ],
+  "f": "DCR connects which two structures?",
+  "a": "Lacrimal sac and nasal mucosa of the middle meatus.",
+  "w": "A bony ostium is made in the lacrimal fossa. The inferior meatus is the normal duct opening.",
+  "r": ""
+ },
+ {
+  "id": "6-f41",
+  "covers": [
+   "6-59"
+  ],
+  "f": "Which is NOT a contraindication to DCR: atrophic rhinitis, sac tumour, TB of sac, or rhinolith?",
+  "a": "Rhinolith.",
+  "w": "A stone is removed; the others call for dacryocystectomy or other measures.",
+  "r": ""
+ },
+ {
+  "id": "6-f42",
+  "covers": [
+   "6-60",
+   "6-61"
+  ],
+  "f": "Acute dacryocystitis with abscess: management?",
+  "a": "Systemic antibiotics, warm compresses and drainage if abscess; DCR after settling. No massage or probing.",
+  "w": "Massage can spread infection.",
+  "r": ""
+ },
+ {
+  "id": "6-f43",
+  "covers": [
+   "6-18"
+  ],
+  "f": "What is the commonest ocular complication of rheumatoid arthritis?",
+  "a": "Keratoconjunctivitis sicca (dry eye).",
+  "w": "Scleritis is more serious but less common; acute anterior uveitis goes with HLA-B27 disease, not rheumatoid arthritis.",
+  "h": "",
+  "x": "Picking necrotising scleritis because it is the most dangerous.",
+  "r": ""
+ },
+ {
+  "id": "6-f44",
+  "covers": [
+   "6-53"
+  ],
+  "f": "What is the commonest cause of acquired (secondary) punctal stenosis?",
+  "a": "Chronic blepharitis.",
+  "w": "Irradiation, cicatrising conjunctivitis and cytotoxic drugs such as 5-fluorouracil also cause it, but much less often.",
+  "h": "",
+  "x": "",
+  "r": ""
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "G9-f1",
+  "f": "What connects the lateral ventricles to the third ventricle?",
+  "a": "The foramen of Monro (interventricular foramen)",
+  "w": "The aqueduct of Sylvius joins the third and fourth ventricles; Luschka and Magendie drain the fourth.",
+  "h": "Monro = Mono-lateral to third",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "G9-1"
+  ]
+ },
+ {
+  "id": "G9-f2",
+  "f": "Calcification in the sellar region in a young girl suggests which tumour?",
+  "a": "Craniopharyngioma",
+  "w": "It arises from Rathke pouch remnants, often calcified, and causes bitemporal field loss.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "G9-2"
+  ]
+ },
+ {
+  "id": "G9-f3",
+  "f": "LMN VII palsy, sensorineural deafness, vertigo, ataxia and absent corneal reflex: where is the lesion?",
+  "a": "Cerebellopontine angle (for example acoustic neuroma)",
+  "w": "Cranial nerves V, VII and VIII lie together there; loss of corneal reflex shows involvement of V.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "G9-3"
+  ]
+ },
+ {
+  "id": "G9-f4",
+  "f": "What is another name for leprosy?",
+  "a": "Hansen disease",
+  "w": "Named after Hansen, who found Mycobacterium leprae.",
+  "h": "",
+  "x": "Coats, Wilson, Devic and Eales are other named conditions.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "G9-4"
+  ]
+ },
+ {
+  "id": "G9-f5",
+  "f": "What test is done for a newly diagnosed diabetic in the emergency room?",
+  "a": "Fasting blood sugar",
+  "w": "A newly diagnosed diabetic needs a baseline blood glucose; fasting blood sugar is the only relevant test offered.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "G9-5"
+  ]
+ }
+]

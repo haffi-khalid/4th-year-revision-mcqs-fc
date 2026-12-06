@@ -1,0 +1,85 @@
+[
+ {
+  "id": "12-f1",
+  "f": "How much hospital waste per bed per day is quoted for Pakistan?",
+  "a": "About 1.5 to 2 kg (Excel gives 0.5 to 2 kg)",
+  "w": "Excel gives 0.5 to 2 kg per bed per day in large Pakistani hospitals, of which 0.1 to 0.5 kg is risk waste.",
+  "c": "Excel's range spans options A to C; the key uses the survey figure of 1.5 to 2 kg.",
+  "r": "Excel Community Medicine, pdf p.220",
+  "covers": [
+   "12-1"
+  ]
+ },
+ {
+  "id": "12-f2",
+  "f": "What is inertization in hospital waste disposal?",
+  "a": "Mixing waste (mainly pharmaceutical) with cement, lime and water before disposal",
+  "w": "It stops toxic substances leaching into surface or ground water. It is cheap but not suitable for infectious waste.",
+  "r": "Excel Community Medicine, pdf p.224",
+  "covers": [
+   "12-2"
+  ]
+ },
+ {
+  "id": "12-f3",
+  "f": "Where do small amounts of unused medicines go under the colour code?",
+  "a": "Yellow container",
+  "w": "They are crushed and put in the yellow bag with risk waste. Large amounts return to the supplier.",
+  "r": "Excel Community Medicine, pdf p.222",
+  "covers": [
+   "12-3"
+  ]
+ },
+ {
+  "id": "12-f4",
+  "f": "What is the best disposal for anatomical or pathological waste and pharmaceutical waste?",
+  "a": "Incineration",
+  "w": "Autoclave, microwave and chemical treatment are inadequate, and landfill is unacceptable.",
+  "r": "Excel Community Medicine, pdf p.223, p.224",
+  "covers": [
+   "12-4",
+   "12-5"
+  ]
+ },
+ {
+  "id": "12-f5",
+  "f": "What burning efficiency marks a poor incinerator?",
+  "a": "Burning efficiency under 90 percent",
+  "w": "A good one burns almost completely, is double chambered with scrubbers and has safe emissions.",
+  "r": "",
+  "covers": [
+   "12-6"
+  ],
+  "x": "A low temperature such as 300 to 400 C is also wrong; good incinerators run at about 800 to 1200 C."
+ },
+ {
+  "id": "12-f6",
+  "f": "How is chlorinated plastic waste disposed?",
+  "a": "Autoclaving or chemical disinfection, then shredding",
+  "w": "Burning PVC releases dioxins and furans.",
+  "r": "",
+  "covers": [
+   "12-7"
+  ]
+ },
+ {
+  "id": "12-f7",
+  "f": "How is liquid hospital waste such as blood and sera treated?",
+  "a": "Chemical disinfection, then into the sewer",
+  "w": "It suits blood, urine, stool and hospital sewage.",
+  "r": "Excel Community Medicine, pdf p.223",
+  "covers": [
+   "12-8"
+  ]
+ },
+ {
+  "id": "12-f8",
+  "f": "What is the most economical way to reduce hospital waste load?",
+  "a": "Segregation at source",
+  "w": "It keeps the hazardous 15 to 20 percent apart, so only that part needs costly treatment.",
+  "r": "Excel Community Medicine, pdf p.222",
+  "covers": [
+   "12-9"
+  ]
+ }
+]

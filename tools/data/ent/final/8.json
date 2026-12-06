@@ -1,0 +1,1513 @@
+[
+ {
+  "cids": [
+   "C00638"
+  ],
+  "stem": "Preauricular sinus results from failure of complete fusion of tubercles of which branchial arches?",
+  "options": {
+   "A": "1st and 2nd branchial arches",
+   "B": "2nd and 3rd branchial arches",
+   "C": "3rd and 4th branchial arches",
+   "D": "1st and 3rd branchial arches",
+   "E": "3rd and 6th branchial arches"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The auricle forms from six hillocks (tubercles) of the 1st and 2nd branchial arches; incomplete fusion leaves a preauricular pit or sinus, usually in front of the crus of the helix.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00639"
+  ],
+  "stem": "A 5-year-old girl is diagnosed with a preauricular cyst. What is the cause of this condition?",
+  "options": {
+   "A": "Infection of a hair follicle",
+   "B": "Congenital anomaly",
+   "C": "Sebaceous cyst",
+   "D": "Lymphadenitis",
+   "E": "Neoplasm"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A preauricular sinus or cyst is a congenital anomaly from incomplete fusion of the auricular tubercles; when the sinus opening blocks, a retention cyst forms and may get repeatedly infected.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00644"
+  ],
+  "stem": "A 19-year-old boxer with a history of blunt trauma is diagnosed with haematoma of the left pinna. Where does the blood usually collect?",
+  "options": {
+   "A": "Between the perichondrium and cartilage",
+   "B": "Between the skin and perichondrium",
+   "C": "Between the skin and subcutaneous tissue",
+   "D": "Within the layers of the skin",
+   "E": "Within the cartilage"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Auricular haematoma collects between the cartilage and its perichondrium; since the cartilage depends on the perichondrium for blood supply, it may necrose and heal as a cauliflower ear if not drained.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00187",
+   "C00859"
+  ],
+  "stem": "A 14-year-old girl had her right ear pierced 3 weeks ago, followed by severe earache and swelling of the pinna. She is not responding well to the usual treatment. If this condition is not treated aggressively, which cosmetic deformity is likely to develop?",
+  "options": {
+   "A": "Bat ear",
+   "B": "Cauliflower ear",
+   "C": "Keloid",
+   "D": "Macrotia",
+   "E": "Microtia"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Painful swelling soon after piercing that resists treatment is perichondritis; pus collects under the perichondrium, the avascular cartilage necroses and the pinna heals crumpled as a cauliflower ear. A keloid is a painless firm scar overgrowth that appears later.",
+  "key_note": "All paper keys marked C (Keloid); correct is B: acute painful infection after piercing is perichondritis, whose deformity is cauliflower ear, while keloid is a painless late scar. Paper key marked C (Keloid); correct is B: untreated perichondritis causes cartilage necrosis and cauliflower deformity, whereas keloid is unrelated to infection.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00601"
+  ],
+  "stem": "A 25-year-old man presents with a red, swollen pinna that is tender to touch, with no fluctuation. What is the treatment?",
+  "options": {
+   "A": "Analgesic and ciprofloxacin",
+   "B": "Co-amoxiclav alone",
+   "C": "Analgesic and co-amoxiclav",
+   "D": "Analgesic and incision and drainage",
+   "E": "Third-generation cephalosporin and incision and drainage"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A red, hot, tender pinna is early perichondritis, usually due to Pseudomonas, so systemic antipseudomonal antibiotics such as ciprofloxacin with analgesics are given. Incision and drainage is done only once an abscess has formed.",
+  "key_note": "Paper keys marked D (Analgesic and I&D); correct is A: Dhingra treats early perichondritis with systemic antibiotics and drains only an established abscess. Stem says 'no fluctuation' to make this explicit.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00542"
+  ],
+  "stem": "In perichondritis of the pinna, the most common causative organism is:",
+  "options": {
+   "A": "Staphylococcus aureus",
+   "B": "Streptococcus pneumoniae",
+   "C": "E. coli",
+   "D": "Pseudomonas aeruginosa",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Perichondritis of the pinna is most often caused by Pseudomonas aeruginosa (often with mixed flora), so antipseudomonal antibiotics are chosen.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00053"
+  ],
+  "stem": "A 20-year-old woman presents with a large painless swelling on the right pinna at the site of ear piercing. The swelling is round, 2 cm in diameter and firm. What is the initial option for its management?",
+  "options": {
+   "A": "Intralesional steroid injection",
+   "B": "Surgical removal",
+   "C": "Antibiotics",
+   "D": "Local pressure application (massage)",
+   "E": "Low-dose radiation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "This is a keloid. Intralesional steroid (triamcinolone) is the first-line treatment; simple excision alone usually recurs, so it is combined with steroid injection or radiation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00060",
+   "C00064",
+   "C01958",
+   "C00805"
+  ],
+  "stem": "During removal of wax from the ear canal, a patient starts coughing. This reflex is due to irritation of which nerve?",
+  "options": {
+   "A": "Auricular branch of vagus nerve",
+   "B": "Auriculotemporal nerve",
+   "C": "Facial nerve",
+   "D": "Greater auricular nerve",
+   "E": "Jacobson's nerve"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The posterior and inferior canal wall is supplied by Arnold's nerve, the auricular branch of the vagus (cranial nerve X), so touching it can trigger a reflex cough.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00640",
+   "C00786"
+  ],
+  "stem": "What is the usual location of a boil (furuncle) in the ear?",
+  "options": {
+   "A": "Outer half of the external auditory canal",
+   "B": "Outer one-third of the external auditory canal",
+   "C": "Outer two-thirds of the external auditory canal",
+   "D": "Inner one-third of the external auditory canal",
+   "E": "Any part of the external auditory canal"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A furuncle is a staphylococcal infection of a hair follicle, and hair follicles exist only in the outer cartilaginous one-third of the canal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00175",
+   "C00592",
+   "C00739"
+  ],
+  "stem": "Localised otitis externa (furunculosis) is caused by:",
+  "options": {
+   "A": "E. coli",
+   "B": "Proteus",
+   "C": "Pseudomonas",
+   "D": "Pneumococcus",
+   "E": "Staphylococcus"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A furuncle is a staphylococcal infection of a hair follicle in the cartilaginous canal. Pseudomonas is linked with diffuse and malignant otitis externa.",
+  "key_note": "One paper also had a small tick beside C (Pseudomonas); correct is E: furuncle is staphylococcal.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00077",
+   "C00453",
+   "C00172"
+  ],
+  "stem": "A young woman presents with severe left-sided otalgia of 2 days' duration that gets worse on chewing. The pinna is tender to pull and otoscopy is not possible due to extreme pain. Which organism is responsible for this condition?",
+  "options": {
+   "A": "E. coli",
+   "B": "Proteus",
+   "C": "Pseudomonas",
+   "D": "Pneumococcus",
+   "E": "Staphylococcus"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Severe pain worse on jaw movement with a tender pinna is a furuncle of the ear canal, a staphylococcal infection of a hair follicle.",
+  "key_note": "One paper circled C (Pseudomonas); correct is E: a furuncle is caused by Staphylococcus aureus. Paper keys disagreed (C Candida, D Pseudomonas, A Staph aureus); correct is A: Dhingra lists Staph aureus first for acute otitis externa and it causes furuncles.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00340",
+   "C00460",
+   "C00096",
+   "C00740",
+   "C01905"
+  ],
+  "stem": "A 16-year-old boy presents with severe pain in the right ear that increases on chewing. On examination there is a reddish swelling in the outer part of the external auditory canal and tragal tenderness is positive. The most probable diagnosis is:",
+  "options": {
+   "A": "Acute mastoiditis",
+   "B": "Aural polyp",
+   "C": "Diffuse otitis externa",
+   "D": "Furunculosis",
+   "E": "Malignant otitis externa"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A localised red swelling in the outer canal with pain out of proportion, pain on chewing and tragal tenderness is a furuncle; diabetes predisposes to it and to recurrences. Malignant otitis externa shows granulations at the bony cartilaginous junction, and diffuse otitis externa involves the whole canal with discharge.",
+  "key_note": "Option E changed by reviewer from Glomus tumour to Malignant otitis externa, a distractor used in a merged variant.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00078"
+  ],
+  "stem": "A 58-year-old man with diabetes for 30 years develops sudden pain in the right ear with fever. On examination there is severe inflammation with a small red swelling in the right external auditory canal. The tympanic membrane is intact. He is most likely suffering from:",
+  "options": {
+   "A": "Boil of the ear",
+   "B": "CSOM with cholesteatoma",
+   "C": "Malignant otitis externa",
+   "D": "Myringitis bullosa",
+   "E": "Squamous cell carcinoma of the ear"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Sudden painful onset with a small red localised swelling in the canal and an intact drum is a furuncle, common in diabetics. Malignant otitis externa is insidious with granulations on the canal floor, and the drum is intact so CSOM is excluded.",
+  "key_note": "Paper keys split between Boil (most papers) and Malignant otitis externa; correct is A. Dhingra: a furuncle is a staphylococcal infection of a hair follicle in the cartilaginous canal with pain out of proportion to its small size, and recurrent furunculosis calls for excluding diabetes; malignant otitis externa shows granulation tissue at the bony cartilaginous junction with excruciating pain. A small red swelling of sudden onset is a boil.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00456"
+  ],
+  "stem": "A 58-year-old man with diabetes for 30 years develops sudden pain in the right ear with fever. On examination there is severe inflammation with a small red swelling in the right external auditory canal. The micro-organism involved is:",
+  "options": {
+   "A": "Streptococcus",
+   "B": "Staphylococcus",
+   "C": "Meningococcus",
+   "D": "Pseudomonas",
+   "E": "H. influenzae"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The picture is a furuncle (boil) of the canal, which is a staphylococcal infection of a hair follicle. Pseudomonas causes malignant otitis externa, which presents with granulations rather than a small red swelling.",
+  "key_note": "Paper keys marked D (Pseudomonas), assuming malignant otitis externa; correct is B because the findings (sudden small red swelling, no granulations) are of a boil, as most papers keyed for the diagnosis item. Dhingra: a furuncle is a staphylococcal infection of a hair follicle in the cartilaginous canal with pain out of proportion to its small size, and recurrent furunculosis calls for excluding diabetes; malignant otitis externa shows granulation tissue at the bony cartilaginous junction with excruciating pain.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00454"
+  ],
+  "stem": "A 58-year-old man with diabetes for 30 years develops sudden pain in the right ear with fever. On examination there is severe inflammation with a small red swelling in the right external auditory canal. The antibiotic of choice is:",
+  "options": {
+   "A": "Benzyl penicillin",
+   "B": "Co-amoxiclav (amoxicillin with clavulanic acid)",
+   "C": "Azithromycin",
+   "D": "Ciprofloxacin",
+   "E": "Doxycycline"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "This is a furuncle, so a systemic anti-staphylococcal antibiotic that resists penicillinase, such as co-amoxiclav or cloxacillin, is used with analgesics. Ciprofloxacin is reserved for Pseudomonas infections such as malignant otitis externa.",
+  "key_note": "Paper keys marked D (Ciprofloxacin), assuming malignant otitis externa; the findings are of a boil (staphylococcal), so reviewer changed option B from Amoxicillin to co-amoxiclav, a penicillinase resistant choice, and made it the answer. Dhingra: a furuncle is a staphylococcal infection of a hair follicle in the cartilaginous canal with pain out of proportion to its small size, and recurrent furunculosis calls for excluding diabetes; malignant otitis externa shows granulation tissue at the bony cartilaginous junction with excruciating pain.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00528"
+  ],
+  "stem": "A 60-year-old diabetic man has returned from a holiday in the West Indies. He has severe pain in both ears with swelling and redness of the pinna, and pain on pulling the pinna. What is the treatment?",
+  "options": {
+   "A": "Ciprofloxacin, control of diabetes and analgesics",
+   "B": "Acyclovir",
+   "C": "Mastoid exploration and control of diabetes",
+   "D": "Oral amoxicillin and analgesics",
+   "E": "Control of diabetes, analgesics and antifungal medicines"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Acute bacterial otitis externa after swimming in a diabetic is usually Pseudomonas, so an antipseudomonal quinolone with diabetic control and analgesia is needed; this also guards against necrotizing otitis externa.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00535"
+  ],
+  "stem": "During hot humid weather, a 25-year-old man develops pain and severe itching in his right ear. On otoscopy, white curdy discharge is seen in the right external auditory canal. The diagnosis is:",
+  "options": {
+   "A": "Otomycosis due to Candida",
+   "B": "Aspergillosis",
+   "C": "Exostosis",
+   "D": "Otitis media with effusion",
+   "E": "Acute otitis externa"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "In otomycosis Candida appears white or creamy, Aspergillus niger black-headed and A. fumigatus pale blue or green, so white curdy debris means Candida.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00170"
+  ],
+  "stem": "A 40-year-old diabetic complains of severe itching for 10 days with conductive hearing loss. Otoscopy shows black-headed hyphae. The most likely cause is:",
+  "options": {
+   "A": "Foreign body in ear",
+   "B": "Aspergillus niger",
+   "C": "Aspergillus fumigatus",
+   "D": "Candida infection",
+   "E": "Mucormycosis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Black-headed filamentous growth on otoscopy is typical of Aspergillus niger otomycosis; A. fumigatus looks pale blue or green and Candida white.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00080",
+   "C00631",
+   "C01757"
+  ],
+  "stem": "A patient has severe itching and pain in the right ear in hot humid weather. Otoscopy reveals blotting-paper-like fungal debris in the right ear. The best treatment is:",
+  "options": {
+   "A": "Antifungal drops",
+   "B": "Analgesics and soda glycerin drops",
+   "C": "Suction clearance and antifungal drops",
+   "D": "Oral antifungal drugs",
+   "E": "Systemic antifungal drugs"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In otomycosis the fungal mass must first be removed by thorough ear toilet (suction, mopping or syringing), then topical antifungals such as clotrimazole are applied; drops alone cannot reach under the debris.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00588"
+  ],
+  "stem": "A 22-year-old woman presents with intense itching and pain in the left ear for 1 week with watery discharge. On otoscopy there are blackish spores in the left ear. The first step in management is:",
+  "options": {
+   "A": "Topical steroids",
+   "B": "Oral antifungal",
+   "C": "Topical antibiotics",
+   "D": "Aural toilet",
+   "E": "Topical antifungal"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "This is otomycosis, and the first step is thorough aural toilet to remove the fungal debris; topical antifungal is applied afterwards.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00548"
+  ],
+  "stem": "Which statement is TRUE regarding otomycosis?",
+  "options": {
+   "A": "It is caused by Pseudomonas",
+   "B": "Drug of choice is penicillin",
+   "C": "It never occurs in diabetic patients",
+   "D": "Aural toilet is of prime importance",
+   "E": "Commonest symptom is pain"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Thorough aural toilet is the key step in treating otomycosis. It is fungal (Aspergillus, Candida), is commoner in diabetics, and its main symptom is itching.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00190"
+  ],
+  "stem": "Malignant otitis externa is an aggressive disease of the external ear caused by:",
+  "options": {
+   "A": "Streptococcus pneumoniae",
+   "B": "Haemophilus influenzae",
+   "C": "Pseudomonas aeruginosa",
+   "D": "Herpes virus",
+   "E": "Mucor"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Malignant (necrotizing) otitis externa is a Pseudomonas aeruginosa infection, usually in elderly diabetics or immunosuppressed patients.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00457"
+  ],
+  "stem": "A typical feature of malignant otitis externa is:",
+  "options": {
+   "A": "Caused by Staphylococcus aureus",
+   "B": "High mitotic figures",
+   "C": "Granulations on the floor of the external auditory meatus",
+   "D": "Patient is usually young",
+   "E": "Higher incidence in females"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Granulation tissue on the floor of the canal at the bony cartilaginous junction is the typical sign. It is an infection (Pseudomonas), not a neoplasm, and affects elderly diabetics.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00594",
+   "C00902"
+  ],
+  "stem": "A 60-year-old diabetic presents with severe right-sided earache and facial paralysis for 2 days. Otoscopy shows granulations in the external auditory canal. The drug of choice is:",
+  "options": {
+   "A": "Metronidazole",
+   "B": "Corticosteroids",
+   "C": "Penicillin",
+   "D": "Clotrimazole",
+   "E": "Ciprofloxacin"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "This is malignant otitis externa due to Pseudomonas; oral ciprofloxacin (a quinolone) is effective and is given for 6 to 8 weeks with diabetic control and aural toilet.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00531"
+  ],
+  "stem": "A 44-year-old known diabetic woman has severe right-sided earache with right facial palsy. There is granulation tissue in the floor of the right external auditory canal. The most appropriate treatment is:",
+  "options": {
+   "A": "Control of diabetes only",
+   "B": "Control of diabetes, ciprofloxacin and debridement",
+   "C": "Ciprofloxacin for six weeks only",
+   "D": "Cortical mastoidectomy",
+   "E": "Removal of granulations and control of diabetes"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Malignant otitis externa is treated by control of diabetes, local toilet and debridement of granulations and dead bone, and prolonged antipseudomonal antibiotics such as ciprofloxacin.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00074",
+   "C00455"
+  ],
+  "stem": "A patient presents with severe pain in the right ear preceded by a common cold. Examination shows haemorrhagic vesicles filled with serosanguinous fluid on the ear drum. What is the diagnosis?",
+  "options": {
+   "A": "Acute suppurative otitis media",
+   "B": "Myringitis bullosa",
+   "C": "Malignant otitis externa",
+   "D": "Ramsay Hunt syndrome",
+   "E": "Otitis media with effusion"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Painful haemorrhagic blebs on the drum and deep meatus after a viral upper respiratory infection is myringitis bullosa (viral or Mycoplasma). Ramsay Hunt vesicles also involve the concha and come with facial palsy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00090"
+  ],
+  "stem": "What is the most common cause of ear wax impaction?",
+  "options": {
+   "A": "Cleaning the ears too aggressively",
+   "B": "Listening to loud music",
+   "C": "Producing too much earwax naturally",
+   "D": "Using cotton swabs (cotton buds)",
+   "E": "Using earphones"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Wax normally migrates out by itself; cotton buds push it deeper and pack it against the drum, which is the commonest reason for impaction.",
+  "key_note": "Paper keys disagreed (A, C and D); best answer is D, though the question is weak because A overlaps D and excess secretion also contributes.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00319"
+  ],
+  "stem": "A young boy has reduced hearing in the left ear. The external canal is totally blocked with hard wax. This can produce a hearing loss of about:",
+  "options": {
+   "A": "10 dB",
+   "B": "30 dB",
+   "C": "40 dB",
+   "D": "54 dB",
+   "E": "60 dB"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Complete obstruction of the ear canal causes about 30 dB conductive loss; ossicular interruption with an intact drum causes the largest loss, about 54 dB.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00186",
+   "C00024"
+  ],
+  "stem": "A 22-year-old woman presents with blockage and decreased hearing in the right ear for 2 days. Otoscopy shows hard impacted wax. The first step in management is:",
+  "options": {
+   "A": "Antibiotic drops",
+   "B": "Corticosteroid ear drops",
+   "C": "Suction",
+   "D": "Syringing",
+   "E": "Wax softening agents"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Hard impacted wax should first be softened with drops such as 5% soda glycerin for a few days, then removed by syringing or suction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00469",
+   "C00540",
+   "C00171"
+  ],
+  "stem": "A 45-year-old man develops deafness in his right ear after swimming. He has no previous ear problems and examination shows no inflammation but some hard wax. What is the best treatment?",
+  "options": {
+   "A": "Topical antibiotics",
+   "B": "Syringing",
+   "C": "Dry mopping",
+   "D": "Removal with hook",
+   "E": "5% soda glycerin and suction"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Wax that swells after water entry causes sudden deafness; softening with soda glycerin followed by removal (suction under vision) clears it safely without inflammation present.",
+  "key_note": "One paper annotation favoured C (soda glycerin then syringing); both C and D are accepted methods, but the paper key D is kept as suction is safer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00276",
+   "C00593"
+  ],
+  "stem": "A 35-year-old woman with impacted wax used soda glycerin drops for 7 days. During syringing for wax removal she developed vertigo. What is the most likely reason?",
+  "options": {
+   "A": "Pressure of water on the ear drum",
+   "B": "Previous middle ear disease",
+   "C": "Psychogenic effect",
+   "D": "Thermal stimulation of the lateral semicircular canal",
+   "E": "Vagus nerve stimulation"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Syringing water should be at body temperature; water that is too cold or too hot stimulates the lateral semicircular canal as in caloric testing and causes vertigo.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00541",
+   "C00771",
+   "C00821"
+  ],
+  "stem": "The least likely complication of syringing the ear for wax removal is:",
+  "options": {
+   "A": "Perforation of the tympanic membrane",
+   "B": "Injury to the external auditory canal",
+   "C": "Sensorineural deafness",
+   "D": "Coughing",
+   "E": "Vertigo"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Syringing may perforate the drum, injure the canal, trigger vagal cough or cause caloric vertigo, but it does not usually damage the inner ear to cause sensorineural loss.",
+  "key_note": "Source stem was garbled ('Syringing causes nystagmus in all except') and the paper key D (meatal injury) is itself a known complication; reviewer reworded the stem and chose sensorineural hearing loss.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00536",
+   "C01297"
+  ],
+  "stem": "Keratosis obturans is:",
+  "options": {
+   "A": "Fungal infection",
+   "B": "Accumulation of wax over a foreign body",
+   "C": "Accumulation of soft cerumen",
+   "D": "Faulty migration of squamous epithelial cells",
+   "E": "Hard wax"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Keratosis obturans is a pearly white plug of desquamated keratin in the deep meatus caused by failure of normal outward migration of epithelium from the drum; it may widen the bony canal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00244",
+   "C00761"
+  ],
+  "stem": "A 1-year-old baby has put a plastic bead in his ear. On otoscopy it lies in the deeper part of the meatus and totally occludes it. The best way to remove this bead is:",
+  "options": {
+   "A": "With crocodile forceps",
+   "B": "By ear syringing",
+   "C": "With a foreign body hook",
+   "D": "Under general anaesthesia using a microscope",
+   "E": "With suction"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A smooth bead impacted deep in the canal of an uncooperative infant is removed under general anaesthesia with an operating microscope; forceps tend to push smooth objects onto the drum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00645"
+  ],
+  "stem": "A 4-year-old boy has a round, smooth foreign body in his left ear. What is the most suitable method to remove it?",
+  "options": {
+   "A": "Crocodile forceps",
+   "B": "Ring probe",
+   "C": "Tilley's forceps",
+   "D": "Syringing",
+   "E": "Suction"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Most seed grains and smooth objects can be removed by syringing; smooth hard objects should not be grasped with forceps, which push them inwards. Crocodile forceps suit soft irregular objects.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00307"
+  ],
+  "stem": "A 30-year-old woman has a live insect in her right ear and is disturbed by its movements. Which ear drops should be used to kill the insect before removal?",
+  "options": {
+   "A": "Chloroform water drops",
+   "B": "Halothane drops",
+   "C": "Ketamine drops",
+   "D": "Xylocaine drops",
+   "E": "Lignocaine drops"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Dhingra: a living insect should first be killed by instilling oil, spirit or chloroform water, then removed by syringing or forceps.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00545",
+   "C00881"
+  ],
+  "stem": "An old man suddenly develops severe pain and itching in the right ear late at night while sleeping. What should he do immediately?",
+  "options": {
+   "A": "Go to a hospital",
+   "B": "Take good analgesics",
+   "C": "Put some oil in the ear",
+   "D": "Use a cotton bud",
+   "E": "Take broad-spectrum antibiotics"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Sudden pain and irritation in the ear at night while lying down suggests a live insect; instilling oil kills and immobilises it as a first aid measure before removal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00243"
+  ],
+  "stem": "A 5-year-old child presents with pain in the right ear after trauma with a pencil. Otoscopy shows a perforation in the posterior quadrant with irregular margins. Which nerve crossing the eardrum is most likely to be injured?",
+  "options": {
+   "A": "Auricular branch of the vagus",
+   "B": "Chorda tympani",
+   "C": "Glossopharyngeal nerve",
+   "D": "Lesser petrosal nerve",
+   "E": "Trigeminal nerve"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The chorda tympani crosses the medial surface of the tympanic membrane in its upper posterior part, between the fibrous and mucosal layers, so posterior perforations may injure it and alter taste.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00084",
+   "C00586"
+  ],
+  "stem": "The best treatment for traumatic perforation of the tympanic membrane is:",
+  "options": {
+   "A": "Local antibiotic drops",
+   "B": "Suction toilet and local antibiotic drops",
+   "C": "Myringoplasty",
+   "D": "Put a piece of gel foam on the perforation",
+   "E": "Observe for spontaneous healing and consider myringoplasty in case of failure"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Most traumatic perforations heal spontaneously if the ear is kept dry and no drops are put in; myringoplasty is done only if the perforation fails to heal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00271"
+  ],
+  "stem": "After a bomb blast, a 30-year-old man has pain, tinnitus and decreased hearing in the left ear. Otoscopy shows dried blood clots in the canal and a pars tensa perforation. Tuning fork tests suggest conductive hearing loss. What is the most appropriate management?",
+  "options": {
+   "A": "Gentamicin ear drops 8 hourly",
+   "B": "Keep the ear dry and systemic antibiotics",
+   "C": "Syringe the ear to remove blood clots",
+   "D": "Urgent myringoplasty to prevent infection",
+   "E": "Wait and see with regular follow-up"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A blast perforation usually heals spontaneously; the ear is kept dry, clots are left alone, no drops or syringing are used and systemic antibiotics prevent infection. Myringoplasty is only for a perforation that fails to heal.",
+  "key_note": "Paper marks disagreed between B and E (Wait and see); B is preferred as keeping the ear dry with antibiotic cover is the active advice, while observation alone omits this.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00083",
+   "C00682"
+  ],
+  "stem": "A 50-year-old woman sustained a head injury with bleeding from the left ear and a drum perforation that healed in 2 weeks. She still complains of hearing loss in that ear. Audiogram shows 60 dB conductive hearing loss and tympanogram shows high compliance. The diagnosis is:",
+  "options": {
+   "A": "Fracture temporal bone",
+   "B": "Ossicular chain disruption",
+   "C": "Scarred ear drum",
+   "D": "Stapedius tendon disruption",
+   "E": "Stapes fixation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A large conductive loss (about 54 dB or more) with an intact drum and a hypercompliant Ad tympanogram means ossicular discontinuity, commonly incudostapedial joint separation after head injury. Stapes fixation gives low compliance (As).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00788"
+  ],
+  "stem": "A boxer develops a fluctuant swelling over the pinna after getting a punch. The swelling is non-tender and he is afebrile. What is the diagnosis?",
+  "options": {
+   "A": "Haematoma of the auricle",
+   "B": "Perichondrial abscess",
+   "C": "Sebaceous cyst",
+   "D": "Furunculosis",
+   "E": "Keloid"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Blunt trauma in boxers and wrestlers causes blood to collect between the auricular cartilage and its perichondrium. An abscess would be tender with fever.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00741"
+  ],
+  "stem": "A cauliflower ear results from:",
+  "options": {
+   "A": "Pseudomonas aeruginosa infection in diabetics",
+   "B": "Blunt trauma to the pinna",
+   "C": "Congenital anomaly due to maternal use of methotrexate",
+   "D": "Frostbite",
+   "E": "Mastoidectomy operation"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "An untreated haematoma of the auricle from blunt trauma clots and organises, giving the typical cauliflower (boxer's) ear.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00765"
+  ],
+  "stem": "What is the treatment of a long-standing haematoma of the auricle?",
+  "options": {
+   "A": "Aspiration by a wide bore needle",
+   "B": "Incision and evacuation of clot",
+   "C": "Incision and evacuation of clot under aseptic measures",
+   "D": "Dressing of the ear",
+   "E": "Intravenous antibiotics"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A fresh haematoma is aspirated under strict asepsis with a pressure dressing, but a long-standing one has clotted and organised, so aspiration fails and it needs incision and evacuation under aseptic conditions to avoid perichondritis.",
+  "key_note": "Paper key marked A (aspiration); correct is C: aspiration suits a fresh liquid haematoma, while an old clotted one needs aseptic incision and drainage (Dhingra).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00830"
+  ],
+  "stem": "A 14-year-old girl had her right pinna pierced 2 days ago. She now presents with right earache and swelling of the pinna. On examination the pinna is red, hot and painful. Which organism is most likely involved?",
+  "options": {
+   "A": "Staphylococcus aureus",
+   "B": "Haemophilus influenzae",
+   "C": "Pseudomonas aeruginosa",
+   "D": "Streptococcus pneumoniae",
+   "E": "Moraxella catarrhalis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Infection of the auricular cartilage after piercing is perichondritis, and Pseudomonas with mixed flora are the common pathogens. Staphylococcus aureus is the classic organism of a furuncle, not perichondritis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00770",
+   "C00825"
+  ],
+  "stem": "All of the following are correct about a boil (furuncle) of the ear except:",
+  "options": {
+   "A": "It is an infection of the hair follicle caused by Staphylococcus haemolyticus",
+   "B": "It is very painful",
+   "C": "It occurs in the outer one third of the external auditory canal",
+   "D": "Recurrence is common",
+   "E": "It is less dangerous than a boil of the nose"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A furuncle is caused by Staphylococcus aureus, not S. haemolyticus. It is very painful, lies in the outer cartilaginous third, tends to recur (check for diabetes) and lacks the cavernous sinus risk of a nasal boil.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00646"
+  ],
+  "stem": "Why is a furuncle (boil) of the ear very painful?",
+  "options": {
+   "A": "Hair follicles are close to each other",
+   "B": "Skin of the external ear is more vascular",
+   "C": "Skin of the external ear is thin and delicate",
+   "D": "Skin of the external ear is tightly adherent to the underlying cartilage",
+   "E": "Nerve supply of the external ear is mainly pain fibres"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The canal skin is firmly bound to the underlying perichondrium, so there is no room for swelling and the inflammatory tension produces severe pain.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00647"
+  ],
+  "stem": "A young lady is diagnosed with a boil of the ear. What is the most common site to elicit tenderness?",
+  "options": {
+   "A": "Mastoid process",
+   "B": "Mastoid tip",
+   "C": "Parotid region",
+   "D": "Tragus",
+   "E": "Angle of mandible"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Pressing the tragus or pulling the pinna moves the inflamed canal skin and is very painful in a furuncle, which helps distinguish it from mastoiditis where tenderness is over the mastoid.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00899"
+  ],
+  "stem": "A boy develops severe earache and discharge from the left ear 2 days after swimming. Examination shows an oedematous external auditory canal. What is the likely diagnosis?",
+  "options": {
+   "A": "Furunculosis",
+   "B": "Malignant otitis externa",
+   "C": "Diffuse otitis externa",
+   "D": "Acute otitis media"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Diffuse otitis externa (swimmer's ear) follows moisture and maceration of canal skin in hot humid weather or swimming, giving a painful, diffusely swollen canal with discharge.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01867"
+  ],
+  "stem": "A 43-year-old man presents with itching in the ears. Otoscopy shows greasy yellow scales in the external auditory canal. What is the most probable diagnosis?",
+  "options": {
+   "A": "Eczematous otitis externa",
+   "B": "Keratosis obturans",
+   "C": "Malignant otitis externa",
+   "D": "Otomycosis",
+   "E": "Seborrhoeic otitis externa"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Seborrhoeic otitis externa accompanies seborrhoeic dermatitis of the scalp; itching is the main complaint and greasy yellow scales are seen in the canal, lobule and postauricular sulcus. Eczematous otitis externa gives weeping, crusting skin instead.",
+  "key_note": "One paper key marked A (Eczematous otitis externa); correct is E: greasy yellow scales are the hallmark of seborrhoeic otitis externa (Dhingra).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00801"
+  ],
+  "stem": "Which of the following statements regarding otitis externa is incorrect?",
+  "options": {
+   "A": "It may be caused by seborrhoea",
+   "B": "It may follow chronic suppurative otitis media",
+   "C": "It may be allergic in nature",
+   "D": "In its malignant type, Haemophilus influenzae is the causative organism",
+   "E": "Treatment includes oral and topical antibiotics"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Malignant (necrotising) otitis externa is caused by Pseudomonas aeruginosa. Otitis externa can be seborrhoeic, allergic or secondary to discharge from CSOM.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00648"
+  ],
+  "stem": "What is the most common fungus responsible for otomycosis?",
+  "options": {
+   "A": "Aspergillus",
+   "B": "Candida",
+   "C": "Mucor",
+   "D": "Rhizopus",
+   "E": "Alternaria"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Aspergillus (A. niger, A. fumigatus) is the commonest cause of otomycosis, with Candida albicans second.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00744"
+  ],
+  "stem": "Which of the following conditions is not associated with otomycosis?",
+  "options": {
+   "A": "Hot and humid climate",
+   "B": "Prolonged use of topical antibiotic-steroid preparations",
+   "C": "Open mastoidectomy cavities",
+   "D": "Wax impacted in the external auditory canal",
+   "E": "Prolonged use of hearing aids"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Otomycosis is favoured by heat and humidity, prolonged antibiotic and steroid drops, moist open cavities and occlusive hearing aids. Wax is acidic and fungistatic, so impacted wax is not a recognised predisposing factor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01908"
+  ],
+  "stem": "An obese lady complains of recurrent episodes of ear itching with blotting paper like material in her ear canals, a blocked feeling and pain. Which investigation is necessary to find the predisposing factor?",
+  "options": {
+   "A": "Complete blood count",
+   "B": "Fasting blood sugar",
+   "C": "Fasting lipids",
+   "D": "CT scan temporal bone",
+   "E": "Vitamin D level"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Recurrent otomycosis, like recurrent furunculosis, should prompt a search for diabetes mellitus, especially in an obese patient.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00650",
+   "C00895"
+  ],
+  "stem": "A patient is diagnosed with otomycosis. What is the most common symptom with which the patient presents?",
+  "options": {
+   "A": "Blood-stained ear discharge",
+   "B": "Intense itching",
+   "C": "Purulent ear discharge",
+   "D": "Severe earache",
+   "E": "Tinnitus"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Intense itching is the salient symptom of otomycosis, along with discomfort, a blocked ear and scanty watery discharge.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00653"
+  ],
+  "stem": "What is the most common finding on examination of the ear in a patient with otomycosis?",
+  "options": {
+   "A": "Wet blotting paper like material filling the external auditory canal",
+   "B": "Dry ear with the canal filled with spores",
+   "C": "Inflamed canal with flakes of epithelium sticking to its walls",
+   "D": "Squamous debris filling the external auditory canal",
+   "E": "External canal filled with wax"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Fungal debris looks like wet blotting paper or wet newspaper, black-headed with A. niger and white with Candida.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00883",
+   "C00897",
+   "C00177",
+   "C00543"
+  ],
+  "stem": "A 40-year-old lady presents with a 1 week history of severe itching, a sense of blockage and a dirty mushy discharge from the left ear. Examination shows a black, wet blotting paper like mass in the left canal; the canal skin is moist and congested and the tympanic membrane is normal. What is the most likely diagnosis?",
+  "options": {
+   "A": "Wax",
+   "B": "Diffuse otitis externa",
+   "C": "Foreign body",
+   "D": "Otomycosis",
+   "E": "Malignant otitis externa"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Intense itching with black, wet blotting paper like debris is classic otomycosis due to Aspergillus niger. Diffuse bacterial otitis externa gives painful oedema without fungal debris.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01864",
+   "C00360"
+  ],
+  "stem": "A young man presents with severe itching in both ears and off and on pain for the last 6 weeks. He is fond of swimming. Otoscopy reveals whitish debris in the external auditory canal of both ears. What is the most suitable topical treatment?",
+  "options": {
+   "A": "Ciprofloxacin",
+   "B": "Clotrimazole",
+   "C": "Lignocaine",
+   "D": "Soda glycerine",
+   "E": "Dexamethasone"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Itching with whitish debris in a swimmer is otomycosis (Candida gives white debris), treated after ear toilet with a topical antifungal such as clotrimazole. Lignocaine only numbs and does not treat the infection.",
+  "key_note": "Some paper keys marked C (Lignocaine); correct is B (Clotrimazole), as marked in the other papers: otomycosis needs a topical antifungal.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00742"
+  ],
+  "stem": "Which of the following treatments is not recommended in otomycosis?",
+  "options": {
+   "A": "Aural toilet",
+   "B": "Topical nystatin",
+   "C": "Topical clotrimazole",
+   "D": "Topical salicylic acid in alcohol",
+   "E": "Systemic amphotericin B"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Otomycosis is a superficial infection treated by ear toilet and topical agents (nystatin, clotrimazole, salicylic acid in alcohol); systemic amphotericin B is reserved for invasive fungal disease such as mucormycosis.",
+  "key_note": "Source listed topical nystatin twice (B and C); option C corrected to topical clotrimazole.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00847",
+   "C00654"
+  ],
+  "stem": "Malignant otitis externa:",
+  "options": {
+   "A": "Is a truly malignant disease",
+   "B": "Is most commonly seen in elderly uncontrolled diabetics",
+   "C": "Has Staphylococcus aureus as the causative organism",
+   "D": "Cannot be caused by Pseudomonas aeruginosa",
+   "E": "Is histologically malignant"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Malignant otitis externa is a Pseudomonas osteomyelitis of the skull base, not a cancer; it is called malignant because of its aggressive spread, and typically affects elderly uncontrolled diabetics or immunocompromised patients.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00743",
+   "C01949",
+   "C01813",
+   "C00005",
+   "C00363",
+   "C00178",
+   "C00467",
+   "C00544",
+   "C00893",
+   "C00858"
+  ],
+  "stem": "A 65-year-old diabetic woman presents with severe excruciating pain in her left ear, worse at night. On examination there are granulations at the bony cartilaginous junction (floor) of the external auditory canal and a facial paralysis. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute mastoiditis",
+   "B": "Malignant otitis externa",
+   "C": "Otomycosis",
+   "D": "Cholesteatoma of external canal",
+   "E": "Keratosis obturans"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Severe nocturnal otalgia in an elderly diabetic with granulations in the floor of the canal at the bony cartilaginous junction is malignant (necrotising) otitis externa; spread to the skull base commonly paralyses the facial nerve.",
+  "key_note": "One source item was a recall line giving only the answer; merged here.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01865"
+  ],
+  "stem": "A 60-year-old woman on dialysis presents with severe left earache and facial nerve paralysis. Otoscopy shows granulations in the external auditory canal and CT of the temporal bone shows spreading osteomyelitis with bone destruction. What is the most likely causative organism?",
+  "options": {
+   "A": "Proteus mirabilis",
+   "B": "Pseudomonas aeruginosa",
+   "C": "Staphylococcus aureus",
+   "D": "Streptococcus pneumoniae",
+   "E": "Streptococcus pyogenes"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Necrotising (malignant) otitis externa in diabetic or immunocompromised patients is almost always caused by Pseudomonas aeruginosa.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02037"
+  ],
+  "stem": "Malignant otitis externa is an osteomyelitis of the skull base. Which radionuclide scan is best used to monitor the response to treatment (resolution of infection)?",
+  "options": {
+   "A": "Technetium-99m bone scan",
+   "B": "Gallium-67 scan",
+   "C": "PET-CT scan",
+   "D": "MRI with gadolinium",
+   "E": "CT scan with contrast"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Gallium-67 is taken up by inflammatory cells and returns to normal as infection resolves, so it is used for follow-up; a technetium bone scan stays positive long after cure because bone remodelling continues.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00651"
+  ],
+  "stem": "Bullous myringitis is also known as:",
+  "options": {
+   "A": "Herpes zoster oticus",
+   "B": "Malignant otitis externa",
+   "C": "Otitis externa haemorrhagica",
+   "D": "Diffuse otitis externa",
+   "E": "Furunculosis"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Myringitis bullosa (otitis externa haemorrhagica) produces haemorrhagic blebs on the tympanic membrane and deep meatus, probably viral or mycoplasmal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00775"
+  ],
+  "stem": "A 10-year-old boy presents with a 2 day history of right otalgia. On examination there are blebs in the external canal and on the tympanic membrane, and he is in severe pain. There is no hearing loss and no fever. Management would include:",
+  "options": {
+   "A": "Discussing with the parents the possibility of facial nerve paralysis",
+   "B": "Passive immunoprophylaxis with IgG",
+   "C": "A bolus of steroids",
+   "D": "Parenteral antibiotics",
+   "E": "Analgesics"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Bullous myringitis is self-limiting; treatment is relief of severe pain with analgesics, with antibiotics only for secondary infection. Facial palsy points to herpes zoster oticus, not this.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00882"
+  ],
+  "stem": "A 14-year-old child develops hearing loss just after taking a bath. What is the likely cause?",
+  "options": {
+   "A": "Wax",
+   "B": "Foreign body",
+   "C": "Otitis externa",
+   "D": "Otitis media",
+   "E": "Otitis media with effusion"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Wax that partly fills the canal swells when water enters during bathing or swimming and suddenly blocks the canal, causing deafness and a blocked feeling.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00655",
+   "C01820",
+   "C00475",
+   "C00621"
+  ],
+  "stem": "An 18-year-old woman has hard impacted (brown) wax in both ears. Which agent is used to soften the wax?",
+  "options": {
+   "A": "Carbolic acid in glycerine",
+   "B": "Potassium chloride in glycerine",
+   "C": "Sodium bicarbonate in glycerine",
+   "D": "Sodium chloride in glycerine",
+   "E": "Silver nitrate in glycerine"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Hard impacted wax is softened with 5% sodium bicarbonate in equal parts of glycerine and water (soda glycerine) instilled for a few days before removal.",
+  "key_note": "One source item was a recall line giving only the answer (5% soda glycerine); merged here.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00652"
+  ],
+  "stem": "Syringing is advised for a 25-year-old man. Which of the following is used for this purpose?",
+  "options": {
+   "A": "Distilled water at room temperature",
+   "B": "Normal saline at body temperature",
+   "C": "Tap water at room temperature",
+   "D": "Alcohol",
+   "E": "Methylated spirit"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The fluid must be at body temperature, otherwise it stimulates the labyrinth (caloric effect) and causes vertigo; Dhingra uses boiled tap water cooled to body temperature, and saline at body temperature is the only option here that meets this rule.",
+  "key_note": "Paper keys disagreed (A in one, B in another, with a note favouring C); best is B because body temperature is the key requirement and room temperature fluid causes caloric vertigo; no option exactly matches Dhingra's boiled tap water at body temperature.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00719",
+   "C00709"
+  ],
+  "stem": "Ear syringing (ear wash) is contraindicated in:",
+  "options": {
+   "A": "Wax",
+   "B": "Central perforation of the tympanic membrane",
+   "C": "Otomycosis",
+   "D": "Caloric test"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Syringing through a perforation drives water into the middle ear and can reactivate a quiescent otitis media, so a perforation is a contraindication. Syringing is used for wax, ear toilet in otomycosis and caloric testing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00649"
+  ],
+  "stem": "A 22-year-old lady has wax in her right ear and gives a history of perforation of the right ear drum. What is the best method to remove the wax?",
+  "options": {
+   "A": "Syringing",
+   "B": "Ring probe or Jobson-Horne probe",
+   "C": "Crocodile forceps",
+   "D": "Normal saline at room temperature",
+   "E": "Suction clearance"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "With a perforation, syringing is contraindicated, so the wax is removed instrumentally under direct vision with a wax hook, scoop or Jobson-Horne probe (Dhingra); microsuction is also safe where available.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00656",
+   "C01776"
+  ],
+  "stem": "Syringing is done in a 20-year-old woman to remove wax. What is the least likely complication?",
+  "options": {
+   "A": "Facial nerve paralysis",
+   "B": "Otitis externa",
+   "C": "Perforation of the tympanic membrane",
+   "D": "Trauma to the external ear canal",
+   "E": "Vertigo"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Syringing can injure the canal, perforate the drum if the jet is forceful, cause vertigo if the water is not at body temperature and lead to otitis externa or reactivated otitis media, but it does not reach the facial nerve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01866"
+  ],
+  "stem": "A patient develops right-sided hearing loss after a bath with aural fullness. Otoscopy shows the external auditory canal full of a pearly white mass. What is the most likely diagnosis?",
+  "options": {
+   "A": "Cerumen impaction",
+   "B": "Furunculosis",
+   "C": "Granulations",
+   "D": "Keratosis obturans",
+   "E": "Otomycosis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A pearly white keratin mass filling the deep canal is keratosis obturans; wax is brown or yellow and otomycosis looks like wet blotting paper.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00738"
+  ],
+  "stem": "Multiple exostoses of the external auditory canal commonly occur in the:",
+  "options": {
+   "A": "Outer third of the bony canal",
+   "B": "Inner third of the bony canal",
+   "C": "Mastoid tip",
+   "D": "Cartilaginous portion of the canal",
+   "E": "Hypotympanum"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Exostoses are multiple, bilateral, smooth bony swellings in the deep bony meatus near the tympanic membrane, associated with repeated cold water swimming.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00922"
+  ],
+  "stem": "A mother brings her 4-year-old son with a history of inserting a rounded bead into his left ear. What is the most common site of impaction of such a foreign body?",
+  "options": {
+   "A": "Cartilaginous bony junction",
+   "B": "Cartilaginous part of the external auditory meatus",
+   "C": "Concha",
+   "D": "Isthmus of the external ear canal",
+   "E": "On the tympanic membrane"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The isthmus, the narrowest part of the canal in the bony portion, is where smooth round objects lodge, and clumsy attempts push them medial to it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01552",
+   "C00768",
+   "C00769",
+   "C00824"
+  ],
+  "stem": "What is the best way of managing a living insect in the external auditory canal?",
+  "options": {
+   "A": "Catch and remove it alive with forceps",
+   "B": "Remove under general anaesthesia with microscopic control",
+   "C": "Remove by syringing in the OPD",
+   "D": "Kill the insect by instilling oil, spirit or chloroform water and then remove it",
+   "E": "Remove with crocodile forceps"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Dhingra: no attempt should be made to catch a living insect alive; it is first killed by instilling oil, spirit or chloroform water and then removed by syringing or forceps.",
+  "key_note": "Options A and D reworded by reviewer: the source A (ether or chloroform) overlapped with Dhingra's chloroform water.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00754"
+  ],
+  "stem": "A characteristic feature of a traumatic tympanic membrane perforation is:",
+  "options": {
+   "A": "Multiple perforations",
+   "B": "Perforation in the pars flaccida",
+   "C": "Posterosuperior marginal perforation",
+   "D": "Central perforation with regular margins",
+   "E": "Irregular margins with congestion or blood"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A fresh traumatic perforation is ragged and irregular with blood clot or congestion at its edges, unlike the smooth regular margins of a chronic infective perforation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01945",
+   "C00815",
+   "C00466",
+   "C00634"
+  ],
+  "stem": "A 40-year-old woman presents after a slap injury to the left ear with pain and fullness. The external auditory canal is normal and there is a small central perforation in the left tympanic membrane. What is the best treatment?",
+  "options": {
+   "A": "Oral prophylactic antibiotics",
+   "B": "Topical ear drops",
+   "C": "Tympanoplasty",
+   "D": "Oral analgesics and dry ear precautions",
+   "E": "Aural toilet"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Most traumatic perforations heal spontaneously within weeks if the ear is kept dry and nothing is instilled; drops, syringing and instrumentation are avoided, and repair is considered only if healing fails.",
+  "key_note": "One source variant was not marked; the other marked keeping the ear dry, which matches. Merged variants had keys 'Precautions to keep the ear dry' and 'Leave it alone and prophylactic antibiotics'; both point to conservative care with the ear kept dry and no drops.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00861"
+  ],
+  "stem": "A woman is slapped on the left side of the face. Ear examination shows a central perforation. Which instruction will you give her?",
+  "options": {
+   "A": "Have an X-ray of the mastoid",
+   "B": "Have immediate pure tone audiometry",
+   "C": "Clean the ear canal daily with a cotton bud",
+   "D": "Do not instil any drops in the affected ear",
+   "E": "Take a bath daily"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A traumatic perforation is left alone to heal: no drops, no cleaning and the ear is kept dry, because drops or water carry infection into the middle ear.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00794"
+  ],
+  "stem": "A 20-year-old man had a road traffic accident with a blow to the back of the head. He was stable and CT brain showed nothing significant. Next day he complains of no hearing in the right ear and right facial asymmetry since the injury. Examination shows a blue right tympanic membrane and complete right facial paralysis. What is the probable diagnosis?",
+  "options": {
+   "A": "Extradural haematoma",
+   "B": "Acute suppurative otitis media",
+   "C": "Temporal bone fracture",
+   "D": "Lateral sinus thrombosis",
+   "E": "Subdural haematoma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Head injury with haemotympanum (blue drum), hearing loss and facial palsy indicates a temporal bone fracture; a transverse fracture in particular causes sensorineural loss and facial paralysis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01960"
+  ],
+  "stem": "A 30-year-old man has right-sided decreased hearing and otoscopy shows a white chalky patch on the right tympanic membrane. What is the most common cause of tympanosclerosis?",
+  "options": {
+   "A": "Barotrauma",
+   "B": "Ear infections",
+   "C": "Slap injuries",
+   "D": "Paget's disease",
+   "E": "Congenital causes"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Tympanosclerosis is hyalinisation and calcification of the drum and middle ear after repeated or chronic otitis media (and grommets), seen as white chalky plaques.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00057"
+  ],
+  "stem": "A young boy complains of reduced hearing in the left ear with no history of discharge. Pure tone audiogram shows a 30 dB conductive hearing loss. What is the usual cause of such hearing loss?",
+  "options": {
+   "A": "Cholesteatoma",
+   "B": "Foreign body in ear",
+   "C": "Otosclerosis",
+   "D": "Tympanosclerosis",
+   "E": "Wax"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Impacted wax is the commonest cause of a mild conductive loss in a child without discharge; otosclerosis presents in young adults.",
+  "key_note": "",
+  "figure": ""
+ }
+]

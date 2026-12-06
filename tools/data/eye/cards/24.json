@@ -1,0 +1,119 @@
+[
+ {
+  "id": "24-f1",
+  "f": "How does WHO define blindness?",
+  "a": "Visual acuity below 3/60 in the better eye, or a visual field of under 10 degrees around fixation",
+  "w": "The visual field criterion (less than 10 degrees) is the answer offered here. Exactly 3/60 does not meet the cut-off.",
+  "h": "",
+  "x": "3/60 itself is not below 3/60.",
+  "c": "Item wording was repaired by the reviewer; the key is the field of under 10 degrees.",
+  "r": "",
+  "covers": [
+   "24-1"
+  ]
+ },
+ {
+  "id": "24-f2",
+  "f": "What is the commonest cause of visual impairment worldwide?",
+  "a": "Uncorrected refractive errors",
+  "w": "Refractive error is the leading cause of reduced vision, ahead of cataract.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-2"
+  ]
+ },
+ {
+  "id": "24-f3",
+  "f": "What is the commonest cause of blindness worldwide?",
+  "a": "Cataract",
+  "w": "It remains the leading cause of blindness and is treatable by surgery.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-3"
+  ]
+ },
+ {
+  "id": "24-f4",
+  "f": "What is the leading cause of blindness in South Asia among the options listed?",
+  "a": "Glaucoma",
+  "w": "In this item glaucoma is the answer, not diabetic retinopathy; cataract is not offered.",
+  "h": "",
+  "x": "Diabetic retinopathy is not the answer here.",
+  "c": "Paper key marked diabetic retinopathy; the key here is glaucoma. Note that cataract is usually the leading cause overall in South Asia.",
+  "r": "",
+  "covers": [
+   "24-4"
+  ]
+ },
+ {
+  "id": "24-f5",
+  "f": "What is the commonest cause of blindness in working-age adults?",
+  "a": "Retinal disease",
+  "w": "Retinal disease such as diabetic retinopathy dominates in the working-age group.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-5"
+  ]
+ },
+ {
+  "id": "24-f6",
+  "f": "What is the commonest preventable cause of childhood blindness?",
+  "a": "Vitamin A deficiency",
+  "w": "It causes xerophthalmia and keratomalacia and is prevented by vitamin A supplements and nutrition.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-6"
+  ]
+ },
+ {
+  "id": "24-f7",
+  "f": "Which of these is NOT an optical low vision aid: telescope, hand magnifier, convex spectacles, concave spectacles, stand magnifier?",
+  "a": "Concave spectacles",
+  "w": "Optical aids magnify; concave (minus) lenses diminish, so they are not used.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-7"
+  ]
+ },
+ {
+  "id": "24-f8",
+  "f": "Which of these is an optical rather than non-optical low vision aid: good illumination, fluorescent colours, CCTV, guide dogs, Fresnel prisms?",
+  "a": "Fresnel prisms",
+  "w": "The question asks for the exception to the non-optical aids, and that exception is the optical device.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-8"
+  ]
+ },
+ {
+  "id": "24-f9",
+  "f": "What magnification range do battery-operated autofocus electronic spectacles give?",
+  "a": "About 5X to 10X",
+  "w": "Electronic autofocus spectacle magnifiers give moderate magnification, about 5X to 10X, as stated in the exam key.",
+  "h": "",
+  "x": "",
+  "c": "This detail is not covered in Jatoi; kept consistent with the exam key.",
+  "r": "",
+  "covers": [
+   "24-9"
+  ]
+ }
+]

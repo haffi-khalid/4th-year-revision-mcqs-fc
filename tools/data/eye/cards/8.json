@@ -1,0 +1,1174 @@
+[
+ {
+  "id": "8-f1",
+  "covers": [
+   "8-1"
+  ],
+  "f": "By what age does the cornea reach its adult size?",
+  "a": "About 2 years.",
+  "w": "The cornea grows fast after birth and reaches adult diameter (about 11.5 to 12 mm) by 2 years. A big cornea in an infant suggests congenital glaucoma (buphthalmos).",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f2",
+  "covers": [
+   "8-2",
+   "8-80"
+  ],
+  "f": "How many classical layers does the cornea have, and what are they?",
+  "a": "Five: epithelium, Bowman's membrane, stroma, Descemet's membrane, endothelium.",
+  "w": "Trabecular meshwork lies at the angle, not in the cornea. Dua's layer is a recent description; exams still teach five.",
+  "h": "",
+  "x": "Trabecular meshwork is not a corneal layer.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f3",
+  "covers": [
+   "8-3"
+  ],
+  "f": "Can the corneal epithelium regenerate?",
+  "a": "Yes, rapidly, from limbal stem cells.",
+  "w": "It is 5 to 7 layers of non-keratinised stratified squamous cells, so abrasions heal in days without scar.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f4",
+  "covers": [
+   "8-4"
+  ],
+  "f": "What happens when Bowman's membrane is damaged?",
+  "a": "It does not regenerate and heals with a scar.",
+  "w": "Bowman's is an acellular condensed superficial stroma, not a true basement membrane. Descemet's is the basement membrane of the endothelium.",
+  "h": "",
+  "x": "Calling Bowman's a basement membrane.",
+  "c": "The paper key said basement membrane; the audited answer is scar formation.",
+  "r": ""
+ },
+ {
+  "id": "8-f5",
+  "covers": [
+   "8-5"
+  ],
+  "f": "Which corneal cell layer cannot replace its lost cells by division?",
+  "a": "The endothelium.",
+  "w": "Endothelial cells do not divide; neighbours enlarge to fill gaps, and when the count falls too low the cornea turns oedematous.",
+  "h": "",
+  "x": "Bowman's also does not regenerate, but endothelium is the clinically key answer.",
+  "c": "The MCQ key is endothelium although Bowman's also does not regenerate.",
+  "r": ""
+ },
+ {
+  "id": "8-f6",
+  "covers": [
+   "8-6"
+  ],
+  "f": "Describe the corneal endothelium.",
+  "a": "A single layer of hexagonal cells.",
+  "w": "It pumps fluid out of the stroma, does not regenerate, and is easily damaged in intraocular surgery.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f7",
+  "covers": [
+   "8-7"
+  ],
+  "f": "What keeps the corneal stroma relatively dehydrated and so transparent?",
+  "a": "The endothelial Na+/K+ ATPase pump.",
+  "w": "Transparency also needs regularly spaced fine collagen lamellae and avascularity.",
+  "h": "Pump, lattice, no vessels.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f8",
+  "covers": [
+   "8-83"
+  ],
+  "f": "Damage to which corneal layer causes permanent loss of transparency by scarring?",
+  "a": "The stroma.",
+  "w": "Stromal injury heals by fibrosis with disorganised collagen, giving nebula, macula or leucoma. Epithelium regenerates.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f9",
+  "covers": [
+   "8-8"
+  ],
+  "f": "Most important predisposing risk factor for bacterial keratitis?",
+  "a": "Contact lens wear.",
+  "w": "Extended wear, overnight use and poor lens hygiene raise the risk.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f10",
+  "covers": [
+   "8-86"
+  ],
+  "f": "Is cataract a risk factor for corneal ulcer?",
+  "a": "No.",
+  "w": "Risk factors are lens wear, trauma, trichiasis, xerophthalmia, surface disease and topical steroids.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f11",
+  "covers": [
+   "8-10"
+  ],
+  "f": "Which organism can invade an intact corneal epithelium?",
+  "a": "Neisseria gonorrhoeae.",
+  "w": "Also N. meningitidis, C. diphtheriae, H. aegyptius and Listeria.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f12",
+  "covers": [
+   "8-11"
+  ],
+  "f": "Which common keratitis organism needs a break in the epithelium to invade?",
+  "a": "Pseudomonas aeruginosa.",
+  "w": "A lens induced abrasion is a typical entry. Neisseria, Corynebacterium and Haemophilus can penetrate intact epithelium.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f13",
+  "covers": [
+   "8-12"
+  ],
+  "f": "Which organism classically causes the typical creeping hypopyon ulcer (ulcus serpens)?",
+  "a": "Streptococcus pneumoniae (pneumococcus).",
+  "w": "It often follows chronic dacryocystitis or epithelial injury.",
+  "h": "",
+  "x": "Choosing fungi because of hypopyon.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f14",
+  "covers": [
+   "8-13"
+  ],
+  "f": "A diabetic contact lens wearer has a fast enlarging ulcer with hypopyon despite antibiotics. Which organism?",
+  "a": "Pseudomonas aeruginosa.",
+  "w": "It produces proteases that melt the stroma rapidly.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f15",
+  "covers": [
+   "8-14"
+  ],
+  "f": "Which investigation confirms the cause of a suppurative corneal ulcer?",
+  "a": "Corneal scraping for stains and culture.",
+  "w": "Scrape the base and edge for Gram, Giemsa, KOH and culture. The hypopyon is usually sterile.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f16",
+  "covers": [
+   "8-15"
+  ],
+  "f": "Small well-defined peripheral ulcer after fingernail trauma, no hypopyon: what topical regimen?",
+  "a": "Antibiotic monotherapy (fluoroquinolone).",
+  "w": "This is a mild bacterial keratitis; intensive combined therapy is for large central ulcers.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f17",
+  "covers": [
+   "8-16"
+  ],
+  "f": "Clear area in the centre of a sloughing corneal abscess: what is it?",
+  "a": "A descemetocele.",
+  "w": "When stroma melts away, elastic Descemet's membrane bulges forward as a clear island and may perforate.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f18",
+  "covers": [
+   "8-17"
+  ],
+  "f": "Which drug is indicated in every corneal ulcer whatever the cause?",
+  "a": "A cycloplegic (for example atropine 1%).",
+  "w": "It relieves ciliary spasm pain, prevents posterior synechiae and rests the uveitis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f19",
+  "covers": [
+   "8-18",
+   "8-44",
+   "8-93",
+   "8-94"
+  ],
+  "f": "Are topical steroids allowed in active bacterial or herpes epithelial keratitis?",
+  "a": "No, they are contraindicated.",
+  "w": "They suppress defence, boost microbial and viral replication, increase collagenolysis and risk perforation.",
+  "h": "",
+  "x": "Dendritic ulcer turns geographic with steroids.",
+  "c": "Steroids are also contraindicated in HSV epithelial keratitis; the key option is bacterial ulcer.",
+  "r": ""
+ },
+ {
+  "id": "8-f20",
+  "covers": [
+   "8-19"
+  ],
+  "f": "In which eye condition are steroid drops most harmful?",
+  "a": "Acute herpes simplex (epithelial) keratitis.",
+  "w": "Steroids enhance viral replication and turn a dendritic ulcer into a large geographic ulcer.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f21",
+  "covers": [
+   "8-87"
+  ],
+  "f": "Is fever a symptom of bacterial corneal ulcer?",
+  "a": "No.",
+  "w": "It is a local infection giving pain, photophobia, watering, discharge and blurred vision.",
+  "h": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f22",
+  "covers": [
+   "8-90",
+   "8-91",
+   "8-92"
+  ],
+  "f": "Which drug class is chosen for empirical therapy of a bacterial corneal ulcer?",
+  "a": "An intensive topical fluoroquinolone (ciprofloxacin or moxifloxacin).",
+  "w": "Broad spectrum cover plus a cycloplegic. Acyclovir is antiviral and steroids are avoided.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f23",
+  "covers": [
+   "8-95"
+  ],
+  "f": "Which measure does NOT promote corneal ulcer healing: tarsorrhaphy, bandage lens, conjunctival flap or streptokinase injection?",
+  "a": "Streptokinase injection.",
+  "w": "Healing needs surface protection and control of the infection.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f24",
+  "covers": [
+   "8-20",
+   "8-21",
+   "8-22",
+   "8-96"
+  ],
+  "f": "Major risk factor and typical patient for fungal keratitis?",
+  "a": "Trauma with vegetative matter; farmers and agricultural workers.",
+  "w": "Aspergillus and Fusarium are inoculated by twigs, crops and thorns. Hypopyon is often thick.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.112"
+ },
+ {
+  "id": "8-f25",
+  "covers": [
+   "8-97"
+  ],
+  "f": "Which trauma is NOT a predisposing factor for fungal keratitis?",
+  "a": "Trauma with a metallic object.",
+  "w": "Vegetable matter, steroids, lens wear and diabetes predispose.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f26",
+  "covers": [
+   "8-23",
+   "8-24",
+   "8-25"
+  ],
+  "f": "Which findings distinguish a fungal ulcer from a bacterial one?",
+  "a": "Dry fluffy infiltrate, feathery margins and satellite lesions.",
+  "w": "Satellite lesions are the key differentiating sign.",
+  "h": "Feathery plus satellites equals fungus.",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.112"
+ },
+ {
+  "id": "8-f27",
+  "covers": [
+   "8-26",
+   "8-27"
+  ],
+  "f": "Which culture medium is used for fungi?",
+  "a": "Sabouraud dextrose agar.",
+  "w": "Non nutrient agar with E. coli is for Acanthamoeba.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.113"
+ },
+ {
+  "id": "8-f28",
+  "covers": [
+   "8-28",
+   "8-29",
+   "8-30",
+   "8-99"
+  ],
+  "f": "First line drug for filamentous fungal keratitis?",
+  "a": "Natamycin 5% (hourly at first); azoles are alternatives.",
+  "w": "KOH showing hyphae confirms fungus. Natamycin works for most filamentous fungi; azoles such as fluconazole are alternatives.",
+  "h": "",
+  "x": "Do not use steroids in fungal ulcer.",
+  "c": "The MCQ keys fluconazole or azoles for some items; natamycin is the standard first line.",
+  "r": "Jatoi, pdf p.113"
+ },
+ {
+  "id": "8-f29",
+  "covers": [
+   "8-98"
+  ],
+  "f": "Wheat stalk embedded in cornea with infiltrate around it: what is the management?",
+  "a": "Remove the foreign body and send corneal scrapings.",
+  "w": "Vegetable matter suggests early fungal infection, so confirm before antifungal therapy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f30",
+  "covers": [
+   "8-101"
+  ],
+  "f": "Which antibiotic class is used in keratitis for its anti-collagenase effect?",
+  "a": "Tetracyclines (doxycycline).",
+  "w": "They inhibit matrix metalloproteinases and reduce stromal melting.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.113"
+ },
+ {
+  "id": "8-f31",
+  "covers": [
+   "8-31",
+   "8-32",
+   "8-102"
+  ],
+  "f": "Contact lens wearer, tap water exposure, pain out of proportion, ring infiltrate: diagnosis?",
+  "a": "Acanthamoeba keratitis.",
+  "w": "Radial perineuritis and a stromal ring infiltrate with often intact epithelium are typical.",
+  "h": "",
+  "x": "Fungal keratitis is the wrong choice.",
+  "c": "",
+  "r": "Jatoi, pdf p.113"
+ },
+ {
+  "id": "8-f32",
+  "covers": [
+   "8-33"
+  ],
+  "f": "Which culture medium grows Acanthamoeba?",
+  "a": "Non nutrient agar seeded with E. coli.",
+  "w": "Trophozoites feed on the E. coli and leave tracks.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f33",
+  "covers": [
+   "8-34"
+  ],
+  "f": "Which drug treats Acanthamoeba keratitis?",
+  "a": "Chlorhexidine 0.02% (or PHMB) drops, often with a diamidine.",
+  "w": "Biguanides kill both trophozoites and cysts.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f34",
+  "covers": [
+   "8-35",
+   "8-36",
+   "8-37",
+   "8-38",
+   "8-104"
+  ],
+  "f": "Which corneal lesion is characteristic of herpes simplex keratitis?",
+  "a": "A branching dendritic ulcer with terminal bulbs staining with fluorescein.",
+  "w": "Previous cold sores support it; the pupil may be miosed from the ciliary spasm.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f35",
+  "covers": [
+   "8-39",
+   "8-106"
+  ],
+  "f": "In which keratitis is corneal sensation characteristically reduced?",
+  "a": "Herpes simplex keratitis (also neurotrophic keratopathy).",
+  "w": "Viral damage to corneal nerves lowers sensation, a useful clue in dendritic ulcers.",
+  "h": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f36",
+  "covers": [
+   "8-108",
+   "8-109"
+  ],
+  "f": "Epithelial ulcer with reduced sensation and lid vesicles in a young adult: diagnosis?",
+  "a": "Herpes simplex keratitis.",
+  "w": "Reduced sensation with a dendritic ulcer points to HSV.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f37",
+  "covers": [
+   "8-110"
+  ],
+  "f": "Which is NOT a feature of HSV keratitis?",
+  "a": "Third nerve palsy.",
+  "w": "HSV gives dendritic and geographic ulcers, disciform and necrotic stromal keratitis, and reduced sensation.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f38",
+  "covers": [
+   "8-42",
+   "8-43",
+   "8-111",
+   "8-112",
+   "8-113",
+   "8-114"
+  ],
+  "f": "Treatment of choice for dendritic ulcer?",
+  "a": "Acyclovir 3% ointment five times a day (cycloplegic if painful).",
+  "w": "Hard contact lenses are not treatment. Steroids with antiviral cover are only for stromal disease.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f39",
+  "covers": [
+   "8-115"
+  ],
+  "f": "Treatment of choice for disciform keratitis?",
+  "a": "Topical steroids under antiviral cover.",
+  "w": "It is an immune endotheliitis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f40",
+  "covers": [
+   "8-45",
+   "8-46",
+   "8-47",
+   "8-119"
+  ],
+  "f": "Hutchinson's sign: what is it and which nerve is involved?",
+  "a": "Vesicles on the tip or side of the nose in herpes zoster ophthalmicus; nasociliary nerve.",
+  "w": "The nasociliary nerve also supplies cornea and uvea, so eye involvement is likely.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f41",
+  "covers": [
+   "8-116",
+   "8-117"
+  ],
+  "f": "What is the initial and usual picture of herpes zoster ophthalmicus?",
+  "a": "Prodromal pain then a vesicular rash along the ophthalmic division; skin involvement is almost always present.",
+  "w": "Eye signs (pseudodendrites, nummular keratitis, uveitis, scleritis) follow the rash.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f42",
+  "covers": [
+   "8-48",
+   "8-120",
+   "8-122"
+  ],
+  "f": "How do zoster pseudodendrites differ from herpes simplex dendrites?",
+  "a": "Smaller, plaque like, no terminal bulbs.",
+  "w": "They are treated with antivirals.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f43",
+  "covers": [
+   "8-49",
+   "8-50"
+  ],
+  "f": "How is herpes zoster ophthalmicus treated?",
+  "a": "Oral acyclovir 800 mg five times daily plus topical acyclovir, cycloplegic and antibiotic cover.",
+  "w": "Systemic antiviral is essential for zoster.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f44",
+  "covers": [
+   "8-51",
+   "8-52",
+   "8-53",
+   "8-54",
+   "8-55"
+  ],
+  "f": "Which keratopathy follows facial nerve palsy with lagophthalmos?",
+  "a": "Exposure keratopathy (inferior cornea).",
+  "w": "Check with fluorescein staining of the lower cornea.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f45",
+  "covers": [
+   "8-123"
+  ],
+  "f": "Management of severe exposure keratopathy?",
+  "a": "Tarsorrhaphy.",
+  "w": "Mild cases only need lubricants.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f46",
+  "covers": [
+   "8-56"
+  ],
+  "f": "Bilateral pain and photophobia 6 to 12 hours after welding: diagnosis?",
+  "a": "Ultraviolet keratitis (arc eye).",
+  "w": "UV causes diffuse punctate epithelial erosions.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f47",
+  "covers": [
+   "8-57"
+  ],
+  "f": "What is pannus?",
+  "a": "Subepithelial vascularisation with lymphocytic infiltration of the cornea.",
+  "w": "Typical of trachoma in the upper cornea.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f48",
+  "covers": [
+   "8-58"
+  ],
+  "f": "Which condition shows deep corneal vascularisation?",
+  "a": "Interstitial keratitis.",
+  "w": "Trachoma, pemphigoid and Stevens Johnson give superficial vessels.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f49",
+  "covers": [
+   "8-59",
+   "8-60",
+   "8-61",
+   "8-128",
+   "8-129"
+  ],
+  "f": "Young patient with progressive irregular myopic astigmatism and oil droplet reflex?",
+  "a": "Keratoconus.",
+  "w": "Central or paracentral thinning with steep keratometry. Eye rubbing from allergy is a risk factor.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f50",
+  "covers": [
+   "8-130",
+   "8-131",
+   "8-132"
+  ],
+  "f": "What is the refractive picture of keratoconus?",
+  "a": "Myopia with high irregular astigmatism; never hypermetropia.",
+  "w": "The steep cone raises corneal power.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f51",
+  "covers": [
+   "8-133",
+   "8-134",
+   "8-135"
+  ],
+  "f": "Signs of keratoconus?",
+  "a": "Munson sign, Vogt striae, Fleischer ring, oil droplet reflex, scissors reflex.",
+  "w": "Haab striae belong to congenital glaucoma; anterior staphyloma is not a feature.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f52",
+  "covers": [
+   "8-136",
+   "8-137"
+  ],
+  "f": "Which investigation is key for keratoconus?",
+  "a": "Corneal topography.",
+  "w": "Fluorescein angiography is not used for keratoconus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f53",
+  "covers": [
+   "8-127"
+  ],
+  "f": "What is a Fleischer ring?",
+  "a": "Iron deposit in the epithelium around the base of the cone in keratoconus.",
+  "w": "Not the copper Kayser Fleischer ring.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f54",
+  "covers": [
+   "8-62"
+  ],
+  "f": "Best way to improve vision in irregular astigmatism from ectasia?",
+  "a": "Rigid gas permeable contact lens.",
+  "w": "The tear lens neutralises irregular astigmatism. PRK is contraindicated.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f55",
+  "covers": [
+   "8-138"
+  ],
+  "f": "Which is NOT a treatment of keratoconus?",
+  "a": "Photorefractive keratectomy.",
+  "w": "It thins an already weak cornea.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f56",
+  "covers": [
+   "8-139",
+   "8-140",
+   "8-141"
+  ],
+  "f": "Treatment that halts progression of keratoconus with a clear cornea?",
+  "a": "Corneal collagen cross linking (riboflavin plus UVA).",
+  "w": "It stiffens collagen but does not restore lost vision.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f57",
+  "covers": [
+   "8-63",
+   "8-64",
+   "8-142"
+  ],
+  "f": "Advanced keratoconus with apical scarring or failed lenses: what treatment?",
+  "a": "Keratoplasty (penetrating or deep anterior lamellar).",
+  "w": "Cross linking only halts progression.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f58",
+  "covers": [
+   "8-65"
+  ],
+  "f": "What causes arcus senilis?",
+  "a": "Lipid deposition in the peripheral cornea, with a clear lucid interval at the limbus.",
+  "w": "It is an age change that never affects vision.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f59",
+  "covers": [
+   "8-68",
+   "8-124"
+  ],
+  "f": "What is band keratopathy?",
+  "a": "Calcium deposition in Bowman's layer in the interpalpebral zone.",
+  "w": "Chalky white with a clear zone at the limbus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.125"
+ },
+ {
+  "id": "8-f60",
+  "covers": [
+   "8-69"
+  ],
+  "f": "Treatment of band keratopathy?",
+  "a": "EDTA chelation after epithelial debridement.",
+  "w": "Cross linking is for keratoconus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.125"
+ },
+ {
+  "id": "8-f61",
+  "covers": [
+   "8-70"
+  ],
+  "f": "Which systemic disease causes band keratopathy through chronic uveitis?",
+  "a": "Juvenile rheumatoid arthritis.",
+  "w": "Chronic anterior uveitis deposits calcium.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f62",
+  "covers": [
+   "8-71"
+  ],
+  "f": "Which condition causes peripheral corneal thinning?",
+  "a": "Rheumatoid arthritis.",
+  "w": "Keratoconus gives central or paracentral thinning.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f63",
+  "covers": [
+   "8-72",
+   "8-125",
+   "8-126"
+  ],
+  "f": "Kayser-Fleischer ring: where and in which disease?",
+  "a": "Copper in Descemet's membrane of the peripheral cornea in Wilson disease.",
+  "w": "Golden brown ring.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f64",
+  "covers": [
+   "8-73",
+   "8-74"
+  ],
+  "f": "Are corneal dystrophies usually unilateral or bilateral?",
+  "a": "Bilateral (inherited, symmetrical, slowly progressive, non-inflammatory).",
+  "w": "A unilateral opacity suggests an acquired cause such as scarring or degeneration.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.125"
+ },
+ {
+  "id": "8-f65",
+  "covers": [
+   "8-76"
+  ],
+  "f": "Bilateral recurrent corneal erosions without injury: cause?",
+  "a": "Epithelial basement membrane dystrophy.",
+  "w": "The other main cause is fingernail trauma.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f66",
+  "covers": [
+   "8-77"
+  ],
+  "f": "Which donor condition contraindicates corneal donation?",
+  "a": "AIDS (also hepatitis, rabies, prion disease).",
+  "w": "These risk transmission.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f67",
+  "covers": [
+   "8-84"
+  ],
+  "f": "In which conditions are corneal nerves prominent?",
+  "a": "Keratoconus, leprosy, neurofibromatosis, lattice dystrophy.",
+  "w": "Nerves become visible when the cornea thins or nerves thicken: keratoconus, leprosy, neurofibromatosis and lattice (amyloid) dystrophy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f68",
+  "covers": [
+   "8-78",
+   "8-79"
+  ],
+  "f": "Full thickness central post traumatic corneal scar: what surgery?",
+  "a": "Penetrating keratoplasty.",
+  "w": "Lamellar procedures leave deep scar.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f69",
+  "covers": [
+   "8-143"
+  ],
+  "f": "Which is NOT an indication for keratoplasty?",
+  "a": "Arcus senilis.",
+  "w": "It is peripheral and never affects vision.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f70",
+  "covers": [
+   "8-144"
+  ],
+  "f": "How is the donor button sized in penetrating keratoplasty?",
+  "a": "Slightly larger than the recipient bed (0.25 to 0.5 mm).",
+  "w": "This gives a watertight closure and avoids flattening.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f71",
+  "covers": [
+   "8-145"
+  ],
+  "f": "Main advantage of DALK over penetrating keratoplasty?",
+  "a": "No risk of endothelial rejection.",
+  "w": "Host Descemet and endothelium are kept.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f72",
+  "covers": [
+   "8-146"
+  ],
+  "f": "Which disease has the worst graft prognosis?",
+  "a": "Chemical burns.",
+  "w": "Limbal stem cell loss and vascularisation; keratoconus has the best prognosis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f73",
+  "covers": [
+   "8-147"
+  ],
+  "f": "Symptomatic treatment of painful bullous keratopathy?",
+  "a": "Bandage contact lens.",
+  "w": "It covers the nerve endings exposed by ruptured bullae.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f74",
+  "covers": [
+   "8-103"
+  ],
+  "f": "Contact lens wearer with small infiltrates under 1 mm: treatment?",
+  "a": "Stop lens wear and give a broad spectrum topical antibiotic.",
+  "w": "Cover infection first; steroids come later.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f75",
+  "covers": [
+   "8-105"
+  ],
+  "f": "Which keratitis cannot present as dendritic keratitis?",
+  "a": "Candida keratitis.",
+  "w": "Dendritic or pseudodendritic lesions occur in HSV, zoster, early Acanthamoeba and healing epithelium.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f76",
+  "covers": [],
+  "f": "What is Haab striae?",
+  "a": "Breaks in Descemet's membrane from stretching in congenital glaucoma.",
+  "w": "It is not a feature of keratoconus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "8-f77",
+  "covers": [
+   "8-9"
+  ],
+  "f": "Pseudomonas keratitis is typical of which group?",
+  "a": "Contact lens wearers.",
+  "w": "Pseudomonas contaminates lens cases and enters through lens induced abrasions, causing a rapidly melting ulcer.",
+  "r": ""
+ },
+ {
+  "id": "8-f78",
+  "covers": [
+   "8-85"
+  ],
+  "f": "Least common risk factor for bacterial keratitis: lens wear, trauma, surface disease or systemic immunosuppression?",
+  "a": "Systemic immunosuppression.",
+  "w": "Most bacterial keratitis has a local cause in the eye.",
+  "r": ""
+ },
+ {
+  "id": "8-f79",
+  "covers": [
+   "8-88"
+  ],
+  "f": "Is trichiasis a sign of bacterial corneal ulcer?",
+  "a": "No, it is a risk factor.",
+  "w": "Signs are epithelial defect, stromal infiltrate, ciliary congestion and hypopyon.",
+  "r": ""
+ },
+ {
+  "id": "8-f80",
+  "covers": [
+   "8-89"
+  ],
+  "f": "Which is NOT a complication of bacterial corneal ulcer: posterior synechiae, secondary glaucoma or retinal cotton wool spots?",
+  "a": "Retinal cotton wool spots.",
+  "w": "Ulcers cause iridocyclitis with posterior synechiae and secondary glaucoma; cotton wool spots are a retinal vascular sign.",
+  "r": ""
+ },
+ {
+  "id": "8-f81",
+  "covers": [
+   "8-100"
+  ],
+  "f": "Which of these is an antifungal eye ointment: miconazole or chloramphenicol?",
+  "a": "Miconazole.",
+  "w": "Miconazole is an imidazole; chloramphenicol, Polyfax and sulphacetamide are antibacterials.",
+  "r": ""
+ },
+ {
+  "id": "8-f82",
+  "covers": [
+   "8-107"
+  ],
+  "f": "In which keratitis is corneal sensation most severely reduced?",
+  "a": "Herpes zoster keratitis.",
+  "w": "Zoster damages the nasociliary nerve fibres more than herpes simplex does.",
+  "r": ""
+ },
+ {
+  "id": "8-f83",
+  "covers": [
+   "8-40"
+  ],
+  "f": "In which corneal disease does sensation stay intact: keratoconus, HSV, zoster or leprosy?",
+  "a": "Keratoconus.",
+  "w": "It is a non-inflammatory ectasia; nerves may be prominent but still work.",
+  "r": ""
+ },
+ {
+  "id": "8-f84",
+  "covers": [
+   "8-41"
+  ],
+  "f": "Which keratitis is characteristically painless?",
+  "a": "Neuroparalytic (neurotrophic) keratitis.",
+  "w": "Loss of corneal sensation from fifth nerve damage removes pain.",
+  "r": ""
+ },
+ {
+  "id": "8-f85",
+  "covers": [
+   "8-118"
+  ],
+  "f": "Does mandibular nerve involvement raise the risk of eye involvement in zoster?",
+  "a": "No.",
+  "w": "Risk rises with nasociliary involvement (Hutchinson sign) because that nerve supplies the globe.",
+  "r": ""
+ },
+ {
+  "id": "8-f86",
+  "covers": [
+   "8-121"
+  ],
+  "f": "Is papilloedema an ocular sign of herpes zoster ophthalmicus?",
+  "a": "No.",
+  "w": "HZO causes pseudodendrites, nummular keratitis, uveitis and scleritis.",
+  "r": ""
+ },
+ {
+  "id": "8-f87",
+  "covers": [
+   "8-66",
+   "8-67"
+  ],
+  "f": "What does arcus juvenilis (arcus in a young adult) suggest?",
+  "a": "Hyperlipidaemia with raised coronary artery disease risk.",
+  "w": "Check fasting lipids in anyone with arcus before about 40.",
+  "r": ""
+ },
+ {
+  "id": "8-f88",
+  "covers": [
+   "8-75"
+  ],
+  "f": "How are corneal dystrophies classified?",
+  "a": "By layer: epithelial, Bowman, stromal and endothelial.",
+  "w": "Fundus dystrophy is not a corneal category.",
+  "r": ""
+ },
+ {
+  "id": "8-f89",
+  "covers": [
+   "8-81",
+   "8-82"
+  ],
+  "f": "Is the cornea acellular, and do more keratocytes aid transparency?",
+  "a": "No to both: it has sparse keratocytes.",
+  "w": "More cells would scatter light; clarity comes from regular lamellae, avascularity and relative dehydration.",
+  "r": ""
+ }
+]

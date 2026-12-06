@@ -1,0 +1,647 @@
+[
+ {
+  "id": "48-f1",
+  "f": "Which single midline lymphoid mass sits in the nasopharynx?",
+  "a": "Adenoids (nasopharyngeal tonsil)",
+  "w": "It is one midline mass, unlike the paired tubal and palatine tonsils.",
+  "h": "",
+  "x": "Tubal tonsils lie around the eustachian tube openings, not in the midline.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.258",
+  "covers": [
+   "48-1"
+  ]
+ },
+ {
+  "id": "48-f2",
+  "f": "Where exactly do the adenoids lie?",
+  "a": "At the junction of the roof and posterior wall of the nasopharynx",
+  "w": "They enlarge physiologically until about 6 years and shrink after puberty.",
+  "h": "",
+  "x": "Not on the lateral wall of the nasopharynx.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.258",
+  "covers": [
+   "48-2"
+  ]
+ },
+ {
+  "id": "48-f3",
+  "f": "What is the commonest presenting symptom of enlarged adenoids?",
+  "a": "Nasal obstruction, seen as mouth breathing",
+  "w": "Blocked nasopharyngeal airway forces the child to breathe through the mouth. Ear and dental effects come later.",
+  "h": "",
+  "x": "Hearing loss and prominent incisors are later effects.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.258",
+  "covers": [
+   "48-3"
+  ]
+ },
+ {
+  "id": "48-f4",
+  "f": "Name the features of adenoid facies.",
+  "a": "Elongated face, dull expression, open mouth, prominent crowded upper incisors, hitched up upper lip, pinched nose, high arched palate",
+  "w": "Chronic mouth breathing removes the moulding action of the tongue on the palate, so the palate arches and the teeth protrude.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.259",
+  "covers": [
+   "48-4",
+   "48-6"
+  ]
+ },
+ {
+  "id": "48-f5",
+  "f": "What is the typical voice of a child with grossly enlarged adenoids?",
+  "a": "Hyponasal (denasal) voice, rhinolalia clausa",
+  "w": "The blocked nasopharynx removes nasal resonance.",
+  "h": "Clausa = closed nose.",
+  "x": "Hot potato voice belongs to peritonsillar abscess, not adenoids.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.258",
+  "covers": [
+   "48-5"
+  ]
+ },
+ {
+  "id": "48-f6",
+  "f": "A snoring mouth breather aged 7 has 4 months of conductive hearing loss. What is the likely cause of the deafness?",
+  "a": "Otitis media with effusion",
+  "w": "Enlarged adenoids block the eustachian tube opening and fluid collects in the middle ear.",
+  "h": "",
+  "x": "The adenoids themselves do not cause deafness; the effusion does.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.258",
+  "covers": [
+   "48-7"
+  ]
+ },
+ {
+  "id": "48-f7",
+  "f": "Which ear problem is chosen as the most common complication of untreated adenoid hypertrophy in children?",
+  "a": "Acute suppurative otitis media",
+  "w": "Eustachian tube block and infection give middle ear disease, and the key picks acute suppurative otitis media.",
+  "h": "",
+  "x": "Sleep apnoea is a feature of severe obstruction, not the commonest complication.",
+  "c": "Otitis media with effusion is the classic cause of hearing loss in adenoid disease; the exam key here is acute suppurative otitis media.",
+  "r": "Dhingra 6th ed, pdf p.258",
+  "covers": [
+   "48-8"
+  ]
+ },
+ {
+  "id": "48-f8",
+  "f": "Which condition is NOT caused by enlarged adenoids: adenoid facies, sleep apnoea, secretory otitis media or Plummer-Vinson syndrome?",
+  "a": "Plummer-Vinson syndrome",
+  "w": "It is iron deficiency with a post-cricoid web and has no link to adenoids.",
+  "h": "",
+  "x": "Do not confuse web with adenoid obstruction.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "48-9"
+  ]
+ },
+ {
+  "id": "48-f9",
+  "f": "Enlarged adenoids cause mouth breathing, conductive deafness and aprosexia. Which feature does NOT fit?",
+  "a": "Ear discharge",
+  "w": "Discharge needs a perforated drum or otitis externa. Adenoids cause effusion behind an intact drum.",
+  "h": "Aprosexia = poor concentration.",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.259",
+  "covers": [
+   "48-10"
+  ]
+ },
+ {
+  "id": "48-f10",
+  "f": "Which complication of adenoid hypertrophy is irreversible even after adenoidectomy?",
+  "a": "Adenoid facies",
+  "w": "The dental and palatal changes are skeletal and do not reverse.",
+  "h": "",
+  "x": "Hearing loss and obstruction improve after surgery.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "48-11"
+  ]
+ },
+ {
+  "id": "48-f11",
+  "f": "Long-standing upper airway obstruction from big tonsils and adenoids can cause which cardiac condition?",
+  "a": "Cor pulmonale",
+  "w": "Chronic hypoxia leads to pulmonary hypertension and right heart failure.",
+  "h": "",
+  "x": "It affects the right ventricle, not the left.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.259",
+  "covers": [
+   "48-12"
+  ]
+ },
+ {
+  "id": "48-f12",
+  "f": "Which investigation confirms enlarged adenoids in a child?",
+  "a": "Lateral soft tissue X-ray of the nasopharynx",
+  "w": "It shows the adenoid size and the remaining air space.",
+  "h": "",
+  "x": "Endoscopy is also used but the X-ray is the standard test.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.259",
+  "covers": [
+   "48-13"
+  ]
+ },
+ {
+  "id": "48-f13",
+  "f": "What is the absolute indication for adenoidectomy?",
+  "a": "Obstructive sleep apnoea",
+  "w": "It can lead to cor pulmonale and failure to thrive, so surgery is firmly indicated.",
+  "h": "",
+  "x": "Recurrent infection and OME are relative indications.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.446",
+  "covers": [
+   "48-14"
+  ]
+ },
+ {
+  "id": "48-f14",
+  "f": "Which condition is NOT an indication for adenoidectomy?",
+  "a": "Allergic rhinitis",
+  "w": "It is treated medically with allergen avoidance, antihistamines and steroid sprays.",
+  "h": "",
+  "x": "Indications are obstruction, sleep apnoea, OME and recurrent otitis media.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.446",
+  "covers": [
+   "48-15"
+  ]
+ },
+ {
+  "id": "48-f15",
+  "f": "A child has sleep apnoea from large adenoids and a type B tympanogram with conductive loss. What is the management?",
+  "a": "Adenoidectomy plus myringotomy with grommet insertion",
+  "w": "Adenoidectomy cures the apnoea and removes the cause of the effusion; the grommet ventilates the middle ear.",
+  "h": "",
+  "x": "Doing only one leaves the other problem untreated.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "48-16"
+  ]
+ },
+ {
+  "id": "48-f16",
+  "f": "What is the commonest cause of reactionary haemorrhage after adenoidectomy?",
+  "a": "Adenoid remnants (tags) left behind",
+  "w": "Bleeding tissue tags are the source, so careful clearance prevents it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.446",
+  "covers": [
+   "48-17"
+  ]
+ },
+ {
+  "id": "48-f17",
+  "f": "How is reactionary haemorrhage after adenoidectomy treated?",
+  "a": "Under GA remove the remnants and place a postnasal pack",
+  "w": "The pack is kept about 24 hours.",
+  "h": "",
+  "x": "There is no single named vessel to ligate.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.447",
+  "covers": [
+   "48-18"
+  ]
+ },
+ {
+  "id": "48-f18",
+  "f": "How is secondary haemorrhage after adenoidectomy treated?",
+  "a": "Antibiotics and a posterior nasal pack",
+  "w": "It occurs at 5 to 10 days and is due to infection.",
+  "h": "",
+  "x": "An anterior pack does not reach the nasopharynx.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "48-19"
+  ]
+ },
+ {
+  "id": "48-f19",
+  "f": "Which is NOT a complication of adenoidectomy: rhinolalia clausa or rhinolalia aperta?",
+  "a": "Rhinolalia clausa",
+  "w": "Clausa is caused by the adenoids themselves and improves after surgery. Aperta can follow surgery from velopharyngeal insufficiency.",
+  "h": "Clausa = closed, aperta = open.",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.447",
+  "covers": [
+   "48-20"
+  ]
+ },
+ {
+  "id": "48-f20",
+  "f": "Where is a Thornwaldt cyst found?",
+  "a": "Nasopharynx, in the midline of the posterior wall",
+  "w": "It arises from the pharyngeal bursa, a remnant of the notochord attachment to the endoderm.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.260",
+  "covers": [
+   "48-21"
+  ]
+ },
+ {
+  "id": "48-f21",
+  "f": "In whom does juvenile nasopharyngeal angiofibroma occur?",
+  "a": "Almost only adolescent males aged 10 to 20 years",
+  "w": "It is thought to be testosterone dependent.",
+  "h": "",
+  "x": "It does not affect only females.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.261",
+  "covers": [
+   "48-22",
+   "48-28"
+  ]
+ },
+ {
+  "id": "48-f22",
+  "f": "Where does juvenile angiofibroma most probably arise?",
+  "a": "Near the sphenopalatine foramen in the posterior nasal cavity",
+  "w": "From here it spreads into the nasopharynx, nasal cavity and sinuses.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.261",
+  "covers": [
+   "48-23"
+  ]
+ },
+ {
+  "id": "48-f23",
+  "f": "A 14-year-old boy has massive recurrent epistaxis and a fleshy red mass filling one nostril. Diagnosis?",
+  "a": "Nasopharyngeal angiofibroma",
+  "w": "A vascular nasal mass with severe nosebleeds in a teenage boy is typical.",
+  "h": "",
+  "x": "Rhabdomyosarcoma occurs in younger children, carcinoma in older adults.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.261",
+  "covers": [
+   "48-24"
+  ]
+ },
+ {
+  "id": "48-f24",
+  "f": "What is the commonest presentation of angiofibroma?",
+  "a": "Profuse recurrent spontaneous epistaxis",
+  "w": "Progressive nasal obstruction accompanies it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.261",
+  "covers": [
+   "48-25",
+   "48-26"
+  ]
+ },
+ {
+  "id": "48-f25",
+  "f": "Is angiofibroma invasive?",
+  "a": "Yes, it is benign histologically but locally invasive",
+  "w": "It erodes bone and extends to sinuses, orbit, infratemporal fossa and cranium.",
+  "h": "",
+  "x": "'Non-invasive' is the wrong feature.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.261",
+  "covers": [
+   "48-27"
+  ]
+ },
+ {
+  "id": "48-f26",
+  "f": "Are regional lymph nodes enlarged in angiofibroma?",
+  "a": "No",
+  "w": "It is benign and spreads locally, not by lymphatics.",
+  "h": "",
+  "x": "Nodes with a nasopharyngeal mass suggest carcinoma.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "48-29"
+  ]
+ },
+ {
+  "id": "48-f27",
+  "f": "Which nerve is NOT typically involved in angiofibroma?",
+  "a": "Facial nerve (no LMN facial palsy)",
+  "w": "Extension can affect cranial nerves II, III, IV and VI. Orbital spread gives proptosis and frog-face deformity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.261",
+  "covers": [
+   "48-30"
+  ]
+ },
+ {
+  "id": "48-f28",
+  "f": "Why does local adrenaline not stop bleeding from angiofibroma?",
+  "a": "Its vessels are endothelium-lined spaces with no muscle or elastic coat",
+  "w": "They cannot contract.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.261",
+  "covers": [
+   "48-31"
+  ]
+ },
+ {
+  "id": "48-f29",
+  "f": "What is the investigation of choice for angiofibroma?",
+  "a": "Contrast-enhanced CT scan of the head",
+  "w": "It shows extent and bone destruction. MRI complements it for soft tissue and intracranial spread.",
+  "h": "",
+  "x": "Angiography is for feeders, not the first test.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.262",
+  "covers": [
+   "48-32"
+  ]
+ },
+ {
+  "id": "48-f30",
+  "f": "Which investigation is contraindicated in a suspected angiofibroma?",
+  "a": "Biopsy",
+  "w": "It can cause torrential bleeding. If essential, do it under GA with blood ready.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.262",
+  "covers": [
+   "48-33"
+  ]
+ },
+ {
+  "id": "48-f31",
+  "f": "Which pre-operative test maps the feeding vessels of angiofibroma and allows embolisation?",
+  "a": "Angiography",
+  "w": "Feeders are mostly from the external carotid system.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.263",
+  "covers": [
+   "48-34"
+  ]
+ },
+ {
+  "id": "48-f32",
+  "f": "What is the treatment of choice for juvenile angiofibroma?",
+  "a": "Surgical excision, endoscopic or open, after embolisation",
+  "w": "The tumour does not regress reliably, so wait and watch is wrong.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.263",
+  "covers": [
+   "48-35"
+  ]
+ },
+ {
+  "id": "48-f33",
+  "f": "What is the best way to reduce blood loss at surgery for angiofibroma?",
+  "a": "Pre-operative angiography with embolisation of feeders",
+  "w": "Angiography alone only shows the vessels; embolising them lowers vascularity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.264",
+  "covers": [
+   "48-36"
+  ]
+ },
+ {
+  "id": "48-f34",
+  "f": "Which vessel is embolised before angiofibroma excision?",
+  "a": "Internal maxillary artery",
+  "w": "It is the main feeder, from the external carotid. The internal carotid must never be embolised.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "48-37"
+  ]
+ },
+ {
+  "id": "48-f35",
+  "f": "Where does nasopharyngeal carcinoma most commonly start?",
+  "a": "Fossa of Rosenmuller (lateral pharyngeal recess behind the torus tubarius)",
+  "w": "This site must be inspected in any suspected case.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.266",
+  "covers": [
+   "48-38",
+   "48-39"
+  ]
+ },
+ {
+  "id": "48-f36",
+  "f": "Which tumour commonly spreads to the retropharyngeal nodes?",
+  "a": "Nasopharyngeal carcinoma",
+  "w": "The nasopharynx drains first to the lateral retropharyngeal (Rouviere) nodes, then upper jugular and posterior triangle nodes.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.266",
+  "covers": [
+   "48-40"
+  ]
+ },
+ {
+  "id": "48-f37",
+  "f": "Which virus is linked to nasopharyngeal carcinoma?",
+  "a": "Epstein-Barr virus",
+  "w": "Raised EBV titres are especially seen in undifferentiated types and help diagnosis. Stony hard fixed neck nodes with blood-stained nasal discharge point to this tumour.",
+  "h": "",
+  "x": "HPV is linked mainly to oropharyngeal cancer.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.265",
+  "covers": [
+   "48-41",
+   "48-48"
+  ]
+ },
+ {
+  "id": "48-f38",
+  "f": "What is the commonest presenting feature of nasopharyngeal carcinoma?",
+  "a": "Cervical lymph node enlargement (60 to 90 percent)",
+  "w": "Nodes are present in about 75 percent at the first visit. Hearing loss and nasal obstruction follow in frequency.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.267",
+  "covers": [
+   "48-42"
+  ]
+ },
+ {
+  "id": "48-f39",
+  "f": "What is an early ear sign of nasopharyngeal carcinoma?",
+  "a": "Unilateral serous otitis media in an adult",
+  "w": "Growth in the fossa of Rosenmuller blocks the eustachian tube.",
+  "h": "",
+  "x": "Trotter's triad needs a more advanced tumour.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.266",
+  "covers": [
+   "48-43"
+  ]
+ },
+ {
+  "id": "48-f40",
+  "f": "A 60-year-old has unilateral dull drum and type B tympanogram. What is the next step?",
+  "a": "Nasopharyngoscopy",
+  "w": "Treat unilateral serous otitis media in an adult as nasopharyngeal carcinoma until proven otherwise.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.266",
+  "covers": [
+   "48-44"
+  ]
+ },
+ {
+  "id": "48-f41",
+  "f": "What is Trotter's triad and in which disease?",
+  "a": "Conductive deafness, ipsilateral temporoparietal neuralgia and palatal paralysis in nasopharyngeal carcinoma",
+  "w": "Eustachian tube block, CN V involvement and CN X involvement.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.266",
+  "covers": [
+   "48-45"
+  ]
+ },
+ {
+  "id": "48-f42",
+  "f": "Which symptom does NOT belong to Trotter's triad?",
+  "a": "Diplopia",
+  "w": "It comes from CN VI palsy, a separate effect of spread. The triad is deafness, neuralgia and palatal paralysis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.266",
+  "covers": [
+   "48-46"
+  ]
+ },
+ {
+  "id": "48-f43",
+  "f": "A patient with nasopharyngeal carcinoma has soft palate immobility and loss of gag reflex. Which nerves?",
+  "a": "IX and X",
+  "w": "Gag needs IX (sensory) and X (motor). Both pass through the jugular foramen.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.266",
+  "covers": [
+   "48-47"
+  ]
+ },
+ {
+  "id": "48-f44",
+  "f": "An older adult has unilateral conductive deafness, nasal block or epistaxis, a posterior triangle node or vagal palsy. Diagnosis?",
+  "a": "Nasopharyngeal carcinoma",
+  "w": "Eustachian tube block, same side nodes and cranial nerve palsy fit; Chinese ethnicity raises risk.",
+  "h": "",
+  "x": "Angiofibroma is a disease of adolescent boys.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.266",
+  "covers": [
+   "48-49",
+   "48-50",
+   "48-51"
+  ]
+ },
+ {
+  "id": "48-f45",
+  "f": "Which test gives the diagnosis in suspected nasopharyngeal carcinoma?",
+  "a": "Nasal endoscopy with biopsy",
+  "w": "Histology confirms it. CT and MRI are for staging.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.267",
+  "covers": [
+   "48-52"
+  ]
+ },
+ {
+  "id": "48-f46",
+  "f": "Intracranial extension or cranial nerve involvement in nasopharyngeal carcinoma is which T stage?",
+  "a": "T4",
+  "w": "T4 also includes infratemporal fossa, hypopharynx, orbit or masticator space.",
+  "h": "",
+  "x": "Bone invasion alone is T3.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.268",
+  "covers": [
+   "48-53"
+  ]
+ },
+ {
+  "id": "48-f47",
+  "f": "What is the commonest site of distant metastasis of nasopharyngeal carcinoma?",
+  "a": "Bone",
+  "w": "Lung and liver follow.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.267",
+  "covers": [
+   "48-54"
+  ]
+ },
+ {
+  "id": "48-f48",
+  "f": "What is the treatment of choice for nasopharyngeal carcinoma, including stage I and II?",
+  "a": "Radiotherapy",
+  "w": "The tumour is radiosensitive and hard to reach surgically. Stage I and II get radiotherapy alone to the primary and both sides of the neck.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.267",
+  "covers": [
+   "48-55",
+   "48-57"
+  ]
+ },
+ {
+  "id": "48-f49",
+  "f": "What is the best treatment for stage III or IV nasopharyngeal carcinoma?",
+  "a": "Combined chemoradiotherapy",
+  "w": "Cisplatin-based chemotherapy is added to radiotherapy in advanced stages.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.267",
+  "covers": [
+   "48-56"
+  ]
+ }
+]

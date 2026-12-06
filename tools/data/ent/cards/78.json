@@ -1,0 +1,383 @@
+[
+ {
+  "id": "78-f1",
+  "f": "In which quadrant is myringotomy done for grommet insertion in OME?",
+  "a": "Anteroinferior",
+  "w": "A small radial incision here is standard; posteroinferior is also used.",
+  "h": "",
+  "x": "Avoid the posterosuperior quadrant.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-1"
+  ]
+ },
+ {
+  "id": "78-f2",
+  "f": "Why is the posterosuperior quadrant avoided for myringotomy?",
+  "a": "Risk of injuring the incudostapedial joint",
+  "w": "The long process of the incus lies just behind it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-2"
+  ]
+ },
+ {
+  "id": "78-f3",
+  "f": "In which condition is myringotomy NOT indicated?",
+  "a": "Chronic suppurative otitis media",
+  "w": "A perforation already exists, so there is nothing to drain.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-3"
+  ]
+ },
+ {
+  "id": "78-f4",
+  "f": "What is myringoplasty?",
+  "a": "Reconstruction (repair) of the tympanic membrane",
+  "w": "With ossicular repair it becomes tympanoplasty.",
+  "h": "",
+  "x": "Incision of the drum is myringotomy.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-4"
+  ]
+ },
+ {
+  "id": "78-f5",
+  "f": "What is the surgery of choice for a dry tubotympanic CSOM with perforation?",
+  "a": "Myringoplasty",
+  "w": "Closing the central perforation restores hearing.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-5"
+  ]
+ },
+ {
+  "id": "78-f6",
+  "f": "Which graft is frequently used in middle ear reconstruction among the options?",
+  "a": "Tragal perichondrium",
+  "w": "Temporalis fascia is the commonest graft; areolar fascia, tragal perichondrium and cartilage are also used.",
+  "h": "",
+  "x": "Composite skin and cartilage graft is not used for the middle ear.",
+  "c": "Book lists temporalis fascia as commonest; the key option is tragal perichondrium.",
+  "r": "",
+  "covers": [
+   "78-6"
+  ]
+ },
+ {
+  "id": "78-f7",
+  "f": "Which type of tympanoplasty fenestrates the horizontal canal for a fixed stapes footplate?",
+  "a": "Type V",
+  "w": "The round window still works, so a new window is made in the horizontal semicircular canal.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-7"
+  ]
+ },
+ {
+  "id": "78-f8",
+  "f": "Which mastoidectomy leaves the posterior meatal wall intact (canal wall up)?",
+  "a": "Cortical (simple) mastoidectomy",
+  "w": "It clears the mastoid air cells and keeps the middle ear and ossicles.",
+  "h": "",
+  "x": "Modified radical and radical operations are canal wall down.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-8",
+   "78-9"
+  ]
+ },
+ {
+  "id": "78-f9",
+  "f": "Which of the options is a canal wall down operation?",
+  "a": "Modified radical mastoidectomy",
+  "w": "The posterior canal wall is removed to make a single cavity with the meatus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-10"
+  ]
+ },
+ {
+  "id": "78-f10",
+  "f": "Which operation was likely done for extensive cholesteatoma of the middle ear and mastoid?",
+  "a": "Radical mastoidectomy",
+  "w": "Extensive disease needs canal wall down surgery. Cortical mastoidectomy is for acute mastoiditis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-11"
+  ]
+ },
+ {
+  "id": "78-f11",
+  "f": "What is the commonest extracranial complication of mastoidectomy?",
+  "a": "Facial nerve palsy",
+  "w": "The nerve runs through the operative field, especially when cholesteatoma distorts anatomy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-12"
+  ]
+ },
+ {
+  "id": "78-f12",
+  "f": "Loss of taste over the anterior two-thirds of the tongue after surgery suggests which operation?",
+  "a": "Mastoidectomy (chorda tympani injury)",
+  "w": "The chorda tympani crosses the middle ear.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-13"
+  ]
+ },
+ {
+  "id": "78-f13",
+  "f": "Which incision is used for submucous resection (SMR) of the septum?",
+  "a": "Killian's incision",
+  "w": "Dhingra describes a curvilinear incision with forward convexity at the mucocutaneous junction on the left side of the septum.",
+  "h": "",
+  "x": "Freer's incision is for septoplasty.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.428",
+  "covers": [
+   "78-14"
+  ]
+ },
+ {
+  "id": "78-f14",
+  "f": "Which incision is used for septoplasty?",
+  "a": "Freer's (or hemitransfixion) incision",
+  "w": "Freer's (hemitransfixion) incision lies between the caudal end of the septal cartilage and the columella. For a simple deviation Dhingra also uses a curvilinear incision 2 to 3 mm above the caudal cartilage on the concave side.",
+  "h": "",
+  "x": "The SMR incision is at the mucocutaneous junction on the left.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.430",
+  "covers": [
+   "78-15"
+  ]
+ },
+ {
+  "id": "78-f15",
+  "f": "After SMR, when are nasal packs removed?",
+  "a": "After 24 to 48 hours",
+  "w": "Packs hold the flaps and prevent haematoma.",
+  "h": "",
+  "x": "Longer packing raises infection risk.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.428",
+  "covers": [
+   "78-16"
+  ]
+ },
+ {
+  "id": "78-f16",
+  "f": "A deviated septum, hypertrophied inferior turbinate and opaque maxillary sinuses in an adult: best surgery?",
+  "a": "Septoplasty, proof puncture and inferior turbinectomy",
+  "w": "Septoplasty is more conservative than SMR; antral washout treats infected sinuses.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-17"
+  ]
+ },
+ {
+  "id": "78-f17",
+  "f": "What does proof puncture drain, and through which site?",
+  "a": "The maxillary sinus, through the inferior meatus",
+  "w": "A trocar and cannula pierce the thin lateral wall of the inferior meatus about 1.5 to 2 cm behind the anterior end of the inferior turbinate.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.423",
+  "covers": [
+   "78-18",
+   "78-19"
+  ]
+ },
+ {
+  "id": "78-f18",
+  "f": "What are the common complications of proof puncture?",
+  "a": "Orbital and cheek injury",
+  "w": "The trocar can pierce the antral roof (orbital floor, causing proptosis) or the anterior wall into cheek soft tissue.",
+  "h": "",
+  "x": "Air embolism is rare.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.423",
+  "covers": [
+   "78-20",
+   "78-21"
+  ]
+ },
+ {
+  "id": "78-f19",
+  "f": "Which sinus is drained by trephination?",
+  "a": "Frontal sinus",
+  "w": "A small incision below the medial end of the eyebrow, drilling the sinus floor.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-22"
+  ]
+ },
+ {
+  "id": "78-f20",
+  "f": "Which incision is used for Caldwell-Luc operation?",
+  "a": "Horizontal sublabial incision",
+  "w": "The antrum is opened through the canine fossa.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.426",
+  "covers": [
+   "78-23"
+  ]
+ },
+ {
+  "id": "78-f21",
+  "f": "Caldwell-Luc operation is indicated in which condition?",
+  "a": "Oroantral fistula",
+  "w": "Fistula closure with removal of diseased antral mucosa is a classic indication.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.426",
+  "covers": [
+   "78-24"
+  ]
+ },
+ {
+  "id": "78-f22",
+  "f": "What is a contraindication to Caldwell-Luc operation?",
+  "a": "Unerupted teeth in children",
+  "w": "The canine fossa approach can damage developing tooth buds.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.426",
+  "covers": [
+   "78-25"
+  ]
+ },
+ {
+  "id": "78-f23",
+  "f": "Which is NOT a complication of external ethmoidectomy?",
+  "a": "Facial nerve paralysis",
+  "w": "Possible complications are lacrimal sac injury, supraorbital nerve injury, CSF leak and scar.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-26"
+  ]
+ },
+ {
+  "id": "78-f24",
+  "f": "What does FESS stand for and which telescopes are used?",
+  "a": "Functional endoscopic sinus surgery; 0, 30 and 70 degree telescopes",
+  "w": "Angled scopes view the frontal recess and maxillary sinus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-27",
+   "78-28"
+  ]
+ },
+ {
+  "id": "78-f25",
+  "f": "FESS is NOT the operation of choice for which condition?",
+  "a": "Twisted nose",
+  "w": "It is an external deformity needing rhinoplasty or septorhinoplasty.",
+  "h": "",
+  "x": "FESS treats chronic sinusitis, polyps and mucoceles.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-29"
+  ]
+ },
+ {
+  "id": "78-f26",
+  "f": "What is the value of FESS?",
+  "a": "Restores sinonasal function, preserves drainage via natural ostia and avoids external scars (all of the above)",
+  "w": "It clears the ostiomeatal complex.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-30"
+  ]
+ },
+ {
+  "id": "78-f27",
+  "f": "In which plane is tonsillectomy dissection done?",
+  "a": "Loose areolar tissue between capsule and superior constrictor",
+  "w": "This peritonsillar plane reduces bleeding.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-31"
+  ]
+ },
+ {
+  "id": "78-f28",
+  "f": "A child due for tonsillectomy has a runny nose and cough. What is the decision?",
+  "a": "Cancel surgery for about 3 weeks and treat with antibiotics",
+  "w": "Acute URTI raises bleeding and anaesthetic airway risk.",
+  "h": "",
+  "x": "Do not proceed because it is 'only viral'.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "78-32"
+  ]
+ },
+ {
+  "id": "78-f29",
+  "f": "Which tonsillectomy method suits a patient with a bleeding disorder?",
+  "a": "CO2 laser",
+  "w": "The laser cuts and seals vessels; the disorder must also be corrected first.",
+  "h": "",
+  "x": "Electrocautery is not the method specified for coagulopathy.",
+  "c": "Recall lists marked electrocoagulation; the key follows Dhingra (laser).",
+  "r": "",
+  "covers": [
+   "78-33"
+  ]
+ }
+]

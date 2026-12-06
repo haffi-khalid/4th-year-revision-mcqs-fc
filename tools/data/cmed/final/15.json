@@ -1,0 +1,654 @@
+[
+ {
+  "cids": [
+   "C00205",
+   "C01415"
+  ],
+  "stem": "\"Eligible couple\" refers to:",
+  "options": {
+   "A": "A married couple where the wife is in the reproductive age of 15-45 years",
+   "B": "A newly married couple",
+   "C": "A couple with one child",
+   "D": "A couple between 20-25 years of age",
+   "E": "A couple with 2-3 living children"
+  },
+  "answer": "A",
+  "explanation": "An eligible couple is a currently married couple with the wife in the reproductive age group (15-45 years in the reference book, 15-49 years in Park). A couple with 2-3 children is a target couple.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00215"
+  ],
+  "stem": "The numerator for calculating the failure rate (Pearl index) of a contraceptive method is:",
+  "options": {
+   "A": "Number of women using contraception",
+   "B": "Number of live births",
+   "C": "Number of accidental pregnancies",
+   "D": "Number of abortions",
+   "E": "Number of still births"
+  },
+  "answer": "C",
+  "explanation": "Pearl index = total accidental pregnancies x 1200 / total months of exposure, giving failures per 100 woman-years. For example, 20 accidental pregnancies over 11,920 months of exposure gives 20 x 1200 / 11,920 = about 2 per 100 woman-years.",
+  "key_note": "The source marked D (Number of abortions); correct is C: the Pearl index numerator is accidental pregnancies, as in the reference book.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00864"
+  ],
+  "stem": "Which one of the following spacing contraceptive methods gives (near) 100% protection when used correctly?",
+  "options": {
+   "A": "IUC devices",
+   "B": "Condoms",
+   "C": "Cervical caps",
+   "D": "Hormonal pills",
+   "E": "Spermicidal creams"
+  },
+  "answer": "D",
+  "explanation": "Combined oral pills are the most effective spacing method, almost 100% effective if taken regularly. Condoms fail in about 10-12% and spermicides more often.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00865"
+  ],
+  "stem": "Which of the following methods has an expected failure rate of less than 1 pregnancy per 100 women in the first year of typical use?",
+  "options": {
+   "A": "Male condom",
+   "B": "DMPA (depot medroxyprogesterone acetate)",
+   "C": "Copper-bearing intrauterine device",
+   "D": "Oral contraceptive pills",
+   "E": "Combined patch"
+  },
+  "answer": "C",
+  "explanation": "The copper IUD does not depend on user behaviour, so its typical-use failure is under 1 per 100 women per year. DMPA, pills and the patch fail more often with typical use because doses are missed or late.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Stem reworded for clarity.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00208"
+  ],
+  "stem": "A barrier method of contraception is:",
+  "options": {
+   "A": "Post-coital pill",
+   "B": "Combined pill",
+   "C": "Vaginal sponge",
+   "D": "Injectable",
+   "E": "Vasectomy"
+  },
+  "answer": "C",
+  "explanation": "Physical barrier methods include the condom, diaphragm and vaginal sponge, which stop live sperm from reaching the ovum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01571"
+  ],
+  "stem": "Which one of the following is not a mechanical method of contraception?",
+  "options": {
+   "A": "Insertion of Copper T",
+   "B": "Insertion of Lippes loop",
+   "C": "Use of diaphragm",
+   "D": "Contraceptive implants",
+   "E": "Condoms"
+  },
+  "answer": "D",
+  "explanation": "Implants such as Norplant release levonorgestrel and act hormonally. IUCDs, the diaphragm and condoms act mechanically.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01044"
+  ],
+  "stem": "Which of the following is a non-hormonal contraceptive method used by the woman that works by blocking sperm from reaching the egg?",
+  "options": {
+   "A": "Vasectomy",
+   "B": "Diaphragm",
+   "C": "Male condoms",
+   "D": "Birth control pills",
+   "E": "LNG-IUS"
+  },
+  "answer": "B",
+  "explanation": "The diaphragm is a female vaginal barrier covering the cervix. The male condom is also a non-hormonal barrier, so the stem needs the woman qualifier to have a single answer.",
+  "key_note": "Stem clarified by reviewer: the original wording also fits male condoms.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00863"
+  ],
+  "stem": "Rashid and Saima have been married for two years and have one son. They come to a family planning centre for information about contraception. Regarding the condom, they are told that it:",
+  "options": {
+   "A": "Is the most effective contraceptive method",
+   "B": "Is an expensive method",
+   "C": "Is not available without a doctor's prescription",
+   "D": "Provides protection against STDs",
+   "E": "Is a terminal method"
+  },
+  "answer": "D",
+  "explanation": "Condoms are cheap, available without prescription and give protection against sexually transmitted infections, but their failure rate (10-12%) is higher than hormonal methods.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01088",
+   "C01047"
+  ],
+  "stem": "Which of the following family planning methods provides protection against sexually transmitted infections (STIs)?",
+  "options": {
+   "A": "Oral contraceptive pills",
+   "B": "IUCD",
+   "C": "Injectable contraceptives",
+   "D": "Condoms",
+   "E": "Tubectomy"
+  },
+  "answer": "D",
+  "explanation": "Only barrier methods, mainly condoms, prevent contact with genital secretions; this is the basis of dual protection.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00524"
+  ],
+  "stem": "A 35-year-old woman is brought to hospital with toxic shock syndrome. She was using a method of contraception. The method most likely to have led to this condition is:",
+  "options": {
+   "A": "Condom",
+   "B": "Diaphragm",
+   "C": "Oral pills",
+   "D": "Norplant",
+   "E": "Copper T"
+  },
+  "answer": "B",
+  "explanation": "Leaving a diaphragm (or sponge) in the vagina for a long time allows staphylococcal toxin production, causing toxic shock syndrome.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00214"
+  ],
+  "stem": "A third generation IUCD acts by:",
+  "options": {
+   "A": "Strong anti-fertility effect of metallic copper",
+   "B": "Altering the composition of cervical mucus",
+   "C": "Hormonal effect on the endometrium",
+   "D": "Enhanced cellular response of the endometrium",
+   "E": "Inhibiting ovulation"
+  },
+  "answer": "C",
+  "explanation": "Third generation IUCDs (Progestasert, LNG-IUS) release progestogen that makes the endometrium atrophic and thickens cervical mucus. The copper effect is the second generation mechanism.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01417"
+  ],
+  "stem": "The most common complaint of women using intrauterine contraceptive devices is:",
+  "options": {
+   "A": "Ectopic pregnancy",
+   "B": "Vaginal bleeding",
+   "C": "Loss of sexual drive",
+   "D": "Abdominal pain",
+   "E": "Pelvic infection"
+  },
+  "answer": "B",
+  "explanation": "Increased menstrual or intermenstrual bleeding is the commonest side effect and the main reason for IUCD removal; pain is second.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00653"
+  ],
+  "stem": "A nulliparous woman presents to OPD with heavy bleeding after starting a contraceptive method. The gynaecologist judged that the method responsible was most likely:",
+  "options": {
+   "A": "Copper T",
+   "B": "Oral contraceptive",
+   "C": "Lippes loop",
+   "D": "Norplant",
+   "E": "Vaginal sponge"
+  },
+  "answer": "C",
+  "explanation": "First generation devices like the Lippes loop are larger and cause more bleeding and pain, especially in nulliparous women. Copper T devices have fewer side effects and are better tolerated by nullipara.",
+  "key_note": "The source marked A (Copper T); correct is C: the reference book states T devices cause less bleeding and suit nulliparous women, whereas the Lippes loop causes more bleeding.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00716"
+  ],
+  "stem": "If the thread of an intrauterine contraceptive device is not visible in the vagina, and this is associated with lower abdominal pain and bleeding, it means:",
+  "options": {
+   "A": "The IUCD has been expelled",
+   "B": "The thread has retracted inside the uterus",
+   "C": "The woman is pregnant and the thread has been drawn inside",
+   "D": "The IUCD has perforated the uterus",
+   "E": "The thread is too short"
+  },
+  "answer": "D",
+  "explanation": "A missing thread has several causes, but pain with bleeding points to uterine perforation with the device lying in the abdomen; ultrasound or X-ray locates it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00209"
+  ],
+  "stem": "The most common complication of an intrauterine pregnancy with an intrauterine device in situ is:",
+  "options": {
+   "A": "Uterine perforation",
+   "B": "Spontaneous abortion",
+   "C": "Premature birth",
+   "D": "Intrauterine death",
+   "E": "Pelvic inflammation"
+  },
+  "answer": "B",
+  "explanation": "If pregnancy occurs with an IUD in place, about half end in spontaneous (often septic) abortion; removing the device if the thread is visible lowers this risk.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00218",
+   "C01410"
+  ],
+  "stem": "Pelvic inflammatory disease is an absolute contraindication for:",
+  "options": {
+   "A": "Tubal ligation",
+   "B": "Insertion of IUCD",
+   "C": "Oral contraceptive pills",
+   "D": "Use of condoms",
+   "E": "Subdermal implants"
+  },
+  "answer": "B",
+  "explanation": "Absolute contraindications to IUCDs are suspected pregnancy, PID, undiagnosed vaginal bleeding, cancer of the cervix or uterus and previous ectopic pregnancy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00204"
+  ],
+  "stem": "The mode of action of combined oral contraceptive pills is:",
+  "options": {
+   "A": "By killing the sperm",
+   "B": "By increasing the viscosity of vaginal fluid",
+   "C": "By blocking the pituitary secretion of gonadotrophins",
+   "D": "By blocking the secretion of the adrenal gland",
+   "E": "By blocking the secretion of growth hormone"
+  },
+  "answer": "C",
+  "explanation": "The oestrogen and progestogen suppress FSH and LH release, so ovulation does not occur. Thickening of cervical mucus is the main action of progestogen-only pills.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01085"
+  ],
+  "stem": "A 28-year-old non-smoker with no comorbidities wants a contraceptive method that also helps regulate her menstrual cycle. Which of the following is most appropriate?",
+  "options": {
+   "A": "Progestin-only pill",
+   "B": "Combined oral contraceptive pill",
+   "C": "Emergency contraceptive pill",
+   "D": "Copper-T IUCD",
+   "E": "Barrier method"
+  },
+  "answer": "B",
+  "explanation": "Combined pills give a regular predictable withdrawal bleed and reduce dysmenorrhoea. Progestin-only pills cause irregular bleeding and copper IUDs heavier periods.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00715"
+  ],
+  "stem": "A woman forgot to take her oral contraceptive pill yesterday. She should:",
+  "options": {
+   "A": "Stop taking pills until her next menses",
+   "B": "Immediately consult a doctor for an IUCD",
+   "C": "Take only the one pill of today",
+   "D": "Take two pills today",
+   "E": "Take three pills today"
+  },
+  "answer": "D",
+  "explanation": "If one pill is missed she takes it as soon as she remembers, which means two pills today, then continues the packet. Two missed pills means three pills at once; three missed means stop and start a new cycle.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01086"
+  ],
+  "stem": "A woman on oral contraceptive pills presents with missed periods. What is the next best step?",
+  "options": {
+   "A": "Start iron supplements",
+   "B": "Rule out pregnancy first",
+   "C": "Increase the OCP dose",
+   "D": "Change to an IUCD",
+   "E": "Continue the same OCPs without evaluation"
+  },
+  "answer": "B",
+  "explanation": "No method is 100% effective, and pregnancy is the commonest cause of amenorrhoea in a woman of reproductive age, so a pregnancy test comes first.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00200"
+  ],
+  "stem": "A 35-year-old woman on combined oral contraceptive pills complains of sudden unilateral leg pain. What should you do?",
+  "options": {
+   "A": "General physical examination",
+   "B": "Physiotherapy",
+   "C": "Check blood pressure",
+   "D": "Prescribe pain killers",
+   "E": "Stop the hormonal contraceptive immediately"
+  },
+  "answer": "E",
+  "explanation": "Sudden unilateral leg pain in a pill user suggests deep vein thrombosis from the oestrogen component, so the pill must be stopped at once and the patient evaluated.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00523",
+   "C01477"
+  ],
+  "stem": "A newly married couple visits a family planning centre for contraception. On investigation the woman has hyperlipidaemia. The method of contraception which should be used cautiously in this woman is:",
+  "options": {
+   "A": "Condom",
+   "B": "Combined oral contraceptive pill",
+   "C": "Second generation IUCD",
+   "D": "Mini pill",
+   "E": "Norplant"
+  },
+  "answer": "B",
+  "explanation": "Combined pills alter lipid profiles and raise cardiovascular and thrombotic risk, so they need caution in hyperlipidaemia; non-hormonal methods are safe.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00648"
+  ],
+  "stem": "A 45-year-old woman wants to use oral contraceptive pills. She weighs 55 kg and chews betel. On examination she has mild depression. This method should be used cautiously in her because of her:",
+  "options": {
+   "A": "Age",
+   "B": "Excess weight",
+   "C": "Menorrhagia",
+   "D": "Betel chewing habit",
+   "E": "Depression"
+  },
+  "answer": "A",
+  "explanation": "Combined pills should not be used in women over 40 because cardiovascular and thrombotic risks rise with age. Mild depression is a lesser relative caution and her weight is normal.",
+  "key_note": "One paper marked E (Depression) for a 42-year-old version; correct is A: age over 40 is the key caution for combined pills in the reference book.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00396"
+  ],
+  "stem": "Which contraceptive method would you recommend for a woman who is a chain smoker?",
+  "options": {
+   "A": "Combined oral contraceptive pill",
+   "B": "Copper intrauterine device (IUD)",
+   "C": "Hormonal IUD",
+   "D": "Progestin-only pill (POP)",
+   "E": "Contraceptive patch"
+  },
+  "answer": "B",
+  "explanation": "Oestrogen-containing methods (combined pill, patch) are avoided in heavy smokers because of thrombosis and heart attack risk. The copper IUD is non-hormonal and highly effective.",
+  "key_note": "One paper marked D (Progestin-only pill); the copper IUD is the best answer, though progestin-only pills and hormonal IUDs are also acceptable in smokers, so the question is loosely set.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00649"
+  ],
+  "stem": "For long-term contraception, a subdermal implant (Norplant) is used. The main disadvantage of Norplant is:",
+  "options": {
+   "A": "Spontaneous expulsion",
+   "B": "Irregular menstrual bleeding",
+   "C": "Pelvic inflammatory disease",
+   "D": "Ectopic pregnancy",
+   "E": "Venous thrombosis"
+  },
+  "answer": "B",
+  "explanation": "Progestogen-only implants commonly cause irregular bleeding or spotting, the main reason for removal. Expulsion and PID are IUCD problems.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01043"
+  ],
+  "stem": "Which of the following contraceptive methods is reversible but requires a minor surgical procedure to remove it?",
+  "options": {
+   "A": "Contraceptive patch",
+   "B": "Hormonal implant",
+   "C": "Tubal ligation",
+   "D": "Copper IUD",
+   "E": "Diaphragm"
+  },
+  "answer": "B",
+  "explanation": "Implants lie under the skin of the arm and need a small incision for removal. A copper IUD is pulled out by its thread, and tubal ligation is not reversible by a minor procedure.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01045"
+  ],
+  "stem": "Which of the following is a long-acting reversible contraceptive (LARC) method?",
+  "options": {
+   "A": "Diaphragm",
+   "B": "Male condoms",
+   "C": "Birth control patch",
+   "D": "IUD",
+   "E": "Hormonal implant"
+  },
+  "answer": "D",
+  "explanation": "IUDs work for 5-10 years without user action and are classic LARC methods. Barrier methods and the weekly patch depend on the user.",
+  "key_note": "Hormonal implants (E) are also LARC methods, so the question has two correct options; IUD is the paper's intended answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01087"
+  ],
+  "stem": "A 24-year-old breastfeeding mother wants contraception. Which one of the following pills is best recommended?",
+  "options": {
+   "A": "Combined oral contraceptive pill",
+   "B": "Emergency contraceptive pill",
+   "C": "Progestin-only pill (mini-pill)",
+   "D": "Post-coital pill",
+   "E": "Barrier method"
+  },
+  "answer": "C",
+  "explanation": "The mini-pill does not reduce milk output and is the oral contraceptive of choice in lactation. Oestrogen in combined pills reduces the quantity of breast milk.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00395"
+  ],
+  "stem": "What is the best long-term contraceptive for a breastfeeding mother?",
+  "options": {
+   "A": "Combined oral contraceptive pill",
+   "B": "Copper intrauterine device (IUD)",
+   "C": "Progestin-only pill (POP)",
+   "D": "Contraceptive patch",
+   "E": "Emergency contraceptive pill"
+  },
+  "answer": "B",
+  "explanation": "The copper IUD is non-hormonal, does not affect lactation and lasts for years. The progestin-only pill is safe in lactation but is a short-term daily method.",
+  "key_note": "One paper marked C (Progestin-only pill) though its circle was on B; correct is B because the question asks for a long-term method.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00652"
+  ],
+  "stem": "A 25-year-old para 2 delivered a baby boy last month. She visits a family planning centre for advice. She breastfeeds frequently, including at night. The best way to avoid conception in the first four months after delivery is:",
+  "options": {
+   "A": "Oral contraceptive",
+   "B": "Male pills",
+   "C": "Injectable contraceptive",
+   "D": "3rd generation IUCD",
+   "E": "No contraception"
+  },
+  "answer": "E",
+  "explanation": "Under the lactational amenorrhoea method, exclusive frequent breastfeeding (day and night) with no return of periods protects for up to 6 months, so no other contraception is needed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01046"
+  ],
+  "stem": "Which of the following contraceptive methods can be inserted immediately after giving birth?",
+  "options": {
+   "A": "Copper IUD",
+   "B": "Birth control pills",
+   "C": "Condoms",
+   "D": "Hormonal patch",
+   "E": "LNG-IUS"
+  },
+  "answer": "A",
+  "explanation": "A copper IUD can be inserted within 48 hours of delivery (with a higher expulsion rate) and does not affect breastfeeding; oestrogen pills and the patch are avoided early postpartum.",
+  "key_note": "Stem reworded to 'inserted' because condoms can also be used at any time; LNG-IUS may also be inserted postpartum, but the copper IUD is the standard answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00525"
+  ],
+  "stem": "A 30-year-old woman with two children wants to plan her family. On examination she is anaemic. She also has a history of ectopic pregnancy last year. The best method of contraception for her would be:",
+  "options": {
+   "A": "Lippes loop",
+   "B": "Injectable contraceptives",
+   "C": "Progestasert",
+   "D": "Multiload",
+   "E": "Cu-T"
+  },
+  "answer": "B",
+  "explanation": "Previous ectopic pregnancy is an absolute contraindication to IUCDs (all the other options), and anaemia is a relative one. Injectable DMPA suppresses ovulation, protecting against ectopic pregnancy, and reduces menstrual blood loss.",
+  "key_note": "Two papers marked C (Progestasert); correct is B: previous ectopic pregnancy contraindicates all IUCDs, and Progestasert is linked to a relatively higher ectopic rate.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00717"
+  ],
+  "stem": "A 40-year-old woman wants advice on spacing contraceptives. She has a family history of cardiac problems and two previous caesarean sections. The best choice for her would be:",
+  "options": {
+   "A": "Progesterone only pill",
+   "B": "Combined pill",
+   "C": "IUC device",
+   "D": "Once a month pill",
+   "E": "Combined injectable contraceptive"
+  },
+  "answer": "C",
+  "explanation": "Oestrogen-containing methods are avoided over 40 with cardiac risk, and the progestogen-only pill has a high failure rate. An IUCD is effective, long-acting and has no systemic effects; previous caesarean sections are not a contraindication.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00718"
+  ],
+  "stem": "A 30-year-old woman with two boys comes from a remote village to an MCH centre for contraceptive advice. Per vaginal examination shows an inflamed cervix, and she says she cannot visit the facility regularly. Which method of contraception would be best for her?",
+  "options": {
+   "A": "OCPs",
+   "B": "IUCD",
+   "C": "Tubal ligation",
+   "D": "Condoms",
+   "E": "Implant"
+  },
+  "answer": "D",
+  "explanation": "Cervicitis suggests possible infection, so an IUCD is contraindicated; condoms protect against STIs, need no clinic visits and are available from shops.",
+  "key_note": "An implant is also defensible because it needs no regular visits; condoms are the paper's answer because of the cervical infection.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01048",
+   "C01572"
+  ],
+  "stem": "Emergency contraception is most effective when taken within how many hours after unprotected intercourse?",
+  "options": {
+   "A": "6 hours",
+   "B": "12 hours",
+   "C": "24 hours",
+   "D": "72 hours",
+   "E": "120 hours"
+  },
+  "answer": "D",
+  "explanation": "Hormonal emergency contraception is recommended within 72 hours, and works best the sooner it is taken; levonorgestrel retains some effect up to 120 hours and a copper IUD can be inserted up to 5 days.",
+  "key_note": "One paper marked 48 hours; correct is 72 hours, as in the reference book.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00216"
+  ],
+  "stem": "The most cost-effective family planning method for a man who has completed his family is:",
+  "options": {
+   "A": "Vasectomy",
+   "B": "Oral contraceptive pills",
+   "C": "IUCDs",
+   "D": "Condoms",
+   "E": "Abstinence"
+  },
+  "answer": "A",
+  "explanation": "Vasectomy is a one-time, simple, cheap procedure under local anaesthesia giving permanent contraception, so it is the most cost-effective terminal method.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00866"
+  ],
+  "stem": "Which of the following is true regarding tubal sterilisation?",
+  "options": {
+   "A": "The rate of ectopic pregnancy among women after female sterilisation is about 6 per 10,000 women per year",
+   "B": "It increases the incidence of dysmenorrhoea and menorrhagia",
+   "C": "It increases the risk of ovarian cancer",
+   "D": "It increases the risk of pelvic inflammatory disease",
+   "E": "It causes hormonal imbalance"
+  },
+  "answer": "A",
+  "explanation": "WHO quotes an ectopic rate of about 6 per 10,000 women per year after sterilisation. Tubal occlusion actually lowers the risk of PID and ovarian cancer and does not alter hormones or periods.",
+  "key_note": "The source marked D (PID risk increased); correct is A: sterilisation reduces PID risk, and the ectopic rate of 6 per 10,000 per year is the WHO figure.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01642"
+  ],
+  "stem": "One main function of contraceptive methods is:",
+  "options": {
+   "A": "To bring about wanted pregnancies",
+   "B": "To avoid unwanted pregnancies",
+   "C": "To space pregnancies only",
+   "D": "To improve fertility in women",
+   "E": "To produce permanent infertility"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Contraception primarily prevents unwanted pregnancies; spacing is one use of it, and only sterilisation is permanent.",
+  "key_note": "",
+  "figure": ""
+ }
+]

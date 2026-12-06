@@ -1,0 +1,325 @@
+[
+ {
+  "id": "14-f1",
+  "f": "What type of nerve is the facial nerve?",
+  "a": "A mixed nerve: motor, sensory and secretomotor.",
+  "w": "It supplies the muscles of expression, gives secretomotor fibres to lacrimal, submandibular and sublingual glands, and carries taste from the anterior two-thirds of the tongue.",
+  "r": "Dhingra 6th ed, pdf p.105",
+  "covers": [
+   "14-1"
+  ]
+ },
+ {
+  "id": "14-f2",
+  "f": "Which segment of the facial canal is narrowest?",
+  "a": "The labyrinthine segment.",
+  "w": "It is also the shortest segment, so oedema, as in Bell palsy, compresses the nerve most here.",
+  "r": "Dhingra 6th ed, pdf p.105",
+  "covers": [
+   "14-2"
+  ]
+ },
+ {
+  "id": "14-f3",
+  "f": "Where does the greater superficial petrosal nerve arise?",
+  "a": "At the geniculate ganglion, not in the middle ear cavity.",
+  "w": "It is the first branch, given off at the genu before the tympanic segment.",
+  "x": "The five terminal branches do arise outside the temporal bone in the parotid.",
+  "c": "Paper key chose the statement about terminal branches, which is true.",
+  "r": "Dhingra 6th ed, pdf p.105",
+  "covers": [
+   "14-3"
+  ]
+ },
+ {
+  "id": "14-f4",
+  "f": "Which structures pass through the stylomastoid foramen?",
+  "a": "The facial nerve and the stylomastoid artery.",
+  "w": "The chorda tympani leaves through the petrotympanic fissure instead.",
+  "r": "Dhingra 6th ed, pdf p.105",
+  "covers": [
+   "14-4"
+  ]
+ },
+ {
+  "id": "14-f5",
+  "f": "Which gland receives secretomotor fibres from the facial nerve?",
+  "a": "The submandibular (and sublingual) gland.",
+  "w": "Fibres run in the chorda tympani to the submandibular ganglion; the parotid is supplied by the glossopharyngeal nerve.",
+  "x": "The parotid is not facial secretomotor.",
+  "r": "Dhingra 6th ed, pdf p.105",
+  "covers": [
+   "14-5"
+  ]
+ },
+ {
+  "id": "14-f6",
+  "f": "Which nerve carries taste from the anterior two-thirds of the tongue?",
+  "a": "The chorda tympani (a branch of the facial nerve).",
+  "w": "Taste travels in the lingual nerve then the chorda tympani; the posterior third is glossopharyngeal.",
+  "r": "Dhingra 6th ed, pdf p.105",
+  "covers": [
+   "14-6",
+   "14-7"
+  ]
+ },
+ {
+  "id": "14-f7",
+  "f": "Which eyelid muscle is NOT supplied by the facial nerve?",
+  "a": "Levator palpebrae superioris (oculomotor nerve).",
+  "w": "The facial nerve supplies the muscles of expression, stapedius, stylohyoid and the posterior belly of digastric.",
+  "x": "The anterior belly of digastric is mylohyoid nerve, but the posterior belly is facial.",
+  "c": "Paper key chose posterior belly of digastric, which is facial.",
+  "r": "Dhingra 6th ed, pdf p.105",
+  "covers": [
+   "14-8"
+  ]
+ },
+ {
+  "id": "14-f8",
+  "f": "What is a topographic test of the facial nerve?",
+  "a": "The Schirmer test (also stapedial reflex, taste and salivary flow).",
+  "w": "These test branches given off at different levels and so locate the lesion; electroneuronography measures the degree of degeneration.",
+  "h": "Topo = where.",
+  "r": "Dhingra 6th ed, pdf p.112",
+  "covers": [
+   "14-9"
+  ]
+ },
+ {
+  "id": "14-f9",
+  "f": "What does an abnormal Schirmer test show in facial palsy?",
+  "a": "The lesion is at or proximal to the geniculate ganglion (proximal to the greater superficial petrosal nerve).",
+  "w": "Lacrimal secretomotor fibres leave at the geniculate ganglion, so reduced tear flow places the lesion at or above it.",
+  "h": "Dry eye means high lesion.",
+  "r": "Dhingra 6th ed, pdf p.112",
+  "covers": [
+   "14-10",
+   "14-11"
+  ]
+ },
+ {
+  "id": "14-f10",
+  "f": "Facial palsy with dry eye, dry mouth and absent stapedial reflex, normal hearing: where is the lesion?",
+  "a": "At the geniculate ganglion.",
+  "w": "Lacrimation, stapedial reflex and salivation are all lost, so the lesion is at or above the ganglion; normal hearing argues against the cerebellopontine angle.",
+  "r": "Dhingra 6th ed, pdf p.112",
+  "covers": [
+   "14-12"
+  ]
+ },
+ {
+  "id": "14-f11",
+  "f": "What does an infrastapedial lesion of the facial nerve cause?",
+  "a": "Loss of taste only, with stapedial reflex and lacrimation preserved.",
+  "w": "The lesion lies below the nerve to stapedius but above the chorda tympani.",
+  "r": "Dhingra 6th ed, pdf p.113",
+  "covers": [
+   "14-13"
+  ]
+ },
+ {
+  "id": "14-f12",
+  "f": "Which findings occur in a facial nerve lesion at the stylomastoid foramen?",
+  "a": "Paralysis of the facial muscles only, with normal taste, lacrimation and stapedial reflex.",
+  "w": "All branches for tears, stapedius, saliva and taste leave the nerve above this level.",
+  "c": "Paper key chose a feature that is intact at this level.",
+  "r": "Dhingra 6th ed, pdf p.112",
+  "covers": [
+   "14-14",
+   "14-15"
+  ]
+ },
+ {
+  "id": "14-f13",
+  "f": "What is the pattern of upper motor neuron facial palsy?",
+  "a": "Paralysis of the lower face on the opposite side with the forehead spared.",
+  "w": "The upper face has bilateral cortical innervation, so eye closure and forehead are spared.",
+  "r": "Dhingra 6th ed, pdf p.112",
+  "covers": [
+   "14-16"
+  ]
+ },
+ {
+  "id": "14-f14",
+  "f": "Facial palsy with inability to close the eye and wrinkle the forehead is what type of lesion?",
+  "a": "Lower motor neuron (peripheral); in Bell palsy the whole half of the face is paralysed on the same side.",
+  "w": "Forehead involvement shows the whole half of the face is affected, as in a peripheral lesion.",
+  "h": "Forehead involved = peripheral.",
+  "r": "Dhingra 6th ed, pdf p.112",
+  "covers": [
+   "14-17",
+   "14-23",
+   "14-24"
+  ]
+ },
+ {
+  "id": "14-f15",
+  "f": "What is reversible facial nerve injury with conduction block but intact axon called?",
+  "a": "Neuropraxia.",
+  "w": "Recovery is complete, unlike axonotmesis and neurotmesis, which involve axonal degeneration.",
+  "r": "Dhingra 6th ed, pdf p.107",
+  "covers": [
+   "14-18"
+  ]
+ },
+ {
+  "id": "14-f16",
+  "f": "What is the commonest cause of facial paralysis and of Bell palsy?",
+  "a": "Bell palsy, which is by definition idiopathic.",
+  "w": "It accounts for 60 to 75% of facial palsy; palsy from trauma, cholesteatoma or tumour is not Bell palsy.",
+  "r": "Dhingra 6th ed, pdf p.110",
+  "covers": [
+   "14-19",
+   "14-27"
+  ]
+ },
+ {
+  "id": "14-f17",
+  "f": "Which cause of facial palsy is extratemporal rather than intratemporal?",
+  "a": "Parotid surgery (also parotid malignancy and injuries in the parotid region).",
+  "w": "Herpes zoster oticus, otitis media, mastoidectomy and temporal bone fractures act within the temporal bone; parotid surgery injures the nerve after the stylomastoid foramen.",
+  "r": "Dhingra 6th ed, pdf p.109",
+  "covers": [
+   "14-20"
+  ]
+ },
+ {
+  "id": "14-f18",
+  "f": "Which otological disease most commonly causes facial paralysis?",
+  "a": "Cholesteatoma.",
+  "w": "It erodes the bony canal, usually the tympanic segment.",
+  "r": "",
+  "covers": [
+   "14-21"
+  ]
+ },
+ {
+  "id": "14-f19",
+  "f": "What causes facial paralysis in acute suppurative otitis media?",
+  "a": "Pressure from inflammatory oedema, often through a dehiscent canal.",
+  "w": "It recovers with treatment of infection; destruction by cholesteatoma or granulation is a chronic disease feature.",
+  "r": "",
+  "covers": [
+   "14-22"
+  ]
+ },
+ {
+  "id": "14-f20",
+  "f": "Is Bell palsy an upper or a lower motor neuron paralysis?",
+  "a": "Lower motor neuron (peripheral); calling it upper motor neuron is false.",
+  "w": "It is idiopathic; the chorda tympani may be involved and a family history is present in a minority.",
+  "r": "Dhingra 6th ed, pdf p.110",
+  "covers": [
+   "14-25"
+  ]
+ },
+ {
+  "id": "14-f21",
+  "f": "Which theories have been proposed for the cause of Bell palsy?",
+  "a": "All: viral, vascular ischaemia, autoimmune and hereditary.",
+  "w": "Herpes simplex is the main viral candidate, but the condition is still labelled idiopathic.",
+  "r": "Dhingra 6th ed, pdf p.110",
+  "covers": [
+   "14-26"
+  ]
+ },
+ {
+  "id": "14-f22",
+  "f": "What is the treatment of Bell palsy with ear pain and a normal ear?",
+  "a": "Oral corticosteroids (prednisolone) with eye care.",
+  "w": "Early steroids give best recovery; the eye must be protected from exposure keratitis.",
+  "r": "Dhingra 6th ed, pdf p.110",
+  "covers": [
+   "14-28"
+  ]
+ },
+ {
+  "id": "14-f23",
+  "f": "What is the next step in Bell palsy not responding to steroids with severe degeneration?",
+  "a": "Surgical decompression of the nerve.",
+  "w": "It is considered when electroneuronography shows more than 90% degeneration.",
+  "r": "Dhingra 6th ed, pdf p.110",
+  "covers": [
+   "14-29"
+  ]
+ },
+ {
+  "id": "14-f24",
+  "f": "Crocodile tears after Bell palsy are caused by regeneration into which nerve?",
+  "a": "The greater superficial petrosal nerve to the lacrimal gland.",
+  "w": "Parasympathetic fibres meant for salivary glands regrow to the lacrimal gland so eating causes tearing; Frey syndrome involves the auriculotemporal nerve after parotid surgery.",
+  "x": "Do not confuse with Frey syndrome.",
+  "r": "Dhingra 6th ed, pdf p.113",
+  "covers": [
+   "14-30"
+  ]
+ },
+ {
+  "id": "14-f25",
+  "f": "Which nerve is involved in herpes zoster oticus?",
+  "a": "The facial (VII) nerve at the geniculate ganglion.",
+  "w": "Vesicles appear in the sensory territory of the facial nerve: concha, posterior meatal wall and postauricular area.",
+  "r": "Dhingra 6th ed, pdf p.105",
+  "covers": [
+   "14-31",
+   "14-32"
+  ]
+ },
+ {
+  "id": "14-f26",
+  "f": "Facial palsy with ear vesicles and severe earache is what diagnosis, and what type of palsy?",
+  "a": "Herpes zoster oticus (Ramsay Hunt syndrome), a lower motor neuron palsy of the whole half of the face.",
+  "w": "Vesicles in the ear distinguish it from Bell palsy; immunosuppression predisposes to reactivation.",
+  "x": "Lower face paralysis alone would be upper motor neuron.",
+  "r": "Dhingra 6th ed, pdf p.111",
+  "covers": [
+   "14-33",
+   "14-34",
+   "14-35"
+  ]
+ },
+ {
+  "id": "14-f27",
+  "f": "What is the treatment of herpes zoster oticus with facial palsy?",
+  "a": "Corticosteroids plus acyclovir.",
+  "w": "Acyclovir is the specific antiviral for varicella zoster, given with steroids as for Bell palsy.",
+  "c": "If no combined option is given, the antiviral (acyclovir) is the specific drug.",
+  "r": "Dhingra 6th ed, pdf p.110",
+  "covers": [
+   "14-36",
+   "14-37"
+  ]
+ },
+ {
+  "id": "14-f28",
+  "f": "A temporal bone fracture runs along the petrous axis with CSF otorrhoea and conductive loss. What type?",
+  "a": "Longitudinal fracture.",
+  "w": "It makes up 80%, follows a parietal or temporal blow and damages the tegmen, drum and ossicles.",
+  "r": "Dhingra 6th ed, pdf p.112",
+  "covers": [
+   "14-38"
+  ]
+ },
+ {
+  "id": "14-f29",
+  "f": "Which fracture gives sensorineural loss and facial palsy?",
+  "a": "Transverse fracture, with facial palsy in about 50% (VII nerve).",
+  "w": "The line crosses the labyrinth or internal meatus, with intact drum and haemotympanum.",
+  "r": "Dhingra 6th ed, pdf p.112",
+  "covers": [
+   "14-39",
+   "14-40"
+  ]
+ },
+ {
+  "id": "14-f30",
+  "f": "What is the best action for partial facial weakness noticed after ear surgery?",
+  "a": "Remove the pack.",
+  "w": "Pressure of packing on an exposed nerve is relieved first; immediate complete palsy needs re-exploration.",
+  "r": "Dhingra 6th ed, pdf p.111",
+  "covers": [
+   "14-41"
+  ]
+ }
+]

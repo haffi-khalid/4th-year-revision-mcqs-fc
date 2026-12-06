@@ -1,0 +1,19 @@
+[
+ {
+  "cids": [
+   "C01674"
+  ],
+  "stem": "An indication for hospital admission in a 1 year old child with acute respiratory infection is:",
+  "options": {
+   "A": "Chest indrawing",
+   "B": "Respiratory rate 40/min",
+   "C": "Cough",
+   "D": "Fever",
+   "E": "Runny nose"
+  },
+  "answer": "A",
+  "explanation": "In the IMNCI chart taught in Pakistan, lower chest indrawing classifies as severe pneumonia needing urgent referral. A rate of 40/min at 1 year is fast breathing (pneumonia, treated at home), and cough or fever alone are not referral signs.",
+  "key_note": "Paper key A kept. Option E (stridor in a calm child, which is also a severe sign needing referral) replaced by reviewer with 'Runny nose' so only one answer is correct.",
+  "figure": ""
+ }
+]

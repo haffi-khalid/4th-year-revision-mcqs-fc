@@ -1,0 +1,1111 @@
+[
+ {
+  "id": "15-f1",
+  "f": "What is the single most important risk factor for diabetic retinopathy?",
+  "a": "Duration of diabetes.",
+  "w": "About half of patients have retinopathy at 10 years and about 90% at 30 years. Poor control, hypertension, nephropathy and lipids aggravate it; good control protects.",
+  "h": "Time is the biggest risk.",
+  "x": "If duration is offered only as 'recent diagnosis', poor glycaemic control becomes the best answer.",
+  "c": "One paper key marked poor glycaemic control; the audited MCQ answer is duration.",
+  "r": "Jatoi, pdf p.210",
+  "covers": [
+   "15-1",
+   "15-2",
+   "15-81"
+  ]
+ },
+ {
+  "id": "15-f2",
+  "f": "What is the earliest ophthalmoscopic sign of diabetic retinopathy?",
+  "a": "Microaneurysms.",
+  "w": "Pericyte loss weakens capillary walls and they balloon into small saccular dots; haemorrhages, exudates and cotton wool spots come later.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.211",
+  "covers": [
+   "15-3"
+  ]
+ },
+ {
+  "id": "15-f3",
+  "f": "What drives new vessel formation in diabetic retinopathy, and what does laser exploit?",
+  "a": "Retinal ischaemia releasing VEGF; laser ablates ischaemic retina to cut VEGF drive.",
+  "w": "Capillary closure makes the retina hypoxic and VEGF stimulates neovascularisation. Panretinal photocoagulation destroys ischaemic periphery so new vessels regress.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.215",
+  "covers": [
+   "15-4",
+   "15-16"
+  ]
+ },
+ {
+  "id": "15-f4",
+  "f": "What defines background (mild non-proliferative) diabetic retinopathy and how is it managed if the macula is normal?",
+  "a": "Microaneurysms, dot and blot haemorrhages and hard exudates with no new vessels; manage with tight systemic control and follow up.",
+  "w": "No laser or injection is needed when the fovea is spared; mild and moderate NPDR are managed with glucose, blood pressure and lipid control and regular review. Any new vessel makes it proliferative.",
+  "h": "",
+  "x": "Do not call it proliferative just because haemorrhages are present in all quadrants.",
+  "c": "",
+  "r": "Jatoi, pdf p.214",
+  "covers": [
+   "15-5",
+   "15-6",
+   "15-7",
+   "15-90"
+  ]
+ },
+ {
+  "id": "15-f5",
+  "f": "What defines pre-proliferative (severe non-proliferative) diabetic retinopathy?",
+  "a": "Venous beading and intraretinal microvascular abnormalities (IRMA), with multiple blot haemorrhages.",
+  "w": "These signs mark marked ischaemia and a high risk of progression. New vessels at the disc mean it is already proliferative.",
+  "h": "",
+  "x": "Early neovascularisation at the disc is not pre-proliferative.",
+  "c": "One paper key chose early disc neovascularisation; the audited answer is venous beading and IRMA.",
+  "r": "Jatoi, pdf p.212",
+  "covers": [
+   "15-8"
+  ]
+ },
+ {
+  "id": "15-f6",
+  "f": "What is the ETDRS 4-2-1 rule for severe non-proliferative diabetic retinopathy?",
+  "a": "Severe haemorrhages in 4 quadrants, venous beading in 2, or IRMA in 1, without new vessels.",
+  "w": "Meeting any one of the three places the eye in severe NPDR with a high risk of progressing to proliferative disease.",
+  "h": "4-2-1",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.214",
+  "covers": [
+   "15-86"
+  ]
+ },
+ {
+  "id": "15-f7",
+  "f": "Which retinal lesion is a nerve fibre layer microinfarct with swollen axon ends, seen in pre-proliferative diabetic retinopathy?",
+  "a": "Cotton wool spot (soft exudate).",
+  "w": "Occlusion of precapillary arterioles blocks axoplasmic flow, giving fluffy white patches with indistinct margins. They occur in pre-proliferative diabetic retinopathy and in hypertensive retinopathy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.212",
+  "covers": [
+   "15-9"
+  ]
+ },
+ {
+  "id": "15-f8",
+  "f": "What is the hallmark of proliferative diabetic retinopathy?",
+  "a": "New vessels (neovascularisation) of the disc (NVD) or elsewhere (NVE), which can bleed into the vitreous.",
+  "w": "Any neovascularisation defines the proliferative stage regardless of other findings; fragile vessels cause vitreous haemorrhage and fibrous traction.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.212",
+  "covers": [
+   "15-10",
+   "15-11"
+  ]
+ },
+ {
+  "id": "15-f9",
+  "f": "What is the commonest cause of visual loss in diabetic retinopathy?",
+  "a": "Diabetic macular oedema.",
+  "w": "Leakage from microaneurysms near the fovea causes it, especially in type 2 diabetes. Vitreous haemorrhage and tractional detachment cause less frequent but more dramatic loss.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.212",
+  "covers": [
+   "15-12",
+   "15-88"
+  ]
+ },
+ {
+  "id": "15-f10",
+  "f": "Which test diagnoses and monitors macular oedema, and what is first line treatment of centre involving diabetic macular oedema?",
+  "a": "Optical coherence tomography; intravitreal anti-VEGF.",
+  "w": "OCT gives a non invasive cross section and measures central retinal thickness. PRP is for proliferative disease, not oedema.",
+  "h": "",
+  "x": "Do not choose fluorescein angiography as the test of choice for documenting oedema response.",
+  "c": "",
+  "r": "Jatoi, pdf p.215",
+  "covers": [
+   "15-13",
+   "15-89"
+  ]
+ },
+ {
+  "id": "15-f11",
+  "f": "What is the treatment of disc neovascularisation in diabetic retinopathy, with or without mild vitreous haemorrhage?",
+  "a": "Panretinal (scatter) photocoagulation.",
+  "w": "It ablates ischaemic peripheral retina, reducing VEGF so new vessels regress. Focal or grid laser is for macular oedema.",
+  "h": "",
+  "x": "Not focal laser and not barrier laser.",
+  "c": "",
+  "r": "Jatoi, pdf p.216",
+  "covers": [
+   "15-14",
+   "15-15"
+  ]
+ },
+ {
+  "id": "15-f12",
+  "f": "How is severe non-proliferative (pre-proliferative) retinopathy in a poorly controlled diabetic usually treated?",
+  "a": "Scatter photocoagulation, along with systemic control.",
+  "w": "The risk of progression to proliferative disease is high, so early laser is justified. Moderate disease without macular oedema only needs control and follow up.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-91"
+  ]
+ },
+ {
+  "id": "15-f13",
+  "f": "Which laser is used for panretinal photocoagulation?",
+  "a": "Argon (green) laser.",
+  "w": "It is absorbed by melanin and haemoglobin. Nd:YAG is used for capsulotomy and iridotomy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-92"
+  ]
+ },
+ {
+  "id": "15-f14",
+  "f": "What is the most feared vision threatening complication of retinal laser?",
+  "a": "Foveal burn.",
+  "w": "An accidental foveal burn causes permanent central loss. Reduced night vision and peripheral field loss after PRP are expected side effects.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-93"
+  ]
+ },
+ {
+  "id": "15-f15",
+  "f": "What is the main indication for retinal laser photocoagulation?",
+  "a": "Retinal vascular disease.",
+  "w": "Proliferative diabetic retinopathy, macular oedema and vein occlusion complications are treated with argon laser; it also seals breaks but vascular disease is the main use.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-78"
+  ]
+ },
+ {
+  "id": "15-f16",
+  "f": "Is arteriovenous nipping a sign of diabetic retinopathy?",
+  "a": "No; AV nipping is a sign of hypertensive arteriosclerosis.",
+  "w": "A thickened arteriole compresses the vein where they cross. Diabetic retinopathy shows microaneurysms, haemorrhages, exudates, cotton wool spots, venous beading, IRMA and new vessels.",
+  "h": "Nipping is hypertensive.",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.216",
+  "covers": [
+   "15-83"
+  ]
+ },
+ {
+  "id": "15-f17",
+  "f": "A diabetic has sudden painless loss of vision with absent red reflex and no RAPD. What is the diagnosis and which investigation shows the hidden fundus?",
+  "a": "Vitreous haemorrhage; B scan ultrasound.",
+  "w": "Blood in the vitreous blocks the fundus view. B scan detects an underlying detachment or tear when the retina cannot be seen.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-18",
+   "15-19",
+   "15-20"
+  ]
+ },
+ {
+  "id": "15-f18",
+  "f": "Which retinal detachment complicates advanced proliferative diabetic retinopathy, and what causes it?",
+  "a": "Tractional retinal detachment, caused by contracting fibrovascular bands.",
+  "w": "Fibrovascular proliferation along the arcades pulls the retina off the RPE; it is concave and immobile.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.214",
+  "covers": [
+   "15-21",
+   "15-22",
+   "15-87"
+  ]
+ },
+ {
+  "id": "15-f19",
+  "f": "What is the commonest systemic association of branch retinal vein occlusion and why does the vein get blocked?",
+  "a": "Hypertension; the artery and vein share a common adventitial sheath at crossings, so a sclerotic arteriole compresses the vein.",
+  "w": "BRVO occurs at arteriovenous crossings. Hypertension is the commonest association of retinal vein occlusion overall.",
+  "h": "Shared sheath, shared fate.",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.218",
+  "covers": [
+   "15-24",
+   "15-25",
+   "15-26",
+   "15-97"
+  ]
+ },
+ {
+  "id": "15-f20",
+  "f": "A hypertensive patient has haemorrhages confined to one sector or half of the retina or macula with sudden field loss. What is the diagnosis?",
+  "a": "Branch retinal vein occlusion (a macular branch occlusion if limited to the macular sector).",
+  "w": "The vein is blocked at an arteriovenous crossing, so changes are limited to the territory drained by that branch. The field defect lies opposite the affected retina.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.221",
+  "covers": [
+   "15-27",
+   "15-28"
+  ]
+ },
+ {
+  "id": "15-f21",
+  "f": "What is the main cause of visual loss after retinal vein occlusion?",
+  "a": "Macular oedema.",
+  "w": "It is the commonest cause of reduced vision after both branch and central occlusion and is treated with intravitreal anti-VEGF.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.219",
+  "covers": [
+   "15-29"
+  ]
+ },
+ {
+  "id": "15-f22",
+  "f": "Where is the usual site of occlusion in central retinal vein occlusion?",
+  "a": "Just behind (posterior to) the lamina cribrosa.",
+  "w": "Here the central retinal artery and vein share a common sheath, so an atherosclerotic artery can compress the vein and favour thrombosis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.218",
+  "covers": [
+   "15-30"
+  ]
+ },
+ {
+  "id": "15-f23",
+  "f": "What are the features of ischaemic central retinal vein occlusion?",
+  "a": "Very poor vision, marked RAPD, extensive flame haemorrhages in all four quadrants with tortuous dilated veins, cotton wool spots and disc swelling.",
+  "w": "The 'stormy sunset' or tomato splash fundus is typical. The RAPD separates ischaemic from non ischaemic CRVO.",
+  "h": "",
+  "x": "A normal disc and mild haemorrhage suggest non ischaemic disease.",
+  "c": "",
+  "r": "Jatoi, pdf p.220",
+  "covers": [
+   "15-31",
+   "15-98",
+   "15-99"
+  ]
+ },
+ {
+  "id": "15-f24",
+  "f": "In ischaemic CRVO what does fluorescein angiography show?",
+  "a": "Capillary non perfusion with an enlarged foveal avascular zone; FFA is best for detecting non perfusion.",
+  "w": "Dark zones of non perfusion define ischaemia and guide laser. OCT is better for measuring oedema.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.220",
+  "covers": [
+   "15-32",
+   "15-100"
+  ]
+ },
+ {
+  "id": "15-f25",
+  "f": "After how long does neovascular glaucoma classically appear in ischaemic CRVO?",
+  "a": "About 3 months (90 day or 100 day glaucoma).",
+  "w": "Retinal ischaemia releases VEGF, causing rubeosis iridis and neovascular glaucoma in more than half of ischaemic CRVO eyes within 3 months; panretinal photocoagulation is given to prevent it.",
+  "h": "100 days.",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.220",
+  "covers": [
+   "15-33"
+  ]
+ },
+ {
+  "id": "15-f26",
+  "f": "What is first line treatment of macular oedema from CRVO?",
+  "a": "Intravitreal anti-VEGF.",
+  "w": "Anti-VEGF reduces the oedema; intravitreal triamcinolone also helps, while laser does not improve vision in CRVO. Anticoagulants are not recommended.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.220",
+  "covers": [
+   "15-101"
+  ]
+ },
+ {
+  "id": "15-f27",
+  "f": "In a hypertensive patient with CRVO, which systemic step matters most if anti-VEGF is not available?",
+  "a": "Control the blood pressure (oral antihypertensives such as beta blockers).",
+  "w": "Treating systemic risk factors is part of vein occlusion care; anticoagulants, hyperbaric oxygen and nitrates do not help.",
+  "h": "",
+  "x": "",
+  "c": "The source MCQ did not offer anti-VEGF, so blood pressure control was the best listed option.",
+  "r": "Jatoi, pdf p.219",
+  "covers": [
+   "15-102"
+  ]
+ },
+ {
+  "id": "15-f28",
+  "f": "What are the predisposing factors for retinal vein occlusion?",
+  "a": "Age, hypertension, diabetes, raised intraocular pressure (glaucoma), oral contraceptives, smoking, hyperviscosity and vasculitis; a normal IOP is not one.",
+  "w": "Hypertension is the commonest association; raised IOP particularly predisposes to CRVO.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.218",
+  "covers": [
+   "15-96"
+  ]
+ },
+ {
+  "id": "15-f29",
+  "f": "In which retinal layer do flame shaped haemorrhages lie?",
+  "a": "Nerve fibre layer.",
+  "w": "Blood spreads along the axons in a feathery pattern from the superficial precapillary arterioles. Dot and blot haemorrhages are deeper.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.212",
+  "covers": [
+   "15-80"
+  ]
+ },
+ {
+  "id": "15-f30",
+  "f": "What are the classic fundus findings in central retinal artery occlusion?",
+  "a": "Pale milky oedematous retina with a cherry red spot at the fovea and narrowed arterioles.",
+  "w": "Loss of inner retinal supply whitens the retina while the thin fovea shows the intact choroid. Vision falls suddenly to counting fingers or PL with an RAPD.",
+  "h": "",
+  "x": "Pain and flashes or floaters are absent, which separates it from detachment.",
+  "c": "",
+  "r": "Jatoi, pdf p.222",
+  "covers": [
+   "15-35",
+   "15-36",
+   "15-37",
+   "15-105",
+   "15-107"
+  ]
+ },
+ {
+  "id": "15-f31",
+  "f": "What is monocular transient painless visual loss lasting minutes called, and what is the usual cause?",
+  "a": "Amaurosis fugax; embolus (platelet or cholesterol) from carotid atheroma.",
+  "w": "Recurrent transient loss that precedes sudden permanent loss suggests an embolus causing retinal artery occlusion. Carotid imaging is needed.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.221",
+  "covers": [
+   "15-38",
+   "15-104",
+   "15-149"
+  ]
+ },
+ {
+  "id": "15-f32",
+  "f": "What is the outlook for treatment of CRAO seen 12 hours after onset?",
+  "a": "No proven effective treatment.",
+  "w": "Irreversible inner retinal damage develops after about 90 minutes, so measures started many hours later are unproven.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.222",
+  "covers": [
+   "15-39"
+  ]
+ },
+ {
+  "id": "15-f33",
+  "f": "A patient with CRAO and a hemiparesis needs which systemic step?",
+  "a": "Oral anticoagulants, with an urgent stroke work up.",
+  "w": "CRAO with a hemiparesis suggests a shared embolic source in the carotid or heart. Jatoi lists atherosclerotic thrombosis at the lamina cribrosa as the commonest overall cause of CRAO, with emboli in about 20%.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.221",
+  "covers": [
+   "15-109"
+  ]
+ },
+ {
+  "id": "15-f34",
+  "f": "A painless vision loss with jaw claudication and temple pain in an elderly woman points to which retinal vascular diagnosis?",
+  "a": "Arteritic CRAO from giant cell arteritis.",
+  "w": "Urgent high dose steroids are needed to save the other eye.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-108"
+  ]
+ },
+ {
+  "id": "15-f35",
+  "f": "Are retrobulbar steroids part of emergency CRAO treatment?",
+  "a": "No; emergency measures aim to lower IOP and dislodge the embolus.",
+  "w": "Ocular massage, anterior chamber paracentesis, IV acetazolamide or mannitol, sublingual nitrate and carbogen are used. Jatoi lists IV methylprednisolone for oedema, but not a retrobulbar injection.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.222",
+  "covers": [
+   "15-110"
+  ]
+ },
+ {
+  "id": "15-f36",
+  "f": "When does neovascular glaucoma follow CRAO, and which occlusion gives '90 day glaucoma'?",
+  "a": "In CRAO it is less common and earlier (about 4 to 5 weeks); 90 day glaucoma belongs to ischaemic CRVO.",
+  "w": "So 'neovascular glaucoma typically at 90 days' is a false statement about CRAO.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.220",
+  "covers": [
+   "15-106"
+  ]
+ },
+ {
+  "id": "15-f37",
+  "f": "Which common chronic eye disease is NOT a cause of sudden loss of vision?",
+  "a": "Chronic (open angle) glaucoma, which causes gradual loss.",
+  "w": "Vascular occlusions, vitreous haemorrhage and retinal detachment cause sudden painless loss; only acute angle closure gives sudden painful loss.",
+  "h": "",
+  "x": "Acute angle closure glaucoma does cause sudden, painful loss.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-41"
+  ]
+ },
+ {
+  "id": "15-f38",
+  "f": "Which fundus sign of hypertension shows long standing disease?",
+  "a": "Arteriovenous nipping (nicking) from arteriosclerosis.",
+  "w": "Thickened arteriolar walls compress the vein at crossings after years. Papilloedema, haemorrhages and exudates are acute signs.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.216",
+  "covers": [
+   "15-94",
+   "15-95"
+  ]
+ },
+ {
+  "id": "15-f39",
+  "f": "Which bedside test detects metamorphopsia and central scotoma in macular disease?",
+  "a": "Amsler grid.",
+  "w": "Wavy distorted lines and difficulty recognising faces with good peripheral vision mean macular disease such as AMD. It is the simple bedside test of macular function.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.227",
+  "covers": [
+   "15-42",
+   "15-113",
+   "15-148"
+  ]
+ },
+ {
+  "id": "15-f40",
+  "f": "What is the characteristic sign of dry AMD?",
+  "a": "Drusen, with geographic RPE atrophy.",
+  "w": "Drusen are yellow deposits between the RPE and Bruch's membrane.",
+  "h": "",
+  "x": "Haemorrhage and exudate mean wet AMD.",
+  "c": "",
+  "r": "Jatoi, pdf p.226",
+  "covers": [
+   "15-43",
+   "15-44"
+  ]
+ },
+ {
+  "id": "15-f41",
+  "f": "What can be offered in dry AMD with poor vision?",
+  "a": "Low vision aids.",
+  "w": "There is no treatment that restores vision; magnifiers help function.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.227",
+  "covers": [
+   "15-45"
+  ]
+ },
+ {
+  "id": "15-f42",
+  "f": "What defines wet AMD?",
+  "a": "Choroidal neovascular membrane leaking subretinal fluid or blood.",
+  "w": "New vessels grow from the choroid through Bruch's membrane under the macula.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.227",
+  "covers": [
+   "15-46",
+   "15-111",
+   "15-112"
+  ]
+ },
+ {
+  "id": "15-f43",
+  "f": "What is the investigation and treatment of choice in wet AMD?",
+  "a": "OCT to show fluid, drusen and membranes; intravitreal anti-VEGF (ranibizumab, aflibercept, bevacizumab).",
+  "w": "Repeated injections are first line. Antioxidant supplements only slow progression of dry disease.",
+  "h": "",
+  "x": "The Amsler grid is the simple bedside check of macular function, but OCT is the confirmatory investigation.",
+  "c": "Jatoi stresses FFA to locate the membrane; OCT is the modern investigation used in these MCQs.",
+  "r": "",
+  "covers": [
+   "15-114",
+   "15-115",
+   "15-147"
+  ]
+ },
+ {
+  "id": "15-f44",
+  "f": "How is a stage 1 macular hole managed?",
+  "a": "Observation.",
+  "w": "About half resolve spontaneously when vitreomacular traction releases.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.235",
+  "covers": [
+   "15-47"
+  ]
+ },
+ {
+  "id": "15-f45",
+  "f": "What separates in retinal detachment, and what is a retinal break?",
+  "a": "Neurosensory retina separates from the RPE; a break is a full thickness defect in the neurosensory retina.",
+  "w": "The potential space is that of the embryonic optic vesicle.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.229",
+  "covers": [
+   "15-48",
+   "15-79"
+  ]
+ },
+ {
+  "id": "15-f46",
+  "f": "What is rhegmatogenous detachment and which type is commonest?",
+  "a": "Detachment caused by a retinal hole or tear; it is the commonest type and occurs in pathological myopia.",
+  "w": "Liquefied vitreous passes through the break into the subretinal space.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.229",
+  "covers": [
+   "15-49",
+   "15-116",
+   "15-119"
+  ]
+ },
+ {
+  "id": "15-f47",
+  "f": "What are the main risk factors for rhegmatogenous retinal detachment?",
+  "a": "Myopia, lattice degeneration, aphakia or pseudophakia, trauma, PVD and a fellow eye detachment.",
+  "w": "Axial elongation thins the peripheral retina. Hypermetropia and choroiditis are not risk factors.",
+  "h": "",
+  "x": "High hypermetropia and choroiditis are the usual EXCEPT answers.",
+  "c": "",
+  "r": "Jatoi, pdf p.229",
+  "covers": [
+   "15-50",
+   "15-51",
+   "15-53",
+   "15-117",
+   "15-118",
+   "15-120"
+  ]
+ },
+ {
+  "id": "15-f48",
+  "f": "Which is a risk factor for tractional retinal detachment?",
+  "a": "Penetrating ocular trauma (also proliferative diabetic retinopathy and ROP).",
+  "w": "Fibrocellular proliferation along the wound pulls on the retina.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.230",
+  "covers": [
+   "15-52"
+  ]
+ },
+ {
+  "id": "15-f49",
+  "f": "What are the typical symptoms of rhegmatogenous detachment and the cause of photopsia?",
+  "a": "Flashes from vitreous traction on the retina, floaters, then a curtain or veil with a field defect.",
+  "w": "Mechanical traction stimulates the retina which can only signal light. The field defect is opposite to the detached area.",
+  "h": "",
+  "x": "No pain; a superior field loss means an inferior detachment.",
+  "c": "",
+  "r": "Jatoi, pdf p.229",
+  "covers": [
+   "15-54",
+   "15-55",
+   "15-56",
+   "15-57",
+   "15-58",
+   "15-121",
+   "15-122"
+  ]
+ },
+ {
+  "id": "15-f50",
+  "f": "Why does central acuity fall in detachment?",
+  "a": "The macula detaches (macula off).",
+  "w": "Macula on detachments are repaired urgently to save central vision.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.229",
+  "covers": [
+   "15-59"
+  ]
+ },
+ {
+  "id": "15-f51",
+  "f": "What is the basic principle of treating rhegmatogenous detachment?",
+  "a": "Find and close all retinal breaks, using cryotherapy or laser with a buckle or tamponade.",
+  "w": "Peripheral iridotomy treats angle closure and has no role.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.230",
+  "covers": [
+   "15-60",
+   "15-61",
+   "15-130"
+  ]
+ },
+ {
+  "id": "15-f52",
+  "f": "What does tobacco dust (Shafer sign) in the anterior vitreous indicate?",
+  "a": "A retinal break, so a rhegmatogenous retinal detachment.",
+  "w": "Pigment cells released through the break float in the anterior vitreous. Low IOP, mild iritis and an RAPD go with a large RRD.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.229",
+  "covers": [
+   "15-124"
+  ]
+ },
+ {
+  "id": "15-f53",
+  "f": "What is the treatment and character of tractional detachment?",
+  "a": "Pars plana vitrectomy; concave, immobile and slowly progressive.",
+  "w": "Fibrovascular membranes are peeled or cut.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.230",
+  "covers": [
+   "15-63",
+   "15-126"
+  ]
+ },
+ {
+  "id": "15-f54",
+  "f": "What are the features and treatment of exudative detachment?",
+  "a": "Smooth convex retina with shifting fluid and no break; treat the underlying disease, e.g. steroids for posterior scleritis or VKH.",
+  "w": "Fluid leaks from the choroid or vessels.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-64",
+   "15-127",
+   "15-128"
+  ]
+ },
+ {
+  "id": "15-f55",
+  "f": "Which detachment shows a vitreoretinal traction band: rhegmatogenous or tractional?",
+  "a": "Tractional; a fresh rhegmatogenous detachment shows a break, a convex corrugated mobile retina and tobacco dust instead.",
+  "w": "A myope with a field defect opposite a dome shaped detachment has an RRD, so a traction band is the least likely sign.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.230",
+  "covers": [
+   "15-123",
+   "15-125"
+  ]
+ },
+ {
+  "id": "15-f56",
+  "f": "Which step is least needed in a total retinal detachment that is directly visible?",
+  "a": "B scan ultrasound.",
+  "w": "B scan is only for a hidden fundus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.230",
+  "covers": [
+   "15-129"
+  ]
+ },
+ {
+  "id": "15-f57",
+  "f": "A child with high myopia and sudden vision loss most likely has what?",
+  "a": "Retinal detachment.",
+  "w": "High myopia predisposes to rhegmatogenous detachment at any age.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-131"
+  ]
+ },
+ {
+  "id": "15-f58",
+  "f": "Which babies are at risk of retinopathy of prematurity?",
+  "a": "Low birth weight preterm babies exposed to high oxygen.",
+  "w": "The temporal periphery is the last to vascularise.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.223",
+  "covers": [
+   "15-132"
+  ]
+ },
+ {
+  "id": "15-f59",
+  "f": "What is the earliest symptom of retinitis pigmentosa?",
+  "a": "Night blindness.",
+  "w": "Rods are affected first, so dark adaptation fails before the field narrows into tunnel vision.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.236",
+  "covers": [
+   "15-67",
+   "15-136"
+  ]
+ },
+ {
+  "id": "15-f60",
+  "f": "What is the classic triad of RP and what disc appearance?",
+  "a": "Bone spicule pigmentation, arteriolar attenuation and a waxy pale disc; tunnel vision from ring scotoma.",
+  "w": "Consecutive optic atrophy gives a waxy pallor. Macular lesions give central scotoma, not tunnel vision.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.236",
+  "covers": [
+   "15-68",
+   "15-69",
+   "15-135"
+  ]
+ },
+ {
+  "id": "15-f61",
+  "f": "What are the inheritance patterns of RP?",
+  "a": "Autosomal recessive, autosomal dominant, X linked or sporadic.",
+  "w": "Dominant is common familially with the best prognosis; X linked is most severe.",
+  "h": "",
+  "x": "One paper key chose X linked; the audited answer for a family pattern is autosomal dominant.",
+  "c": "Jatoi: isolated cases are common, autosomal dominant is also common with the best prognosis, and X linked is uncommon and worst.",
+  "r": "Jatoi, pdf p.236",
+  "covers": [
+   "15-70",
+   "15-133"
+  ]
+ },
+ {
+  "id": "15-f62",
+  "f": "Two affected parents carry the same autosomal recessive RP gene. What is the risk to a child?",
+  "a": "100%.",
+  "w": "Each child inherits two mutant copies.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-134"
+  ]
+ },
+ {
+  "id": "15-f63",
+  "f": "Which syndrome associates retinitis pigmentosa with obesity and polydactyly?",
+  "a": "Laurence Moon Bardet Biedl syndrome.",
+  "w": "It also has hypogonadism and learning disability.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.236",
+  "covers": [
+   "15-71"
+  ]
+ },
+ {
+  "id": "15-f64",
+  "f": "What is a white pupillary reflex called and what are its causes?",
+  "a": "Leucocoria; retinoblastoma, congenital cataract, ROP, Coats, PHPV and toxocara, not RP.",
+  "w": "RP causes pigment change but no white mass.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-72",
+   "15-141",
+   "15-142",
+   "15-143"
+  ]
+ },
+ {
+  "id": "15-f65",
+  "f": "What is the commonest cause of leucocoria in infancy?",
+  "a": "Congenital cataract.",
+  "w": "Retinoblastoma is the most important cause.",
+  "h": "",
+  "x": "Retinoblastoma is the most dangerous, not the commonest.",
+  "c": "One compiled key marked retinoblastoma; the audited answer is congenital cataract.",
+  "r": "",
+  "covers": [
+   "15-73"
+  ]
+ },
+ {
+  "id": "15-f66",
+  "f": "What is the commonest presentation of retinoblastoma?",
+  "a": "Leucocoria (about 60%), then squint.",
+  "w": "A hyperreflective calcified mass on B scan confirms it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.237",
+  "covers": [
+   "15-74",
+   "15-75"
+  ]
+ },
+ {
+  "id": "15-f67",
+  "f": "Which investigation does NOT show calcification in retinoblastoma?",
+  "a": "MRI.",
+  "w": "CT and A and B scan show calcification; MRI shows optic nerve and intracranial spread.",
+  "h": "",
+  "x": "",
+  "c": "Some paper keys chose A scan; the audited answer is MRI.",
+  "r": "",
+  "covers": [
+   "15-76"
+  ]
+ },
+ {
+  "id": "15-f68",
+  "f": "What is the commonest site of distant metastasis of retinoblastoma?",
+  "a": "Bones.",
+  "w": "Distant spread is mainly to bone; local spread commonly goes along the optic nerve towards the brain.",
+  "h": "",
+  "x": "Brain spread is direct, not metastatic.",
+  "c": "One key chose brain; the audited answer is bones.",
+  "r": "Jatoi, pdf p.237",
+  "covers": [
+   "15-77"
+  ]
+ },
+ {
+  "id": "15-f69",
+  "f": "What is the commonest primary intraocular tumour of childhood, and its origin?",
+  "a": "Retinoblastoma, from primitive retinal cells with RB1 loss.",
+  "w": "It usually presents before 3 years.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.237",
+  "covers": [
+   "15-139",
+   "15-140"
+  ]
+ },
+ {
+  "id": "15-f70",
+  "f": "Which cause of leucocoria in a child is the most serious, potentially fatal one?",
+  "a": "Retinoblastoma.",
+  "w": "It is a malignant tumour that can spread along the optic nerve and to bone, so every white pupil in a child needs urgent assessment.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.237",
+  "covers": [
+   "15-144"
+  ]
+ },
+ {
+  "id": "15-f71",
+  "f": "In which condition are cotton wool spots (soft exudates) classically seen?",
+  "a": "Malignant (accelerated) hypertension.",
+  "w": "Severe arteriolar spasm causes nerve fibre layer infarcts; cotton wool spots are a grade III and IV hypertensive retinopathy sign, although diabetes also produces them.",
+  "h": "",
+  "x": "Diabetic retinopathy also shows them, but the classic association is malignant hypertension.",
+  "c": "One paper key chose diabetic retinopathy; the audited answer is malignant hypertension.",
+  "r": "Jatoi, pdf p.216",
+  "covers": [
+   "15-23"
+  ]
+ },
+ {
+  "id": "15-f72",
+  "f": "Are soft drusen a feature of non-proliferative diabetic retinopathy?",
+  "a": "No; drusen are the deposits of age related macular degeneration.",
+  "w": "Drusen lie between the RPE and Bruch's membrane. NPDR shows microaneurysms, dot and blot haemorrhages, hard exudates and cotton wool spots.",
+  "h": "Drusen mean AMD.",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.226",
+  "covers": [
+   "15-84"
+  ]
+ },
+ {
+  "id": "15-f73",
+  "f": "Is optic neuritis part of the diabetic fundus picture?",
+  "a": "No; optic neuritis is an inflammatory or demyelinating optic nerve disease.",
+  "w": "The diabetic fundus shows microaneurysms, haemorrhages, hard exudates, cotton wool spots and new vessels.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-82"
+  ]
+ },
+ {
+  "id": "15-f74",
+  "f": "Apart from retinopathy, which ocular complications does diabetes cause?",
+  "a": "Cataract, refractive fluctuation, rubeosis iridis with neovascular glaucoma and ocular motor (III, IV, VI) nerve palsies; corneal dystrophy is not one.",
+  "w": "These are complications of diabetes but not signs of the retinopathy itself, so cataract is the odd one out in a list of retinopathy signs.",
+  "h": "",
+  "x": "Cataract is a diabetic complication, but it is not a sign of diabetic retinopathy.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-17",
+   "15-85"
+  ]
+ },
+ {
+  "id": "15-f75",
+  "f": "What is the commonest cause of rubeosis iridis, and is acute uveitis a cause?",
+  "a": "Central retinal vein occlusion (ischaemic type), with proliferative diabetic retinopathy the other main cause; acute uveitis is not a typical cause.",
+  "w": "Retinal ischaemia releases VEGF, which diffuses forward to the iris and angle. Inflammation alone does not drive iris new vessels.",
+  "h": "",
+  "x": "",
+  "c": "One merged paper keyed diabetes; the audited MCQ answer is CRVO. Many texts rank ischaemic CRVO and diabetic retinopathy together as the two leading causes.",
+  "r": "",
+  "covers": [
+   "15-34",
+   "15-103"
+  ]
+ },
+ {
+  "id": "15-f76",
+  "f": "What is the commonest cause of sudden painless loss of vision in the elderly among cataract, CRVO, uveitis and conjunctivitis?",
+  "a": "Central retinal vein occlusion.",
+  "w": "Retinal vein occlusion is the commonest retinal vascular cause in older people after diabetic retinopathy. Cataract gives gradual loss and uveitis is painful.",
+  "h": "",
+  "x": "",
+  "c": "One paper key marked cataract; the audited answer is CRVO because cataract causes gradual loss.",
+  "r": "Jatoi, pdf p.218",
+  "covers": [
+   "15-40"
+  ]
+ },
+ {
+  "id": "15-f77",
+  "f": "How is a rhegmatogenous retinal detachment in an aphakic eye usually repaired?",
+  "a": "Pars plana vitrectomy with endolaser and internal gas or silicone oil tamponade.",
+  "w": "Vitrectomy is preferred for complicated detachments. Cyclocryopexy and trabeculectomy treat glaucoma, not detachment.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.230",
+  "covers": [
+   "15-62"
+  ]
+ },
+ {
+  "id": "15-f78",
+  "f": "Which conditions cause night blindness, and which commonly listed ones do not?",
+  "a": "Retinitis pigmentosa, vitamin A deficiency and other rod dystrophies cause it; macular disease (AMD, disciform degeneration), keratitis and ocular melanoma do not.",
+  "w": "Night vision depends on rods in the peripheral retina; macular disease harms central day vision instead.",
+  "h": "",
+  "x": "AMD affects the macula and gives central loss, not night blindness.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-65",
+   "15-66",
+   "15-137",
+   "15-138"
+  ]
+ },
+ {
+  "id": "15-f79",
+  "f": "What is the commonest route by which retinoblastoma spreads out of the eye?",
+  "a": "Along the optic nerve (optic nerve invasion), towards the brain.",
+  "w": "Proptosis means extraocular spread; optic nerve invasion also explains visual loss and worsens prognosis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.237",
+  "covers": [
+   "15-146"
+  ]
+ },
+ {
+  "id": "15-f80",
+  "f": "Is choroidal melanoma in the differential diagnosis of retinoblastoma?",
+  "a": "No; choroidal melanoma is a tumour of adults.",
+  "w": "The differentials are the other childhood causes of leucocoria: congenital cataract, ROP, Coats disease, persistent fetal vasculature and toxocariasis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-145"
+  ]
+ }
+]

@@ -1,0 +1,1018 @@
+[
+ {
+  "id": "11-f1",
+  "f": "Which eye anatomy predisposes to primary angle closure?",
+  "a": "Short, hypermetropic eye: shallow chamber, small cornea, relatively large and anterior lens (anterior iris lens diaphragm).",
+  "w": "A crowded anterior segment narrows the angle entrance and favours pupil block. Myopic eyes are long with deep chambers.",
+  "h": "Small eye, tight space.",
+  "x": "Choosing 'posteriorly placed' lens or increased axial length; those are wrong.",
+  "r": "",
+  "covers": [
+   "11-1",
+   "11-2",
+   "11-3",
+   "11-4",
+   "11-108"
+  ]
+ },
+ {
+  "id": "11-f2",
+  "f": "What is the mechanism of primary acute angle closure?",
+  "a": "Relative pupillary block: aqueous cannot pass through the pupil, pressure builds behind the iris (iris bombe) and the angle closes.",
+  "w": "Pressure behind the iris pushes the peripheral iris against the trabecular meshwork.",
+  "x": "Anterior ciliary processes describe plateau iris; aqueous misdirection is malignant glaucoma.",
+  "r": "",
+  "covers": [
+   "11-5"
+  ]
+ },
+ {
+  "id": "11-f3",
+  "f": "Which drugs can precipitate an angle closure attack in a narrow angle eye?",
+  "a": "Mydriatics and sympathetic agonists (phenylephrine, atropine, cyclopentolate, tropicamide).",
+  "w": "A mid-dilated pupil increases pupil block and bunches the peripheral iris into the angle.",
+  "x": "Parasympathetic agonists (pilocarpine) are used to treat the attack, not cause it.",
+  "r": "",
+  "covers": [
+   "11-6",
+   "11-109"
+  ]
+ },
+ {
+  "id": "11-f4",
+  "f": "What is the clinical picture of acute angle closure glaucoma?",
+  "a": "Painful red eye with headache, nausea and vomiting, haloes, hazy oedematous cornea, shallow chamber and a fixed mid-dilated pupil, with a stony hard eye.",
+  "w": "Very high IOP causes corneal oedema (haloes, hazy view) and sphincter ischaemia. Congestion is the constant sign.",
+  "x": "Uveitis has a small pupil and normal chamber depth. The red reflex is dulled, not truly absent, in glaucoma; do not call the pupil constricted.",
+  "r": "",
+  "covers": [
+   "11-7",
+   "11-8",
+   "11-9"
+  ]
+ },
+ {
+  "id": "11-f5",
+  "f": "What shape is the pupil in acute angle closure glaucoma?",
+  "a": "Vertically oval, semi-dilated and fixed.",
+  "w": "Ischaemia of the sphincter pupillae gives this characteristic shape.",
+  "x": "Festooned pupil is uveitis with broken synechiae.",
+  "r": "",
+  "covers": [
+   "11-110"
+  ]
+ },
+ {
+  "id": "11-f6",
+  "f": "Which investigation confirms angle closure?",
+  "a": "Gonioscopy.",
+  "w": "It shows the iris in contact with the trabecular meshwork and grades the angle for planning iridotomy.",
+  "x": "Tonometry shows high pressure but not the cause.",
+  "r": "",
+  "covers": [
+   "11-10"
+  ]
+ },
+ {
+  "id": "11-f7",
+  "f": "What Shaffer grade is a closed angle, as in iris bombe?",
+  "a": "Grade 0.",
+  "w": "The peripheral iris is pushed against the trabecular meshwork, so no angle structures are seen.",
+  "h": "Grade 0 = closed; III and IV = wide open.",
+  "r": "",
+  "covers": [
+   "11-11"
+  ]
+ },
+ {
+  "id": "11-f8",
+  "f": "What are glaukomflecken and what causes them?",
+  "a": "Grey white anterior subcapsular lens opacities after an attack of acute angle closure glaucoma.",
+  "w": "Very high IOP causes focal necrosis of lens epithelium; they mark a previous attack.",
+  "r": "",
+  "covers": [
+   "11-12"
+  ]
+ },
+ {
+  "id": "11-f9",
+  "f": "What is the first step in treating acute angle closure glaucoma?",
+  "a": "Lower the IOP fast with systemic agents: intravenous acetazolamide and/or intravenous mannitol (mannitol is the fastest).",
+  "w": "Pilocarpine works poorly at very high pressure because the ischaemic sphincter does not respond; it is added after the IOP falls.",
+  "x": "Steroid drops, atropine or pilocarpine alone are not the first step.",
+  "r": "",
+  "covers": [
+   "11-13",
+   "11-113"
+  ]
+ },
+ {
+  "id": "11-f10",
+  "f": "Which oral drug lowers IOP in an acute angle closure attack, and what class is it?",
+  "a": "Acetazolamide, a carbonic anhydrase inhibitor that reduces aqueous secretion.",
+  "w": "It inhibits carbonic anhydrase in the ciliary epithelium and can be given orally or intravenously.",
+  "r": "",
+  "covers": [
+   "11-14",
+   "11-49"
+  ]
+ },
+ {
+  "id": "11-f11",
+  "f": "Which topical drugs are used to treat acute angle closure once treatment starts?",
+  "a": "Beta blocker plus pilocarpine (with systemic agents).",
+  "w": "Beta blocker reduces aqueous production; pilocarpine constricts the pupil and pulls the iris off the angle.",
+  "x": "Cycloplegics and mydriatics (cyclopentolate, atropine, homatropine) worsen the block.",
+  "r": "",
+  "covers": [
+   "11-15",
+   "11-115"
+  ]
+ },
+ {
+  "id": "11-f12",
+  "f": "How is acute angle closure managed in a patient with heart failure and diabetes?",
+  "a": "Intravenous acetazolamide, not mannitol or oral glycerine.",
+  "w": "Mannitol loads the circulation and may cause pulmonary oedema in heart failure; glycerine raises blood sugar in diabetes.",
+  "x": "Do not give mannitol reflexively.",
+  "c": "Key note: some papers keyed mannitol; the final key is IV carbonic anhydrase inhibitor.",
+  "r": "",
+  "covers": [
+   "11-114"
+  ]
+ },
+ {
+  "id": "11-f13",
+  "f": "What is the definitive treatment after an acute angle closure attack is controlled?",
+  "a": "Laser peripheral iridotomy (or peripheral iridectomy).",
+  "w": "It bypasses the pupil block so aqueous flows from posterior to anterior chamber. Trabeculectomy is for extensive synechial closure.",
+  "x": "Pilocarpine alone is not definitive.",
+  "r": "",
+  "covers": [
+   "11-16",
+   "11-17",
+   "11-18",
+   "11-117",
+   "11-118"
+  ]
+ },
+ {
+  "id": "11-f14",
+  "f": "What is the treatment of choice for the fellow eye in acute angle closure glaucoma?",
+  "a": "Prophylactic laser peripheral iridotomy.",
+  "w": "The fellow eye has the same narrow angle and has a high chance of an attack within years. Laser is non-invasive, unlike surgical iridectomy.",
+  "x": "Not lifelong miotics.",
+  "r": "",
+  "covers": [
+   "11-19",
+   "11-116"
+  ]
+ },
+ {
+  "id": "11-f15",
+  "f": "Which procedure helps drainage in angle closure with iris bombe?",
+  "a": "Peripheral iridectomy.",
+  "w": "It makes a direct path from posterior to anterior chamber, flattening the iris and opening the angle.",
+  "r": "Jatoi, pdf p.179",
+  "covers": [
+   "11-20"
+  ]
+ },
+ {
+  "id": "11-f16",
+  "f": "What is the diagnostic triad of glaucoma?",
+  "a": "Raised IOP, optic disc cupping and visual field defects.",
+  "w": "Glaucoma is an optic neuropathy; IOP is a risk factor but is not essential, as in normal tension glaucoma.",
+  "r": "",
+  "covers": [
+   "11-21",
+   "11-22",
+   "11-80"
+  ]
+ },
+ {
+  "id": "11-f17",
+  "f": "What is the diagnosis of high IOP with open angle, normal disc and normal fields?",
+  "a": "Ocular hypertension.",
+  "w": "Glaucoma needs optic nerve damage.",
+  "r": "",
+  "covers": [
+   "11-23"
+  ]
+ },
+ {
+  "id": "11-f18",
+  "f": "What is glaucomatous cupping and field loss with IOP of 21 mmHg or less called?",
+  "a": "Normal tension glaucoma.",
+  "w": "It is open angle with glaucomatous damage and statistically normal pressure.",
+  "x": "Ocular hypertension is the opposite: high IOP without damage.",
+  "r": "",
+  "covers": [
+   "11-24"
+  ]
+ },
+ {
+  "id": "11-f19",
+  "f": "By definition, what IOP is present in primary open angle glaucoma?",
+  "a": "IOP above 21 mmHg, with open angle, disc damage and field loss.",
+  "w": "Glaucomatous damage with IOP of 21 or less is called normal tension glaucoma.",
+  "r": "",
+  "covers": [
+   "11-84"
+  ]
+ },
+ {
+  "id": "11-f20",
+  "f": "How does primary open angle glaucoma present?",
+  "a": "Painless, gradual loss of vision with insidious onset, starting as peripheral field loss with central acuity preserved until late.",
+  "w": "It is the silent thief of sight and is easily confused with cataract. Pain, redness, haloes and pus suggest other diseases.",
+  "x": "Central vision loss is a late event, not the first.",
+  "c": "Key note: early disease may be asymptomatic, but the keyed answer is decreased vision.",
+  "r": "",
+  "covers": [
+   "11-25",
+   "11-85",
+   "11-86",
+   "11-87"
+  ]
+ },
+ {
+  "id": "11-f21",
+  "f": "What is the earliest clinically significant field defect in open angle glaucoma?",
+  "a": "A paracentral scotoma in the Bjerrum area.",
+  "w": "It later extends into arcuate, ring and finally tunnel defects.",
+  "x": "Central, centrocaecal and altitudinal defects suggest optic nerve disease other than glaucoma.",
+  "r": "",
+  "covers": [
+   "11-26"
+  ]
+ },
+ {
+  "id": "11-f22",
+  "f": "Which test measures retinal nerve fibre layer damage in glaucoma?",
+  "a": "OCT of the retinal nerve fibre layer and optic nerve head.",
+  "w": "It distinguishes a large physiological cup from true thinning and is used for follow up.",
+  "x": "B-scan, FFA and Pentacam assess other structures.",
+  "r": "",
+  "covers": [
+   "11-28",
+   "11-29"
+  ]
+ },
+ {
+  "id": "11-f23",
+  "f": "Which test best shows the extent of functional damage in glaucoma?",
+  "a": "Automated perimetry (visual field analysis).",
+  "w": "It completes the diagnostic triad and is the standard way to stage and monitor progression.",
+  "x": "Central corneal thickness only adjusts the IOP reading.",
+  "r": "",
+  "covers": [
+   "11-90",
+   "11-91"
+  ]
+ },
+ {
+  "id": "11-f24",
+  "f": "Which test is irrelevant in assessing glaucoma?",
+  "a": "Biometry.",
+  "w": "It measures axial length for IOL power before cataract surgery.",
+  "r": "",
+  "covers": [
+   "11-92"
+  ]
+ },
+ {
+  "id": "11-f25",
+  "f": "Which test has no role in confirming primary open angle glaucoma?",
+  "a": "Fundus fluorescein angiography.",
+  "w": "It studies retinal circulation. Tonometry, gonioscopy, perimetry and OCT are the core work up.",
+  "r": "",
+  "covers": [
+   "11-93"
+  ]
+ },
+ {
+  "id": "11-f26",
+  "f": "Which test is least useful to monitor glaucoma progression?",
+  "a": "Gonioscopy.",
+  "w": "Progression is tracked by disc photos and OCT (structure), perimetry (function) and tonometry.",
+  "r": "",
+  "covers": [
+   "11-94"
+  ]
+ },
+ {
+  "id": "11-f27",
+  "f": "How is the anterior chamber angle assessed?",
+  "a": "Gonioscopy.",
+  "w": "A mirrored contact lens views the angle to say open or closed.",
+  "r": "",
+  "covers": [
+   "11-89"
+  ]
+ },
+ {
+  "id": "11-f28",
+  "f": "What is the normal range of intraocular pressure?",
+  "a": "About 11 to 21 mmHg (mean about 16).",
+  "w": "Pressure above 21 is raised but is not glaucoma unless there is disc and field damage.",
+  "x": "",
+  "r": "",
+  "covers": [
+   "11-76"
+  ]
+ },
+ {
+  "id": "11-f29",
+  "f": "Which retinal cells are damaged in glaucoma?",
+  "a": "Retinal ganglion cells and their axons.",
+  "w": "This thins the nerve fibre layer and cups the disc; photoreceptors are spared.",
+  "r": "",
+  "covers": [
+   "11-78"
+  ]
+ },
+ {
+  "id": "11-f30",
+  "f": "What is the commonest type of glaucoma, especially over 60 years?",
+  "a": "Primary open angle glaucoma.",
+  "w": "It is chronic, bilateral and painless, so it is often found late.",
+  "r": "",
+  "covers": [
+   "11-81"
+  ]
+ },
+ {
+  "id": "11-f31",
+  "f": "What is the first line drug for primary open angle glaucoma?",
+  "a": "A prostaglandin analogue such as latanoprost.",
+  "w": "Prostaglandins give the largest IOP fall with once daily dosing and few systemic effects.",
+  "x": "",
+  "r": "",
+  "covers": [
+   "11-30"
+  ]
+ },
+ {
+  "id": "11-f32",
+  "f": "Which early drug can be used in POAG when a prostaglandin is not available?",
+  "a": "Topical beta blocker such as timolol.",
+  "w": "It is an established first line option; atropine and tropicamide dilate the pupil.",
+  "r": "",
+  "covers": [
+   "11-95"
+  ]
+ },
+ {
+  "id": "11-f33",
+  "f": "Which drug class is added to timolol for extra IOP lowering?",
+  "a": "Topical carbonic anhydrase inhibitor (dorzolamide or brinzolamide).",
+  "w": "They are often combined with timolol in one bottle.",
+  "x": "A second beta blocker adds nothing.",
+  "r": "",
+  "covers": [
+   "11-33"
+  ]
+ },
+ {
+  "id": "11-f34",
+  "f": "What is the next step if POAG progresses despite a normal IOP on latanoprost?",
+  "a": "Lower the IOP further, for example by adding a beta blocker.",
+  "w": "Progression means the target pressure has not been reached.",
+  "x": "Twice daily latanoprost is less effective than once daily.",
+  "r": "",
+  "covers": [
+   "11-34"
+  ]
+ },
+ {
+  "id": "11-f35",
+  "f": "What is the most important indication for glaucoma surgery?",
+  "a": "IOP uncontrolled despite maximum medical (and laser) treatment.",
+  "w": "It is also done when drops cannot be used or tolerated.",
+  "r": "",
+  "covers": [
+   "11-35"
+  ]
+ },
+ {
+  "id": "11-f36",
+  "f": "How should initial management of primary open angle glaucoma begin?",
+  "a": "Medical therapy after a complete baseline evaluation of IOP, visual fields and optic disc.",
+  "w": "The baseline sets the target pressure and allows progression to be measured later.",
+  "x": "",
+  "r": "",
+  "covers": [
+   "11-96"
+  ]
+ },
+ {
+  "id": "11-f37",
+  "f": "What is the surgery for POAG uncontrolled on maximum medicines?",
+  "a": "Trabeculectomy.",
+  "w": "It is a guarded filtration operation draining aqueous to a subconjunctival bleb. Tube shunts are for failures.",
+  "x": "Goniotomy and trabeculotomy are for congenital glaucoma.",
+  "r": "",
+  "covers": [
+   "11-105"
+  ]
+ },
+ {
+  "id": "11-f38",
+  "f": "Is the chamber deep or shallow with overfiltration after trabeculectomy?",
+  "a": "Shallow.",
+  "w": "Over drainage empties the chamber; bleb leak, malignant glaucoma and infection are other early complications.",
+  "r": "",
+  "covers": [
+   "11-107"
+  ]
+ },
+ {
+  "id": "11-f39",
+  "f": "Which antiglaucoma drug classes lower IOP by reducing aqueous formation?",
+  "a": "Beta blockers (such as timolol) and carbonic anhydrase inhibitors.",
+  "w": "Both act on the ciliary epithelium. Prostaglandins and miotics increase outflow instead.",
+  "h": "Beta blocker and CAI: cut production.",
+  "r": "",
+  "covers": [
+   "11-36",
+   "11-98"
+  ]
+ },
+ {
+  "id": "11-f40",
+  "f": "Which beta blocker is safest in asthma, and which is contraindicated?",
+  "a": "Betaxolol is cardioselective and safer; timolol is non-selective and contraindicated.",
+  "w": "Beta 2 blockade causes bronchospasm.",
+  "x": "Betaxolol is still used cautiously.",
+  "r": "",
+  "covers": [
+   "11-37",
+   "11-99"
+  ]
+ },
+ {
+  "id": "11-f41",
+  "f": "What are the systemic side effects of timolol?",
+  "a": "Bronchospasm, bradycardia, heart block and hypotension.",
+  "w": "Eye drop drug is absorbed via the nasolacrimal mucosa.",
+  "r": "",
+  "covers": [
+   "11-38",
+   "11-39"
+  ]
+ },
+ {
+  "id": "11-f42",
+  "f": "How do prostaglandin analogues lower IOP?",
+  "a": "They increase uveoscleral outflow.",
+  "w": "Pilocarpine acts on trabecular outflow; timolol and dorzolamide reduce production.",
+  "r": "",
+  "covers": [
+   "11-40",
+   "11-41"
+  ]
+ },
+ {
+  "id": "11-f43",
+  "f": "Does latanoprost increase the number of iris melanocytes?",
+  "a": "No. It increases melanin production within the existing melanocytes.",
+  "w": "It is an ester prodrug activated by corneal esterases and can cause CME and herpes reactivation.",
+  "c": "One paper key marked herpes reactivation as the false statement; herpes reactivation is a recognised effect, so the false one is melanocyte number.",
+  "r": "",
+  "covers": [
+   "11-42"
+  ]
+ },
+ {
+  "id": "11-f44",
+  "f": "What are the cosmetic side effects of prostaglandin analogues?",
+  "a": "Longer, thicker, darker eyelashes (hypertrichosis), permanent iris darkening and periocular pigmentation.",
+  "w": "Unilateral use causes heterochromia.",
+  "r": "",
+  "covers": [
+   "11-43",
+   "11-44"
+  ]
+ },
+ {
+  "id": "11-f45",
+  "f": "Which antiglaucoma drug is avoided with uveitis and cystoid macular oedema?",
+  "a": "Prostaglandin analogues.",
+  "w": "They can worsen intraocular inflammation and CME, especially in pseudophakic eyes.",
+  "x": "Miotics are also avoided in active uveitis.",
+  "r": "",
+  "covers": [
+   "11-52"
+  ]
+ },
+ {
+  "id": "11-f46",
+  "f": "How does pilocarpine lower IOP in open angle glaucoma?",
+  "a": "It contracts the ciliary muscle and increases trabecular outflow.",
+  "w": "Ciliary muscle pull opens the trabecular meshwork spaces.",
+  "x": "",
+  "r": "",
+  "covers": [
+   "11-45"
+  ]
+ },
+ {
+  "id": "11-f47",
+  "f": "What are the systemic side effects of pilocarpine?",
+  "a": "Cholinergic: sweating, salivation, lacrimation, bronchospasm, diarrhoea.",
+  "w": "Constipation, dry mouth and urinary retention are anticholinergic effects.",
+  "r": "",
+  "covers": [
+   "11-46",
+   "11-47"
+  ]
+ },
+ {
+  "id": "11-f48",
+  "f": "Why does pilocarpine blur vision in a young myope?",
+  "a": "Ciliary spasm causes induced myopia.",
+  "w": "Accommodative spasm is most troublesome in the young.",
+  "r": "",
+  "covers": [
+   "11-48"
+  ]
+ },
+ {
+  "id": "11-f49",
+  "f": "Which antiglaucoma class is avoided in sulfonamide allergy?",
+  "a": "Carbonic anhydrase inhibitors.",
+  "w": "Acetazolamide, dorzolamide and brinzolamide are sulfonamide derivatives.",
+  "r": "",
+  "covers": [
+   "11-51"
+  ]
+ },
+ {
+  "id": "11-f50",
+  "f": "Which is NOT an effect of prostaglandins on the eye?",
+  "a": "Vasoconstriction; prostaglandins are vasodilators.",
+  "w": "They cause increased permeability, break down the blood aqueous barrier and cause miosis.",
+  "r": "",
+  "covers": [
+   "11-101"
+  ]
+ },
+ {
+  "id": "11-f51",
+  "f": "Which antiglaucoma drug is contraindicated in infants?",
+  "a": "Alpha 2 agonists such as brimonidine.",
+  "w": "They cross the immature blood brain barrier and cause CNS depression, bradycardia and apnoea.",
+  "r": "",
+  "covers": [
+   "11-75"
+  ]
+ },
+ {
+  "id": "11-f52",
+  "f": "What is steroid induced glaucoma?",
+  "a": "Secondary open angle glaucoma from reduced trabecular outflow with prolonged steroid, dependent on potency, dose and duration.",
+  "w": "Raised IOP with disc cupping and field loss is glaucoma; without damage it is ocular hypertension. VKC patients often misuse steroids.",
+  "x": "Usually reversible; develops over weeks.",
+  "r": "",
+  "covers": [
+   "11-53",
+   "11-54",
+   "11-55"
+  ]
+ },
+ {
+  "id": "11-f53",
+  "f": "What diagnosis fits flaky material on the anterior lens capsule with high IOP?",
+  "a": "Pseudoexfoliation glaucoma.",
+  "w": "The material blocks the trabecular meshwork causing secondary open angle glaucoma.",
+  "r": "",
+  "covers": [
+   "11-56"
+  ]
+ },
+ {
+  "id": "11-f54",
+  "f": "Which glaucoma is NOT a complication of recurrent anterior uveitis?",
+  "a": "Pseudoexfoliation glaucoma.",
+  "w": "Uveitis causes open angle (trabeculitis, cells), pupil block, synechial angle closure and neovascular glaucoma; pseudoexfoliation is an age related deposition disease.",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-57"
+  ]
+ },
+ {
+  "id": "11-f55",
+  "f": "Which drug is avoided in glaucoma with active uveitis?",
+  "a": "Pilocarpine (miotics).",
+  "w": "It increases inflammation and promotes posterior synechiae. Steroids and cycloplegics treat the uveitis.",
+  "r": "",
+  "covers": [
+   "11-122"
+  ]
+ },
+ {
+  "id": "11-f56",
+  "f": "Which glaucoma has raised IOP with a deep, not shallow, chamber?",
+  "a": "Buphthalmos (congenital glaucoma).",
+  "w": "The stretched globe gives a deep chamber; angle closure, malignant and phacomorphic glaucoma have shallow chambers.",
+  "c": "Key note: the question is imperfect, as a Morgagnian cataract may have a deep chamber.",
+  "r": "",
+  "covers": [
+   "11-59"
+  ]
+ },
+ {
+  "id": "11-f57",
+  "f": "Which cataract stages cause glaucoma?",
+  "a": "Intumescent cataract (phacomorphic) and hypermature cataract (phacolytic).",
+  "w": "Early cataract types do not cause glaucoma.",
+  "r": "",
+  "covers": [
+   "11-60",
+   "11-121"
+  ]
+ },
+ {
+  "id": "11-f58",
+  "f": "What is phacomorphic glaucoma?",
+  "a": "Secondary angle closure from a swollen intumescent lens in one eye, with the other eye having a deep chamber.",
+  "w": "The lens pushes the iris forward causing pupil block, iris bombe and acute high IOP.",
+  "x": "The other eye's deep chamber excludes primary angle closure.",
+  "r": "",
+  "covers": [
+   "11-61",
+   "11-62",
+   "11-63"
+  ]
+ },
+ {
+  "id": "11-f59",
+  "f": "Which glaucoma has an open angle with lens matter in the chamber?",
+  "a": "Phacolytic glaucoma.",
+  "w": "Proteins leak through an intact capsule of a hypermature cataract and macrophages block an open meshwork.",
+  "x": "Phacomorphic has a closed angle.",
+  "r": "",
+  "covers": [
+   "11-64"
+  ]
+ },
+ {
+  "id": "11-f60",
+  "f": "What type of glaucoma follows a ruptured lens capsule?",
+  "a": "Phacoanaphylactic (phacotoxic) glaucoma.",
+  "w": "Lens proteins released after capsule rupture cause inflammation and block the meshwork.",
+  "x": "Phacolytic: intact capsule leak.",
+  "r": "",
+  "covers": [
+   "11-65"
+  ]
+ },
+ {
+  "id": "11-f61",
+  "f": "What type of glaucoma follows retinal ischaemia such as in diabetes or ischaemic CRVO?",
+  "a": "Neovascular glaucoma.",
+  "w": "Ischaemic retina releases VEGF, giving rubeosis and a fibrovascular membrane that closes the angle.",
+  "x": "",
+  "r": "",
+  "covers": [
+   "11-66",
+   "11-119"
+  ]
+ },
+ {
+  "id": "11-f62",
+  "f": "What is the classical picture of buphthalmos (primary congenital glaucoma)?",
+  "a": "Large eyeball and cornea, hazy cornea, deep anterior chamber, raised IOP, with watering, photophobia and blepharospasm.",
+  "w": "Raised IOP stretches the elastic infant eye; a thin stretched sclera may look blue.",
+  "x": "Megalocornea is large but clear with normal IOP; nasolacrimal obstruction lacks photophobia and corneal enlargement.",
+  "r": "Jatoi, pdf p.178",
+  "covers": [
+   "11-68",
+   "11-69",
+   "11-71",
+   "11-123"
+  ]
+ },
+ {
+  "id": "11-f63",
+  "f": "What is examined next in a child with suspected congenital glaucoma?",
+  "a": "IOP (under anaesthesia), with corneal diameter, gonioscopy and disc assessment.",
+  "w": "Colour vision cannot be tested in infants.",
+  "x": "Anaesthetics lower IOP so readings under anaesthesia can be falsely low.",
+  "r": "",
+  "covers": [
+   "11-72",
+   "11-129"
+  ]
+ },
+ {
+  "id": "11-f64",
+  "f": "What is the treatment of choice for congenital glaucoma?",
+  "a": "Surgery: goniotomy when the cornea is clear.",
+  "w": "The disease is angle maldevelopment so drugs only lower IOP temporarily.",
+  "x": "Not trabeculectomy and not miotics.",
+  "r": "Jatoi, pdf p.178",
+  "covers": [
+   "11-73",
+   "11-126",
+   "11-127"
+  ]
+ },
+ {
+  "id": "11-f65",
+  "f": "Which operation is done for congenital glaucoma with hazy cornea or failed goniotomy?",
+  "a": "Trabeculotomy.",
+  "w": "Goniotomy needs a clear cornea to see the angle; trabeculotomy opens Schlemm's canal from outside.",
+  "c": "Key note: papers marked goniotomy for the hazy cornea case; the final key is trabeculotomy.",
+  "r": "Jatoi, pdf p.179",
+  "covers": [
+   "11-74",
+   "11-128"
+  ]
+ },
+ {
+  "id": "11-f66",
+  "f": "What are Haab's striae?",
+  "a": "Healed breaks in Descemet's membrane, horizontal or curvilinear, seen in buphthalmos.",
+  "w": "Birth forceps injury gives vertical or oblique breaks; keratoconus gives Vogt's striae.",
+  "r": "Jatoi, pdf p.178",
+  "covers": [
+   "11-124"
+  ]
+ },
+ {
+  "id": "11-f67",
+  "f": "Which finding goes with congenital glaucoma?",
+  "a": "Tears in Descemet's membrane (Haab's striae).",
+  "w": "Raised IOP stretches the infant cornea so it enlarges (not microcornea) and the globe lengthens, splitting Descemet's membrane.",
+  "r": "",
+  "covers": [
+   "11-125"
+  ]
+ },
+ {
+  "id": "11-f68",
+  "f": "Which test is inappropriate in the acute setting of angle closure?",
+  "a": "Biometry.",
+  "w": "Tonometry and slit lamp are urgent; biometry is a pre-cataract measurement.",
+  "c": "Key note: keratometry is also irrelevant; biometry is kept as the key.",
+  "r": "",
+  "covers": [
+   "11-112"
+  ]
+ },
+ {
+  "id": "11-f69",
+  "f": "With closed angles, which is NOT a cause of the IOP rise?",
+  "a": "An open angle.",
+  "w": "Closed angle IOP rise is from peripheral iris, synechiae or a membrane blocking the meshwork.",
+  "r": "",
+  "covers": [
+   "11-111"
+  ]
+ },
+ {
+  "id": "11-f70",
+  "f": "What diagnosis fits strictly unilateral severe pain at the same time nightly with tearing in a normal eye?",
+  "a": "Cluster headache.",
+  "w": "Restlessness and bouts lasting weeks are typical; subacute angle closure gives haloes and a narrow angle.",
+  "r": "",
+  "covers": [
+   "11-130"
+  ]
+ },
+ {
+  "id": "11-f71",
+  "f": "Which eyes should have the angle checked before mydriasis?",
+  "a": "Older hypermetropic patients with a shallow chamber.",
+  "w": "Dilation can precipitate angle closure.",
+  "r": "",
+  "covers": []
+ },
+ {
+  "id": "11-f72",
+  "f": "Which is the commonest early side effect of oral acetazolamide?",
+  "a": "Paraesthesia (tingling of fingers and toes).",
+  "w": "It is a carbonic anhydrase inhibitor effect; malaise, gastric upset and kidney stones also occur.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-100"
+  ]
+ },
+ {
+  "id": "11-f73",
+  "f": "How can the tingling caused by acetazolamide be reduced?",
+  "a": "Give it with potassium chloride.",
+  "w": "Acetazolamide causes potassium loss, and potassium supplements ease the paraesthesia.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-50"
+  ]
+ },
+ {
+  "id": "11-f74",
+  "f": "What is the typical glaucomatous field defect, and what causes it?",
+  "a": "An arcuate (Bjerrum) scotoma, from loss of retinal ganglion cells and their axons.",
+  "w": "It follows the arcuate nerve fibre bundles from the blind spot around fixation.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-79",
+   "11-88"
+  ]
+ },
+ {
+  "id": "11-f75",
+  "f": "Missing road signs, field constriction, IOP 30 mmHg and wide open angles: diagnosis?",
+  "a": "Open angle glaucoma.",
+  "w": "Raised IOP with field loss and open angles on gonioscopy is primary open angle glaucoma.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-27"
+  ]
+ },
+ {
+  "id": "11-f76",
+  "f": "How is intraocular pressure related to systemic blood pressure?",
+  "a": "It is correlated with, but not proportional to, systemic blood pressure.",
+  "w": "IOP is also higher lying down than standing and rises with Valsalva.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-77"
+  ]
+ },
+ {
+  "id": "11-f77",
+  "f": "Where is the defect in primary open angle glaucoma?",
+  "a": "Increased resistance to outflow at the trabecular meshwork.",
+  "w": "Aqueous production is normal; IOP rises because drainage is reduced.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-82",
+   "11-83"
+  ]
+ },
+ {
+  "id": "11-f78",
+  "f": "Which drop is best for primary open angle glaucoma in an asthmatic?",
+  "a": "Latanoprost (a prostaglandin analogue).",
+  "w": "It has no respiratory effect, whereas timolol can provoke bronchospasm.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-31"
+  ]
+ },
+ {
+  "id": "11-f79",
+  "f": "A blue eyed asthmatic needs a glaucoma drop: which is most suitable?",
+  "a": "Dorzolamide (a topical carbonic anhydrase inhibitor).",
+  "w": "Timolol risks bronchospasm and prostaglandins can permanently darken a light iris.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-32"
+  ]
+ },
+ {
+  "id": "11-f80",
+  "f": "Which is NOT a medical treatment for open angle glaucoma: topical antimetabolites?",
+  "a": "Topical antimetabolites.",
+  "w": "Antimetabolites such as mitomycin C are used during trabeculectomy to limit scarring, not as drops.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-97"
+  ]
+ },
+ {
+  "id": "11-f81",
+  "f": "Which laser is NOT a treatment for primary open angle glaucoma?",
+  "a": "YAG laser iridotomy.",
+  "w": "Iridotomy relieves pupil block in angle closure; open angle disease uses drugs, laser trabeculoplasty or trabeculectomy.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-104"
+  ]
+ },
+ {
+  "id": "11-f82",
+  "f": "Which procedure is NOT a glaucoma operation: YAG laser capsulotomy?",
+  "a": "YAG laser capsulotomy.",
+  "w": "It treats posterior capsule opacification after cataract surgery.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-106"
+  ]
+ },
+ {
+  "id": "11-f83",
+  "f": "What does pilocarpine do to the pupil?",
+  "a": "It causes miosis.",
+  "w": "It is a muscarinic agonist that contracts the sphincter pupillae.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-102"
+  ]
+ },
+ {
+  "id": "11-f84",
+  "f": "Which drug is used in the management of narrow angle glaucoma?",
+  "a": "Pilocarpine.",
+  "w": "Miosis pulls the peripheral iris away from the angle.",
+  "h": "",
+  "x": "Mydriatics are wrong for narrow angles.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-103"
+  ]
+ },
+ {
+  "id": "11-f85",
+  "f": "Secondary glaucoma in anterior uveitis classically results from what?",
+  "a": "Pupillary block from annular posterior synechiae (seclusio pupillae).",
+  "w": "Aqueous is trapped behind the iris, causing iris bombe and angle closure.",
+  "h": "",
+  "x": "",
+  "c": "The question is imperfect because angle mechanisms such as trabeculitis also occur; pupillary block is the classic answer.",
+  "r": "",
+  "covers": [
+   "11-58"
+  ]
+ },
+ {
+  "id": "11-f86",
+  "f": "After what is 100 day glaucoma most commonly seen?",
+  "a": "Ischaemic central retinal vein occlusion.",
+  "w": "Neovascular glaucoma develops about 3 months after the occlusion.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-67"
+  ]
+ },
+ {
+  "id": "11-f87",
+  "f": "What is the definitive treatment of neovascular glaucoma after ischaemic CRVO?",
+  "a": "Panretinal photocoagulation.",
+  "w": "It ablates ischaemic retina and removes the VEGF drive; anti-VEGF acts only temporarily.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-120"
+  ]
+ },
+ {
+  "id": "11-f88",
+  "f": "What is the most reliable indicator of congenital glaucoma?",
+  "a": "Increased corneal diameter.",
+  "w": "A horizontal diameter over 12 mm before 1 year of age is suspicious.",
+  "h": "",
+  "x": "Megalocornea is large but clear with normal IOP.",
+  "c": "",
+  "r": "Jatoi, pdf p.178",
+  "covers": [
+   "11-70"
+  ]
+ }
+]

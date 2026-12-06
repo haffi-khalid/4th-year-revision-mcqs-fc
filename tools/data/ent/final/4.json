@@ -1,0 +1,410 @@
+[
+ {
+  "cids": [
+   "C00699",
+   "C00710",
+   "C00840"
+  ],
+  "stem": "A positive Rinne's test, as found in a normally hearing person, means that:",
+  "options": {
+   "A": "Air conduction is better than bone conduction",
+   "B": "Bone conduction is better than air conduction",
+   "C": "Bone conduction is equal to air conduction",
+   "D": "The ear is dead",
+   "E": "Cholesteatoma is present"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Rinne positive means AC > BC, which is seen in normal ears and in sensorineural hearing loss. BC > AC (Rinne negative) indicates a conductive loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00717"
+  ],
+  "stem": "In unilateral conductive deafness, Rinne's test on the affected side will be:",
+  "options": {
+   "A": "Positive",
+   "B": "Negative",
+   "C": "Reduced positive",
+   "D": "False negative",
+   "E": "Equivocal"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "In conductive deafness bone conduction is better than air conduction, so Rinne is negative. A false negative Rinne is seen in a severe unilateral sensorineural loss, where the opposite ear picks up the bone-conducted sound.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00807",
+   "C00706",
+   "C00723",
+   "C00841"
+  ],
+  "stem": "A young mother of two presents with right-sided middle ear pathology causing conductive deafness. When a vibrating tuning fork is placed on her forehead (Weber's test), the sound will be:",
+  "options": {
+   "A": "Lateralised to the right (diseased) ear",
+   "B": "Lateralised to the left (normal) ear",
+   "C": "Heard equally in both ears (centralised)",
+   "D": "Not heard at all",
+   "E": "Heard only by bone conduction over the zygoma"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "In unilateral conductive deafness Weber lateralises to the diseased ear, because ambient noise masking is lost on that side. In unilateral sensorineural loss it lateralises to the better ear.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00842"
+  ],
+  "stem": "Rinne's test is negative in all of the following EXCEPT:",
+  "options": {
+   "A": "Stapedial otosclerosis",
+   "B": "Wax impaction",
+   "C": "Ossicular disruption",
+   "D": "Meniere's disease",
+   "E": "Otitis media with effusion"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Meniere's disease causes a cochlear (sensorineural) loss, so Rinne stays positive. The other options are conductive lesions that make BC better than AC.",
+  "key_note": "Option E added by reviewer; the source paper had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00864",
+   "C01853",
+   "C01857",
+   "C01799"
+  ],
+  "stem": "A 30-year-old man presents with decreased hearing in the right ear for 3 days after swimming. On otoscopy the right tympanic membrane is obscured by impacted wax; the left ear is normal. The expected tuning fork findings are:",
+  "options": {
+   "A": "False positive Rinne's test in the right ear",
+   "B": "Negative Rinne's test in the right ear",
+   "C": "Positive Rinne's test in the right ear",
+   "D": "Weber's test centralised",
+   "E": "Weber's test lateralised to the left ear"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Impacted wax produces a conductive loss on that side, so Rinne is negative on the right and Weber lateralises to the right (affected) ear.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00188",
+   "C00597",
+   "C00916",
+   "C00530",
+   "C00823",
+   "C01947"
+  ],
+  "stem": "A 30-year-old woman presents with decreased hearing in the left ear for 6 months. On tuning fork testing, Rinne's is negative in the left ear and positive in the right ear. Weber's test is lateralised to the left ear. The diagnosis based on tuning fork tests is:",
+  "options": {
+   "A": "Left conductive hearing loss",
+   "B": "Left sensorineural hearing loss",
+   "C": "Mixed hearing loss",
+   "D": "Right conductive hearing loss",
+   "E": "Right sensorineural hearing loss"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Negative Rinne on the left (BC > AC) plus Weber lateralised to the same ear indicates a left conductive loss.",
+  "key_note": "One compiled variant printed Weber lateralised to the right and marked Right sensorineural hearing loss; with Weber to the left, as in all other papers, the answer is left conductive hearing loss.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00590"
+  ],
+  "stem": "A patient complains of reduced hearing. Tuning fork tests show a positive Rinne's test on the right side and Weber's test lateralised to the opposite (left) side. This means:",
+  "options": {
+   "A": "Conductive deafness on right side",
+   "B": "Perceptive deafness on left side",
+   "C": "Sensorineural deafness on right side",
+   "D": "Mixed hearing loss on right side",
+   "E": "Normal hearing on right side"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Weber lateralises away from a sensorineural loss, and Rinne stays positive in a sensorineural ear, so the right ear has a sensorineural loss.",
+  "key_note": "Most source versions listed both 'perceptive deafness on right side' and 'sensorineural deafness on right side', which are the same thing; the reviewer used the 'left side' wording from one variant so only one option is correct.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02060"
+  ],
+  "stem": "Gelle's test is performed to assess the mobility of:",
+  "options": {
+   "A": "The tympanic membrane",
+   "B": "The ossicular chain (specifically the stapes)",
+   "C": "The eustachian tube",
+   "D": "The round window",
+   "E": "The facial nerve"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Gelle's test checks whether raising canal pressure with Siegle's speculum dampens bone-conducted sound; it is negative when the ossicular chain is fixed or disconnected and was used to detect stapes fixation in otosclerosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00857",
+   "C00450",
+   "C00051"
+  ],
+  "stem": "An elderly man with sensorineural hearing loss is to be fitted with a hearing aid. The pure tone average (speech frequency average) on his audiogram is calculated from which frequencies?",
+  "options": {
+   "A": "125, 250 and 500 Hz",
+   "B": "250, 500 and 1000 Hz",
+   "C": "500, 1000 and 2000 Hz",
+   "D": "1000, 2000 and 4000 Hz",
+   "E": "2000, 4000 and 8000 Hz"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "500, 1000 and 2000 Hz are the speech frequencies because most of the human voice falls in this range; their average threshold (PTA) roughly equals the speech reception threshold.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00194"
+  ],
+  "stem": "A 55-year-old woman presents with deafness. Her pure tone audiogram shows an average threshold of 67 dB. How would you classify her hearing loss?",
+  "options": {
+   "A": "Mild",
+   "B": "Moderate",
+   "C": "Moderately severe",
+   "D": "Severe",
+   "E": "Profound"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "WHO grading in Dhingra: mild 26-40 dB, moderate 41-55 dB, moderately severe 56-70 dB, severe 71-91 dB, profound above 91 dB, so 67 dB is moderately severe.",
+  "key_note": "One copy had an illegible handwritten mark; all readable keys chose moderately severe.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00600"
+  ],
+  "stem": "A patient's tympanometry shows reduced compliance and the audiogram shows mixed hearing loss with a Carhart's notch. Where is the Carhart's notch seen?",
+  "options": {
+   "A": "In air conduction at all frequencies",
+   "B": "In bone conduction at 500 Hz",
+   "C": "In bone conduction at 1000 Hz",
+   "D": "In bone conduction at 2000 Hz",
+   "E": "In air conduction at 2000 Hz"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Carhart's notch is a dip in the bone conduction curve, maximal at 2000 Hz, seen in otosclerosis; it disappears after successful stapes surgery.",
+  "key_note": "Options A and B lightly reworded by reviewer; the source had the vague 'In bone conduction' and 'In air conduction'.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01119"
+  ],
+  "stem": "Recruitment phenomenon is seen in:",
+  "options": {
+   "A": "Otosclerosis",
+   "B": "Meniere's disease",
+   "C": "Acoustic nerve schwannoma",
+   "D": "Otitis media with effusion",
+   "E": "Vestibulitis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Recruitment (abnormal growth of loudness) is a sign of cochlear hearing loss, typically Meniere's disease; it is absent in retrocochlear lesions such as acoustic neuroma and in conductive loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00179",
+   "C00845",
+   "C00828"
+  ],
+  "stem": "A 5-year-old child is brought with decreased hearing. At home he turns up the TV volume, does not respond when called from behind and snores a lot during sleep. Tympanometry is done. Which curve is expected?",
+  "options": {
+   "A": "Type A",
+   "B": "Type Ad",
+   "C": "Type As",
+   "D": "Type B",
+   "E": "Type C"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Adenoid hypertrophy with otitis media with effusion gives a flat Type B tympanogram, as fluid prevents any change in compliance with pressure.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00910",
+   "C00780",
+   "C00610"
+  ],
+  "stem": "A 4-year-old child presents with hearing impairment. His tympanometry shows a Type B tympanogram. This is found in:",
+  "options": {
+   "A": "Normal person",
+   "B": "Tympanosclerosis",
+   "C": "Otosclerosis",
+   "D": "Secretory otitis media",
+   "E": "Disconnection of the ossicles"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Type B (flat) curve means middle ear fluid or a thick drum, classically secretory otitis media. Otosclerosis gives As and ossicular discontinuity gives Ad.",
+  "key_note": "Source options included 'perforation of eardrum' and 'CSOM', which also give a flat trace (with large canal volume); reviewer replaced them so only one answer is correct.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00844"
+  ],
+  "stem": "A Type C tympanogram is consistent with:",
+  "options": {
+   "A": "Secretory otitis media",
+   "B": "Otosclerosis",
+   "C": "Eustachian tube dysfunction",
+   "D": "Ossicular discontinuity",
+   "E": "Normal middle ear"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Type C shows peak compliance at negative pressure (beyond -100 mm H2O), due to a retracted drum from eustachian tube dysfunction.",
+  "key_note": "Option E added by reviewer; the source paper had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00920",
+   "C01775"
+  ],
+  "stem": "A woman has bilateral hearing loss that worsened during pregnancy. What type of tympanogram (impedance audiometry graph) is expected?",
+  "options": {
+   "A": "Type Ad",
+   "B": "Type As",
+   "C": "Type B",
+   "D": "Type C",
+   "E": "Type A"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Hearing loss worsening in pregnancy suggests otosclerosis; stapes fixation stiffens the system and gives a shallow Type As curve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00023",
+   "C01786",
+   "C01844",
+   "C01966"
+  ],
+  "stem": "A 6-month-old child is referred for hearing screening with otoacoustic emissions (OAE). Otoscopy is normal. From where are otoacoustic emissions produced?",
+  "options": {
+   "A": "Inner hair cells",
+   "B": "Outer hair cells",
+   "C": "Basilar membrane",
+   "D": "Auditory nerve",
+   "E": "Temporal gyrus"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "OAEs are low-intensity sounds generated by active contraction of the outer hair cells and recorded in the ear canal; they are absent when outer hair cells are damaged.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00067"
+  ],
+  "stem": "A mother is concerned about the hearing of her neonate as there is a family history of congenital deafness. Which investigation will you order?",
+  "options": {
+   "A": "Behavioural audiometry",
+   "B": "Brainstem evoked response audiometry",
+   "C": "Free field audiometry",
+   "D": "Impedance audiometry",
+   "E": "Pure tone audiometry"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "BERA is objective and needs no cooperation, so it can determine hearing thresholds in a neonate; behavioural and pure tone tests are unreliable at this age.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01903",
+   "C00246",
+   "C00697",
+   "C00891"
+  ],
+  "stem": "A 14-month-old child is brought by his parents with suspected hearing loss. What is the best objective test for hearing assessment?",
+  "options": {
+   "A": "Auditory brainstem response (ABR)",
+   "B": "Otoacoustic emissions",
+   "C": "Impedance audiometry",
+   "D": "Pure tone audiometry",
+   "E": "Play audiometry"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "ABR assesses the whole auditory pathway up to the brainstem and gives a threshold. OAE is also objective but only tests cochlear outer hair cells and misses neural loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00095",
+   "C00355",
+   "C00038",
+   "C01789",
+   "C01834"
+  ],
+  "stem": "A 2-year-old child is referred by a paediatrician for hearing evaluation after neonatal meningitis. Which is the most appropriate audiological investigation in this case?",
+  "options": {
+   "A": "Auditory brainstem response (ABR/BERA)",
+   "B": "Otoacoustic emissions",
+   "C": "Play audiometry",
+   "D": "Pure tone audiometry",
+   "E": "Tympanometry"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Meningitis can damage the cochlea and auditory nerve; ABR objectively tests the whole pathway in a young child and is the standard test, needed urgently before labyrinthine ossification if a cochlear implant is required.",
+  "key_note": "One variant (a 4-year-old child) was unmarked; all marked papers chose ABR.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00846"
+  ],
+  "stem": "Auditory brainstem response (ABR) is used in:",
+  "options": {
+   "A": "Testing hearing in malingerers",
+   "B": "Testing hearing in retrocochlear lesions",
+   "C": "Detection of acoustic neuroma",
+   "D": "Testing hearing in children and infants",
+   "E": "All of the above"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "ABR is objective (useful in infants and malingerers) and a delayed wave V or prolonged I-V interval points to a retrocochlear lesion such as acoustic neuroma.",
+  "key_note": "",
+  "figure": ""
+ }
+]

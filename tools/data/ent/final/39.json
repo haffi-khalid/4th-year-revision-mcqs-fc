@@ -1,0 +1,263 @@
+[
+ {
+  "cids": [
+   "C00481",
+   "C00986"
+  ],
+  "stem": "Which of the following paranasal sinuses is most commonly involved in malignancy?",
+  "options": {
+   "A": "Anterior ethmoidal",
+   "B": "Frontal",
+   "C": "Maxillary",
+   "D": "Sphenoid",
+   "E": "Posterior ethmoidal"
+  },
+  "answer": "C",
+  "explanation": "The maxillary sinus is the commonest site of sinonasal malignancy, followed by the ethmoids; frontal and sphenoid sinus cancers are rare.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01029",
+   "C01113",
+   "C00140",
+   "C01971"
+  ],
+  "stem": "Which malignant tumour of the nose and paranasal sinuses is most commonly associated with hardwood dust in furniture industry workers?",
+  "options": {
+   "A": "Adenocarcinoma",
+   "B": "Adenoid cystic carcinoma",
+   "C": "Squamous cell carcinoma",
+   "D": "Malignant melanoma",
+   "E": "Olfactory neuroblastoma"
+  },
+  "answer": "A",
+  "explanation": "Hardwood furniture workers develop adenocarcinoma of the ethmoids and upper nasal cavity. Squamous cell carcinoma is the commonest sinonasal cancer overall and is linked to nickel refining.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02024"
+  ],
+  "stem": "A 60-year-old man with a history of wood dust exposure presents with nasal obstruction and epistaxis. Biopsy confirms adenocarcinoma of the ethmoid sinus. Which of the following is the specific occupational risk factor associated with this histology?",
+  "options": {
+   "A": "Nickel refining",
+   "B": "Leather tanning",
+   "C": "Hardwood dust",
+   "D": "Isopropyl alcohol manufacture",
+   "E": "Chromium exposure"
+  },
+  "answer": "C",
+  "explanation": "Ethmoid adenocarcinoma is the classic occupational cancer of hardwood dust exposure. Nickel and chromium exposure are linked mainly to squamous cell and anaplastic carcinoma.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01764"
+  ],
+  "stem": "Which of the following tumours of the nose and paranasal sinuses is seen in workers of the nickel and chromium industry?",
+  "options": {
+   "A": "Adenocarcinoma",
+   "B": "Adenoid cystic carcinoma",
+   "C": "Melanoma",
+   "D": "Squamous cell carcinoma",
+   "E": "Sarcoma"
+  },
+  "answer": "D",
+  "explanation": "Workers in nickel refining develop squamous cell and anaplastic carcinoma of the sinonasal tract, whereas hardwood furniture workers develop ethmoid adenocarcinoma.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00487"
+  ],
+  "stem": "A 50-year-old furniture maker presents with proptosis, swelling over the frontoethmoidal region and repeated left-sided episodes of epistaxis for 6 months. What is the most likely diagnosis?",
+  "options": {
+   "A": "Maxillary sinus carcinoma",
+   "B": "Mucormycosis",
+   "C": "Bleeding polypus",
+   "D": "Adenoid cystic carcinoma of ethmoid",
+   "E": "Maxillary sinusitis"
+  },
+  "answer": "D",
+  "explanation": "A furniture worker with epistaxis, frontoethmoidal swelling and proptosis has an ethmoid malignancy; the only ethmoid malignancy offered is D. A bleeding polypus is a benign septal haemangioma and does not cause proptosis or bony swelling.",
+  "key_note": "Paper keys disagree (some marked C, Bleeding polypus, one B); correct is D, ethmoid malignancy, though the classic histology in furniture workers is adenocarcinoma, so the question is imperfect.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00519"
+  ],
+  "stem": "A 45-year-old man complains of facial pain, anaesthesia of the cheek and recurrent nosebleeds over a period of 4 weeks. An X-ray of his facial bones shows opacification of the right maxillary sinus. What is the most likely diagnosis?",
+  "options": {
+   "A": "Cancer of maxillary sinus",
+   "B": "Maxillary sinus cyst",
+   "C": "Maxillary sinusitis",
+   "D": "Antrochoanal polyp",
+   "E": "Allergic rhinitis"
+  },
+  "answer": "A",
+  "explanation": "Cheek anaesthesia means infraorbital nerve involvement, which together with blood-stained discharge and an opaque antrum points to maxillary carcinoma. Sinusitis and cysts do not cause sensory loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00929"
+  ],
+  "stem": "A 60-year-old man presents with nasal blockage, epistaxis and foul-smelling discharge from the left nostril for 3 months, with significant weight loss. Which of the following is the most likely diagnosis?",
+  "options": {
+   "A": "Antrochoanal polyp",
+   "B": "Foreign body nose",
+   "C": "Sinonasal carcinoma",
+   "D": "Fungal sinusitis",
+   "E": "Simple nasal polyp"
+  },
+  "answer": "C",
+  "explanation": "Unilateral obstruction with blood-stained foul discharge in an elderly patient with weight loss is malignancy until proved otherwise. Polyps rarely bleed and do not cause weight loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00116"
+  ],
+  "stem": "A 60-year-old diabetic man has developed a small sore in the nasal vestibule which has not healed for 3 months. On examination there is a raw area covered with crust, tender to palpation. There is no regional lymphadenopathy. What is the most likely diagnosis?",
+  "options": {
+   "A": "Furuncle",
+   "B": "Leprosy",
+   "C": "Tuberculosis",
+   "D": "Squamous cell carcinoma",
+   "E": "Melanoma"
+  },
+  "answer": "D",
+  "explanation": "A non-healing crusted vestibular ulcer for 3 months in a man over 50 is squamous cell carcinoma, which commonly arises from the lateral wall of the vestibule. A furuncle is an acute painful pustule that settles within days, not months.",
+  "key_note": "One paper copy circled A (Furuncle); correct is D, as a lesion persisting for 3 months is not a furuncle.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01038"
+  ],
+  "stem": "What is the other name for inverted papilloma?",
+  "options": {
+   "A": "Squamous papilloma",
+   "B": "Transitional cell papilloma",
+   "C": "Antrochoanal polyp",
+   "D": "Bleeding polyp",
+   "E": "Ethmoidal polyp"
+  },
+  "answer": "B",
+  "explanation": "Inverted papilloma is also called transitional cell papilloma, Ringertz tumour or Schneiderian papilloma. It arises from the non-olfactory Schneiderian mucosa.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00960"
+  ],
+  "stem": "A 45-year-old man presents with unilateral nasal blockage. There is a firm mass in the left nasal cavity, and biopsy shows inverted papilloma. The lesion is:",
+  "options": {
+   "A": "Malignant carcinoma of nose",
+   "B": "Benign lesion of the nose",
+   "C": "Inflammatory nasal lesion",
+   "D": "Chronic granulomatous disease of nose",
+   "E": "Acute infective condition of nose"
+  },
+  "answer": "B",
+  "explanation": "Inverted papilloma is a benign but locally aggressive tumour that recurs readily and is associated with malignancy in about 10-15% of cases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01039"
+  ],
+  "stem": "In which of the following groups is inverted papilloma most commonly seen?",
+  "options": {
+   "A": "Young females",
+   "B": "Adolescent males",
+   "C": "Middle-aged to elderly males",
+   "D": "Male children",
+   "E": "Female children"
+  },
+  "answer": "C",
+  "explanation": "Inverted papilloma affects men more than women, mostly between 40 and 70 years. Adolescent males suggest angiofibroma instead.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00257",
+   "C00978",
+   "C00350"
+  ],
+  "stem": "A 45-year-old man presents with repeated epistaxis from the right nasal cavity for 5 years. A mass arising from the lateral wall of the right nasal cavity is seen on anterior rhinoscopy. What is the most probable diagnosis?",
+  "options": {
+   "A": "Angiofibroma",
+   "B": "Inverted papilloma",
+   "C": "Malignant growth of maxillary sinus",
+   "D": "Mucormycosis",
+   "E": "Nasopharyngeal carcinoma"
+  },
+  "answer": "B",
+  "explanation": "Inverted papilloma is a unilateral mass of middle-aged men arising most often from the lateral nasal wall at the middle meatus, presenting with obstruction and epistaxis. A 5-year history is too long for a maxillary malignancy.",
+  "key_note": "Some paper keys ticked malignant growth of maxillary sinus or angiofibroma; correct is inverted papilloma: a slow course over years from the lateral nasal wall in a middle-aged or elderly man, often extending into the maxillary sinus, fits inverted papilloma.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01112"
+  ],
+  "stem": "A 50-year-old man presents with right-sided nasal obstruction, purulent discharge and a firm pale growth that bleeds slightly on touch. He has been operated on twice for the same condition, but it recurred quickly each time. What is the most likely diagnosis?",
+  "options": {
+   "A": "Fungal polyp",
+   "B": "Antrochoanal polyp",
+   "C": "Ethmoidal allergic polyp",
+   "D": "Inverted papilloma",
+   "E": "Carcinoma"
+  },
+  "answer": "D",
+  "explanation": "Inverted papilloma resembles a pale polyp, is unilateral and is notorious for recurring after simple polypectomy, because incomplete removal leaves disease behind.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00293"
+  ],
+  "stem": "A 40-year-old man presents with a left-sided nasal mass, suspected to be inverted papilloma. What is the treatment of choice?",
+  "options": {
+   "A": "Medial maxillectomy",
+   "B": "Transantral exenteration",
+   "C": "Caldwell-Luc surgery",
+   "D": "Endoscopic removal",
+   "E": "Intranasal excision"
+  },
+  "answer": "A",
+  "explanation": "Medial maxillectomy (now usually performed endoscopically, or via lateral rhinotomy or midfacial degloving) is the treatment of choice, since simple intranasal excision leaves disease and recurs. Radiotherapy is avoided as it may induce malignancy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02056"
+  ],
+  "stem": "What is the most common site of origin of rhabdomyosarcoma in the head and neck region in children?",
+  "options": {
+   "A": "Nasopharynx",
+   "B": "Orbit",
+   "C": "Middle ear",
+   "D": "Larynx",
+   "E": "Oral cavity"
+  },
+  "answer": "B",
+  "explanation": "The orbit is the commonest single head and neck site of paediatric rhabdomyosarcoma; parameningeal sites such as the nasopharynx, middle ear and sinuses come next.",
+  "key_note": "",
+  "figure": ""
+ }
+]

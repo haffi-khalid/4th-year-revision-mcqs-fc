@@ -1,0 +1,456 @@
+[
+ {
+  "cids": [
+   "C01690"
+  ],
+  "stem": "Which of the following statements about the pharynx is WRONG?",
+  "options": {
+   "A": "It extends from the base of the skull to the sixth cervical vertebra at the upper border of the cricoid cartilage",
+   "B": "It is the upper part of the respiratory tract",
+   "C": "It is the upper part of the digestive tract",
+   "D": "It is about 12 to 14 cm long in the adult",
+   "E": "Its cavity opens in front into the nose, mouth and larynx"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The pharynx ends at the lower border of the cricoid cartilage (C6), where it becomes the oesophagus. It is a fibromuscular tube forming the upper part of both air and food passages and opens anteriorly into the nose, mouth and larynx.",
+  "key_note": "Paper key marked E, which is a true statement; correct is A, as Dhingra states the pharynx ends at the lower (not upper) border of the cricoid. Option D corrected by the reviewer to the Dhingra length of 12 to 14 cm so that only A is wrong.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01455",
+   "C01664"
+  ],
+  "stem": "The lower limit of the pharynx in adults corresponds to which vertebral level?",
+  "options": {
+   "A": "5th cervical vertebra",
+   "B": "6th cervical vertebra",
+   "C": "1st thoracic vertebra",
+   "D": "2nd thoracic vertebra",
+   "E": "3rd thoracic vertebra"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The pharynx extends from the base of the skull to the lower border of the cricoid cartilage at the level of C6, where it continues as the oesophagus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01333"
+  ],
+  "stem": "The nasopharynx lies immediately below the:",
+  "options": {
+   "A": "Base of skull",
+   "B": "Nose",
+   "C": "Hard palate",
+   "D": "Hyoid bone",
+   "E": "Hypopharynx"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The roof of the nasopharynx is formed by the basisphenoid and basiocciput, so it lies directly below the base of the skull and behind the nasal cavities.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01659"
+  ],
+  "stem": "The nasopharynx extends from the base of the skull to the level of the:",
+  "options": {
+   "A": "Hyoid bone",
+   "B": "Base of tongue",
+   "C": "Soft palate",
+   "D": "Hard palate",
+   "E": "Cricoid cartilage"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The nasopharynx extends from the base of skull down to the soft palate (the horizontal plane through the hard palate), where it opens into the oropharynx through the nasopharyngeal isthmus. The hard palate lies in front, not below it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01665"
+  ],
+  "stem": "The Eustachian tube opens into which wall of the nasopharynx?",
+  "options": {
+   "A": "Roof",
+   "B": "Anterior wall",
+   "C": "Lateral wall",
+   "D": "Medial wall",
+   "E": "Posterior wall"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The pharyngeal opening of the Eustachian tube lies on the lateral wall of the nasopharynx, bounded behind by the torus tubarius, with the fossa of Rosenmuller behind that.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01770"
+  ],
+  "stem": "All of the following structures are present in the nasopharynx EXCEPT:",
+  "options": {
+   "A": "Adenoids",
+   "B": "Thornwaldt's bursa",
+   "C": "Tubal tonsils",
+   "D": "Faucial tonsils",
+   "E": "Opening of the Eustachian tube"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Faucial (palatine) tonsils lie in the lateral wall of the oropharynx between the pillars. Adenoids, tubal tonsils, the Eustachian tube opening and Thornwaldt's bursa are all nasopharyngeal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01312"
+  ],
+  "stem": "The oropharynx extends:",
+  "options": {
+   "A": "From base of skull to hard palate",
+   "B": "From base of skull to soft palate",
+   "C": "From base of skull to hyoid bone",
+   "D": "From base of skull to lower border of cricoid",
+   "E": "From the plane of the hard palate to the plane of the hyoid bone"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Dhingra defines the oropharynx as extending from the plane of the hard palate above to the plane of the hyoid bone below, lying opposite the oral cavity. Base of skull to lower border of cricoid is the whole pharynx.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01564"
+  ],
+  "stem": "Which one of the following is NOT part of the oropharynx?",
+  "options": {
+   "A": "Tonsils",
+   "B": "Posterior pharyngeal wall",
+   "C": "Upper surface of soft palate",
+   "D": "Base of tongue",
+   "E": "Valleculae"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The upper surface of the soft palate faces the nasopharynx and forms its floor. The tonsils, base of tongue, valleculae and posterior wall opposite C2 and C3 belong to the oropharynx.",
+  "key_note": "Option E written by reviewer; the source paper gave four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01298"
+  ],
+  "stem": "Where are the palatine tonsils located?",
+  "options": {
+   "A": "Oral cavity",
+   "B": "Nasopharynx",
+   "C": "Hypopharynx",
+   "D": "Oropharynx",
+   "E": "Base of tongue"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Each palatine tonsil lies in the tonsillar fossa in the lateral wall of the oropharynx, between the anterior (palatoglossal) and posterior (palatopharyngeal) pillars. Lingual tonsils lie in the base of tongue.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01306"
+  ],
+  "stem": "Which of the following is NOT a part of Waldeyer's ring?",
+  "options": {
+   "A": "Adenoids",
+   "B": "Palatine tonsils",
+   "C": "Tubal tonsils",
+   "D": "Jugulodigastric lymph nodes",
+   "E": "Lateral pharyngeal bands"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Waldeyer's ring is subepithelial lymphoid tissue of the pharynx: adenoids, palatine, lingual and tubal tonsils, lateral pharyngeal bands and posterior wall nodules. The jugulodigastric node is a cervical node that drains the tonsil.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01307"
+  ],
+  "stem": "The anterior faucial pillar is formed by the:",
+  "options": {
+   "A": "Palatoglossus muscle",
+   "B": "Palatopharyngeus muscle",
+   "C": "Salpingopharyngeus muscle",
+   "D": "Superior constrictor muscle",
+   "E": "Glossopharyngeus muscle"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The anterior pillar (palatoglossal arch) is raised by the palatoglossus; the posterior pillar (palatopharyngeal arch) by the palatopharyngeus. The tonsil lies between them.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01308",
+   "C01713"
+  ],
+  "stem": "The posterior faucial pillar is formed by the:",
+  "options": {
+   "A": "Palatoglossus muscle",
+   "B": "Palatopharyngeus muscle",
+   "C": "Salpingopharyngeus muscle",
+   "D": "Superior constrictor muscle",
+   "E": "Glossopharyngeus muscle"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The posterior pillar is the palatopharyngeal arch, raised by the palatopharyngeus muscle. The palatoglossus forms the anterior pillar, and the superior constrictor forms the tonsil bed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01309"
+  ],
+  "stem": "Regarding the palatine tonsils, which statement is most appropriate?",
+  "options": {
+   "A": "They are located in the nasopharynx",
+   "B": "They have no capsule",
+   "C": "The crypta magna is located near the upper pole",
+   "D": "They have no lymphoid follicles",
+   "E": "There is only one tonsil"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The crypta magna (intratonsillar cleft), a large deep crypt near the upper part of the tonsil, represents the ventral part of the second pharyngeal pouch. Tonsils are paired, lie in the oropharynx, have a fibrous capsule laterally and contain lymphoid follicles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01311",
+   "C01504"
+  ],
+  "stem": "The bed of the palatine tonsil is formed mainly by the:",
+  "options": {
+   "A": "Palatoglossus muscle",
+   "B": "Palatopharyngeus muscle",
+   "C": "Tensor veli palatini muscle",
+   "D": "Stylopharyngeus muscle",
+   "E": "Superior constrictor muscle"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "The tonsil bed is formed by the superior constrictor (with the styloglossus), lined by pharyngobasilar fascia; the glossopharyngeal nerve lies in relation to its lower part. The palatoglossus and palatopharyngeus form the pillars, not the bed.",
+  "key_note": "Options combined from two papers; styloglossus (also part of the bed per Dhingra) replaced with stylopharyngeus from the second paper to avoid two correct answers.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01393",
+   "C01761",
+   "C01409"
+  ],
+  "stem": "The main arterial supply of the palatine tonsil is derived from the:",
+  "options": {
+   "A": "Sphenopalatine artery",
+   "B": "Maxillary artery",
+   "C": "Facial artery",
+   "D": "Internal carotid artery"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The tonsillar branch of the facial artery is the main artery of the tonsil; it enters the lower pole. Other contributors are the ascending palatine, ascending pharyngeal, dorsal lingual and descending palatine arteries.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01418"
+  ],
+  "stem": "Which of the following arteries does NOT supply the palatine tonsil?",
+  "options": {
+   "A": "Tonsillar branch of facial artery",
+   "B": "Ascending pharyngeal artery",
+   "C": "Descending palatine artery",
+   "D": "Sphenopalatine artery",
+   "E": "Dorsal lingual artery"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The five arteries of the tonsil are the tonsillar branch of facial, ascending palatine, ascending pharyngeal, dorsal lingual and descending palatine. The sphenopalatine artery supplies the nasal cavity (main artery of epistaxis), not the tonsil.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01423"
+  ],
+  "stem": "Which cranial nerve provides the main sensory supply to the palatine tonsil?",
+  "options": {
+   "A": "Vagus nerve (CN X)",
+   "B": "Glossopharyngeal nerve (CN IX)",
+   "C": "Maxillary division of trigeminal nerve (CN V2)",
+   "D": "Hypoglossal nerve (CN XII)",
+   "E": "Facial nerve (CN VII)"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The glossopharyngeal nerve supplies the tonsil, which is why pain after tonsillectomy is referred to the ear via its tympanic branch. Lesser palatine branches (V2, via the sphenopalatine ganglion) contribute to the upper part only.",
+  "key_note": "Flawed item: lesser palatine nerves (option C) also supply the tonsil; glossopharyngeal is the principal and best answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00312",
+   "C01456"
+  ],
+  "stem": "Lymphatic drainage of the palatine tonsil is mainly to which lymph node?",
+  "options": {
+   "A": "Jugulodigastric",
+   "B": "Prelaryngeal",
+   "C": "Jugulo-omohyoid",
+   "D": "Submental",
+   "E": "Paratracheal"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Tonsillar lymphatics pierce the superior constrictor and drain to the upper deep cervical chain, particularly the jugulodigastric (tonsillar) node below the angle of the mandible. This node enlarges in tonsillitis and in tonsillar cancer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01304"
+  ],
+  "stem": "A patient is planned for an operation through the tonsillar bed after tonsillectomy to approach a cranial nerve. Which nerve can be approached in this way?",
+  "options": {
+   "A": "Lingual nerve",
+   "B": "Hypoglossal nerve",
+   "C": "Vagus nerve",
+   "D": "Glossopharyngeal nerve",
+   "E": "Accessory nerve"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The glossopharyngeal nerve lies in relation to the lower part of the tonsil bed and can be approached through it, for example for glossopharyngeal neurectomy in glossopharyngeal neuralgia. An elongated styloid process can also be excised by this route.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00427"
+  ],
+  "stem": "The integrity of which cranial nerve can be checked during throat examination?",
+  "options": {
+   "A": "Abducent",
+   "B": "Accessory",
+   "C": "Mandibular",
+   "D": "Maxillary",
+   "E": "Vagus"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Elevation of the soft palate and the gag reflex test the vagus (motor) and glossopharyngeal (sensory) nerves; with vagal palsy the uvula deviates to the healthy side. The other listed nerves are not assessed by looking at the throat.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01315"
+  ],
+  "stem": "The inferior constrictor muscle of the pharynx takes origin from:",
+  "options": {
+   "A": "Hyoid bone",
+   "B": "Mandible",
+   "C": "Maxilla",
+   "D": "Thyroid and cricoid cartilages",
+   "E": "Arytenoid cartilage"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The inferior constrictor arises from the thyroid cartilage (thyropharyngeus) and the cricoid cartilage (cricopharyngeus). Killian's dehiscence lies between these two parts. The middle constrictor arises from the hyoid.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01394"
+  ],
+  "stem": "The constrictor muscles of the pharynx are primarily responsible for:",
+  "options": {
+   "A": "Deglutition",
+   "B": "Aspiration",
+   "C": "Glottic closure",
+   "D": "Reflux disease"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Sequential contraction of the superior, middle and inferior constrictors propels the bolus downward in the pharyngeal phase of swallowing (deglutition).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01633"
+  ],
+  "stem": "Which of the following is part of the laryngopharynx (hypopharynx)?",
+  "options": {
+   "A": "Epiglottis",
+   "B": "Cricoid cartilage",
+   "C": "Thyroid cartilage",
+   "D": "Postcricoid region",
+   "E": "Arytenoids"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The hypopharynx has three subsites: the pyriform sinuses, the postcricoid region and the posterior pharyngeal wall. The epiglottis, cricoid, thyroid and arytenoid cartilages belong to the larynx.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01634"
+  ],
+  "stem": "The pyriform fossa lies:",
+  "options": {
+   "A": "Medial to the aryepiglottic fold",
+   "B": "Lateral to the aryepiglottic fold",
+   "C": "Inferior to the aryepiglottic fold",
+   "D": "Superior to the aryepiglottic fold",
+   "E": "None of the above"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The pyriform sinus is bounded medially by the aryepiglottic fold and laterally by the thyrohyoid membrane and thyroid cartilage. The internal laryngeal nerve runs in its lateral wall, explaining referred otalgia in pyriform sinus cancer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01699"
+  ],
+  "stem": "The hypopharynx includes all of the following EXCEPT:",
+  "options": {
+   "A": "Pyriform fossa",
+   "B": "Epiglottis",
+   "C": "Postcricoid region",
+   "D": "Valleculae",
+   "E": "Part of the posterior pharyngeal wall"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The hypopharynx comprises the pyriform sinuses, the postcricoid region and the posterior pharyngeal wall below the hyoid. The epiglottis is a laryngeal structure.",
+  "key_note": "Flawed item: the valleculae (D) are also not hypopharynx, as Dhingra places them in the oropharynx; epiglottis is the best answer as it is not pharynx at all.",
+  "figure": ""
+ }
+]

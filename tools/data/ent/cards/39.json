@@ -1,0 +1,145 @@
+[
+ {
+  "id": "39-f1",
+  "f": "Which paranasal sinus is the commonest site of malignancy?",
+  "a": "Maxillary sinus",
+  "w": "Most sinonasal cancers arise in the maxillary antrum, then the ethmoids. Frontal and sphenoid primaries are rare.",
+  "covers": [
+   "39-1"
+  ],
+  "r": "Dhingra 6th ed, pdf p.220"
+ },
+ {
+  "id": "39-f2",
+  "f": "Which sinonasal cancer is linked to hardwood dust in furniture workers?",
+  "a": "Adenocarcinoma of the ethmoid and upper nose",
+  "w": "Chronic hardwood dust exposure causes this adenocarcinoma. It is the classic occupational sinonasal cancer.",
+  "covers": [
+   "39-2",
+   "39-3"
+  ],
+  "h": "Wood gives glandular cancer.",
+  "x": "Squamous cell carcinoma is the commonest sinonasal cancer overall, but not the dust-linked one.",
+  "r": "Dhingra 6th ed, pdf p.220"
+ },
+ {
+  "id": "39-f3",
+  "f": "Which sinonasal cancer is seen in nickel and chromium industry workers?",
+  "a": "Squamous cell carcinoma (and anaplastic carcinoma)",
+  "w": "Nickel refining exposure predisposes to squamous and anaplastic sinonasal cancer, unlike wood dust which gives adenocarcinoma.",
+  "covers": [
+   "39-4"
+  ],
+  "h": "Nickel and squamous.",
+  "x": "Do not pair nickel with adenocarcinoma.",
+  "r": "Dhingra 6th ed, pdf p.220"
+ },
+ {
+  "id": "39-f4",
+  "f": "A furniture maker has epistaxis, frontoethmoidal swelling and proptosis. What is the likely diagnosis?",
+  "a": "Ethmoid malignancy (keyed as adenoid cystic carcinoma of ethmoid)",
+  "w": "Occupational history plus bony swelling and proptosis point to an ethmoid cancer. A bleeding polypus is a benign septal haemangioma and causes neither.",
+  "covers": [
+   "39-5"
+  ],
+  "x": "Bleeding polypus does not cause proptosis or bony swelling.",
+  "c": "Classic furniture worker histology is adenocarcinoma; the keyed option is the only ethmoid malignancy offered.",
+  "r": ""
+ },
+ {
+  "id": "39-f5",
+  "f": "Facial pain, cheek anaesthesia and recurrent epistaxis with an opaque maxillary antrum suggest what?",
+  "a": "Carcinoma of the maxillary sinus",
+  "w": "Cheek numbness means infraorbital nerve invasion, which sinusitis or a cyst never causes.",
+  "covers": [
+   "39-6"
+  ],
+  "h": "Numb cheek means cancer.",
+  "r": ""
+ },
+ {
+  "id": "39-f6",
+  "f": "Which diagnosis fits unilateral nasal blockage, epistaxis, foul discharge and weight loss in an elderly man?",
+  "a": "Sinonasal carcinoma",
+  "w": "Unilateral blood-stained foul discharge with weight loss is cancer until proved otherwise. Polyps rarely bleed and do not cause weight loss.",
+  "covers": [
+   "39-7"
+  ],
+  "r": ""
+ },
+ {
+  "id": "39-f7",
+  "f": "A non-healing crusted ulcer of the nasal vestibule for 3 months in an older man is most likely what?",
+  "a": "Squamous cell carcinoma of the vestibule",
+  "w": "Persistence for months excludes a furuncle, which settles within days. Vestibular carcinoma often arises on the lateral wall.",
+  "covers": [
+   "39-8"
+  ],
+  "x": "Do not label a months-old vestibular ulcer a furuncle.",
+  "r": ""
+ },
+ {
+  "id": "39-f8",
+  "f": "What are other names for inverted papilloma?",
+  "a": "Transitional cell papilloma, Ringertz tumour, Schneiderian papilloma",
+  "w": "It arises from the non-olfactory Schneiderian mucosa of the lateral nasal wall.",
+  "covers": [
+   "39-9"
+  ],
+  "r": "Dhingra 6th ed, pdf p.217"
+ },
+ {
+  "id": "39-f9",
+  "f": "Is inverted papilloma benign or malignant?",
+  "a": "Benign but locally aggressive",
+  "w": "It recurs readily and carries a malignancy association of about 10 to 15 percent.",
+  "covers": [
+   "39-10"
+  ],
+  "h": "Benign, but behaves badly.",
+  "r": "Dhingra 6th ed, pdf p.217"
+ },
+ {
+  "id": "39-f10",
+  "f": "Who typically gets inverted papilloma, and where does it arise?",
+  "a": "Middle-aged to elderly men, lateral nasal wall near the middle meatus",
+  "w": "It is unilateral, may extend into the maxillary antrum and gives obstruction and epistaxis over years. Adolescent males suggest angiofibroma.",
+  "covers": [
+   "39-11",
+   "39-12"
+  ],
+  "x": "A years-long course on the lateral wall is not maxillary cancer.",
+  "r": "Dhingra 6th ed, pdf p.217"
+ },
+ {
+  "id": "39-f11",
+  "f": "A pale polyp-like unilateral growth recurs quickly after repeated polypectomy. What is it?",
+  "a": "Inverted papilloma",
+  "w": "Simple removal leaves disease behind, so it recurs. Allergic and antrochoanal polyps are not recurrent in this way.",
+  "covers": [
+   "39-13"
+  ],
+  "r": "Dhingra 6th ed, pdf p.217"
+ },
+ {
+  "id": "39-f12",
+  "f": "What is the treatment of choice for inverted papilloma?",
+  "a": "Medial maxillectomy (now often endoscopic)",
+  "w": "Wide removal of the lateral nasal wall prevents recurrence. Radiotherapy is avoided as it may induce malignancy.",
+  "covers": [
+   "39-14"
+  ],
+  "x": "Intranasal excision alone recurs.",
+  "r": "Dhingra 6th ed, pdf p.217"
+ },
+ {
+  "id": "39-f13",
+  "f": "What is the commonest head and neck site of rhabdomyosarcoma in children?",
+  "a": "Orbit",
+  "w": "The orbit is the single commonest site. Parameningeal sites like nasopharynx, middle ear and sinuses follow.",
+  "covers": [
+   "39-15"
+  ],
+  "r": ""
+ }
+]

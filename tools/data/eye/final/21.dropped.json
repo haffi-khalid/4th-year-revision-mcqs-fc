@@ -1,0 +1,10 @@
+[
+ {
+  "cid": "C00386",
+  "reason": "Depends on a refraction card table that is garbled in the source; which values belong to which eye cannot be reconstructed, so the answer cannot be verified."
+ },
+ {
+  "cid": "C01872",
+  "reason": "Same refraction-card question as C00386; the table is not reproduced in the source, so it cannot stand alone."
+ }
+]

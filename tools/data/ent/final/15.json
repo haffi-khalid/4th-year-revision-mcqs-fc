@@ -1,0 +1,299 @@
+[
+ {
+  "cids": [
+   "C01950",
+   "C00753"
+  ],
+  "stem": "A 40-year-old woman presents with fluctuating hearing loss, tinnitus and episodic vertigo. Pure tone audiometry reveals sensorineural hearing loss. You diagnose Meniere's disease. What is the basic pathophysiology behind this disease?",
+  "options": {
+   "A": "Otolith displacement in semicircular canals",
+   "B": "Distension of the endolymphatic system",
+   "C": "Growth in the cerebellopontine angle",
+   "D": "Inflammation of the labyrinth",
+   "E": "Cochlear aplasia"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Meniere's disease is endolymphatic hydrops: distension of the endolymphatic system from increased endolymph volume, often due to defective absorption by the endolymphatic sac. Otolith displacement is BPPV and a cerebellopontine angle growth is acoustic neuroma.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00687",
+   "C00722"
+  ],
+  "stem": "A 55-year-old man is diagnosed with Meniere's disease. What are the main symptoms with which such patients present?",
+  "options": {
+   "A": "Ear discharge, earache and tinnitus",
+   "B": "Tinnitus, hearing loss and itching",
+   "C": "Vertigo, hearing loss and tinnitus",
+   "D": "Hearing loss and vomiting",
+   "E": "Ataxia, facial nerve paralysis and tinnitus"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The classic triad of Meniere's disease is episodic vertigo, fluctuating sensorineural hearing loss and low-pitched tinnitus, often with aural fullness. Discharge, earache or facial palsy point to other diseases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00686"
+  ],
+  "stem": "Which of the following conditions is characterised by vertigo with hearing loss?",
+  "options": {
+   "A": "Benign paroxysmal positional vertigo",
+   "B": "Meniere's disease",
+   "C": "Vestibular neuronitis",
+   "D": "Psychogenic vertigo",
+   "E": "Vertigo after taking alcohol"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Meniere's disease affects both the cochlear and vestibular parts of the labyrinth, so vertigo comes with hearing loss and tinnitus. BPPV and vestibular neuronitis cause vertigo without hearing loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00927",
+   "C00684"
+  ],
+  "stem": "Which character of vertigo is specific to Meniere's disease?",
+  "options": {
+   "A": "Precipitated by turning in bed with the affected ear undermost",
+   "B": "Relieved by lying down and closing the eyes",
+   "C": "Present continuously for three days",
+   "D": "Sudden, dramatic, spontaneous and lasting 30 minutes to 24 hours",
+   "E": "Duration never exceeds a few seconds to 30 minutes"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Meniere's vertigo comes in sudden spontaneous attacks lasting from about 20 minutes to 24 hours. Positional vertigo with the affected ear down is BPPV, and continuous vertigo for days is vestibular neuronitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00919"
+  ],
+  "stem": "A young woman is a known case of Meniere's disease. Which of the following is NOT a typical feature of Meniere's disease?",
+  "options": {
+   "A": "Sensorineural deafness",
+   "B": "Pulsatile tinnitus",
+   "C": "Vertigo",
+   "D": "Fluctuating deafness",
+   "E": "Aural fullness"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Tinnitus in Meniere's disease is low-pitched and roaring, not pulsatile. Pulsatile tinnitus suggests a vascular cause such as a glomus tumour.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00472"
+  ],
+  "stem": "Meniere's disease is characterised by all of the following EXCEPT:",
+  "options": {
+   "A": "Fluctuating hearing loss",
+   "B": "Increased perilymphatic pressure",
+   "C": "Attacks of vertigo",
+   "D": "Sensorineural hearing loss",
+   "E": "Aural fullness"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The pathology of Meniere's disease is increased endolymph (endolymphatic hydrops), not raised perilymphatic pressure. Fluctuating sensorineural hearing loss, vertigo and aural fullness are all typical.",
+  "key_note": "Some paper keys marked A (Fluctuating hearing loss); correct is B: the excess fluid is endolymph, and fluctuating hearing loss is a hallmark. Fifth option added by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00792"
+  ],
+  "stem": "Which of the following is NOT true about Meniere's disease?",
+  "options": {
+   "A": "Characterised by recurrent attacks of vertigo",
+   "B": "Sodium fluoride is given in large doses",
+   "C": "Usually unilateral",
+   "D": "Fluctuating hearing loss",
+   "E": "Tinnitus is present"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Sodium fluoride is used to stabilise otosclerotic foci, not to treat Meniere's disease. Meniere's disease is usually unilateral with recurrent vertigo, fluctuating hearing loss and tinnitus.",
+  "key_note": "Source option C read 'Usually is bilateral', which is also untrue and made two options correct; reviewer reworded it to 'Usually unilateral' so B is the single answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00197",
+   "C00308",
+   "C00851",
+   "C00603"
+  ],
+  "stem": "A 30-year-old male smoker presents with episodic attacks of vertigo for the last 2 months, fluctuating hearing loss and tinnitus. On otoscopy both tympanic membranes are normal. Pure tone audiogram shows sensorineural hearing loss mainly in the low frequencies. The most likely diagnosis is:",
+  "options": {
+   "A": "Acoustic neuroma",
+   "B": "Benign paroxysmal positional vertigo",
+   "C": "Labyrinthitis",
+   "D": "Meniere's disease",
+   "E": "Vestibular neuronitis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Episodic vertigo with fluctuating hearing loss, tinnitus, a normal drum and low-frequency sensorineural loss is classic early Meniere's disease. Acoustic neuroma gives progressive high-frequency loss with little true vertigo.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01861",
+   "C01804"
+  ],
+  "stem": "A 55-year-old woman presents with bilateral decreased hearing and tinnitus for the last 4 months. She also has attacks of vertigo lasting several hours. Otoscopic examination is unremarkable. The most likely diagnosis is:",
+  "options": {
+   "A": "Acoustic neuroma",
+   "B": "Cochlear otosclerosis",
+   "C": "Labyrinthitis",
+   "D": "Meniere's disease",
+   "E": "Presbycusis"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Vertigo attacks lasting hours with hearing loss and tinnitus and a normal drum point to Meniere's disease, which can be bilateral. Cochlear otosclerosis and presbycusis do not cause episodic vertigo.",
+  "key_note": "One paper key marked B (Cochlear otosclerosis); correct is D: episodic vertigo lasting hours is typical of Meniere's disease.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00894"
+  ],
+  "stem": "The type of hearing loss in Meniere's disease is:",
+  "options": {
+   "A": "Neural",
+   "B": "Cochlear (sensory)",
+   "C": "Mixed",
+   "D": "Conductive",
+   "E": "Central"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Meniere's disease causes a sensorineural loss of cochlear type, shown by positive recruitment, which helps separate it from retrocochlear (neural) lesions such as acoustic neuroma.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00612",
+   "C02070"
+  ],
+  "stem": "In a classic case of Meniere's disease, which one of the following statements is TRUE?",
+  "options": {
+   "A": "Carhart's notch is a characteristic feature on the pure tone audiogram",
+   "B": "Schwartze's sign is usually present on the tympanic membrane",
+   "C": "Low-frequency sensorineural deafness is often seen on the pure tone audiogram",
+   "D": "Decompression of the fallopian canal is the treatment of choice",
+   "E": "Antibiotics and steroids play an important role in recovery"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In early Meniere's disease the low frequencies are affected first, giving a rising audiogram curve; later the curve becomes flat. Carhart's notch and Schwartze's sign belong to otosclerosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00887",
+   "C01847"
+  ],
+  "stem": "An elderly woman complains of episodic vertigo, fluctuating hearing loss, aural fullness and tinnitus. Which investigation is most specific for her condition?",
+  "options": {
+   "A": "Pure tone audiometry",
+   "B": "Tuning fork tests",
+   "C": "Tympanometry",
+   "D": "Electrocochleography",
+   "E": "CT scan"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Electrocochleography is diagnostic of Meniere's disease: the summating potential to action potential ratio rises above the normal 30%. Pure tone audiometry only shows a nonspecific sensorineural loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00565"
+  ],
+  "stem": "A 38-year-old woman has severe episodic vertigo, tinnitus and decreased hearing for 9 months. She has no ear discharge and otoscopic examination is normal. What is the best treatment option for her?",
+  "options": {
+   "A": "Antibiotics and antihistamines",
+   "B": "Stapedectomy",
+   "C": "Mastoidectomy",
+   "D": "Vestibular sedatives",
+   "E": "Hearing aids"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "This is Meniere's disease, and about 80% of patients are controlled medically; vestibular sedatives such as prochlorperazine relieve the vertigo. Surgery is kept for failed medical treatment.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00713"
+  ],
+  "stem": "Surgical treatment of Meniere's disease may include:",
+  "options": {
+   "A": "Myringoplasty",
+   "B": "Ossiculoplasty",
+   "C": "Radical mastoidectomy",
+   "D": "Vestibular nerve section",
+   "E": "Stapedectomy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Vestibular nerve section controls vertigo while preserving hearing, so it is used when hearing is still useful. The other operations treat middle ear disease or otosclerosis.",
+  "key_note": "Fifth option added by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00926"
+  ],
+  "stem": "A 55-year-old man has Meniere's disease in the right ear for 15 years. Medical treatment has failed to control vertigo. Audiogram shows 95 dB hearing loss in the right ear and a normal left ear. The best choice of surgery is:",
+  "options": {
+   "A": "Endolymphatic sac decompression",
+   "B": "Endolymphatic sac to posterior cranial fossa shunt",
+   "C": "Myringotomy and grommet insertion",
+   "D": "Total labyrinthectomy",
+   "E": "Superior cervical sympathectomy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "With no serviceable hearing (95 dB) in the affected ear, a destructive procedure such as labyrinthectomy reliably abolishes vertigo. Conservative procedures are chosen when hearing is still useful.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02044"
+  ],
+  "stem": "A patient with Meniere's disease is being considered for intratympanic gentamicin therapy. Which cell type is primarily targeted and destroyed by this drug to achieve chemical labyrinthectomy?",
+  "options": {
+   "A": "Inner hair cells (cochlea)",
+   "B": "Dark cells of the stria vascularis",
+   "C": "Vestibular hair cells (Type I)",
+   "D": "Hensen's cells",
+   "E": "Spiral ganglion cells"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Gentamicin is mainly vestibulotoxic and preferentially destroys type I vestibular hair cells, abolishing vertigo while largely sparing hearing.",
+  "key_note": "",
+  "figure": ""
+ }
+]

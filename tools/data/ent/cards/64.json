@@ -1,0 +1,265 @@
+[
+ {
+  "id": "64-f1",
+  "f": "Main indication of elective tracheostomy in an ICU patient?",
+  "a": "Prolonged ventilatory support (beyond about 72 hours)",
+  "w": "Tracheostomy is preferred to prolonged intubation when IPPR is needed for more than about 72 hours.",
+  "x": "It does not help lower airway disease.",
+  "r": "Dhingra 6th ed, pdf p.331",
+  "covers": [
+   "64-1"
+  ]
+ },
+ {
+  "id": "64-f2",
+  "f": "Which vocal cord condition is a classic indication for tracheostomy?",
+  "a": "Bilateral vocal cord (abductor) paralysis",
+  "w": "Bilateral paralysis narrows the glottis; tracheostomy secures the airway or protects against aspiration.",
+  "x": "Unilateral paralysis and most laryngomalacia do not need it.",
+  "r": "Dhingra 6th ed, pdf p.332",
+  "covers": [
+   "64-2",
+   "64-5"
+  ]
+ },
+ {
+  "id": "64-f3",
+  "f": "Name three roles of tracheostomy besides bypassing obstruction.",
+  "a": "Suction of retained secretions, reduction of dead space (30-50%), long-term ventilation",
+  "w": "Tracheostomy bypasses upper airway obstruction, clears secretions and cuts dead space.",
+  "r": "Dhingra 6th ed, pdf p.331",
+  "covers": [
+   "64-3"
+  ]
+ },
+ {
+  "id": "64-f4",
+  "f": "Is a foreign body in the oesophagus an indication for tracheostomy?",
+  "a": "No",
+  "w": "It is removed by oesophagoscopy; a foreign body in the trachea or larynx may need airway care.",
+  "x": "Oesophagus versus trachea.",
+  "r": "",
+  "covers": [
+   "64-3"
+  ]
+ },
+ {
+  "id": "64-f5",
+  "f": "Why does tracheostomy fail to help in lung consolidation?",
+  "a": "It bypasses only upper airway obstruction",
+  "w": "Consolidation is a parenchymal problem below the stoma. Epiglottitis, facial trauma and laryngeal cancer obstruct above it.",
+  "r": "",
+  "covers": [
+   "64-4"
+  ]
+ },
+ {
+  "id": "64-f6",
+  "f": "Does left unilateral vocal cord paralysis need tracheostomy?",
+  "a": "No",
+  "w": "The airway stays adequate; treat with speech therapy or medialisation.",
+  "r": "",
+  "covers": [
+   "64-5"
+  ]
+ },
+ {
+  "id": "64-f7",
+  "f": "Which tracheal ring is never divided in tracheostomy?",
+  "a": "The 1st ring",
+  "w": "Division risks cricoid perichondritis and subglottic stenosis.",
+  "x": "Opening is made through rings 2 to 4.",
+  "r": "Dhingra 6th ed, pdf p.331",
+  "covers": [
+   "64-6",
+   "64-19"
+  ]
+ },
+ {
+  "id": "64-f8",
+  "f": "Which tracheal rings are preferred for tracheostomy?",
+  "a": "2nd and 3rd rings (mid tracheostomy); the 3rd and 4th are also used",
+  "w": "High damages the cricoid; low is deep near great vessels.",
+  "r": "Dhingra 6th ed, pdf p.331",
+  "covers": [
+   "64-7",
+   "64-8"
+  ]
+ },
+ {
+  "id": "64-f9",
+  "f": "Preferred skin incision for tracheostomy?",
+  "a": "Vertical midline incision from the cricoid to just above the suprasternal notch",
+  "w": "It gives quick access with little bleeding. A transverse incision two fingers above the notch gives a better scar in elective cases.",
+  "r": "Dhingra 6th ed, pdf p.332",
+  "covers": [
+   "64-9"
+  ]
+ },
+ {
+  "id": "64-f10",
+  "f": "Which function is lost after tracheostomy because air bypasses the larynx?",
+  "a": "Speech (phonation)",
+  "w": "Air cannot vibrate the cords unless the tube is occluded.",
+  "x": "Warming and humidification are nasal functions.",
+  "r": "",
+  "covers": [
+   "64-10"
+  ]
+ },
+ {
+  "id": "64-f11",
+  "f": "What activity is difficult with a tracheostome?",
+  "a": "Weight lifting (effort closure needs a closed glottis)",
+  "w": "Breathing is easier because dead space and resistance fall.",
+  "r": "",
+  "covers": [
+   "64-11"
+  ]
+ },
+ {
+  "id": "64-f12",
+  "f": "Which nerve is NOT at risk in tracheostomy?",
+  "a": "Glossopharyngeal nerve",
+  "w": "It lies high in the pharynx; the recurrent laryngeal nerve can be injured.",
+  "r": "",
+  "covers": [
+   "64-12"
+  ]
+ },
+ {
+  "id": "64-f13",
+  "f": "Commonest complication of tracheostomy?",
+  "a": "Wound infection and tracheitis",
+  "w": "The stoma is an open, colonised wound. Stenosis and granulations are later and less common.",
+  "r": "",
+  "covers": [
+   "64-13"
+  ]
+ },
+ {
+  "id": "64-f14",
+  "f": "Why can apnoea occur just after tracheostomy in long-standing obstruction?",
+  "a": "Sudden washout of CO2 removes the respiratory drive",
+  "w": "Raised CO2 had been driving respiration.",
+  "r": "Dhingra 6th ed, pdf p.334",
+  "covers": [
+   "64-14"
+  ]
+ },
+ {
+  "id": "64-f15",
+  "f": "Treatment of apnoea after tracheostomy?",
+  "a": "5% CO2 in oxygen or assisted ventilation",
+  "w": "Apnoea follows sudden washout of the CO2 that was driving respiration, so CO2 is given back with oxygen or breathing is assisted. When an MCQ lacks this option, oxygen inhalation is the nearest choice.",
+  "c": "The book gives 5% CO2 in oxygen or assisted ventilation; MCQ keeps oxygen inhalation as the nearest option.",
+  "r": "Dhingra 6th ed, pdf p.334",
+  "covers": [
+   "64-15"
+  ]
+ },
+ {
+  "id": "64-f16",
+  "f": "Cause of acute pulmonary oedema on opening the trachea?",
+  "a": "Sudden fall of pressure in the tracheobronchial tree",
+  "w": "Post-obstructive pulmonary oedema.",
+  "x": "CO2 washout explains apnoea, not oedema.",
+  "r": "",
+  "covers": [
+   "64-16"
+  ]
+ },
+ {
+  "id": "64-f17",
+  "f": "Pneumothorax after tracheostomy is due to injury to what?",
+  "a": "Apex of the pleura",
+  "w": "The cervical pleura rises into the neck, especially in children.",
+  "r": "Dhingra 6th ed, pdf p.334",
+  "covers": [
+   "64-17"
+  ]
+ },
+ {
+  "id": "64-f18",
+  "f": "Post tracheostomy fever, tachycardia and interscapular pain suggest what?",
+  "a": "Oesophageal perforation (mediastinitis)",
+  "w": "The oesophagus lies behind the trachea and can be cut by the knife tip.",
+  "r": "",
+  "covers": [
+   "64-18"
+  ]
+ },
+ {
+  "id": "64-f19",
+  "f": "Late cause of laryngotracheal stenosis after tracheostomy?",
+  "a": "Damage to the 1st tracheal ring and cricoid",
+  "w": "Perichondritis follows a high tracheostomy.",
+  "x": "Infection contributes but is not the key answer.",
+  "r": "",
+  "covers": [
+   "64-20"
+  ]
+ },
+ {
+  "id": "64-f20",
+  "f": "Stridor weeks to months after prolonged intubation suggests what?",
+  "a": "Subglottic stenosis",
+  "w": "Pressure necrosis at the cricoid, the narrowest complete ring.",
+  "r": "",
+  "covers": [
+   "64-21"
+  ]
+ },
+ {
+  "id": "64-f21",
+  "f": "What does tracheostomy care include?",
+  "a": "Humidification, suction, tube changing and cuff care (all of these)",
+  "w": "Humidification prevents crusting; periodic cuff deflation prevents pressure necrosis.",
+  "r": "Dhingra 6th ed, pdf p.333",
+  "covers": [
+   "64-22"
+  ]
+ },
+ {
+  "id": "64-f22",
+  "f": "A portex tube blocks suddenly in the ward. Next step?",
+  "a": "Remove the tube at once and replace it",
+  "w": "A portex tube has no inner cannula, so delay risks asphyxia.",
+  "r": "",
+  "covers": [
+   "64-23"
+  ]
+ },
+ {
+  "id": "64-f23",
+  "f": "Quickest way to restore an airway in severe respiratory distress?",
+  "a": "Endotracheal intubation",
+  "w": "It avoids a hurried emergency tracheostomy with its high complication rate.",
+  "r": "Dhingra 6th ed, pdf p.334",
+  "covers": [
+   "64-24"
+  ]
+ },
+ {
+  "id": "64-f24",
+  "f": "Where is the cricothyroid membrane?",
+  "a": "Between the thyroid and cricoid cartilages, just above the cricoid",
+  "w": "Site of cricothyrotomy.",
+  "x": "Not between tracheal rings.",
+  "r": "",
+  "covers": [
+   "64-25",
+   "64-26"
+  ]
+ },
+ {
+  "id": "64-f25",
+  "f": "Mini tracheostomy is made through which structure?",
+  "a": "Cricothyroid membrane",
+  "w": "Convert to a formal tracheostomy soon to avoid subglottic stenosis.",
+  "r": "",
+  "covers": [
+   "64-26"
+  ]
+ }
+]

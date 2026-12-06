@@ -1,0 +1,173 @@
+[
+ {
+  "cids": [
+   "C00091"
+  ],
+  "stem": "What is the name of the tube that connects the middle ear to the back of the throat?",
+  "options": {
+   "A": "Ductus reuniens",
+   "B": "Ear canal",
+   "C": "Endolymphatic duct",
+   "D": "Eustachian tube",
+   "E": "Internal auditory meatus"
+  },
+  "answer": "D",
+  "explanation": "The Eustachian (pharyngotympanic) tube connects the middle ear to the nasopharynx, ventilating the middle ear and equalising pressure.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00884"
+  ],
+  "stem": "Which of the following is true regarding the Eustachian tube?",
+  "options": {
+   "A": "No angulation at the isthmus is present in infants",
+   "B": "Its length is approximately 24 mm in adults",
+   "C": "It forms an angle of 55 degrees with the horizontal",
+   "D": "Bony part 2/3 and cartilaginous part 1/3"
+  },
+  "answer": "A",
+  "explanation": "In infants the tube is shorter, wider, more horizontal and has no angulation at the isthmus, which favours reflux of nasopharyngeal secretions. In adults it is 36 mm long, at 45 degrees, with a bony one-third and cartilaginous two-thirds.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00664"
+  ],
+  "stem": "The average length of the Eustachian tube in an adult is:",
+  "options": {
+   "A": "45 mm",
+   "B": "36 mm",
+   "C": "20 mm",
+   "D": "10 mm",
+   "E": "50 mm"
+  },
+  "answer": "B",
+  "explanation": "The adult Eustachian tube is about 36 mm long (31-38 mm): bony posterolateral one-third (12 mm) and cartilaginous anteromedial two-thirds (24 mm). 24 mm is the length of the external canal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00633",
+   "C00665"
+  ],
+  "stem": "The cartilaginous part of the Eustachian tube in an adult forms:",
+  "options": {
+   "A": "One-half of the total length",
+   "B": "One-third of the total length",
+   "C": "Two-thirds of the total length",
+   "D": "One-quarter of the total length",
+   "E": "One-fifth of the total length"
+  },
+  "answer": "C",
+  "explanation": "The cartilaginous anteromedial part forms two-thirds (24 mm) and the bony posterolateral part one-third (12 mm) of the tube. It is the reverse of the external canal, where the outer one-third is cartilaginous.",
+  "key_note": "One paper key marked 1/3; correct is two-thirds: in the Eustachian tube the bony part is one-third and the cartilaginous part two-thirds (Dhingra).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02079"
+  ],
+  "stem": "Which muscle is responsible for opening the Eustachian tube during swallowing?",
+  "options": {
+   "A": "Levator veli palatini",
+   "B": "Tensor veli palatini",
+   "C": "Salpingopharyngeus",
+   "D": "Tensor tympani",
+   "E": "Superior constrictor"
+  },
+  "answer": "B",
+  "explanation": "Tensor veli palatini (dilator tubae) is attached to the lateral lamina of the tube and opens it on swallowing, yawning and sneezing. Levator veli palatini only assists.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00616"
+  ],
+  "stem": "The commonest cause of Eustachian tube dysfunction is:",
+  "options": {
+   "A": "Adenoids",
+   "B": "Sinusitis",
+   "C": "Otitis media",
+   "D": "Pharyngitis",
+   "E": "Tonsillitis"
+  },
+  "answer": "A",
+  "explanation": "Adenoids block the tube mechanically, act as a reservoir of pathogens and release inflammatory mediators, making them the commonest cause of tubal dysfunction in children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00666",
+   "C00732"
+  ],
+  "stem": "Blockage of the Eustachian tube will lead to:",
+  "options": {
+   "A": "Positive middle ear pressure",
+   "B": "Negative middle ear pressure",
+   "C": "No change in middle ear pressure",
+   "D": "Sensorineural hearing loss",
+   "E": "Bleeding from the ear"
+  },
+  "answer": "B",
+  "explanation": "With the tube blocked, air in the middle ear is absorbed by the mucosa, creating negative pressure that retracts the drum and later causes transudation (otitis media with effusion).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00658"
+  ],
+  "stem": "Which of the following is not a sign of a retracted tympanic membrane?",
+  "options": {
+   "A": "Dull tympanic membrane",
+   "B": "Loss of landmarks",
+   "C": "Loss of cone of light",
+   "D": "Pearly grey shiny tympanic membrane",
+   "E": "Prominent lateral process of malleus"
+  },
+  "answer": "D",
+  "explanation": "A pearly grey, shiny, semitransparent drum is normal. Retraction makes the drum dull with an absent or broken cone of light, a foreshortened handle and a prominent lateral process of malleus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00700"
+  ],
+  "stem": "A retracted drum is characterised by all of the following except:",
+  "options": {
+   "A": "Disturbed cone of light",
+   "B": "Prominent malleal folds",
+   "C": "Decreased drum mobility",
+   "D": "Central drum perforation"
+  },
+  "answer": "D",
+  "explanation": "Retraction from negative middle ear pressure causes a distorted cone of light, prominent malleal folds and lateral process, and reduced mobility; a perforation is not a feature of retraction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00270",
+   "C00810"
+  ],
+  "stem": "A 28-year-old pregnant woman in her last trimester complains that she hears her own breathing. On otoscopy her ear drum moves in and out with each inspiration and expiration. What is the most probable diagnosis?",
+  "options": {
+   "A": "Patulous Eustachian tube",
+   "B": "Eustachian tube dysfunction",
+   "C": "Otosclerosis",
+   "D": "Secretory otitis media",
+   "E": "Disconnection of the ossicles"
+  },
+  "answer": "A",
+  "explanation": "In a patulous (abnormally open) Eustachian tube the drum moves with respiration and the patient has autophony of voice and breathing. It is associated with rapid weight loss, pregnancy and the oral contraceptive pill.",
+  "key_note": "",
+  "figure": ""
+ }
+]

@@ -1,0 +1,728 @@
+[
+ {
+  "id": "5-f1",
+  "f": "Which glands lie in the tarsal plate?",
+  "a": "Meibomian glands",
+  "w": "They are modified sebaceous glands set vertically in the tarsus and open on the posterior lid margin behind the grey line.",
+  "h": "Meibomian = tarsal, Zeis = lash.",
+  "x": "Zeis glands sit at the lash follicle, not in the tarsus.",
+  "covers": [
+   "5-1"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f2",
+  "f": "What are the glands of Moll, and what are the glands of Zeis?",
+  "a": "Moll: modified apocrine sweat glands. Zeis: sebaceous glands of the lashes.",
+  "w": "Both open into the lash follicles near the lid margin.",
+  "h": "Moll = moisture (sweat); Zeis = grease.",
+  "covers": [
+   "5-2"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f3",
+  "f": "Where is the grey line of the lid margin?",
+  "a": "Between the lashes in front and the meibomian orifices behind; it is not the lash line.",
+  "w": "It marks the plane where the lid splits into anterior lamella (skin, orbicularis) and posterior lamella (tarsus, conjunctiva).",
+  "x": "Do not confuse the grey line with the lash line.",
+  "covers": [
+   "5-3"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f4",
+  "f": "Which nerve supplies levator palpebrae superioris?",
+  "a": "Oculomotor (III), superior division",
+  "w": "Third nerve palsy therefore gives complete ptosis.",
+  "x": "Facial nerve supplies orbicularis and closes the lid, it does not raise it.",
+  "covers": [
+   "5-4",
+   "5-65"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f5",
+  "f": "Which nerve supplies Muller's muscle and what does its loss do?",
+  "a": "Sympathetic fibres; loss gives mild ptosis (1-2 mm), as in Horner's syndrome.",
+  "w": "Muller's muscle is smooth muscle in the upper lid that adds a little lift to the levator.",
+  "covers": [
+   "5-5"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f6",
+  "f": "Which muscle weakness causes ptosis?",
+  "a": "Levator palpebrae superioris",
+  "w": "Weakness of the muscle, its nerve (III) or its aponeurosis lowers the upper lid.",
+  "x": "Orbicularis weakness causes lagophthalmos, not ptosis.",
+  "covers": [
+   "5-6"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f7",
+  "f": "Which nerve closes the eyelids and what happens if it is paralysed?",
+  "a": "Facial (VII) nerve to orbicularis oculi; paralysis causes lagophthalmos and paralytic ectropion.",
+  "w": "The supraorbital, infraorbital and nasociliary nerves are sensory only.",
+  "covers": [
+   "5-64"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f8",
+  "f": "The levator aponeurosis inserts into which structures, and which is NOT one of them?",
+  "a": "It inserts into lid skin, tarsal plate and superior conjunctival fornix region; it does not insert into bulbar conjunctiva.",
+  "w": "Skin insertion forms the lid crease.",
+  "x": "Bulbar conjunctiva is not an insertion.",
+  "covers": [
+   "5-63"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f9",
+  "f": "What is a stye and which gland is involved?",
+  "a": "External hordeolum: acute staphylococcal infection of a lash follicle and its gland of Zeis.",
+  "w": "It is painful and points at the lid margin around a lash. Acute infection of a meibomian gland is an internal hordeolum.",
+  "h": "Stye = Staph + Zeis + lash.",
+  "x": "Glands of Moll can also be involved, but Zeis is the standard exam answer.",
+  "covers": [
+   "5-7",
+   "5-8",
+   "5-70",
+   "5-71"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f10",
+  "f": "What predisposes to recurrent styes?",
+  "a": "Chronic staphylococcal blepharitis (also diabetes, poor hygiene, uncorrected refractive error).",
+  "w": "Recurrent styes should prompt a search for these causes, including checking for diabetes.",
+  "covers": [
+   "5-9"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f11",
+  "f": "What is the treatment of a stye?",
+  "a": "Hot compresses plus topical antibiotic ointment (for example polymyxin B), with epilation of the involved lash to let pus drain.",
+  "w": "It is a bacterial infection, so antibiotic is added. Oral antibiotics are for recurrence or cellulitis.",
+  "x": "Steroid ointment would worsen infection; acyclovir treats herpes only.",
+  "covers": [
+   "5-10",
+   "5-11",
+   "5-72",
+   "5-73"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f12",
+  "f": "What is an internal hordeolum?",
+  "a": "Acute painful infection of a meibomian gland; pus shows as a yellow spot through the everted tarsal conjunctiva.",
+  "w": "It is acute and tender, unlike a chalazion.",
+  "x": "A stye points on the skin at the lash base.",
+  "covers": [
+   "5-74"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f13",
+  "f": "What is a chalazion?",
+  "a": "Chronic sterile lipogranulomatous inflammation of a meibomian gland.",
+  "w": "A blocked duct leaks lipid into the tarsus, which provokes granulomatous reaction without caseation.",
+  "x": "It is not acute and not an infection.",
+  "covers": [
+   "5-12",
+   "5-13",
+   "5-14"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f14",
+  "f": "How does a chalazion present?",
+  "a": "Painless, firm, round, non-tender nodule in the tarsus, away from the lid margin, developing over weeks.",
+  "w": "The skin moves freely over it. Contrast the tender marginal stye.",
+  "h": "Chalazion = chronic, cold, painless.",
+  "covers": [
+   "5-15",
+   "5-16",
+   "5-17",
+   "5-75"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f15",
+  "f": "What is the initial treatment of a small recent chalazion?",
+  "a": "Hot fomentation and lid massage.",
+  "w": "Small early lesions often resolve spontaneously with conservative care.",
+  "covers": [
+   "5-18"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f16",
+  "f": "What is the definitive treatment of a chalazion?",
+  "a": "Incision and curettage via a vertical incision on the conjunctival side.",
+  "w": "It contains granulation tissue and lipid, not pus, so simple drainage is not enough.",
+  "covers": [
+   "5-19",
+   "5-20"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f17",
+  "f": "What is the alternative to surgery for a chalazion?",
+  "a": "Intralesional triamcinolone (0.1-0.2 ml), curing about 80% after one injection.",
+  "w": "It can depigment dark skin, so use with care.",
+  "covers": [
+   "5-21"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f18",
+  "f": "A recurrent chalazion-like lesion in an elderly patient needs what?",
+  "a": "Excision and biopsy to exclude sebaceous gland carcinoma.",
+  "w": "Sebaceous carcinoma classically masquerades as a recurrent chalazion or unilateral resistant blepharitis.",
+  "x": "Do not drain it repeatedly.",
+  "covers": [
+   "5-22"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f19",
+  "f": "What are small white scales at the lash roots called?",
+  "a": "Blepharitis (squamous or seborrhoeic anterior blepharitis).",
+  "w": "Madarosis is lash loss and blepharochalasis is redundant lid skin.",
+  "covers": [
+   "5-23"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f20",
+  "f": "Which signs indicate posterior blepharitis?",
+  "a": "Capped meibomian orifices, frothy tears and lid margin telangiectasia (meibomian gland dysfunction).",
+  "w": "Poor lipid layer destabilises the tear film and causes gritty eyes, worse on waking.",
+  "covers": [
+   "5-24",
+   "5-80"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f21",
+  "f": "What are the features of ulcerative (staphylococcal) blepharitis and how is it controlled?",
+  "a": "Yellow crusts with bleeding small ulcers on removal; controlled by lid hygiene with diluted baby shampoo and removal of crusts.",
+  "w": "It is a chronic condition that cannot be cured quickly; hygiene is the mainstay.",
+  "covers": [
+   "5-25",
+   "5-27",
+   "5-76",
+   "5-78"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f22",
+  "f": "Which blepharitis predisposes to chalazion?",
+  "a": "Seborrhoeic blepharitis (greasy scales), because of associated meibomian gland dysfunction.",
+  "w": "Greasy scales mark seborrhoeic blepharitis, which often coexists with meibomian gland dysfunction; blocked meibomian ducts then form chalazia.",
+  "x": "Hard crusts with ulceration point to staphylococcal blepharitis instead.",
+  "covers": [
+   "5-26"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f23",
+  "f": "Which drug class has no role in blepharitis?",
+  "a": "Miotics",
+  "w": "Blepharitis is treated with lid hygiene, topical antibiotics, brief weak steroids and tear substitutes.",
+  "covers": [
+   "5-28"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f24",
+  "f": "Which tear substitute helps the gritty watering eye of blepharitis?",
+  "a": "Artificial tears such as polyvinyl alcohol.",
+  "w": "Blepharitis destabilises the tear film.",
+  "x": "Steroids are not routine.",
+  "covers": [
+   "5-79"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f25",
+  "f": "What is the mainstay for posterior blepharitis?",
+  "a": "Oral tetracycline (doxycycline) with lid hygiene and warm compresses.",
+  "w": "Tetracyclines reduce bacterial lipase production, lowering the irritant free fatty acids in meibum.",
+  "covers": [
+   "5-81"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f26",
+  "f": "Which feature separates posterior from anterior blepharitis?",
+  "a": "Meibomian gland inflammation (posterior) versus lash base crusting (anterior).",
+  "w": "Discomfort and discharge occur in both.",
+  "covers": [
+   "5-80"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f27",
+  "f": "Does chronic anterior blepharitis cause conjunctival scarring?",
+  "a": "No. It causes irritation, crusting, madarosis, trichiasis and poliosis, but not conjunctival scarring.",
+  "w": "Conjunctival scarring comes from cicatrising disease such as trachoma, chemical burns or pemphigoid.",
+  "covers": [
+   "5-77"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f28",
+  "f": "Are ulceration and bleeding complications of blepharitis?",
+  "a": "No; they are signs of ulcerative blepharitis itself, not complications.",
+  "w": "True complications include trichiasis, madarosis, poliosis and chalazion.",
+  "covers": [
+   "5-29"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f29",
+  "f": "What is trichiasis and what is its commonest cause?",
+  "a": "Inward misdirection of lashes against the globe, from normal follicle sites with a normal lid margin; commonest cause is trachoma.",
+  "w": "Trachoma scars the tarsal conjunctiva and lash follicles.",
+  "x": "In entropion the lid margin itself is inverted.",
+  "covers": [
+   "5-30",
+   "5-31",
+   "5-68"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f30",
+  "f": "How is trichiasis treated?",
+  "a": "Epilation, electrolysis (few lashes), cryotherapy, argon laser or surgery.",
+  "w": "Antibiotics do not correct lash direction.",
+  "covers": [
+   "5-32",
+   "5-69"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f31",
+  "f": "Why does a repaired lid margin irritate on blinking?",
+  "a": "Scar misdirects lashes toward the globe (trichiasis).",
+  "w": "Madarosis and poliosis cause no irritation.",
+  "covers": [
+   "5-33"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f32",
+  "f": "What is distichiasis?",
+  "a": "An extra posterior row of lashes at or behind the meibomian orifices.",
+  "w": "It may be congenital or acquired (e.g. after Stevens-Johnson syndrome) and is treated by lid split with cryotherapy.",
+  "x": "It does not cause madarosis (that is lash loss).",
+  "covers": [
+   "5-34",
+   "5-35",
+   "5-36"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f33",
+  "f": "What is loss of eyelashes called?",
+  "a": "Madarosis (e.g. chronic blepharitis, leprosy).",
+  "w": "Poliosis is whitening of lashes.",
+  "covers": [
+   "5-67"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f34",
+  "f": "What is entropion?",
+  "a": "Inward rotation of the lid margin so normal lashes rub the cornea.",
+  "w": "In trichiasis the lid is normal.",
+  "covers": [
+   "5-37"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f35",
+  "f": "What is the commonest entropion in elderly people?",
+  "a": "Involutional (senile) lower lid entropion.",
+  "w": "Horizontal lid laxity, weak retractors and overriding of preseptal over pretarsal orbicularis roll the lid in.",
+  "covers": [
+   "5-38",
+   "5-83"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f36",
+  "f": "What is the commonest cause of cicatricial entropion?",
+  "a": "Trachoma (scarring of the tarsal conjunctiva).",
+  "w": "Chemical burns are another cause.",
+  "covers": [
+   "5-39"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f37",
+  "f": "What is the Weis procedure and when is it used?",
+  "a": "Full thickness horizontal lid split with everting sutures, for involutional lower lid entropion.",
+  "w": "Often combined with horizontal lid tightening.",
+  "covers": [
+   "5-40",
+   "5-84"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f38",
+  "f": "How is cicatricial entropion from acid burn treated?",
+  "a": "Mucous membrane (or amniotic membrane) graft to lengthen the shortened posterior lamella.",
+  "w": "Skin graft lengthens only the anterior lamella.",
+  "covers": [
+   "5-85",
+   "5-86"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f39",
+  "f": "What is ectropion and its main risk?",
+  "a": "Outward turning of the lid margin; causes epiphora and exposure keratopathy, with keratinised conjunctiva in chronic cases.",
+  "w": "The everted punctum cannot drain tears.",
+  "covers": [
+   "5-41",
+   "5-87"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f40",
+  "f": "What causes paralytic ectropion?",
+  "a": "Facial (VII) nerve palsy, as in Bell's palsy.",
+  "w": "Orbicularis weakness lets the lower lid sag, with lagophthalmos and epiphora.",
+  "x": "Proptosis is not a feature.",
+  "covers": [
+   "5-42",
+   "5-43",
+   "5-44",
+   "5-88",
+   "5-89"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f41",
+  "f": "Which ectropion occurs bilaterally in an elderly person with normal skin?",
+  "a": "Involutional ectropion due to horizontal lid laxity.",
+  "w": "Age related horizontal laxity of the lids and canthal tendons lets both lower lids sag outward. Normal skin excludes cicatricial ectropion, and bilateral onset makes paralytic ectropion unlikely.",
+  "covers": [
+   "5-45"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f42",
+  "f": "Which ectropion follows skin scarring or contracture of the lid?",
+  "a": "Cicatricial ectropion: skin scarring pulls the lid outward.",
+  "w": "Conjunctival scarring would turn the lid inward instead.",
+  "covers": [
+   "5-90"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f43",
+  "f": "Which operation treats medial (punctal) ectropion?",
+  "a": "Medial conjunctivoplasty, excising a diamond of tarsoconjunctiva below the punctum.",
+  "w": "Removing tarsoconjunctiva below the punctum shortens the posterior lamella and turns the punctum back against the globe so tears can drain.",
+  "covers": [
+   "5-91"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f44",
+  "f": "When is tarsorrhaphy done?",
+  "a": "In exposure keratopathy (facial palsy, neurotrophic cornea).",
+  "w": "Partly sewing the lids protects the cornea.",
+  "covers": [
+   "5-92"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f45",
+  "f": "Which is NOT a category of acquired ptosis?",
+  "a": "Cicatricial; the categories are neurogenic, myogenic, aponeurotic and mechanical.",
+  "w": "Cicatricial applies to entropion and ectropion.",
+  "covers": [
+   "5-46"
+  ],
+  "r": "Jatoi, pdf p.58"
+ },
+ {
+  "id": "5-f46",
+  "f": "What is simple congenital ptosis?",
+  "a": "Myogenic ptosis from a dystrophic levator, with weak or absent lid crease and reduced levator function.",
+  "w": "Aponeurotic ptosis has a normal or high crease.",
+  "covers": [
+   "5-47",
+   "5-96"
+  ],
+  "r": "Jatoi, pdf p.58"
+ },
+ {
+  "id": "5-f47",
+  "f": "What is the Marcus Gunn jaw winking phenomenon?",
+  "a": "Congenital synkinetic ptosis in which the lid rises on chewing or sucking, due to misdirection of the mandibular division of the trigeminal nerve to the levator.",
+  "w": "It is usually unilateral.",
+  "covers": [
+   "5-97",
+   "5-98",
+   "5-99"
+  ],
+  "r": "Jatoi, pdf p.58"
+ },
+ {
+  "id": "5-f48",
+  "f": "What does total congenital ptosis risk, and when is early surgery done?",
+  "a": "Stimulus deprivation amblyopia; early surgery is needed if the lid obstructs the visual axis.",
+  "w": "Otherwise surgery is delayed to preschool age.",
+  "covers": [
+   "5-48",
+   "5-49",
+   "5-101"
+  ],
+  "r": "Jatoi, pdf p.61"
+ },
+ {
+  "id": "5-f49",
+  "f": "How is levator function graded?",
+  "a": "Normal 15-18 mm, good 9 mm or more, fair 5-8 mm, poor 4 mm or less (so 6 mm is fair).",
+  "w": "Measure excursion from down gaze to up gaze with the brow fixed.",
+  "covers": [
+   "5-51"
+  ],
+  "r": "Jatoi, pdf p.61"
+ },
+ {
+  "id": "5-f50",
+  "f": "What is the best treatment of ptosis with absent or poor levator function?",
+  "a": "Frontalis suspension (brow sling).",
+  "w": "The brow (frontalis) sling is used for severe ptosis with poor levator function, 4 mm or less. Levator resection needs at least fair function.",
+  "covers": [
+   "5-50"
+  ],
+  "r": "Jatoi, pdf p.62"
+ },
+ {
+  "id": "5-f51",
+  "f": "When is Fasanella-Servat operation used?",
+  "a": "Mild ptosis (about 2 mm) with good levator function (9 mm or more), as in Horner's syndrome.",
+  "w": "It excises a strip of tarsus, conjunctiva and Muller's muscle.",
+  "covers": [
+   "5-52"
+  ],
+  "r": "Jatoi, pdf p.62"
+ },
+ {
+  "id": "5-f52",
+  "f": "Moderate ptosis with good levator function needs which operation?",
+  "a": "Levator resection.",
+  "w": "Indicated for fair (5-8 mm) or better function in moderate ptosis.",
+  "covers": [
+   "5-102"
+  ],
+  "r": "Jatoi, pdf p.62"
+ },
+ {
+  "id": "5-f53",
+  "f": "Which feature of acquired ptosis suggests a life-threatening cause?",
+  "a": "Ptosis that worsens in the evening or with fatigue (myasthenia gravis).",
+  "w": "It can progress to respiratory crisis.",
+  "x": "Deep sulcus with lid drop on down gaze is benign aponeurotic ptosis.",
+  "covers": [
+   "5-53",
+   "5-100"
+  ],
+  "r": "Jatoi, pdf p.60"
+ },
+ {
+  "id": "5-f54",
+  "f": "Which tests are irrelevant in assessing ptosis?",
+  "a": "Exophthalmometry and horizontal lid laxity are not part of ptosis evaluation.",
+  "w": "Ptosis work-up uses fissure height, marginal reflex distance, levator function, lid crease and ocular movements.",
+  "covers": [
+   "5-94",
+   "5-95"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f55",
+  "f": "What are the usual causes of ptosis, and is leukaemia one of them?",
+  "a": "Congenital, traumatic, myogenic and neurogenic causes (also aponeurotic and mechanical); leukaemia is not a usual cause.",
+  "w": "Usual causes are congenital, traumatic, myogenic and neurogenic.",
+  "covers": [
+   "5-93"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f56",
+  "f": "What causes sympathetic lid retraction in thyroid eye disease?",
+  "a": "Excess stimulation of Muller's muscle (Dalrymple's sign).",
+  "w": "Thyroid overactivity heightens sympathetic drive to Muller's muscle and widens the palpebral fissure; levator fibrosis adds to retraction later.",
+  "covers": [
+   "5-66"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f57",
+  "f": "What is the typical capillary haemangioma of the lid?",
+  "a": "Pink or strawberry swelling soon after birth that enlarges on crying.",
+  "w": "It grows in the first year, starts to regress in the second, and about 70% have resolved by age 7.",
+  "covers": [
+   "5-54"
+  ],
+  "r": "Jatoi, pdf p.62"
+ },
+ {
+  "id": "5-f58",
+  "f": "How is lid capillary haemangioma managed?",
+  "a": "Observe small lesions; treat (propranolol, intralesional steroid) if it occludes the visual axis or causes astigmatism or amblyopia.",
+  "w": "A large lesion can block the visual axis or induce astigmatism in the critical period, so it is treated to prevent amblyopia; small lesions usually regress on their own.",
+  "covers": [
+   "5-55",
+   "5-56"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f59",
+  "f": "What is xanthelasma?",
+  "a": "Soft yellowish lipid plaques on the medial upper and lower lids; about half of patients have hyperlipidaemia.",
+  "w": "The plaques are lipid-laden foamy cells in the dermis, so fasting lipids should be checked, especially in younger patients.",
+  "x": "The triangular fleshy mass is pterygium.",
+  "covers": [
+   "5-57"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f60",
+  "f": "What is the commonest malignant lid tumour?",
+  "a": "Basal cell carcinoma (about 90%), usually lower lid and medial canthus.",
+  "w": "Ultraviolet exposure and fair skin are the main risk factors, which is why the sun-exposed lower lid is the usual site.",
+  "covers": [
+   "5-58",
+   "5-59"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f61",
+  "f": "What are the features of basal cell carcinoma of the lid?",
+  "a": "Pearly rolled edges, central ulcer (rodent ulcer), telangiectasia, palisading basaloid cells; locally invasive, almost never metastasises.",
+  "w": "It is commonest in fair-skinned (white) people with heavy sun exposure. Because it almost never spreads, no systemic staging is needed.",
+  "x": "Thinking it metastasises early; it is locally invasive only.",
+  "covers": [
+   "5-60",
+   "5-61",
+   "5-105",
+   "5-106",
+   "5-107"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f62",
+  "f": "Which lid tumour is a rapidly growing cauliflower mass spreading to preauricular nodes?",
+  "a": "Squamous cell carcinoma.",
+  "w": "It spreads to regional nodes, unlike basal cell carcinoma.",
+  "covers": [
+   "5-62"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f63",
+  "f": "Which is not a malignant lid tumour?",
+  "a": "Papilloma (the commonest benign lid tumour).",
+  "w": "Malignant ones include basal cell, squamous cell, sebaceous carcinoma and melanoma.",
+  "covers": [
+   "5-104"
+  ],
+  "r": "Jatoi, pdf p.62"
+ },
+ {
+  "id": "5-f64",
+  "f": "What is a dermoid cyst of the lid or orbit?",
+  "a": "A choristoma of surface ectoderm trapped subcutaneously along suture lines, often at the superotemporal orbital rim.",
+  "w": "It is a congenital choristoma (normal tissue in an abnormal place) lined by keratinising epithelium with adnexal structures; it may enlarge slowly or rupture and inflame.",
+  "covers": [
+   "5-103"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f65",
+  "f": "Molluscum contagiosum is caused by what?",
+  "a": "A poxvirus, giving umbilicated pearly lid nodules and chronic follicular conjunctivitis.",
+  "w": "The lid lesion sheds virus into the tear film, so the follicular conjunctivitis persists until the nodule is removed.",
+  "covers": [
+   "5-82"
+  ],
+  "r": ""
+ },
+ {
+  "id": "5-f66",
+  "f": "Kaposi sarcoma of the lid suggests which systemic disease?",
+  "a": "HIV/AIDS (human herpesvirus 8).",
+  "w": "Kaposi sarcoma is a vascular tumour driven by human herpesvirus 8 and is an AIDS-defining illness.",
+  "x": "It may be mistaken for a haematoma or naevus.",
+  "covers": [
+   "5-108"
+  ],
+  "r": ""
+ }
+]

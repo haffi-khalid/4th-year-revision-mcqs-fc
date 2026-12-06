@@ -1,0 +1,683 @@
+[
+ {
+  "id": "24-f1",
+  "f": "Which arthropods are insects (class Insecta) among lice, fleas, ticks, mites and cyclops?",
+  "a": "Lice and fleas",
+  "w": "Insects have three pairs of legs and a body in head, thorax and abdomen. Ticks and mites are arachnids and cyclops is a crustacean.",
+  "h": "Insects = 6 legs; arachnids = 8 legs",
+  "x": "Ticks and mites are not insects.",
+  "r": "",
+  "covers": [
+   "24-1"
+  ]
+ },
+ {
+  "id": "24-f2",
+  "f": "What is transovarian transmission by an arthropod?",
+  "a": "Passage of the pathogen from the female arthropod through her eggs to the next generation",
+  "w": "The offspring are born infected and can transmit to man, as in ticks and scrub typhus mites. Trans-stadial passage is between stages of the same arthropod.",
+  "h": "Ovary = offspring",
+  "x": "Do not confuse with trans-stadial transmission.",
+  "r": "",
+  "covers": [
+   "24-2"
+  ]
+ },
+ {
+  "id": "24-f3",
+  "f": "What is propagative transmission in a vector?",
+  "a": "The agent multiplies in the vector without cyclical change in form",
+  "w": "Plague bacilli in rat fleas and viruses in mosquitoes are examples.",
+  "h": "Propagative = Plague multiplies",
+  "x": "Cyclo-propagative also changes form (malaria).",
+  "r": "",
+  "covers": [
+   "24-3"
+  ]
+ },
+ {
+  "id": "24-f4",
+  "f": "What is cyclo-developmental transmission?",
+  "a": "The agent undergoes cyclical change in the vector but does not multiply",
+  "w": "Microfilariae developing in the mosquito are the example.",
+  "h": "Filaria develops, does not multiply",
+  "x": "Malaria is cyclo-propagative (changes and multiplies).",
+  "r": "",
+  "covers": [
+   "24-70"
+  ]
+ },
+ {
+  "id": "24-f5",
+  "f": "What is the extrinsic incubation period?",
+  "a": "Time the agent needs to develop in the arthropod vector before it becomes infective to man",
+  "w": "For malaria in Anopheles it is about 10 to 14 days. The ordinary incubation period refers to development in the human host.",
+  "h": "Extrinsic = outside man, inside vector",
+  "r": "",
+  "covers": [
+   "24-4"
+  ]
+ },
+ {
+  "id": "24-f6",
+  "f": "Which mosquito breeds in flower pots, discarded tins and broken bottles?",
+  "a": "Aedes (Aedes aegypti)",
+  "w": "It breeds in small collections of clean water in artificial containers around houses.",
+  "h": "Aedes = containers",
+  "x": "Culex breeds in dirty water, Anopheles in clean natural water.",
+  "r": "",
+  "covers": [
+   "24-5"
+  ]
+ },
+ {
+  "id": "24-f7",
+  "f": "What is the maximum Aedes aegypti House Index recommended by WHO to prevent yellow fever outbreaks?",
+  "a": "Below 1 percent",
+  "w": "The House Index is the percentage of houses with larvae. Keeping it under 1 percent prevents spread of yellow fever and dengue.",
+  "r": "",
+  "covers": [
+   "24-6"
+  ]
+ },
+ {
+  "id": "24-f8",
+  "f": "Which disease among Zika, Japanese encephalitis, Congo fever, epidemic typhus and onchocerciasis is spread by Aedes aegypti?",
+  "a": "Zika virus disease",
+  "w": "Aedes also transmits dengue, chikungunya and yellow fever. JE is by Culex, Congo fever by hard ticks, epidemic typhus by lice, onchocerciasis by blackflies.",
+  "h": "Aedes: dengue, chik, yellow fever, Zika",
+  "r": "",
+  "covers": [
+   "24-7"
+  ]
+ },
+ {
+  "id": "24-f9",
+  "f": "Which mosquito is the main vector of Wuchereria bancrofti in South Asia?",
+  "a": "Culex quinquefasciatus",
+  "w": "It breeds in dirty polluted water in urban and semi-urban areas. Mansonia transmits Brugia malayi.",
+  "h": "Bancrofti = Culex",
+  "x": "Mansonia is for Brugia malayi.",
+  "r": "",
+  "covers": [
+   "24-8"
+  ]
+ },
+ {
+  "id": "24-f10",
+  "f": "Which household measure best prevents lymphatic filariasis transmission by night-biting Culex?",
+  "a": "Consistent use of insecticide-treated bed nets at night",
+  "w": "The vector bites at night, so nets reduce man-vector contact. Filariasis is not water-borne or faecal-oral.",
+  "r": "",
+  "covers": [
+   "24-9"
+  ]
+ },
+ {
+  "id": "24-f11",
+  "f": "How is larviciding classed among the vector control measures offered in this exam item?",
+  "a": "Environmental control (anti-larval measure)",
+  "w": "The paper key groups it with anti-larval environmental measures. Strictly larviciding is chemical control.",
+  "x": "Exam key and strict textbook grouping differ; follow the key.",
+  "r": "",
+  "covers": [
+   "24-10"
+  ]
+ },
+ {
+  "id": "24-f12",
+  "f": "What is Paris green and what is it used for?",
+  "a": "Copper aceto-arsenite, an anti-larval agent against Anopheles",
+  "w": "It is dusted on water surfaces and kills larvae that feed at the surface after ingesting it.",
+  "h": "Paris green is for larvae",
+  "x": "It is not used against adults.",
+  "r": "",
+  "covers": [
+   "24-11",
+   "24-71"
+  ]
+ },
+ {
+  "id": "24-f13",
+  "f": "Which insecticide is a stomach poison: pyrethrum, Paris green, DDT or mineral oil?",
+  "a": "Paris green",
+  "w": "It acts after ingestion by larvae. Pyrethrum and DDT are contact poisons and mineral oil acts by suffocation.",
+  "r": "Excel Community Medicine, pdf p.357",
+  "covers": [
+   "24-12"
+  ]
+ },
+ {
+  "id": "24-f14",
+  "f": "Which stage of the insect do ovicides kill?",
+  "a": "Eggs",
+  "w": "Larvicides kill larvae and adulticides kill adults.",
+  "h": "Ovi = egg",
+  "r": "",
+  "covers": [
+   "24-13"
+  ]
+ },
+ {
+  "id": "24-f15",
+  "f": "Which organochlorine insecticide is the least toxic to man?",
+  "a": "DDT",
+  "w": "Dieldrin and aldrin are the most toxic of the chlorinated hydrocarbons.",
+  "x": "DDT is least toxic acutely but persistent in the environment.",
+  "r": "",
+  "covers": [
+   "24-14"
+  ]
+ },
+ {
+  "id": "24-f16",
+  "f": "What is the most effective way to control vector-borne diseases in urban areas?",
+  "a": "Improving drainage and waste disposal (environmental control)",
+  "w": "It removes breeding places of Aedes and Culex and gives lasting control. Drugs and isolation do not reduce vector density.",
+  "r": "",
+  "covers": [
+   "24-15"
+  ]
+ },
+ {
+  "id": "24-f17",
+  "f": "How do house flies spread disease?",
+  "a": "Mechanically, by carrying and depositing faecal pathogens on food and surfaces",
+  "w": "They spread diarrhoea, dysentery, typhoid, cholera and amoebiasis. They do not bite.",
+  "h": "Flies = filth index of insanitation",
+  "x": "Biting-vector diseases like malaria and sleeping sickness are not fly-borne in this way.",
+  "r": "Excel Community Medicine, pdf p.349",
+  "covers": [
+   "24-16",
+   "24-69"
+  ]
+ },
+ {
+  "id": "24-f18",
+  "f": "How many eggs does a female house fly lay per batch?",
+  "a": "120 to 150",
+  "w": "She lays them in decaying organic matter and manure, in several batches in her life.",
+  "r": "",
+  "covers": [
+   "24-17"
+  ]
+ },
+ {
+  "id": "24-f19",
+  "f": "What gives the most effective and lasting control of house flies?",
+  "a": "Improved environmental sanitation (proper refuse and waste disposal)",
+  "w": "It removes breeding places. Insecticides give only temporary relief because flies become resistant.",
+  "h": "Sanitation first, spray last",
+  "x": "Spraying and traps are not the priority.",
+  "r": "",
+  "covers": [
+   "24-18",
+   "24-19"
+  ]
+ },
+ {
+  "id": "24-f20",
+  "f": "Which vector transmits leishmaniasis?",
+  "a": "Sandfly (Phlebotomus); cutaneous cases show chronic non-healing skin ulcers (oriental sore)",
+  "w": "The female sandfly bite spreads kala-azar and cutaneous forms. Tsetse flies cause sleeping sickness.",
+  "h": "Sandfly = Leishmania",
+  "x": "Do not choose tsetse fly.",
+  "r": "Excel Community Medicine, pdf p.349",
+  "covers": [
+   "24-20",
+   "24-21"
+  ]
+ },
+ {
+  "id": "24-f21",
+  "f": "How many main clinical forms of leishmaniasis are there?",
+  "a": "Three: visceral, cutaneous and mucocutaneous",
+  "w": "Visceral is kala-azar and cutaneous is oriental sore.",
+  "r": "",
+  "covers": [
+   "24-22"
+  ]
+ },
+ {
+  "id": "24-f22",
+  "f": "How does Leishmania establish infection after the sandfly injects promastigotes?",
+  "a": "Neutrophils take them up first, then macrophages engulf the neutrophils, and promastigotes become amastigotes inside macrophages",
+  "w": "This is the Trojan horse route and explains amastigotes in bone marrow macrophages in kala-azar.",
+  "h": "Trojan horse",
+  "r": "",
+  "covers": [
+   "24-23"
+  ]
+ },
+ {
+  "id": "24-f23",
+  "f": "Which vector transmits African sleeping sickness?",
+  "a": "Tsetse fly (Glossina)",
+  "w": "Sandflies transmit leishmaniasis instead.",
+  "r": "Excel Community Medicine, pdf p.349",
+  "covers": [
+   "24-24"
+  ]
+ },
+ {
+  "id": "24-f24",
+  "f": "Which vector control strategy best reduces sleeping sickness transmission?",
+  "a": "Protective clothing and insecticide-treated traps or targets",
+  "w": "Tsetse flies bite by day and are attracted to dark moving objects. Winterbottom's sign is posterior cervical lymphadenopathy.",
+  "x": "Bed nets do not help because tsetse bite by day.",
+  "r": "",
+  "covers": [
+   "24-25"
+  ]
+ },
+ {
+  "id": "24-f25",
+  "f": "What do lice feed on?",
+  "a": "Blood",
+  "w": "Both sexes are obligate blood-sucking ectoparasites.",
+  "r": "",
+  "covers": [
+   "24-26"
+  ]
+ },
+ {
+  "id": "24-f26",
+  "f": "Which disease among relapsing fever, endemic typhus, scrub typhus and Chagas is transmitted by lice?",
+  "a": "Relapsing fever (epidemic form)",
+  "w": "The body louse also spreads epidemic typhus and trench fever.",
+  "h": "Louse: typhus, relapsing fever, trench fever",
+  "x": "Endemic typhus is by rat flea, scrub typhus by mite.",
+  "r": "Excel Community Medicine, pdf p.349",
+  "covers": [
+   "24-27"
+  ]
+ },
+ {
+  "id": "24-f27",
+  "f": "Is pediculosis a viral disease?",
+  "a": "No, it is simply infestation with lice",
+  "w": "Lice undergo incomplete metamorphosis (egg, nymph, adult). Relapsing fever follows crushing an infected louse into the skin.",
+  "r": "",
+  "covers": [
+   "24-28"
+  ]
+ },
+ {
+  "id": "24-f28",
+  "f": "Which topical drug is used for head lice in the exam key?",
+  "a": "0.5 percent malathion lotion",
+  "w": "It kills lice and eggs. DDT and HCH are no longer used on the scalp and Paris green is a larvicide.",
+  "x": "1 percent permethrin is an alternative.",
+  "r": "",
+  "covers": [
+   "24-29"
+  ]
+ },
+ {
+  "id": "24-f29",
+  "f": "What is the commonest complication of untreated head lice?",
+  "a": "Secondary bacterial infection (impetigo or pyoderma) from scratching",
+  "w": "Epidemic typhus is carried by the body louse, not the head louse.",
+  "r": "",
+  "covers": [
+   "24-30"
+  ]
+ },
+ {
+  "id": "24-f30",
+  "f": "Which vector transmits scrub typhus?",
+  "a": "Trombiculid mite (the larval chigger)",
+  "w": "The agent is Orientia tsutsugamushi.",
+  "h": "Scrub = mite",
+  "r": "Excel Community Medicine, pdf p.349",
+  "covers": [
+   "24-31"
+  ]
+ },
+ {
+  "id": "24-f31",
+  "f": "Which vector transmits endemic relapsing fever (Borrelia)?",
+  "a": "Soft tick (Ornithodoros)",
+  "w": "Epidemic relapsing fever is spread by the body louse. Hard ticks spread tick typhus and KFD.",
+  "h": "Soft tick = relapsing fever",
+  "r": "Excel Community Medicine, pdf p.349",
+  "covers": [
+   "24-32"
+  ]
+ },
+ {
+  "id": "24-f32",
+  "f": "Where does the scabies mite live and what is the typical picture?",
+  "a": "In the stratum corneum; nocturnal itching with burrows in finger webs",
+  "w": "The female Sarcoptes scabiei burrows in the stratum corneum and lays eggs there.",
+  "h": "Night itch, web burrows",
+  "x": "Skin folds describe lesion distribution, not the mite's layer.",
+  "r": "",
+  "covers": [
+   "24-33",
+   "24-34"
+  ]
+ },
+ {
+  "id": "24-f33",
+  "f": "When do symptoms start in a first scabies infestation?",
+  "a": "2 to 6 weeks",
+  "w": "This is the time to develop hypersensitivity. In reinfestation itching starts within 1 to 4 days.",
+  "c": "Book general incubation of days to 2 weeks differs; key uses 2 to 6 weeks for first infestation.",
+  "r": "",
+  "covers": [
+   "24-35"
+  ]
+ },
+ {
+  "id": "24-f34",
+  "f": "What is the commonest reason for scabies treatment failure after permethrin?",
+  "a": "Reinfestation from untreated close contacts",
+  "w": "All household contacts must be treated together. Permethrin resistance is rare.",
+  "r": "",
+  "covers": [
+   "24-36"
+  ]
+ },
+ {
+  "id": "24-f35",
+  "f": "Which parasitic disease needs a snail as intermediate host?",
+  "a": "Schistosomiasis",
+  "w": "Cercariae from freshwater snails penetrate human skin.",
+  "h": "Snail = Schisto",
+  "r": "Excel Community Medicine, pdf p.346",
+  "covers": [
+   "24-37"
+  ]
+ },
+ {
+  "id": "24-f36",
+  "f": "What causes amoebiasis?",
+  "a": "Entamoeba histolytica",
+  "w": "Infection follows ingestion of cysts in faecally contaminated food or water.",
+  "r": "Excel Community Medicine, pdf p.349",
+  "covers": [
+   "24-38"
+  ]
+ },
+ {
+  "id": "24-f37",
+  "f": "What is the best public health measure when trophozoites with ingested RBCs cause bloody diarrhoea after floods?",
+  "a": "Chlorinate water sources and promote hand hygiene",
+  "w": "Entamoeba histolytica spreads by the faecal-oral route, so safe water breaks transmission.",
+  "x": "Metronidazole treats cases but does not prevent spread.",
+  "r": "",
+  "covers": [
+   "24-39"
+  ]
+ },
+ {
+  "id": "24-f38",
+  "f": "What is the usual incubation period of giardiasis?",
+  "a": "About 1 week (1 to 2 weeks)",
+  "w": "It causes greasy foul-smelling diarrhoea and bloating.",
+  "r": "",
+  "covers": [
+   "24-40"
+  ]
+ },
+ {
+  "id": "24-f39",
+  "f": "Which parasite is transmitted sexually?",
+  "a": "Trichomonas vaginalis",
+  "w": "It causes vaginitis with frothy greenish discharge.",
+  "r": "Excel Community Medicine, pdf p.349",
+  "covers": [
+   "24-41"
+  ]
+ },
+ {
+  "id": "24-f40",
+  "f": "What is the best way to prevent reinfection in trichomoniasis?",
+  "a": "Treat both partners at the same time and give sexual health education",
+  "w": "Men are often asymptomatic carriers. There is no vaccine.",
+  "r": "",
+  "covers": [
+   "24-42"
+  ]
+ },
+ {
+  "id": "24-f41",
+  "f": "Which parasite is transmitted congenitally across the placenta?",
+  "a": "Toxoplasma gondii",
+  "w": "Risk is from primary infection in pregnancy.",
+  "h": "TORCH: Toxo",
+  "r": "Excel Community Medicine, pdf p.349",
+  "covers": [
+   "24-43"
+  ]
+ },
+ {
+  "id": "24-f42",
+  "f": "What advice prevents primary toxoplasmosis in a non-immune pregnant woman?",
+  "a": "Wash vegetables, cook meat well and avoid cleaning cat litter",
+  "w": "Sources are cat faeces oocysts, soil and undercooked or cured meat. There is no vaccine.",
+  "x": "Spiramycin is for diagnosed maternal infection, not prevention.",
+  "r": "",
+  "covers": [
+   "24-44"
+  ]
+ },
+ {
+  "id": "24-f43",
+  "f": "What triad suggests congenital toxoplasmosis?",
+  "a": "Chorioretinitis, seizures (intracranial calcification) and hydrocephalus",
+  "w": "Prevention is antenatal screening and food safety education.",
+  "r": "",
+  "covers": [
+   "24-45"
+  ]
+ },
+ {
+  "id": "24-f44",
+  "f": "In malaria, which stage does the mosquito inject and which is seen on the blood film?",
+  "a": "Sporozoite is injected; ring-form trophozoites are seen on the film",
+  "w": "Gametocytes are the stage taken up by the mosquito.",
+  "r": "",
+  "covers": [
+   "24-46"
+  ]
+ },
+ {
+  "id": "24-f45",
+  "f": "What is it called when an organism lives in a host and takes nutrients at the host's expense?",
+  "a": "Parasitism",
+  "w": "Commensalism benefits one without harm, mutualism benefits both.",
+  "r": "",
+  "covers": [
+   "24-47"
+  ]
+ },
+ {
+  "id": "24-f46",
+  "f": "What is the host status of Ascaris lumbricoides?",
+  "a": "Man is the only host and reservoir, with no intermediate host",
+  "w": "Infection is by swallowing eggs. Larval lung migration causes Loeffler's pneumonitis. Pigs, dogs and cattle matter for Taenia and Echinococcus, not Ascaris.",
+  "x": "Dogs and cats are not hosts of Ascaris.",
+  "r": "Excel Community Medicine, pdf p.346",
+  "covers": [
+   "24-48",
+   "24-49",
+   "24-51"
+  ]
+ },
+ {
+  "id": "24-f47",
+  "f": "Which worm is swallowed as eggs in contaminated food or water and matures in the human gut?",
+  "a": "Ascaris",
+  "w": "Hookworm and schistosome larvae penetrate skin instead.",
+  "r": "",
+  "covers": [
+   "24-50"
+  ]
+ },
+ {
+  "id": "24-f48",
+  "f": "What is the likely cause of nocturnal perianal itching in a child?",
+  "a": "Enterobius vermicularis (pinworm)",
+  "w": "The female lays eggs on perianal skin at night. Scratching causes autoinfection.",
+  "r": "Excel Community Medicine, pdf p.346",
+  "covers": [
+   "24-52"
+  ]
+ },
+ {
+  "id": "24-f49",
+  "f": "When should the cellophane tape test for Enterobius be done?",
+  "a": "Early morning on waking, before bathing or defecating",
+  "w": "Eggs are laid on perianal skin at night and washing removes them. Stool is rarely positive.",
+  "r": "",
+  "covers": [
+   "24-53"
+  ]
+ },
+ {
+  "id": "24-f50",
+  "f": "Which worm has barrel-shaped eggs with bipolar plugs and causes rectal prolapse in children?",
+  "a": "Trichuris trichiura (whipworm)",
+  "w": "Heavy infection in children leads to rectal prolapse.",
+  "r": "",
+  "covers": [
+   "24-54"
+  ]
+ },
+ {
+  "id": "24-f51",
+  "f": "Which deficiency does hookworm cause?",
+  "a": "Iron deficiency anaemia",
+  "w": "Worms suck blood from the mucosa. Vitamin B12 deficiency is linked to fish tapeworm.",
+  "r": "",
+  "covers": [
+   "24-55"
+  ]
+ },
+ {
+  "id": "24-f52",
+  "f": "Which infection is acquired from undercooked beef?",
+  "a": "Taeniasis (Taenia saginata)",
+  "w": "Cysticerci in beef are eaten raw or undercooked.",
+  "r": "",
+  "covers": [
+   "24-56"
+  ]
+ },
+ {
+  "id": "24-f53",
+  "f": "Which tapeworm from pork can cause cysticercosis and epilepsy?",
+  "a": "Taenia solium",
+  "w": "Its eggs can form cysts in the brain. T. saginata does not cause cysticercosis.",
+  "h": "Solium = pork = brain cysts",
+  "r": "",
+  "covers": [
+   "24-57"
+  ]
+ },
+ {
+  "id": "24-f54",
+  "f": "What causes hydatid disease and what are its hosts?",
+  "a": "Larval Echinococcus granulosus; dog definitive host, sheep intermediate, man accidental",
+  "w": "Liver is the commonest site of cysts. Man is infected by eggs from dog faeces.",
+  "r": "",
+  "covers": [
+   "24-58",
+   "24-59"
+  ]
+ },
+ {
+  "id": "24-f55",
+  "f": "What does a hydatid cyst contain?",
+  "a": "Clear fluid with daughter cysts and hydatid sand",
+  "w": "Spillage of the fluid can cause anaphylaxis.",
+  "r": "",
+  "covers": [
+   "24-60"
+  ]
+ },
+ {
+  "id": "24-f56",
+  "f": "In which disease is man the definitive host and the mosquito the intermediate host?",
+  "a": "Filariasis",
+  "w": "In malaria the reverse holds: sexual reproduction is in the mosquito.",
+  "r": "",
+  "covers": [
+   "24-61"
+  ]
+ },
+ {
+  "id": "24-f57",
+  "f": "Which feature is more characteristic of Wuchereria bancrofti than Brugia malayi?",
+  "a": "Genital involvement, especially hydrocele",
+  "w": "B. malayi mainly causes limb swelling below the knee.",
+  "r": "",
+  "covers": [
+   "24-62"
+  ]
+ },
+ {
+  "id": "24-f58",
+  "f": "Which test confirms lymphatic filariasis?",
+  "a": "Night blood smear (10 pm to 2 am) for microfilariae",
+  "w": "ICT for circulating antigen can be done in daytime and is useful in surveys.",
+  "r": "",
+  "covers": [
+   "24-63"
+  ]
+ },
+ {
+  "id": "24-f59",
+  "f": "What is the WHO mass drug administration regimen for filariasis in South Asia?",
+  "a": "Annual single-dose DEC plus albendazole to the whole at-risk population for at least 5 years",
+  "w": "Ivermectin plus albendazole is used where onchocerciasis is co-endemic.",
+  "x": "Treating only patients does not stop transmission.",
+  "r": "",
+  "covers": [
+   "24-64"
+  ]
+ },
+ {
+  "id": "24-f60",
+  "f": "Which schistosome has large eggs with a lateral spine passed in stool?",
+  "a": "Schistosoma mansoni",
+  "w": "S. haematobium has a terminal spine and is in urine. S. japonicum has a small knob.",
+  "h": "Mansoni = lateral, Haematobium = terminal",
+  "r": "",
+  "covers": [
+   "24-65"
+  ]
+ },
+ {
+  "id": "24-f61",
+  "f": "What long-term complication is linked to S. haematobium?",
+  "a": "Squamous cell carcinoma of the bladder",
+  "w": "Chronic egg inflammation leads to squamous metaplasia.",
+  "r": "",
+  "covers": [
+   "24-66"
+  ]
+ },
+ {
+  "id": "24-f62",
+  "f": "What is the drug of choice for schistosomiasis?",
+  "a": "Praziquantel",
+  "w": "It works for all schistosomes and is used in school mass treatment.",
+  "r": "",
+  "covers": [
+   "24-67"
+  ]
+ },
+ {
+  "id": "24-f63",
+  "f": "Which fluke causes cough and haemoptysis from eating raw freshwater crabs?",
+  "a": "Paragonimus westermani (lung fluke)",
+  "w": "It mimics TB and eggs are operculated in sputum.",
+  "r": "",
+  "covers": [
+   "24-68"
+  ]
+ }
+]

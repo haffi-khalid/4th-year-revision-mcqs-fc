@@ -1,0 +1,145 @@
+[
+ {
+  "id": "17-f1",
+  "f": "A non-healing ulcer with everted edges on the pinna of an elderly farmer is what?",
+  "a": "Squamous cell carcinoma.",
+  "w": "It arises on sun-exposed skin; a rodent ulcer (basal cell) has rolled, beaded edges.",
+  "r": "Dhingra 6th ed, pdf p.122",
+  "covers": [
+   "17-1"
+  ]
+ },
+ {
+  "id": "17-f2",
+  "f": "What is the commonest malignancy of the external ear canal?",
+  "a": "Squamous cell carcinoma.",
+  "w": "It often follows long chronic discharge; malignant otitis externa is an infection, not a tumour.",
+  "r": "Dhingra 6th ed, pdf p.123",
+  "covers": [
+   "17-2"
+  ]
+ },
+ {
+  "id": "17-f3",
+  "f": "What confirms suspected carcinoma of the middle ear with granulations and new severe pain?",
+  "a": "Biopsy of the granulations.",
+  "w": "Imaging then shows extent, but tissue diagnosis needs biopsy.",
+  "c": "Paper keys differed (CT, MRI, biopsy); biopsy is correct.",
+  "r": "Dhingra 6th ed, pdf p.126",
+  "covers": [
+   "17-3"
+  ]
+ },
+ {
+  "id": "17-f4",
+  "f": "What is the diagnosis of pulsatile tinnitus with a red mass behind an intact drum (rising sun)?",
+  "a": "Glomus tumour.",
+  "w": "Highly vascular; may bleed on touch as a pulsating polyp, and tinnitus reduces on carotid compression.",
+  "h": "Red, pulsatile and painless.",
+  "x": "A red bulging drum with pain and fever is otitis media.",
+  "r": "Dhingra 6th ed, pdf p.124",
+  "covers": [
+   "17-4",
+   "17-5",
+   "17-6",
+   "17-8"
+  ]
+ },
+ {
+  "id": "17-f5",
+  "f": "A pulsatile middle ear mass with intact jugular bulb on CT is what?",
+  "a": "Glomus tympanicum.",
+  "w": "Glomus jugulare erodes the jugular bulb area.",
+  "r": "Dhingra 6th ed, pdf p.125",
+  "covers": [
+   "17-7"
+  ]
+ },
+ {
+  "id": "17-f6",
+  "f": "Which investigation is used for a suspected glomus tumour?",
+  "a": "CT of the temporal bone.",
+  "w": "It shows the extent and jugular bulb erosion.",
+  "r": "Dhingra 6th ed, pdf p.125",
+  "covers": [
+   "17-9"
+  ]
+ },
+ {
+  "id": "17-f7",
+  "f": "What is the treatment of choice of glomus tumour?",
+  "a": "Surgical removal, often after embolisation.",
+  "w": "Radiotherapy is for inoperable or elderly patients.",
+  "r": "Dhingra 6th ed, pdf p.125",
+  "covers": [
+   "17-10"
+  ]
+ },
+ {
+  "id": "17-f8",
+  "f": "What are the presenting features of acoustic neuroma?",
+  "a": "Progressive unilateral sensorineural hearing loss with tinnitus, little true vertigo; usually unilateral.",
+  "w": "It is the commonest cerebellopontine angle tumour (80%), retrocochlear and not conductive.",
+  "h": "Unilateral SNHL = acoustic neuroma until proved otherwise.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.127",
+  "covers": [
+   "17-11",
+   "17-12",
+   "17-16",
+   "17-17"
+  ],
+  "x": "Meniere's disease has episodic vertigo; acoustic neuroma seldom gives true vertigo."
+ },
+ {
+  "id": "17-f9",
+  "f": "Which cranial nerve is involved earliest in acoustic neuroma after VIII?",
+  "a": "The Vth nerve (reduced corneal reflex, facial numbness).",
+  "w": "It suggests a tumour of roughly 2.5 cm.",
+  "r": "Dhingra 6th ed, pdf p.127",
+  "covers": [
+   "17-13",
+   "17-14"
+  ]
+ },
+ {
+  "id": "17-f10",
+  "f": "What is Hitzelberger sign?",
+  "a": "Hypoaesthesia of the posterior wall of the external auditory canal in acoustic neuroma.",
+  "w": "Sensory fibres of the facial nerve are affected early, before motor weakness.",
+  "c": "The book spells it Hitzelberger.",
+  "r": "Dhingra 6th ed, pdf p.127",
+  "covers": [
+   "17-15"
+  ]
+ },
+ {
+  "id": "17-f11",
+  "f": "What is the investigation of choice for acoustic neuroma?",
+  "a": "MRI with gadolinium; biopsy is not needed.",
+  "w": "Asymmetrical SNHL needs retrocochlear evaluation.",
+  "r": "Dhingra 6th ed, pdf p.128",
+  "covers": [
+   "17-18",
+   "17-20"
+  ]
+ },
+ {
+  "id": "17-f12",
+  "f": "Bilateral vestibular schwannomas indicate which disease?",
+  "a": "Neurofibromatosis type 2.",
+  "w": "Bilateral tumours are the defining feature.",
+  "r": "Dhingra 6th ed, pdf p.127",
+  "covers": [
+   "17-19"
+  ]
+ },
+ {
+  "id": "17-f13",
+  "f": "What is the characteristic speech finding in acoustic neuroma?",
+  "a": "Difficulty in understanding speech out of proportion to the pure tone loss.",
+  "w": "Reduced discrimination shows retrocochlear damage.",
+  "r": "Dhingra 6th ed, pdf p.127",
+  "covers": []
+ }
+]

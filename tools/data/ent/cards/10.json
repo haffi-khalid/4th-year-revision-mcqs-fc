@@ -1,0 +1,297 @@
+[
+ {
+  "id": "10-f1",
+  "f": "Commonest age group for acute suppurative otitis media?",
+  "a": "Early childhood (infants and young children)",
+  "w": "It usually follows a viral URTI, and children get repeated URTIs.",
+  "x": "Not old age or middle age.",
+  "r": "Dhingra 6th ed, pdf p.77",
+  "covers": [
+   "10-1"
+  ]
+ },
+ {
+  "id": "10-f2",
+  "f": "Why is acute otitis media commoner in children?",
+  "a": "Short, wide, more horizontal Eustachian tube",
+  "w": "Nasopharyngeal secretions and bacteria reach the middle ear easily.",
+  "h": "Short, wide, flat = easy highway.",
+  "x": "Low immunity or finger in ear are not the anatomical answer.",
+  "r": "Dhingra 6th ed, pdf p.77",
+  "covers": [
+   "10-2"
+  ]
+ },
+ {
+  "id": "10-f3",
+  "f": "Commonest route of infection in acute otitis media?",
+  "a": "Via the Eustachian tube from the nasopharynx",
+  "w": "Infection ascends after an URTI; entry via a perforation or grommet is less common.",
+  "r": "Dhingra 6th ed, pdf p.77",
+  "covers": [
+   "10-3"
+  ]
+ },
+ {
+  "id": "10-f4",
+  "f": "Commonest bacteria causing acute otitis media?",
+  "a": "Strep pneumoniae, H. influenzae and Moraxella catarrhalis (Strep pneumoniae commonest)",
+  "w": "These are the three classic pathogens of AOM.",
+  "h": "Pneumo first, then Haemophilus, then Moraxella.",
+  "x": "Pseudomonas and anaerobes belong to chronic disease.",
+  "r": "Dhingra 6th ed, pdf p.77",
+  "covers": [
+   "10-4",
+   "10-5"
+  ]
+ },
+ {
+  "id": "10-f5",
+  "f": "Is Pseudomonas aeruginosa a usual cause of acute otitis media?",
+  "a": "No. It is typical of CSOM and otitis externa, not AOM.",
+  "w": "It is typical of chronic suppurative otitis media and otitis externa.",
+  "r": "Dhingra 6th ed, pdf p.77",
+  "covers": [
+   "10-6"
+  ],
+  "c": "Dhingra lists Pseudomonas as an occasional AOM organism, but it is the least typical, so it is the exam answer for the odd one out."
+ },
+ {
+  "id": "10-f6",
+  "f": "Usual early symptom of acute otitis media?",
+  "a": "Earache (pain)",
+  "w": "Pain comes from tubal block and a bulging inflamed drum; it eases once the drum perforates and discharges.",
+  "x": "Discharge is a late symptom, not early.",
+  "r": "Dhingra 6th ed, pdf p.77",
+  "covers": [
+   "10-7"
+  ]
+ },
+ {
+  "id": "10-f7",
+  "f": "Child with severe earache and high fever after a runny nose, congested drum. Diagnosis?",
+  "a": "Acute otitis media",
+  "w": "Acute onset pain and fever after URTI with a congested drum fits AOM.",
+  "x": "OME is painless and afebrile; mastoiditis needs postauricular signs.",
+  "r": "Dhingra 6th ed, pdf p.77",
+  "covers": [
+   "10-8"
+  ]
+ },
+ {
+  "id": "10-f8",
+  "f": "Which stage of AOM shows a cartwheel pattern or a leash of vessels along the malleus handle?",
+  "a": "Stage of presuppuration (early hyperaemia)",
+  "w": "Dilated radial vessels on the drum and along the handle of malleus mark early AOM.",
+  "h": "Cartwheel = early AOM.",
+  "r": "Dhingra 6th ed, pdf p.77",
+  "covers": [
+   "10-9",
+   "10-10"
+  ]
+ },
+ {
+  "id": "10-f9",
+  "f": "AOM where pain and fever settle after bleeding and mucopurulent discharge with a small perforation: which stage?",
+  "a": "Stage of suppuration (rupture of the drum)",
+  "w": "Perforation drains the pus and relieves pain and fever.",
+  "x": "Canal is not tender or oedematous, so not otitis externa.",
+  "r": "Dhingra 6th ed, pdf p.78",
+  "covers": [
+   "10-11"
+  ]
+ },
+ {
+  "id": "10-f10",
+  "f": "What is the lighthouse sign?",
+  "a": "Pulsating discharge seen through a small perforation in AOM",
+  "w": "Pus pulsates with the heartbeat through the hole.",
+  "h": "Pus beam like a lighthouse flashing.",
+  "x": "Glomus tumour gives a red mass with Brown sign, not this.",
+  "r": "",
+  "covers": [
+   "10-12"
+  ]
+ },
+ {
+  "id": "10-f11",
+  "f": "Treatment of choice for uncomplicated acute otitis media?",
+  "a": "Oral amoxicillin with analgesics (and decongestants)",
+  "w": "Surgery is kept for a bulging drum or complications.",
+  "r": "Dhingra 6th ed, pdf p.78",
+  "covers": [
+   "10-13"
+  ]
+ },
+ {
+  "id": "10-f12",
+  "f": "AOM with a bulging drum and pain not relieved by medical treatment: treatment?",
+  "a": "Myringotomy with broad spectrum antibiotics",
+  "w": "Myringotomy drains pus under tension; a grommet is not needed for a single acute episode.",
+  "r": "Dhingra 6th ed, pdf p.78",
+  "covers": [
+   "10-14"
+  ]
+ },
+ {
+  "id": "10-f13",
+  "f": "Which condition, if poorly treated, leads to tubotympanic CSOM?",
+  "a": "Acute otitis media",
+  "w": "A perforation left unhealed after AOM becomes tubotympanic (safe) CSOM.",
+  "r": "",
+  "covers": [
+   "10-15"
+  ]
+ },
+ {
+  "id": "10-f14",
+  "f": "Basic cause of otitis media with effusion?",
+  "a": "Eustachian tube obstruction",
+  "w": "Failure to ventilate gives negative pressure and effusion behind an intact drum.",
+  "r": "Dhingra 6th ed, pdf p.79",
+  "covers": [
+   "10-16"
+  ]
+ },
+ {
+  "id": "10-f15",
+  "f": "What is the fluid in otitis media with effusion?",
+  "a": "A transudate from mucosal vessels due to negative middle ear pressure",
+  "w": "Later the mucosa turns secretory and the fluid thickens into glue.",
+  "r": "Dhingra 6th ed, pdf p.75",
+  "covers": [
+   "10-17"
+  ]
+ },
+ {
+  "id": "10-f16",
+  "f": "Commonest cause of acquired conductive deafness in children?",
+  "a": "Glue ear (otitis media with effusion)",
+  "w": "Seen mostly in school-age children.",
+  "x": "Rubella and aminoglycosides cause sensorineural loss; atresia is congenital.",
+  "r": "Dhingra 6th ed, pdf p.79",
+  "covers": [
+   "10-18"
+  ]
+ },
+ {
+  "id": "10-f17",
+  "f": "Child with fluctuating deafness, no discharge, dull immobile intact drum, possibly air bubbles or fluid level: diagnosis?",
+  "a": "Otitis media with effusion (glue ear)",
+  "w": "Painless conductive loss with a dull drum, bubbles or fluid level behind an intact drum is OME.",
+  "r": "Dhingra 6th ed, pdf p.79",
+  "covers": [
+   "10-19",
+   "10-21"
+  ]
+ },
+ {
+  "id": "10-f18",
+  "f": "Mouth breathing, snoring child with conductive loss and flat type B tympanogram: diagnosis and cause?",
+  "a": "OME, from adenoid hypertrophy blocking the Eustachian tube",
+  "w": "A flat type B curve means fluid in the middle ear.",
+  "x": "Ossicular discontinuity gives type Ad.",
+  "r": "Dhingra 6th ed, pdf p.79",
+  "covers": [
+   "10-20"
+  ]
+ },
+ {
+  "id": "10-f19",
+  "f": "Best investigation to confirm OME in a young child?",
+  "a": "Tympanometry (flat type B curve)",
+  "w": "It is objective and needs no cooperation.",
+  "r": "",
+  "covers": [
+   "10-22"
+  ]
+ },
+ {
+  "id": "10-f20",
+  "f": "Persistent unilateral middle ear effusion in an adult: key management step?",
+  "a": "Exclude nasopharyngeal carcinoma",
+  "w": "Assume a nasopharyngeal tumour is blocking the tube until proved otherwise.",
+  "h": "One-sided adult effusion = look in the postnasal space.",
+  "r": "Dhingra 6th ed, pdf p.79",
+  "covers": [
+   "10-23"
+  ]
+ },
+ {
+  "id": "10-f21",
+  "f": "Commonest sequel of chronic otitis media with effusion among the options?",
+  "a": "Tympanosclerosis",
+  "w": "Long-standing effusion leads to atrophic drum, retraction, ossicular necrosis and tympanosclerosis.",
+  "r": "Dhingra 6th ed, pdf p.80",
+  "covers": [
+   "10-24"
+  ]
+ },
+ {
+  "id": "10-f22",
+  "f": "Bilateral effusion for 6 months with 40 dB conductive loss and school problems: best treatment?",
+  "a": "Ventilation tubes (grommets) in both ears",
+  "w": "Effusion beyond 3 months with significant hearing loss is an indication.",
+  "r": "",
+  "covers": [
+   "10-25"
+  ]
+ },
+ {
+  "id": "10-f23",
+  "f": "What are the indications for myringotomy?",
+  "a": "Serous otitis media (commonest), AOM with bulging drum, and barotrauma not resolving",
+  "w": "It drains fluid, pus or blood; grommets give long-term ventilation in persistent OME.",
+  "h": "Myringotomy + grommet is the ideal operation for OME.",
+  "r": "Dhingra 6th ed, pdf p.413",
+  "covers": [
+   "10-26",
+   "10-27",
+   "10-28"
+  ]
+ },
+ {
+  "id": "10-f24",
+  "f": "Preferred quadrant for grommet insertion?",
+  "a": "Anteroinferior quadrant",
+  "w": "It is away from the ossicles and the tube stays longer.",
+  "r": "",
+  "covers": [
+   "10-29"
+  ]
+ },
+ {
+  "id": "10-f25",
+  "f": "Best quadrant for myringotomy and which structure is at risk in the posterosuperior quadrant?",
+  "a": "Posteroinferior quadrant; posterosuperior risks the incudostapedial joint and long process of incus",
+  "w": "These lie just behind the posterosuperior quadrant.",
+  "x": "In ASOM the incision is circumferential, in serous OM it is radial.",
+  "r": "Dhingra 6th ed, pdf p.413",
+  "covers": [
+   "10-30",
+   "10-31"
+  ]
+ },
+ {
+  "id": "10-f26",
+  "f": "When does otitic barotrauma occur in flying?",
+  "a": "During descent",
+  "w": "Rising ambient pressure locks the tube if it fails to open; on ascent air escapes passively.",
+  "h": "Descent = tube locks.",
+  "r": "Dhingra 6th ed, pdf p.81",
+  "covers": [
+   "10-32"
+  ]
+ },
+ {
+  "id": "10-f27",
+  "f": "URTI, landing flight, sudden ear pain, blood and air bubbles behind an intact drum: diagnosis?",
+  "a": "Otitic barotrauma",
+  "w": "Haemorrhagic effusion behind an intact drum after flying is typical.",
+  "x": "Afebrile, so not AOM.",
+  "r": "Dhingra 6th ed, pdf p.81",
+  "covers": [
+   "10-33"
+  ]
+ }
+]

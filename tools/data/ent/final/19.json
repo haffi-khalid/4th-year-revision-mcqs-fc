@@ -1,0 +1,190 @@
+[
+ {
+  "cids": [
+   "C00296"
+  ],
+  "stem": "The recommended screening test for hearing in a neonate is:",
+  "options": {
+   "A": "Pure tone audiometry",
+   "B": "Otoacoustic emissions",
+   "C": "Behaviour observation audiometry",
+   "D": "Tympanometry"
+  },
+  "answer": "B",
+  "explanation": "Otoacoustic emissions are quick, objective and non-invasive, so they are used for universal neonatal hearing screening; babies who fail are retested and assessed with ABR. Behaviour observation audiometry is subjective and detects only severe loss.",
+  "key_note": "One paper copy marked C (Behaviour observation audiometry); correct is B: OAE is the standard objective neonatal screening test.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01910"
+  ],
+  "stem": "A 6-month-old child is brought by her mother to the ENT OPD for evaluation of hearing. Otoscopy is normal and a screening test is advised. Which of the following is the screening test in infants?",
+  "options": {
+   "A": "Auditory brainstem response",
+   "B": "Auditory steady-state response",
+   "C": "Otoacoustic emissions",
+   "D": "Pure tone audiometry",
+   "E": "Tympanometry"
+  },
+  "answer": "A",
+  "explanation": "Dhingra names both OAE and ABR as infant screening tests; ABR is objective, ear specific and is used both for screening and for definitive threshold assessment in infants. Pure tone audiometry needs a cooperative older child.",
+  "key_note": "Flawed question: OAE is also a recognised screening test (and the usual first neonatal screen); A is kept as the source key since ABR is used both for screening and confirmation.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00811"
+  ],
+  "stem": "A newborn baby failed the otoacoustic emission test during screening and was referred for auditory brainstem response testing. Otoacoustic emissions are produced by:",
+  "options": {
+   "A": "Inner hair cells",
+   "B": "Basilar membrane",
+   "C": "Auditory nerve",
+   "D": "Outer hair cells",
+   "E": "Utricle"
+  },
+  "answer": "D",
+  "explanation": "OAEs are low intensity sounds produced by the active contraction of outer hair cells and travel back through the ossicles and drum to the ear canal. They are absent when outer hair cells are damaged but normal in auditory neuropathy.",
+  "key_note": "Source asterisk was on A (inner hair cells), though its own note corrected it; correct is D: Dhingra states OAEs are produced by outer hair cells.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00925"
+  ],
+  "stem": "A 2-year-old boy is brought because he has failed to develop speech. Antenatal, perinatal and postnatal history is normal and motor milestones are normal. Pinna, external auditory canal and tympanic membranes are normal. Which one investigation would you carry out?",
+  "options": {
+   "A": "CT scan of middle and inner ear",
+   "B": "Tympanometry",
+   "C": "Brainstem evoked response audiometry",
+   "D": "Distraction test"
+  },
+  "answer": "C",
+  "explanation": "Delayed speech with normal ears suggests sensorineural deafness, and BERA gives an objective, ear-specific hearing threshold in a child who cannot cooperate with behavioural tests.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00698"
+  ],
+  "stem": "The treatment of choice in a hearing-impaired child with sensorineural hearing loss is:",
+  "options": {
+   "A": "Tympanoplasty",
+   "B": "Mastoidectomy",
+   "C": "A hearing aid",
+   "D": "Ossiculoplasty",
+   "E": "Vitamins"
+  },
+  "answer": "C",
+  "explanation": "Deaf children should be fitted with hearing aids as early as possible to use residual hearing for speech development. The surgical options treat conductive, not sensorineural, loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01904"
+  ],
+  "stem": "A 2-year-old child is diagnosed with bilateral severe sensorineural hearing loss. The first step in his habilitation is:",
+  "options": {
+   "A": "Speech therapy alone",
+   "B": "Cochlear implantation and speech therapy",
+   "C": "Sign language",
+   "D": "Hearing aids and speech therapy",
+   "E": "Implantable hearing aids"
+  },
+  "answer": "D",
+  "explanation": "Children with severe loss are first fitted with binaural hearing aids plus auditory and speech training; cochlear implantation is offered only if there is little or no benefit from hearing aids.",
+  "key_note": "One paper marked cochlear implantation and speech therapy; correct is hearing aids and speech therapy: Dhingra requires little or no benefit from hearing aids before implantation.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00521"
+  ],
+  "stem": "A 40-year-old busy businessman has developed marked hearing loss in both ears following a viral infection and did not improve with medical treatment. What is the best choice for communication?",
+  "options": {
+   "A": "Lip reading",
+   "B": "Hearing aids",
+   "C": "Sign language",
+   "D": "Cochlear implant",
+   "E": "Bone anchored hearing aid"
+  },
+  "answer": "B",
+  "explanation": "Acquired post-lingual sensorineural loss that persists after medical treatment is first rehabilitated with conventional hearing aids; cochlear implant is considered only if hearing aids give little benefit. A bone anchored aid is for conductive or single-sided loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00274",
+   "C00630",
+   "C00912"
+  ],
+  "stem": "A 2-year-old boy previously diagnosed with profound sensorineural hearing loss was prescribed hearing aids 3 months ago but has shown no improvement. What is the next line of management?",
+  "options": {
+   "A": "Cochlear implant",
+   "B": "Digital hearing aid",
+   "C": "Fenestration",
+   "D": "Mastoidectomy",
+   "E": "Stapes mobilisation"
+  },
+  "answer": "A",
+  "explanation": "Bilateral severe to profound sensorineural loss with little or no benefit from hearing aids is the core indication for cochlear implantation, done early to use the critical period for speech. Fenestration, stapes mobilisation and mastoidectomy treat conductive or infective disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00571",
+   "C00537"
+  ],
+  "stem": "A cochlear implant is indicated in hearing loss due to:",
+  "options": {
+   "A": "Bilateral CSOM",
+   "B": "Unilateral CSOM",
+   "C": "Bilateral profound sensorineural hearing loss",
+   "D": "Otosclerosis",
+   "E": "Otitis media with effusion"
+  },
+  "answer": "C",
+  "explanation": "A cochlear implant bypasses damaged hair cells and is used for bilateral severe to profound sensorineural loss. Conductive causes are managed by surgery or hearing aids.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01832"
+  ],
+  "stem": "In a patient with bilateral profound sensorineural hearing loss, the electrode of a cochlear implant directly stimulates which structure?",
+  "options": {
+   "A": "Outer hair cells",
+   "B": "Inner hair cells",
+   "C": "Spiral ganglion cells of the cochlear nerve",
+   "D": "Tympanic membrane",
+   "E": "Stapes footplate"
+  },
+  "answer": "C",
+  "explanation": "The electrode array lies in the scala tympani and stimulates the spiral ganglion cells directly, bypassing the damaged hair cells. That is why an intact cochlear nerve is needed.",
+  "key_note": "Options written by reviewer; not in the source paper. The recall list gave cochlear hair cells; Dhingra states the electrode stimulates the spiral ganglion cells.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02051"
+  ],
+  "stem": "A patient with single-sided deafness is being evaluated for a CROS (contralateral routing of signal) hearing aid. What is the primary requirement for the better ear?",
+  "options": {
+   "A": "It must have profound hearing loss",
+   "B": "It must have normal or near-normal hearing",
+   "C": "It must have a conductive loss only",
+   "D": "It must have retrocochlear pathology",
+   "E": "It must have mixed hearing loss"
+  },
+  "answer": "B",
+  "explanation": "A CROS aid picks up sound on the dead side and routes it to the opposite ear, so that ear must hear normally or near normally. If it also has loss, a BiCROS system is needed.",
+  "key_note": "",
+  "figure": ""
+ }
+]

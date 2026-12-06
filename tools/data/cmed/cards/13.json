@@ -1,0 +1,691 @@
+[
+ {
+  "id": "13-f1",
+  "f": "What is the main objective of an occupational health service?",
+  "a": "Promotion and maintenance of the highest degree of workers' physical, mental and social well-being",
+  "w": "This is the joint ILO/WHO definition; treatment and compensation are only tools.",
+  "covers": [
+   "13-1"
+  ],
+  "r": "Excel Community Medicine, pdf p.227"
+ },
+ {
+  "id": "13-f2",
+  "f": "In which year was the International Labour Organization formed?",
+  "a": "1919",
+  "w": "Founded under the Treaty of Versailles, before the UN and WHO.",
+  "covers": [
+   "13-2"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f3",
+  "f": "Which is NOT a standard category of occupational hazard: nutritional, chemical, ergonomic or psychosocial?",
+  "a": "Nutritional",
+  "w": "The categories are physical, chemical, biological, mechanical, ergonomic and psychosocial.",
+  "covers": [
+   "13-3"
+  ],
+  "r": "Excel Community Medicine, pdf p.235"
+ },
+ {
+  "id": "13-f4",
+  "f": "What is the commonest physical hazard in industry?",
+  "a": "Heat",
+  "w": "Causes heat stroke, exhaustion and cramps; noise is important but heat is commonest.",
+  "covers": [
+   "13-4"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f5",
+  "f": "Cement worker with dermatitis: which type of hazard?",
+  "a": "Chemical hazard",
+  "w": "Alkaline lime and hexavalent chromium in cement cause contact dermatitis.",
+  "covers": [
+   "13-5"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f6",
+  "f": "What is the science of designing equipment and workplace to suit the worker called?",
+  "a": "Ergonomics",
+  "w": "Greek ergon (work) and nomos (law).",
+  "covers": [
+   "13-6",
+   "13-8"
+  ],
+  "r": "Excel Community Medicine, pdf p.227"
+ },
+ {
+  "id": "13-f7",
+  "f": "Ergonomics is best summarised as what?",
+  "a": "Fitting the job to the worker",
+  "w": "Fitting the worker to the job is the opposite.",
+  "covers": [
+   "13-7"
+  ],
+  "r": "Excel Community Medicine, pdf p.227"
+ },
+ {
+  "id": "13-f8",
+  "f": "What is a benefit of ergonomics for output?",
+  "a": "Increases worker output and efficiency",
+  "w": "By fitting job to worker, efficiency rises and accidents fall.",
+  "covers": [
+   "13-9"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f9",
+  "f": "What is the primary purpose of pre-placement medical examination?",
+  "a": "Placing the worker in a job suited to his physical and mental capacity",
+  "w": "Right man in the right job.",
+  "covers": [
+   "13-10"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f10",
+  "f": "How often should periodic examination of workers be done?",
+  "a": "Depending on the type of exposure",
+  "w": "Frequency is set by the nature and severity of the hazard.",
+  "covers": [
+   "13-11"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f11",
+  "f": "How often should workers handling irritant chemicals such as dichromates be examined?",
+  "a": "Twice a year",
+  "w": "They need more frequent checks than the routine annual one.",
+  "covers": [
+   "13-12"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f12",
+  "f": "Athlete after marathon: temperature 107-110 F, delirium, dry hot skin. Diagnosis?",
+  "a": "Heat stroke",
+  "w": "Failure of heat regulation with hot dry skin.",
+  "h": "Stroke = skin dry.",
+  "covers": [
+   "13-13"
+  ],
+  "r": "Excel Community Medicine, pdf p.211"
+ },
+ {
+  "id": "13-f13",
+  "f": "Brick kiln worker: unconscious, hypotensive, sweating, temperature 98.6 F. Diagnosis?",
+  "a": "Heat exhaustion",
+  "w": "Circulatory failure from salt and water loss; temperature is normal.",
+  "x": "Not heat stroke because skin is wet and temperature normal.",
+  "covers": [
+   "13-14"
+  ],
+  "r": "Excel Community Medicine, pdf p.211"
+ },
+ {
+  "id": "13-f14",
+  "f": "Which heat illness threatens traffic police and street vendors in summer?",
+  "a": "Heat stroke",
+  "w": "Outdoor workers in direct sun are at greatest risk.",
+  "covers": [
+   "13-15"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f15",
+  "f": "Noise above which level causes permanent hearing loss on repeated exposure?",
+  "a": "About 100 dB",
+  "w": "Auditory fatigue starts around 90 dB and is temporary.",
+  "covers": [
+   "13-16"
+  ],
+  "r": "Excel Community Medicine, pdf p.209"
+ },
+ {
+  "id": "13-f16",
+  "f": "Bilateral hearing loss with a notch at 4000 Hz in a press worker: cause?",
+  "a": "Noise-induced hearing loss",
+  "w": "Chronic noise causes a 4000 Hz sensorineural dip.",
+  "covers": [
+   "13-17"
+  ],
+  "r": "Excel Community Medicine, pdf p.209"
+ },
+ {
+  "id": "13-f17",
+  "f": "Printing press noise at 100 dB: what advice?",
+  "a": "Regular use of ear plugs or muffs",
+  "w": "100 dB is above the safe limit of about 85 dB.",
+  "covers": [
+   "13-18"
+  ],
+  "r": "Excel Community Medicine, pdf p.209"
+ },
+ {
+  "id": "13-f18",
+  "f": "Why does 70 dB noise cause sleep disturbance and irritability?",
+  "a": "Extra-auditory effect via the autonomic nervous system",
+  "w": "70 dB does not damage hearing but has non-auditory effects.",
+  "covers": [
+   "13-19"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f19",
+  "f": "Caisson disease (decompression sickness) occurs in which workers?",
+  "a": "Deep-sea divers and compressed air workers",
+  "w": "Nitrogen bubbles form after rapid decompression.",
+  "covers": [
+   "13-20"
+  ],
+  "r": "Excel Community Medicine, pdf p.211"
+ },
+ {
+  "id": "13-f20",
+  "f": "Glass blower with posterior cortical lens opacities: cause?",
+  "a": "Infrared radiation",
+  "w": "Heat cataract; ultraviolet causes photokeratitis.",
+  "covers": [
+   "13-21"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f21",
+  "f": "Which condition is a pneumoconiosis: anthracosis or farmer's lung?",
+  "a": "Anthracosis",
+  "w": "Pneumoconiosis is irreversible fibrosis from inhaled dust (silicosis, anthracosis, asbestosis, bagassosis, byssinosis).",
+  "covers": [
+   "13-22"
+  ],
+  "r": "Excel Community Medicine, pdf p.228"
+ },
+ {
+  "id": "13-f22",
+  "f": "Which is NOT an organic dust: asbestos, cane fibre, cotton or grain?",
+  "a": "Asbestos",
+  "w": "Asbestos, silica, coal and iron are inorganic mineral dusts.",
+  "covers": [
+   "13-23"
+  ],
+  "r": "Excel Community Medicine, pdf p.228"
+ },
+ {
+  "id": "13-f23",
+  "f": "Which factor is most important in development of pneumoconiosis?",
+  "a": "Size of the dust particle",
+  "w": "Only small respirable particles reach the alveoli.",
+  "covers": [
+   "13-24"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f24",
+  "f": "Which dust particle size is most dangerous to inhale?",
+  "a": "0.5 to 3 microns",
+  "w": "These settle in alveoli and cause fibrosis.",
+  "covers": [
+   "13-25"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f25",
+  "f": "What is the size of respirable dust?",
+  "a": "Less than 5 microns",
+  "w": "Most dangerous within that range is 0.5 to 3 microns.",
+  "covers": [
+   "13-26"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f26",
+  "f": "Stone cutting, rock drilling and sand blasting cause which lung disease?",
+  "a": "Silicosis",
+  "w": "Free crystalline silica is the most fibrogenic dust.",
+  "covers": [
+   "13-27",
+   "13-28"
+  ],
+  "r": "Excel Community Medicine, pdf p.228"
+ },
+ {
+  "id": "13-f27",
+  "f": "Chest X-ray with snow storm appearance in a dust worker: diagnosis?",
+  "a": "Silicosis",
+  "w": "Dense nodular opacities scattered in the lungs.",
+  "covers": [
+   "13-29"
+  ],
+  "r": "Excel Community Medicine, pdf p.228"
+ },
+ {
+  "id": "13-f28",
+  "f": "Egg-shell calcification of hilar nodes: which disease?",
+  "a": "Silicosis",
+  "w": "Distinctive though not universal.",
+  "covers": [
+   "13-30"
+  ],
+  "r": "Excel Community Medicine, pdf p.228"
+ },
+ {
+  "id": "13-f29",
+  "f": "Which pneumoconiosis predisposes strongly to tuberculosis?",
+  "a": "Silicosis (silicotuberculosis)",
+  "w": "Silica damages alveolar macrophages.",
+  "covers": [
+   "13-31",
+   "13-32"
+  ],
+  "r": "Excel Community Medicine, pdf p.228"
+ },
+ {
+  "id": "13-f30",
+  "f": "Which occupational hazard should be avoided by workers with healed or active TB?",
+  "a": "Silica exposure",
+  "w": "It raises TB risk and causes reactivation.",
+  "covers": [
+   "13-33"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f31",
+  "f": "Most important control measure for silicosis in a glass factory?",
+  "a": "Rigorous dust control at source",
+  "w": "Silicosis is irreversible and progressive; use wet methods, enclosure and exhaust.",
+  "covers": [
+   "13-34"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f32",
+  "f": "Coal mine worker for 18 years with diffuse nodular opacities: diagnosis?",
+  "a": "Anthracosis (coal workers' pneumoconiosis)",
+  "w": "Caused by coal dust.",
+  "covers": [
+   "13-35"
+  ],
+  "r": "Excel Community Medicine, pdf p.229"
+ },
+ {
+  "id": "13-f33",
+  "f": "Ground glass appearance with honeycombing in lower zones in a gasket and brake lining worker: diagnosis?",
+  "a": "Asbestosis",
+  "w": "Brake linings contain asbestos.",
+  "covers": [
+   "13-36"
+  ],
+  "r": "Excel Community Medicine, pdf p.230"
+ },
+ {
+  "id": "13-f34",
+  "f": "Asbestos exposure leads to which cancer of the pleura?",
+  "a": "Mesothelioma",
+  "w": "Long latency; blue asbestos (crocidolite) is most potent.",
+  "x": "Bronchogenic carcinoma arises in the lung, not the pleura.",
+  "covers": [
+   "13-37",
+   "13-38"
+  ],
+  "r": "Excel Community Medicine, pdf p.230"
+ },
+ {
+  "id": "13-f35",
+  "f": "Cotton dust inhalation causes which disease?",
+  "a": "Byssinosis",
+  "w": "Also flax and hemp.",
+  "covers": [
+   "13-39"
+  ],
+  "r": "Excel Community Medicine, pdf p.230"
+ },
+ {
+  "id": "13-f36",
+  "f": "Chest tightness worst on Monday in a cotton mill worker: diagnosis?",
+  "a": "Byssinosis",
+  "w": "Monday fever from endotoxin in cotton dust.",
+  "covers": [
+   "13-40"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f37",
+  "f": "Mouldy sugarcane bagasse causes which disease?",
+  "a": "Bagassosis",
+  "w": "Hypersensitivity pneumonitis due to Thermoactinomyces sacchari.",
+  "covers": [
+   "13-41"
+  ],
+  "r": "Excel Community Medicine, pdf p.230"
+ },
+ {
+  "id": "13-f38",
+  "f": "Grain market labourer with repeated chest infections and fibrosis: diagnosis?",
+  "a": "Farmer's lung",
+  "w": "Mouldy hay or grain dust.",
+  "covers": [
+   "13-42"
+  ],
+  "r": "Excel Community Medicine, pdf p.231"
+ },
+ {
+  "id": "13-f39",
+  "f": "Which organism causes farmer's lung?",
+  "a": "Micropolyspora faeni (thermophilic actinomycete)",
+  "w": "Grows in damp hay and grain.",
+  "covers": [
+   "13-43"
+  ],
+  "r": "Excel Community Medicine, pdf p.231"
+ },
+ {
+  "id": "13-f40",
+  "f": "Silo filler's disease is caused by inhalation of what?",
+  "a": "Oxides of nitrogen (NO2)",
+  "w": "Fermenting fodder releases it; causes acute pulmonary oedema.",
+  "covers": [
+   "13-44"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f41",
+  "f": "Welders and iron workers get which pneumoconiosis?",
+  "a": "Siderosis",
+  "w": "Iron oxide dust; relatively benign.",
+  "covers": [
+   "13-45"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f42",
+  "f": "Battery worker with anorexia and abdominal colic: which poisoning?",
+  "a": "Lead poisoning",
+  "w": "Battery manufacture is a classic source.",
+  "covers": [
+   "13-46"
+  ],
+  "r": "Excel Community Medicine, pdf p.234"
+ },
+ {
+  "id": "13-f43",
+  "f": "Blood lead level above which plumbism develops?",
+  "a": "70 ug/100 ml",
+  "w": "Average blood lead is about 25 ug/100 ml.",
+  "covers": [
+   "13-47"
+  ],
+  "r": "Excel Community Medicine, pdf p.234"
+ },
+ {
+  "id": "13-f44",
+  "f": "Best screening test for lead workers?",
+  "a": "Urinary coproporphyrin",
+  "w": "Lead blocks haem synthesis.",
+  "x": "Blood lead is the most reliable but not the simple screen.",
+  "covers": [
+   "13-48"
+  ],
+  "r": "Excel Community Medicine, pdf p.235"
+ },
+ {
+  "id": "13-f45",
+  "f": "Maximum permissible lead in workroom air?",
+  "a": "2.0 mg per 10 cubic metres of air",
+  "w": "Equals 0.2 mg per cubic metre.",
+  "covers": [
+   "13-49"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f46",
+  "f": "Fluorescent tube worker with irritability, tremor and gingivostomatitis: diagnosis?",
+  "a": "Chronic mercury poisoning (Mad Hatter's disease)",
+  "w": "Erethism, tremor and gingivitis.",
+  "covers": [
+   "13-50"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f47",
+  "f": "Mee's lines on the nails with neuropathy: which poisoning?",
+  "a": "Arsenic",
+  "w": "White transverse nail bands.",
+  "covers": [
+   "13-51"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f48",
+  "f": "Painless punched-out ulcers on knuckles and nasal septum in a chrome plater?",
+  "a": "Chrome ulcers",
+  "w": "Hexavalent chromium; also lung carcinogen.",
+  "covers": [
+   "13-52"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f49",
+  "f": "Which substitution is wrong: zinc or iron paints replacing lead paints, or the reverse?",
+  "a": "Lead paints replacing zinc or iron paints is wrong",
+  "w": "Substitution replaces the toxic agent by a safer one.",
+  "covers": [
+   "13-53"
+  ],
+  "r": "Excel Community Medicine, pdf p.233"
+ },
+ {
+  "id": "13-f50",
+  "f": "Benzene exposure carries highest risk of which condition?",
+  "a": "Aplastic anaemia",
+  "w": "Bone marrow poison; later leukaemia.",
+  "covers": [
+   "13-54"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f51",
+  "f": "Dry cleaning and laundry workers are endangered by what?",
+  "a": "Benzene compounds (organic solvents)",
+  "w": "They affect marrow, liver and nerves.",
+  "covers": [
+   "13-55"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f52",
+  "f": "Pesticide on skin with fasciculations, salivation and pinpoint pupils: which poisoning?",
+  "a": "Organophosphate",
+  "w": "Inhibits acetylcholinesterase; treat with atropine and pralidoxime.",
+  "covers": [
+   "13-56"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f53",
+  "f": "Garlic odour on breath, shock and metabolic acidosis without cholinergic signs: which poison?",
+  "a": "Aluminium phosphide",
+  "w": "Releases phosphine gas.",
+  "covers": [
+   "13-57"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f54",
+  "f": "Labourer collapses and dies in a sewage tank: likely cause?",
+  "a": "Hydrogen sulphide",
+  "w": "Sewer gas, a rapid chemical asphyxiant.",
+  "covers": [
+   "13-58"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f55",
+  "f": "Which occupational cancer is most frequent per Park and the reference book?",
+  "a": "Skin cancer",
+  "w": "From tar, pitch, soot, oils and arsenic. WHO data now show lung cancer leading.",
+  "covers": [
+   "13-59"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f56",
+  "f": "Rubber industry workers are at higher risk of cancer of which site?",
+  "a": "Bladder",
+  "w": "Aromatic amines such as beta-naphthylamine.",
+  "covers": [
+   "13-60"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f57",
+  "f": "Farmer with rash in finger webs in damp conditions: diagnosis?",
+  "a": "Contact dermatitis",
+  "w": "Commonest occupational skin disease.",
+  "covers": [
+   "13-61"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f58",
+  "f": "Data entry operator with night tingling of 3.5 fingers and positive Tinel: diagnosis?",
+  "a": "Carpal tunnel syndrome",
+  "w": "Median nerve compression at wrist.",
+  "covers": [
+   "13-62"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f59",
+  "f": "What is weaver's bottom?",
+  "a": "Ischial bursitis",
+  "w": "From prolonged sitting on hard benches.",
+  "covers": [
+   "13-63"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f60",
+  "f": "Which disease is notifiable under the Factories Act: lead poisoning or scurvy?",
+  "a": "Lead poisoning",
+  "w": "Others include silicosis, asbestosis and anthrax.",
+  "covers": [
+   "13-64"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f61",
+  "f": "How many diseases are notifiable under the Mines Act?",
+  "a": "8",
+  "w": "Includes silicosis, pneumoconiosis and asbestosis.",
+  "covers": [
+   "13-65"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f62",
+  "f": "When does a premises count as a factory under the Factories Act?",
+  "a": "10 or more workers with power, or 20 or more without power",
+  "w": "18 workers using power machinery qualify.",
+  "covers": [
+   "13-66"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f63",
+  "f": "Factories Act: minimum age for child employment?",
+  "a": "14 years",
+  "w": "Those below 18 are adolescents with restricted hours.",
+  "covers": [
+   "13-67"
+  ],
+  "r": "Excel Community Medicine, pdf p.233"
+ },
+ {
+  "id": "13-f64",
+  "f": "ILO maximum weekly working hours for factory workers?",
+  "a": "48 hours",
+  "w": "8 hours a day with one day off.",
+  "covers": [
+   "13-68"
+  ],
+  "r": "Excel Community Medicine, pdf p.233"
+ },
+ {
+  "id": "13-f65",
+  "f": "Maternity leave entitlement for a woman worker?",
+  "a": "12 weeks (6 before and 6 after delivery)",
+  "w": "Under the Maternity Benefit Ordinance.",
+  "covers": [
+   "13-69"
+  ],
+  "r": "Excel Community Medicine, pdf p.234",
+  "c": "Excel's PESSI section gives 120 days maternity leave at 75% pay; the exam key follows the 12 week (6 plus 6) Maternity Benefit Ordinance figure."
+ },
+ {
+  "id": "13-f66",
+  "f": "How much paid leave does a widowed woman worker get?",
+  "a": "About 4 months (iddat leave)",
+  "w": "The Islamic waiting period.",
+  "covers": [
+   "13-70"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f67",
+  "f": "When is risk of physical injury to a labourer highest in a shift?",
+  "a": "At the end of the shift",
+  "w": "Fatigue builds up.",
+  "covers": [
+   "13-71"
+  ],
+  "r": ""
+ },
+ {
+  "id": "13-f68",
+  "f": "What causes anthracosis, and what causes woolsorter's disease?",
+  "a": "Anthracosis is coal dust; woolsorter's disease is inhaled anthrax spores",
+  "w": "Anthracosis is not anthrax.",
+  "covers": [
+   "13-72"
+  ],
+  "r": ""
+ }
+]

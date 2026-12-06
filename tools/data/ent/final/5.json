@@ -1,0 +1,570 @@
+[
+ {
+  "cids": [
+   "C00008"
+  ],
+  "stem": "A 45-year-old woman presents to the ENT OPD with decreased hearing. Bone conduction threshold is normal and air conduction threshold is raised. Which area is affected by the disease?",
+  "options": {
+   "A": "Auricle",
+   "B": "Auditory nerve",
+   "C": "Cochlea",
+   "D": "Middle ear",
+   "E": "Vestibule"
+  },
+  "answer": "D",
+  "explanation": "Normal bone conduction with raised air conduction thresholds means an air-bone gap, i.e. conductive hearing loss, whose commonest site is the middle ear. Cochlea and auditory nerve lesions raise bone conduction thresholds too.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00901"
+  ],
+  "stem": "Which of the following statements is true regarding conductive hearing loss?",
+  "options": {
+   "A": "Patient speaks loudly and asks others to speak in a low tone",
+   "B": "Audiometry shows an air-bone gap",
+   "C": "Rinne test is positive",
+   "D": "Weber test is lateralised to the normal ear",
+   "E": "Lesion lies between the cochlea and the cerebral cortex"
+  },
+  "answer": "B",
+  "explanation": "Conductive loss shows normal bone conduction with raised air conduction thresholds, giving an air-bone gap. These patients speak softly, Rinne is negative and Weber goes to the affected ear.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00781"
+  ],
+  "stem": "Which of the following is a cause of conductive hearing loss?",
+  "options": {
+   "A": "Meatal atresia",
+   "B": "Wax in the ear",
+   "C": "Otitis media with effusion",
+   "D": "All of the above"
+  },
+  "answer": "D",
+  "explanation": "Any lesion from the external canal up to the stapediovestibular joint causes conductive loss, so atresia, wax and middle ear effusion all qualify.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00918"
+  ],
+  "stem": "Which of the following conditions causes the maximum hearing loss?",
+  "options": {
+   "A": "Ossicular disruption with intact tympanic membrane",
+   "B": "Disruption of malleus and incus as well as tympanic membrane",
+   "C": "Partial fixation of the stapes footplate",
+   "D": "Otitis media with effusion",
+   "E": "Tympanosclerosis"
+  },
+  "answer": "A",
+  "explanation": "Ossicular interruption behind an intact drum gives the largest conductive loss (about 54 dB, Dhingra): the drum blocks sound from reaching the windows directly while the broken chain cannot transmit it. With a coexisting perforation, sound reaches the oval window directly through the hole, so the loss is smaller.",
+  "key_note": "Source key marked B (disruption with perforation); correct is A: Dhingra gives 54 dB for ossicular interruption with an intact drum, the maximum conductive loss.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00812"
+  ],
+  "stem": "A 40-year-old man presents with hearing impairment. His pure tone audiogram shows decreased bone conduction. Decreased bone conduction on an audiogram indicates:",
+  "options": {
+   "A": "Glue ear",
+   "B": "Damage to the cochlea",
+   "C": "Tympanic membrane perforation",
+   "D": "Ossicular dislocation",
+   "E": "Ossicular fixation"
+  },
+  "answer": "B",
+  "explanation": "Bone conduction bypasses the middle ear and tests the cochlea and nerve directly, so a fall in bone conduction means sensorineural (cochlear) damage. All the other options are conductive and leave bone conduction normal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00606"
+  ],
+  "stem": "An audiogram shows hearing loss in both air and bone conduction with no air-bone gap. All of the following are causes EXCEPT:",
+  "options": {
+   "A": "Ototoxic drugs",
+   "B": "TORCH infections",
+   "C": "Noise",
+   "D": "Otosclerosis",
+   "E": "Meniere's disease"
+  },
+  "answer": "D",
+  "explanation": "Equal air and bone conduction loss with no gap is sensorineural loss. Ototoxicity, TORCH infections, noise and Meniere's disease are all sensorineural, while stapedial otosclerosis typically causes conductive loss with an air-bone gap.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00629",
+   "C00806"
+  ],
+  "stem": "A 75-year-old retired pilot presents with hearing impairment. Which of the following is a cause of sensorineural hearing loss?",
+  "options": {
+   "A": "Presbycusis",
+   "B": "Tympanosclerosis",
+   "C": "Otosclerosis",
+   "D": "Longitudinal fracture of the temporal bone",
+   "E": "Cholesteatoma"
+  },
+  "answer": "A",
+  "explanation": "Presbycusis is age-related degeneration of the cochlea and its neural pathway and is sensorineural. Tympanosclerosis, stapedial otosclerosis, longitudinal temporal bone fracture and cholesteatoma all cause conductive loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00766"
+  ],
+  "stem": "The tympanic membrane is normal in appearance in all of the following EXCEPT:",
+  "options": {
+   "A": "Presbycusis",
+   "B": "Otosclerosis",
+   "C": "Secretory otitis media",
+   "D": "Meniere's disease"
+  },
+  "answer": "C",
+  "explanation": "In secretory otitis media the drum is dull, retracted or bulging with fluid level or bubbles behind it. Presbycusis, otosclerosis and Meniere's disease classically have a normal looking drum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00822"
+  ],
+  "stem": "The tympanic membrane will be normal in all of the following EXCEPT:",
+  "options": {
+   "A": "Presbycusis",
+   "B": "Otosclerosis",
+   "C": "Acute suppurative otitis media",
+   "D": "Meniere's disease"
+  },
+  "answer": "C",
+  "explanation": "Acute suppurative otitis media gives a congested, red and later bulging drum. Presbycusis, otosclerosis and Meniere's disease leave the tympanic membrane normal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00443"
+  ],
+  "stem": "A young patient has conductive hearing loss. Which bone can be replaced by a prosthesis to improve his hearing?",
+  "options": {
+   "A": "Incus",
+   "B": "Malleus",
+   "C": "Pyramid",
+   "D": "Stapes",
+   "E": "Cochleariform process"
+  },
+  "answer": "D",
+  "explanation": "In stapedectomy for otosclerosis the fixed stapes is removed and replaced with a piston prosthesis. The pyramid and cochleariform process are bony landmarks, not ossicles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00696"
+  ],
+  "stem": "The most common cause of congenital hearing loss in Pakistan is:",
+  "options": {
+   "A": "Ototoxic drugs during pregnancy",
+   "B": "Consanguinity",
+   "C": "Ossicular fixation",
+   "D": "Microtia",
+   "E": "CSOM"
+  },
+  "answer": "B",
+  "explanation": "Cousin marriage is common in Pakistan and greatly raises the risk of autosomal recessive genetic deafness, the leading cause of congenital hearing loss. CSOM is acquired, not congenital.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00055"
+  ],
+  "stem": "A young woman gave birth to a baby with cataract and deafness. Which vaccine did she miss?",
+  "options": {
+   "A": "BCG",
+   "B": "DPT",
+   "C": "Influenza",
+   "D": "Rubella",
+   "E": "Covid"
+  },
+  "answer": "D",
+  "explanation": "Maternal rubella in the first trimester causes congenital rubella syndrome: sensorineural deafness, cataract and congenital heart disease. Rubella vaccination before pregnancy prevents it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00763"
+  ],
+  "stem": "The syndrome of sensorineural hearing loss associated with hereditary nephritis is called:",
+  "options": {
+   "A": "Alport syndrome",
+   "B": "Fabry syndrome",
+   "C": "Nail patella syndrome",
+   "D": "Edwards syndrome",
+   "E": "Down syndrome"
+  },
+  "answer": "A",
+  "explanation": "Alport syndrome is a hereditary type IV collagen defect causing progressive glomerulonephritis with bilateral sensorineural hearing loss and eye changes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02038"
+  ],
+  "stem": "A 35-year-old woman presents with sensorineural hearing loss. Her audiogram shows a cookie-bite pattern (mid-frequency loss). This pattern is most characteristically associated with:",
+  "options": {
+   "A": "Presbycusis",
+   "B": "Noise-induced hearing loss",
+   "C": "Hereditary (genetic) hearing loss",
+   "D": "Meniere's disease",
+   "E": "Vestibular schwannoma"
+  },
+  "answer": "C",
+  "explanation": "A U-shaped (cookie-bite) audiogram with mid-frequency loss is typical of hereditary genetic hearing loss. Presbycusis and noise give high frequency loss, while early Meniere's gives low frequency loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00068",
+   "C00458"
+  ],
+  "stem": "An 8-year-old child developed painful swelling in the parotid area with fever, which settled with supportive treatment. A few weeks later he was found to have sensorineural deafness in that ear. Which virus is responsible?",
+  "options": {
+   "A": "Corona",
+   "B": "Mumps",
+   "C": "Common cold",
+   "D": "Polio",
+   "E": "Influenza"
+  },
+  "answer": "B",
+  "explanation": "Mumps is the commonest viral cause of acquired unilateral sensorineural deafness in children, through viral labyrinthitis. The parotitis is the clue.",
+  "key_note": "One paper copy had a handwritten mark read as E (Influenza); correct is B: mumps labyrinthitis causes sensorineural deafness after parotitis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01863"
+  ],
+  "stem": "A 30-year-old had trauma to the right ear 1 week ago and now complains of decreased hearing on the right. Otoscopy shows a normal looking tympanic membrane and the audiogram shows moderate conductive hearing loss. Which tympanogram curve will be obtained?",
+  "options": {
+   "A": "A",
+   "B": "Ad",
+   "C": "As",
+   "D": "B",
+   "E": "C"
+  },
+  "answer": "B",
+  "explanation": "Trauma with an intact drum and conductive loss suggests ossicular discontinuity, which removes stiffness from the system and gives a high compliance Ad (deep) curve. As (shallow, stiff) is seen in otosclerosis.",
+  "key_note": "Both source papers marked C (As); correct is B: Dhingra lists type Ad for ossicular discontinuity, As for otosclerosis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00904"
+  ],
+  "stem": "A boy was hit by a car and fell on the ground. He comes to the ENT OPD with difficulty in hearing and tinnitus. The likely cause is:",
+  "options": {
+   "A": "Tympanic membrane perforation",
+   "B": "BPPV",
+   "C": "Vestibular neuronitis",
+   "D": "Fracture of petrous temporal bone",
+   "E": "Otosclerosis"
+  },
+  "answer": "D",
+  "explanation": "Hearing loss with tinnitus after head injury suggests a petrous temporal bone fracture, which may injure the middle ear or the labyrinth.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00459"
+  ],
+  "stem": "A young boy was involved in a road traffic accident. He developed vertigo when he tried to move about. On examination he had a blue ear drum. An audiogram two weeks later confirmed sensorineural hearing loss. The likely diagnosis is:",
+  "options": {
+   "A": "Transverse fracture of temporal bone",
+   "B": "Longitudinal fracture of temporal bone",
+   "C": "Ossicular chain disruption",
+   "D": "Disruption of spiral ganglion",
+   "E": "Neuropraxia"
+  },
+  "answer": "A",
+  "explanation": "Transverse fractures cross the labyrinth, causing sensorineural loss and vertigo, with haemotympanum (blue drum) behind an intact membrane. Longitudinal fractures cause conductive loss and usually no vertigo.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00602"
+  ],
+  "stem": "A 30-year-old man has sustained head trauma. Post-traumatic profound hearing loss occurs in:",
+  "options": {
+   "A": "Longitudinal fracture of temporal bone",
+   "B": "Le Fort III fracture",
+   "C": "Rupture of tympanic membrane",
+   "D": "Transverse fracture of temporal bone",
+   "E": "Fracture of squamous temporal bone"
+  },
+  "answer": "D",
+  "explanation": "Transverse fracture, usually from an occipital blow, runs through the otic capsule and destroys the cochlea, causing profound sensorineural loss and often immediate facial palsy. Longitudinal fracture causes mainly conductive loss.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00297"
+  ],
+  "stem": "The following drug causes irreversible ototoxicity:",
+  "options": {
+   "A": "Aspirin",
+   "B": "Erythromycin",
+   "C": "Vancomycin",
+   "D": "Amikacin"
+  },
+  "answer": "D",
+  "explanation": "Aminoglycosides such as amikacin destroy cochlear outer hair cells and the damage is usually permanent. Salicylate and erythromycin ototoxicity are reversible on stopping the drug.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00619"
+  ],
+  "stem": "All of the following are ototoxic drugs EXCEPT:",
+  "options": {
+   "A": "Kanamycin",
+   "B": "Streptomycin",
+   "C": "Gentamicin",
+   "D": "Neomycin",
+   "E": "Metronidazole"
+  },
+  "answer": "E",
+  "explanation": "Kanamycin, streptomycin and gentamicin are aminoglycosides, a classic ototoxic group. Metronidazole is not ototoxic.",
+  "key_note": "Source option D was Ampicillin, which is also not ototoxic; reviewer replaced it with Neomycin so only metronidazole (E, the source key) is correct.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00778"
+  ],
+  "stem": "All of the following drugs are ototoxic EXCEPT:",
+  "options": {
+   "A": "Chloroquine",
+   "B": "Cisplatin",
+   "C": "Clotrimazole",
+   "D": "Furosemide"
+  },
+  "answer": "C",
+  "explanation": "Chloroquine, cisplatin and loop diuretics such as furosemide are listed ototoxic drugs. Clotrimazole is a topical antifungal and is not ototoxic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00756",
+   "C00903"
+  ],
+  "stem": "Choose the ototoxic drug from the following:",
+  "options": {
+   "A": "Cephradine",
+   "B": "Cefixime",
+   "C": "Sulphonamides",
+   "D": "Cetirizine",
+   "E": "Streptomycin"
+  },
+  "answer": "E",
+  "explanation": "Streptomycin, an aminoglycoside, is mainly vestibulotoxic and also damages the cochlea. Cephalosporins and cetirizine are not ototoxic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00022",
+   "C01836"
+  ],
+  "stem": "A 40-year-old patient on furosemide for kidney disease presents with decreased hearing. Otoscopy is normal and ototoxicity is suspected. Which frequencies are likely to be affected first?",
+  "options": {
+   "A": "250-500 Hz",
+   "B": "500-1000 Hz",
+   "C": "1500-2000 Hz",
+   "D": "2500-3500 Hz",
+   "E": "4000-5000 Hz"
+  },
+  "answer": "E",
+  "explanation": "Ototoxic drugs damage the outer hair cells of the basal turn first, so loss begins at high frequencies and spreads to lower ones with continued exposure.",
+  "key_note": "One recall list gave 1000-2000 Hz; correct is high frequency (E): ototoxic hearing loss starts in the high frequencies.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00471",
+   "C00625"
+  ],
+  "stem": "A young woman complains of ringing in the ears for some months. She has CSOM, for which she has been using gentamicin ear drops. What is the most probable cause?",
+  "options": {
+   "A": "BPPV",
+   "B": "Ototoxicity",
+   "C": "Salicylate level",
+   "D": "Complication of cholesteatoma",
+   "E": "Fracture of petrous temporal bone"
+  },
+  "answer": "B",
+  "explanation": "Gentamicin is an aminoglycoside and can reach the inner ear through a perforation via the round window, causing tinnitus and sensorineural loss. Topical aminoglycosides should be used with care in perforated ears.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00566"
+  ],
+  "stem": "A young villager has been receiving treatment for pulmonary tuberculosis for the last 7 months. Now he complains of deafness and tinnitus. What is the probable cause?",
+  "options": {
+   "A": "Tuberculosis of the ear",
+   "B": "Acoustic neuroma",
+   "C": "Ototoxicity",
+   "D": "CSOM",
+   "E": "Otosclerosis"
+  },
+  "answer": "C",
+  "explanation": "Streptomycin, used in antituberculous therapy, is an aminoglycoside that causes ototoxicity with tinnitus, hearing loss and vestibular damage.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00798",
+   "C00917"
+  ],
+  "stem": "A 45-year-old man receiving chemotherapy for bladder cancer develops tinnitus and hearing loss. Which chemotherapeutic agent is responsible?",
+  "options": {
+   "A": "Methotrexate",
+   "B": "Cyclophosphamide",
+   "C": "Cisplatin",
+   "D": "5-FU",
+   "E": "Dacarbazine"
+  },
+  "answer": "C",
+  "explanation": "Cisplatin damages the outer hair cells of the cochlea, causing dose-related, usually permanent high frequency sensorineural loss and tinnitus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00061",
+   "C00326"
+  ],
+  "stem": "To prevent permanent hearing damage from prolonged exposure, noise level should be kept below which level?",
+  "options": {
+   "A": "40 dB",
+   "B": "70 dB",
+   "C": "85 dB",
+   "D": "100 dB",
+   "E": "120 dB"
+  },
+  "answer": "C",
+  "explanation": "Dhingra advises ear protectors and annual audiograms wherever noise exceeds 85 dB(A); 90 dB(A) for 8 hours a day, 5 days a week, is quoted as the maximum safe industrial limit. Of the options, 85 dB is the threshold above which prolonged exposure damages hearing.",
+  "key_note": "One paper copy also highlighted D (100 dB); correct is C (85 dB), the level above which hearing protection is required.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00787"
+  ],
+  "stem": "In noise induced hearing loss, maximum hearing loss is at which frequency?",
+  "options": {
+   "A": "8000-10000 Hz",
+   "B": "1000-2000 Hz",
+   "C": "6000 Hz",
+   "D": "4000 Hz (the 3000-6000 Hz region)",
+   "E": "250-500 Hz"
+  },
+  "answer": "D",
+  "explanation": "Dhingra: the audiogram in noise induced hearing loss shows a typical notch at 4 kHz in both air and bone conduction, usually symmetrical on both sides.",
+  "key_note": "Source key marked B (2000-4000 Hz); the source ranges overlapped at 4000 Hz, so the reviewer reworded B and D. Correct is D: Dhingra places the notch at 4 kHz.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00182",
+   "C00358"
+  ],
+  "stem": "A 40-year-old factory worker presents with progressively decreasing hearing in both ears for the last 3 years. Pure tone audiometry shows bilateral sensorineural hearing loss with a dip in air and bone conduction at 4 kHz. This type of graph is typically seen in:",
+  "options": {
+   "A": "Acoustic tumour",
+   "B": "Meniere's disease",
+   "C": "Noise trauma",
+   "D": "Otosclerosis",
+   "E": "Presbycusis"
+  },
+  "answer": "C",
+  "explanation": "A bilateral symmetrical notch at 4 kHz in both air and bone conduction is the hallmark of chronic noise induced hearing loss. Presbycusis gives a sloping high frequency loss without a notch.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00180"
+  ],
+  "stem": "A 65-year-old patient presents with progressively decreasing hearing in both ears for 5 years. He often asks others to repeat what they say and complains that he can hear the sound but cannot understand what is being said. The most appropriate investigation is:",
+  "options": {
+   "A": "Bekesy audiometry",
+   "B": "Brainstem evoked response audiometry",
+   "C": "Otoacoustic emissions",
+   "D": "Pure tone audiometry",
+   "E": "Tympanometry"
+  },
+  "answer": "D",
+  "explanation": "This is presbycusis, and pure tone audiometry is the basic investigation to confirm and grade the bilateral sensorineural loss. BERA is reserved for suspected retrocochlear lesions or patients who cannot cooperate.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00850"
+  ],
+  "stem": "The commonest cause of bilateral sensorineural hearing loss in elderly individuals is:",
+  "options": {
+   "A": "Cochlear otosclerosis",
+   "B": "Presbycusis",
+   "C": "Diabetes mellitus",
+   "D": "Ototoxicity",
+   "E": "Atherosclerosis"
+  },
+  "answer": "B",
+  "explanation": "Presbycusis, age-related degeneration of the cochlea and auditory pathway, is the commonest cause of bilateral symmetrical sensorineural loss in the elderly.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00569",
+   "C00688",
+   "C00689",
+   "C00797",
+   "C00813"
+  ],
+  "stem": "A 78-year-old woman presents with difficulty in hearing and understanding speech. The rest of the ENT examination is normal. Her audiogram shows high frequency hearing loss in both ears. What is the likely diagnosis?",
+  "options": {
+   "A": "Presbycusis",
+   "B": "Acoustic neuroma",
+   "C": "Meniere's disease",
+   "D": "Otosclerosis",
+   "E": "Ototoxicity"
+  },
+  "answer": "A",
+  "explanation": "Bilateral symmetrical high frequency sensorineural loss with poor speech discrimination in an elderly person with normal ears is presbycusis.",
+  "key_note": "",
+  "figure": ""
+ }
+]

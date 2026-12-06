@@ -1,0 +1,504 @@
+[
+ {
+  "id": "8-f1",
+  "f": "Preauricular sinus arises from failure of fusion of tubercles of which branchial arches?",
+  "a": "1st and 2nd arches",
+  "w": "The auricle develops from six hillocks of the 1st and 2nd arches. Incomplete fusion leaves a pit or sinus in front of the crus of the helix.",
+  "r": "Dhingra 6th ed, pdf p.64",
+  "covers": [
+   "8-1"
+  ]
+ },
+ {
+  "id": "8-f2",
+  "f": "What is the nature of a preauricular cyst or sinus?",
+  "a": "A congenital anomaly",
+  "w": "It is a developmental defect of hillock fusion. A blocked sinus forms a retention cyst that can get infected repeatedly.",
+  "r": "Dhingra 6th ed, pdf p.64",
+  "covers": [
+   "8-2"
+  ]
+ },
+ {
+  "id": "8-f3",
+  "f": "Where does blood collect in a pinna haematoma?",
+  "a": "Between the cartilage and its perichondrium",
+  "w": "The cartilage depends on perichondrium for its blood supply, so a clot here can necrose the cartilage.",
+  "x": "Not between skin and perichondrium.",
+  "r": "Dhingra 6th ed, pdf p.64",
+  "covers": [
+   "8-3"
+  ]
+ },
+ {
+  "id": "8-f4",
+  "f": "What causes cauliflower ear, and what produces a haematoma of the pinna?",
+  "a": "Blunt trauma (boxers, wrestlers); an untreated, organised haematoma gives the cauliflower deformity",
+  "w": "A non-tender, fluctuant swelling after a punch, with no fever, is a haematoma. An abscess would be tender with fever.",
+  "x": "Do not call it an abscess if it is painless and afebrile.",
+  "r": "Dhingra 6th ed, pdf p.64",
+  "covers": [
+   "8-42",
+   "8-43"
+  ]
+ },
+ {
+  "id": "8-f5",
+  "f": "How is a long-standing pinna haematoma treated?",
+  "a": "Incision and evacuation of the clot under strict asepsis",
+  "w": "A fresh liquid haematoma can be aspirated with a pressure dressing, but an old one has clotted and organised, so aspiration fails.",
+  "x": "Aspiration is only for the fresh haematoma.",
+  "r": "Dhingra 6th ed, pdf p.64",
+  "covers": [
+   "8-44"
+  ]
+ },
+ {
+  "id": "8-f6",
+  "f": "Which deformity follows untreated perichondritis after ear piercing?",
+  "a": "Cauliflower ear",
+  "w": "Pus under the perichondrium strips the avascular cartilage, which necroses and heals crumpled.",
+  "x": "Keloid is a painless late scar, not an infective sequel.",
+  "r": "Dhingra 6th ed, pdf p.65",
+  "covers": [
+   "8-4"
+  ]
+ },
+ {
+  "id": "8-f7",
+  "f": "Treatment of early perichondritis (red, hot, tender pinna, no fluctuation)?",
+  "a": "Analgesics plus systemic antipseudomonal antibiotic such as ciprofloxacin",
+  "w": "Incision and drainage is reserved for an established abscess.",
+  "x": "Do not drain a non-fluctuant pinna.",
+  "r": "Dhingra 6th ed, pdf p.65",
+  "covers": [
+   "8-5"
+  ]
+ },
+ {
+  "id": "8-f8",
+  "f": "Commonest organism in perichondritis of the pinna?",
+  "a": "Pseudomonas aeruginosa",
+  "w": "It is often mixed with other flora, so antipseudomonal cover is chosen.",
+  "x": "Staph aureus is the furuncle organism, not perichondritis.",
+  "r": "Dhingra 6th ed, pdf p.65",
+  "covers": [
+   "8-6",
+   "8-45"
+  ]
+ },
+ {
+  "id": "8-f9",
+  "f": "A firm, painless 2 cm round swelling at a piercing site. First-line treatment?",
+  "a": "Intralesional steroid (triamcinolone) injection",
+  "w": "This is a keloid. Excision alone recurs, so it is combined with steroid injection or radiation.",
+  "r": "",
+  "covers": [
+   "8-7"
+  ]
+ },
+ {
+  "id": "8-f10",
+  "f": "Which nerve causes reflex cough when wax is removed from the canal?",
+  "a": "Auricular branch of the vagus (Arnold's nerve)",
+  "w": "It supplies the posterior and inferior canal wall.",
+  "r": "Dhingra 6th ed, pdf p.68",
+  "covers": [
+   "8-8"
+  ]
+ },
+ {
+  "id": "8-f11",
+  "f": "Where is a furuncle of the ear found?",
+  "a": "Outer cartilaginous one-third of the external auditory canal",
+  "w": "Hair follicles exist only in this part of the canal.",
+  "r": "Dhingra 6th ed, pdf p.66",
+  "covers": [
+   "8-9"
+  ]
+ },
+ {
+  "id": "8-f12",
+  "f": "Organism causing a furuncle (localised otitis externa)?",
+  "a": "Staphylococcus aureus",
+  "w": "It infects a hair follicle in the cartilaginous canal.",
+  "x": "Pseudomonas belongs to diffuse and malignant otitis externa.",
+  "r": "Dhingra 6th ed, pdf p.66",
+  "covers": [
+   "8-10",
+   "8-11",
+   "8-46"
+  ]
+ },
+ {
+  "id": "8-f13",
+  "f": "Young patient with severe otalgia worse on chewing, red swelling in the outer canal and tragal tenderness. Diagnosis?",
+  "a": "Furunculosis (boil)",
+  "w": "Pain out of proportion to the swelling, pain on jaw movement and tragal tenderness point to a furuncle.",
+  "x": "Malignant OE shows granulations at the bony cartilaginous junction.",
+  "r": "Dhingra 6th ed, pdf p.66",
+  "covers": [
+   "8-12"
+  ]
+ },
+ {
+  "id": "8-f14",
+  "f": "Diabetic with sudden ear pain, fever, small red canal swelling and an intact drum. Diagnosis and organism?",
+  "a": "Boil of the ear, due to Staphylococcus",
+  "w": "Sudden onset with a small localised swelling suggests a boil. Recurrent boils should prompt a search for diabetes.",
+  "x": "Do not jump to malignant otitis externa without granulations.",
+  "r": "Dhingra 6th ed, pdf p.66",
+  "covers": [
+   "8-13",
+   "8-14"
+  ]
+ },
+ {
+  "id": "8-f15",
+  "f": "Antibiotic for a furuncle of the canal?",
+  "a": "Penicillinase-resistant anti-staphylococcal drug such as co-amoxiclav or cloxacillin, with analgesics",
+  "w": "Ciprofloxacin is kept for Pseudomonas infections such as malignant otitis externa.",
+  "x": "Cipro is not first-line for a boil.",
+  "r": "",
+  "covers": [
+   "8-15"
+  ]
+ },
+ {
+  "id": "8-f16",
+  "f": "Why is a furuncle of the ear so painful?",
+  "a": "Canal skin is tightly bound to the underlying cartilage",
+  "w": "There is no room for swelling, so inflammatory tension is high.",
+  "r": "",
+  "covers": [
+   "8-47"
+  ]
+ },
+ {
+  "id": "8-f17",
+  "f": "Where is tenderness elicited in a boil of the ear?",
+  "a": "Tragus (and on pulling the pinna)",
+  "w": "This moves the inflamed canal skin. In mastoiditis tenderness is over the mastoid instead.",
+  "r": "",
+  "covers": [
+   "8-48"
+  ]
+ },
+ {
+  "id": "8-f18",
+  "f": "Organism and patients in malignant (necrotising) otitis externa?",
+  "a": "Pseudomonas aeruginosa; elderly uncontrolled diabetics or immunocompromised patients (including dialysis)",
+  "w": "It is a skull base osteomyelitis, called malignant for its aggressive spread, not a cancer.",
+  "x": "Not Haemophilus, and not a neoplasm.",
+  "r": "Dhingra 6th ed, pdf p.67",
+  "covers": [
+   "8-22",
+   "8-60",
+   "8-62",
+   "8-51"
+  ]
+ },
+ {
+  "id": "8-f19",
+  "f": "Typical sign of malignant otitis externa?",
+  "a": "Granulations on the floor of the canal at the bony cartilaginous junction",
+  "w": "Severe nocturnal otalgia plus this finding in an elderly diabetic is diagnostic. Skull base spread can cause facial palsy.",
+  "r": "Dhingra 6th ed, pdf p.67",
+  "covers": [
+   "8-23",
+   "8-61"
+  ]
+ },
+ {
+  "id": "8-f20",
+  "f": "Treatment of malignant otitis externa (also acute bacterial OE in a diabetic)?",
+  "a": "Control diabetes, aural toilet and debridement, and prolonged ciprofloxacin (6 to 8 weeks)",
+  "w": "Ciprofloxacin covers Pseudomonas.",
+  "r": "Dhingra 6th ed, pdf p.67",
+  "covers": [
+   "8-24",
+   "8-25",
+   "8-16"
+  ]
+ },
+ {
+  "id": "8-f21",
+  "f": "Best scan to monitor response of malignant otitis externa?",
+  "a": "Gallium-67 scan",
+  "w": "It normalises as infection resolves, whereas a technetium bone scan stays positive long after cure.",
+  "r": "Dhingra 6th ed, pdf p.67",
+  "covers": [
+   "8-63"
+  ]
+ },
+ {
+  "id": "8-f22",
+  "f": "Appearance of otomycosis by organism?",
+  "a": "Candida: white or creamy; Aspergillus niger: black-headed; A. fumigatus: pale blue or green",
+  "w": "Aspergillus is the commonest cause, Candida second.",
+  "x": "Black-headed hyphae means A. niger.",
+  "r": "Dhingra 6th ed, pdf p.67",
+  "covers": [
+   "8-17",
+   "8-18",
+   "8-52"
+  ]
+ },
+ {
+  "id": "8-f23",
+  "f": "Classic symptom and finding of otomycosis?",
+  "a": "Intense itching; wet blotting paper like debris in the canal",
+  "w": "It occurs in hot humid weather, in diabetics and swimmers, with a blocked feeling and scanty discharge.",
+  "r": "",
+  "covers": [
+   "8-55",
+   "8-56",
+   "8-57"
+  ]
+ },
+ {
+  "id": "8-f24",
+  "f": "Treatment of otomycosis?",
+  "a": "Thorough aural toilet first, then topical antifungal such as clotrimazole",
+  "w": "Drops alone cannot reach under the debris. Systemic amphotericin B is not used for this superficial infection.",
+  "x": "Lignocaine only numbs; amphotericin B is for invasive disease.",
+  "r": "Dhingra 6th ed, pdf p.67",
+  "covers": [
+   "8-19",
+   "8-20",
+   "8-21",
+   "8-58",
+   "8-59"
+  ]
+ },
+ {
+  "id": "8-f25",
+  "f": "Predisposing factors of otomycosis and what should be checked in recurrence?",
+  "a": "Heat and humidity, prolonged antibiotic or steroid drops, moist cavities, occlusive hearing aids; check blood sugar for diabetes",
+  "w": "Impacted wax is acidic and fungistatic, so it is not a predisposing factor.",
+  "r": "",
+  "covers": [
+   "8-53",
+   "8-54"
+  ]
+ },
+ {
+  "id": "8-f26",
+  "f": "Painful haemorrhagic vesicles on the drum after a cold. Diagnosis, synonym and management?",
+  "a": "Myringitis bullosa (otitis externa haemorrhagica); analgesics",
+  "w": "It is viral or mycoplasmal and self-limiting. Antibiotics only for secondary infection.",
+  "x": "Ramsay Hunt also has concha vesicles and facial palsy.",
+  "r": "Dhingra 6th ed, pdf p.70",
+  "covers": [
+   "8-26",
+   "8-64",
+   "8-65"
+  ]
+ },
+ {
+  "id": "8-f27",
+  "f": "A boy has severe earache and discharge 2 days after swimming with an oedematous canal. Diagnosis?",
+  "a": "Diffuse otitis externa (swimmer's ear)",
+  "w": "Moisture and maceration of canal skin cause a diffusely swollen painful canal with discharge.",
+  "r": "Dhingra 6th ed, pdf p.66",
+  "covers": [
+   "8-49"
+  ]
+ },
+ {
+  "id": "8-f28",
+  "f": "Itching with greasy yellow scales in the canal. Diagnosis?",
+  "a": "Seborrhoeic otitis externa",
+  "w": "It accompanies seborrhoeic dermatitis of the scalp. Eczematous OE gives weeping, crusted skin.",
+  "r": "Dhingra 6th ed, pdf p.67",
+  "covers": [
+   "8-50"
+  ]
+ },
+ {
+  "id": "8-f29",
+  "f": "Commonest cause of wax impaction?",
+  "a": "Use of cotton buds, which push wax deeper",
+  "w": "Wax normally migrates outwards by itself.",
+  "r": "",
+  "covers": [
+   "8-27"
+  ]
+ },
+ {
+  "id": "8-f30",
+  "f": "Hearing loss from a canal totally blocked with wax?",
+  "a": "About 30 dB conductive loss",
+  "w": "Ossicular interruption with intact drum gives the largest loss, about 54 dB. Wax is the commonest cause of mild conductive loss in a child.",
+  "r": "",
+  "covers": [
+   "8-28",
+   "8-81"
+  ]
+ },
+ {
+  "id": "8-f31",
+  "f": "First step for hard impacted wax?",
+  "a": "Soften with wax softeners such as 5% soda glycerine for a few days, then syringe or suction",
+  "w": "Soda glycerine is 5% sodium bicarbonate in glycerine and water.",
+  "r": "Dhingra 6th ed, pdf p.68",
+  "covers": [
+   "8-29",
+   "8-30",
+   "8-67"
+  ]
+ },
+ {
+  "id": "8-f32",
+  "f": "Why does wax cause sudden deafness after bathing or swimming?",
+  "a": "Wax swells with water and blocks the canal",
+  "w": "Partial wax becomes a complete block once it swells.",
+  "r": "",
+  "covers": [
+   "8-66"
+  ]
+ },
+ {
+  "id": "8-f33",
+  "f": "Why can syringing cause vertigo and how is it avoided?",
+  "a": "Cold or hot fluid stimulates the lateral semicircular canal (caloric effect); use fluid at body temperature",
+  "w": "Room temperature water causes caloric vertigo.",
+  "r": "Dhingra 6th ed, pdf p.68",
+  "covers": [
+   "8-31",
+   "8-68"
+  ]
+ },
+ {
+  "id": "8-f34",
+  "f": "Complications of syringing and one that does not occur?",
+  "a": "Drum perforation, canal injury, vagal cough, vertigo, otitis externa; sensorineural loss and facial palsy are not expected",
+  "w": "The jet and water do not reach the inner ear or facial nerve.",
+  "r": "Dhingra 6th ed, pdf p.68",
+  "covers": [
+   "8-32",
+   "8-71"
+  ]
+ },
+ {
+  "id": "8-f35",
+  "f": "Syringing is contraindicated in which case and what is used to remove wax instead?",
+  "a": "Perforation of the tympanic membrane; remove with wax hook, scoop or Jobson-Horne probe under vision",
+  "w": "Water through a perforation can reactivate middle ear infection.",
+  "r": "Dhingra 6th ed, pdf p.68",
+  "covers": [
+   "8-69",
+   "8-70"
+  ]
+ },
+ {
+  "id": "8-f36",
+  "f": "Pearly white keratin plug in the deep canal. Diagnosis and cause?",
+  "a": "Keratosis obturans; faulty outward migration of epithelium from the drum",
+  "w": "Wax is brown or yellow and otomycosis looks like blotting paper.",
+  "r": "Dhingra 6th ed, pdf p.69",
+  "covers": [
+   "8-33",
+   "8-72"
+  ]
+ },
+ {
+  "id": "8-f37",
+  "f": "Where do multiple exostoses of the canal occur?",
+  "a": "Inner bony part near the tympanic membrane",
+  "w": "They are smooth, bilateral, linked to repeated cold water swimming.",
+  "r": "",
+  "covers": [
+   "8-73"
+  ]
+ },
+ {
+  "id": "8-f38",
+  "f": "How is a smooth round foreign body (bead, seed) in the ear removed, and where does it lodge?",
+  "a": "Syringing for smooth objects; under GA with microscope if deep and uncooperative child; lodges at the isthmus",
+  "w": "Forceps push smooth objects inwards onto the drum.",
+  "x": "Never grasp a smooth hard object with forceps.",
+  "r": "Dhingra 6th ed, pdf p.69",
+  "covers": [
+   "8-34",
+   "8-35",
+   "8-74"
+  ]
+ },
+ {
+  "id": "8-f39",
+  "f": "Management of a live insect in the ear?",
+  "a": "Kill it with oil, spirit or chloroform water, then remove by syringing or forceps",
+  "w": "Do not try to catch it alive. Oil is first aid at home.",
+  "r": "Dhingra 6th ed, pdf p.69",
+  "covers": [
+   "8-36",
+   "8-37",
+   "8-75"
+  ]
+ },
+ {
+  "id": "8-f40",
+  "f": "Which nerve crossing the drum is injured by a posterior perforation?",
+  "a": "Chorda tympani",
+  "w": "It runs on the medial side of the drum, in its upper posterior part, so taste may change.",
+  "r": "",
+  "covers": [
+   "8-38"
+  ]
+ },
+ {
+  "id": "8-f41",
+  "f": "Management of traumatic tympanic membrane perforation (slap, blast)?",
+  "a": "Keep the ear dry, no drops, no syringing; observe healing (antibiotics if needed); myringoplasty only if it fails",
+  "w": "Most heal spontaneously within weeks.",
+  "x": "Do not instil drops or syringe.",
+  "r": "Dhingra 6th ed, pdf p.70",
+  "covers": [
+   "8-39",
+   "8-40",
+   "8-77",
+   "8-78"
+  ]
+ },
+ {
+  "id": "8-f42",
+  "f": "Features of a traumatic perforation?",
+  "a": "Irregular margins with congestion or blood",
+  "w": "Chronic infective perforations are smooth and regular.",
+  "r": "",
+  "covers": [
+   "8-76"
+  ]
+ },
+ {
+  "id": "8-f43",
+  "f": "Large conductive loss (about 60 dB) with intact drum after head injury and high compliance tympanogram?",
+  "a": "Ossicular chain disruption",
+  "w": "A hypercompliant Ad tympanogram indicates discontinuity, commonly incudostapedial joint separation. Stapes fixation gives low compliance (As).",
+  "r": "",
+  "covers": [
+   "8-41"
+  ]
+ },
+ {
+  "id": "8-f44",
+  "f": "Head injury with blue drum, hearing loss and facial palsy?",
+  "a": "Temporal bone fracture",
+  "w": "Blue drum is haemotympanum. Transverse fractures give sensorineural loss and facial paralysis.",
+  "r": "",
+  "covers": [
+   "8-79"
+  ]
+ },
+ {
+  "id": "8-f45",
+  "f": "Commonest cause of tympanosclerosis?",
+  "a": "Ear infections (chronic or repeated otitis media, grommets)",
+  "w": "Hyalinisation and calcification produce white chalky plaques on the drum.",
+  "r": "",
+  "covers": [
+   "8-80"
+  ]
+ }
+]

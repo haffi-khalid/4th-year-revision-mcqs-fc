@@ -1,0 +1,135 @@
+[
+ {
+  "id": "21-f1",
+  "f": "Arnold's nerve and Jacobson's nerve: which cranial nerve does each belong to?",
+  "a": "Arnold's nerve: auricular branch of the vagus. Jacobson's nerve: tympanic branch of the glossopharyngeal.",
+  "w": "Both supply the ear region, so disease elsewhere in their territories refers pain to the ear. Jacobson's nerve forms the tympanic plexus.",
+  "h": "Arnold = Auricular branch of vagus (X); Jacobson = tympanic branch of IX.",
+  "x": "Do not swap the two nerves.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.19",
+  "covers": [
+   "21-1"
+  ]
+ },
+ {
+  "id": "21-f2",
+  "f": "Which nerves carry referred otalgia?",
+  "a": "V, VII, IX, X and C2-C3. The abducent nerve (VI) does not.",
+  "w": "The ear gets sensory fibres from these nerves, so pain from their other territories is felt in the ear. The abducent nerve is purely motor to lateral rectus.",
+  "h": "",
+  "x": "Abducent is the usual EXCEPT option.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.143",
+  "covers": [
+   "21-3"
+  ]
+ },
+ {
+  "id": "21-f3",
+  "f": "A patient has ear pain and a normal ear. What must be examined?",
+  "a": "The teeth, oral cavity, pharynx, larynx and cervical spine, not only the ear.",
+  "w": "The ear shares its sensory supply with these regions through V, IX, X and C2-C3, so the cause is often referred.",
+  "h": "",
+  "x": "Treating with painkillers alone, or trusting investigations alone, is wrong.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.144",
+  "covers": [
+   "21-2"
+  ]
+ },
+ {
+  "id": "21-f4",
+  "f": "Earache with a normal drum and an impacted carious lower molar: how is the pain reaching the ear?",
+  "a": "Referred pain via the trigeminal (5th) nerve.",
+  "w": "Teeth are supplied by the trigeminal nerve, whose auriculotemporal branch also supplies the ear.",
+  "h": "",
+  "x": "Malignant otitis externa, otitis media and herpes zoster oticus are primary ear causes, not referred.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.143",
+  "covers": [
+   "21-4",
+   "21-5"
+  ]
+ },
+ {
+  "id": "21-f5",
+  "f": "Tonsillitis or earache after tonsillectomy with a normal drum: which nerve refers the pain?",
+  "a": "Glossopharyngeal nerve.",
+  "w": "It supplies the tonsil and tonsillar fossa and, through Jacobson's nerve, the middle ear.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.144",
+  "covers": [
+   "21-6",
+   "21-7"
+  ]
+ },
+ {
+  "id": "21-f6",
+  "f": "Which nerve explains ear pain from carcinoma of the larynx?",
+  "a": "Vagus nerve (Arnold's auricular branch).",
+  "w": "The larynx is vagal, and the vagus also supplies the ear, so laryngeal and hypopharyngeal cancers cause referred otalgia.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.144",
+  "covers": [
+   "21-8"
+  ]
+ },
+ {
+  "id": "21-f7",
+  "f": "Elderly patient, ear pain, normal drum, mild dysphagia: first investigation?",
+  "a": "Lateral X-ray soft tissue neck.",
+  "w": "This picture suggests hypopharyngeal malignancy; a plain neck film (widened prevertebral shadow) is the first simple test, then barium swallow, CT and endoscopy with biopsy.",
+  "h": "",
+  "x": "Endoscopy with biopsy gives the definitive diagnosis but is not the first simple investigation.",
+  "c": "Single source key; plain neck film chosen as first simple test.",
+  "r": "",
+  "covers": [
+   "21-9"
+  ]
+ },
+ {
+  "id": "21-f8",
+  "f": "Which ear disease causes severe pain: acute otitis media, otosclerosis, Meniere's, or glue ear?",
+  "a": "Acute otitis media.",
+  "w": "Pus under tension in the middle ear causes severe earache. Otosclerosis, Meniere's disease and glue ear are essentially painless.",
+  "h": "",
+  "x": "Meniere's disease is not a cause of otalgia (vertigo, tinnitus, fluctuating deafness, fullness).",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.143",
+  "covers": [
+   "21-10",
+   "21-11"
+  ]
+ },
+ {
+  "id": "21-f9",
+  "f": "Name an example of objective tinnitus the examiner can hear.",
+  "a": "Palatal myoclonus (clicking from clonic palatal muscle contraction).",
+  "w": "In objective tinnitus the sound is real and audible to the examiner. Migraine, eighth nerve tumours, Meniere's disease and psychogenic causes give subjective tinnitus.",
+  "h": "",
+  "x": "Dhingra also lists patulous eustachian tube and vascular causes such as glomus tumour as objective tinnitus.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.145",
+  "covers": [
+   "21-12"
+  ]
+ },
+ {
+  "id": "21-f10",
+  "f": "Pulsatile tinnitus: which structure in the internal auditory meatus is responsible?",
+  "a": "Labyrinthine artery.",
+  "w": "Pulsatile tinnitus is vascular, and the labyrinthine artery is the vessel that runs in the meatus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.145",
+  "covers": [
+   "21-13"
+  ]
+ }
+]

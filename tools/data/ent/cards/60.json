@@ -1,0 +1,228 @@
+[
+ {
+  "id": "60-f1",
+  "covers": [
+   "60-1"
+  ],
+  "f": "Which vocal cord position is the neutral position from which both adduction and abduction occur?",
+  "a": "Cadaveric (intermediate) position, about 3.5 mm from the midline.",
+  "w": "It is the resting position of the cricoarytenoid joint, seen when both recurrent and superior laryngeal nerves are paralysed.",
+  "h": "Cadaver = no nerve supply at all.",
+  "x": "Do not confuse with the paramedian position, which still has cricothyroid tone.",
+  "r": "Dhingra 6th ed, pdf p.314"
+ },
+ {
+  "id": "60-f2",
+  "covers": [
+   "60-2"
+  ],
+  "f": "Which is the only abductor muscle of the vocal cords?",
+  "a": "Posterior cricoarytenoid.",
+  "w": "When it is lost, as in bilateral recurrent laryngeal nerve injury, the cords stay near the midline and the airway narrows.",
+  "h": "PCA = Pulls cords Apart.",
+  "x": "Cricothyroid is a tensor, not an abductor.",
+  "r": ""
+ },
+ {
+  "id": "60-f3",
+  "covers": [
+   "60-3"
+  ],
+  "f": "What is the main symptom of unilateral vocal cord paralysis?",
+  "a": "Hoarseness (a weak, breathy voice).",
+  "w": "The healthy cord still abducts, so the airway is usually adequate and stridor or dyspnoea is not the main problem.",
+  "x": "Aspiration and stridor are not the typical main complaint.",
+  "r": ""
+ },
+ {
+  "id": "60-f4",
+  "covers": [
+   "60-4"
+  ],
+  "f": "Name the causes of unilateral vocal cord paralysis.",
+  "a": "Viral neuritis, thyroid surgery, mediastinal lesions such as bronchogenic carcinoma, aortic aneurysm and nodes, and idiopathic cases.",
+  "w": "Any lesion along the course of the vagus or recurrent laryngeal nerve can paralyse the cord.",
+  "r": ""
+ },
+ {
+  "id": "60-f5",
+  "covers": [
+   "60-5"
+  ],
+  "f": "What is the most common cause of unilateral vocal cord paralysis?",
+  "a": "Surgical trauma, chiefly thyroid surgery.",
+  "w": "Idiopathic cases are a sizeable minority but are not the commonest in standard teaching.",
+  "r": ""
+ },
+ {
+  "id": "60-f6",
+  "covers": [
+   "60-6"
+  ],
+  "f": "Which laryngeal nerve is most commonly paralysed, and why?",
+  "a": "The left recurrent laryngeal nerve.",
+  "w": "It has a longer course, looping under the aortic arch into the mediastinum, so more lesions can reach it.",
+  "h": "Left = longer = more exposed.",
+  "x": "The right nerve loops round the subclavian artery and is shorter.",
+  "r": ""
+ },
+ {
+  "id": "60-f7",
+  "covers": [
+   "60-22",
+   "60-23"
+  ],
+  "f": "A smoker with haemoptysis and hoarseness has a paralysed left vocal cord. Which nerve and which disease are suspected?",
+  "a": "Left recurrent laryngeal nerve involved by bronchogenic carcinoma.",
+  "w": "The left nerve hooks under the aortic arch where hilar and mediastinal spread of lung cancer reaches it. Unexplained left cord palsy needs chest X-ray, bronchoscopy and biopsy.",
+  "r": "Dhingra 6th ed, pdf p.314"
+ },
+ {
+  "id": "60-f8",
+  "covers": [
+   "60-7"
+  ],
+  "f": "Which two nerves are at risk in thyroid surgery?",
+  "a": "Recurrent laryngeal nerve and the external branch of the superior laryngeal nerve.",
+  "w": "The recurrent nerve is at risk near the inferior thyroid artery, the external branch near the superior thyroid pedicle.",
+  "r": ""
+ },
+ {
+  "id": "60-f9",
+  "covers": [
+   "60-8"
+  ],
+  "f": "After thyroidectomy a patient is hoarse with one immobile cord in the paramedian position. Which nerve is injured?",
+  "a": "Recurrent laryngeal nerve.",
+  "w": "The cricothyroid, supplied by the superior laryngeal nerve, is intact and holds the cord near the midline.",
+  "x": "If the cord were cadaveric, both nerves would be involved.",
+  "r": ""
+ },
+ {
+  "id": "60-f10",
+  "covers": [
+   "60-9"
+  ],
+  "f": "After thyroidectomy the left cord is immobile in the cadaveric position. What is the injury?",
+  "a": "Combined injury to the superior and recurrent laryngeal nerves of that side.",
+  "w": "A cadaveric cord means all laryngeal muscles on that side are paralysed. Isolated recurrent nerve injury leaves the cord median or paramedian.",
+  "r": "Dhingra 6th ed, pdf p.316"
+ },
+ {
+  "id": "60-f11",
+  "covers": [
+   "60-11"
+  ],
+  "f": "Where do the cords lie in bilateral abductor (recurrent nerve) paralysis?",
+  "a": "Median or paramedian position.",
+  "w": "The unopposed adductors, including the cricothyroid, keep both cords near the midline, giving a good voice but a poor airway.",
+  "r": "Dhingra 6th ed, pdf p.315"
+ },
+ {
+  "id": "60-f12",
+  "covers": [
+   "60-10",
+   "60-20"
+  ],
+  "f": "After thyroidectomy a patient develops stridor on extubation or exertion with no wound haematoma. What is the likely finding?",
+  "a": "Bilateral vocal cord paralysis with cords near the midline.",
+  "w": "Bilateral recurrent nerve injury narrows the glottic airway, so respiratory distress follows, needing reintubation or tracheostomy.",
+  "r": "Dhingra 6th ed, pdf p.315"
+ },
+ {
+  "id": "60-f13",
+  "covers": [
+   "60-12"
+  ],
+  "f": "A patient has a good voice but severe dyspnoea. Which lesion is most likely?",
+  "a": "Bilateral recurrent laryngeal nerve paralysis.",
+  "w": "The two cords lie near the midline: voice is preserved but the airway is inadequate.",
+  "h": "Good voice, bad breathing = bilateral RLN.",
+  "x": "Bilateral vagal (combined) paralysis gives aphonia and aspiration instead.",
+  "r": "Dhingra 6th ed, pdf p.315"
+ },
+ {
+  "id": "60-f14",
+  "covers": [
+   "60-13",
+   "60-14"
+  ],
+  "f": "A patient has only slight dysphonia with no dyspnoea, or a good voice without dyspnoea. Which lesion is most likely?",
+  "a": "Unilateral recurrent laryngeal nerve paralysis.",
+  "w": "The cord lies paramedian, the healthy cord compensates and the airway stays adequate; about a third of patients are asymptomatic.",
+  "x": "A vagal lesion gives a cadaveric cord, breathy voice and aspiration.",
+  "r": "Dhingra 6th ed, pdf p.314"
+ },
+ {
+  "id": "60-f15",
+  "covers": [
+   "60-15"
+  ],
+  "f": "Why does the voice recover with time in unilateral vocal cord paralysis?",
+  "a": "The healthy cord gradually crosses the midline to meet the paralysed cord.",
+  "w": "This compensation closes the glottis better, so the initial hoarseness improves.",
+  "r": "Dhingra 6th ed, pdf p.314"
+ },
+ {
+  "id": "60-f16",
+  "covers": [
+   "60-16"
+  ],
+  "f": "In which vocal cord paralysis is tracheostomy not needed?",
+  "a": "Unilateral paralysis.",
+  "w": "The airway is adequate. Bilateral abductor paralysis needs tracheostomy for the airway.",
+  "r": "Dhingra 6th ed, pdf p.314"
+ },
+ {
+  "id": "60-f17",
+  "covers": [
+   "60-17"
+  ],
+  "f": "Which vocal cord paralysis benefits from medialisation (thyroplasty type I)?",
+  "a": "Unilateral paralysis with a cord that has not compensated.",
+  "w": "Medialisation brings the paralysed cord to the midline so the healthy cord can meet it, improving voice and cough.",
+  "x": "In bilateral midline cords it would worsen the airway.",
+  "r": "Dhingra 6th ed, pdf p.316"
+ },
+ {
+  "id": "60-f18",
+  "covers": [
+   "60-18"
+  ],
+  "f": "In which condition is bowing of the vocal cords seen?",
+  "a": "Denervation of the vocal cords.",
+  "w": "The denervated cord loses tension and atrophies, so it looks bowed or wavy.",
+  "x": "Reinke's oedema and haemorrhage cause swollen, not bowed, cords.",
+  "r": ""
+ },
+ {
+  "id": "60-f19",
+  "covers": [
+   "60-19"
+  ],
+  "f": "What is the commonest cause of bilateral recurrent laryngeal nerve paralysis?",
+  "a": "Iatrogenic injury during total thyroidectomy.",
+  "w": "Surgical trauma is the main cause of bilateral abductor paralysis, with neuritis next.",
+  "x": "Mediastinal tumours usually affect only the left nerve.",
+  "r": "Dhingra 6th ed, pdf p.315"
+ },
+ {
+  "id": "60-f20",
+  "covers": [
+   "60-21"
+  ],
+  "f": "A patient has stridor 2 weeks after thyroid surgery with both cords immobile in the paramedian position. What is the immediate treatment?",
+  "a": "Emergency tracheostomy.",
+  "w": "The airway must be secured first because nerve function may still recover.",
+  "x": "Lateralisation or arytenoidectomy is for long-standing cases only.",
+  "r": "Dhingra 6th ed, pdf p.315"
+ },
+ {
+  "id": "60-f21",
+  "covers": [],
+  "f": "What surgical options relieve the airway in long-standing bilateral abductor paralysis?",
+  "a": "Lateralisation of one cord (cordopexy) or arytenoidectomy, to widen the glottic chink.",
+  "w": "They are done after waiting for possible recovery, at the cost of some voice quality.",
+  "r": "Dhingra 6th ed, pdf p.315"
+ }
+]

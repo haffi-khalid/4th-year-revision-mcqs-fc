@@ -1,0 +1,367 @@
+[
+ {
+  "cids": [
+   "C00029",
+   "C00585",
+   "C00366",
+   "C01273",
+   "C01821",
+   "C00251",
+   "C01732"
+  ],
+  "stem": "A 6-year-old boy presents with a mass in the midline of the neck just below the hyoid bone, noticed 6 months ago. It moves with protrusion of the tongue. What is the most probable diagnosis?",
+  "options": {
+   "A": "Cystic hygroma",
+   "B": "Thyroglossal duct cyst",
+   "C": "Haemangioma",
+   "D": "Branchial cleft cyst",
+   "E": "Dermoid cyst"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A thyroglossal cyst is attached to the foramen caecum by the duct, so it moves with tongue protrusion as well as swallowing; the subhyoid position is the commonest site.",
+  "key_note": "In one paper's version (17-year-old, swelling moving on swallowing and tongue protrusion) a printed key marked Thyroid nodule; correct is Thyroglossal cyst, since only it moves with tongue protrusion.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00441",
+   "C00251#S2"
+  ],
+  "stem": "A 40-year-old woman presents with a mass in the midline of the neck just below the cricoid cartilage, noticed 6 months ago. It moves on swallowing but not with protrusion of the tongue. What is the most probable diagnosis?",
+  "options": {
+   "A": "Enlarged cervical lymph node",
+   "B": "Thyroglossal duct cyst",
+   "C": "Nodule in thyroid isthmus",
+   "D": "Branchial cleft cyst",
+   "E": "Dermoid cyst"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A midline swelling below the cricoid that moves with swallowing (pretracheal fascia attachment) but not with tongue protrusion is thyroid, here a nodule of the isthmus. A dermoid does not move with swallowing and a thyroglossal cyst also moves with the tongue.",
+  "key_note": "Some paper keys marked Dermoid cyst for this question (and its version with a 17-year-old moving on swallowing but not tongue protrusion); correct is the thyroid nodule, as dermoids do not move with swallowing.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00441#S2"
+  ],
+  "stem": "A 40-year-old woman presents with a mass in the midline of the neck just below the hyoid bone, noticed 6 months ago. It does not move on swallowing or with protrusion of the tongue. What is the most probable diagnosis?",
+  "options": {
+   "A": "Branchial cleft cyst",
+   "B": "Dermoid cyst",
+   "C": "Enlarged cervical lymph node",
+   "D": "Enlarged thyroid gland",
+   "E": "Thyroglossal duct cyst"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A midline dermoid is not attached to the foramen caecum or the pretracheal fascia, so it moves neither with the tongue nor with swallowing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02035"
+  ],
+  "stem": "A child presents with a midline neck mass that moves with protrusion of the tongue. The surgeon plans a Sistrunk operation. Which structure must be excised along with the cyst to prevent recurrence?",
+  "options": {
+   "A": "Anterior belly of digastric",
+   "B": "Central portion of the hyoid bone and a core of tongue base tissue",
+   "C": "Thyroid isthmus",
+   "D": "Submental lymph nodes",
+   "E": "Cricoid cartilage"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Sistrunk's operation removes the cyst with its tract, the body of the hyoid and a core of tongue base up to the foramen caecum; simple excision of the cyst leads to recurrence.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01615"
+  ],
+  "stem": "An 8-year-old boy presents with a discharging sinus along the anterior border of the right sternocleidomastoid. What is the most probable diagnosis?",
+  "options": {
+   "A": "Thyroglossal sinus",
+   "B": "Sinus from a metastatic lymph node",
+   "C": "Branchial sinus",
+   "D": "Collar stud abscess sinus",
+   "E": "Histiocytosis X"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A congenital sinus opening along the anterior border of the sternocleidomastoid (usually at the junction of its middle and lower thirds) is a second branchial cleft sinus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02080"
+  ],
+  "stem": "A patient presents with a lateral neck mass. Aspiration yields straw-coloured fluid with cholesterol crystals. What is the most likely diagnosis?",
+  "options": {
+   "A": "Branchial cleft cyst",
+   "B": "Thyroglossal duct cyst",
+   "C": "Cystic hygroma",
+   "D": "Metastatic squamous cell carcinoma",
+   "E": "Thyroid cyst"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Branchial cyst fluid is typically straw-coloured or turbid and contains cholesterol crystals; it presents in the upper neck anterior to the sternomastoid.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01654"
+  ],
+  "stem": "Cystic hygromas are found most commonly in the:",
+  "options": {
+   "A": "Anterior triangle",
+   "B": "Posterior triangle",
+   "C": "Occipital region",
+   "D": "Extremities"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Cystic hygroma (lymphangioma) arises from the jugular lymph sac and is commonest in the posterior triangle of the neck.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02053"
+  ],
+  "stem": "A patient presents with a large pulsatile neck mass at the carotid bifurcation. Angiography shows splaying of the internal and external carotid arteries (Lyre sign). What is the diagnosis?",
+  "options": {
+   "A": "Carotid aneurysm",
+   "B": "Carotid body tumour",
+   "C": "Vagal paraganglioma",
+   "D": "Schwannoma",
+   "E": "Branchial cyst"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A carotid body tumour sits in the bifurcation and splays the internal and external carotids (Lyre sign); it moves side to side but not vertically, and FNAC is avoided because it is very vascular.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01570"
+  ],
+  "stem": "Multiple matted cervical lymph nodes are a feature of:",
+  "options": {
+   "A": "Tuberculosis",
+   "B": "Lymphoma",
+   "C": "Squamous cell carcinoma",
+   "D": "Infectious mononucleosis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Periadenitis in tuberculous lymphadenitis mats the nodes together; lymphoma nodes are typically rubbery and discrete.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01694"
+  ],
+  "stem": "Collar stud abscess is seen in:",
+  "options": {
+   "A": "Pyogenic cervical abscess",
+   "B": "Peritonsillar abscess",
+   "C": "Retropharyngeal abscess",
+   "D": "Tuberculous lymphadenitis",
+   "E": "Malignancy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A caseating tuberculous node breaks through the deep fascia to form a second, subcutaneous pocket connected by a narrow track: a collar stud abscess.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01372"
+  ],
+  "stem": "The most common cause of a neck mass in men over 60 years of age is:",
+  "options": {
+   "A": "Metastatic carcinoma",
+   "B": "Branchial cleft cyst",
+   "C": "Laryngocele",
+   "D": "Bacterial lymphadenitis",
+   "E": "Carotid aneurysm"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "In older adults, especially smokers and drinkers, a persistent lateral neck mass is metastatic carcinoma until proved otherwise.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01237"
+  ],
+  "stem": "A 55-year-old man has a gradually enlarging right-sided neck swelling with severe ipsilateral otalgia for 3 months and 10 kg weight loss. He smokes 10 cigarettes a day and drinks 15 units of alcohol a week. There is a 4 x 4 cm firm, mobile, non-fluctuant, non-pulsatile swelling on the right side of the neck; the rest of the ENT examination is normal. What is the likely diagnosis?",
+  "options": {
+   "A": "Branchial cyst",
+   "B": "Malignant node containing squamous cell carcinoma",
+   "C": "Infective lymph node",
+   "D": "Submandibular gland stone",
+   "E": "Non-Hodgkin lymphoma"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "An older smoker and drinker with weight loss, referred otalgia and a firm neck node has metastatic squamous cell carcinoma from a hidden upper aerodigestive primary until proved otherwise.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00378",
+   "C00393"
+  ],
+  "stem": "A 50-year-old male smoker presents with a firm, non-tender, fixed mass in the jugulodigastric area of the neck for 3 months. He has no other complaints. What is the most appropriate investigation to reach the diagnosis?",
+  "options": {
+   "A": "CT scan",
+   "B": "Excision biopsy",
+   "C": "FNAC",
+   "D": "X-ray soft tissue neck"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "FNAC is the first diagnostic test for a suspicious neck node; excision or open biopsy can seed tumour and compromise later neck dissection, so it is avoided until the primary has been searched for.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02025"
+  ],
+  "stem": "A patient presents with a hard, fixed mass in the left supraclavicular fossa (Virchow's node). Panendoscopy of the upper aerodigestive tract is negative. What is the most likely primary site?",
+  "options": {
+   "A": "Nasopharynx",
+   "B": "Thyroid",
+   "C": "Stomach or abdomen",
+   "D": "Larynx",
+   "E": "Tonsil"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The left supraclavicular node receives the thoracic duct, so it is the classic site for metastasis from stomach and other abdominal cancers (Troisier's sign).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01500"
+  ],
+  "stem": "In the head and neck, rhabdomyosarcomas are found most commonly in the:",
+  "options": {
+   "A": "Orbit",
+   "B": "Ear",
+   "C": "Oral cavity",
+   "D": "Larynx",
+   "E": "Neck"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The orbit is the commonest head and neck site of rhabdomyosarcoma, which is the commonest primary malignant orbital tumour of children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01499"
+  ],
+  "stem": "The most definite indication for a thyroid isotope scan is:",
+  "options": {
+   "A": "Solitary thyroid nodule",
+   "B": "Infrahyoid thyroglossal duct cyst",
+   "C": "Thyroiditis",
+   "D": "Toxic multinodular goitre",
+   "E": "Suspicion of malignancy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A thyroid scan shows function: it identifies hot (autonomous, toxic) nodules in a hyperthyroid patient with a nodular gland. It cannot confirm cancer, for which FNAC is the test.",
+  "key_note": "The paper key marked E (Suspicion of malignancy); reviewer chose D because a scan shows function, not malignancy (Dhingra uses it for toxic, autonomous nodules); the question is loosely worded.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01677"
+  ],
+  "stem": "A 25-year-old woman presents with weight loss, cough, hoarseness and a swelling in front of the neck. There are several non-tender swellings on both sides of the neck. She has evening rise of temperature and frequent palpitations. What is the probable diagnosis?",
+  "options": {
+   "A": "Carcinoma of larynx",
+   "B": "Intubation granuloma",
+   "C": "Thyrotoxicosis",
+   "D": "Vocal cord nodules",
+   "E": "Vocal cord polyp"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Among the options, only thyrotoxicosis explains the anterior neck swelling with weight loss and palpitations. Note that bilateral nodes with evening fever would also make you exclude tuberculosis or thyroid cancer.",
+  "key_note": "Flawed question: the history is mixed; C is the best of the options given.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02034"
+  ],
+  "stem": "In a modified radical neck dissection type III, which three structures are preserved that are removed in a classical radical neck dissection?",
+  "options": {
+   "A": "Sternocleidomastoid, internal jugular vein, accessory nerve",
+   "B": "Digastric muscle, hypoglossal nerve, internal jugular vein",
+   "C": "Sternocleidomastoid, submandibular gland, accessory nerve",
+   "D": "Vagus nerve, phrenic nerve, sternocleidomastoid",
+   "E": "Marginal mandibular nerve, internal jugular vein, omohyoid"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Radical neck dissection removes the sternocleidomastoid, internal jugular vein and spinal accessory nerve; type III MRND (functional neck dissection) preserves all three.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02069"
+  ],
+  "stem": "What is the landmark for identifying the marginal mandibular nerve during neck dissection?",
+  "options": {
+   "A": "It lies deep to the deep cervical fascia",
+   "B": "It crosses superficial to the facial artery and vein",
+   "C": "It always runs 2 cm below the lower border of the mandible",
+   "D": "It lies deep to the posterior belly of digastric",
+   "E": "It runs parallel to the hypoglossal nerve"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The marginal mandibular nerve crosses superficial to the facial artery and vein; ligating the facial vein low and reflecting it upward protects the nerve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02046"
+  ],
+  "stem": "A patient develops a chyle leak after thyroidectomy with lateral neck dissection. Injury to the thoracic duct most likely occurred during dissection of which neck level?",
+  "options": {
+   "A": "Level II left",
+   "B": "Level III right",
+   "C": "Level IV left",
+   "D": "Level V right",
+   "E": "Level VI"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The thoracic duct enters the junction of the left internal jugular and subclavian veins low in the left neck, in level IV.",
+  "key_note": "",
+  "figure": ""
+ }
+]

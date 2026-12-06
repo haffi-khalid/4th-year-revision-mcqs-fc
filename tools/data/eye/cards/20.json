@@ -1,0 +1,574 @@
+[
+ {
+  "id": "20-f1",
+  "f": "Which foreign body abrades the cornea with each blink?",
+  "a": "Subtarsal foreign body",
+  "w": "It lies in the sulcus subtarsalis and causes vertical linear abrasions. Evert the upper lid.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-1"
+  ]
+ },
+ {
+  "id": "20-f2",
+  "f": "What does severe watering after brushing the eye with a towel suggest, and how is it confirmed?",
+  "a": "Corneal abrasion; fluorescein staining",
+  "w": "Fluorescein stains missing epithelium bright green under cobalt blue light.",
+  "h": "",
+  "x": "Rose bengal stains devitalised cells.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-2",
+   "20-3"
+  ]
+ },
+ {
+  "id": "20-f3",
+  "f": "Which drop is prescribed for a corneal abrasion?",
+  "a": "Topical antibiotic such as chloramphenicol",
+  "w": "It prevents infection while the epithelium heals.",
+  "h": "",
+  "x": "Repeated topical anaesthetic is avoided.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-4"
+  ]
+ },
+ {
+  "id": "20-f4",
+  "f": "What is the diagnosis after welding or snow exposure with bilateral watering and punctate epithelial erosions?",
+  "a": "Ultraviolet photokeratitis (snow blindness)",
+  "w": "Symptoms appear 6 to 10 hours after exposure.",
+  "h": "",
+  "x": "Dry eye does not cause this.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-5",
+   "20-6"
+  ]
+ },
+ {
+  "id": "20-f5",
+  "f": "Which iris lesions can blunt trauma cause?",
+  "a": "Hyphaema, traumatic miosis or mydriasis, iridodialysis and traumatic uveitis; congenital heterochromia is not a traumatic lesion.",
+  "w": "Congenital heterochromia is present from birth and has nothing to do with injury.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.277",
+  "covers": [
+   "20-7",
+   "20-8"
+  ]
+ },
+ {
+  "id": "20-f6",
+  "f": "What causes uniocular diplopia after blunt trauma?",
+  "a": "Iridodialysis (second pupil)",
+  "w": "Diplopia persisting with one eye closed arises inside the eye.",
+  "h": "",
+  "x": "Orbital fracture gives binocular diplopia.",
+  "c": "",
+  "r": "Jatoi, pdf p.277",
+  "covers": [
+   "20-10"
+  ]
+ },
+ {
+  "id": "20-f7",
+  "f": "What is blood in the anterior chamber called?",
+  "a": "Hyphaema",
+  "w": "Hypopyon is pus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.281",
+  "covers": [
+   "20-11",
+   "20-12"
+  ]
+ },
+ {
+  "id": "20-f8",
+  "f": "Is immediate surgical drainage needed for a small hyphaema?",
+  "a": "No; a small hyphaema is managed conservatively.",
+  "w": "Bed rest with head elevation, topical steroid, cycloplegic and IOP monitoring are used; only about 5% need surgery, mainly for uncontrolled pressure.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.283",
+  "covers": [
+   "20-13"
+  ]
+ },
+ {
+  "id": "20-f9",
+  "f": "What is the treatment of hyphaema with traumatic iritis?",
+  "a": "Topical steroids",
+  "w": "They limit inflammation. Aspirin, NSAIDs and anticoagulants are avoided because they raise the rebleed risk.",
+  "h": "",
+  "x": "Avoid NSAIDs and aspirin.",
+  "c": "",
+  "r": "Jatoi, pdf p.283",
+  "covers": [
+   "20-14"
+  ]
+ },
+ {
+  "id": "20-f10",
+  "f": "What activity is advised in hyphaema?",
+  "a": "Complete bed rest with head elevated",
+  "w": "It lets blood settle and reduces secondary haemorrhage.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.283",
+  "covers": [
+   "20-15"
+  ]
+ },
+ {
+  "id": "20-f11",
+  "f": "How is raised IOP managed in hyphaema?",
+  "a": "Topical and systemic pressure-lowering drugs first",
+  "w": "Surgery only if medical treatment fails.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.283",
+  "covers": [
+   "20-16"
+  ]
+ },
+ {
+  "id": "20-f12",
+  "f": "What is the most important complication of hyphaema?",
+  "a": "Secondary glaucoma",
+  "w": "Red cells block the trabecular meshwork.",
+  "h": "",
+  "x": "Corneal blood staining is a consequence of glaucoma.",
+  "c": "",
+  "r": "Jatoi, pdf p.283",
+  "covers": [
+   "20-17"
+  ]
+ },
+ {
+  "id": "20-f13",
+  "f": "What is Vossius ring and in which injury is it seen?",
+  "a": "Pigment ring on the anterior lens capsule; blunt trauma",
+  "w": "The pupil margin is stamped onto the lens.",
+  "h": "",
+  "x": "Kayser-Fleischer ring is in the cornea.",
+  "c": "",
+  "r": "Jatoi, pdf p.278",
+  "covers": [
+   "20-18",
+   "20-19"
+  ]
+ },
+ {
+  "id": "20-f14",
+  "f": "Boy hit by a cricket ball has a white pupil: likely cause?",
+  "a": "Traumatic cataract",
+  "w": "The lens capsule and fibres are damaged, often rosette-shaped.",
+  "h": "",
+  "x": "Hyphaema looks red.",
+  "c": "",
+  "r": "Jatoi, pdf p.277",
+  "covers": [
+   "20-20"
+  ]
+ },
+ {
+  "id": "20-f15",
+  "f": "What is Berlin's oedema and how is it treated?",
+  "a": "Commotio retinae from blunt trauma; it usually resolves in about 6 weeks, and oral corticosteroids are the exam answer when it is severe.",
+  "w": "It is cloudy swelling of the outer retina.",
+  "h": "",
+  "x": "",
+  "c": "Commotio retinae usually needs no treatment; steroids match the exam key.",
+  "r": "Jatoi, pdf p.278",
+  "covers": [
+   "20-21",
+   "20-22"
+  ]
+ },
+ {
+  "id": "20-f16",
+  "f": "Can blunt trauma cause pigmentary retinal dystrophy?",
+  "a": "No; that is an inherited dystrophy (retinitis pigmentosa).",
+  "w": "Blunt trauma causes commotio retinae, retinal breaks, dialysis, detachment and haemorrhage.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.278",
+  "covers": [
+   "20-23"
+  ]
+ },
+ {
+  "id": "20-f17",
+  "f": "What causes an afferent pupillary defect after blunt trauma?",
+  "a": "Optic nerve damage",
+  "w": "Media opacities do not cause RAPD.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-24"
+  ]
+ },
+ {
+  "id": "20-f18",
+  "f": "Which glaucoma complicates blunt trauma years later?",
+  "a": "Angle recession glaucoma",
+  "w": "A tear between the longitudinal and circular ciliary muscle fibres (angle recession) can cause chronic glaucoma; the risk is highest when more than half of the angle is involved.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.277",
+  "covers": [
+   "20-25"
+  ]
+ },
+ {
+  "id": "20-f19",
+  "f": "Severe visual loss after head injury with normal pupils and normal eye examination suggests what?",
+  "a": "Cortical blindness from bilateral occipital infarcts",
+  "w": "The pupillary pathway leaves before the occipital cortex.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-26"
+  ]
+ },
+ {
+  "id": "20-f20",
+  "f": "Which investigation helps after a blast with opaque media?",
+  "a": "B-scan ultrasound",
+  "w": "It shows haemorrhage, detachment and posterior foreign bodies.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-27"
+  ]
+ },
+ {
+  "id": "20-f21",
+  "f": "How do you examine a child with a soft eye after trauma who will not open the eye?",
+  "a": "Sedation, then examination under anaesthesia",
+  "w": "A soft eye suggests open globe; forcing lids open can extrude contents.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-28"
+  ]
+ },
+ {
+  "id": "20-f22",
+  "f": "What is the first aid for penetrating ocular injury?",
+  "a": "Rigid shield, no pressure patch, no topical medicines",
+  "w": "Pressure can extrude contents.",
+  "h": "",
+  "x": "Chemical injury needs immediate irrigation.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-29"
+  ]
+ },
+ {
+  "id": "20-f23",
+  "f": "When is a soft bandage contact lens used in a penetrating injury?",
+  "a": "For a small wound with a formed anterior chamber.",
+  "w": "The lens splints a small self sealing wound; large or leaking wounds need sutures.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-30"
+  ]
+ },
+ {
+  "id": "20-f24",
+  "f": "Which injury has the highest infection risk after perforation?",
+  "a": "Contaminated object such as stone",
+  "w": "Hot metal fragments are relatively sterile.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-32"
+  ]
+ },
+ {
+  "id": "20-f25",
+  "f": "What is the commonest cause of retained metallic IOFB?",
+  "a": "Chisel and hammer",
+  "w": "Metal on metal throws high-velocity steel fragments.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-33"
+  ]
+ },
+ {
+  "id": "20-f26",
+  "f": "Which element causes siderosis bulbi and what are the signs?",
+  "a": "Iron; it gives a reddish brown iris (heterochromia), cataract, mydriasis and pigmentary retinopathy.",
+  "w": "Iron from the foreign body deposits in the lens epithelium, iris, ciliary body, trabecular meshwork and RPE and is toxic to cells.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.280",
+  "covers": [
+   "20-34",
+   "20-35"
+  ]
+ },
+ {
+  "id": "20-f27",
+  "f": "What causes chalcosis?",
+  "a": "Copper alloy",
+  "w": "Pure copper causes acute suppuration.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.280",
+  "covers": [
+   "20-36"
+  ]
+ },
+ {
+  "id": "20-f28",
+  "f": "What is the easiest way to locate an intraocular foreign body in the anterior vitreous?",
+  "a": "Slit lamp examination with a 90 D lens.",
+  "w": "Direct visualisation is first choice when the media are clear; imaging is used when it cannot be seen.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.280",
+  "covers": [
+   "20-37"
+  ]
+ },
+ {
+  "id": "20-f29",
+  "f": "Which injury contraindicates MRI?",
+  "a": "Metallic intraocular foreign body",
+  "w": "The magnet can move the fragment. CT is preferred.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.280",
+  "covers": [
+   "20-39"
+  ]
+ },
+ {
+  "id": "20-f30",
+  "f": "How is a canalicular laceration managed?",
+  "a": "Repair with silicone intubation",
+  "w": "Ideally within 24 to 48 hours.",
+  "h": "",
+  "x": "Punctal plugs block drainage.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-40"
+  ]
+ },
+ {
+  "id": "20-f31",
+  "f": "Which eye emergency is treated before history and examination?",
+  "a": "Chemical burn: irrigate at once",
+  "w": "Irrigate 15 to 30 minutes until pH is neutral.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.284",
+  "covers": [
+   "20-41",
+   "20-42"
+  ]
+ },
+ {
+  "id": "20-f32",
+  "f": "What does circumcorneal (limbal) blanching after a lime injury indicate, and why does it matter?",
+  "a": "Limbal ischaemia, the most important prognostic sign.",
+  "w": "Loss of limbal vessels means loss of limbal stem cells, leading to conjunctivalisation, persistent epithelial defects and perforation.",
+  "h": "",
+  "x": "Perforation is a late complication.",
+  "c": "",
+  "r": "Jatoi, pdf p.284",
+  "covers": [
+   "20-43",
+   "20-45"
+  ]
+ },
+ {
+  "id": "20-f33",
+  "f": "Which vitamin reduces corneal melting in alkali burns?",
+  "a": "Ascorbic acid (vitamin C)",
+  "w": "It promotes collagen synthesis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.285",
+  "covers": [
+   "20-46"
+  ]
+ },
+ {
+  "id": "20-f34",
+  "f": "Which injury follows an object larger than the orbital aperture, and which wall fractures most?",
+  "a": "Blow-out fracture, floor of the orbit",
+  "w": "The thinnest wall gives way and the rim stays intact.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.285",
+  "covers": [
+   "20-47",
+   "20-49"
+  ]
+ },
+ {
+  "id": "20-f35",
+  "f": "Does an orbital floor (blow-out) fracture cause enophthalmos or exophthalmos?",
+  "a": "Enophthalmos; exophthalmos is not a feature of the fracture.",
+  "w": "Orbital contents herniate into the maxillary sinus, so the globe sinks once early oedema and haemorrhage settle in 1 to 2 weeks.",
+  "h": "",
+  "x": "Early oedema and haemorrhage can give a transient proptosis that masks the enophthalmos.",
+  "c": "",
+  "r": "Jatoi, pdf p.286",
+  "covers": [
+   "20-48",
+   "20-52"
+  ]
+ },
+ {
+  "id": "20-f36",
+  "f": "Which structure fractures when elevation is reduced after a ball injury?",
+  "a": "Orbital floor (maxilla), with inferior rectus entrapment",
+  "w": "Forced duction test is positive.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.286",
+  "covers": [
+   "20-50"
+  ]
+ },
+ {
+  "id": "20-f37",
+  "f": "What causes vertical diplopia in a floor fracture?",
+  "a": "Mechanical entrapment of extraocular muscles",
+  "w": "Oedema can contribute early.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.286",
+  "covers": [
+   "20-51"
+  ]
+ },
+ {
+  "id": "20-f38",
+  "f": "Which findings follow floor fracture and which nerve is damaged?",
+  "a": "Enophthalmos, diplopia, cheek numbness; infraorbital nerve",
+  "w": "The nerve runs in the orbital floor.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.285",
+  "covers": [
+   "20-53",
+   "20-54",
+   "20-55"
+  ]
+ },
+ {
+  "id": "20-f39",
+  "f": "Which investigation is best for blow-out fracture?",
+  "a": "CT scan of the orbits (coronal)",
+  "w": "Plain X-ray is only screening.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.286",
+  "covers": [
+   "20-56"
+  ]
+ },
+ {
+  "id": "20-f40",
+  "f": "What is iridodialysis?",
+  "a": "Tearing of the iris from the ciliary body at its root.",
+  "w": "It gives a D shaped pupil and can cause uniocular diplopia when the gap lies in the palpebral fissure.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.277",
+  "covers": [
+   "20-9"
+  ]
+ },
+ {
+  "id": "20-f41",
+  "f": "How is a Seidel positive corneal wound with a flat anterior chamber treated?",
+  "a": "Primary suturing with 10/0 nylon and reformation of the anterior chamber.",
+  "w": "A leaking wound will not seal on its own, so watertight closure prevents infection and further damage.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-31"
+  ]
+ },
+ {
+  "id": "20-f42",
+  "f": "Which investigation best detects a glass intraocular foreign body?",
+  "a": "Ultrasound.",
+  "w": "Glass is often missed on plain X-ray; ultrasound picks it up as a highly reflective echo, and CT is also useful.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "20-38"
+  ]
+ },
+ {
+  "id": "20-f43",
+  "f": "What is the Roper-Hall grading of chemical burns based on?",
+  "a": "Corneal clarity and the extent of limbal ischaemia.",
+  "w": "Grade I is a clear cornea without ischaemia; grade IV is an opaque cornea with more than half the limbus ischaemic and a poor prognosis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.285",
+  "covers": [
+   "20-44"
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+[
+ {
+  "cid": "C01462",
+  "reason": "Content-less fragment: heading 'Central retinal artery occlusion' with no question or options, followed by OR and a multiple sclerosis question."
+ },
+ {
+  "cid": "C01399",
+  "reason": "Stem is only the heading 'Age related macular degeneration' with options of other diseases; the actual question cannot be determined."
+ }
+]

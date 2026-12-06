@@ -1,0 +1,224 @@
+[
+ {
+  "id": "77-f1",
+  "covers": [
+   "77-1"
+  ],
+  "f": "A midline neck mass just below the hyoid in a child moves up on protrusion of the tongue. Diagnosis?",
+  "a": "Thyroglossal duct cyst",
+  "w": "The cyst is tethered to the foramen caecum by its duct, so it rises with tongue protrusion and with swallowing. The subhyoid site is the commonest.",
+  "h": "Tongue out, cyst up.",
+  "x": "Thyroid nodule also moves on swallowing but not on tongue protrusion.",
+  "c": "Some paper keys marked thyroid nodule for a version of this question; the exam answer is thyroglossal cyst.",
+  "r": ""
+ },
+ {
+  "id": "77-f2",
+  "covers": [
+   "77-2"
+  ],
+  "f": "A midline mass below the cricoid moves on swallowing but not on tongue protrusion. Most likely diagnosis?",
+  "a": "Nodule in the thyroid isthmus",
+  "w": "Thyroid tissue is bound by the pretracheal fascia so it moves on swallowing, but it has no attachment to the tongue base. A thyroglossal cyst would also rise with the tongue.",
+  "x": "Dermoid cyst does not move on swallowing.",
+  "c": "Some paper keys marked dermoid cyst; the exam answer is the thyroid nodule.",
+  "r": ""
+ },
+ {
+  "id": "77-f3",
+  "covers": [
+   "77-3"
+  ],
+  "f": "A midline mass below the hyoid moves neither on swallowing nor on tongue protrusion. Diagnosis?",
+  "a": "Dermoid cyst",
+  "w": "A midline dermoid is not attached to the foramen caecum or the pretracheal fascia, so it stays still on both tests.",
+  "h": "Dermoid stays put.",
+  "r": ""
+ },
+ {
+  "id": "77-f4",
+  "covers": [
+   "77-4"
+  ],
+  "f": "What must be removed with the cyst in Sistrunk's operation to prevent recurrence?",
+  "a": "The central part of the hyoid bone and a core of tongue base tissue along the duct",
+  "w": "The duct runs through or behind the hyoid up to the foramen caecum, so removing the tract with the hyoid body and a tongue base core stops recurrence.",
+  "x": "Simple cyst excision alone has a high recurrence rate.",
+  "r": ""
+ },
+ {
+  "id": "77-f5",
+  "covers": [
+   "77-5"
+  ],
+  "f": "A child has a discharging sinus along the anterior border of the sternocleidomastoid. Diagnosis?",
+  "a": "Branchial sinus (second branchial cleft)",
+  "w": "The congenital sinus usually opens at the junction of the middle and lower thirds of the sternomastoid's anterior border.",
+  "h": "Anterior border of SCM, branchial.",
+  "r": ""
+ },
+ {
+  "id": "77-f6",
+  "covers": [
+   "77-6"
+  ],
+  "f": "Aspirate from a lateral neck cyst is straw-coloured with cholesterol crystals. Diagnosis?",
+  "a": "Branchial cleft cyst",
+  "w": "Branchial cyst fluid is straw-coloured or turbid and contains cholesterol crystals; the cyst lies in the upper neck anterior to the sternomastoid.",
+  "r": ""
+ },
+ {
+  "id": "77-f7",
+  "covers": [
+   "77-7"
+  ],
+  "f": "In which neck region are cystic hygromas most often found?",
+  "a": "Posterior triangle",
+  "w": "A cystic hygroma is a lymphangioma arising from the jugular lymph sac and is commonest in the posterior triangle.",
+  "x": "Do not choose the anterior triangle.",
+  "r": ""
+ },
+ {
+  "id": "77-f8",
+  "covers": [
+   "77-8"
+  ],
+  "f": "A pulsatile mass at the carotid bifurcation with splaying of the internal and external carotids on angiography (Lyre sign). Diagnosis?",
+  "a": "Carotid body tumour",
+  "w": "It sits in the bifurcation and pushes the two carotids apart. It moves side to side but not vertically, and FNAC is avoided as it is very vascular.",
+  "h": "Lyre = splayed carotids.",
+  "r": ""
+ },
+ {
+  "id": "77-f9",
+  "covers": [
+   "77-9"
+  ],
+  "f": "Which condition gives multiple matted cervical lymph nodes?",
+  "a": "Tuberculosis",
+  "w": "Periadenitis in tuberculous nodes sticks them together. Lymphoma nodes are rubbery and discrete.",
+  "x": "Lymphoma nodes are discrete, not matted.",
+  "r": ""
+ },
+ {
+  "id": "77-f10",
+  "covers": [
+   "77-10"
+  ],
+  "f": "Collar stud abscess is a feature of which condition?",
+  "a": "Tuberculous lymphadenitis",
+  "w": "A caseating node breaks through the deep fascia into the subcutaneous tissue, giving two pockets joined by a narrow track, like a collar stud.",
+  "h": "Two pockets, one neck: collar stud.",
+  "r": ""
+ },
+ {
+  "id": "77-f11",
+  "covers": [
+   "77-11",
+   "77-12"
+  ],
+  "f": "A smoker and drinker over 50 to 60 years has a firm neck node, weight loss and ipsilateral otalgia. Most likely cause?",
+  "a": "Metastatic squamous cell carcinoma from a hidden upper aerodigestive primary",
+  "w": "In older adults a persistent lateral neck mass is metastatic carcinoma until proved otherwise. Referred otalgia points to a pharyngeal or laryngeal primary.",
+  "h": "Old, smoker, neck lump: cancer first.",
+  "x": "Do not label it infective or a branchial cyst at this age.",
+  "r": ""
+ },
+ {
+  "id": "77-f12",
+  "covers": [
+   "77-13"
+  ],
+  "f": "What is the first diagnostic test for a firm fixed upper deep cervical node in a smoker?",
+  "a": "FNAC",
+  "w": "FNAC is the first test for a suspicious node. Excision biopsy can seed tumour and spoil later neck dissection, so it is avoided before searching for the primary.",
+  "x": "Excision biopsy is not first.",
+  "r": ""
+ },
+ {
+  "id": "77-f13",
+  "covers": [
+   "77-14"
+  ],
+  "f": "A hard left supraclavicular (Virchow's) node with negative panendoscopy points to which primary?",
+  "a": "Stomach or other abdominal organ",
+  "w": "The left supraclavicular node drains the thoracic duct, so abdominal cancers spread there (Troisier's sign).",
+  "h": "Left supraclavicular = Virchow = abdomen.",
+  "r": ""
+ },
+ {
+  "id": "77-f14",
+  "covers": [
+   "77-15"
+  ],
+  "f": "Which is the commonest head and neck site of rhabdomyosarcoma?",
+  "a": "Orbit",
+  "w": "The orbit is the commonest site and rhabdomyosarcoma is the commonest primary malignant orbital tumour in children.",
+  "r": ""
+ },
+ {
+  "id": "77-f15",
+  "covers": [
+   "77-16"
+  ],
+  "f": "Which is the most definite indication for a thyroid isotope scan?",
+  "a": "Toxic multinodular goitre",
+  "w": "A scan shows function and identifies hot, autonomous nodules in a hyperthyroid nodular gland. FNAC, not a scan, is the test for suspected cancer.",
+  "x": "Scan does not prove malignancy.",
+  "c": "The paper key marked suspicion of malignancy; the audited answer is toxic multinodular goitre. The question is loosely worded.",
+  "r": ""
+ },
+ {
+  "id": "77-f16",
+  "covers": [
+   "77-17"
+  ],
+  "f": "Weight loss, palpitations, evening fever and an anterior neck swelling with cervical nodes: which option fits best?",
+  "a": "Thyrotoxicosis",
+  "w": "Weight loss, palpitations and a front neck swelling fit thyrotoxicosis, the only option that explains them. Bilateral nodes with evening fever should also prompt exclusion of tuberculosis.",
+  "c": "Flawed mixed-history question; thyrotoxicosis is the best of the options given.",
+  "r": ""
+ },
+ {
+  "id": "77-f17",
+  "covers": [
+   "77-18"
+  ],
+  "f": "Which three structures does type III modified radical neck dissection preserve that the classical radical neck dissection removes?",
+  "a": "Sternocleidomastoid, internal jugular vein and spinal accessory nerve",
+  "w": "Classical radical dissection removes all three; type III (functional) dissection spares all three.",
+  "h": "3 S: SCM, spinal accessory, jugular vein (S for sparing).",
+  "r": ""
+ },
+ {
+  "id": "77-f18",
+  "covers": [
+   "77-19"
+  ],
+  "f": "Which landmark protects the marginal mandibular nerve in neck dissection?",
+  "a": "The nerve crosses superficial to the facial artery and vein",
+  "w": "Ligating the facial vein low and reflecting it upward lifts the nerve out of harm.",
+  "x": "The nerve is not 'always 2 cm below the mandible'.",
+  "r": ""
+ },
+ {
+  "id": "77-f19",
+  "covers": [
+   "77-20"
+  ],
+  "f": "Chyle leak after left neck dissection: which level was being dissected?",
+  "a": "Level IV on the left",
+  "w": "The thoracic duct enters the junction of the left internal jugular and subclavian veins low in the left neck, at level IV.",
+  "h": "Left, low: level IV.",
+  "r": ""
+ },
+ {
+  "id": "77-f20",
+  "covers": [],
+  "f": "What does a cystic hygroma show on clinical examination?",
+  "a": "Brilliant transillumination in a soft, fluctuant swelling",
+  "w": "It is a multiloculated lymphatic malformation, usually in the posterior triangle in infants, which transilluminates brilliantly.",
+  "h": "Hygroma lights up.",
+  "r": ""
+ }
+]

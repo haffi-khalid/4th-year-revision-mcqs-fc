@@ -1,0 +1,165 @@
+[
+ {
+  "cids": [
+   "C00726"
+  ],
+  "stem": "The amount of hospital waste produced per bed per day in Pakistan is about:",
+  "options": {
+   "A": "0.5 to 1 kg",
+   "B": "1 to 1.5 kg",
+   "C": "1.5 to 2 kg",
+   "D": "2 to 2.5 kg",
+   "E": "2.5 to 3 kg"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Excel gives 0.5 to 2 kg of waste per bed per day in large Pakistani hospitals, of which only 0.1 to 0.5 kg (roughly a quarter) is risk waste; Pakistani hospital surveys usually quote about 1.5 to 2 kg per bed per day.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Excel's range (0.5 to 2 kg/bed/day) spans options A to C; C (1.5 to 2 kg) is the usual Pakistani survey figure and the upper large-hospital value, so it is kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00231"
+  ],
+  "stem": "The correct statement regarding hospital waste is:",
+  "options": {
+   "A": "Usually about 90% of the total is risk waste",
+   "B": "Pharmaceutical waste is not included in hospital waste",
+   "C": "Non-risk waste should not be disposed of with ordinary city waste",
+   "D": "Inertization is one of the methods of disposal of hospital waste",
+   "E": "Risk and non-risk waste should be disposed of together"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Inertization mixes waste (mainly pharmaceutical) with cement and lime before disposal. Most hospital waste (about 75 to 90%) is non-risk and can go with municipal waste, while risk waste must be segregated.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00227"
+  ],
+  "stem": "A hospital has been provided with containers of different colours for hospital waste. Staff will be advised to discard small quantities of unused medicines in the:",
+  "options": {
+   "A": "Black container",
+   "B": "Yellow container",
+   "C": "Blue container",
+   "D": "Red container",
+   "E": "White container"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Under the Pakistan colour coding, small quantities of pharmaceutical waste are crushed and placed in the yellow bag with other risk waste; large quantities are returned to the supplier. Blue is for non-risk waste.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00699",
+   "C00788",
+   "C01298"
+  ],
+  "stem": "Waste generated from the operation theatres of a tertiary care hospital contains a large amount of human tissues, organs and body parts. The best method of disposal for this type of waste is:",
+  "options": {
+   "A": "Autoclaving",
+   "B": "Chemical treatment",
+   "C": "Disposal in municipal landfill",
+   "D": "Incineration",
+   "E": "Microwave irradiation"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Anatomical (pathological) waste is best destroyed by incineration. Autoclaving, microwave and chemical treatment are inadequate for anatomical waste, and landfill is not acceptable for recognisable body parts.",
+  "key_note": "One paper copy marked B (Chemical treatment); correct is D: chemical disinfection is for liquid waste and is unsuitable for anatomical waste.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01385"
+  ],
+  "stem": "What is the best method for disposal of pathological and pharmaceutical waste in health care institutions?",
+  "options": {
+   "A": "Chemical disinfection",
+   "B": "Wet and dry thermal method",
+   "C": "Incineration",
+   "D": "Microwave irradiation",
+   "E": "Sanitary landfill"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Incineration (especially rotary kiln) handles infectious, pathological and pharmaceutical waste. Wet and dry thermal methods and microwaves are unsuitable for anatomical and pharmaceutical waste.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00790"
+  ],
+  "stem": "All are characteristics of a good incinerator EXCEPT:",
+  "options": {
+   "A": "Burning efficiency less than 90%",
+   "B": "It should be double chambered",
+   "C": "It should preferably have wet filters (scrubbers)",
+   "D": "Emissions must be free of health hazards",
+   "E": "Temperature of 300 to 400 degrees Celsius"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A good incinerator burns waste almost completely, is preferably double chambered (pyrolytic) with wet scrubbers, and its emissions must be safe.",
+  "key_note": "Question is flawed: option E is also incorrect, since incinerators work at about 800 to 1200 degrees Celsius; A is kept as the paper key.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01427"
+  ],
+  "stem": "What is the recommendation for safe disposal of chlorinated plastic waste?",
+  "options": {
+   "A": "Autoclaving or chemical disinfection",
+   "B": "Deep burial or sanitary landfilling",
+   "C": "Incineration",
+   "D": "Inertization or cement slabbing",
+   "E": "Open-air burning along with other combustibles"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Burning chlorinated plastics (PVC) releases dioxins and furans, so they must not be incinerated or burnt in the open. They are disinfected by autoclaving or chemicals and then shredded for recycling or disposal.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Source typo 'plastic waves' corrected.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01475"
+  ],
+  "stem": "The recommendation for safe disposal of liquid hospital waste, such as blood and sera, is:",
+  "options": {
+   "A": "Incineration",
+   "B": "Chemical disinfection",
+   "C": "Deep burial",
+   "D": "Inertization",
+   "E": "Disposal in sewage system"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Chemical disinfection is most suitable for liquid waste such as blood, urine, stools and hospital sewage; after treatment it can go to the sewer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00275"
+  ],
+  "stem": "The most economical and simple method to reduce the load of hospital waste management is:",
+  "options": {
+   "A": "Limiting the use of instruments",
+   "B": "Using the same instruments again and again",
+   "C": "Burning all waste material",
+   "D": "Dumping all waste material",
+   "E": "Segregation"
+  },
+  "answer": "E",
+  "explanation": "Segregation at source keeps the small hazardous fraction (about 15-20%) apart from general waste, so only that part needs costly special treatment.",
+  "key_note": "",
+  "figure": ""
+ }
+]

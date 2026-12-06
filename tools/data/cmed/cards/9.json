@@ -1,0 +1,779 @@
+[
+ {
+  "id": "9-f1",
+  "f": "In which year was the first modern regular national population census carried out?",
+  "a": "1790 (United States).",
+  "w": "The US started a census every 10 years from 1790; England followed in 1801.",
+  "x": "Do not pick England's 1801.",
+  "covers": [
+   "9-1"
+  ],
+  "r": "",
+  "h": "",
+  "c": ""
+ },
+ {
+  "id": "9-f2",
+  "f": "How often is a population census usually held?",
+  "a": "Every 10 years",
+  "w": "Most countries, Pakistan included, run a decennial census.",
+  "covers": [
+   "9-2"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f3",
+  "f": "In which year was Pakistan's sixth population census held?",
+  "a": "2017",
+  "w": "The fifth was 1998. The seventh, the first digital census, was held in 2023.",
+  "x": "Do not choose 2023 for the sixth.",
+  "covers": [
+   "9-3"
+  ],
+  "r": "",
+  "h": "",
+  "c": ""
+ },
+ {
+  "id": "9-f4",
+  "f": "Which source gives the most comprehensive demographic data for a country?",
+  "a": "The census",
+  "w": "It counts everyone at one point in time with age, sex, residence and social details.",
+  "covers": [
+   "9-4"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f5",
+  "f": "What type of census counts a person where he is found on census day, not at his home?",
+  "a": "De facto census",
+  "w": "A man who lives in Lahore but is recorded at his Islamabad office is counted de facto.",
+  "h": "Facto = found where he is.",
+  "covers": [
+   "9-5"
+  ],
+  "r": "Excel Community Medicine, pdf p.152",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f6",
+  "f": "What type of census counts a person at his usual (permanent) residence?",
+  "a": "De jure census",
+  "w": "Recording a man at his permanent home address is de jure.",
+  "h": "Jure = justified home address.",
+  "x": "Do not mix it up with de facto.",
+  "covers": [
+   "9-6"
+  ],
+  "r": "Excel Community Medicine, pdf p.152",
+  "c": ""
+ },
+ {
+  "id": "9-f7",
+  "f": "Census, vital registration, sample registration, notification, hospital records and surveys are all sources of what?",
+  "a": "Health management information system (HMIS)",
+  "w": "They are the standard data sources feeding an HMIS used for planning and evaluation.",
+  "covers": [
+   "9-7"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f8",
+  "f": "Which information comes from demographic surveys and cannot be taken from the census or population pyramid: contraceptive prevalence or sex ratio?",
+  "a": "Contraceptive prevalence rate",
+  "w": "CPR is behavioural data collected by sample surveys like the DHS; sex ratio and dependency ratio come from age-sex counts.",
+  "x": "The pyramid shows age and sex only.",
+  "covers": [
+   "9-8",
+   "9-14"
+  ],
+  "r": "",
+  "h": "",
+  "c": ""
+ },
+ {
+  "id": "9-f9",
+  "f": "Which graph best shows the age and sex structure of a population?",
+  "a": "Population pyramid",
+  "w": "It displays age groups by sex at one point in time.",
+  "covers": [
+   "9-9"
+  ],
+  "r": "Excel Community Medicine, pdf p.169",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f10",
+  "f": "What type of statistical diagram is a population pyramid?",
+  "a": "A pair of back-to-back histograms",
+  "w": "Age is continuous grouped data, with age on the vertical axis and population on the horizontal axis.",
+  "covers": [
+   "9-10"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f11",
+  "f": "Which sex is drawn on the left side of a population pyramid?",
+  "a": "Males",
+  "w": "Males are on the left, females on the right, children at the base.",
+  "covers": [
+   "9-11"
+  ],
+  "r": "Excel Community Medicine, pdf p.169",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f12",
+  "f": "What is the age interval of each bar in a standard population pyramid?",
+  "a": "5 years",
+  "w": "Bars are 0-4, 5-9, 10-14 and so on.",
+  "covers": [
+   "9-12"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f13",
+  "f": "Which feature is most obvious on Pakistan's population pyramid?",
+  "a": "Population momentum (broad base, very young population)",
+  "w": "Large numbers of young future parents keep the population growing for decades even if fertility falls.",
+  "covers": [
+   "9-13"
+  ],
+  "r": "Excel Community Medicine, pdf p.172",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f14",
+  "f": "Can literacy rate be read from a population pyramid?",
+  "a": "No",
+  "w": "A pyramid shows only age and sex; literacy is a social characteristic from census or survey questions.",
+  "covers": [
+   "9-15"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f15",
+  "f": "What is the ratio of the economically active population to the non-working population called?",
+  "a": "Dependency ratio",
+  "w": "It shows the burden of dependants on the working-age group.",
+  "covers": [
+   "9-16",
+   "9-17"
+  ],
+  "r": "Excel Community Medicine, pdf p.170",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f16",
+  "f": "Which groups form the numerator of the age dependency ratio?",
+  "a": "Population under 15 plus population 65 and above",
+  "w": "These are the dependants.",
+  "covers": [
+   "9-18"
+  ],
+  "r": "Excel Community Medicine, pdf p.170",
+  "c": "Excel prints the denominator age band as 16 to 64; the standard band is 15 to 64.",
+  "h": "",
+  "x": ""
+ },
+ {
+  "id": "9-f17",
+  "f": "What is the denominator of the age dependency ratio?",
+  "a": "Population aged 15-64 years",
+  "w": "Dependency ratio = (0-14 + 65+) / (15-64) x 100.",
+  "covers": [
+   "9-19"
+  ],
+  "r": "Excel Community Medicine, pdf p.170",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f18",
+  "f": "How is the sex ratio usually expressed?",
+  "a": "Males per 100 females",
+  "w": "India is the exception and uses females per 1000 males.",
+  "covers": [
+   "9-20"
+  ],
+  "r": "Excel Community Medicine, pdf p.170",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f19",
+  "f": "Persons per square kilometre measures what?",
+  "a": "Population density",
+  "w": "It is people per unit area; Excel quotes it per square mile, the exam item per square kilometre.",
+  "covers": [
+   "9-21"
+  ],
+  "r": "Excel Community Medicine, pdf p.174",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f20",
+  "f": "What does a vital index below 100 mean?",
+  "a": "Births are less than deaths",
+  "w": "Vital index = live births / deaths x 100; below 100 the population is falling.",
+  "covers": [
+   "9-22"
+  ],
+  "r": "Excel Community Medicine, pdf p.174",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f21",
+  "f": "Which indicator best reflects quality of life and health of an area: life expectancy or crude death rate?",
+  "a": "Life expectancy",
+  "w": "It summarises mortality at all ages and reflects socio-economic development; crude death rate is distorted by age structure.",
+  "covers": [
+   "9-23"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f22",
+  "f": "What is the formula for natural increase of a population?",
+  "a": "Births minus deaths (no migration)",
+  "w": "Adding net migration gives total growth.",
+  "covers": [
+   "9-24"
+  ],
+  "r": "Excel Community Medicine, pdf p.165",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f23",
+  "f": "What is the formula for gross (total) population change in a period?",
+  "a": "(Births - Deaths) + (In-migration - Out-migration)",
+  "w": "Options that add the existing population give size, not change.",
+  "covers": [
+   "9-25"
+  ],
+  "r": "Excel Community Medicine, pdf p.166",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f24",
+  "f": "What is the combined effect of immigration and emigration called?",
+  "a": "Net migration",
+  "w": "Net migration = in-migration minus out-migration; gross migration is their sum.",
+  "covers": [
+   "9-26"
+  ],
+  "r": "Excel Community Medicine, pdf p.166",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f25",
+  "f": "People who move into an area for permanent residence are counted as what?",
+  "a": "In-migrants (in-migration)",
+  "w": "Refugees granted permanent residence add to the in-migration of the host country.",
+  "covers": [
+   "9-27"
+  ],
+  "r": "Excel Community Medicine, pdf p.166",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f26",
+  "f": "Which factor has no direct place in the population growth equation: life expectancy, births, deaths or migration?",
+  "a": "Life expectancy",
+  "w": "It summarises mortality but is not a component of growth.",
+  "covers": [
+   "9-28"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f27",
+  "f": "What annual growth rate is described as a population explosion?",
+  "a": "More than 2% per year",
+  "w": "Above 2% doubles the population in under 35 years.",
+  "covers": [
+   "9-29"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f28",
+  "f": "How is annual growth rate computed from vital rates?",
+  "a": "CBR minus CDR (per 1000), divided by 10 for percent",
+  "w": "CBR 42 and CDR 31 give 11 per 1000 = 1.1%; CBR 36 and CDR 9 give 2.7%.",
+  "x": "Ignores migration.",
+  "covers": [
+   "9-30",
+   "9-31"
+  ],
+  "r": "Excel Community Medicine, pdf p.165",
+  "h": "",
+  "c": ""
+ },
+ {
+  "id": "9-f29",
+  "f": "How is population doubling time calculated?",
+  "a": "70 divided by the annual growth rate (%)",
+  "w": "This is the rule of 70.",
+  "covers": [
+   "9-32"
+  ],
+  "r": "Excel Community Medicine, pdf p.164",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f30",
+  "f": "A population grows at 2% a year. In how many years will it double?",
+  "a": "35 years",
+  "w": "70 / 2 = 35; starting size does not matter.",
+  "covers": [
+   "9-33"
+  ],
+  "r": "Excel Community Medicine, pdf p.164",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f31",
+  "f": "A population grows at 0.5% a year. What is the doubling time?",
+  "a": "140 years",
+  "w": "70 / 0.5 = 140.",
+  "covers": [
+   "9-34"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f32",
+  "f": "A population grows at 0.08% a year. What is the doubling time?",
+  "a": "875 years",
+  "w": "70 / 0.08 = 875.",
+  "covers": [
+   "9-35"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f33",
+  "f": "A population grows at 3.5% a year. What is the doubling time?",
+  "a": "About 20 years",
+  "w": "70 / 3.5 = 20.",
+  "covers": [
+   "9-70"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f34",
+  "f": "Which demographic transition stage has both high birth and high death rates cancelling out?",
+  "a": "Stage 1, high stationary",
+  "w": "Population stays stable.",
+  "covers": [
+   "9-36",
+   "9-37"
+  ],
+  "r": "Excel Community Medicine, pdf p.171",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f35",
+  "f": "Which stage has falling death rate but unchanged high birth rate?",
+  "a": "Stage 2, early expanding",
+  "w": "Public health measures reduce deaths while births stay high, so growth is rapid.",
+  "covers": [
+   "9-38",
+   "9-39"
+  ],
+  "r": "Excel Community Medicine, pdf p.171",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f36",
+  "f": "What marks stage 3 (late expanding) of demographic transition?",
+  "a": "Both CBR and CDR declining, births still above deaths",
+  "w": "Population keeps growing, more slowly.",
+  "covers": [
+   "9-40"
+  ],
+  "r": "Excel Community Medicine, pdf p.171",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f37",
+  "f": "Which demographic transition stage is Pakistan in?",
+  "a": "Stage 3, late expanding",
+  "w": "Birth and death rates are both falling but births exceed deaths.",
+  "covers": [
+   "9-41",
+   "9-42"
+  ],
+  "r": "Excel Community Medicine, pdf p.171",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f38",
+  "f": "In which stage does the birth rate fall below the death rate?",
+  "a": "Stage 5, declining",
+  "w": "The population shrinks, as in some European countries.",
+  "covers": [
+   "9-69"
+  ],
+  "r": "Excel Community Medicine, pdf p.172",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f39",
+  "f": "What is crude birth rate and how is it calculated?",
+  "a": "Live births in a year / mid-year population x 1000",
+  "w": "Example: 200 births in 10,000 people = 20 per 1000.",
+  "x": "Crude because the denominator includes people not at risk of giving birth.",
+  "covers": [
+   "9-43",
+   "9-44"
+  ],
+  "r": "Excel Community Medicine, pdf p.168",
+  "h": "",
+  "c": ""
+ },
+ {
+  "id": "9-f40",
+  "f": "What indicator is children aged 0-4 years per 1000 women of childbearing age?",
+  "a": "Child-woman ratio",
+  "w": "It estimates fertility from census data when birth registration is poor.",
+  "covers": [
+   "9-45"
+  ],
+  "r": "Excel Community Medicine, pdf p.169",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f41",
+  "f": "Which fertility indicator is the sum of age-specific fertility rates?",
+  "a": "Total fertility rate (TFR)",
+  "w": "With 5-year groups, multiply the sum by 5.",
+  "covers": [
+   "9-46"
+  ],
+  "r": "Excel Community Medicine, pdf p.169",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f42",
+  "f": "Which is the best single indicator of fertility?",
+  "a": "Total fertility rate",
+  "w": "It is free of age-sex structure; CBR is the crudest.",
+  "covers": [
+   "9-47"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f43",
+  "f": "Which indicator approximates completed family size?",
+  "a": "Total fertility rate",
+  "w": "It is the average number of children per woman over her reproductive years.",
+  "covers": [
+   "9-48"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f44",
+  "f": "Which reproduction rate counts daughters and also allows for mortality?",
+  "a": "Net reproduction rate (NRR)",
+  "w": "GRR ignores mortality. NRR of 1 corresponds to the replacement, two-child norm.",
+  "covers": [
+   "9-49",
+   "9-50"
+  ],
+  "r": "Excel Community Medicine, pdf p.169",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f45",
+  "f": "What is the denominator of the crude death rate?",
+  "a": "Mid-year population",
+  "w": "CDR = deaths in a year / mid-year population x 1000.",
+  "covers": [
+   "9-51",
+   "9-52"
+  ],
+  "r": "Excel Community Medicine, pdf p.165",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f46",
+  "f": "Deaths from road accidents divided by mid-year population gives which rate?",
+  "a": "Cause-specific death rate",
+  "w": "Crude death rate counts deaths from all causes.",
+  "covers": [
+   "9-53"
+  ],
+  "r": "Excel Community Medicine, pdf p.26",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f47",
+  "f": "Deaths from one cause (or age group) as a percentage of all deaths is which rate?",
+  "a": "Proportional mortality rate",
+  "w": "Denominator is total deaths; Swaroop's index (deaths at 50+) is an example.",
+  "x": "Cause-specific uses population as denominator.",
+  "covers": [
+   "9-54",
+   "9-55"
+  ],
+  "r": "Excel Community Medicine, pdf p.28",
+  "h": "",
+  "c": ""
+ },
+ {
+  "id": "9-f48",
+  "f": "Which measure is best for comparing death rates of two countries?",
+  "a": "Standardized (age-adjusted) mortality rate",
+  "w": "Crude rates are distorted by differing age structures.",
+  "covers": [
+   "9-56"
+  ],
+  "r": "Excel Community Medicine, pdf p.28",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f49",
+  "f": "Expected deaths 7 and observed deaths 9: what is the SMR?",
+  "a": "129",
+  "w": "SMR = observed / expected x 100 = 128.6; above 100 means excess mortality.",
+  "covers": [
+   "9-57"
+  ],
+  "r": "Excel Community Medicine, pdf p.28",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f50",
+  "f": "What is the denominator of the infant mortality rate?",
+  "a": "Live births in the same year",
+  "w": "Stillbirths are not included.",
+  "covers": [
+   "9-58"
+  ],
+  "r": "Excel Community Medicine, pdf p.248",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f51",
+  "f": "200 infant deaths among 4000 live births: what is the IMR?",
+  "a": "50 per 1000 live births",
+  "w": "200 / 4000 x 1000.",
+  "covers": [
+   "9-59"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f52",
+  "f": "50 deaths in the first 7 days and 150 more by day 28 among 4000 live births: what is the NMR?",
+  "a": "50 per 1000 live births",
+  "w": "Neonatal deaths = 200; 200 / 4000 x 1000.",
+  "x": "Add both groups.",
+  "covers": [
+   "9-60"
+  ],
+  "r": "",
+  "h": "",
+  "c": ""
+ },
+ {
+  "id": "9-f53",
+  "f": "What is the neonatal period?",
+  "a": "First 28 days (4 weeks) of life",
+  "w": "Early neonatal is days 0-7; post neonatal runs from 28 days to 1 year.",
+  "covers": [
+   "9-61"
+  ],
+  "r": "Excel Community Medicine, pdf p.250",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f54",
+  "f": "A baby dies on the sixth day after birth. What type of death is this?",
+  "a": "Early neonatal death",
+  "w": "Death in the first 7 days; it is also perinatal.",
+  "covers": [
+   "9-62"
+  ],
+  "r": "Excel Community Medicine, pdf p.250",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f55",
+  "f": "A baby dies on the 8th day after birth. What type of death is this?",
+  "a": "Late neonatal death",
+  "w": "Late neonatal is day 7 to day 28.",
+  "covers": [
+   "9-63"
+  ],
+  "r": "Excel Community Medicine, pdf p.250",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f56",
+  "f": "What does perinatal mortality include?",
+  "a": "Fetal deaths after 28 weeks gestation plus deaths in the first 7 days",
+  "w": "A stillbirth at 30 weeks counts as perinatal.",
+  "covers": [
+   "9-64",
+   "9-65"
+  ],
+  "r": "Excel Community Medicine, pdf p.250",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f57",
+  "f": "What is the denominator of the maternal mortality ratio and its multiplier?",
+  "a": "Live births; per 100,000",
+  "w": "10 maternal deaths per 1000 live births = 1000 per 100,000. Infant deaths are irrelevant.",
+  "covers": [
+   "9-66",
+   "9-67"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f58",
+  "f": "Why is the crude death rate higher in some developing countries than in developed ones?",
+  "a": "Younger age structure with high infant and child mortality",
+  "w": "Crude rates depend on age distribution.",
+  "covers": [
+   "9-68"
+  ],
+  "r": "",
+  "h": "",
+  "x": "",
+  "c": ""
+ },
+ {
+  "id": "9-f59",
+  "f": "What is the post neonatal period?",
+  "a": "28 days to 1 year of life",
+  "w": "It completes infant mortality after the neonatal period.",
+  "covers": [],
+  "r": "Excel Community Medicine, pdf p.250",
+  "h": "",
+  "x": "",
+  "c": ""
+ }
+]

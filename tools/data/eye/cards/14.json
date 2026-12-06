@@ -1,0 +1,43 @@
+[
+ {
+  "id": "14-f1",
+  "f": "Which statement about vitreous is correct?",
+  "a": "It forms about two-thirds of the globe volume",
+  "w": "About 4 ml, 99% water; hyaloid artery regresses before birth.",
+  "c": "Paper key marked Cloquet's canal persists; MCQ answer is two-thirds volume.",
+  "r": "",
+  "covers": [
+   "14-1"
+  ]
+ },
+ {
+  "id": "14-f2",
+  "f": "A Weiss ring forms when the vitreous separates from which structure?",
+  "a": "The optic disc margin",
+  "w": "It is the hallmark of complete PVD; the vitreous base never separates.",
+  "r": "",
+  "covers": [
+   "14-2"
+  ]
+ },
+ {
+  "id": "14-f3",
+  "f": "What causes flashes of light (photopsia)?",
+  "a": "Vitreous traction on the retina",
+  "w": "Seen in acute PVD or before a tear.",
+  "r": "",
+  "covers": [
+   "14-3"
+  ]
+ },
+ {
+  "id": "14-f4",
+  "f": "Commonest cause of spontaneous vitreous haemorrhage?",
+  "a": "Proliferative diabetic retinopathy",
+  "w": "Fragile new vessels bleed.",
+  "r": "",
+  "covers": [
+   "14-4"
+  ]
+ }
+]

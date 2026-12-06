@@ -1,0 +1,190 @@
+[
+ {
+  "id": "20-f1",
+  "f": "An event with how many deaths is labelled a calamity?",
+  "a": "More than 100",
+  "w": "A calamity is a disaster on a very large scale.",
+  "r": "",
+  "covers": [
+   "20-1"
+  ]
+ },
+ {
+  "id": "20-f2",
+  "f": "What type of disaster is an earthquake?",
+  "a": "Tectonic (telluric)",
+  "w": "Volcanic eruptions are also telluric. Floods are topological and storms meteorological.",
+  "r": "Excel Community Medicine, pdf p.316",
+  "covers": [
+   "20-2"
+  ]
+ },
+ {
+  "id": "20-f3",
+  "f": "Which disasters are topological?",
+  "a": "Floods, landslides, avalanches and mud flows",
+  "w": "Storms, cyclones, hurricanes and heat waves are meteorological.",
+  "x": "Storms are not topological.",
+  "r": "Excel Community Medicine, pdf p.316",
+  "covers": [
+   "20-3",
+   "20-4",
+   "20-5"
+  ]
+ },
+ {
+  "id": "20-f4",
+  "f": "In which disaster do injuries exceed deaths?",
+  "a": "Earthquakes",
+  "w": "Collapsing buildings cause many crush injuries. In floods, landslides and avalanches deaths exceed injuries.",
+  "r": "",
+  "covers": [
+   "20-6",
+   "20-23"
+  ]
+ },
+ {
+  "id": "20-f5",
+  "f": "What disease group rises when animals are displaced in a disaster?",
+  "a": "Zoonotic diseases",
+  "w": "Leptospirosis and anthrax are examples.",
+  "r": "Excel Community Medicine, pdf p.319",
+  "covers": [
+   "20-7"
+  ]
+ },
+ {
+  "id": "20-f6",
+  "f": "What is long-term capacity building to manage all emergencies called?",
+  "a": "Disaster preparedness",
+  "w": "It brings an orderly move from relief to recovery to development.",
+  "r": "Excel Community Medicine, pdf p.318",
+  "covers": [
+   "20-8"
+  ]
+ },
+ {
+  "id": "20-f7",
+  "f": "What term covers having systems and resources ready to give prompt assistance to victims?",
+  "a": "Disaster preparedness",
+  "w": "Mitigation instead lessens the hazard's effects.",
+  "r": "Excel Community Medicine, pdf p.318",
+  "covers": [
+   "20-9"
+  ]
+ },
+ {
+  "id": "20-f8",
+  "f": "Which phase minimises disaster impact on population and infrastructure?",
+  "a": "Mitigation",
+  "w": "Building codes and flood works are examples.",
+  "x": "Preparedness is not the answer to this stem.",
+  "r": "Excel Community Medicine, pdf p.318",
+  "covers": [
+   "20-10"
+  ]
+ },
+ {
+  "id": "20-f9",
+  "f": "What is the first step of NGOs in the immediate post-disaster phase?",
+  "a": "Immediate care of casualties",
+  "w": "Most injuries occur at impact.",
+  "r": "Excel Community Medicine, pdf p.318",
+  "covers": [
+   "20-11"
+  ]
+ },
+ {
+  "id": "20-f10",
+  "f": "What is the top public health priority after casualty care?",
+  "a": "Safe water and food",
+  "w": "Dead bodies pose little epidemic risk.",
+  "r": "",
+  "covers": [
+   "20-12"
+  ]
+ },
+ {
+  "id": "20-f11",
+  "f": "Which latrine suits short-stay camps?",
+  "a": "Trench latrine",
+  "w": "Aqua privy, pit and RCA latrines are permanent household types.",
+  "r": "",
+  "covers": [
+   "20-13"
+  ]
+ },
+ {
+  "id": "20-f12",
+  "f": "What is rapid sorting of injured by severity and survival chance?",
+  "a": "Triage",
+  "w": "First come first treated is not followed.",
+  "r": "Excel Community Medicine, pdf p.318",
+  "covers": [
+   "20-14"
+  ]
+ },
+ {
+  "id": "20-f13",
+  "f": "What does triage do?",
+  "a": "Selects the injured and gives priority to the most serious salvageable victims",
+  "w": "Moribund patients get lowest priority.",
+  "r": "Excel Community Medicine, pdf p.318",
+  "covers": [
+   "20-15",
+   "20-16"
+  ]
+ },
+ {
+  "id": "20-f14",
+  "f": "Which colour gives highest priority treatment in triage?",
+  "a": "Red",
+  "w": "Four colours: red high, yellow medium, green ambulatory, black dead or moribund. An unconscious head injury needing transfer is red.",
+  "r": "Excel Community Medicine, pdf p.319",
+  "covers": [
+   "20-17",
+   "20-19"
+  ]
+ },
+ {
+  "id": "20-f15",
+  "f": "What tag does an airway obstruction with a chance of survival get?",
+  "a": "Red tag",
+  "w": "It is life threatening but salvageable.",
+  "r": "",
+  "covers": [
+   "20-18"
+  ]
+ },
+ {
+  "id": "20-f16",
+  "f": "What does black mean in triage?",
+  "a": "Dead or moribund, lowest priority",
+  "w": "Green is ambulatory.",
+  "r": "Excel Community Medicine, pdf p.319",
+  "covers": [
+   "20-20"
+  ]
+ },
+ {
+  "id": "20-f17",
+  "f": "What is the best immediate first aid for snake bite?",
+  "a": "Immobilize the bitten limb",
+  "w": "Reassure and splint like a fracture, then transport for antivenom.",
+  "x": "Tourniquets, incisions and ice are harmful.",
+  "r": "",
+  "covers": [
+   "20-21"
+  ]
+ },
+ {
+  "id": "20-f18",
+  "f": "What is the disaster management cycle sequence?",
+  "a": "Impact, response, rehabilitation, reconstruction, mitigation, preparedness",
+  "w": "The cycle runs from the disaster impact through response and recovery to mitigation and preparedness before the next event.",
+  "r": "",
+  "covers": [
+   "20-22"
+  ]
+ }
+]

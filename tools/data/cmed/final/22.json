@@ -1,0 +1,140 @@
+[
+ {
+  "cids": [
+   "C00217"
+  ],
+  "stem": "Consanguinity means:",
+  "options": {
+   "A": "Marriage between first cousins",
+   "B": "Having two wives",
+   "C": "Remaining unmarried",
+   "D": "Having more than two wives",
+   "E": "Marriage outside the family"
+  },
+  "answer": "A",
+  "explanation": "Consanguineous marriage is marriage between blood relatives, commonly first cousins, which raises the risk of autosomal recessive disorders; marriage outside the family is exogamy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00397"
+  ],
+  "stem": "A terminal cancer patient wishes to stop curative treatment and focus on comfort care. Which ethical principle should guide the decision?",
+  "options": {
+   "A": "Justice",
+   "B": "Non-maleficence",
+   "C": "Autonomy",
+   "D": "Beneficence",
+   "E": "Confidentiality"
+  },
+  "answer": "C",
+  "explanation": "A competent patient has the right to decide about his own treatment, including refusing it; respecting that choice is autonomy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00399"
+  ],
+  "stem": "A medical team suggests a Do-Not-Resuscitate (DNR) order for an elderly woman with Alzheimer's disease and a poor prognosis. Which ethical principle should guide this decision?",
+  "options": {
+   "A": "Autonomy",
+   "B": "Justice",
+   "C": "Beneficence",
+   "D": "Non-maleficence",
+   "E": "Surrogacy"
+  },
+  "answer": "D",
+  "explanation": "Aggressive resuscitation in a patient with a hopeless prognosis causes suffering without benefit, so withholding it follows non-maleficence (do no harm); she cannot exercise autonomy herself.",
+  "key_note": "One paper had a student circle on C (Beneficence) against the key D; non-maleficence is the better answer as the DNR avoids harmful futile treatment.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00398"
+  ],
+  "stem": "The hospital billing department requests a patient's medical records to resolve a payment dispute. Which ethical principle applies?",
+  "options": {
+   "A": "Justice",
+   "B": "Autonomy",
+   "C": "Confidentiality",
+   "D": "Beneficence",
+   "E": "Non-maleficence"
+  },
+  "answer": "C",
+  "explanation": "Medical records may only be shared on a need-to-know basis with the patient's consent; protecting them from unnecessary access is confidentiality.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00459"
+  ],
+  "stem": "During a research study, Mr A is very apprehensive about the information and data collected from him. The researcher reassures him that his information will be protected and not shared with anybody else. What is this ethical principle called?",
+  "options": {
+   "A": "Confidentiality",
+   "B": "Beneficence",
+   "C": "Non-maleficence",
+   "D": "Autonomy",
+   "E": "Scientific validity"
+  },
+  "answer": "A",
+  "explanation": "Keeping a participant's personal data protected and undisclosed is confidentiality.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00674"
+  ],
+  "stem": "A researcher informs participants that they have the right to withdraw from the study at any time during the research. The research ethical principle applied is:",
+  "options": {
+   "A": "Informed consent",
+   "B": "Autonomy",
+   "C": "Beneficence",
+   "D": "Non-maleficence",
+   "E": "Confidentiality"
+  },
+  "answer": "A",
+  "explanation": "Telling participants they may withdraw at any time without penalty is an essential element of informed consent, the research ethics principle that puts respect for autonomy into practice.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Autonomy underlies it, but informed consent is the specific research principle being applied.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00280"
+  ],
+  "stem": "A patient's right to choose or refuse treatment is known as:",
+  "options": {
+   "A": "Autonomy",
+   "B": "Non-maleficence",
+   "C": "Beneficence",
+   "D": "Justice",
+   "E": "Equality"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Autonomy is respect for the patient's right to make informed decisions about his own care, including refusal. Beneficence is doing good and non-maleficence is doing no harm.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00282"
+  ],
+  "stem": "Implied consent means:",
+  "options": {
+   "A": "Verbal consent",
+   "B": "Written consent",
+   "C": "Informed written consent",
+   "D": "No consent",
+   "E": "A patient coming to the doctor is taken as consent"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Implied consent is inferred from the patient's conduct, e.g. coming to the clinic and holding out an arm for examination; it covers only routine non-invasive examination.",
+  "key_note": "",
+  "figure": ""
+ }
+]

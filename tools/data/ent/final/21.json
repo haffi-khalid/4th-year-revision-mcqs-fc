@@ -1,0 +1,229 @@
+[
+ {
+  "cids": [
+   "C01647",
+   "C01568"
+  ],
+  "stem": "Arnold's nerve and Jacobson's nerve are branches of:",
+  "options": {
+   "A": "Vagus and glossopharyngeal nerves respectively",
+   "B": "Glossopharyngeal and vagus nerves respectively",
+   "C": "Auriculotemporal and facial nerves respectively",
+   "D": "Facial and vagus nerves respectively",
+   "E": "Auriculotemporal and vestibulocochlear nerves respectively"
+  },
+  "answer": "A",
+  "explanation": "Arnold's nerve is the auricular branch of the vagus, and Jacobson's nerve is the tympanic branch of the glossopharyngeal forming the tympanic plexus. Both carry referred otalgia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00758"
+  ],
+  "stem": "Which of the following is true regarding otalgia?",
+  "options": {
+   "A": "Only the ear needs careful examination to find the cause of otalgia",
+   "B": "Not only the ear but the oral cavity, pharynx, larynx and cervical spine should be examined",
+   "C": "Otalgia is evaluated on the basis of investigations only",
+   "D": "Otalgia should be treated with painkillers only",
+   "E": "Otalgia is always accompanied by ear discharge"
+  },
+  "answer": "B",
+  "explanation": "The ear shares sensory supply with the teeth, pharynx, larynx and neck through cranial nerves V, IX, X and C2-C3, so a normal ear with pain demands examination of all these areas for a referred cause.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00564"
+  ],
+  "stem": "Referred otalgia can be caused by all of the following nerves EXCEPT:",
+  "options": {
+   "A": "Glossopharyngeal nerve",
+   "B": "Abducent nerve",
+   "C": "Vagus nerve",
+   "D": "Trigeminal nerve",
+   "E": "C2 and C3 spinal nerves"
+  },
+  "answer": "B",
+  "explanation": "The ear receives sensory fibres from V, VII, IX, X and C2-C3, which carry referred pain. The abducent nerve is purely motor to the lateral rectus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00183"
+  ],
+  "stem": "A 22-year-old woman presents with right earache for 4 days. There is no ear discharge, fever or hearing loss and the tympanic membrane is normal. She has an impacted carious right lower third molar. The most likely cause of the earache is:",
+  "options": {
+   "A": "Idiopathic",
+   "B": "Referred pain via the 10th cranial nerve",
+   "C": "Referred pain via the 5th cranial nerve",
+   "D": "Referred pain via the 9th cranial nerve",
+   "E": "Referred pain via cervical spinal nerves C2 and C3"
+  },
+  "answer": "C",
+  "explanation": "Teeth are supplied by the trigeminal nerve, whose auriculotemporal branch also supplies the ear, so dental caries and impacted molars refer pain to the ear.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00871"
+  ],
+  "stem": "Which of the following causes referred otalgia?",
+  "options": {
+   "A": "Malignant otitis externa",
+   "B": "Dental caries",
+   "C": "Acute otitis media",
+   "D": "Herpes zoster oticus",
+   "E": "Migraine"
+  },
+  "answer": "B",
+  "explanation": "Dental caries refers pain to the ear via the trigeminal nerve. Malignant otitis externa, acute otitis media and herpes zoster oticus are primary ear diseases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00377",
+   "C01756"
+  ],
+  "stem": "A 10-year-old girl presents with odynophagia and earache. Oropharyngeal examination shows congested tonsils with follicles, while otoscopy shows normal tympanic membranes. Which nerve is responsible for the referred pain in the ear?",
+  "options": {
+   "A": "Auriculotemporal",
+   "B": "Facial",
+   "C": "Glossopharyngeal",
+   "D": "Trigeminal",
+   "E": "Vagus"
+  },
+  "answer": "C",
+  "explanation": "The tonsil is supplied by the glossopharyngeal nerve, whose tympanic branch (Jacobson's nerve) supplies the middle ear, so tonsillitis refers pain to the ear.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01425",
+   "C01260",
+   "C01994"
+  ],
+  "stem": "A patient complains of ear pain after tonsillectomy. What is the most appropriate explanation?",
+  "options": {
+   "A": "Tympanic membrane perforation",
+   "B": "Trauma to the temporomandibular joint",
+   "C": "Acute otitis media",
+   "D": "Referred pain from the glossopharyngeal nerve",
+   "E": "Trauma to maxillary teeth"
+  },
+  "answer": "D",
+  "explanation": "Post-tonsillectomy otalgia with a normal ear is referred pain via the glossopharyngeal nerve, which supplies both the tonsillar fossa and the middle ear through Jacobson's nerve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00872"
+  ],
+  "stem": "Referred pain in the ear in carcinoma of the larynx is due to involvement of the:",
+  "options": {
+   "A": "Glossopharyngeal nerve",
+   "B": "Vagus nerve",
+   "C": "Spinal part of accessory nerve",
+   "D": "Cranial part of accessory nerve",
+   "E": "C1 and C2 spinal nerves"
+  },
+  "answer": "B",
+  "explanation": "The larynx is supplied by the vagus, and its auricular branch (Arnold's nerve) supplies the ear, so laryngeal and hypopharyngeal cancers present with referred otalgia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01614"
+  ],
+  "stem": "A 60-year-old patient presents with pain in the right ear. The tympanic membrane is normal and there is a history of mild dysphagia. The first important investigation is:",
+  "options": {
+   "A": "Blood complete picture",
+   "B": "CT scan",
+   "C": "X-ray soft tissue neck",
+   "D": "Barium swallow",
+   "E": "Endoscopy"
+  },
+  "answer": "C",
+  "explanation": "Otalgia with dysphagia in the elderly suggests hypopharyngeal malignancy; Dhingra lists a lateral soft tissue neck radiograph (widened prevertebral shadow) as the first simple investigation, followed by barium swallow, CT and endoscopy with biopsy for diagnosis.",
+  "key_note": "Single source key; endoscopy with biopsy is essential for definitive diagnosis, but the plain lateral neck film is the first simple investigation.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00888",
+   "C00767",
+   "C00820"
+  ],
+  "stem": "Which of the following diseases causes severe pain in the ear?",
+  "options": {
+   "A": "Acute otitis media",
+   "B": "Otosclerosis",
+   "C": "Meniere's disease",
+   "D": "Glue ear",
+   "E": "Bell's palsy"
+  },
+  "answer": "A",
+  "explanation": "Acute otitis media causes severe earache from pus under tension in the middle ear. Otosclerosis, Meniere's disease and glue ear are essentially painless.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00875"
+  ],
+  "stem": "Which of the following is NOT a cause of otalgia?",
+  "options": {
+   "A": "Acute tonsillitis",
+   "B": "Furunculosis",
+   "C": "Otitis media with effusion",
+   "D": "Acute suppurative otitis media",
+   "E": "Meniere's disease"
+  },
+  "answer": "E",
+  "explanation": "Meniere's disease presents with vertigo, fluctuating hearing loss, tinnitus and aural fullness but not pain. Furunculosis and acute otitis media are painful, tonsillitis refers pain and effusion can cause mild earache.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00873"
+  ],
+  "stem": "Which of the following is an example of objective tinnitus that can also be heard by the examiner?",
+  "options": {
+   "A": "Migraine",
+   "B": "Tumour of the eighth nerve",
+   "C": "Meniere's disease",
+   "D": "Palatal myoclonus",
+   "E": "Psychogenic"
+  },
+  "answer": "D",
+  "explanation": "Clonic contraction of palatal muscles in palatal myoclonus produces a clicking sound that the examiner can hear. Migraine, eighth nerve tumours, Meniere's disease and psychogenic causes give subjective tinnitus heard only by the patient.",
+  "key_note": "Source option C (abnormally patent eustachian tube) was replaced: Dhingra also lists patulous eustachian tube under objective tinnitus, so two options were correct. Paper key D kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00050"
+  ],
+  "stem": "A 30-year-old woman complains of left sided pulsatile tinnitus. Which of the following structures passing through the internal auditory meatus is responsible for this symptom?",
+  "options": {
+   "A": "Greater petrosal nerve",
+   "B": "Hypoglossal nerve",
+   "C": "Labyrinthine artery",
+   "D": "Posterior inferior cerebellar artery",
+   "E": "Facial nerve"
+  },
+  "answer": "C",
+  "explanation": "Pulsatile tinnitus is vascular in origin, and the labyrinthine artery is the only vessel among the options that runs through the internal auditory meatus. The hypoglossal nerve and PICA do not pass through it.",
+  "key_note": "",
+  "figure": ""
+ }
+]

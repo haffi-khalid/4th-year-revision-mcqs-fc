@@ -1,0 +1,272 @@
+[
+ {
+  "id": "62-f1",
+  "covers": [
+   "62-1"
+  ],
+  "f": "What is the commonest site of laryngeal squamous cell carcinoma?",
+  "a": "Glottis.",
+  "w": "Most laryngeal cancers arise on the cords; supraglottic is less frequent and subglottic only 1 to 2%.",
+  "r": ""
+ },
+ {
+  "id": "62-f2",
+  "covers": [
+   "62-2"
+  ],
+  "f": "Where on the vocal cord does glottic carcinoma usually begin?",
+  "a": "Anterior half of the cord.",
+  "w": "It arises on the free edge and upper surface, anterior and middle thirds, and may reach the anterior commissure.",
+  "r": ""
+ },
+ {
+  "id": "62-f3",
+  "covers": [
+   "62-3"
+  ],
+  "f": "What is the commonest malignant tumour of the head and neck?",
+  "a": "Squamous cell carcinoma.",
+  "w": "The upper aerodigestive tract is lined by squamous epithelium; it accounts for about 90% of cancers.",
+  "r": ""
+ },
+ {
+  "id": "62-f4",
+  "covers": [
+   "62-4"
+  ],
+  "f": "Which factor is NOT a cause of laryngeal cancer: smoking, alcohol, asbestos, previous irradiation or voice use?",
+  "a": "Professional voice use.",
+  "w": "Voice use causes nodules and polyps, not cancer.",
+  "r": ""
+ },
+ {
+  "id": "62-f5",
+  "covers": [
+   "62-5"
+  ],
+  "f": "Which feature may laryngeal carcinoma show?",
+  "a": "Airway obstruction (stridor).",
+  "w": "A growing tumour, oedema or cord fixation narrows the airway. It is commoner in men, usually squamous, and glottic cancer has the best prognosis.",
+  "r": ""
+ },
+ {
+  "id": "62-f6",
+  "covers": [
+   "62-6",
+   "62-7"
+  ],
+  "f": "What is the earliest and commonest symptom of glottic carcinoma?",
+  "a": "Hoarseness.",
+  "w": "Even a small cord lesion disturbs vibration, so glottic cancer is detected early.",
+  "x": "Supraglottic tumours cause hoarseness only late; bilateral recurrent palsy gives a good voice.",
+  "r": ""
+ },
+ {
+  "id": "62-f7",
+  "covers": [
+   "62-8"
+  ],
+  "f": "What is the typical appearance of laryngeal squamous carcinoma?",
+  "a": "A non-healing ulcer or growth.",
+  "w": "It often sits on the cord with hoarseness as the usual early complaint.",
+  "r": ""
+ },
+ {
+  "id": "62-f8",
+  "covers": [
+   "62-9"
+  ],
+  "f": "In which laryngeal cancer is nodal metastasis usually late?",
+  "a": "Glottic carcinoma.",
+  "w": "The cords have very few lymphatics; supraglottic and hypopharyngeal cancers spread to nodes early.",
+  "r": ""
+ },
+ {
+  "id": "62-f9",
+  "covers": [
+   "62-10"
+  ],
+  "f": "Of pretracheal/paratracheal, submandibular, mediastinal and posterior triangle nodes, which drain laryngeal (especially glottic and subglottic) cancer?",
+  "a": "Pretracheal and paratracheal (level VI) nodes.",
+  "w": "Level VI nodes drain glottic cancer that spreads below the cords and subglottic cancer. Supraglottic cancer goes mainly to the upper and middle deep jugular nodes.",
+  "r": ""
+ },
+ {
+  "id": "62-f10",
+  "covers": [
+   "62-11"
+  ],
+  "f": "Which laryngeal carcinoma practically never metastasises?",
+  "a": "Verrucous carcinoma.",
+  "w": "It is a well-differentiated, locally invasive squamous variant.",
+  "r": ""
+ },
+ {
+  "id": "62-f11",
+  "covers": [
+   "62-12",
+   "62-13"
+  ],
+  "f": "How is a laryngeal tumour with vocal cord fixation staged?",
+  "a": "T3.",
+  "w": "T3 glottic tumour is confined to the larynx with a fixed cord (or paraglottic space or inner thyroid cartilage invasion).",
+  "h": "T1 normal mobility, T2 impaired mobility, T3 fixed, T4 beyond larynx.",
+  "x": "Invasion through cartilage is T4.",
+  "r": ""
+ },
+ {
+  "id": "62-f12",
+  "covers": [
+   "62-14"
+  ],
+  "f": "What does M1 in T2 N0 M1 laryngeal cancer indicate?",
+  "a": "Distant metastasis is present.",
+  "w": "Laryngectomy is contraindicated when distant metastases exist.",
+  "r": ""
+ },
+ {
+  "id": "62-f13",
+  "covers": [
+   "62-15",
+   "62-16",
+   "62-18"
+  ],
+  "f": "An elderly heavy smoker has progressive hoarseness, an exophytic growth or fixed cord, or later stridor. What is the diagnosis?",
+  "a": "Carcinoma of the larynx.",
+  "w": "Unilateral growth or fixed cord with persistent hoarseness is cancer until biopsy proves otherwise.",
+  "r": ""
+ },
+ {
+  "id": "62-f14",
+  "covers": [
+   "62-17",
+   "62-19"
+  ],
+  "f": "A smoker with hoarseness and a level III neck node, or with hoarseness followed by dysphagia, most likely has what?",
+  "a": "Carcinoma of the larynx (advanced, with nodal spread or extension towards the hypopharynx).",
+  "w": "Dysphagia and neck nodes mark advancing disease.",
+  "r": ""
+ },
+ {
+  "id": "62-f15",
+  "covers": [
+   "62-20",
+   "62-21"
+  ],
+  "f": "A smoker has hoarseness for more than 3 weeks. What must be excluded and how?",
+  "a": "Laryngeal carcinoma, by laryngoscopy with biopsy of any lesion.",
+  "w": "Hoarseness beyond 3 weeks at cancer age demands laryngeal examination.",
+  "h": "3 weeks rule.",
+  "r": ""
+ },
+ {
+  "id": "62-f16",
+  "covers": [
+   "62-22"
+  ],
+  "f": "A white hyperkeratotic patch on a vocal cord with normal mobility: what next?",
+  "a": "Direct laryngoscopy and excision biopsy.",
+  "w": "Leukoplakia is precancerous and carcinoma in situ often supervenes, so it is excised under the microscope for histology.",
+  "r": ""
+ },
+ {
+  "id": "62-f17",
+  "covers": [
+   "62-23"
+  ],
+  "f": "Which test is NOT part of laryngeal cancer work-up?",
+  "a": "Sputum for AFB.",
+  "w": "The work-up is laryngoscopy, biopsy and CT for extent; sputum AFB tests for tuberculosis.",
+  "r": ""
+ },
+ {
+  "id": "62-f18",
+  "covers": [
+   "62-24",
+   "62-25"
+  ],
+  "f": "What is the treatment of early (T1 N0) glottic carcinoma without cartilage invasion?",
+  "a": "Radiotherapy.",
+  "w": "It cures with voice preservation; cartilage invasion makes radiotherapy unsuitable.",
+  "x": "Laser cordectomy is an alternative if radiotherapy is refused or unavailable.",
+  "r": ""
+ },
+ {
+  "id": "62-f19",
+  "covers": [
+   "62-26"
+  ],
+  "f": "In which laryngeal cancer is endoscopic CO2 laser most effective?",
+  "a": "Early glottic carcinoma (T1) of the mobile membranous cord.",
+  "w": "Results are equal to radiotherapy.",
+  "r": ""
+ },
+ {
+  "id": "62-f20",
+  "covers": [
+   "62-27"
+  ],
+  "f": "What is the treatment of T3 and T4 glottic cancer with a fixed cord?",
+  "a": "Total laryngectomy.",
+  "w": "Chemoradiation for organ preservation is an alternative in selected cases.",
+  "r": ""
+ },
+ {
+  "id": "62-f21",
+  "covers": [
+   "62-28"
+  ],
+  "f": "What is the treatment of stage IVB laryngeal carcinoma?",
+  "a": "Palliative treatment.",
+  "w": "Stage IVB (unresectable T4b or massive N3 nodes) cannot be cured by surgery.",
+  "r": ""
+ },
+ {
+  "id": "62-f22",
+  "covers": [
+   "62-29"
+  ],
+  "f": "After total laryngectomy which activities become difficult?",
+  "a": "Micturition, defecation and weight lifting.",
+  "w": "The glottis can no longer close to fix the chest and raise intra-abdominal pressure for straining.",
+  "r": ""
+ },
+ {
+  "id": "62-f23",
+  "covers": [
+   "62-30"
+  ],
+  "f": "Which device gives voice after laryngectomy?",
+  "a": "Electrolarynx.",
+  "w": "Other methods are oesophageal speech and tracheo-oesophageal puncture with a voice prosthesis.",
+  "r": ""
+ },
+ {
+  "id": "62-f24",
+  "covers": [
+   "62-31"
+  ],
+  "f": "In TEP speech after laryngectomy, which structure vibrates to make voice?",
+  "a": "Pharyngo-oesophageal segment (pharyngeal constrictors and cricopharyngeus).",
+  "w": "Lung air goes through the prosthesis into the oesophagus and vibrates this new sound source.",
+  "r": ""
+ },
+ {
+  "id": "62-f25",
+  "covers": [
+   "62-32"
+  ],
+  "f": "What is the management of carcinoma in situ of the vocal cord?",
+  "a": "Complete endoscopic stripping or laser excision with histology, then regular follow-up.",
+  "w": "Radiotherapy is kept for invasive disease.",
+  "r": ""
+ },
+ {
+  "id": "62-f26",
+  "covers": [],
+  "f": "Which laryngeal cancer subsite spreads early to neck nodes?",
+  "a": "Supraglottic carcinoma.",
+  "w": "The supraglottis is rich in lymphatics, draining to the upper and middle deep jugular nodes.",
+  "r": ""
+ }
+]

@@ -1,0 +1,10 @@
+[
+ {
+  "cid": "C01593",
+  "reason": "Depends on survey data (households without a culture positive case in the first survey) that are not given; cannot be answered or reconstructed."
+ },
+ {
+  "cid": "C01625",
+  "reason": "Depends on a results table ('table above') that is not present; absolute risk cannot be calculated or reconstructed."
+ }
+]

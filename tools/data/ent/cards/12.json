@@ -1,0 +1,246 @@
+[
+ {
+  "id": "12-f1",
+  "f": "Which ear disease gives most complications?",
+  "a": "Atticoantral CSOM",
+  "w": "Cholesteatoma erodes bone, exposing dura, sinus, labyrinth and facial nerve.",
+  "x": "Tubotympanic is safe because complications are rare.",
+  "r": "",
+  "covers": [
+   "12-1"
+  ]
+ },
+ {
+  "id": "12-f2",
+  "f": "By which routes does middle ear infection spread into the cranium?",
+  "a": "Bone erosion, venous thrombophlebitis and preformed pathways (dehiscences, windows, fractures, old surgery); not the Eustachian tube",
+  "w": "Spread occurs by bone erosion, venous thrombophlebitis and preformed pathways.",
+  "r": "",
+  "covers": [
+   "12-2"
+  ]
+ },
+ {
+  "id": "12-f3",
+  "f": "Commonest complication of acute suppurative otitis media?",
+  "a": "Acute mastoiditis",
+  "w": "Mastoid air cells are continuous with the middle ear.",
+  "r": "",
+  "covers": [
+   "12-3"
+  ]
+ },
+ {
+  "id": "12-f4",
+  "f": "What is the reservoir sign?",
+  "a": "Meatus refills with pus at once after mopping, positive in acute mastoiditis",
+  "w": "The mastoid acts as a reservoir; it is an indication for cortical mastoidectomy.",
+  "r": "Dhingra 6th ed, pdf p.93",
+  "covers": [
+   "12-4"
+  ]
+ },
+ {
+  "id": "12-f5",
+  "f": "Sagging of the posterosuperior wall of the deep meatus indicates?",
+  "a": "Acute mastoiditis",
+  "w": "Periosteal thickening over the antrum causes it.",
+  "x": "A furuncle lies in the outer cartilaginous canal.",
+  "r": "Dhingra 6th ed, pdf p.92",
+  "covers": [
+   "12-5"
+  ]
+ },
+ {
+  "id": "12-f6",
+  "f": "Recurrent pain, discharge, postauricular redness and protruding pinna after AOM treated with amoxicillin: diagnosis?",
+  "a": "Acute mastoiditis",
+  "w": "Partial antibiotic treatment can mask but not prevent it.",
+  "r": "",
+  "covers": [
+   "12-6"
+  ]
+ },
+ {
+  "id": "12-f7",
+  "f": "Postauricular swelling with protruding pinna and coalescence on X-ray: diagnosis?",
+  "a": "Subperiosteal (mastoid) abscess",
+  "w": "Pus breaks through the cortex and pushes the pinna forwards, outwards and downwards.",
+  "x": "Bezold abscess is in the upper neck.",
+  "r": "",
+  "covers": [
+   "12-7"
+  ]
+ },
+ {
+  "id": "12-f8",
+  "f": "Indications for cortical mastoidectomy?",
+  "a": "Acute coalescent mastoiditis failing medical treatment, and abscess formation (subperiosteal, Bezold)",
+  "w": "It clears the diseased air cells while preserving the middle ear.",
+  "x": "Modified radical is for chronic disease and cholesteatoma.",
+  "r": "Dhingra 6th ed, pdf p.93",
+  "covers": [
+   "12-8",
+   "12-9",
+   "12-10"
+  ]
+ },
+ {
+  "id": "12-f9",
+  "f": "Where is a Bezold abscess?",
+  "a": "Deep to the sternocleidomastoid in the upper neck",
+  "w": "Pus breaks through the medial side of the mastoid tip.",
+  "x": "Over the zygoma root is a zygomatic abscess.",
+  "r": "Dhingra 6th ed, pdf p.93",
+  "covers": [
+   "12-11"
+  ]
+ },
+ {
+  "id": "12-f10",
+  "f": "CSOM with vertigo, severe sensorineural loss, fever and nystagmus to the healthy side: diagnosis?",
+  "a": "Suppurative labyrinthitis",
+  "w": "Diffuse infection destroys cochlear and vestibular function.",
+  "x": "Meniere's is afebrile and episodic.",
+  "r": "",
+  "covers": [
+   "12-12",
+   "12-13"
+  ]
+ },
+ {
+  "id": "12-f11",
+  "f": "Positive fistula test in cholesteatoma suggests?",
+  "a": "Erosion of the lateral semicircular canal",
+  "w": "Meatal pressure transmits to the labyrinth causing vertigo and nystagmus.",
+  "r": "Dhingra 6th ed, pdf p.95",
+  "covers": [
+   "12-14"
+  ]
+ },
+ {
+  "id": "12-f12",
+  "f": "CSOM with cholesteatoma and acute vertigo: treatment?",
+  "a": "Early mastoid exploration",
+  "w": "Remove the cholesteatoma to save the labyrinth and prevent intracranial spread.",
+  "x": "Sedatives treat only the symptom.",
+  "r": "Dhingra 6th ed, pdf p.95",
+  "covers": [
+   "12-15"
+  ]
+ },
+ {
+  "id": "12-f13",
+  "f": "Which complication of chronic otitis media needs immediate mastoid exploration?",
+  "a": "Facial nerve paralysis",
+  "w": "Cholesteatoma or granulations compress the nerve; explore and decompress.",
+  "x": "Meningitis and brain abscess are controlled medically or neurosurgically first.",
+  "r": "",
+  "covers": [
+   "12-16"
+  ]
+ },
+ {
+  "id": "12-f14",
+  "f": "Gradenigo syndrome: what is it and which nerves?",
+  "a": "Petrositis (petrous apex infection) with retro-orbital pain (V) and diplopia (VI palsy), plus ear discharge",
+  "w": "The trigeminal ganglion and abducent nerve in Dorello's canal are irritated.",
+  "h": "Triad: discharge, deep pain, VI palsy.",
+  "x": "Cavernous sinus thrombosis has proptosis and chemosis.",
+  "r": "Dhingra 6th ed, pdf p.94",
+  "covers": [
+   "12-17",
+   "12-18",
+   "12-19"
+  ]
+ },
+ {
+  "id": "12-f15",
+  "f": "Commonest intracranial complication of otitis media, and how does it present?",
+  "a": "Meningitis: fever, headache, neck stiffness, positive Kernig sign, altered consciousness",
+  "w": "Subdural abscess adds focal signs.",
+  "x": "Extradural abscess is often silent.",
+  "r": "Dhingra 6th ed, pdf p.96",
+  "covers": [
+   "12-20",
+   "12-21",
+   "12-22"
+  ]
+ },
+ {
+  "id": "12-f16",
+  "f": "Suspected intracranial complication of unsafe CSOM: first investigation?",
+  "a": "CT scan of temporal bone and brain",
+  "w": "Do it before any lumbar puncture, which could cause coning.",
+  "r": "Dhingra 6th ed, pdf p.98",
+  "covers": [
+   "12-23"
+  ]
+ },
+ {
+  "id": "12-f17",
+  "f": "Picket-fence fever, rigors, anaemia and upper neck tenderness in a CSOM patient: diagnosis?",
+  "a": "Lateral sinus thrombophlebitis",
+  "w": "Septic emboli release gives hectic fever; the thrombus may extend into the internal jugular vein.",
+  "x": "Brain abscess gives low-grade fever with focal signs.",
+  "r": "Dhingra 6th ed, pdf p.99",
+  "covers": [
+   "12-24",
+   "12-25"
+  ]
+ },
+ {
+  "id": "12-f18",
+  "f": "What is Griesinger's sign?",
+  "a": "Oedema over the posterior mastoid from mastoid emissary vein thrombosis; seen in lateral sinus thrombophlebitis",
+  "w": "Thrombus spreads from the sigmoid sinus into the emissary vein.",
+  "r": "Dhingra 6th ed, pdf p.99",
+  "covers": [
+   "12-26",
+   "12-27"
+  ]
+ },
+ {
+  "id": "12-f19",
+  "f": "Which intracranial complication needs immediate ENT surgery?",
+  "a": "Lateral sinus thrombosis",
+  "w": "Urgent mastoidectomy with sinus exposure and thrombus removal.",
+  "x": "Brain and subdural abscess go to neurosurgeons first.",
+  "r": "",
+  "covers": [
+   "12-28"
+  ]
+ },
+ {
+  "id": "12-f20",
+  "f": "Treatment of otogenic extradural abscess?",
+  "a": "Mastoidectomy removing bone to healthy dura, with antibiotics",
+  "w": "It is drained through the mastoid by the ENT surgeon.",
+  "r": "Dhingra 6th ed, pdf p.96",
+  "covers": [
+   "12-29"
+  ]
+ },
+ {
+  "id": "12-f21",
+  "f": "CSOM with headache, contralateral weakness, hemianopia and aphasia: diagnosis?",
+  "a": "Temporal lobe abscess",
+  "w": "Tegmen erosion spreads infection to the temporal lobe.",
+  "x": "Cerebellar abscess gives ipsilateral cerebellar signs.",
+  "r": "Dhingra 6th ed, pdf p.98",
+  "covers": [
+   "12-30"
+  ]
+ },
+ {
+  "id": "12-f22",
+  "f": "A sign of otogenic cerebellar abscess?",
+  "a": "Dysdiadochokinesia (ipsilateral cerebellar signs)",
+  "w": "Also intention tremor, past-pointing, ataxia and nystagmus.",
+  "x": "Hemiplegia, aphasia point to temporal lobe.",
+  "r": "Dhingra 6th ed, pdf p.98",
+  "covers": [
+   "12-31"
+  ]
+ }
+]

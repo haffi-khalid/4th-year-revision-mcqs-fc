@@ -1,0 +1,585 @@
+[
+ {
+  "cids": [
+   "C00110"
+  ],
+  "stem": "Simple (ethmoidal) nasal polyps arise from:",
+  "options": {
+   "A": "Antrum",
+   "B": "Ethmoid sinuses",
+   "C": "Frontal sinus",
+   "D": "Inferior turbinate",
+   "E": "Inferior meatus"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Simple multiple polypi arise from the ethmoid sinuses and lateral wall of the nose (middle meatus, uncinate, bulla, middle turbinate). The antrum is the origin of the antrochoanal polyp.",
+  "key_note": "Some paper keys marked A (Antrum); correct is B: the antrum gives rise to the antrochoanal polyp, not simple ethmoidal polypi.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01095"
+  ],
+  "stem": "Nasal polypi commonly arise from which site of the nasal cavity?",
+  "options": {
+   "A": "Middle turbinate",
+   "B": "Middle meatus",
+   "C": "Inferior meatus",
+   "D": "Septum",
+   "E": "Floor"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Multiple polypi always arise from the lateral wall, usually the middle meatus; allergic polypi almost never arise from the septum or floor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01173"
+  ],
+  "stem": "All of the following contribute to the pathophysiology of nasal polyps except:",
+  "options": {
+   "A": "Complex anatomy",
+   "B": "Poor ventilation",
+   "C": "Allergy",
+   "D": "Poor blood supply",
+   "E": "Infection"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Polyps form from oedema of the mucosa in the narrow, poorly ventilated middle meatus, driven by allergy and infection. Poor blood supply is not a factor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01094"
+  ],
+  "stem": "Bilateral nasal polyps are most commonly seen in:",
+  "options": {
+   "A": "Nasal allergy",
+   "B": "Acute infection of nasal mucosa",
+   "C": "Chronic bacterial sinusitis",
+   "D": "Atrophic rhinitis",
+   "E": "Rhinitis medicamentosa"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Bilateral ethmoidal polypi are classically linked to allergy (with chronic rhinosinusitis), whereas the solitary antrochoanal polyp is linked to infection.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01027"
+  ],
+  "stem": "Ethmoidal polyposis is usually associated with:",
+  "options": {
+   "A": "Tuberculosis",
+   "B": "Bronchial asthma",
+   "C": "Diabetes mellitus",
+   "D": "Pneumonia",
+   "E": "Malignancy"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Ethmoidal polypi are associated with asthma, aspirin intolerance, cystic fibrosis and allergic fungal sinusitis; about 7% of asthmatics have polyps.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01133"
+  ],
+  "stem": "Nasal polyps are associated with all of the following except:",
+  "options": {
+   "A": "Vasomotor rhinitis",
+   "B": "Allergic rhinitis",
+   "C": "Atrophic rhinitis",
+   "D": "Aspirin sensitivity"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Atrophic rhinitis shows atrophy of mucosa and bone with crusting, the opposite of polypoidal oedema.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01147"
+  ],
+  "stem": "Which one of the following is not a cause of nasal polyposis?",
+  "options": {
+   "A": "Allergic rhinosinusitis",
+   "B": "Fungal rhinosinusitis",
+   "C": "Aspirin intolerance",
+   "D": "McCune-Albright syndrome",
+   "E": "Kartagener syndrome"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "McCune-Albright syndrome causes fibrous dysplasia of bone, not polyps. Allergic fungal sinusitis, aspirin intolerance and Kartagener syndrome are all recognised causes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00403"
+  ],
+  "stem": "A 25-year-old woman has watery nasal discharge, sneezing and nasal irritation, with childhood asthma. Examination shows multiple white glistening masses in both nasal cavities, and her symptoms worsened after taking aspirin for a headache. What is the most probable diagnosis?",
+  "options": {
+   "A": "Allergic rhinitis",
+   "B": "Chronic sinusitis",
+   "C": "Ethmoidal nasal polyps",
+   "D": "Samter's triad"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Samter's triad is nasal polypi, asthma and aspirin intolerance; about a third of aspirin-intolerant patients have polyps.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01024"
+  ],
+  "stem": "A 30-year-old man with bilateral ethmoidal nasal polyps also has bronchial asthma. Which medicine should he avoid?",
+  "options": {
+   "A": "Ephedrine",
+   "B": "Aspirin",
+   "C": "Quinine",
+   "D": "Erythromycin",
+   "E": "Xylocaine"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Polyps with asthma raise the possibility of aspirin sensitivity (Samter's triad); aspirin and other NSAIDs can trigger severe bronchospasm.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01841"
+  ],
+  "stem": "A child has nasal polyps, recurrent pulmonary infections and malabsorption. What is the most likely underlying diagnosis?",
+  "options": {
+   "A": "Cystic fibrosis",
+   "B": "Kartagener syndrome",
+   "C": "Samter's triad",
+   "D": "Allergic fungal sinusitis",
+   "E": "Churg-Strauss syndrome"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Nasal polyps in a child with chest infections and malabsorption suggest cystic fibrosis (mucoviscidosis); about 20% of these patients form polyps due to abnormal thick mucus.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00962"
+  ],
+  "stem": "Round, smooth, soft, translucent, yellow or pale, glistening structures resulting from prolapsed lining of the ethmoid sinuses and blocking the nose to a variable degree depending on their size are:",
+  "options": {
+   "A": "Simple (ethmoidal) nasal polyps",
+   "B": "Antrochoanal polyp",
+   "C": "Nasal turbinate",
+   "D": "Inverted papilloma",
+   "E": "Furunculosis"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "This describes simple ethmoidal polypi as seen on anterior rhinoscopy: pale, glistening, grape-like, insensitive to probing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01149"
+  ],
+  "stem": "Most consistent feature of ethmoidal nasal polyps is:",
+  "options": {
+   "A": "They are multiple and bilateral",
+   "B": "Recurrence rate is 80 to 90% after endoscopic sinus surgery",
+   "C": "Antihistamines can reduce their size",
+   "D": "They are always allergic in nature",
+   "E": "Endoscopic removal is the only treatment option"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Ethmoidal polypi are typically multiple and bilateral. Recurrence is common but not 80 to 90%, they are multifactorial rather than always allergic, and steroids and other surgery are also used.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01136"
+  ],
+  "stem": "All of the following are features of ethmoidal nasal polyps except:",
+  "options": {
+   "A": "Oedematous hypertrophic mucosa",
+   "B": "Non-neoplastic lesion",
+   "C": "Multiplicity and bilaterality",
+   "D": "Responsiveness to corticosteroids",
+   "E": "Usually a young adult"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Ethmoidal polypi are non-neoplastic masses of oedematous mucosa, multiple, bilateral and steroid-responsive, and are mostly seen in adults; youth is a feature of the antrochoanal polyp.",
+  "key_note": "Paper key marked A; correct is E: polyps are indeed oedematous hypertrophied mucosa, whereas children and young adults are typical of antrochoanal, not ethmoidal, polyps.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00490"
+  ],
+  "stem": "Regarding ethmoidal nasal polyps, which one is false?",
+  "options": {
+   "A": "Multiple in number",
+   "B": "Recurrence rate is very high",
+   "C": "Diagnosed on posterior rhinoscopy",
+   "D": "Allergic in nature",
+   "E": "Best treatment option is FESS"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Ethmoidal polyps grow forward and are seen on anterior rhinoscopy; it is the antrochoanal polyp that grows backwards and is seen on posterior rhinoscopy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00248"
+  ],
+  "stem": "A 25-year-old man has nasal obstruction, sneezing and rhinorrhoea. Anterior rhinoscopy shows bilateral pale, grape-like masses reducing patency on both sides. The rest of the ENT examination is normal. What is the most probable diagnosis?",
+  "options": {
+   "A": "Allergic rhinitis",
+   "B": "Antrochoanal polyp",
+   "C": "Bilateral ethmoidal polyps",
+   "D": "Bilateral inferior turbinate hypertrophy",
+   "E": "Inverted papilloma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Bilateral pale, glistening, grape-like masses are ethmoidal polypi. Hypertrophied turbinates are pink and bony hard on probing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01033"
+  ],
+  "stem": "A 30-year-old woman with extensive bilateral ethmoidal polyps complains of a change in her voice. What will be the character of her voice?",
+  "options": {
+   "A": "Hypernasality",
+   "B": "Hyponasality",
+   "C": "Hoarseness of voice",
+   "D": "Hot potato voice",
+   "E": "Stuttering"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Nasal obstruction blocks nasal resonance, giving hyponasal speech (rhinolalia clausa). Hypernasality occurs with palatal insufficiency.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01890",
+   "C01034"
+  ],
+  "stem": "A young woman has nasal discharge and blockage. Examination shows multiple greyish-white masses filling the whole nasal cavity. What is the most appropriate investigation if you are planning surgery?",
+  "options": {
+   "A": "CT scan nose and paranasal sinuses",
+   "B": "MRI nose and paranasal sinuses",
+   "C": "X-ray paranasal sinuses",
+   "D": "X-ray lateral view soft tissue nasopharynx",
+   "E": "Skin prick test"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "CT of the paranasal sinuses is essential before polyp surgery: it shows the extent of disease, excludes bony erosion and serves as a road map for FESS.",
+  "key_note": "Paper marks conflict (one source bolded C, X-ray PNS); correct is A, as plain X-rays are not adequate for surgical planning.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01199"
+  ],
+  "stem": "A 45-year-old watchman has gradually progressive bilateral nasal obstruction of 2 months. He has had two nasal operations for the same condition in the past and is otherwise healthy. Both nostrils are filled with greyish-white, glistening, grape-like masses, and imaging shows involvement of the sphenoid and ethmoid sinuses on both sides. The best treatment is:",
+  "options": {
+   "A": "Caldwell-Luc and external sphenoethmoidectomy",
+   "B": "Transantral ethmoidectomy (Horgan's operation)",
+   "C": "Functional endoscopic sinus surgery",
+   "D": "Oral and topical steroids alone",
+   "E": "Bilateral intranasal polypectomy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Recurrent extensive ethmoidal polyps with sinus involvement are best treated by FESS, which removes the polyps and opens and ventilates the involved sinuses; external and transantral approaches have been superseded.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01026",
+   "C01452"
+  ],
+  "stem": "Antrochoanal polyp arises from:",
+  "options": {
+   "A": "Maxillary sinus",
+   "B": "Ethmoid sinuses",
+   "C": "Sphenoid sinus",
+   "D": "Frontal sinus",
+   "E": "Lateral wall of nose"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The antrochoanal (Killian's) polyp arises from the maxillary antral mucosa near the accessory ostium, then grows through the ostium into the choana and nasopharynx.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01093"
+  ],
+  "stem": "What is the proposed aetiology of antrochoanal polyp?",
+  "options": {
+   "A": "Nose and sinus infection",
+   "B": "Nasal allergy",
+   "C": "Benign neoplasia",
+   "D": "Vascular hypertrophy",
+   "E": "Metastatic growth"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Exact cause is unknown but infection (with some allergy) is incriminated; Dhingra's comparison table lists infection for antrochoanal and allergy for ethmoidal polyps.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01231"
+  ],
+  "stem": "Regarding the antrochoanal polyp:",
+  "options": {
+   "A": "It is common",
+   "B": "It is mostly unilateral",
+   "C": "It extends posteriorly",
+   "D": "All of the above",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Antrochoanal polyp is a common, usually single and unilateral polyp that grows backwards to the choana and nasopharynx.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00936"
+  ],
+  "stem": "Regarding the antrochoanal polyp, which statement is correct?",
+  "options": {
+   "A": "The patient, commonly a young adult, complains of bilateral nasal obstruction",
+   "B": "The patient, commonly a child or young adult, complains of unilateral nasal obstruction which is worse on expiration",
+   "C": "The patient, commonly an older woman, complains of unilateral nasal obstruction which is worse on inspiration",
+   "D": "The patient, commonly an older man, complains of unilateral nasal obstruction which is worse on inspiration",
+   "E": "The patient, commonly an older woman, complains of unilateral nasal obstruction which is worse on expiration"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Antrochoanal polyp affects children and young adults and presents with unilateral obstruction; the choanal part acts like a ball valve, so obstruction is worse on expiration.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01135"
+  ],
+  "stem": "Bilateral nasal obstruction in antrochoanal polyp is the result of:",
+  "options": {
+   "A": "Maxillary sinusitis",
+   "B": "Deviated nasal septum",
+   "C": "Large size of polyp",
+   "D": "Turbinate hypertrophy"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "When the choanal part becomes large it fills the nasopharynx and blocks the opposite choana as well.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01134"
+  ],
+  "stem": "A unilateral nasal polyp may be:",
+  "options": {
+   "A": "Antrochoanal polyp",
+   "B": "Meningocele",
+   "C": "Neoplasm",
+   "D": "All of the above"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A unilateral polypoidal mass may be an antrochoanal polyp, but a meningocele or encephalocele (especially in a child) and a neoplasm (inverted papilloma, carcinoma) must be excluded; hence all unilateral polyps are imaged and sent for histology.",
+  "key_note": "Paper key marked A; correct is D: a unilateral 'polyp' may also be a meningocele or a neoplasm, which is why all polyps need histology.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01092",
+   "C00152",
+   "C00327",
+   "C01030",
+   "C01216",
+   "C00261"
+  ],
+  "stem": "A 13-year-old girl has left-sided nasal obstruction, worse on expiration than inspiration, for 6 months. No mass is seen on anterior rhinoscopy, but posterior rhinoscopy shows a smooth greyish mass covered in discharge, insensitive to touch and mobile. What is the diagnosis?",
+  "options": {
+   "A": "Foreign body",
+   "B": "Rhinolith",
+   "C": "Antrochoanal polyp",
+   "D": "Angiofibroma",
+   "E": "Rhabdomyosarcoma"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A smooth, mobile, insensitive greyish choanal mass causing expiratory obstruction in a young person is an antrochoanal polyp. Angiofibroma is firm, bleeds easily and occurs in adolescent boys.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00488"
+  ],
+  "stem": "The most important clinical examination to diagnose an antrochoanal polyp is:",
+  "options": {
+   "A": "Anterior rhinoscopy",
+   "B": "Posterior rhinoscopy",
+   "C": "Nasal patency test",
+   "D": "Probe test",
+   "E": "Spatula test"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Because the antrochoanal polyp grows backwards into the choana, it may be missed on anterior rhinoscopy and is seen as a globular mass on posterior rhinoscopy (or endoscopy).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00930"
+  ],
+  "stem": "The best investigation for an antrochoanal polyp is:",
+  "options": {
+   "A": "Smell identification test",
+   "B": "Skin prick test",
+   "C": "Water's view X-ray",
+   "D": "X-ray postnasal space, lateral view",
+   "E": "Coronal CT scan"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Dhingra: a lateral soft tissue X-ray of the nasopharynx shows a globular mass in the postnasal space, told apart from angiofibroma by a column of air behind the polyp. CT is used today to plan endoscopic surgery, but the book's diagnostic investigation is the lateral view.",
+  "key_note": "Reviewer had changed the paper key D to E (coronal CT); restored to D as Dhingra's antrochoanal polyp section names the lateral view X-ray (air column sign); CT is the modern planning scan.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01022",
+   "C01023"
+  ],
+  "stem": "A 55-year-old man has a polypoidal mass in the left nostril, diagnosed clinically as an antrochoanal polyp. Which of the following should be considered in the differential diagnosis?",
+  "options": {
+   "A": "Allergic fungal sinusitis",
+   "B": "Juvenile nasopharyngeal angiofibroma",
+   "C": "Dermoid cyst",
+   "D": "Inverted papilloma",
+   "E": "Squamous papilloma"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "A unilateral polypoidal mass in an older man must be distinguished from inverted papilloma (and malignancy), which arises from the lateral wall and can mimic a polyp; hence histology of every polyp.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01652"
+  ],
+  "stem": "A 25-year-old man undergoes intranasal polypectomy. The surgical specimen shows a classic dumb-bell appearance. What is the likely disease?",
+  "options": {
+   "A": "Antrochoanal polyp",
+   "B": "Bilateral nasal polyps",
+   "C": "Hypertrophied inferior turbinate",
+   "D": "Malignant growth"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The antrochoanal polyp has a thin antral stalk, a narrow part through the ostium and a large globular choanal part, giving a dumb-bell (trilobed) specimen.",
+  "key_note": "Paper key marked B (Bilateral nasal polyps); correct is A: the dumb-bell shape is characteristic of the antrochoanal polyp.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01233"
+  ],
+  "stem": "A 30-year-old woman has an antrochoanal polyp causing nasal obstruction and rhinitis. The treatment of antrochoanal polyp is:",
+  "options": {
+   "A": "Topical steroids",
+   "B": "Systemic steroids",
+   "C": "Antihistamine",
+   "D": "Immunotherapy",
+   "E": "Surgery"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Antrochoanal polyp does not respond to medical treatment; it is removed surgically, now usually endoscopically.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00158",
+   "C01976"
+  ],
+  "stem": "A 30-year-old man has an antrochoanal polyp confirmed on CT scan. What is the best surgical treatment?",
+  "options": {
+   "A": "Simple polypectomy",
+   "B": "Internal ethmoidectomy",
+   "C": "Caldwell-Luc operation",
+   "D": "Endoscopic sinus surgery",
+   "E": "Transantral ethmoidectomy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Endoscopic sinus surgery removes the polyp together with its antral origin through a middle meatal antrostomy, lowering recurrence; it has superseded simple avulsion and Caldwell-Luc.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01096",
+   "C00947",
+   "C01031",
+   "C01895"
+  ],
+  "stem": "What is the treatment of a recurrent antrochoanal polyp?",
+  "options": {
+   "A": "Inferior meatal antrostomy",
+   "B": "Medial maxillectomy",
+   "C": "Caldwell-Luc operation",
+   "D": "Antral lavage",
+   "E": "Avulsion with a snare"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Dhingra: a recurrent antrochoanal polyp may need the Caldwell-Luc operation to remove it completely from its antral origin and deal with coexistent maxillary sinusitis; today endoscopic sinus surgery with middle meatal antrostomy is usually preferred.",
+  "key_note": "",
+  "figure": ""
+ }
+]

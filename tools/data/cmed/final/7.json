@@ -1,0 +1,765 @@
+[
+ {
+  "cids": [
+   "C00975"
+  ],
+  "stem": "A researcher wants to carry out screening to identify the missing cases of disease in a specific community. For this purpose, the subjects chosen for the screening test should be:",
+  "options": {
+   "A": "Persons with mild illness",
+   "B": "Persons without an apparent illness",
+   "C": "Persons with overt disease",
+   "D": "Persons with malignant disease",
+   "E": "Persons cured from disease"
+  },
+  "answer": "B",
+  "explanation": "Screening is the search for unrecognised disease by rapidly applied tests in apparently healthy people. People with overt illness need diagnosis and treatment, not screening.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00063"
+  ],
+  "stem": "Screening for a disease is recommended when:",
+  "options": {
+   "A": "Case fatality rate is low",
+   "B": "Diagnostic test is not available",
+   "C": "Treatment is not available",
+   "D": "Natural history of the disease is unknown",
+   "E": "Prevalence is high"
+  },
+  "answer": "E",
+  "explanation": "A disease worth screening for should be an important health problem with high prevalence, a known natural history, a recognisable latent stage, confirmatory tests and effective treatment. The other options all argue against screening.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00053",
+   "C00441",
+   "C00682"
+  ],
+  "stem": "A hospital manager wants to implement a cost-effective screening programme for diabetes. Which type of screening offers the best balance between cost and coverage?",
+  "options": {
+   "A": "Accidental",
+   "B": "High risk",
+   "C": "Mass",
+   "D": "Multiphasic",
+   "E": "Opportunistic"
+  },
+  "answer": "B",
+  "explanation": "High risk (selective) screening targets groups most likely to have the disease, so it gives the highest yield per test and is the most economical. Mass screening of everyone costs far more for fewer new cases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01536"
+  ],
+  "stem": "In a community, identification of individuals at high risk of coronary heart disease and prevention of their risk factors is:",
+  "options": {
+   "A": "Selective screening",
+   "B": "Prospective screening",
+   "C": "Mass screening",
+   "D": "Multiphasic screening",
+   "E": "Prescriptive screening"
+  },
+  "answer": "A",
+  "explanation": "Applying screening only to people at high risk is called selective or high risk screening. Mass screening would cover the whole population regardless of risk.",
+  "key_note": "The source marked C (Mass screening) in red with A highlighted; correct is A: identifying high risk individuals is selective screening, as in the reference book key.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01542"
+  ],
+  "stem": "Detection of high blood pressure in an elderly primigravida is:",
+  "options": {
+   "A": "Mass screening",
+   "B": "High risk screening",
+   "C": "Multiphasic screening",
+   "D": "Opportunistic screening",
+   "E": "Periodical screening"
+  },
+  "answer": "B",
+  "explanation": "An elderly primigravida is at increased risk of pre-eclampsia, so checking her BP is screening applied selectively to a high risk group.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01538"
+  ],
+  "stem": "Detection of high blood pressure and urinary albumin in all young primigravidae reporting to an MCH centre is:",
+  "options": {
+   "A": "Mass screening",
+   "B": "High risk screening",
+   "C": "Multiphasic screening",
+   "D": "Opportunistic screening",
+   "E": "Selective screening"
+  },
+  "answer": "C",
+  "explanation": "Applying two or more screening tests together at one time to a group is multiphasic screening. Here every primigravida, not only high risk ones, gets both tests.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00626"
+  ],
+  "stem": "For screening of tuberculosis in a district, the Mantoux test, chest X-ray and sputum examination were all done on the same occasion. This is an example of:",
+  "options": {
+   "A": "Multiphasic screening",
+   "B": "High risk screening",
+   "C": "Selective screening",
+   "D": "Mass screening",
+   "E": "Opportunistic screening"
+  },
+  "answer": "A",
+  "explanation": "Multiphasic screening is the application of two or more screening tests in combination to a large number of people at one time.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00490"
+  ],
+  "stem": "Validity of a screening test includes:",
+  "options": {
+   "A": "Acceptability",
+   "B": "Repeatability",
+   "C": "Yield",
+   "D": "Specificity and sensitivity",
+   "E": "Association"
+  },
+  "answer": "D",
+  "explanation": "Validity is the ability of a test to separate those who have the disease from those who do not; its two components are sensitivity and specificity. Repeatability is reliability, a different criterion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01539",
+   "C01097"
+  ],
+  "stem": "The ability of a test to correctly identify those who have the disease is called:",
+  "options": {
+   "A": "Validity",
+   "B": "Specificity",
+   "C": "Sensitivity",
+   "D": "Positive predictive value",
+   "E": "Yield"
+  },
+  "answer": "C",
+  "explanation": "Sensitivity = true positives / (true positives + false negatives) x 100. Specificity is the ability to identify correctly those who do not have the disease.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00547"
+  ],
+  "stem": "The ability of a test to rule out false negatives (to avoid missing true cases) is:",
+  "options": {
+   "A": "Specificity",
+   "B": "Sensitivity",
+   "C": "Accuracy",
+   "D": "Prevalence",
+   "E": "Standard deviation"
+  },
+  "answer": "B",
+  "explanation": "A highly sensitive test misses very few cases, so false negatives are few and a negative result rules the disease out (SnNout). Specificity is about avoiding false positives.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01098"
+  ],
+  "stem": "A test has a sensitivity of 95% and a specificity of 80%. Which of the following best describes the implication of its high sensitivity?",
+  "options": {
+   "A": "Most people without the disease will test negative",
+   "B": "A positive result confirms the disease",
+   "C": "Most patients with the disease will be correctly identified",
+   "D": "Very few false positive results will occur",
+   "E": "The test is mainly useful for ruling disease in"
+  },
+  "answer": "C",
+  "explanation": "Sensitivity of 95% means 95 of every 100 diseased people test positive and only 5 are missed. With specificity of 80%, 20 of every 100 healthy people test falsely positive, so a positive result still needs confirmation.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00539"
+  ],
+  "stem": "A medical student suggests replacing an existing screening test with a new one that has higher sensitivity but slightly lower specificity. What would be the best justification to accept this change?",
+  "options": {
+   "A": "Reduces the number of people who need treatment",
+   "B": "Better for identifying more true positives early",
+   "C": "It increases false positives but misses more true cases",
+   "D": "The cost of testing will decrease",
+   "E": "It will reduce disease prevalence"
+  },
+  "answer": "B",
+  "explanation": "Higher sensitivity means fewer false negatives, so more true cases are picked up early, which is the main aim of screening. The price is more false positives, which a confirmatory test can sort out.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01096"
+  ],
+  "stem": "In a district hospital two tests are used for typhoid: the Widal test and blood culture. Widal is cheap but often positive in unrelated febrile illnesses. Blood culture is expensive but more accurate. Which test has higher specificity, and what is the implication?",
+  "options": {
+   "A": "Widal; fewer false positives",
+   "B": "Blood culture; it confirms the diagnosis more reliably",
+   "C": "Widal; better in endemic areas",
+   "D": "Both tests are equally specific and sensitive",
+   "E": "Widal; better for community screening"
+  },
+  "answer": "B",
+  "explanation": "Frequent positives in unrelated fevers mean many false positives, so Widal has low specificity. Blood culture isolates the organism, has few false positives and so confirms the diagnosis (SpPin).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00471"
+  ],
+  "stem": "You are designing a two-step screening protocol for cervical cancer. Which combination would be most appropriate to maximise accuracy and minimise unnecessary follow-up?",
+  "options": {
+   "A": "High specificity test followed by another high specificity test",
+   "B": "High sensitivity test followed by a high specificity test",
+   "C": "High specificity test followed by a high sensitivity test",
+   "D": "Low sensitivity test followed by a high specificity test",
+   "E": "High sensitivity test followed by a low specificity test"
+  },
+  "answer": "B",
+  "explanation": "In serial testing a highly sensitive first test catches nearly all cases, then a highly specific second test removes the false positives before costly follow-up.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01497"
+  ],
+  "stem": "The diagnostic or confirmatory test for hidden cases of diabetes mellitus detected in the community is:",
+  "options": {
+   "A": "Random blood sugar",
+   "B": "Fasting blood sugar",
+   "C": "Urinary glucose levels",
+   "D": "HbA1c",
+   "E": "Glucose tolerance test"
+  },
+  "answer": "E",
+  "explanation": "Urine sugar and blood sugar estimations are screening tests; the oral glucose tolerance test (2 hour plasma glucose of 11.1 mmol/l or more after 75 g glucose) is the classic confirmatory test. HbA1c is now also accepted but OGTT is the textbook answer.",
+  "key_note": "The source marked C (Urinary glucose levels); correct is E: urine glucose is only a crude screening test, the glucose tolerance test confirms the diagnosis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00065",
+   "C01537",
+   "C00442"
+  ],
+  "stem": "The interval between diagnosis of a disease at screening and when it would have been diagnosed due to the appearance of signs and symptoms is called:",
+  "options": {
+   "A": "Incubation period",
+   "B": "Infectivity period",
+   "C": "Lead time",
+   "D": "Serial interval",
+   "E": "Latent period"
+  },
+  "answer": "C",
+  "explanation": "Lead time is the advantage gained by screening: the period by which diagnosis is brought forward compared with usual diagnosis after symptoms.",
+  "key_note": "One paper's student circle was on Incubation period; correct is lead time, the period by which screening advances diagnosis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00680"
+  ],
+  "stem": "In screening, a parameter that gives a false estimate of survival rates, so that patients seem to live longer with the disease after it is uncovered by a screening test although there is no real increase in survival time, is known as:",
+  "options": {
+   "A": "Incubation period",
+   "B": "Infectivity period",
+   "C": "Lead time bias",
+   "D": "Serial interval",
+   "E": "Survival time"
+  },
+  "answer": "C",
+  "explanation": "Lead time bias: survival appears longer only because the clock started earlier at screening, not because death was delayed.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00681"
+  ],
+  "stem": "The amount of previously unrecognised disease that is diagnosed as a result of screening is known as:",
+  "options": {
+   "A": "Sensitivity",
+   "B": "Specificity",
+   "C": "Yield",
+   "D": "Validity",
+   "E": "True positive"
+  },
+  "answer": "C",
+  "explanation": "Yield depends on test sensitivity, disease prevalence and participation; screening high risk groups increases it.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01378"
+  ],
+  "stem": "A sample is regarded as a subset of:",
+  "options": {
+   "A": "Data",
+   "B": "Set",
+   "C": "Distribution",
+   "D": "Population",
+   "E": "Area"
+  },
+  "answer": "D",
+  "explanation": "A sample is a portion of the population that should carry its essential characteristics so that results can be generalised back to it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01630"
+  ],
+  "stem": "A researcher wants to study the prevalence of anaemia among women of reproductive age group (WORAG) in a rural area. The entire group of WORAG in that area, about whom the study draws conclusions, is an example of a:",
+  "options": {
+   "A": "Confounder",
+   "B": "Parameter",
+   "C": "Population",
+   "D": "Sample",
+   "E": "Statistic"
+  },
+  "answer": "C",
+  "explanation": "The whole group about which conclusions are drawn is the population; the women actually examined form the sample.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00051"
+  ],
+  "stem": "The population to which the results of a study can be generalised is known as the:",
+  "options": {
+   "A": "Population at risk",
+   "B": "Mid-year population",
+   "C": "Target population",
+   "D": "Exposed susceptibles",
+   "E": "Study population"
+  },
+  "answer": "C",
+  "explanation": "The target population is the larger group to which findings are generalised; the study population is the group from which the sample is actually drawn.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00298"
+  ],
+  "stem": "The mean of a sample is an important sample:",
+  "options": {
+   "A": "Parameter",
+   "B": "Statistic",
+   "C": "Variable",
+   "D": "Indicator",
+   "E": "Index"
+  },
+  "answer": "B",
+  "explanation": "A value calculated from a sample is a statistic; the corresponding value for the whole population is a parameter.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01370"
+  ],
+  "stem": "Sampling is used to study a population because it is:",
+  "options": {
+   "A": "Expensive",
+   "B": "Difficult",
+   "C": "Time efficient",
+   "D": "Biased",
+   "E": "Rare"
+  },
+  "answer": "C",
+  "explanation": "Studying a sample instead of the whole population saves time, money and manpower.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01374"
+  ],
+  "stem": "What is a sample called if it represents one or a few characteristics of the population more than others?",
+  "options": {
+   "A": "Good sample",
+   "B": "Bad sample",
+   "C": "Biased sample",
+   "D": "Ineffective sample",
+   "E": "Effective sample"
+  },
+  "answer": "C",
+  "explanation": "A sample that over-represents some characteristics is not representative; it is a biased sample.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01371"
+  ],
+  "stem": "What effect does increasing the sample size have on the sampling error?",
+  "options": {
+   "A": "It increases the sampling error",
+   "B": "It reduces the sampling error",
+   "C": "It has no effect on sampling error",
+   "D": "All of the above",
+   "E": "None of the above"
+  },
+  "answer": "B",
+  "explanation": "Standard error falls as sample size rises (it is proportional to 1 divided by the square root of n), so a bigger sample reduces sampling error.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00463"
+  ],
+  "stem": "The sampling technique in which every individual of the population has an equal chance of being selected in the sample is described by which term?",
+  "options": {
+   "A": "Probability sampling",
+   "B": "Convenience sampling",
+   "C": "Purposive sampling",
+   "D": "Quota sampling",
+   "E": "Sequential sampling"
+  },
+  "answer": "A",
+  "explanation": "In probability (random) sampling each unit has a known, equal chance of selection, which allows sampling error to be estimated. The other options are non-probability methods.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01376"
+  ],
+  "stem": "Which of these sampling methods is based on equal probability of selection for every unit?",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Stratified random sampling",
+   "C": "Systematic sampling",
+   "D": "Multistage sampling",
+   "E": "Cluster sampling"
+  },
+  "answer": "A",
+  "explanation": "In simple random sampling every unit in the sampling frame has the same chance of selection, usually by lottery or a table of random numbers.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01358"
+  ],
+  "stem": "Which of the following is a benefit of using simple random sampling?",
+  "options": {
+   "A": "The results are always representative",
+   "B": "Interviewers can choose respondents freely",
+   "C": "Informants can refuse to participate",
+   "D": "We can calculate the accuracy of the results",
+   "E": "No sampling frame is required"
+  },
+  "answer": "D",
+  "explanation": "Because selection is by chance, sampling error can be estimated, so the accuracy (precision) of results can be calculated. It still needs a full sampling frame and is not guaranteed to be representative.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01375"
+  ],
+  "stem": "Simple random sampling is not appropriate for a:",
+  "options": {
+   "A": "Large population",
+   "B": "Small population",
+   "C": "Homogeneous population",
+   "D": "Heterogeneous population",
+   "E": "Legal research"
+  },
+  "answer": "D",
+  "explanation": "In a heterogeneous population a simple random sample may miss small subgroups; stratified random sampling is used instead.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00405",
+   "C00921",
+   "C01365"
+  ],
+  "stem": "In an epidemiological study, every 10th person is selected from the population. This sampling method is called:",
+  "options": {
+   "A": "Simple random",
+   "B": "Stratified random",
+   "C": "Systematic random",
+   "D": "Cluster random",
+   "E": "Multistage"
+  },
+  "answer": "C",
+  "explanation": "Selecting every kth unit after a random start (k = population size / sample size) is systematic random sampling.",
+  "key_note": "One paper's student circle was on B (Stratified random); correct is C: picking every 10th unit is systematic sampling.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01251",
+   "C01372"
+  ],
+  "stem": "In a study, a heterogeneous population is divided into homogeneous sub-groups and then subjects are selected randomly from each of these sub-groups. What type of sampling is this?",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Cluster random sampling",
+   "C": "Systematic random sampling",
+   "D": "Stratified random sampling",
+   "E": "Judgmental sampling"
+  },
+  "answer": "D",
+  "explanation": "Stratified random sampling divides the population into strata (age, sex, religion) and draws a random sample from each, so every subgroup is represented.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00039",
+   "C00575",
+   "C00856"
+  ],
+  "stem": "In a village of 300 population, 60% are Hindus, 20% Muslims, 10% Sikhs and 10% Christians. We want to take a sample of 10% of the population to study the eating habits of this population. The best method would be:",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Stratified random sampling",
+   "C": "Systematic random sampling",
+   "D": "Snowball sampling",
+   "E": "Cluster sampling"
+  },
+  "answer": "B",
+  "explanation": "Eating habits differ by religious group, so the population is divided into these strata and a random sample taken from each, ensuring every group is represented.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00855"
+  ],
+  "stem": "A toothpaste manufacturing company wants to conduct a school survey for dental caries and at the end distribute small packs of toothpaste with toothbrushes to the sampled children. The best sampling technique would be:",
+  "options": {
+   "A": "Cluster sampling",
+   "B": "Convenience sampling",
+   "C": "Purposive sampling",
+   "D": "Stratified sampling",
+   "E": "Systematic sampling"
+  },
+  "answer": "D",
+  "explanation": "Caries varies with age and class, so stratifying the schoolchildren and sampling randomly from each stratum gives a representative sample.",
+  "key_note": "Answer as per the paper key; cluster sampling of whole schools is also defensible for this loosely worded question.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01377"
+  ],
+  "stem": "Division of the entire population into different groups and then selection of the sample (not at random) in proportion to the size of each group in the population is called:",
+  "options": {
+   "A": "Stratified sampling",
+   "B": "Sequential sampling",
+   "C": "Cluster sampling",
+   "D": "Quota sampling",
+   "E": "Purposive sampling"
+  },
+  "answer": "D",
+  "explanation": "In quota sampling the researcher fills a set quota from each segment in proportion to its size, without random selection. If selection within groups is random, it becomes stratified sampling.",
+  "key_note": "Stem clarified by reviewer: without the word random, proportionate stratified sampling would also fit.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01369"
+  ],
+  "stem": "For a survey, a village is divided into five lanes; lanes are then selected at random and all households in the selected lanes are surveyed. This is an example of:",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Stratified random sampling",
+   "C": "Systematic random sampling",
+   "D": "Cluster random sampling",
+   "E": "Quota sampling"
+  },
+  "answer": "D",
+  "explanation": "Natural geographical groups such as lanes, mohallas or villages are clusters; selecting some clusters at random and studying all units in them is cluster sampling.",
+  "key_note": "Stem clarified and option E added by reviewer: if a random sample were drawn from every lane, it would be stratified sampling.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00404",
+   "C00550"
+  ],
+  "stem": "The type of sampling technique recommended by WHO for assessing EPI (immunisation) coverage in children is:",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Stratified sampling",
+   "C": "Quota sampling",
+   "D": "Cluster sampling",
+   "E": "Snowball sampling"
+  },
+  "answer": "D",
+  "explanation": "WHO's EPI coverage survey uses 30 clusters x 7 children, a cluster sampling method that needs no complete list of children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00062"
+  ],
+  "stem": "In a study, first schools are sampled, then sections within them, and finally students. This type of sampling is known as:",
+  "options": {
+   "A": "Simple random",
+   "B": "Multistage",
+   "C": "Cluster",
+   "D": "Convenient",
+   "E": "Snowball"
+  },
+  "answer": "B",
+  "explanation": "Sampling done in successive stages (schools, then sections, then students) is multistage sampling.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00922"
+  ],
+  "stem": "In non-probability sampling, subjects are selected:",
+  "options": {
+   "A": "By lottery",
+   "B": "By Tippett's table",
+   "C": "Deliberately",
+   "D": "By a table of random digits",
+   "E": "By a flash table"
+  },
+  "answer": "C",
+  "explanation": "Non-probability samples are chosen deliberately or by convenience, not by chance. Lottery and random number tables (Tippett's) are tools of random sampling.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00052",
+   "C01519"
+  ],
+  "stem": "The sampling technique in which the researcher identifies a few subjects and then asks them to identify others with the same criteria to increase the sample size is:",
+  "options": {
+   "A": "Simple random",
+   "B": "Convenient",
+   "C": "Snowball",
+   "D": "Stratified",
+   "E": "Cluster"
+  },
+  "answer": "C",
+  "explanation": "In snowball (network) sampling each participant refers others like them, so the sample grows like a rolling snowball.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00461",
+   "C00307"
+  ],
+  "stem": "The sampling technique used to reach hidden or hard-to-reach population subgroups during research is:",
+  "options": {
+   "A": "Cluster sampling",
+   "B": "Convenience sampling",
+   "C": "Snowball sampling",
+   "D": "Stratified sampling",
+   "E": "Random sampling"
+  },
+  "answer": "C",
+  "explanation": "Hidden groups such as injecting drug users or sex workers have no sampling frame, so members are reached through referrals by other members (snowball sampling).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00302"
+  ],
+  "stem": "A study is being done to identify an ear lobe crease as a marker of ischaemic heart disease. Which parameter will best show the usefulness of this easily observed clinical sign?",
+  "options": {
+   "A": "Sensitivity",
+   "B": "Positive predictive value",
+   "C": "Validity",
+   "D": "Specificity",
+   "E": "Negative predictive value"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Positive predictive value is the probability that a person with a positive sign actually has the disease, which is what a clinician needs to know when the sign is seen.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00297"
+  ],
+  "stem": "A study has been planned to assess high risk behaviours of transgender people in a community. What is the most appropriate sampling technique?",
+  "options": {
+   "A": "Cluster",
+   "B": "Simple random",
+   "C": "Stratified",
+   "D": "Snowball",
+   "E": "Systematic random"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Snowball sampling, in which each participant refers others, is used for hidden or hard-to-reach populations with no sampling frame, such as transgender people or drug users.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01629"
+  ],
+  "stem": "In a screening test 2 x 2 table, if 'A' is true positive, 'B' false positive, 'C' false negative and 'D' true negative, then 'A + C' means:",
+  "options": {
+   "A": "Total number of diseased",
+   "B": "Total number of negative results",
+   "C": "Total number of not diseased",
+   "D": "Total number of positive results",
+   "E": "Total number subjected to the screening test"
+  },
+  "answer": "A",
+  "explanation": "True positives plus false negatives are everyone who actually has the disease; A + C is the denominator for sensitivity, A / (A + C).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01651"
+  ],
+  "stem": "A test result that indicates a person does not have a specific disease when the person actually does have it is a:",
+  "options": {
+   "A": "True positive",
+   "B": "False positive",
+   "C": "True negative",
+   "D": "False negative",
+   "E": "Equivocal result"
+  },
+  "answer": "D",
+  "explanation": "A diseased person testing negative is a false negative; a high false negative rate means low sensitivity.",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ }
+]

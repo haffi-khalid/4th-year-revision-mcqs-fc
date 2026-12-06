@@ -1,0 +1,337 @@
+[
+ {
+  "id": "19-f1",
+  "covers": [
+   "19-1",
+   "19-2"
+  ],
+  "f": "Define enophthalmos and exophthalmos.",
+  "a": "Enophthalmos is a sunken globe; exophthalmos is a protruding globe.",
+  "w": "Exophthalmos is the term often used for thyroid proptosis.",
+  "r": ""
+ },
+ {
+  "id": "19-f2",
+  "covers": [
+   "19-3"
+  ],
+  "f": "Which is NOT a sign of orbital disease: proptosis, restricted movements, optic atrophy or neovascularization?",
+  "a": "Neovascularization.",
+  "w": "It reflects retinal ischaemia, not orbital disease.",
+  "r": ""
+ },
+ {
+  "id": "19-f3",
+  "covers": [
+   "19-4"
+  ],
+  "f": "Which orbital injury causes enophthalmos?",
+  "a": "Blow-out fracture of the orbital floor.",
+  "w": "Orbital contents herniate into the maxillary sinus, so the orbit effectively enlarges and the globe sinks.",
+  "r": ""
+ },
+ {
+  "id": "19-f4",
+  "covers": [
+   "19-6"
+  ],
+  "f": "Most common cause of proptosis in adults?",
+  "a": "Thyroid eye disease.",
+  "w": "Jatoi calls it the commonest cause of both unilateral and bilateral proptosis. In children, orbital cellulitis is the commoner cause.",
+  "r": "Jatoi, pdf p.271"
+ },
+ {
+  "id": "19-f5",
+  "covers": [
+   "19-7",
+   "19-8"
+  ],
+  "f": "Which conditions cause exophthalmos?",
+  "a": "Thyroid disease and orbital cellulitis.",
+  "w": "Floor fracture and phthisis cause enophthalmos; high myopia only gives pseudo-proptosis.",
+  "r": ""
+ },
+ {
+  "id": "19-f6",
+  "covers": [
+   "19-9"
+  ],
+  "f": "Which tumours present with axial proptosis and visual loss?",
+  "a": "Optic nerve glioma and meningioma.",
+  "w": "They lie within the muscle cone.",
+  "r": ""
+ },
+ {
+  "id": "19-f7",
+  "covers": [
+   "19-10"
+  ],
+  "f": "Which is NOT a cause of exophthalmos: carotid-cavernous fistula, optic glioma, haemangioma or iris coloboma?",
+  "a": "Iris coloboma.",
+  "w": "It is a developmental iris gap and does not alter orbital volume.",
+  "r": ""
+ },
+ {
+  "id": "19-f8",
+  "covers": [
+   "19-11",
+   "19-12"
+  ],
+  "f": "Which tumour causes eccentric proptosis down and in?",
+  "a": "Lacrimal gland tumour.",
+  "w": "It lies superotemporally. Intraconal lesions give axial proptosis.",
+  "r": ""
+ },
+ {
+  "id": "19-f9",
+  "covers": [
+   "19-13"
+  ],
+  "f": "Commonest primary orbital malignancy of childhood?",
+  "a": "Rhabdomyosarcoma.",
+  "w": "It causes rapidly progressive proptosis around age 7.",
+  "x": "Retinoblastoma is intraocular.",
+  "r": ""
+ },
+ {
+  "id": "19-f10",
+  "covers": [
+   "19-14"
+  ],
+  "f": "Reducible canthal swelling with cough impulse suggests?",
+  "a": "Meningo-encephalocele.",
+  "w": "It communicates with the cranial cavity through a bony defect.",
+  "x": "Dermoid is firm and non-reducible.",
+  "r": ""
+ },
+ {
+  "id": "19-f11",
+  "covers": [
+   "19-15",
+   "19-16"
+  ],
+  "f": "Head injury followed by pulsatile proptosis, chemosis, bruit and thrill: diagnosis?",
+  "a": "Carotid-cavernous fistula, the commonest cause of pulsating exophthalmos.",
+  "w": "Compressing the ipsilateral carotid abolishes the bruit.",
+  "r": ""
+ },
+ {
+  "id": "19-f12",
+  "covers": [
+   "19-17",
+   "19-18",
+   "19-19"
+  ],
+  "f": "What separates preseptal from orbital cellulitis?",
+  "a": "The orbital septum: preseptal is in front, with normal globe, movements and pupils.",
+  "w": "Orbital cellulitis adds proptosis, painful restricted movements and vision loss.",
+  "r": "Jatoi, pdf p.265"
+ },
+ {
+  "id": "19-f13",
+  "covers": [
+   "19-20"
+  ],
+  "f": "Commonest predisposing factor of orbital cellulitis?",
+  "a": "Spread from adjacent sinuses (ethmoid).",
+  "w": "Trauma, surgery and bacteraemia are less common.",
+  "r": ""
+ },
+ {
+  "id": "19-f14",
+  "covers": [
+   "19-21"
+  ],
+  "f": "Commonest organism of orbital cellulitis in adults?",
+  "a": "Staphylococcus aureus.",
+  "w": "Streptococci follow; H. influenzae was important in unvaccinated children.",
+  "r": ""
+ },
+ {
+  "id": "19-f15",
+  "covers": [
+   "19-22",
+   "19-23"
+  ],
+  "f": "Fever, proptosis, restricted movements, RAPD after sinusitis: diagnosis and investigation of choice?",
+  "a": "Orbital cellulitis; CT of orbits and sinuses.",
+  "w": "CT shows sinus source and abscess needing drainage.",
+  "r": ""
+ },
+ {
+  "id": "19-f16",
+  "covers": [
+   "19-24",
+   "19-25"
+  ],
+  "f": "Management of orbital cellulitis?",
+  "a": "Admission with intravenous broad-spectrum antibiotics.",
+  "w": "It is an emergency. Steroids alone would worsen infection.",
+  "r": ""
+ },
+ {
+  "id": "19-f17",
+  "covers": [
+   "19-26"
+  ],
+  "f": "Life-threatening complication of orbital cellulitis?",
+  "a": "Brain abscess (also meningitis, cavernous sinus thrombosis).",
+  "w": "Subperiosteal abscess threatens sight rather than life.",
+  "r": ""
+ },
+ {
+  "id": "19-f18",
+  "covers": [
+   "19-27"
+  ],
+  "f": "What causes proptosis in thyroid eye disease?",
+  "a": "Extraocular muscle swelling (with orbital fat expansion).",
+  "w": "Antibody driven inflammation enlarges the muscles 4 to 8 times while tendons are spared; fibrosis comes later and causes restriction.",
+  "r": "Jatoi, pdf p.271"
+ },
+ {
+  "id": "19-f19",
+  "covers": [
+   "19-28"
+  ],
+  "f": "First and most commonly involved muscle in thyroid eye disease?",
+  "a": "Inferior rectus.",
+  "w": "Inferior and medial recti are the muscles most often involved; a fibrosed inferior rectus limits elevation.",
+  "r": "Jatoi, pdf p.271",
+  "h": "IM SLO: Inferior, Medial, Superior, Lateral, Obliques."
+ },
+ {
+  "id": "19-f20",
+  "covers": [
+   "19-29"
+  ],
+  "f": "Which lid sign is NOT a feature of thyroid eye disease: lid retraction, lid lag or ptosis?",
+  "a": "Ptosis.",
+  "w": "Thyroid eye disease causes upper lid retraction and lid lag, the opposite of ptosis.",
+  "r": ""
+ },
+ {
+  "id": "19-f21",
+  "covers": [
+   "19-31"
+  ],
+  "f": "Name the sign of upper lid retraction in the primary position.",
+  "a": "Dalrymple's sign.",
+  "w": "Von Graefe's is lid lag on downgaze.",
+  "r": "Jatoi, pdf p.271"
+ },
+ {
+  "id": "19-f22",
+  "covers": [
+   "19-32",
+   "19-33",
+   "19-34"
+  ],
+  "f": "Cause of lid retraction and lid lag in thyroid disease?",
+  "a": "Sympathetic over-action of Muller's muscle.",
+  "w": "Excess thyroid hormone drives sympathetic over-action of Muller muscle. Lid lag on downgaze is von Graefe sign.",
+  "r": "Jatoi, pdf p.271"
+ },
+ {
+  "id": "19-f23",
+  "covers": [
+   "19-35"
+  ],
+  "f": "Bilateral axial proptosis, lid retraction and enlarged recti on CT?",
+  "a": "Thyroid eye disease.",
+  "w": "Orbital cellulitis and pseudotumour are usually unilateral and painful.",
+  "r": ""
+ },
+ {
+  "id": "19-f24",
+  "covers": [
+   "19-36"
+  ],
+  "f": "Cause of reduced vision in early dysthyroid ophthalmopathy?",
+  "a": "Corneal exposure keratopathy.",
+  "w": "Optic neuropathy is later.",
+  "r": ""
+ },
+ {
+  "id": "19-f25",
+  "covers": [
+   "19-37",
+   "19-38"
+  ],
+  "f": "Cause of RAPD and permanent visual loss in thyroid eye disease?",
+  "a": "Compressive optic neuropathy at the orbital apex.",
+  "w": "Exposure keratitis does not cause RAPD.",
+  "r": "Jatoi, pdf p.272"
+ },
+ {
+  "id": "19-f26",
+  "covers": [
+   "19-39"
+  ],
+  "f": "Key investigation in a 40-year-old with bilateral proptosis?",
+  "a": "Thyroid function tests (T3, T4, TSH).",
+  "w": "Bilateral proptosis in adults is thyroid until proved otherwise.",
+  "r": "Jatoi, pdf p.272"
+ },
+ {
+  "id": "19-f27",
+  "covers": [
+   "19-40"
+  ],
+  "f": "Best imaging for thyroid eye disease?",
+  "a": "MRI.",
+  "w": "It shows muscle bellies without radiation.",
+  "r": "",
+  "x": "CT is also widely used and is preferred for bony detail when planning orbital decompression."
+ },
+ {
+  "id": "19-f28",
+  "covers": [
+   "19-41"
+  ],
+  "f": "Which drug is useful for active thyroid eye disease with proptosis and restricted movements?",
+  "a": "Prednisolone (systemic steroids).",
+  "w": "Steroids suppress the orbital inflammation and muscle swelling during the active phase.",
+  "r": ""
+ },
+ {
+  "id": "19-f29",
+  "covers": [
+   "19-43"
+  ],
+  "f": "Severe active thyroid eye disease with exposure: treatment of choice?",
+  "a": "IV methylprednisolone followed by oral steroids.",
+  "w": "Works better than oral alone with fewer side effects.",
+  "r": ""
+ },
+ {
+  "id": "19-f30",
+  "covers": [
+   "19-5"
+  ],
+  "f": "Which condition does NOT cause proptosis: Horner syndrome or an orbital mass?",
+  "a": "Horner syndrome.",
+  "w": "Its ptosis and raised lower lid narrow the fissure and give an apparent enophthalmos, not proptosis.",
+  "r": ""
+ },
+ {
+  "id": "19-f31",
+  "covers": [
+   "19-30"
+  ],
+  "f": "Is cataract a feature of thyroid eye disease?",
+  "a": "No.",
+  "w": "Thyroid eye disease affects lids, orbit, extraocular muscles, cornea (exposure) and optic nerve, not the lens.",
+  "r": ""
+ },
+ {
+  "id": "19-f32",
+  "covers": [
+   "19-42"
+  ],
+  "f": "Which drug does NOT help thyroid proptosis: steroids, radiotherapy or oral acetazolamide?",
+  "a": "Oral acetazolamide.",
+  "w": "It lowers intraocular pressure but does not reduce orbital volume or inflammation.",
+  "r": ""
+ }
+]

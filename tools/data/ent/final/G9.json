@@ -1,0 +1,70 @@
+[
+ {
+  "cids": [
+   "C00121"
+  ],
+  "stem": "The most important neurotransmitter involved in migraine is:",
+  "options": {
+   "A": "Vasoactive intestinal peptide (VIP)",
+   "B": "Substance P",
+   "C": "Histamine",
+   "D": "Serotonin",
+   "E": "Calcitonin gene related peptide (CGRP)"
+  },
+  "answer": "D",
+  "explanation": "Serotonin (5-HT) is the classic key neurotransmitter in migraine, which is why triptans (5-HT1B/1D agonists) abort attacks. CGRP is also released in the trigeminovascular system and is a newer drug target, but the standard exam answer is serotonin.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00122"
+  ],
+  "stem": "The most effective drug to abort a severe acute attack of migraine is:",
+  "options": {
+   "A": "Sumatriptan",
+   "B": "Valproic acid",
+   "C": "Calcium channel blockers",
+   "D": "Beta blockers",
+   "E": "Topiramate"
+  },
+  "answer": "A",
+  "explanation": "Triptans such as sumatriptan are 5-HT1B/1D agonists that abort an acute attack. Valproate, calcium channel blockers, beta blockers and topiramate are prophylactic drugs.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00136"
+  ],
+  "stem": "Hutchinson teeth are a sign of:",
+  "options": {
+   "A": "Tuberculosis",
+   "B": "Leprosy",
+   "C": "Osteogenesis imperfecta",
+   "D": "Congenital syphilis",
+   "E": "Sarcoidosis"
+  },
+  "answer": "D",
+  "explanation": "Notched, peg-shaped upper central incisors (Hutchinson teeth) are a late sign of congenital syphilis, part of Hutchinson's triad with interstitial keratitis and sensorineural deafness.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01985"
+  ],
+  "stem": "A 25-year-old woman develops deep vein thrombosis while taking oral contraceptive pills and is started on warfarin. Which test is most important to monitor warfarin therapy?",
+  "options": {
+   "A": "Bleeding time",
+   "B": "Clotting time",
+   "C": "Prothrombin time",
+   "D": "Platelet count",
+   "E": "Activated partial thromboplastin time"
+  },
+  "answer": "C",
+  "explanation": "Warfarin blocks vitamin K dependent factors (II, VII, IX, X); factor VII has the shortest half-life, so the prothrombin time, reported as the INR, is used for monitoring. APTT is used for unfractionated heparin.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ }
+]

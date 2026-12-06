@@ -1,0 +1,211 @@
+[
+ {
+  "id": "45-f1",
+  "f": "Where does Stensen duct open?",
+  "a": "Buccal mucosa opposite the upper second molar crown",
+  "w": "It pierces the buccinator. Wharton duct opens at the sublingual papilla beside the frenulum.",
+  "covers": [
+   "45-1"
+  ],
+  "r": ""
+ },
+ {
+  "id": "45-f2",
+  "f": "The inferior salivatory nucleus belongs to which cranial nerve?",
+  "a": "Glossopharyngeal nerve",
+  "w": "Fibres run via the tympanic plexus, lesser petrosal nerve and otic ganglion to the parotid.",
+  "covers": [
+   "45-2"
+  ],
+  "x": "The superior salivatory nucleus is facial (submandibular and sublingual glands).",
+  "r": ""
+ },
+ {
+  "id": "45-f3",
+  "f": "Does cerebral palsy cause xerostomia?",
+  "a": "No; it causes drooling, so it is the exception among causes of xerostomia",
+  "w": "It causes drooling. Antihistamines, Sjogren syndrome, uraemia and head and neck radiotherapy reduce saliva.",
+  "covers": [
+   "45-3"
+  ],
+  "r": ""
+ },
+ {
+  "id": "45-f4",
+  "f": "Bilateral tender parotid swelling with fever in a child, later orchitis: diagnosis and organism?",
+  "a": "Mumps; a paramyxovirus",
+  "w": "Orchitis is the commonest complication after puberty, usually 1 to 2 weeks later.",
+  "covers": [
+   "45-4",
+   "45-5"
+  ],
+  "x": "Staph aureus causes unilateral suppurative parotitis.",
+  "r": "Dhingra 6th ed, pdf p.246"
+ },
+ {
+  "id": "45-f5",
+  "f": "What is the commonest cause of acute suppurative parotitis, and who is at risk?",
+  "a": "Staphylococcus aureus; dehydrated, postoperative or debilitated patients",
+  "w": "Infection ascends the duct, giving unilateral pain worse on eating and a swollen duct opening.",
+  "covers": [
+   "45-6",
+   "45-7"
+  ],
+  "x": "Mumps is bilateral and not surgery related.",
+  "r": "Dhingra 6th ed, pdf p.246"
+ },
+ {
+  "id": "45-f6",
+  "f": "A postoperative parotid swelling that becomes fluctuant is what, and how is it treated?",
+  "a": "Parotid abscess; incision and drainage plus antibiotics",
+  "w": "Simple sialadenitis is tender but not fluctuant.",
+  "covers": [
+   "45-8"
+  ],
+  "r": "Dhingra 6th ed, pdf p.278"
+ },
+ {
+  "id": "45-f7",
+  "f": "Which gland is most often affected by salivary stones?",
+  "a": "Submandibular gland (about 90 percent)",
+  "w": "Its saliva is alkaline, mucoid and calcium rich, and the duct runs uphill.",
+  "covers": [
+   "45-9"
+  ],
+  "r": "Dhingra 6th ed, pdf p.248"
+ },
+ {
+  "id": "45-f8",
+  "f": "Pain and swelling of the submandibular region on eating sour food suggests what?",
+  "a": "Calculus in the submandibular gland or duct",
+  "w": "Meal-related salivary colic is the hallmark. Tumours are painless.",
+  "covers": [
+   "45-10"
+  ],
+  "r": "Dhingra 6th ed, pdf p.248"
+ },
+ {
+  "id": "45-f9",
+  "f": "A painless slowly enlarging globular submandibular swelling unrelated to food is most likely what?",
+  "a": "Benign tumour (usually pleomorphic adenoma)",
+  "w": "No pain and no relation to meals argue against a stone.",
+  "covers": [
+   "45-11"
+  ],
+  "r": ""
+ },
+ {
+  "id": "45-f10",
+  "f": "Dry eyes, dry mouth and a connective tissue disease: which Sjogren type?",
+  "a": "Secondary Sjogren syndrome",
+  "w": "Primary has only sicca features. The associated disease is usually rheumatoid arthritis.",
+  "covers": [
+   "45-12"
+  ],
+  "r": "Dhingra 6th ed, pdf p.248"
+ },
+ {
+  "id": "45-f11",
+  "f": "Which test is most specific for Sjogren syndrome among those offered?",
+  "a": "Labial (minor salivary gland) biopsy",
+  "w": "It shows focal lymphocytic infiltration. Schirmer, ANA, RF and ESR are non-specific.",
+  "covers": [
+   "45-13"
+  ],
+  "r": "Dhingra 6th ed, pdf p.248"
+ },
+ {
+  "id": "45-f12",
+  "f": "Parotid swelling, facial palsy, uveitis and hilar nodes with non-caseating granulomas: diagnosis?",
+  "a": "Heerfordt syndrome (uveoparotid fever, sarcoidosis)",
+  "w": "Tuberculosis gives caseating granulomas.",
+  "covers": [
+   "45-14"
+  ],
+  "r": "Dhingra 6th ed, pdf p.247"
+ },
+ {
+  "id": "45-f13",
+  "f": "A newborn girl has a bluish parotid swelling that enlarges on crying. Diagnosis?",
+  "a": "Haemangioma",
+  "w": "It is the commonest parotid tumour in infants and often regresses. Lymphangioma is not bluish.",
+  "covers": [
+   "45-15"
+  ],
+  "r": "Dhingra 6th ed, pdf p.249"
+ },
+ {
+  "id": "45-f14",
+  "f": "Which is the commonest benign salivary gland tumour?",
+  "a": "Pleomorphic adenoma",
+  "w": "In the parotid it usually arises from the tail of the superficial lobe. Warthin tumour is second.",
+  "covers": [
+   "45-16"
+  ],
+  "r": "Dhingra 6th ed, pdf p.249"
+ },
+ {
+  "id": "45-f15",
+  "f": "A slow, painless, mobile parotid lump with normal facial nerve and mixed epithelial and myxoid histology is what?",
+  "a": "Pleomorphic adenoma (mixed tumour)",
+  "w": "Its incomplete pseudocapsule with finger-like projections explains recurrence after enucleation.",
+  "covers": [
+   "45-17",
+   "45-18"
+  ],
+  "x": "Facial palsy or sudden growth suggests malignancy.",
+  "r": "Dhingra 6th ed, pdf p.249"
+ },
+ {
+  "id": "45-f16",
+  "f": "Commonest salivary malignancy in children and in the parotid generally?",
+  "a": "Mucoepidermoid carcinoma",
+  "w": "Low grade tumours grow slowly but can still invade the facial nerve.",
+  "covers": [
+   "45-19",
+   "45-20"
+  ],
+  "r": "Dhingra 6th ed, pdf p.250"
+ },
+ {
+  "id": "45-f17",
+  "f": "Which salivary tumour is famous for perineural spread?",
+  "a": "Adenoid cystic carcinoma (cylindroma)",
+  "w": "It causes pain, facial palsy and late recurrence along nerves.",
+  "covers": [
+   "45-21"
+  ],
+  "r": "Dhingra 6th ed, pdf p.250"
+ },
+ {
+  "id": "45-f18",
+  "f": "Best investigation to diagnose a parotid mass with facial weakness and pain?",
+  "a": "FNAC",
+  "w": "Open biopsy is avoided because of spillage and facial nerve risk. Imaging defines extent only.",
+  "covers": [
+   "45-22"
+  ],
+  "r": ""
+ },
+ {
+  "id": "45-f19",
+  "f": "Most reliable landmark for the facial nerve trunk in parotidectomy?",
+  "a": "Tympanomastoid suture (trunk 6 to 8 mm deep)",
+  "w": "The tragal pointer and digastric posterior belly are useful but more variable.",
+  "covers": [
+   "45-23",
+   "45-24"
+  ],
+  "r": ""
+ },
+ {
+  "id": "45-f20",
+  "f": "Preauricular sweating and flushing on eating after parotidectomy is what?",
+  "a": "Frey syndrome (auriculotemporal syndrome)",
+  "w": "Parasympathetic fibres regrow into sweat glands of skin. Crocodile tears is lacrimation on eating after facial nerve injury.",
+  "covers": [
+   "45-25"
+  ],
+  "r": "Dhingra 6th ed, pdf p.251"
+ }
+]

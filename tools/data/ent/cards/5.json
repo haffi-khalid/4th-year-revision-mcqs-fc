@@ -1,0 +1,269 @@
+[
+ {
+  "id": "5-f1",
+  "covers": [
+   "5-1",
+   "5-2"
+  ],
+  "f": "What does the audiogram show in conductive hearing loss?",
+  "a": "Normal bone conduction, raised air conduction (air-bone gap)",
+  "w": "The lesion is in the external or middle ear; Rinne is negative and Weber goes to the affected ear.",
+  "x": "Raised bone conduction, which means sensorineural loss.",
+  "r": "Dhingra 6th ed, pdf p.44"
+ },
+ {
+  "id": "5-f2",
+  "covers": [
+   "5-3"
+  ],
+  "f": "Name some causes of conductive hearing loss.",
+  "a": "Canal atresia, wax and middle ear effusion (any lesion from canal to stapediovestibular joint)",
+  "w": "Anything that blocks conduction of sound to the cochlea gives conductive loss.",
+  "r": ""
+ },
+ {
+  "id": "5-f3",
+  "covers": [
+   "5-4"
+  ],
+  "f": "Which condition causes the maximum conductive hearing loss?",
+  "a": "Ossicular disruption with intact tympanic membrane (about 54 dB)",
+  "w": "With a perforation sound reaches the oval window directly, so the loss is smaller (about 38 dB).",
+  "x": "Disruption with perforation.",
+  "c": "Source key marked ossicular disruption with perforation; the MCQ answer is the intact drum (Dhingra table).",
+  "r": "Dhingra 6th ed, pdf p.44"
+ },
+ {
+  "id": "5-f4",
+  "covers": [
+   "5-5",
+   "5-6"
+  ],
+  "f": "What does a fall in bone conduction with no air-bone gap show?",
+  "a": "Sensorineural (cochlear) damage",
+  "w": "Bone conduction bypasses the middle ear; otosclerosis is the odd one out because it is conductive.",
+  "x": "Otosclerosis as a cause of equal AC and BC loss.",
+  "r": ""
+ },
+ {
+  "id": "5-f5",
+  "covers": [
+   "5-7"
+  ],
+  "f": "Which of these causes sensorineural loss in a 75-year-old: presbycusis or tympanosclerosis, otosclerosis, cholesteatoma?",
+  "a": "Presbycusis",
+  "w": "The others are conductive causes.",
+  "r": "Dhingra 6th ed, pdf p.47"
+ },
+ {
+  "id": "5-f6",
+  "covers": [
+   "5-8",
+   "5-9"
+  ],
+  "f": "Which condition shows an abnormal drum, among presbycusis, otosclerosis, Meniere's, secretory or suppurative otitis media?",
+  "a": "Otitis media (secretory or acute suppurative)",
+  "w": "Presbycusis, otosclerosis and Meniere's usually have a normal drum.",
+  "r": ""
+ },
+ {
+  "id": "5-f7",
+  "covers": [
+   "5-10"
+  ],
+  "f": "Which ossicle is replaced by a prosthesis in stapedectomy?",
+  "a": "The stapes",
+  "w": "The fixed stapes is removed and a piston is placed.",
+  "x": "Pyramid or cochleariform process, which are not ossicles.",
+  "r": ""
+ },
+ {
+  "id": "5-f8",
+  "covers": [
+   "5-11"
+  ],
+  "f": "What is the commonest cause of congenital hearing loss in Pakistan?",
+  "a": "Consanguinity (autosomal recessive genetic deafness)",
+  "w": "Cousin marriages raise the risk of recessive hereditary deafness.",
+  "x": "CSOM, which is acquired.",
+  "r": ""
+ },
+ {
+  "id": "5-f9",
+  "covers": [
+   "5-12"
+  ],
+  "f": "Baby born with cataract and deafness: which maternal vaccine was missed?",
+  "a": "Rubella",
+  "w": "Congenital rubella causes sensorineural deafness, cataract and heart disease.",
+  "r": "Dhingra 6th ed, pdf p.48"
+ },
+ {
+  "id": "5-f10",
+  "covers": [
+   "5-13"
+  ],
+  "f": "What is the syndrome of hereditary nephritis with sensorineural deafness?",
+  "a": "Alport syndrome",
+  "w": "It is a type IV collagen defect.",
+  "r": ""
+ },
+ {
+  "id": "5-f11",
+  "covers": [
+   "5-14"
+  ],
+  "f": "Which cause is typical of a cookie-bite (U-shaped) audiogram?",
+  "a": "Hereditary hearing loss",
+  "w": "Presbycusis and noise give high frequency loss; early Meniere's gives low frequency loss.",
+  "r": ""
+ },
+ {
+  "id": "5-f12",
+  "covers": [
+   "5-15"
+  ],
+  "f": "Which virus causes unilateral sensorineural deafness after parotid swelling in a child?",
+  "a": "Mumps",
+  "w": "It acts through viral labyrinthitis.",
+  "r": "Dhingra 6th ed, pdf p.48"
+ },
+ {
+  "id": "5-f13",
+  "covers": [
+   "5-16"
+  ],
+  "f": "Which tympanogram follows trauma with intact drum and conductive loss?",
+  "a": "Type Ad (ossicular discontinuity)",
+  "w": "The broken chain adds compliance; As is for otosclerosis.",
+  "h": "Ad = disconnected.",
+  "x": "Type As.",
+  "c": "Both source papers marked As; the MCQ answer is Ad (Dhingra: Ad for discontinuity).",
+  "r": ""
+ },
+ {
+  "id": "5-f14",
+  "covers": [
+   "5-17"
+  ],
+  "f": "Hearing loss and tinnitus after head injury suggest which lesion?",
+  "a": "Fracture of the petrous temporal bone",
+  "w": "The middle ear or labyrinth may be injured.",
+  "r": ""
+ },
+ {
+  "id": "5-f15",
+  "covers": [
+   "5-18",
+   "5-19"
+  ],
+  "f": "Which temporal bone fracture gives sensorineural or profound loss, vertigo and often facial palsy?",
+  "a": "Transverse fracture",
+  "w": "It crosses the labyrinth; longitudinal fractures cause conductive loss.",
+  "h": "Transverse = Terrible for the cochlea.",
+  "x": "Longitudinal fracture.",
+  "r": ""
+ },
+ {
+  "id": "5-f16",
+  "covers": [
+   "5-20"
+  ],
+  "f": "Which of these drugs causes irreversible ototoxicity?",
+  "a": "Aminoglycosides, such as amikacin",
+  "w": "They destroy outer hair cells permanently; salicylate and erythromycin effects reverse.",
+  "r": "Dhingra 6th ed, pdf p.48"
+ },
+ {
+  "id": "5-f17",
+  "covers": [
+   "5-21",
+   "5-22"
+  ],
+  "f": "Are metronidazole and clotrimazole ototoxic?",
+  "a": "No. Neither is ototoxic.",
+  "w": "Ototoxic drugs include aminoglycosides, loop diuretics, cisplatin, salicylates and chloroquine.",
+  "r": "Dhingra 6th ed, pdf p.49"
+ },
+ {
+  "id": "5-f18",
+  "covers": [
+   "5-23",
+   "5-26"
+  ],
+  "f": "Which antituberculous drug causes ototoxicity with tinnitus and deafness?",
+  "a": "Streptomycin",
+  "w": "It is an aminoglycoside, mostly vestibulotoxic but also cochleotoxic.",
+  "x": "Cephalosporins, which are not ototoxic.",
+  "r": "Dhingra 6th ed, pdf p.48"
+ },
+ {
+  "id": "5-f19",
+  "covers": [
+   "5-24"
+  ],
+  "f": "Which frequencies are affected first by ototoxic drugs?",
+  "a": "High frequencies (4000 to 8000 Hz)",
+  "w": "The outer hair cells of the basal turn go first.",
+  "r": "Dhingra 6th ed, pdf p.48"
+ },
+ {
+  "id": "5-f20",
+  "covers": [
+   "5-25"
+  ],
+  "f": "Tinnitus after gentamicin ear drops in a perforated ear: cause?",
+  "a": "Ototoxicity",
+  "w": "The drug reaches the inner ear through the round window.",
+  "x": "CSOM alone.",
+  "r": "Dhingra 6th ed, pdf p.49"
+ },
+ {
+  "id": "5-f21",
+  "covers": [
+   "5-27"
+  ],
+  "f": "Which chemotherapy drug causes tinnitus and high frequency hearing loss?",
+  "a": "Cisplatin",
+  "w": "It damages outer hair cells in a dose related, usually permanent way.",
+  "r": "Dhingra 6th ed, pdf p.49"
+ },
+ {
+  "id": "5-f22",
+  "covers": [
+   "5-28"
+  ],
+  "f": "Above what noise level is hearing protection needed?",
+  "a": "85 dB",
+  "w": "90 dB(A) for 8 hours a day is the quoted industrial maximum.",
+  "x": "100 dB.",
+  "c": "One recall list highlighted 100 dB; the MCQ answer is 85 dB.",
+  "r": "Dhingra 6th ed, pdf p.50"
+ },
+ {
+  "id": "5-f23",
+  "covers": [
+   "5-29",
+   "5-30"
+  ],
+  "f": "At what frequency is the notch in noise induced hearing loss?",
+  "a": "4 kHz, in both air and bone conduction, usually symmetrical",
+  "w": "Presbycusis gives sloping loss without a notch.",
+  "h": "4 kHz, noise.",
+  "x": "2000 Hz, Carhart's notch.",
+  "r": "Dhingra 6th ed, pdf p.50"
+ },
+ {
+  "id": "5-f24",
+  "covers": [
+   "5-31",
+   "5-32",
+   "5-33"
+  ],
+  "f": "What is the commonest cause of bilateral sensorineural loss in the elderly and its basic test?",
+  "a": "Presbycusis; pure tone audiometry",
+  "w": "High frequency sloping loss with poor speech discrimination.",
+  "x": "BERA, which is for retrocochlear lesions.",
+  "r": "Dhingra 6th ed, pdf p.52"
+ }
+]

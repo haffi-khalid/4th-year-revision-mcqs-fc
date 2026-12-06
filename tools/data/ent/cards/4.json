@@ -1,0 +1,189 @@
+[
+ {
+  "id": "4-f1",
+  "covers": [
+   "4-1"
+  ],
+  "f": "What does a positive Rinne test mean?",
+  "a": "Air conduction is better than bone conduction",
+  "w": "It is seen in normal ears and in sensorineural loss.",
+  "x": "Calling it a sign of conductive loss.",
+  "r": "Dhingra 6th ed, pdf p.37"
+ },
+ {
+  "id": "4-f2",
+  "covers": [
+   "4-2",
+   "4-5"
+  ],
+  "f": "What is the Rinne result in conductive hearing loss, and where does Weber lateralise?",
+  "a": "Rinne negative (BC > AC); Weber goes to the affected ear",
+  "w": "Wax or any middle ear lesion on one side behaves this way.",
+  "h": "Conductive: Weber goes to the bad ear.",
+  "x": "Weber to the better ear, which is sensorineural.",
+  "r": "Dhingra 6th ed, pdf p.37"
+ },
+ {
+  "id": "4-f3",
+  "covers": [
+   "4-3"
+  ],
+  "f": "A young woman has right middle ear disease. To which ear does Weber lateralise?",
+  "a": "The right (diseased) ear",
+  "w": "The conductive ear misses ambient masking noise, so bone-conducted sound seems louder there.",
+  "r": "Dhingra 6th ed, pdf p.37"
+ },
+ {
+  "id": "4-f4",
+  "covers": [
+   "4-4"
+  ],
+  "f": "Is Rinne positive or negative in Meniere's disease?",
+  "a": "Positive (AC > BC), because the loss is sensorineural (cochlear)",
+  "w": "Rinne turns negative only in conductive loss; Meniere's disease is a cochlear lesion.",
+  "r": "Dhingra 6th ed, pdf p.37"
+ },
+ {
+  "id": "4-f5",
+  "covers": [
+   "4-6"
+  ],
+  "f": "Rinne negative on the left, positive on the right and Weber to the left: what is the diagnosis?",
+  "a": "Left conductive hearing loss",
+  "w": "Negative Rinne and Weber toward the same ear indicates conductive loss.",
+  "x": "Reading Weber to the left as sensorineural on the right.",
+  "r": "Dhingra 6th ed, pdf p.37"
+ },
+ {
+  "id": "4-f6",
+  "covers": [
+   "4-7"
+  ],
+  "f": "Rinne positive on the right and Weber to the left: what is the diagnosis?",
+  "a": "Right sensorineural hearing loss",
+  "w": "Weber lateralises away from a sensorineural ear.",
+  "h": "Sensorineural: Weber to the good ear.",
+  "r": "Dhingra 6th ed, pdf p.37"
+ },
+ {
+  "id": "4-f7",
+  "covers": [
+   "4-8"
+  ],
+  "f": "What does Gelle's test assess?",
+  "a": "Mobility of the ossicular chain (stapes)",
+  "w": "Pressure in the canal is raised with Siegle's speculum; no change in loudness means a fixed stapes.",
+  "x": "Eustachian tube function.",
+  "r": "Dhingra 6th ed, pdf p.37"
+ },
+ {
+  "id": "4-f8",
+  "covers": [
+   "4-9"
+  ],
+  "f": "Which frequencies make up the pure tone average (speech frequencies)?",
+  "a": "500, 1000 and 2000 Hz",
+  "w": "Most of human speech lies in this range.",
+  "r": "Dhingra 6th ed, pdf p.38"
+ },
+ {
+  "id": "4-f9",
+  "covers": [
+   "4-10"
+  ],
+  "f": "What grade of hearing loss is a pure tone average of 67 dB (Dhingra)?",
+  "a": "Moderately severe",
+  "w": "Grades: mild 26 to 40, moderate 41 to 55, moderately severe 56 to 70, severe 71 to 91, profound above 91 dB.",
+  "x": "Calling it severe.",
+  "r": "Dhingra 6th ed, pdf p.53"
+ },
+ {
+  "id": "4-f10",
+  "covers": [
+   "4-11"
+  ],
+  "f": "Where is Carhart's notch seen and in which disease?",
+  "a": "In bone conduction at 2000 Hz, in otosclerosis",
+  "w": "It disappears after successful stapedectomy.",
+  "x": "The notch of noise deafness, which is at 4000 Hz in air and bone.",
+  "r": "Dhingra 6th ed, pdf p.102"
+ },
+ {
+  "id": "4-f11",
+  "covers": [
+   "4-12"
+  ],
+  "f": "In which condition is recruitment seen?",
+  "a": "Meniere's disease (cochlear loss)",
+  "w": "Recruitment is absent in retrocochlear lesions such as acoustic neuroma and in conductive loss.",
+  "r": "Dhingra 6th ed, pdf p.41"
+ },
+ {
+  "id": "4-f12",
+  "covers": [
+   "4-13",
+   "4-14"
+  ],
+  "f": "Which tympanogram is found in otitis media with effusion?",
+  "a": "Type B (flat)",
+  "w": "Fluid stops the drum moving with pressure change; common in adenoid hypertrophy in children.",
+  "h": "B = Blocked by fluid.",
+  "x": "Type As (otosclerosis) or Ad (ossicular break).",
+  "r": "Dhingra 6th ed, pdf p.39"
+ },
+ {
+  "id": "4-f13",
+  "covers": [
+   "4-15"
+  ],
+  "f": "What does a Type C tympanogram indicate?",
+  "a": "Eustachian tube dysfunction (peak at negative pressure)",
+  "w": "The retracted drum has peak compliance at pressure below minus 100 mm H2O.",
+  "r": "Dhingra 6th ed, pdf p.39"
+ },
+ {
+  "id": "4-f14",
+  "covers": [
+   "4-16"
+  ],
+  "f": "Which tympanogram is typical of otosclerosis?",
+  "a": "Type As (shallow)",
+  "w": "A fixed stapes stiffens the system, so compliance is low.",
+  "h": "As = stiff.",
+  "x": "Ad, which is for a flaccid or interrupted chain.",
+  "r": "Dhingra 6th ed, pdf p.39"
+ },
+ {
+  "id": "4-f15",
+  "covers": [
+   "4-17"
+  ],
+  "f": "From which cells are otoacoustic emissions produced?",
+  "a": "Outer hair cells",
+  "w": "They are absent when outer hair cells are damaged.",
+  "r": "Dhingra 6th ed, pdf p.42"
+ },
+ {
+  "id": "4-f16",
+  "covers": [
+   "4-18",
+   "4-19",
+   "4-20"
+  ],
+  "f": "What is the best objective hearing test in a neonate or infant with suspected deafness?",
+  "a": "Auditory brainstem response (BERA/ABR)",
+  "w": "It needs no cooperation and tests the whole pathway to the brainstem; essential after meningitis.",
+  "x": "OAE, which tests only the outer hair cells and misses neural loss.",
+  "r": "Dhingra 6th ed, pdf p.41"
+ },
+ {
+  "id": "4-f17",
+  "covers": [
+   "4-21"
+  ],
+  "f": "What is ABR used for?",
+  "a": "Objective threshold testing in infants and malingerers and for detecting retrocochlear lesions",
+  "w": "A delayed wave V or prolonged I to V interval suggests acoustic neuroma.",
+  "r": "Dhingra 6th ed, pdf p.42"
+ }
+]

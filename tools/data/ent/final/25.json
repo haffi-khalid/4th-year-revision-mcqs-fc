@@ -1,0 +1,501 @@
+[
+ {
+  "cids": [
+   "C00147"
+  ],
+  "stem": "The skeleton of the nasal tip is formed by",
+  "options": {
+   "A": "Caudal end of the septal cartilage",
+   "B": "Alar cartilage",
+   "C": "Upper lateral cartilage",
+   "D": "Sesamoid cartilage",
+   "E": "Hyaline cartilage"
+  },
+  "answer": "B",
+  "explanation": "The paired lower lateral (alar) cartilages, with their medial and lateral crura, form the framework of the nasal tip. The upper lateral cartilages support the middle third of the nasal dorsum, not the tip.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01198"
+  ],
+  "stem": "All of the following are true about the vestibule of the nose except",
+  "options": {
+   "A": "It is the entrance to the nasal cavity",
+   "B": "It is lined by skin",
+   "C": "It contains sebaceous glands and hair",
+   "D": "It is lined by respiratory mucous membrane",
+   "E": "It can be seen without a nasal speculum"
+  },
+  "answer": "D",
+  "explanation": "The nasal vestibule is lined by skin containing hair (vibrissae), sebaceous and sweat glands. Respiratory (ciliated columnar) mucosa begins only beyond the limen nasi in the nasal cavity proper.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01004"
+  ],
+  "stem": "A 20-year-old man presents with severe pain at the tip of the nose for 1 day. On examination the tip of the nose is swollen and red with marked tenderness. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute rhinitis",
+   "B": "Boil of the nose",
+   "C": "Haemangioma",
+   "D": "Congenital deformity",
+   "E": "Malignant neoplasm"
+  },
+  "answer": "B",
+  "explanation": "A furuncle (boil) of the nasal vestibule is a staphylococcal infection of a hair follicle; the lesion is small but exquisitely painful and tender, and the redness may spread to the nasal tip. The acute onset with tenderness excludes a tumour or congenital lesion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01005",
+   "C01203",
+   "C00938"
+  ],
+  "stem": "A 20-year-old man has severe pain at the tip of the nose for 1 day. The tip and nasal vestibule are swollen, red and markedly tender, and he has fever. Which organism is most commonly responsible?",
+  "options": {
+   "A": "Haemophilus influenzae",
+   "B": "Streptococcus pyogenes",
+   "C": "Staphylococcus aureus",
+   "D": "Streptococcus pneumoniae",
+   "E": "Pseudomonas aeruginosa"
+  },
+  "answer": "C",
+  "explanation": "Furuncle of the nose is an acute infection of a hair follicle in the nasal vestibule by Staphylococcus aureus, exactly like a boil of the ear canal. Treatment is directed against staphylococcus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01012"
+  ],
+  "stem": "A 16-year-old girl is diagnosed with a boil of the nose. Which part of the nose is the most common site of origin of the boil?",
+  "options": {
+   "A": "Nasal cavity",
+   "B": "Inferior turbinate",
+   "C": "Vestibule of the nose",
+   "D": "Middle meatus",
+   "E": "Floor of the nose"
+  },
+  "answer": "C",
+  "explanation": "A boil arises from a hair follicle, so it occurs in the hair-bearing skin of the nasal vestibule. The nasal cavity proper is lined by mucosa without hair follicles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01178"
+  ],
+  "stem": "Symptoms of acute staphylococcal infection of the nasal vibrissae (nasal furuncle) include all of the following except",
+  "options": {
+   "A": "Pain",
+   "B": "Fever",
+   "C": "Swelling",
+   "D": "Epistaxis",
+   "E": "Headache"
+  },
+  "answer": "D",
+  "explanation": "A nasal furuncle causes intense local pain, swelling and tenderness, often with fever and headache. Epistaxis is not a feature because the infection is in the skin of the vestibule, not the vascular septal mucosa.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01007"
+  ],
+  "stem": "What are the two most important predisposing factors for recurrent nasal boils?",
+  "options": {
+   "A": "Nasal allergy and bronchial asthma",
+   "B": "Hypertension and nasal allergy",
+   "C": "Diabetes mellitus and scratching the nose",
+   "D": "Nasal polyps and bronchial asthma",
+   "E": "Swimming in dirty water and renal failure"
+  },
+  "answer": "C",
+  "explanation": "Picking the nose or plucking vibrissae introduces staphylococci into hair follicles, and diabetes mellitus lowers resistance so boils keep recurring. Recurrent boils should always prompt a check of blood sugar.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00491",
+   "C01211"
+  ],
+  "stem": "A 55-year-old man has recurrent boils in the nose. What is the one best step in management?",
+  "options": {
+   "A": "Take pus for culture and sensitivity",
+   "B": "Treat with broad-spectrum oral antibiotics",
+   "C": "Investigate for underlying diabetes mellitus",
+   "D": "Ask for a complete blood picture",
+   "E": "IV antibiotics and analgesics"
+  },
+  "answer": "C",
+  "explanation": "Recurrent furunculosis, especially in a middle-aged or older patient, should be taken as a sign of diabetes mellitus until proved otherwise. Antibiotics treat each episode but recurrence continues until the underlying cause is controlled.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00981",
+   "C01227"
+  ],
+  "stem": "A 70-year-old diabetic man presents with a painful swelling of the nose. Regarding inflammation of the external nose, which statement is true?",
+  "options": {
+   "A": "Furunculosis is due to streptococcal infection",
+   "B": "Furunculosis cannot be complicated by cavernous sinus thrombosis",
+   "C": "It is usually painless",
+   "D": "It needs many investigations for diagnosis",
+   "E": "The infection should be treated with antibiotics"
+  },
+  "answer": "E",
+  "explanation": "Nasal furunculosis and cellulitis are treated with systemic and topical antibiotics against staphylococcus, plus warm compresses and analgesics. A furuncle is staphylococcal, very painful, diagnosed clinically, and squeezing it can spread infection to the cavernous sinus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00940"
+  ],
+  "stem": "Rhinophyma is",
+  "options": {
+   "A": "A benign tumour",
+   "B": "Associated with nasal furunculosis",
+   "C": "A malignant tumour",
+   "D": "Associated with acne rosacea",
+   "E": "Arises from the nasal septum"
+  },
+  "answer": "A",
+  "explanation": "Rhinophyma (potato tumour) is a slow-growing benign tumour of the nasal tip due to hypertrophy of sebaceous glands, often seen in long-standing acne rosacea in men past middle age.",
+  "key_note": "Question is flawed: option D (association with acne rosacea) is also true per Dhingra; the paper key A is kept as Dhingra classifies rhinophyma as a benign tumour.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01138"
+  ],
+  "stem": "Rhinophyma is associated with",
+  "options": {
+   "A": "Hypertrophy of the sebaceous glands",
+   "B": "Hypertrophy of sweat glands",
+   "C": "Hyperplasia of endothelial cells",
+   "D": "Hyperplasia of epithelial cells",
+   "E": "Hypertrophy of hair follicles"
+  },
+  "answer": "A",
+  "explanation": "Rhinophyma is due to hypertrophy of the sebaceous glands of the nasal tip, producing a pink, lobulated mass with dilated superficial vessels. Treatment is paring down the bulk with a knife or CO2 laser.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00956",
+   "C00714",
+   "C02019"
+  ],
+  "stem": "A 25-year-old patient presents with an external nasal deformity 2 years after nasal trauma. There is an obvious hump over the nasal dorsum and both nasal cavities are normal. What is the appropriate management?",
+  "options": {
+   "A": "Augmentation rhinoplasty",
+   "B": "Septoplasty",
+   "C": "Tip plasty",
+   "D": "Reduction rhinoplasty",
+   "E": "Septorhinoplasty"
+  },
+  "answer": "D",
+  "explanation": "An isolated dorsal hump with a normal septum and airway is corrected by reduction rhinoplasty. Septorhinoplasty is needed only when a septal deformity accompanies the external deformity.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01120",
+   "C00944"
+  ],
+  "stem": "A 19-year-old girl developed saddling of the nose after trauma a month ago. Which is the best treatment?",
+  "options": {
+   "A": "Septoplasty",
+   "B": "SMR",
+   "C": "Augmentation rhinoplasty",
+   "D": "Reduction rhinoplasty",
+   "E": "Septorhinoplasty"
+  },
+  "answer": "C",
+  "explanation": "Saddle deformity is corrected by augmentation rhinoplasty, filling the dorsum with cartilage (septal or auricular) or with iliac bone when bone is also depressed. Autografts are preferred to synthetic implants, which may extrude.",
+  "key_note": "One paper key marked SMR; correct is augmentation rhinoplasty, which restores the depressed dorsum.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01191"
+  ],
+  "stem": "Which statement regarding a fractured nose is true?",
+  "options": {
+   "A": "It occurs in the lower one-third of the nasal dorsum",
+   "B": "It is a fracture of the septal cartilage",
+   "C": "It is the most common facial injury",
+   "D": "Its classification depends on the velocity of trauma only",
+   "E": "Diagnosis depends solely on the X-ray findings"
+  },
+  "answer": "C",
+  "explanation": "Because the nose projects from the face, nasal bone fractures are the most common facial fractures, followed by the zygoma. Diagnosis is mainly clinical, as X-rays may miss the fracture.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01214"
+  ],
+  "stem": "The simplest form of nasal fracture, caused by minimal trauma, is called",
+  "options": {
+   "A": "Chevallet fracture",
+   "B": "Jarjavay fracture",
+   "C": "Naso-ethmoido-orbital fracture",
+   "D": "Le Fort I fracture",
+   "E": "Le Fort II fracture"
+  },
+  "answer": "A",
+  "explanation": "A Chevallet fracture is a simple vertical fracture of the septal cartilage running up from the anterior nasal spine, produced by relatively minor force from below. A Jarjavay fracture is a horizontal septal fracture from a frontal blow, and naso-ethmoid and Le Fort fractures need far greater force.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01159"
+  ],
+  "stem": "The best way to assess a nasal bone fracture is",
+  "options": {
+   "A": "Digital palpation",
+   "B": "X-ray nasal bone, lateral view",
+   "C": "X-ray nasal bone, AP view",
+   "D": "X-ray paranasal sinuses",
+   "E": "CT scan of paranasal sinuses"
+  },
+  "answer": "A",
+  "explanation": "Diagnosis of a nasal fracture is best made on clinical examination: deformity, tenderness, crepitus and mobility on palpation. X-rays may not show the fracture, so a patient must not be dismissed because the X-ray is normal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00993",
+   "C01124"
+  ],
+  "stem": "After a road traffic accident, a 22-year-old man has a fracture of the nasal bones on X-ray without any obvious external nasal deformity. How will you treat this patient?",
+  "options": {
+   "A": "No treatment",
+   "B": "Reduction and splintage under GA",
+   "C": "Nasal packing",
+   "D": "Treatment after CT scan",
+   "E": "Plaster of Paris application"
+  },
+  "answer": "A",
+  "explanation": "Simple nasal fractures without displacement or deformity need no treatment. Reduction is only for displaced fractures, and a septal haematoma must still be excluded.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00524"
+  ],
+  "stem": "The best time to reduce a nasal fracture is",
+  "options": {
+   "A": "Immediately after trauma, before swelling appears",
+   "B": "2-3 days after trauma",
+   "C": "After 2 weeks",
+   "D": "After 5-7 days when swelling subsides",
+   "E": "After 6 months"
+  },
+  "answer": "A",
+  "explanation": "Oedema hides the deformity and prevents accurate closed reduction, so a nasal fracture is best reduced before swelling appears or after it settles at 5-7 days. After about 2 weeks the bones have started to unite and closed reduction becomes difficult.",
+  "key_note": "Question is flawed: Dhingra accepts both A (before oedema) and D (5-7 days after oedema subsides); the paper key A is kept as immediate reduction is ideal when swelling has not yet developed.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00146",
+   "C00351"
+  ],
+  "stem": "A young footballer presents to casualty with a broken nose. On examination his nose is deviated to the right with swelling and bruising. What is the best time to fix his nose?",
+  "options": {
+   "A": "Straight away",
+   "B": "One week later",
+   "C": "Two weeks later when swelling has subsided",
+   "D": "One month later",
+   "E": "Six months later"
+  },
+  "answer": "B",
+  "explanation": "Swelling is already present, so accurate closed reduction must wait until the oedema settles, usually in 5-7 days. By 2 weeks the fracture begins to unite and closed reduction becomes difficult, sooner still in children.",
+  "key_note": "Paper keys marked two weeks later, and one version marked anti-inflammatory drugs; correct is about one week: Dhingra advises reduction once oedema subsides at 5-7 days, and reduction is difficult after 2 weeks.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01917"
+  ],
+  "stem": "A 17-year-old boy presents to emergency immediately after being hit on the nose while playing basketball. There is external nasal deformity with crepitus on palpation of the nasal bridge, and no swelling yet. What is the most appropriate treatment?",
+  "options": {
+   "A": "Immediate reduction",
+   "B": "Reduction after a week",
+   "C": "Rhinoplasty",
+   "D": "Septorhinoplasty",
+   "E": "Septoplasty"
+  },
+  "answer": "A",
+  "explanation": "When the patient is seen before oedema appears, the displaced fracture should be reduced at once by closed manipulation. Rhinoplasty and septorhinoplasty are for healed deformities.",
+  "key_note": "One paper also circled D (septorhinoplasty); correct is A: a fresh fracture seen before swelling is reduced immediately.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00949",
+   "C01126"
+  ],
+  "stem": "A 17-year-old boy presents to emergency with facial trauma and a fracture of the nasal bones with swelling. What is the best time for manipulation and reduction of the nasal fracture?",
+  "options": {
+   "A": "Between 7-21 days",
+   "B": "Between 14-21 days",
+   "C": "Between 3-7 days",
+   "D": "Between 7-10 days",
+   "E": "After 21 days"
+  },
+  "answer": "C",
+  "explanation": "Once swelling is present, reduction is done after the oedema subsides, usually within 5-7 days. After 2 weeks the bones start to heal and closed reduction becomes difficult.",
+  "key_note": "One paper key marked D (7-10 days); correct is C, the option that contains Dhingra's 5-7 day window.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01142"
+  ],
+  "stem": "The instrument used to reduce fractures of the nasal septum is",
+  "options": {
+   "A": "Asch's forceps",
+   "B": "Negus forceps",
+   "C": "Walsham's forceps",
+   "D": "Luc's forceps"
+  },
+  "answer": "A",
+  "explanation": "Asch's forceps are used to straighten and reduce the fractured nasal septum. Walsham's forceps are used to disimpact and realign the fractured nasal bones.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00295"
+  ],
+  "stem": "The most important management principle in a patient with severe midfacial trauma is",
+  "options": {
+   "A": "Immobilisation of the cervical spine",
+   "B": "Control of epistaxis",
+   "C": "Reducing and fixing the fractures",
+   "D": "Treatment of hypovolaemic shock",
+   "E": "Securing the airway"
+  },
+  "answer": "E",
+  "explanation": "Midface fractures can obstruct the airway through loss of skeletal support, blood, displaced tissue and swelling, so maintenance of the airway receives the highest priority. Fracture fixation is deferred until the patient is stable.",
+  "key_note": "One paper key marked C (reducing and fixing fractures); correct is E: the airway always comes first.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01495"
+  ],
+  "stem": "The most common associated injuries in cases of maxillofacial trauma are to the",
+  "options": {
+   "A": "Brain",
+   "B": "Cervical spine",
+   "C": "Chest",
+   "D": "Abdomen"
+  },
+  "answer": "A",
+  "explanation": "The forces that fracture the facial skeleton are frequently transmitted to the cranium, so head (brain) injury is the commonest associated injury. Cervical spine injury is less common but must always be excluded.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01496"
+  ],
+  "stem": "All of the following are true about children with maxillofacial trauma except",
+  "options": {
+   "A": "They have a greater risk of lower cervical spine injury",
+   "B": "The rate of intracranial injury is higher",
+   "C": "Midface fractures become more common as the child grows",
+   "D": "Non-accidental injury should be considered"
+  },
+  "answer": "A",
+  "explanation": "Children have a relatively large head, so cervical spine injuries in them involve the upper (not lower) cervical spine, and intracranial injury is more frequent. Midface fractures are rare in young children and increase as the sinuses develop.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01643"
+  ],
+  "stem": "Anterior open bite may be secondary to all of the following except",
+  "options": {
+   "A": "Le Fort fracture",
+   "B": "Tripod (zygomatic) fracture",
+   "C": "Mandibular fracture",
+   "D": "Naso-orbito-ethmoid (NOE) fracture"
+  },
+  "answer": "D",
+  "explanation": "Open bite results from fractures that displace the tooth-bearing bones: Le Fort maxillary fractures and bilateral mandibular (condylar) fractures, and a depressed zygoma can interfere with mandibular movement. A naso-orbito-ethmoid fracture does not involve the occlusion.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00118",
+   "C01925"
+  ],
+  "stem": "A blow-out fracture of the orbit involves which of the following?",
+  "options": {
+   "A": "Floor of the orbit",
+   "B": "Lateral wall of the orbit",
+   "C": "Medial orbital wall",
+   "D": "Optic canal",
+   "E": "Superior orbital fissure"
+  },
+  "answer": "A",
+  "explanation": "A blow-out fracture is an isolated fracture of the orbital floor caused by a large blunt object striking the globe, with herniation of orbital contents into the maxillary antrum. The thin medial wall may sometimes also give way, but the floor is the classic site.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00923"
+  ],
+  "stem": "A young man had blunt trauma to the left eye and presents with diplopia, ecchymosis of the lid and enophthalmos. Waters' view X-ray shows a 'tear-drop' opacity. What type of fracture is this?",
+  "options": {
+   "A": "Nasal bone fracture",
+   "B": "Zygoma fracture",
+   "C": "Blow-out fracture",
+   "D": "Mandibular fracture"
+  },
+  "answer": "C",
+  "explanation": "Herniation of orbital fat into the antrum through a fractured orbital floor produces a convex 'tear-drop' opacity on Waters' view. Enophthalmos and diplopia from inferior rectus entrapment complete the picture.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01553"
+  ],
+  "stem": "Regarding blow-out fracture of the orbit, all of the following are true except",
+  "options": {
+   "A": "There is always exophthalmos",
+   "B": "Diplopia may occur",
+   "C": "Tear-drop sign on radiograph of the maxillary sinus",
+   "D": "May require a Caldwell-Luc (transantral) approach for reduction",
+   "E": "Open and closed reduction are treatment options"
+  },
+  "answer": "A",
+  "explanation": "A blow-out fracture causes enophthalmos, not exophthalmos, as orbital contents herniate into the antrum. The floor can be reduced by a finger passed through a transantral (Caldwell-Luc) approach, so that statement is true.",
+  "key_note": "Paper key marked D (Caldwell-Luc for reduction); correct is A: Dhingra describes transantral reduction, while exophthalmos is false since blow-out fracture causes enophthalmos.",
+  "figure": ""
+ }
+]

@@ -1,0 +1,660 @@
+[
+ {
+  "id": "5-f1",
+  "covers": [
+   "5-1"
+  ],
+  "f": "Which risk factor has the highest statistical significance for coronary heart disease?",
+  "a": "High serum cholesterol.",
+  "w": "The reference book lists plasma cholesterol as having very high statistical significance for CHD. Smoking and hypertension are also major factors.",
+  "h": "",
+  "x": "Smoking is a major risk but not the classic answer here.",
+  "c": "Paper key marked smoking; the book lists cholesterol, so the answer is B.",
+  "r": "Excel Community Medicine, pdf p.410"
+ },
+ {
+  "id": "5-f2",
+  "covers": [
+   "5-2"
+  ],
+  "f": "Above what serum cholesterol level does the risk of ischaemic heart disease clearly rise?",
+  "a": "200 mg/dl.",
+  "w": "Serum cholesterol should be kept below 200 mg/dl; above it risk rises steadily.",
+  "h": "",
+  "x": "",
+  "c": "The reference book quotes 220 mg/dl, which is not an option; 200 mg/dl is the best available answer.",
+  "r": "Excel Community Medicine, pdf p.384, p.389"
+ },
+ {
+  "id": "5-f3",
+  "covers": [
+   "5-3"
+  ],
+  "f": "Which of these is NOT a risk factor for CHD: oral contraceptives, alcohol abuse, high fibre diet, type A personality, diabetes?",
+  "a": "High fibre diet (it is protective).",
+  "w": "All the others raise CHD risk.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f4",
+  "covers": [
+   "5-4"
+  ],
+  "f": "What is primordial prevention in CHD?",
+  "a": "Preserving a healthy lifestyle from childhood so risk factors never appear.",
+  "w": "It acts before risk factors emerge. BP control is primary and screening is secondary prevention.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.119"
+ },
+ {
+  "id": "5-f5",
+  "covers": [
+   "5-5"
+  ],
+  "f": "Which is tertiary prevention in CHD: bypass surgery, stopping smoking, diet change, finding high risk people?",
+  "a": "Coronary artery bypass grafting (disability limitation and rehabilitation).",
+  "w": "Smoking cessation and diet are primary prevention; finding high risk people is secondary.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f6",
+  "covers": [
+   "5-6"
+  ],
+  "f": "A 10-year-old has fever, joint pains, arrhythmia, raised ESR and CRP and ASO 400 Todd units. What is the diagnosis?",
+  "a": "Acute rheumatic fever.",
+  "w": "Carditis and joint pain with raised ASO show recent streptococcal infection.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.123"
+ },
+ {
+  "id": "5-f7",
+  "covers": [
+   "5-7"
+  ],
+  "f": "What is the most serious manifestation of rheumatic fever?",
+  "a": "Carditis.",
+  "w": "It is the only manifestation that leaves permanent damage (rheumatic heart disease). Migratory polyarthritis is commonest but heals fully.",
+  "h": "",
+  "x": "Commonest (arthritis) is not the same as most serious.",
+  "c": "Paper key marked migratory polyarthritis; the answer is carditis.",
+  "r": ""
+ },
+ {
+  "id": "5-f8",
+  "covers": [
+   "5-8"
+  ],
+  "f": "Which virus has been implicated in rheumatic fever?",
+  "a": "Coxsackie virus (B4).",
+  "w": "It is a possible co-factor. The other options listed are bacteria.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.385, p.389"
+ },
+ {
+  "id": "5-f9",
+  "covers": [
+   "5-9",
+   "5-10"
+  ],
+  "f": "Which risk factors of rheumatoid arthritis are non-modifiable?",
+  "a": "Family history (genetic) and female gender.",
+  "w": "RA is about three times commoner in women. Obesity, smoking and inactivity can be changed.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f10",
+  "covers": [
+   "5-11"
+  ],
+  "f": "Which factor leads to hypertension: high sodium intake, high HDL, BMI of 25?",
+  "a": "High sodium (salt) intake.",
+  "w": "High HDL is protective, and BMI 25 is only at the upper limit of normal.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.121"
+ },
+ {
+  "id": "5-f11",
+  "covers": [
+   "5-12"
+  ],
+  "f": "Which salt is less harmful for a hypertensive person used to a high salt intake?",
+  "a": "Potassium salt.",
+  "w": "Potassium substitutes lower blood pressure, while sodium raises it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f12",
+  "covers": [
+   "5-13"
+  ],
+  "f": "An 80 kg man has BP 135/80. What is the key primary preventive step?",
+  "a": "Weight reduction.",
+  "w": "His BP is high normal, so lifestyle change is advised, not drugs.",
+  "h": "",
+  "x": "",
+  "c": "Source printed two identical options; option E was replaced by the reviewer.",
+  "r": "Excel Community Medicine, pdf p.121"
+ },
+ {
+  "id": "5-f13",
+  "covers": [
+   "5-14"
+  ],
+  "f": "What is the main risk factor for stroke in a young hypertensive smoker with haemorrhagic stroke?",
+  "a": "Hypertension.",
+  "w": "It is the single most important risk factor for both haemorrhagic and ischaemic stroke.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f14",
+  "covers": [
+   "5-15"
+  ],
+  "f": "What is the commonest cancer site worldwide in both sexes combined?",
+  "a": "Lung.",
+  "w": "It is also the leading cause of cancer death.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.385, p.389"
+ },
+ {
+  "id": "5-f15",
+  "covers": [
+   "5-16"
+  ],
+  "f": "What is the commonest cancer site in women worldwide?",
+  "a": "Breast.",
+  "w": "Cervical cancer is second in many developing countries.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f16",
+  "covers": [
+   "5-17"
+  ],
+  "f": "Which cancer is the leading cause of cancer death in women, with Pakistan having one of the highest rates in Asia?",
+  "a": "Breast cancer.",
+  "w": "About 1 in 9 Pakistani women is affected.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f17",
+  "covers": [
+   "5-18"
+  ],
+  "f": "Which breast cancer risk factor is non-modifiable?",
+  "a": "Age (with female sex and family history).",
+  "w": "Obesity can be modified; hypertension and cholesterol are not established risk factors.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f18",
+  "covers": [
+   "5-19"
+  ],
+  "f": "High dietary fat is a proven risk factor for which cancer?",
+  "a": "Carcinoma breast (also colon).",
+  "w": "Oesophagus and oral cavity link to tobacco and alcohol, liver to hepatitis B and C and aflatoxin.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f19",
+  "covers": [
+   "5-20"
+  ],
+  "f": "What is the first step of breast cancer awareness?",
+  "a": "Breast self-examination.",
+  "w": "It teaches women to notice a lump early. Other options are investigations.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f20",
+  "covers": [
+   "5-21",
+   "5-22"
+  ],
+  "f": "What is the best screening test for breast cancer?",
+  "a": "Mammography.",
+  "w": "It is the most sensitive and specific screening method and detects lesions before they are palpable. FNAC is diagnostic.",
+  "h": "",
+  "x": "FNAC and tumour markers are not screening tools.",
+  "c": "Item 21 was not marked in the paper; answer chosen by reviewer.",
+  "r": "Excel Community Medicine, pdf p.118, p.386, p.389"
+ },
+ {
+  "id": "5-f21",
+  "covers": [
+   "5-23"
+  ],
+  "f": "Which virus is the chief suspect in cancer of the cervix?",
+  "a": "Human papilloma virus (types 16 and 18).",
+  "w": "EBV links to nasopharyngeal carcinoma and hepatitis B to liver cancer.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f22",
+  "covers": [
+   "5-24"
+  ],
+  "f": "Mesothelioma is a cancer of which organ?",
+  "a": "Pleura (strongly linked to asbestos).",
+  "w": "Peritoneal mesothelioma is much rarer.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f23",
+  "covers": [
+   "5-25"
+  ],
+  "f": "What is the most reliable screening test for diabetes?",
+  "a": "Fasting blood sugar.",
+  "w": "Urine sugar has a sensitivity of only 10 to 50 percent. The OGTT is diagnostic, not for mass screening.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.120"
+ },
+ {
+  "id": "5-f24",
+  "covers": [
+   "5-26"
+  ],
+  "f": "What is the gold standard laboratory test for diagnosing diabetes?",
+  "a": "Oral glucose tolerance test (2-hour value after 75 g glucose).",
+  "w": "A random sugar after a heavy meal is only a pointer.",
+  "h": "",
+  "x": "",
+  "c": "Options were not visible in the source and were written by the reviewer.",
+  "r": "Excel Community Medicine, pdf p.119"
+ },
+ {
+  "id": "5-f25",
+  "covers": [
+   "5-27"
+  ],
+  "f": "A 45-year-old has polydipsia and polyuria, random glucose 200 mg/dl and no urinary ketones. What is the plan?",
+  "a": "Restricted diet and reassess after about 10 days.",
+  "w": "Symptomatic adults without ketosis start with diet and lifestyle. Drugs are added if diet fails.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.120"
+ },
+ {
+  "id": "5-f26",
+  "covers": [
+   "5-28"
+  ],
+  "f": "A morbidly obese 45-year-old man has polyuria, polydipsia and glucose 240 mg/dl. What is the likely diagnosis?",
+  "a": "Type 2 diabetes mellitus.",
+  "w": "Obesity and middle age fit type 2. Diabetes insipidus does not raise blood sugar.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f27",
+  "covers": [
+   "5-29"
+  ],
+  "f": "A young man has glucose 700 mg/dl, positive urinary ketones, abdominal pain and coma. What is the diagnosis?",
+  "a": "Diabetic ketoacidosis.",
+  "w": "Hyperosmolar state occurs in older type 2 patients without significant ketosis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f28",
+  "covers": [
+   "5-30"
+  ],
+  "f": "An elderly diabetic on oral drugs collapses after skipping breakfast. What is the first investigation?",
+  "a": "Blood sugar level.",
+  "w": "Hypoglycaemia is likely. HbA1c shows only long-term control.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f29",
+  "covers": [
+   "5-31"
+  ],
+  "f": "Which test gives a long-term index of glucose control?",
+  "a": "Glycosylated haemoglobin (HbA1c, about 2 to 3 months).",
+  "w": "The OGTT is diagnostic, not a measure of control.",
+  "h": "",
+  "x": "",
+  "c": "Paper key marked OGTT; the answer is HbA1c.",
+  "r": "Excel Community Medicine, pdf p.120"
+ },
+ {
+  "id": "5-f30",
+  "covers": [
+   "5-32"
+  ],
+  "f": "Among the options, what is the most common cause of death in diabetes?",
+  "a": "Ketoacidosis (exam key).",
+  "w": "Overall most diabetics die of cardiovascular disease, which is not offered as an option.",
+  "h": "",
+  "x": "",
+  "c": "Flawed question: cardiovascular disease is the commonest cause overall but is not listed; the exam key is ketoacidosis.",
+  "r": ""
+ },
+ {
+  "id": "5-f31",
+  "covers": [
+   "5-33",
+   "5-34"
+  ],
+  "f": "How is BMI calculated?",
+  "a": "Weight in kg divided by height in metres squared.",
+  "w": "For example 80 kg and 2 m gives 80 / 4 = 20 kg/m2.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.122"
+ },
+ {
+  "id": "5-f32",
+  "covers": [
+   "5-35",
+   "5-36",
+   "5-37",
+   "5-38"
+  ],
+  "f": "What are the WHO BMI categories?",
+  "a": "Under 18.5 underweight; 18.5 to 24.9 normal; 25 to 29.9 pre-obese; 30 or more obese (30 to 34.9 class I, moderate).",
+  "w": "Class II is 35 to 39.9 and class III is 40 or more.",
+  "h": "",
+  "x": "A BMI of 31.5 is moderately obese.",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.122"
+ },
+ {
+  "id": "5-f33",
+  "covers": [
+   "5-39"
+  ],
+  "f": "On what date is World No Tobacco Day?",
+  "a": "31 May.",
+  "w": "WHO observes it yearly to reduce tobacco use.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f34",
+  "covers": [
+   "5-40"
+  ],
+  "f": "How many known carcinogens does tobacco smoke contain?",
+  "a": "More than 70 (out of over 7000 chemicals).",
+  "w": "WHO gives these figures.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f35",
+  "covers": [
+   "5-41"
+  ],
+  "f": "Which substance makes smokers hard pressed to quit?",
+  "a": "Nicotine.",
+  "w": "It is the addictive component. Tar and nitrosamines are the main carcinogens.",
+  "h": "",
+  "x": "",
+  "c": "Not marked in the source paper; answer chosen by reviewer.",
+  "r": ""
+ },
+ {
+  "id": "5-f36",
+  "covers": [
+   "5-42"
+  ],
+  "f": "What proportion of long-term smokers are killed by tobacco?",
+  "a": "Half.",
+  "w": "WHO says tobacco kills up to half of its long-term users.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f37",
+  "covers": [
+   "5-43"
+  ],
+  "f": "Which is NOT a classic tobacco-related cancer site: lung, oral cavity, larynx, bladder, nasal septum?",
+  "a": "Nasal septum.",
+  "w": "Tobacco causes cancers of lung, oral cavity, pharynx, larynx, oesophagus, bladder and pancreas.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f38",
+  "covers": [
+   "5-44"
+  ],
+  "f": "What is oral cancer most commonly associated with in South Asia?",
+  "a": "Chewable tobacco (paan, gutka, naswar).",
+  "w": "Smoking and alcohol add risk but are less important here.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f39",
+  "covers": [
+   "5-45"
+  ],
+  "f": "What is the commonest disease among smokers?",
+  "a": "Chronic bronchitis.",
+  "w": "Lung cancer is more feared but less common.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f40",
+  "covers": [
+   "5-46"
+  ],
+  "f": "How is tobacco cessation promoted at primary prevention level?",
+  "a": "Health education and behaviour change.",
+  "w": "Screening and spirometry are secondary prevention; palliative care is tertiary.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f41",
+  "covers": [
+   "5-47"
+  ],
+  "f": "What is the most important factor for a successful smoking cessation programme?",
+  "a": "The smoker's own desire to quit.",
+  "w": "No method works without motivation.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f42",
+  "covers": [
+   "5-48"
+  ],
+  "f": "A motivated smoker who relapses under work stress needs which method for long-term abstinence?",
+  "a": "Behaviour modification.",
+  "w": "It addresses triggers and coping habits. Nicotine gum only relieves withdrawal.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f43",
+  "covers": [
+   "5-49",
+   "5-50"
+  ],
+  "f": "What is intentional injury?",
+  "a": "Injury from deliberate use of force, such as violent attacks or self-harm.",
+  "w": "Road accidents, falls, burns and CO poisoning are usually unintentional.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f44",
+  "covers": [
+   "5-51"
+  ],
+  "f": "What is the most effective measure to prevent road traffic accidents?",
+  "a": "Enforcement of traffic laws.",
+  "w": "This covers speed limits, drink driving, helmets and seat belts.",
+  "h": "",
+  "x": "Seat belts reduce injury severity, not crashes.",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f45",
+  "covers": [
+   "5-52"
+  ],
+  "f": "Which measure does NOT prevent road accidents themselves: speed control, signals, seat belts, public education?",
+  "a": "Seat belts.",
+  "w": "They reduce the severity of injury after a crash but do not prevent it.",
+  "h": "",
+  "x": "",
+  "c": "Source options were flawed and reworded by the reviewer.",
+  "r": ""
+ },
+ {
+  "id": "5-f46",
+  "covers": [
+   "5-53"
+  ],
+  "f": "What type of venom does a king cobra produce?",
+  "a": "Neurotoxic.",
+  "w": "Elapids (cobras, kraits) cause ptosis and respiratory paralysis. Vipers produce haemotoxic venom.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f47",
+  "covers": [
+   "5-54"
+  ],
+  "f": "Which venom causes severe local swelling, pain and necrosis after a snake bite?",
+  "a": "Cytotoxic venom (typical of vipers).",
+  "w": "Neurotoxic venom causes paralysis with little local reaction.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": ""
+ },
+ {
+  "id": "5-f48",
+  "covers": [
+   "5-55",
+   "5-57"
+  ],
+  "f": "A snake bite patient has no local or systemic signs of envenomation. What is the management?",
+  "a": "Observation and reassurance (dry bite).",
+  "w": "Antivenom is given only when envenomation appears; a tourniquet is harmful. Observe for 24 hours.",
+  "h": "",
+  "x": "Do not give antivenom without signs.",
+  "c": "Item 55 was not marked in the paper; answer chosen by reviewer.",
+  "r": ""
+ },
+ {
+  "id": "5-f49",
+  "covers": [
+   "5-56"
+  ],
+  "f": "What is an accident?",
+  "a": "An unexpected, unplanned and unintended event causing injury or damage.",
+  "w": "A disaster needs outside help; terrorism and violence are intentional.",
+  "h": "",
+  "x": "",
+  "c": "Not marked in the source paper; answer chosen by reviewer.",
+  "r": ""
+ },
+ {
+  "id": "5-f50",
+  "covers": [
+   "5-58"
+  ],
+  "f": "Which CHD risk factors are non-modifiable?",
+  "a": "Age, sex, genetic factors and family history.",
+  "w": "BP, obesity, cholesterol and smoking can be modified.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Excel Community Medicine, pdf p.118"
+ }
+]

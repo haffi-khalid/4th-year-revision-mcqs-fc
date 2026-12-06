@@ -1,0 +1,751 @@
+[
+ {
+  "id": "7-f1",
+  "f": "What are the two basic layers of the conjunctiva?",
+  "a": "Non-keratinised epithelium over a loose vascular stroma.",
+  "w": "There is no endothelium; that belongs to the cornea and vessels.",
+  "covers": [
+   "7-1"
+  ],
+  "x": "Choosing 'epithelium and endothelium'.",
+  "r": ""
+ },
+ {
+  "id": "7-f2",
+  "f": "Where are conjunctival goblet cells most numerous?",
+  "a": "The fornices (forniceal conjunctiva).",
+  "w": "They secrete the mucin layer of the tear film; cicatrising disease destroys them and causes dry eye.",
+  "covers": [
+   "7-2"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f3",
+  "f": "What is the cardinal symptom of allergic conjunctivitis (including spring catarrh)?",
+  "a": "Itching.",
+  "w": "Mast cell histamine release causes itch; infective conjunctivitis gives grittiness and burning instead.",
+  "covers": [
+   "7-3",
+   "7-35"
+  ],
+  "h": "Itch = allergy.",
+  "r": "Jatoi, pdf p.89"
+ },
+ {
+  "id": "7-f4",
+  "f": "Which conjunctival reaction is typical of allergic and bacterial conjunctivitis, but NOT of viral?",
+  "a": "Papillary reaction.",
+  "w": "Papillae form around a vascular core in allergic, bacterial and chronic blepharitis states; viral and chlamydial disease are follicular.",
+  "covers": [
+   "7-4",
+   "7-74"
+  ],
+  "x": "Calling viral conjunctivitis papillary.",
+  "r": ""
+ },
+ {
+  "id": "7-f5",
+  "f": "Which reaction does spring catarrh produce: follicles or papillae?",
+  "a": "Papillae (cobblestone), not follicles.",
+  "w": "Follicles belong to adenovirus, chlamydia and topical drug toxicity.",
+  "covers": [
+   "7-5",
+   "7-111"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f6",
+  "f": "Which finding fits bacterial conjunctivitis: normal vision or reduced vision?",
+  "a": "Normal vision with mucopurulent discharge.",
+  "w": "Pain, photophobia and reduced vision point to keratitis, uveitis or glaucoma.",
+  "covers": [
+   "7-6"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f7",
+  "f": "What is the commonest presenting complaint of acute bacterial conjunctivitis?",
+  "a": "Matting (sticking) of the lashes and lids on waking.",
+  "w": "Mucopurulent discharge collects overnight.",
+  "covers": [
+   "7-7"
+  ],
+  "x": "Picking itching, which points to allergy.",
+  "r": ""
+ },
+ {
+  "id": "7-f8",
+  "f": "Which type of congestion is NOT seen in conjunctivitis?",
+  "a": "Circumcorneal (ciliary) congestion.",
+  "w": "Conjunctivitis gives superficial congestion maximal in the fornices; ciliary congestion means keratitis, uveitis or acute glaucoma.",
+  "covers": [
+   "7-8"
+  ],
+  "h": "Fornix red = conjunctiva; limbus red = deeper.",
+  "r": ""
+ },
+ {
+  "id": "7-f9",
+  "f": "What is the treatment of acute bacterial conjunctivitis?",
+  "a": "Broad-spectrum topical antibiotic (for example chloramphenicol, tobramycin, fluoroquinolone) plus lid hygiene.",
+  "w": "Steroids are avoided in infective conjunctivitis; metronidazole and topical penicillin are not used.",
+  "covers": [
+   "7-9",
+   "7-10",
+   "7-82",
+   "7-83"
+  ],
+  "x": "Topical steroids or antihistamines.",
+  "r": ""
+ },
+ {
+  "id": "7-f10",
+  "f": "Which organism causes hyperacute purulent ophthalmia neonatorum in the first week, and what is its shape?",
+  "a": "Neisseria gonorrhoeae, a Gram-negative intracellular diplococcus (coccus).",
+  "w": "Copious discharge that refills quickly after cleaning with lid oedema is gonococcal.",
+  "covers": [
+   "7-11",
+   "7-13"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f11",
+  "f": "What additional treatment does gonococcal ophthalmia neonatorum need beyond topical drops?",
+  "a": "Systemic antibiotic, typically intramuscular or intravenous ceftriaxone, with saline irrigation.",
+  "w": "It can perforate the cornea quickly and spread systemically.",
+  "covers": [
+   "7-12",
+   "7-84"
+  ],
+  "x": "Topical therapy alone.",
+  "r": ""
+ },
+ {
+  "id": "7-f12",
+  "f": "When does ophthalmia neonatorum typically present?",
+  "a": "Around the end of the first week (it is conjunctivitis in the first 4 weeks of life).",
+  "w": "Gonococcal starts at 2 to 5 days, chlamydial at 1 to 3 weeks, chemical within hours.",
+  "covers": [
+   "7-14"
+  ],
+  "x": "Option 'after the first month'.",
+  "r": ""
+ },
+ {
+  "id": "7-f13",
+  "f": "Which conjunctivitis gives acute watery discharge with follicles?",
+  "a": "Viral (adenoviral) conjunctivitis.",
+  "w": "Chlamydial disease is also follicular but is subacute with mucopurulent discharge.",
+  "covers": [
+   "7-15"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f14",
+  "f": "Which sign marks adenoviral conjunctivitis along with follicles and watery discharge?",
+  "a": "Tender preauricular lymph node enlargement.",
+  "w": "Adult inclusion conjunctivitis can also cause nodes but gives mucopurulent discharge.",
+  "covers": [
+   "7-16",
+   "7-91"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f15",
+  "f": "Which disease combines sore throat, fever and follicular conjunctivitis?",
+  "a": "Pharyngoconjunctival fever (adenovirus types 3, 4, 7).",
+  "w": "It is adenoviral, usually in children, with follicles and tender preauricular nodes.",
+  "covers": [
+   "7-17",
+   "7-88"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f16",
+  "f": "Which agent causes epidemic keratoconjunctivitis?",
+  "a": "Adenovirus (types 8, 19 and 37).",
+  "w": "It spreads by contact in families and clinics and is followed by subepithelial corneal infiltrates.",
+  "covers": [
+   "7-18",
+   "7-93"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f17",
+  "f": "Why does vision blur in adenoviral conjunctivitis after the redness settles?",
+  "a": "Subepithelial corneal infiltrates (keratitis) in the visual axis.",
+  "w": "They appear 1 to 2 weeks after onset and may persist for months.",
+  "covers": [
+   "7-19",
+   "7-80"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f18",
+  "f": "Which conjunctivitis heals by scarring, causing entropion and trichiasis?",
+  "a": "Trachoma (chlamydial).",
+  "w": "Tarsal scarring turns the lid inwards; ectropion is not a complication.",
+  "covers": [
+   "7-20",
+   "7-26",
+   "7-97",
+   "7-98"
+  ],
+  "x": "Ectropion or ptosis as the classic complication.",
+  "r": "Jatoi, pdf p.86"
+ },
+ {
+  "id": "7-f19",
+  "f": "Which sign is pathognomonic of trachoma at the limbus?",
+  "a": "Herbert's pits.",
+  "w": "They are shallow depressions left by healed limbal follicles.",
+  "covers": [
+   "7-21"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f20",
+  "f": "What is Arlt's line?",
+  "a": "A horizontal scar on the upper tarsal conjunctiva, about 2 mm from the lid margin, in cicatricial trachoma.",
+  "w": "Chlamydia are bacteria, so 'bacterial' is the nearest option if chlamydial is not offered.",
+  "covers": [
+   "7-22",
+   "7-23"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f21",
+  "f": "Where are Trantas dots seen?",
+  "a": "In vernal keratoconjunctivitis, as white limbal collections of eosinophils.",
+  "w": "They are a limbal sign of VKC and are not a feature of trachoma.",
+  "covers": [
+   "7-24",
+   "7-109",
+   "7-45",
+   "7-46"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f22",
+  "f": "Follicles, superior pannus and Herbert's pits: what is the diagnosis?",
+  "a": "Trachoma.",
+  "w": "Trichiasis is only a complication.",
+  "covers": [
+   "7-25"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f23",
+  "f": "What is the treatment of choice for active trachoma?",
+  "a": "Single oral dose of azithromycin 1 g (a macrolide); topical tetracycline for about 6 weeks is the alternative.",
+  "w": "Mass azithromycin treatment forms the A of SAFE.",
+  "covers": [
+   "7-27",
+   "7-99",
+   "7-100",
+   "7-101"
+  ],
+  "x": "Topical treatment alone, or steroids.",
+  "r": "Jatoi, pdf p.86",
+  "c": "Jatoi gives azithromycin 1 g weekly for 3 weeks as treatment of choice; the exam key and WHO mass treatment use a single 1 g dose."
+ },
+ {
+  "id": "7-f24",
+  "f": "What is the main mode of spread of trachoma?",
+  "a": "Direct and indirect contact with eye and nose secretions (flies and fomites help).",
+  "w": "Mosquitoes play no part.",
+  "covers": [
+   "7-28",
+   "7-96"
+  ],
+  "x": "Mosquito spread.",
+  "r": ""
+ },
+ {
+  "id": "7-f25",
+  "f": "Which disease is most closely linked to poor ocular and facial hygiene?",
+  "a": "Trachoma.",
+  "w": "Poverty and overcrowding favour it; face washing is the F of SAFE.",
+  "covers": [
+   "7-29"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f26",
+  "f": "How does the WHO define trachomatous inflammation, follicular (TF)?",
+  "a": "Five or more follicles over 0.5 mm on the central upper tarsal conjunctiva.",
+  "w": "TF marks active trachoma in children and guides mass antibiotic treatment.",
+  "covers": [
+   "7-30"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f27",
+  "f": "What are the WHO simplified trachoma grades, and what is not one of them?",
+  "a": "TF, TI, TS, TT, CO (FISTO); pannus is not a grade.",
+  "w": "TF follicles, TI intense inflammation, TS scarring, TT trichiasis, CO corneal opacity.",
+  "covers": [
+   "7-31"
+  ],
+  "h": "FISTO.",
+  "r": ""
+ },
+ {
+  "id": "7-f28",
+  "f": "What does SAFE stand for and for which disease is it used?",
+  "a": "Surgery (trichiasis), Antibiotics, Facial cleanliness, Environmental improvement; for blinding trachoma.",
+  "w": "It is the WHO community strategy to eliminate blinding trachoma.",
+  "covers": [
+   "7-32",
+   "7-103"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f29",
+  "f": "Which treatment is NOT part of trachoma control?",
+  "a": "Steroids (and miotics).",
+  "w": "Trachoma control is SAFE only.",
+  "covers": [
+   "7-33",
+   "7-34",
+   "7-102"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f30",
+  "f": "Which hypersensitivity types underlie vernal keratoconjunctivitis?",
+  "a": "Types I and IV.",
+  "w": "Exogenous allergens trigger IgE mast cell (type I) and cell mediated (type IV) reactions, which explains the chronic severe course.",
+  "covers": [
+   "7-36",
+   "7-37"
+  ],
+  "r": "Jatoi, pdf p.89"
+ },
+ {
+  "id": "7-f31",
+  "f": "What is the usual patient profile of vernal keratoconjunctivitis?",
+  "a": "Young boys with bilateral recurrent itching and photophobia, worse in spring and summer, often atopic.",
+  "w": "It can become perennial.",
+  "covers": [
+   "7-38",
+   "7-39",
+   "7-40",
+   "7-105",
+   "7-108"
+  ],
+  "r": "Jatoi, pdf p.89"
+ },
+ {
+  "id": "7-f32",
+  "f": "In which seasons does spring catarrh flare?",
+  "a": "Spring and into hot summer.",
+  "w": "Warm weather and high pollen load trigger flares.",
+  "covers": [
+   "7-41"
+  ],
+  "r": "Jatoi, pdf p.89",
+  "c": "The book says spring and summer; choose spring if summer alone is not offered."
+ },
+ {
+  "id": "7-f33",
+  "f": "What is the characteristic tarsal sign of palpebral VKC?",
+  "a": "Giant cobblestone papillae on the upper tarsal conjunctiva.",
+  "w": "Herbert's pits and pannus belong to trachoma.",
+  "covers": [
+   "7-42",
+   "7-43",
+   "7-107"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f34",
+  "f": "What discharge is typical of allergic conjunctivitis and VKC?",
+  "a": "Mucoid, thready or ropy discharge.",
+  "w": "Mucus with eosinophils forms stringy strands; bacterial discharge is mucopurulent.",
+  "covers": [
+   "7-44",
+   "7-79"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f35",
+  "f": "Which cells characterise vernal catarrh?",
+  "a": "Eosinophils.",
+  "w": "They appear in conjunctival scrapings and collect at the limbus as Horner-Trantas dots.",
+  "covers": [
+   "7-106"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f36",
+  "f": "What is the safe long-term drug for VKC?",
+  "a": "Mast cell stabiliser or antihistamine (sodium cromoglycate, ketotifen, olopatadine).",
+  "w": "They can be used for long periods without steroid side effects.",
+  "covers": [
+   "7-47",
+   "7-114",
+   "7-115",
+   "7-116",
+   "7-117",
+   "7-113"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f37",
+  "f": "Why are topical steroids used only briefly in VKC?",
+  "a": "They cause posterior subcapsular cataract and steroid glaucoma.",
+  "w": "They are reserved for severe flares with pressure checks.",
+  "covers": [
+   "7-48",
+   "7-118"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f38",
+  "f": "Which allergic conjunctivitis follows contact lens wear?",
+  "a": "Giant papillary conjunctivitis (especially soft lenses).",
+  "w": "Lens deposits trigger giant papillae on the upper tarsus; stopping or changing lenses helps.",
+  "covers": [
+   "7-104"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f39",
+  "f": "Is madarosis a sign of vernal keratoconjunctivitis?",
+  "a": "No.",
+  "w": "Madarosis (lash loss) belongs to lid margin disease; VKC gives papillae, Trantas dots and shield ulcer.",
+  "covers": [
+   "7-110"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f40",
+  "f": "What is a pinguecula and how is it managed?",
+  "a": "A yellow-white nodule at the nasal or temporal limbus from elastotic degeneration; reassure and advise UV protection.",
+  "w": "It does not encroach on the cornea.",
+  "covers": [
+   "7-49",
+   "7-50",
+   "7-123"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f41",
+  "f": "What is the main cause of pterygium?",
+  "a": "Chronic ultraviolet exposure (outdoor workers, hot dusty climates).",
+  "w": "UV damage causes elastotic degeneration of conjunctival collagen, usually on the nasal side.",
+  "covers": [
+   "7-51",
+   "7-52",
+   "7-53"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f42",
+  "f": "What is the nature of pterygium?",
+  "a": "A benign elastotic degenerative fibrovascular growth onto the cornea; not carcinoma and not caused by infrared.",
+  "w": "Stocker's line lies ahead of its head.",
+  "covers": [
+   "7-54",
+   "7-55",
+   "7-56",
+   "7-126"
+  ],
+  "x": "Infrared (glassblower's) and carcinoma in situ.",
+  "r": ""
+ },
+ {
+  "id": "7-f43",
+  "f": "What is a triangular fibrovascular conjunctival growth advancing onto the cornea nasally?",
+  "a": "Pterygium.",
+  "w": "Its apex (head) points toward the corneal centre; a pinguecula stays off the cornea.",
+  "covers": [
+   "7-57",
+   "7-124"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f44",
+  "f": "How is pseudopterygium distinguished from pterygium?",
+  "a": "A probe passes under a pseudopterygium (attached at apex only, after injury); a true pterygium is adherent throughout.",
+  "w": "A pseudopterygium follows a corneal ulcer, burn or injury and can occur at any position.",
+  "covers": [
+   "7-58",
+   "7-125"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f45",
+  "f": "When and how is pterygium treated surgically?",
+  "a": "Excision with conjunctival autograft when it causes astigmatism, threatens the visual axis, restricts movement or is cosmetically bad.",
+  "w": "A conjunctival autograft lowers the recurrence rate compared with bare sclera excision.",
+  "covers": [
+   "7-59",
+   "7-60",
+   "7-128"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f46",
+  "f": "How is recurrent pterygium treated?",
+  "a": "Re-excision with limbal or conjunctival stem cell autograft or mitomycin C.",
+  "w": "Recurrence is more aggressive, so grafting or antimetabolite is added to prevent another recurrence.",
+  "covers": [
+   "7-61",
+   "7-62"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f47",
+  "f": "What is the plan for a small pterygium with normal vision?",
+  "a": "Counselling, UV protective glasses and lubricants; no surgery.",
+  "w": "Surgery is reserved for lesions affecting vision, causing astigmatism or cosmetic concern.",
+  "covers": [
+   "7-127"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f48",
+  "f": "What is adhesion of the lid to the globe called?",
+  "a": "Symblepharon.",
+  "w": "Seen after chemical burns, Stevens-Johnson and cicatrising disease; not in VKC.",
+  "covers": [
+   "7-63"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f49",
+  "f": "How is a spontaneous subconjunctival haemorrhage managed?",
+  "a": "Reassure; it resolves in 1 to 3 weeks, and check blood pressure.",
+  "w": "Hypertension is the commonest association in older patients.",
+  "covers": [
+   "7-64",
+   "7-130"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f50",
+  "f": "A subconjunctival haemorrhage with no visible posterior limit suggests what?",
+  "a": "Head injury with orbital roof or skull base fracture.",
+  "w": "Blood tracks forward from the orbit.",
+  "covers": [
+   "7-129"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f51",
+  "f": "Which vitamin deficiency causes xerophthalmia, night blindness and Bitot's spots?",
+  "a": "Vitamin A.",
+  "w": "Bitot's spots are foamy temporal bulbar patches (X1B); severe deficiency leads to keratomalacia.",
+  "covers": [
+   "7-65",
+   "7-66",
+   "7-67",
+   "7-69",
+   "7-120",
+   "7-121"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f52",
+  "f": "Does the conjunctiva have lymphatic drainage?",
+  "a": "Yes, to preauricular and submandibular nodes.",
+  "w": "Lateral drainage goes to preauricular nodes and medial to submandibular nodes, which enlarge in viral and chlamydial infection.",
+  "covers": [
+   "7-70"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f53",
+  "f": "What shape are the basal cells of conjunctival epithelium?",
+  "a": "Cuboidal; the epithelium is non-keratinised and a few layers thick.",
+  "w": "The epithelium is non-keratinised and only a few layers thick.",
+  "covers": [
+   "7-71"
+  ],
+  "x": "Columnar basal cells.",
+  "r": ""
+ },
+ {
+  "id": "7-f54",
+  "f": "Which is NOT a conjunctival reaction?",
+  "a": "Punctal stenosis.",
+  "w": "Reactions are chemosis, membranes, follicles and papillae.",
+  "covers": [
+   "7-72"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f55",
+  "f": "Which cells make up a follicle?",
+  "a": "Lymphocytes.",
+  "w": "Eosinophils belong to allergic disease.",
+  "covers": [
+   "7-73"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f56",
+  "f": "Is headache a symptom of conjunctivitis?",
+  "a": "No.",
+  "w": "Headache with red eye suggests acute glaucoma.",
+  "covers": [
+   "7-75"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f57",
+  "f": "What are the discharge types in conjunctivitis?",
+  "a": "Viral watery, bacterial mucopurulent, allergic mucoid, gonococcal purulent; never haemorrhagic.",
+  "w": "The discharge type is a quick clue to the cause.",
+  "covers": [
+   "7-76",
+   "7-77",
+   "7-78"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f58",
+  "f": "Which organism does NOT cause bacterial conjunctivitis?",
+  "a": "Treponema pallidum.",
+  "w": "Usual causes are Staph aureus, Strep pneumoniae, H. influenzae and N. gonorrhoeae.",
+  "covers": [
+   "7-81"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f59",
+  "f": "Which agents cause ophthalmia neonatorum?",
+  "a": "Chemicals, gonococcus, chlamydia, staphylococci, streptococci and HSV-2; not fungi, adenovirus or glaucoma.",
+  "w": "Chlamydia is now the commonest infective cause; gonococcus is the most dangerous.",
+  "covers": [
+   "7-85",
+   "7-86",
+   "7-87"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f60",
+  "f": "What is the commonest ocular manifestation of adenovirus?",
+  "a": "Acute follicular conjunctivitis with watery discharge.",
+  "w": "Adenovirus is the commonest cause of viral conjunctivitis, often with tender preauricular nodes.",
+  "covers": [
+   "7-89",
+   "7-90"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f61",
+  "f": "Which sign is NOT seen in adenoviral conjunctivitis?",
+  "a": "Papillary conjunctivitis.",
+  "w": "It is follicular.",
+  "covers": [
+   "7-92"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f62",
+  "f": "Does droplet spread play a role in adenovirus?",
+  "a": "Yes, besides hand to eye contact and instruments.",
+  "w": "Adenovirus spreads by droplets, hand to eye contact and contaminated instruments and is highly contagious.",
+  "covers": [
+   "7-94"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f63",
+  "f": "How is adenoviral conjunctivitis treated?",
+  "a": "Supportive: cold compresses, artificial tears, hygiene.",
+  "w": "Antibiotics do not help.",
+  "covers": [
+   "7-95"
+  ],
+  "r": ""
+ },
+ {
+  "id": "7-f64",
+  "covers": [
+   "7-112"
+  ],
+  "f": "Is symblepharon a feature of vernal keratoconjunctivitis?",
+  "a": "No.",
+  "w": "Symblepharon follows scarring disease such as chemical burns, Stevens-Johnson syndrome and pemphigoid, not VKC.",
+  "r": ""
+ },
+ {
+  "id": "7-f65",
+  "covers": [
+   "7-119"
+  ],
+  "f": "Are miotics part of VKC treatment?",
+  "a": "No.",
+  "w": "VKC is treated with allergen avoidance, mast cell stabilisers, antihistamines and short steroid courses.",
+  "r": ""
+ },
+ {
+  "id": "7-f66",
+  "covers": [
+   "7-68"
+  ],
+  "f": "What is the earliest ocular manifestation of vitamin A deficiency?",
+  "a": "Night blindness (XN).",
+  "w": "Rod photopigment needs vitamin A, so dark adaptation fails before conjunctival or corneal xerosis appears.",
+  "r": ""
+ },
+ {
+  "id": "7-f67",
+  "covers": [
+   "7-122"
+  ],
+  "f": "How is ocular vitamin A deficiency treated?",
+  "a": "Oral vitamin A.",
+  "w": "High dose oral supplements reverse early signs; lubricants and antibiotics protect the cornea.",
+  "r": ""
+ }
+]

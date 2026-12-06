@@ -1,0 +1,265 @@
+[
+ {
+  "id": "4-f1",
+  "covers": [
+   "4-1"
+  ],
+  "f": "Which chart tests distance visual acuity at 6 metres?",
+  "a": "Snellen's chart",
+  "w": "At 6 m rays are effectively parallel. Ishihara tests colour, Amsler grid the central field, Hess chart motility.",
+  "r": ""
+ },
+ {
+  "id": "4-f2",
+  "covers": [
+   "4-2",
+   "4-3"
+  ],
+  "f": "Which instrument is best for keratic precipitates and for defining the morphological type of cataract?",
+  "a": "The slit lamp biomicroscope",
+  "w": "It gives a magnified stereoscopic optical section. With a dilated pupil it shows the layer of lens opacity.",
+  "x": "Using distant direct ophthalmoscopy, which shows only the red reflex.",
+  "r": ""
+ },
+ {
+  "id": "4-f3",
+  "covers": [
+   "4-4",
+   "4-29"
+  ],
+  "f": "Why is a special lens needed to view the anterior chamber angle?",
+  "a": "Light from the angle is totally internally reflected at the cornea, so a gonioscopy lens (mirror or prism) is needed to see the anterior chamber angle",
+  "w": "A 90D lens and applanation tonometer do not allow angle viewing.",
+  "r": ""
+ },
+ {
+  "id": "4-f4",
+  "covers": [
+   "4-30"
+  ],
+  "f": "Which lens is used with the slit lamp to assess the anterior chamber angle?",
+  "a": "The Goldmann three mirror lens (gonio mirror)",
+  "w": "It also has mirrors for the peripheral retina and a central lens for the posterior pole.",
+  "x": "Choosing a high condensing lens, which views the fundus.",
+  "r": ""
+ },
+ {
+  "id": "4-f5",
+  "covers": [
+   "4-31"
+  ],
+  "f": "How is angle closure glaucoma confirmed?",
+  "a": "Gonioscopy",
+  "w": "It shows directly whether the angle is open or closed.",
+  "x": "Choosing perimetry or fundoscopy, which only show damage.",
+  "r": ""
+ },
+ {
+  "id": "4-f6",
+  "covers": [
+   "4-5",
+   "4-6"
+  ],
+  "f": "Which instrument gives an erect image of the fundus magnified about 15 times?",
+  "a": "The direct ophthalmoscope",
+  "w": "It gives a virtual, erect, narrow-field view. Indirect ophthalmoscopy is inverted, wide field and about 2 to 5 times.",
+  "x": "Choosing the retinoscope, which measures refraction.",
+  "r": ""
+ },
+ {
+  "id": "4-f7",
+  "covers": [
+   "4-7"
+  ],
+  "f": "Which slit lamp lens does not view the fundus: Hruby, 90D or Goldmann goniolens?",
+  "a": "The Goldmann goniolens (it views the angle)",
+  "w": "The Hruby (about -58.6 D) and 90D lenses with the slit lamp view the fundus.",
+  "x": "Hruby lens, which is a fundus lens.",
+  "r": ""
+ },
+ {
+  "id": "4-f8",
+  "covers": [
+   "4-8",
+   "4-34",
+   "4-35"
+  ],
+  "f": "Which test maps the visual field, for example in glaucoma?",
+  "a": "Perimetry",
+  "w": "It shows field loss such as arcuate scotomas and nasal steps. Trouble with stair edges despite good acuity suggests peripheral field loss.",
+  "x": "Biometry, which is for IOL power.",
+  "r": ""
+ },
+ {
+  "id": "4-f9",
+  "covers": [
+   "4-9"
+  ],
+  "f": "Which method is best to examine the peripheral retina in a myope with flashes, floaters and field loss?",
+  "a": "Binocular indirect ophthalmoscopy",
+  "w": "It gives a wide stereoscopic view to the ora serrata, with indentation, to find breaks.",
+  "x": "Direct ophthalmoscopy sees only the posterior pole.",
+  "r": ""
+ },
+ {
+  "id": "4-f10",
+  "covers": [
+   "4-10"
+  ],
+  "f": "How is the posterior segment assessed when a dense cataract blocks the view?",
+  "a": "B-scan ultrasonography",
+  "w": "Sound passes through opaque media, showing detachment, tumours and vitreous pathology.",
+  "r": ""
+ },
+ {
+  "id": "4-f11",
+  "covers": [
+   "4-11"
+  ],
+  "f": "Which investigation best assesses and quantifies macular oedema?",
+  "a": "Optical coherence tomography (OCT)",
+  "w": "It gives cross-sectional retinal images and measures macular thickness. FFA shows leakage but not thickness.",
+  "r": ""
+ },
+ {
+  "id": "4-f12",
+  "covers": [
+   "4-12"
+  ],
+  "f": "What is the next step in a diabetic with gradual painless loss of vision?",
+  "a": "Ophthalmoscopy",
+  "w": "It distinguishes cataract from diabetic retinopathy. Biometry and keratometry follow only if surgery is planned.",
+  "r": ""
+ },
+ {
+  "id": "4-f13",
+  "covers": [
+   "4-13"
+  ],
+  "f": "What is the colour of fluorescein dye?",
+  "a": "Orange (orange-yellow)",
+  "w": "It absorbs blue light and emits green fluorescence.",
+  "x": "Confusing the dye colour with the green seen on the eye.",
+  "r": ""
+ },
+ {
+  "id": "4-f14",
+  "covers": [
+   "4-14"
+  ],
+  "f": "What colour does an epithelial defect appear with fluorescein under cobalt blue light?",
+  "a": "Green",
+  "w": "Dye pools at denuded epithelium and fluoresces green.",
+  "x": "Orange is the colour of the dye itself, not of a stained defect under blue light.",
+  "r": ""
+ },
+ {
+  "id": "4-f15",
+  "covers": [
+   "4-15",
+   "4-16",
+   "4-17",
+   "4-18"
+  ],
+  "f": "What test confirms a corneal ulcer, abrasion or dendritic ulcer?",
+  "a": "Fluorescein staining under cobalt blue light",
+  "w": "It shows a green stain at epithelial loss; a herpetic dendrite shows branching with terminal bulbs. It has no therapeutic action.",
+  "x": "Schirmer and TBUT assess dry eye, not ulcers.",
+  "r": ""
+ },
+ {
+  "id": "4-f16",
+  "covers": [
+   "4-19"
+  ],
+  "f": "What measures the curvature (power) of the central anterior cornea?",
+  "a": "The keratometer",
+  "w": "It measures radius of curvature. The pachymeter measures thickness.",
+  "r": ""
+ },
+ {
+  "id": "4-f17",
+  "covers": [
+   "4-20"
+  ],
+  "f": "What does the Placido disc (keratoscope) assess?",
+  "a": "Regularity of the anterior corneal surface",
+  "w": "Distorted rings suggest irregular astigmatism or keratoconus. It is qualitative.",
+  "x": "Saying it measures curvature quantitatively.",
+  "r": ""
+ },
+ {
+  "id": "4-f18",
+  "covers": [
+   "4-21"
+  ],
+  "f": "How is axial length of the eye measured?",
+  "a": "A-scan ultrasound (or optical biometry)",
+  "w": "Axial length with keratometry gives the IOL power. Exophthalmometry measures proptosis.",
+  "r": ""
+ },
+ {
+  "id": "4-f19",
+  "covers": [
+   "4-22",
+   "4-23"
+  ],
+  "f": "What is biometry, and what is it used for?",
+  "a": "Measurement of axial length and corneal power to calculate intraocular lens power",
+  "w": "Formulae such as SRK are used before cataract surgery.",
+  "x": "Confusing it with keratometry alone.",
+  "r": ""
+ },
+ {
+  "id": "4-f20",
+  "covers": [
+   "4-24",
+   "4-25"
+  ],
+  "f": "Which is the gold standard instrument for intraocular pressure?",
+  "a": "Goldmann applanation tonometer",
+  "w": "It measures the force to flatten 3.06 mm of cornea (Imbert-Fick) and is little affected by ocular rigidity, unlike Schiotz.",
+  "r": ""
+ },
+ {
+  "id": "4-f21",
+  "covers": [
+   "4-26"
+  ],
+  "f": "Which drop is instilled first before applanation tonometry?",
+  "a": "A topical anaesthetic (proparacaine)",
+  "w": "Applanation is a contact test; fluorescein is added afterwards.",
+  "r": ""
+ },
+ {
+  "id": "4-f22",
+  "covers": [
+   "4-27",
+   "4-28"
+  ],
+  "f": "Which dye is used in applanation tonometry, and why?",
+  "a": "Fluorescein, so the two green semicircular mires can be seen",
+  "w": "Under cobalt blue light the inner edges are aligned to read the IOP. Trypan blue stains the anterior capsule in surgery.",
+  "r": ""
+ },
+ {
+  "id": "4-f23",
+  "covers": [
+   "4-32"
+  ],
+  "f": "Is a macular function test part of glaucoma screening?",
+  "a": "No; it assesses central retinal disease",
+  "w": "Glaucoma screening uses IOP, disc cupping, visual fields and anterior chamber depth or angle assessment.",
+  "r": ""
+ },
+ {
+  "id": "4-f24",
+  "covers": [
+   "4-33"
+  ],
+  "f": "Which test measures the main risk factor in glaucoma?",
+  "a": "Tonometry (IOP measurement)",
+  "w": "It is part of every glaucoma work-up.",
+  "r": ""
+ }
+]

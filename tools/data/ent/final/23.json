@@ -1,0 +1,566 @@
+[
+ {
+  "cids": [
+   "C00879"
+  ],
+  "stem": "The external shape of the nose is maintained by a skeletal framework composed of:",
+  "options": {
+   "A": "Bone only",
+   "B": "Cartilage only",
+   "C": "Bone in upper one-third and cartilage in lower two-thirds",
+   "D": "Bone in upper two-thirds and cartilage in lower one-third",
+   "E": "Bone in upper half and cartilage in lower half"
+  },
+  "answer": "C",
+  "explanation": "The external nose has an osteocartilaginous framework: the nasal bones and frontal processes of the maxillae form the upper third, and the upper and lower lateral cartilages form the lower two-thirds.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01186"
+  ],
+  "stem": "The dorsum of the nose is formed by all of the following except:",
+  "options": {
+   "A": "Septal cartilage",
+   "B": "Nasal bone",
+   "C": "Upper lateral cartilages",
+   "D": "Vomer",
+   "E": "Lower lateral cartilages"
+  },
+  "answer": "D",
+  "explanation": "The vomer lies deep in the posteroinferior part of the septum and does not reach the dorsum, which is formed by the nasal bones, upper and lower lateral cartilages and the dorsal edge of the septal cartilage.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00115"
+  ],
+  "stem": "The nasal vestibule is the anterior-most part of the nasal cavity. The characteristic feature of the nasal vestibule that has clinical significance is:",
+  "options": {
+   "A": "It has thermal receptors",
+   "B": "It is a small area",
+   "C": "It has rich vascularity",
+   "D": "It contains hair",
+   "E": "It is lined by squamous epithelium"
+  },
+  "answer": "D",
+  "explanation": "The vestibule is lined by skin with hairs (vibrissae), hair follicles and sebaceous glands, so it is the site of furunculosis and vestibulitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01105"
+  ],
+  "stem": "Hair follicles and vibrissae are found in which part of the internal nose?",
+  "options": {
+   "A": "Nasal vestibule",
+   "B": "Inferior turbinate",
+   "C": "Septal mucoperichondrium",
+   "D": "Roof of the nasal cavity",
+   "E": "Mucosa of the floor of the nose"
+  },
+  "answer": "A",
+  "explanation": "The vestibule is lined by skin containing vibrissae, hair follicles and sebaceous glands; the rest of the cavity is lined by mucous membrane.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00149"
+  ],
+  "stem": "The bone which makes the major contribution to the formation of the nasal septum is:",
+  "options": {
+   "A": "Nasal bone",
+   "B": "Lacrimal bone",
+   "C": "Frontal bone",
+   "D": "Perpendicular plate of ethmoid bone",
+   "E": "Perpendicular plate of palatine bone"
+  },
+  "answer": "D",
+  "explanation": "The bony septum is formed mainly by the perpendicular plate of the ethmoid above and the vomer below; the other bones listed contribute only small crests or none at all.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00523"
+  ],
+  "stem": "Constituents of the nasal septum include all of the following except:",
+  "options": {
+   "A": "Vomer",
+   "B": "Perpendicular plate of palatine bone",
+   "C": "Quadrangular (septal) cartilage",
+   "D": "Maxillary crest",
+   "E": "Membranous septum"
+  },
+  "answer": "B",
+  "explanation": "The septum is formed by the columella, membranous septum and septum proper (septal cartilage, perpendicular plate of ethmoid, vomer and crests of maxilla and palatine bones). The perpendicular plate of the palatine forms part of the lateral wall, not the septum.",
+  "key_note": "Some versions read \"perpendicular plate of ethmoid\" in option B and keyed E (Membranous septum); that version has no wrong statement, since the membranous septum is part of the septum.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00150"
+  ],
+  "stem": "The major portion of the nasal cavity is lined by:",
+  "options": {
+   "A": "Ciliated columnar epithelium",
+   "B": "Olfactory epithelium",
+   "C": "Squamous epithelium",
+   "D": "Skin",
+   "E": "Cuboidal epithelium"
+  },
+  "answer": "A",
+  "explanation": "The respiratory region (lower two-thirds) is lined by pseudostratified ciliated columnar epithelium with goblet cells; olfactory epithelium is limited to the roof and skin to the vestibule.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01187"
+  ],
+  "stem": "The lining of the nasal cavity is formed by all of the following except:",
+  "options": {
+   "A": "Skin",
+   "B": "Columnar ciliated epithelium",
+   "C": "Olfactory epithelium",
+   "D": "Transitional epithelium",
+   "E": "Respiratory epithelium"
+  },
+  "answer": "D",
+  "explanation": "The nasal cavity is lined by skin in the vestibule, olfactory epithelium in the roof and respiratory (ciliated columnar) epithelium elsewhere. Transitional epithelium (urothelium) is not found in the nose.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00138",
+   "C01101"
+  ],
+  "stem": "Maximum resistance to airflow in the nose is offered at the level of the:",
+  "options": {
+   "A": "Anterior nares",
+   "B": "Region above the middle turbinate",
+   "C": "Middle meatus",
+   "D": "Nasal valve",
+   "E": "Nasal floor"
+  },
+  "answer": "D",
+  "explanation": "The nasal valve, between the lower end of the upper lateral cartilage and the septum, is the narrowest part of the airway and provides most of the nasal resistance.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00279"
+  ],
+  "stem": "On CT scan of the paranasal sinuses, the uncinate process of the ethmoid bone articulates (posteroinferiorly) with the:",
+  "options": {
+   "A": "Superior turbinate",
+   "B": "Middle turbinate",
+   "C": "Inferior turbinate",
+   "D": "Ethmoid bone",
+   "E": "Palatine bone"
+  },
+  "answer": "C",
+  "explanation": "The posteroinferior end of the uncinate process is attached to the ethmoidal process of the inferior turbinate, dividing the lower middle meatus into the anterior and posterior fontanelles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01104"
+  ],
+  "stem": "The slit-like gap between the posterior border of the uncinate process and the bulla ethmoidalis is called the:",
+  "options": {
+   "A": "Suprabullar recess",
+   "B": "Hiatus semilunaris",
+   "C": "Infundibulum",
+   "D": "Posterior fontanelle",
+   "E": "Retrobullar recess"
+  },
+  "answer": "B",
+  "explanation": "The hiatus semilunaris is the cleft between the free posterior border of the uncinate process and the anterior face of the bulla; it leads laterally into the ethmoidal infundibulum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01056"
+  ],
+  "stem": "The bulla ethmoidalis is present in the:",
+  "options": {
+   "A": "Inferior nasal meatus",
+   "B": "Middle nasal meatus",
+   "C": "Superior nasal meatus",
+   "D": "Nasopharynx"
+  },
+  "answer": "B",
+  "explanation": "The bulla ethmoidalis is a rounded prominence on the lateral wall of the middle meatus, behind the uncinate process.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01099"
+  ],
+  "stem": "The largest and most prominent cell of the ethmoid sinuses is called the:",
+  "options": {
+   "A": "Agger nasi",
+   "B": "Haller cell",
+   "C": "Concha bullosa",
+   "D": "Bulla ethmoidalis",
+   "E": "Lateral sinus of Grunwald"
+  },
+  "answer": "D",
+  "explanation": "The bulla ethmoidalis is the largest and most constant anterior ethmoid cell, forming the posterior boundary of the hiatus semilunaris.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00007",
+   "C01785"
+  ],
+  "stem": "The rounded bulge of the bulla ethmoidalis on the lateral nasal wall represents which of the following?",
+  "options": {
+   "A": "Agger nasi cells",
+   "B": "Anterior ethmoidal cells",
+   "C": "Haller cells",
+   "D": "Onodi cells",
+   "E": "Posterior ethmoidal cells"
+  },
+  "answer": "B",
+  "explanation": "The ethmoid bulla is one of the anterior group of ethmoid cells, which drain into the middle meatus. Agger nasi cells lie in front, and Onodi cells are posterior ethmoid cells.",
+  "key_note": "Not marked in the main source paper; a recall list gave anterior ethmoidal cells, and Dhingra lists the ethmoid bulla in the anterior group.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01843"
+  ],
+  "stem": "Which are the anterior-most ethmoidal cells?",
+  "options": {
+   "A": "Agger nasi cells",
+   "B": "Onodi cells",
+   "C": "Haller cells",
+   "D": "Bulla ethmoidalis",
+   "E": "Suprabullar cells"
+  },
+  "answer": "A",
+  "explanation": "Agger nasi cells lie in the agger nasi ridge just in front of the attachment of the middle turbinate and are the most anterior ethmoid cells; they relate closely to the frontal recess.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01981"
+  ],
+  "stem": "A 65-year-old man with bilateral nasal polyps has a CT scan of the nose and paranasal sinuses. Which of the following is a posterior ethmoidal cell?",
+  "options": {
+   "A": "Agger nasi cells",
+   "B": "Onodi cells",
+   "C": "Suprabullar cells",
+   "D": "Infraorbital (Haller) cells",
+   "E": "Supraorbital cells"
+  },
+  "answer": "B",
+  "explanation": "The Onodi (sphenoethmoidal) cell is the most posterior ethmoid cell, extending lateral or above the sphenoid sinus and close to the optic nerve. The other options are anterior ethmoid cells.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02023"
+  ],
+  "stem": "During functional endoscopic sinus surgery, the surgeon inadvertently penetrates the lateral lamella of the cribriform plate. According to the Keros classification, which olfactory fossa depth carries the highest risk of this injury?",
+  "options": {
+   "A": "Keros type I (1-3 mm)",
+   "B": "Keros type II (4-7 mm)",
+   "C": "Keros type III (8-16 mm)",
+   "D": "Keros type IV (more than 16 mm)",
+   "E": "Depth does not correlate with risk"
+  },
+  "answer": "C",
+  "explanation": "A deep olfactory fossa (Keros type III) means a long, thin lateral lamella exposed in the ethmoid roof, which is most easily breached, causing CSF leak. The Keros classification has only three types.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01644"
+  ],
+  "stem": "The cribriform plate is a part of the:",
+  "options": {
+   "A": "Sphenoid bone",
+   "B": "Ethmoid bone",
+   "C": "Maxilla",
+   "D": "Frontal bone"
+  },
+  "answer": "B",
+  "explanation": "The cribriform plate of the ethmoid forms the roof of the nasal cavity and transmits the olfactory nerve fibres.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00151"
+  ],
+  "stem": "Which of the following structures drains into the middle meatus?",
+  "options": {
+   "A": "Frontal sinus",
+   "B": "Nasolacrimal duct",
+   "C": "Sphenoid sinus",
+   "D": "Posterior ethmoid cells",
+   "E": "Sphenoethmoidal recess"
+  },
+  "answer": "A",
+  "explanation": "The frontal, maxillary and anterior ethmoid sinuses drain into the middle meatus. The nasolacrimal duct opens in the inferior meatus, posterior ethmoids in the superior meatus and the sphenoid in the sphenoethmoidal recess.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01975"
+  ],
+  "stem": "During functional endoscopic sinus surgery, the surgeon plans an uncinectomy and middle meatal antrostomy. Which of these structures drains into the middle meatus?",
+  "options": {
+   "A": "Maxillary sinus",
+   "B": "Nasolacrimal duct",
+   "C": "Sphenoid sinus",
+   "D": "Posterior ethmoid cells",
+   "E": "Sphenoethmoidal recess"
+  },
+  "answer": "A",
+  "explanation": "The maxillary sinus ostium opens into the ethmoidal infundibulum of the middle meatus, which is why middle meatal antrostomy restores its drainage.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00937",
+   "C01068"
+  ],
+  "stem": "All of the following open into the middle meatus except:",
+  "options": {
+   "A": "Sphenoid sinus",
+   "B": "Maxillary sinus",
+   "C": "Frontal sinus",
+   "D": "Anterior ethmoid air cells",
+   "E": "Middle ethmoid air cells"
+  },
+  "answer": "A",
+  "explanation": "The sphenoid sinus opens into the sphenoethmoidal recess, above the superior turbinate. The frontal, maxillary and anterior (and middle) ethmoid cells open into the middle meatus.",
+  "key_note": "An alternative version listed posterior ethmoid air cells instead of the sphenoid sinus; that is also an exception, as posterior ethmoids open into the superior meatus.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01714"
+  ],
+  "stem": "The frontal sinus opens into the:",
+  "options": {
+   "A": "Sphenoethmoidal recess",
+   "B": "Superior meatus",
+   "C": "Middle meatus",
+   "D": "Inferior meatus",
+   "E": "Uncinate process"
+  },
+  "answer": "C",
+  "explanation": "The frontal sinus drains through its ostium and the frontal recess into the anterior part of the middle meatus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01170"
+  ],
+  "stem": "The maxillary sinus opens into the:",
+  "options": {
+   "A": "Superior meatus",
+   "B": "Infundibulum",
+   "C": "Inferior meatus",
+   "D": "Middle meatus",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "The maxillary ostium opens into the ethmoidal infundibulum, which communicates with the middle meatus through the hiatus semilunaris; the expected answer is the middle meatus.",
+  "key_note": "Slightly flawed item: infundibulum is also technically correct as the immediate site of the ostium; paper key D (middle meatus) is kept as the standard exam answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01100",
+   "C01645",
+   "C01899"
+  ],
+  "stem": "The nasolacrimal duct opens into the:",
+  "options": {
+   "A": "Superior meatus",
+   "B": "Middle meatus",
+   "C": "Maxillary sinus",
+   "D": "Inferior meatus",
+   "E": "Sphenoethmoidal recess"
+  },
+  "answer": "D",
+  "explanation": "The nasolacrimal duct opens in the anterior part of the inferior meatus, guarded by Hasner valve; this is why tears drain into the nose.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00750"
+  ],
+  "stem": "What is the average capacity of an adult maxillary sinus?",
+  "options": {
+   "A": "10 mL",
+   "B": "15 mL",
+   "C": "20 mL",
+   "D": "30 mL",
+   "E": "50 mL"
+  },
+  "answer": "B",
+  "explanation": "The maxillary sinus is the largest paranasal sinus, with an average adult capacity of about 15 mL.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00751"
+  ],
+  "stem": "Mucus drainage of the maxillary sinus is:",
+  "options": {
+   "A": "Gravity dependent",
+   "B": "Transported by the cilia",
+   "C": "Flushed by the natural air current",
+   "D": "Sucked by the negative intranasal pressure",
+   "E": "Mechanically removed by blowing the nose"
+  },
+  "answer": "B",
+  "explanation": "Mucociliary clearance carries mucus towards the natural ostium high on the medial wall, against gravity; even an inferior meatal antrostomy does not change this route.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01188"
+  ],
+  "stem": "What is most true about the function of the paranasal sinuses?",
+  "options": {
+   "A": "They protect the eye",
+   "B": "They help in olfaction",
+   "C": "They reduce the weight of the skull",
+   "D": "They do not appear to have a function",
+   "E": "They produce resonance of sound"
+  },
+  "answer": "C",
+  "explanation": "Proposed functions include lightening the skull, voice resonance, air conditioning and thermal insulation; lightening the skull was the keyed answer.",
+  "key_note": "Slightly flawed item: voice resonance (E) is also a listed function in Dhingra; C is kept as the paper key.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00153"
+  ],
+  "stem": "Which cranial nerve lies in the cavernous sinus as a lateral relation of the sphenoid sinus?",
+  "options": {
+   "A": "Trochlear nerve",
+   "B": "Facial nerve",
+   "C": "Vidian nerve",
+   "D": "Sphenopalatine nerve",
+   "E": "Mandibular nerve"
+  },
+  "answer": "A",
+  "explanation": "Lateral to the sphenoid sinus lies the cavernous sinus containing the internal carotid artery and cranial nerves III, IV, V1, V2 and VI. The vidian nerve runs in the floor of the sinus, and the mandibular nerve does not pass through the cavernous sinus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01102"
+  ],
+  "stem": "Which of the following arteries of the nose arises from the internal carotid system?",
+  "options": {
+   "A": "Greater palatine",
+   "B": "Lesser palatine",
+   "C": "Sphenopalatine",
+   "D": "Anterior ethmoidal",
+   "E": "Superior labial"
+  },
+  "answer": "D",
+  "explanation": "The anterior and posterior ethmoidal arteries come from the ophthalmic artery, a branch of the internal carotid. The others come from the external carotid via the maxillary or facial arteries.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01177"
+  ],
+  "stem": "Regarding the blood supply of the nose, which statement is true?",
+  "options": {
+   "A": "It is supplied by the external carotid artery only",
+   "B": "It is supplied by the internal carotid artery only",
+   "C": "There is no venous connection with the superior sagittal sinus",
+   "D": "The maxillary artery is the main arterial supply to the nasal fossa",
+   "E": "The facial artery is a terminal branch of the external carotid artery"
+  },
+  "answer": "D",
+  "explanation": "The sphenopalatine artery, from the maxillary artery, supplies most of the nasal cavity. Both carotid systems contribute, nasal veins can communicate with the superior sagittal sinus through the foramen caecum, and the terminal branches of the external carotid are the maxillary and superficial temporal arteries.",
+  "key_note": "Paper key marked C; correct is D, because nasal veins can drain to the superior sagittal sinus via the foramen caecum, while the maxillary artery is the main supply.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01103"
+  ],
+  "stem": "Sympathetic and parasympathetic fibres reach the nasal mucosa through the:",
+  "options": {
+   "A": "Vidian nerve",
+   "B": "Jacobson nerve",
+   "C": "Arnold nerve",
+   "D": "Mandibular nerve",
+   "E": "Chorda tympani nerve"
+  },
+  "answer": "A",
+  "explanation": "The vidian nerve (nerve of the pterygoid canal) is formed by the greater superficial petrosal (parasympathetic) and deep petrosal (sympathetic) nerves; vidian neurectomy is used for vasomotor rhinitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01194"
+  ],
+  "stem": "Regarding the lymphatic drainage of the nose, which statement is true?",
+  "options": {
+   "A": "It goes directly to the inferior deep cervical lymph nodes",
+   "B": "It never passes to the submental lymph nodes",
+   "C": "The tip of the nose is devoid of lymphatic drainage",
+   "D": "The posterior part of the nose drains to the retropharyngeal and upper deep cervical lymph nodes",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "The external nose and anterior nasal cavity drain to the submandibular nodes, while the rest of the cavity drains to the upper jugular nodes directly or via the retropharyngeal nodes.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01098"
+  ],
+  "stem": "The normal pH of nasal secretion is:",
+  "options": {
+   "A": "Acidic",
+   "B": "Alkaline",
+   "C": "Neutral",
+   "D": "Undetermined",
+   "E": "Changes with altitude"
+  },
+  "answer": "C",
+  "explanation": "Dhingra states the pH of nasal secretion is nearly constant at 7, at which cilia and lysozyme work best.",
+  "key_note": "Paper key marked A (Acidic); Dhingra gives the pH as nearly constant at 7, so neutral is the book answer.",
+  "figure": ""
+ }
+]

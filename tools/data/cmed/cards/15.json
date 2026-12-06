@@ -1,0 +1,361 @@
+[
+ {
+  "id": "15-f1",
+  "f": "Define an eligible couple.",
+  "a": "A married couple with the wife aged 15-45 years",
+  "w": "Excel defines it as a currently married couple with the wife aged 15-45 years. A couple with 2-3 children is a target couple.",
+  "x": "Mixing up with target couple.",
+  "r": "Excel Community Medicine, pdf p.256",
+  "covers": [
+   "15-1"
+  ]
+ },
+ {
+  "id": "15-f2",
+  "f": "What is the numerator of the Pearl index?",
+  "a": "Number of accidental pregnancies",
+  "w": "Pearl index = accidental pregnancies x 1200 / total months of exposure, i.e. failures per 100 woman-years.",
+  "r": "Excel Community Medicine, pdf p.266",
+  "covers": [
+   "15-2"
+  ]
+ },
+ {
+  "id": "15-f3",
+  "f": "Most effective spacing method when used correctly?",
+  "a": "Combined oral pills",
+  "w": "Almost 100% effective if taken regularly. Condoms fail in 10-12%.",
+  "r": "Excel Community Medicine, pdf p.261",
+  "covers": [
+   "15-3"
+  ]
+ },
+ {
+  "id": "15-f4",
+  "f": "Which method has typical-use failure under 1 per 100 women in year one?",
+  "a": "Copper IUD",
+  "w": "It is independent of user behaviour.",
+  "x": "Choosing the pill, which fails with missed doses.",
+  "r": "",
+  "covers": [
+   "15-4"
+  ]
+ },
+ {
+  "id": "15-f5",
+  "f": "Which contraceptives are barrier (mechanical) methods, and is an implant one of them?",
+  "a": "Condom, diaphragm and vaginal sponge; an implant is hormonal, not mechanical",
+  "w": "Diaphragm is the female vaginal barrier covering the cervix; Norplant acts hormonally.",
+  "x": "Calling an implant a mechanical method.",
+  "r": "Excel Community Medicine, pdf p.257",
+  "covers": [
+   "15-5",
+   "15-6",
+   "15-7"
+  ]
+ },
+ {
+  "id": "15-f6",
+  "f": "Which family planning method protects against STIs?",
+  "a": "Condom",
+  "w": "Only barriers prevent contact with genital secretions, but their failure rate is 10-12%.",
+  "x": "Assuming pills or IUCDs protect against STIs.",
+  "r": "Excel Community Medicine, pdf p.257",
+  "covers": [
+   "15-8",
+   "15-9"
+  ]
+ },
+ {
+  "id": "15-f7",
+  "f": "Which contraceptive is linked to toxic shock syndrome?",
+  "a": "Diaphragm (or sponge) left in too long",
+  "w": "Staphylococcal toxin builds up.",
+  "r": "Excel Community Medicine, pdf p.258",
+  "covers": [
+   "15-10"
+  ]
+ },
+ {
+  "id": "15-f8",
+  "f": "How do third generation IUCDs act?",
+  "a": "Hormonal effect on the endometrium",
+  "w": "They release progestogen (Progestasert, LNG-IUS). The copper effect belongs to the second generation.",
+  "r": "Excel Community Medicine, pdf p.259",
+  "covers": [
+   "15-11"
+  ]
+ },
+ {
+  "id": "15-f9",
+  "f": "Commonest complaint with IUCDs?",
+  "a": "Increased menstrual bleeding",
+  "w": "It is also the main reason for removal; pain is next.",
+  "r": "Excel Community Medicine, pdf p.260",
+  "covers": [
+   "15-12"
+  ]
+ },
+ {
+  "id": "15-f10",
+  "f": "Which IUCD type causes most bleeding and pain in nulliparous women?",
+  "a": "Lippes loop (first generation)",
+  "w": "Copper T devices are better tolerated.",
+  "r": "Excel Community Medicine, pdf p.259",
+  "covers": [
+   "15-13"
+  ]
+ },
+ {
+  "id": "15-f11",
+  "f": "IUCD thread missing with lower abdominal pain and bleeding. Likely cause?",
+  "a": "Uterine perforation",
+  "w": "Locate the device by ultrasound or X-ray.",
+  "r": "Excel Community Medicine, pdf p.260",
+  "covers": [
+   "15-14"
+  ]
+ },
+ {
+  "id": "15-f12",
+  "f": "Commonest outcome of pregnancy with an IUD in place?",
+  "a": "Spontaneous (often septic) abortion",
+  "w": "Remove the device if the thread is visible.",
+  "r": "",
+  "covers": [
+   "15-15"
+  ]
+ },
+ {
+  "id": "15-f13",
+  "f": "PID is an absolute contraindication to which method?",
+  "a": "IUCD insertion",
+  "w": "Others: suspected pregnancy, undiagnosed bleeding, genital cancer, previous ectopic.",
+  "r": "Excel Community Medicine, pdf p.260",
+  "covers": [
+   "15-16"
+  ]
+ },
+ {
+  "id": "15-f14",
+  "f": "Mode of action of combined pills?",
+  "a": "Block pituitary gonadotrophins (FSH, LH) so ovulation is suppressed",
+  "w": "Thickened cervical mucus is the main action of progestogen-only pills.",
+  "r": "Excel Community Medicine, pdf p.261",
+  "covers": [
+   "15-17"
+  ]
+ },
+ {
+  "id": "15-f15",
+  "f": "Best contraceptive for regulating the cycle in a healthy non-smoker?",
+  "a": "Combined oral pill",
+  "w": "It gives a regular withdrawal bleed and less dysmenorrhoea.",
+  "r": "Excel Community Medicine, pdf p.261",
+  "covers": [
+   "15-18"
+  ]
+ },
+ {
+  "id": "15-f16",
+  "f": "One pill missed yesterday. What to do?",
+  "a": "Take two pills today",
+  "w": "Two missed means three at once; three missed means stop and start a new cycle.",
+  "r": "Excel Community Medicine, pdf p.261",
+  "covers": [
+   "15-19"
+  ]
+ },
+ {
+  "id": "15-f17",
+  "f": "Missed periods in a woman on the pill. Next step?",
+  "a": "Rule out pregnancy",
+  "w": "No method is 100% effective and pregnancy is the commonest cause of amenorrhoea.",
+  "r": "",
+  "covers": [
+   "15-20"
+  ]
+ },
+ {
+  "id": "15-f18",
+  "f": "Pill user with sudden unilateral leg pain. Action?",
+  "a": "Stop the pill immediately",
+  "w": "It suggests deep vein thrombosis from oestrogen.",
+  "r": "",
+  "covers": [
+   "15-21"
+  ]
+ },
+ {
+  "id": "15-f19",
+  "f": "Which method needs caution in hyperlipidaemia?",
+  "a": "Combined oral pill",
+  "w": "It alters lipids and raises thrombotic risk.",
+  "r": "",
+  "covers": [
+   "15-22"
+  ]
+ },
+ {
+  "id": "15-f20",
+  "f": "Why is the combined pill unsuitable for a 45-year-old?",
+  "a": "Age (over 40)",
+  "w": "Cardiovascular and thrombotic risks rise with age.",
+  "r": "Excel Community Medicine, pdf p.261",
+  "covers": [
+   "15-23"
+  ]
+ },
+ {
+  "id": "15-f21",
+  "f": "Best method for a chain smoker?",
+  "a": "Copper IUD",
+  "w": "Oestrogen methods raise thrombosis and heart attack risk in smokers.",
+  "r": "Excel Community Medicine, pdf p.261",
+  "covers": [
+   "15-24"
+  ]
+ },
+ {
+  "id": "15-f22",
+  "f": "Main disadvantage of Norplant?",
+  "a": "Irregular menstrual bleeding",
+  "w": "It is the main reason for removal.",
+  "x": "Choosing expulsion or PID, which are IUCD problems.",
+  "r": "Excel Community Medicine, pdf p.263",
+  "covers": [
+   "15-25"
+  ]
+ },
+ {
+  "id": "15-f23",
+  "f": "Reversible method needing a minor surgical procedure to remove?",
+  "a": "Hormonal implant",
+  "w": "It sits under the skin of the arm.",
+  "r": "Excel Community Medicine, pdf p.263",
+  "covers": [
+   "15-26"
+  ]
+ },
+ {
+  "id": "15-f24",
+  "f": "Which is a LARC method?",
+  "a": "IUD",
+  "w": "Works 5-10 years without user action.",
+  "r": "",
+  "covers": [
+   "15-27"
+  ]
+ },
+ {
+  "id": "15-f25",
+  "f": "Best pill for a breastfeeding mother?",
+  "a": "Progestin-only pill (mini-pill)",
+  "w": "Oestrogen in combined pills reduces milk.",
+  "r": "Excel Community Medicine, pdf p.262",
+  "covers": [
+   "15-28"
+  ]
+ },
+ {
+  "id": "15-f26",
+  "f": "Best long-term method for a breastfeeding mother?",
+  "a": "Copper IUD",
+  "w": "Non-hormonal and lasts for years.",
+  "x": "Choosing the mini-pill, which is short-term.",
+  "r": "",
+  "covers": [
+   "15-29"
+  ]
+ },
+ {
+  "id": "15-f27",
+  "f": "Exclusive frequent breastfeeding, amenorrhoeic, under 6 months postpartum. Contraception needed?",
+  "a": "None (LAM applies)",
+  "w": "LAM protects for up to 6 months.",
+  "r": "",
+  "covers": [
+   "15-30"
+  ]
+ },
+ {
+  "id": "15-f28",
+  "f": "Which method can be inserted immediately after birth?",
+  "a": "Copper IUD (within 48 hours)",
+  "w": "It does not affect lactation, though expulsion is higher.",
+  "r": "Excel Community Medicine, pdf p.260",
+  "covers": [
+   "15-31"
+  ]
+ },
+ {
+  "id": "15-f29",
+  "f": "Woman with anaemia and past ectopic pregnancy. Best method?",
+  "a": "Injectable DMPA",
+  "w": "IUCD is absolutely contraindicated after ectopic; DMPA suppresses ovulation and lessens blood loss.",
+  "r": "Excel Community Medicine, pdf p.260",
+  "covers": [
+   "15-32"
+  ]
+ },
+ {
+  "id": "15-f30",
+  "f": "Woman of 40 with cardiac risk factors wanting spacing. Best method?",
+  "a": "IUCD",
+  "w": "Oestrogen methods are avoided and previous caesarean sections are not a contraindication.",
+  "r": "",
+  "covers": [
+   "15-33"
+  ]
+ },
+ {
+  "id": "15-f31",
+  "f": "Remote-village woman with cervicitis. Best method?",
+  "a": "Condoms",
+  "w": "IUCD is contraindicated with infection; condoms protect against STIs and need no clinic.",
+  "r": "",
+  "covers": [
+   "15-34"
+  ]
+ },
+ {
+  "id": "15-f32",
+  "f": "Best time limit for emergency contraception?",
+  "a": "Within 72 hours",
+  "w": "Levonorgestrel works up to 120 hours and a copper IUD up to 5 days.",
+  "r": "Excel Community Medicine, pdf p.262",
+  "covers": [
+   "15-35"
+  ]
+ },
+ {
+  "id": "15-f33",
+  "f": "Most cost-effective method for a man who has completed his family?",
+  "a": "Vasectomy",
+  "w": "One-time, simple, local anaesthesia.",
+  "r": "Excel Community Medicine, pdf p.265",
+  "covers": [
+   "15-36"
+  ]
+ },
+ {
+  "id": "15-f34",
+  "f": "Ectopic pregnancy rate after female sterilisation?",
+  "a": "About 6 per 10,000 women per year",
+  "w": "Sterilisation lowers PID and ovarian cancer risk and does not alter hormones.",
+  "r": "",
+  "covers": [
+   "15-37"
+  ]
+ },
+ {
+  "id": "15-f35",
+  "f": "Main function of contraception?",
+  "a": "Avoid unwanted pregnancies",
+  "w": "Spacing is one use; only sterilisation is permanent.",
+  "r": "",
+  "covers": [
+   "15-38"
+  ]
+ }
+]

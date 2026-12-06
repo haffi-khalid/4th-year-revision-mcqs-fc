@@ -1,0 +1,1365 @@
+[
+ {
+  "id": "3-f1",
+  "f": "What makes a disease endemic in an area?",
+  "a": "Its constant presence in a given area or population group.",
+  "w": "Endemic means the usual, expected, continuing presence of an agent or disease, as with malaria in Pakistan.",
+  "h": "Endemic = Ever present.",
+  "x": "Do not confuse with epidemic (excess over normal expectancy).",
+  "r": "Excel Community Medicine, pdf p.52",
+  "covers": [
+   "3-1"
+  ]
+ },
+ {
+  "id": "3-f2",
+  "f": "Which term describes a disease constantly present at high incidence and prevalence and affecting all age groups equally?",
+  "a": "Hyperendemic.",
+  "w": "Hyperendemic is endemic at a persistently high level with all ages involved equally.",
+  "x": "Plain endemic lacks the high level and equal age involvement.",
+  "r": "",
+  "covers": [
+   "3-2"
+  ]
+ },
+ {
+  "id": "3-f3",
+  "f": "What is a disease called when cases occur irregularly, haphazardly and infrequently?",
+  "a": "Sporadic.",
+  "w": "Sporadic means scattered cases; they can seed an epidemic if conditions favour spread.",
+  "h": "Sporadic = Scattered.",
+  "r": "Excel Community Medicine, pdf p.52",
+  "covers": [
+   "3-3"
+  ]
+ },
+ {
+  "id": "3-f4",
+  "f": "What is an outbreak of disease in an animal population called?",
+  "a": "Epizootic.",
+  "w": "Epizootic is the animal equivalent of an epidemic, e.g. brucellosis in cattle. Enzootic is animal endemic.",
+  "x": "Epidemic is for humans, so it is wrong for cattle.",
+  "r": "Excel Community Medicine, pdf p.53",
+  "covers": [
+   "3-4"
+  ]
+ },
+ {
+  "id": "3-f5",
+  "f": "What is infection by an organism that rarely harms a healthy host but causes disease when resistance falls?",
+  "a": "Opportunistic infection.",
+  "w": "Low host immunity, as in AIDS or immunosuppression, lets organisms like Toxoplasma cause disease.",
+  "x": "Nosocomial means hospital acquired, not this.",
+  "r": "Excel Community Medicine, pdf p.53",
+  "covers": [
+   "3-5",
+   "3-6"
+  ]
+ },
+ {
+  "id": "3-f6",
+  "f": "What is an infection in which the agent lies dormant in the host and is not shed?",
+  "a": "Latent infection.",
+  "w": "In latent infection the agent persists without symptoms or shedding, e.g. herpes simplex in sensory ganglia.",
+  "h": "Latent = Lying low.",
+  "x": "A subclinical case has no symptoms but can still shed the agent.",
+  "r": "Excel Community Medicine, pdf p.54",
+  "covers": [
+   "3-7",
+   "3-8"
+  ]
+ },
+ {
+  "id": "3-f7",
+  "f": "What defines a carrier of an infectious disease?",
+  "a": "Harbours the agent, shows no clinical illness, and sheds it so can infect others.",
+  "w": "A carrier need not have had recent disease; healthy carriers never had overt illness.",
+  "x": "A recent history of the disease is not required to be a carrier.",
+  "r": "Excel Community Medicine, pdf p.54",
+  "covers": [
+   "3-9",
+   "3-81"
+  ]
+ },
+ {
+  "id": "3-f8",
+  "f": "What is the term for the dog in rabies, the animal in which the virus lives and multiplies and from which humans are infected?",
+  "a": "Reservoir.",
+  "w": "A reservoir is where the agent normally lives, multiplies and depends for survival; dogs are the main reservoir of rabies.",
+  "x": "A carrier is a person or animal without disease, not the reservoir here.",
+  "r": "Excel Community Medicine, pdf p.54",
+  "covers": [
+   "3-10"
+  ]
+ },
+ {
+  "id": "3-f9",
+  "f": "What is contaminated water in cholera spread called?",
+  "a": "A vehicle.",
+  "w": "Water, food, milk and blood that carry the agent to the host are vehicles of indirect transmission.",
+  "x": "The reservoir of cholera is man, not water; a vector is a living carrier.",
+  "r": "Excel Community Medicine, pdf p.55",
+  "covers": [
+   "3-11"
+  ]
+ },
+ {
+  "id": "3-f10",
+  "f": "What carries airborne spread of measles, chickenpox and TB?",
+  "a": "Droplet nuclei.",
+  "w": "Droplet nuclei are tiny dried residues of droplets (1-10 micron) that stay suspended in air.",
+  "x": "Large droplets fall quickly; they are direct spread.",
+  "r": "Excel Community Medicine, pdf p.55",
+  "covers": [
+   "3-12"
+  ]
+ },
+ {
+  "id": "3-f11",
+  "f": "Within what distance is droplet infection a direct mode of transmission?",
+  "a": "About 60 cm (30-60 cm).",
+  "w": "Large droplets from sneezing or coughing are projected onto a close contact and then fall to the ground.",
+  "r": "",
+  "covers": [
+   "3-88"
+  ]
+ },
+ {
+  "id": "3-f12",
+  "f": "In direct person to person spread, how many other persons does each case infect on average, as keyed in the exam?",
+  "a": "3 persons.",
+  "w": "The exam key gives about three secondary infections per case to keep the chain going.",
+  "c": "Figure not found in the reference book; paper key kept. Check with teacher.",
+  "r": "",
+  "covers": [
+   "3-13"
+  ]
+ },
+ {
+  "id": "3-f13",
+  "f": "What is the secondary attack rate of chickenpox among susceptible household contacts?",
+  "a": "About 90%.",
+  "w": "Chickenpox is highly infectious, so about 90% of susceptible household contacts catch it.",
+  "r": "",
+  "covers": [
+   "3-14"
+  ]
+ },
+ {
+  "id": "3-f14",
+  "f": "What is the interval from invasion by an infectious agent to the first sign or symptom?",
+  "a": "Incubation period.",
+  "w": "Incubation period is from entry of the agent to the first sign or symptom.",
+  "x": "Generation time ends at maximal infectivity, not first symptom.",
+  "r": "Excel Community Medicine, pdf p.56",
+  "covers": [
+   "3-15"
+  ]
+ },
+ {
+  "id": "3-f15",
+  "f": "What is the interval from receipt of infection to maximal infectivity of the host?",
+  "a": "Generation time.",
+  "w": "It is roughly equal to the incubation period but can be shorter or longer.",
+  "r": "",
+  "covers": [
+   "3-16"
+  ]
+ },
+ {
+  "id": "3-f16",
+  "f": "What is the gap between onset of the primary case and onset of the secondary case?",
+  "a": "Serial interval.",
+  "w": "Serial interval helps estimate the incubation period when the time of infection is unknown.",
+  "r": "",
+  "covers": [
+   "3-17"
+  ]
+ },
+ {
+  "id": "3-f17",
+  "f": "What is the number of exposed susceptible contacts who develop disease within the incubation period after exposure to a primary case, as a proportion of all such contacts?",
+  "a": "Secondary attack rate.",
+  "w": "It measures spread from a primary case to susceptible contacts within one incubation period; the primary case is left out of the numerator and denominator.",
+  "x": "It is not the same as infection rate.",
+  "r": "Excel Community Medicine, pdf p.29",
+  "covers": [
+   "3-18"
+  ]
+ },
+ {
+  "id": "3-f18",
+  "f": "What is the denominator for incidence rate?",
+  "a": "Population at risk in the same period.",
+  "w": "For incidence of malaria in children 1 to 5 years, use the number of children 1 to 5 years in the village that year.",
+  "x": "Mid-year population is for crude birth and death rates.",
+  "r": "Excel Community Medicine, pdf p.29",
+  "covers": [
+   "3-19",
+   "3-20"
+  ]
+ },
+ {
+  "id": "3-f19",
+  "f": "What is the total number of existing cases of a disease at one point in time called?",
+  "a": "Point prevalence.",
+  "w": "Prevalence counts old and new cases together; incidence counts only new cases.",
+  "r": "Excel Community Medicine, pdf p.51",
+  "covers": [
+   "3-21"
+  ]
+ },
+ {
+  "id": "3-f20",
+  "f": "What is the relationship between prevalence, incidence and mean duration?",
+  "a": "P = I x D.",
+  "w": "Long duration builds up high prevalence even with low incidence.",
+  "r": "Excel Community Medicine, pdf p.30",
+  "covers": [
+   "3-22"
+  ]
+ },
+ {
+  "id": "3-f21",
+  "f": "What happens to HIV prevalence when ART prolongs life without cure?",
+  "a": "Prevalence rises.",
+  "w": "ART lengthens the duration of disease, and P = I x D, so prevalence goes up while incidence is not directly changed.",
+  "r": "",
+  "covers": [
+   "3-23"
+  ]
+ },
+ {
+  "id": "3-f22",
+  "f": "Which rate shows the killing power of an acute communicable disease?",
+  "a": "Case fatality rate.",
+  "w": "CFR = deaths from the disease / cases of the disease x 100.",
+  "x": "Crude death rate uses the whole population, so does not show killing power.",
+  "r": "Excel Community Medicine, pdf p.28",
+  "covers": [
+   "3-24",
+   "3-97"
+  ]
+ },
+ {
+  "id": "3-f23",
+  "f": "If 40 of 200 measles cases die, what is the case fatality rate?",
+  "a": "20%.",
+  "w": "40 / 200 x 100 = 20%.",
+  "r": "",
+  "covers": [
+   "3-25"
+  ]
+ },
+ {
+  "id": "3-f24",
+  "f": "In a village of 2,000, cholera affects 20 and kills 5. What is the case fatality rate?",
+  "a": "25%.",
+  "w": "5 / 20 x 100 = 25%; the village population is not used.",
+  "x": "0.25% is the cause specific death rate and 1% the attack rate.",
+  "r": "",
+  "covers": [
+   "3-26"
+  ]
+ },
+ {
+  "id": "3-f25",
+  "f": "What type of epidemic follows repeated exposure to a contaminated well?",
+  "a": "Common source, continuous (multiple) exposure epidemic.",
+  "w": "Exposure to the same source is prolonged or repeated, so cases go on beyond one incubation period.",
+  "x": "A point source needs a single exposure.",
+  "r": "Excel Community Medicine, pdf p.45",
+  "covers": [
+   "3-27"
+  ]
+ },
+ {
+  "id": "3-f26",
+  "f": "What type of epidemic is hepatitis A, measles or typhoid spreading from person to person?",
+  "a": "Propagated epidemic.",
+  "w": "Spread is through successive generations of cases, giving a gradual rise, multiple progressively taller peaks and a long tail.",
+  "r": "Excel Community Medicine, pdf p.45",
+  "covers": [
+   "3-28",
+   "3-106",
+   "3-107"
+  ]
+ },
+ {
+  "id": "3-f27",
+  "f": "What does a long tail on an epidemic curve usually mean?",
+  "a": "Continued transmission through contacts (secondary cases).",
+  "w": "Ongoing person to person spread produces the tail.",
+  "r": "",
+  "covers": [
+   "3-29"
+  ]
+ },
+ {
+  "id": "3-f28",
+  "f": "When is an epidemic declared over?",
+  "a": "When no new case occurs for twice the incubation period after the last case.",
+  "w": "The longest incubation period is used.",
+  "r": "",
+  "covers": [
+   "3-30"
+  ]
+ },
+ {
+  "id": "3-f29",
+  "f": "What is the first step in investigating an epidemic?",
+  "a": "Verification of the diagnosis.",
+  "w": "Then confirm that an epidemic exists, define the population at risk, search for cases and analyse data.",
+  "r": "Excel Community Medicine, pdf p.46",
+  "covers": [
+   "3-31"
+  ]
+ },
+ {
+  "id": "3-f30",
+  "f": "Which method finds missing cases to supplement notified cases and estimate true burden?",
+  "a": "Sentinel surveillance.",
+  "w": "Sentinel sites report in detail to reveal what routine notification misses.",
+  "r": "",
+  "covers": [
+   "3-32"
+  ]
+ },
+ {
+  "id": "3-f31",
+  "f": "What is restriction of movement of healthy contacts of an infectious disease called?",
+  "a": "Quarantine.",
+  "w": "It lasts for the longest incubation period; isolation applies to the sick.",
+  "r": "Excel Community Medicine, pdf p.56",
+  "covers": [
+   "3-33"
+  ]
+ },
+ {
+  "id": "3-f32",
+  "f": "What did John Snow prove in the 19th century?",
+  "a": "That cholera spreads through contaminated water.",
+  "w": "His 1854 London work on the Broad Street pump came before the vibrio was identified.",
+  "r": "",
+  "covers": [
+   "3-34"
+  ]
+ },
+ {
+  "id": "3-f33",
+  "f": "John Snow proposed an invisible agent in water caused cholera. Which causal criterion is this?",
+  "a": "Biological plausibility.",
+  "w": "A credible biological mechanism supports a causal association.",
+  "r": "Excel Community Medicine, pdf p.44",
+  "covers": [
+   "3-134"
+  ]
+ },
+ {
+  "id": "3-f34",
+  "f": "What tool made John Snow's cholera study a model for field investigation?",
+  "a": "A spot map.",
+  "w": "He plotted cases on a map of Soho, pointing to the Broad Street pump.",
+  "r": "",
+  "covers": [
+   "3-144"
+  ]
+ },
+ {
+  "id": "3-f35",
+  "f": "What is a change in disease occurrence over many years or decades called?",
+  "a": "Secular trend.",
+  "w": "Examples are the long decline in TB mortality and the rise in coronary heart disease.",
+  "x": "Cyclic and seasonal trends are short term recurrences.",
+  "r": "Excel Community Medicine, pdf p.32",
+  "covers": [
+   "3-35",
+   "3-103"
+  ]
+ },
+ {
+  "id": "3-f36",
+  "f": "Which type of epidemiology tests aetiological hypotheses?",
+  "a": "Analytical epidemiology.",
+  "w": "Case control and cohort studies test hypotheses; descriptive studies only generate them.",
+  "c": "Paper key ticked experimental; analytical kept (consistent with the book).",
+  "r": "Excel Community Medicine, pdf p.33",
+  "covers": [
+   "3-36"
+  ]
+ },
+ {
+  "id": "3-f37",
+  "f": "Which study is usually the first approach to test an aetiological hypothesis?",
+  "a": "Case control study.",
+  "w": "It is quick, cheap and suits rare diseases; a cohort study follows.",
+  "r": "Excel Community Medicine, pdf p.50",
+  "covers": [
+   "3-37"
+  ]
+ },
+ {
+  "id": "3-f38",
+  "f": "Which design finds the prevalence of a condition among a group?",
+  "a": "Cross-sectional study.",
+  "w": "It is a snapshot measuring disease and characteristics at one time.",
+  "x": "Cohort studies give incidence.",
+  "r": "Excel Community Medicine, pdf p.33",
+  "covers": [
+   "3-38"
+  ]
+ },
+ {
+  "id": "3-f39",
+  "f": "Which design best studies the natural history of disease, as in the Framingham Study?",
+  "a": "Cohort (longitudinal) study.",
+  "w": "Following people forward in time shows how disease develops and gives incidence and risk factors.",
+  "r": "Excel Community Medicine, pdf p.36",
+  "covers": [
+   "3-39",
+   "3-40",
+   "3-160"
+  ]
+ },
+ {
+  "id": "3-f40",
+  "f": "What other names are used for a cohort study?",
+  "a": "Longitudinal, prospective or incidence study.",
+  "w": "It follows people from exposure to outcome over time.",
+  "r": "Excel Community Medicine, pdf p.36",
+  "covers": [
+   "3-148"
+  ]
+ },
+ {
+  "id": "3-f41",
+  "f": "How does a case control study compare with a cohort study?",
+  "a": "It is cheaper and quicker.",
+  "w": "It needs fewer subjects, no follow up and suits rare diseases.",
+  "x": "It cannot give incidence.",
+  "r": "Excel Community Medicine, pdf p.50",
+  "covers": [
+   "3-41",
+   "3-42"
+  ]
+ },
+ {
+  "id": "3-f42",
+  "f": "What design starts with diseased and non-diseased groups and looks back at past exposure?",
+  "a": "Case control study.",
+  "w": "It goes from effect to cause, e.g. thyroid cancer and past radiation.",
+  "r": "Excel Community Medicine, pdf p.50",
+  "covers": [
+   "3-43",
+   "3-44",
+   "3-147"
+  ]
+ },
+ {
+  "id": "3-f43",
+  "f": "Which design suits studying lung cancer and smoking first?",
+  "a": "Case control study.",
+  "w": "Lung cancer is rare with a long latency, as in the Doll and Hill study.",
+  "r": "",
+  "covers": [
+   "3-45"
+  ]
+ },
+ {
+  "id": "3-f44",
+  "f": "Which design uses the odds ratio as its measure of association?",
+  "a": "Case control study.",
+  "w": "Incidence is unknown, so odds ratio is used; cohort uses relative risk.",
+  "r": "",
+  "covers": [
+   "3-46"
+  ]
+ },
+ {
+  "id": "3-f45",
+  "f": "What is a case control study set within an existing cohort called?",
+  "a": "Nested case control study.",
+  "w": "Cases arising in the cohort are compared with controls from the same cohort.",
+  "r": "",
+  "covers": [
+   "3-47"
+  ]
+ },
+ {
+  "id": "3-f46",
+  "f": "What is the usual maximum number of controls per case?",
+  "a": "4.",
+  "w": "Beyond 1:4 there is little gain in power.",
+  "r": "",
+  "covers": [
+   "3-48"
+  ]
+ },
+ {
+  "id": "3-f47",
+  "f": "Which study design depends on matching?",
+  "a": "Case control study.",
+  "w": "Controls are matched to cases for age, sex and similar factors.",
+  "r": "Excel Community Medicine, pdf p.34",
+  "covers": [
+   "3-49"
+  ]
+ },
+ {
+  "id": "3-f48",
+  "f": "Which design follows people selected by exposure forward to see who develops disease?",
+  "a": "Cohort study.",
+  "w": "It proceeds from cause to effect, e.g. coffee drinkers and pancreatic cancer.",
+  "r": "Excel Community Medicine, pdf p.50",
+  "covers": [
+   "3-50",
+   "3-51"
+  ]
+ },
+ {
+  "id": "3-f49",
+  "f": "Which study design measures incidence directly?",
+  "a": "Cohort study (incidence and relative risk can be calculated).",
+  "w": "Disease-free people are followed forward.",
+  "x": "It is unsuitable for rare diseases and suffers loss to follow up.",
+  "r": "Excel Community Medicine, pdf p.50",
+  "covers": [
+   "3-52",
+   "3-53"
+  ]
+ },
+ {
+  "id": "3-f50",
+  "f": "Which measure of association is calculated in a cohort study?",
+  "a": "Relative risk.",
+  "w": "Incidence in the exposed divided by incidence in the unexposed.",
+  "x": "Odds ratio is for case control studies.",
+  "r": "Excel Community Medicine, pdf p.38",
+  "covers": [
+   "3-54",
+   "3-55"
+  ]
+ },
+ {
+  "id": "3-f51",
+  "f": "Which measure shows the strength of association between exposure and outcome?",
+  "a": "Relative risk.",
+  "w": "A relative risk of 4 means smokers have four times the risk of lung cancer.",
+  "x": "Attributable risk shows the amount of disease due to the exposure.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "3-56",
+   "3-132",
+   "3-133"
+  ]
+ },
+ {
+  "id": "3-f52",
+  "f": "If incidence in exposed is 40 and non-exposed is 10, what is the relative risk?",
+  "a": "4.",
+  "w": "40 / 10 = 4.",
+  "r": "",
+  "covers": [
+   "3-57"
+  ]
+ },
+ {
+  "id": "3-f53",
+  "f": "Among 20,000 exposed 200 got cancer, among 40,000 unexposed 40. What is the relative risk?",
+  "a": "10.",
+  "w": "Exposed 10 per 1000, unexposed 1 per 1000, so 10.",
+  "r": "",
+  "covers": [
+   "3-155"
+  ]
+ },
+ {
+  "id": "3-f54",
+  "f": "In a food poisoning outbreak, which relative risk indicates a food was not the cause?",
+  "a": "A value below 1, such as 0.7.",
+  "w": "RR above 1 suggests a possible cause; 1 or less means no excess risk.",
+  "r": "",
+  "covers": [
+   "3-58"
+  ]
+ },
+ {
+  "id": "3-f55",
+  "f": "What relative risk means there is no association with a food item?",
+  "a": "1.0.",
+  "w": "The attack rate is the same in those who ate and did not eat it.",
+  "r": "",
+  "covers": [
+   "3-137"
+  ]
+ },
+ {
+  "id": "3-f56",
+  "f": "In the exam, how is relative risk computed for 8 of 10 cervical cancer cases with past HSV II?",
+  "a": "8/2.",
+  "w": "The keyed answer compares exposed with unexposed cases.",
+  "c": "True RR cannot be calculated from cases alone; flawed question.",
+  "r": "",
+  "covers": [
+   "3-59"
+  ]
+ },
+ {
+  "id": "3-f57",
+  "f": "What is the best design to show that a new vaccine is more effective than the current one?",
+  "a": "Randomised controlled trial.",
+  "w": "Random allocation makes groups comparable.",
+  "r": "Excel Community Medicine, pdf p.40",
+  "covers": [
+   "3-60"
+  ]
+ },
+ {
+  "id": "3-f58",
+  "f": "Which study type is the most reliable for showing an association between a factor and disease?",
+  "a": "Experimental study (RCT).",
+  "w": "The investigator controls exposure and randomisation balances other factors.",
+  "r": "",
+  "covers": [
+   "3-61"
+  ]
+ },
+ {
+  "id": "3-f59",
+  "f": "An outbreak community is advised to boil water and re-surveyed later. What study type?",
+  "a": "Interventional (experimental) study.",
+  "w": "An intervention was applied and its effect measured.",
+  "r": "",
+  "covers": [
+   "3-62"
+  ]
+ },
+ {
+  "id": "3-f60",
+  "f": "In a trial, neither participant nor researcher knows the allocation. What is this?",
+  "a": "Double blinding.",
+  "w": "Single blinding hides it from the participant only.",
+  "r": "Excel Community Medicine, pdf p.42",
+  "covers": [
+   "3-63"
+  ]
+ },
+ {
+  "id": "3-f61",
+  "f": "What is triple blinding?",
+  "a": "Participant, investigator and data analyst are all unaware of allocation.",
+  "w": "It adds the analyst to double blinding.",
+  "r": "Excel Community Medicine, pdf p.42",
+  "covers": [
+   "3-149"
+  ]
+ },
+ {
+  "id": "3-f62",
+  "f": "Only the participant is unaware of allocation. What is this?",
+  "a": "Single blinding.",
+  "w": "Observer and analyst know the groups.",
+  "r": "Excel Community Medicine, pdf p.42",
+  "covers": [
+   "3-157"
+  ]
+ },
+ {
+  "id": "3-f63",
+  "f": "What is concealing knowledge of treatment assignment in trials called?",
+  "a": "Blinding.",
+  "w": "It prevents biased outcome assessment.",
+  "r": "",
+  "covers": [
+   "3-131"
+  ]
+ },
+ {
+  "id": "3-f64",
+  "f": "In which design are participants switched between groups during the study?",
+  "a": "Crossover clinical trial.",
+  "w": "Each person receives both treatments after a washout and acts as own control.",
+  "r": "Excel Community Medicine, pdf p.41",
+  "covers": [
+   "3-64"
+  ]
+ },
+ {
+  "id": "3-f65",
+  "f": "Which type of study raises the most ethical considerations?",
+  "a": "Experimental study.",
+  "w": "The investigator deliberately gives or withholds an intervention.",
+  "r": "",
+  "covers": [
+   "3-65"
+  ]
+ },
+ {
+  "id": "3-f66",
+  "f": "What is concurrence of two variables more often than chance called?",
+  "a": "Association.",
+  "w": "Association alone does not prove causation.",
+  "r": "Excel Community Medicine, pdf p.42",
+  "covers": [
+   "3-66"
+  ]
+ },
+ {
+  "id": "3-f67",
+  "f": "Hospital births show higher perinatal mortality than home births. What type of association is this?",
+  "a": "Spurious association.",
+  "w": "Hospitals take high risk cases; the link is not causal.",
+  "r": "Excel Community Medicine, pdf p.42",
+  "covers": [
+   "3-67",
+   "3-156"
+  ]
+ },
+ {
+  "id": "3-f68",
+  "f": "What is the combined effect of malnutrition and measles on mortality an example of?",
+  "a": "Effect modification.",
+  "w": "Measles is deadlier in malnourished children.",
+  "r": "",
+  "covers": [
+   "3-68"
+  ]
+ },
+ {
+  "id": "3-f69",
+  "f": "What is a factor associated with both exposure and disease, unequally distributed between groups, that distorts results?",
+  "a": "Confounding.",
+  "w": "Matching and randomisation can control it.",
+  "r": "Excel Community Medicine, pdf p.42",
+  "covers": [
+   "3-69"
+  ]
+ },
+ {
+  "id": "3-f70",
+  "f": "How can confounding in a case control study be removed?",
+  "a": "By matching.",
+  "w": "Controls are matched to cases for confounding variables.",
+  "x": "Blinding reduces observer bias, not confounding.",
+  "r": "",
+  "covers": [
+   "3-70"
+  ]
+ },
+ {
+  "id": "3-f71",
+  "f": "In an analytical study, matching is done to avoid what, in the keyed answer?",
+  "a": "Selection bias (keyed).",
+  "w": "Matching is done while selecting controls; its true aim is controlling confounding.",
+  "c": "Imperfect question: matching controls confounding, which is not an option.",
+  "r": "",
+  "covers": [
+   "3-71"
+  ]
+ },
+ {
+  "id": "3-f72",
+  "f": "What is the best method to minimise bias when comparing two treatments?",
+  "a": "Randomisation.",
+  "w": "Chance allocation removes selection bias and balances confounders.",
+  "x": "Random sampling selects who enters; randomisation allocates groups.",
+  "r": "Excel Community Medicine, pdf p.40",
+  "covers": [
+   "3-72",
+   "3-145"
+  ]
+ },
+ {
+  "id": "3-f73",
+  "f": "Which step is the 'heart' of an experimental study?",
+  "a": "Randomisation.",
+  "w": "It makes groups comparable for known and unknown factors.",
+  "r": "Excel Community Medicine, pdf p.40",
+  "covers": [
+   "3-130"
+  ]
+ },
+ {
+  "id": "3-f74",
+  "f": "In malaria, the Anopheles mosquito belongs to which component of the epidemiological triad?",
+  "a": "Environment.",
+  "w": "The triad is agent, host, environment; the vector is part of the biological environment.",
+  "x": "Vector is not a fourth component.",
+  "r": "Excel Community Medicine, pdf p.8",
+  "covers": [
+   "3-73"
+  ]
+ },
+ {
+  "id": "3-f75",
+  "f": "How is serum cholesterol as a disease agent classified?",
+  "a": "Chemical (endogenous).",
+  "w": "Agents made inside the body, such as urea, ketones and bilirubin, are endogenous chemical agents.",
+  "r": "Excel Community Medicine, pdf p.7",
+  "covers": [
+   "3-74"
+  ]
+ },
+ {
+  "id": "3-f76",
+  "f": "Which environment component includes housing, water and sanitation?",
+  "a": "Physical environment.",
+  "w": "Poor housing and sanitation cause recurrent faeco-oral infection.",
+  "r": "Excel Community Medicine, pdf p.8",
+  "covers": [
+   "3-75"
+  ]
+ },
+ {
+  "id": "3-f77",
+  "f": "Which risk factor is not modifiable?",
+  "a": "Genetic make-up (also age and sex).",
+  "w": "Smoking, hypertension and obesity can be changed.",
+  "r": "",
+  "covers": [
+   "3-76"
+  ]
+ },
+ {
+  "id": "3-f78",
+  "f": "What is the proportion of clinical cases that become severe or fatal?",
+  "a": "Virulence.",
+  "w": "It is reflected by case fatality rate.",
+  "x": "Pathogenicity is proportion of infected who develop clinical disease.",
+  "r": "",
+  "covers": [
+   "3-77",
+   "3-161"
+  ]
+ },
+ {
+  "id": "3-f79",
+  "f": "Which condition best shows the iceberg phenomenon?",
+  "a": "Hypertension.",
+  "w": "Chronic diseases like hypertension and diabetes have a large hidden mass of undiagnosed cases.",
+  "r": "Excel Community Medicine, pdf p.17",
+  "covers": [
+   "3-78"
+  ]
+ },
+ {
+  "id": "3-f80",
+  "f": "What is prognosis the prediction of?",
+  "a": "Outcome of illness.",
+  "w": "Recovery, disability or death.",
+  "r": "",
+  "covers": [
+   "3-79"
+  ]
+ },
+ {
+  "id": "3-f81",
+  "f": "Hepatitis B after an IV infusion is which type of infection?",
+  "a": "Iatrogenic.",
+  "w": "It is caused by a medical procedure.",
+  "x": "Cross infection is spread from patient to patient.",
+  "r": "Excel Community Medicine, pdf p.53",
+  "covers": [
+   "3-80"
+  ]
+ },
+ {
+  "id": "3-f82",
+  "f": "Typhoid Mary was an example of which type of carrier?",
+  "a": "Chronic carrier.",
+  "w": "Chronic carriers excrete the agent for years.",
+  "r": "",
+  "covers": [
+   "3-82"
+  ]
+ },
+ {
+  "id": "3-f83",
+  "f": "Chronic carriage associated with the gall bladder is of which infection?",
+  "a": "Typhoid fever.",
+  "w": "Salmonella Typhi persists in the gall bladder.",
+  "r": "",
+  "covers": [
+   "3-83"
+  ]
+ },
+ {
+  "id": "3-f84",
+  "f": "What is the first case introduced into a population called?",
+  "a": "Primary case.",
+  "w": "The index case is the first to come to the investigator's attention.",
+  "r": "Excel Community Medicine, pdf p.54",
+  "covers": [
+   "3-84"
+  ]
+ },
+ {
+  "id": "3-f85",
+  "f": "What is the first case to come to the investigator's attention?",
+  "a": "Index case.",
+  "w": "It may not be the primary case.",
+  "r": "Excel Community Medicine, pdf p.54",
+  "covers": [
+   "3-85",
+   "3-159"
+  ]
+ },
+ {
+  "id": "3-f86",
+  "f": "What is a person infected from the primary case called?",
+  "a": "Secondary case.",
+  "w": "Secondary cases form the basis of secondary attack rate.",
+  "r": "",
+  "covers": [
+   "3-86",
+   "3-153"
+  ]
+ },
+ {
+  "id": "3-f87",
+  "f": "What is the person, animal or object from which agent passes to the host called?",
+  "a": "Source of infection.",
+  "w": "Reservoir is where the agent normally lives; source is where it passes to the host.",
+  "r": "Excel Community Medicine, pdf p.53",
+  "covers": [
+   "3-87"
+  ]
+ },
+ {
+  "id": "3-f88",
+  "f": "What is a disease imported into a country where it does not occur called?",
+  "a": "Exotic disease.",
+  "w": "Rabies imported to the UK is an example.",
+  "r": "Excel Community Medicine, pdf p.53",
+  "covers": [
+   "3-89"
+  ]
+ },
+ {
+  "id": "3-f89",
+  "f": "Which human disease has been successfully eradicated?",
+  "a": "Smallpox.",
+  "w": "Eradication is permanent reduction of worldwide incidence to zero.",
+  "x": "Elimination is for a defined area.",
+  "r": "Excel Community Medicine, pdf p.6",
+  "covers": [
+   "3-90"
+  ]
+ },
+ {
+  "id": "3-f90",
+  "f": "What is continuous scrutiny of occurrence and determinants of disease for action?",
+  "a": "Surveillance.",
+  "w": "Monitoring is routine checking of performance against plans.",
+  "r": "Excel Community Medicine, pdf p.48",
+  "covers": [
+   "3-91"
+  ]
+ },
+ {
+  "id": "3-f91",
+  "f": "Which is an example of a ratio?",
+  "a": "Number of men per 100 women.",
+  "w": "Numerator is not part of the denominator.",
+  "r": "Excel Community Medicine, pdf p.26",
+  "covers": [
+   "3-92"
+  ]
+ },
+ {
+  "id": "3-f92",
+  "f": "Educated females as a percentage of all females is what?",
+  "a": "A proportion.",
+  "w": "Numerator is part of the denominator.",
+  "r": "",
+  "covers": [
+   "3-154"
+  ]
+ },
+ {
+  "id": "3-f93",
+  "f": "What does incidence estimate?",
+  "a": "Number of new cases in a defined population in a period.",
+  "w": "Prevalence counts all existing cases.",
+  "r": "Excel Community Medicine, pdf p.29",
+  "covers": [
+   "3-93"
+  ]
+ },
+ {
+  "id": "3-f94",
+  "f": "5 smokers existed and 15 started in 2006 among 105 students. What is period prevalence?",
+  "a": "19%.",
+  "w": "(5 + 15) / 105 x 100 = 19%.",
+  "r": "",
+  "covers": [
+   "3-94"
+  ]
+ },
+ {
+  "id": "3-f95",
+  "f": "Female incidence is higher but prevalence is equal. What does this mean?",
+  "a": "Males have longer disease duration.",
+  "w": "P = I x D, so males must have longer duration.",
+  "r": "",
+  "covers": [
+   "3-95"
+  ]
+ },
+ {
+  "id": "3-f96",
+  "f": "Deaths from TB over mid-year population is which rate?",
+  "a": "Cause specific death rate.",
+  "w": "Case fatality uses cases as denominator.",
+  "r": "Excel Community Medicine, pdf p.27",
+  "covers": [
+   "3-98"
+  ]
+ },
+ {
+  "id": "3-f97",
+  "f": "Which measure shows if mortality in an industrial group is above expected?",
+  "a": "Standardised mortality ratio.",
+  "w": "SMR = observed / expected deaths x 100.",
+  "r": "Excel Community Medicine, pdf p.28",
+  "covers": [
+   "3-99"
+  ]
+ },
+ {
+  "id": "3-f98",
+  "f": "An epidemic means cases are what?",
+  "a": "Excessive, in excess of normal expectancy.",
+  "w": "Constant presence is endemic.",
+  "r": "Excel Community Medicine, pdf p.52",
+  "covers": [
+   "3-101"
+  ]
+ },
+ {
+  "id": "3-f99",
+  "f": "What is an epidemic over many countries or continents called?",
+  "a": "Pandemic.",
+  "w": "It affects a large proportion over a wide area.",
+  "r": "Excel Community Medicine, pdf p.52",
+  "covers": [
+   "3-158"
+  ]
+ },
+ {
+  "id": "3-f100",
+  "f": "Influenza pandemics every 7-10 years are what kind of trend?",
+  "a": "Cyclical trend.",
+  "w": "Cycles arise from build-up of susceptibles.",
+  "x": "Secular trend is a long progressive change.",
+  "r": "Excel Community Medicine, pdf p.32",
+  "covers": [
+   "3-102"
+  ]
+ },
+ {
+  "id": "3-f101",
+  "f": "A single sharp peak on an epidemic curve, as in the Bhopal tragedy, indicates what?",
+  "a": "Point source epidemic.",
+  "w": "One brief exposure gives cases within one incubation period.",
+  "r": "Excel Community Medicine, pdf p.44",
+  "covers": [
+   "3-104",
+   "3-105"
+  ]
+ },
+ {
+  "id": "3-f102",
+  "f": "Which are not analytical epidemiological studies?",
+  "a": "Experimental studies and case reports.",
+  "w": "Analytical (observational) studies are ecological, cross-sectional, case control and cohort.",
+  "r": "",
+  "covers": [
+   "3-108",
+   "3-109"
+  ]
+ },
+ {
+  "id": "3-f103",
+  "f": "Which design describes time, place and person distribution?",
+  "a": "Descriptive study.",
+  "w": "It is the primary purpose of descriptive epidemiology.",
+  "r": "Excel Community Medicine, pdf p.32",
+  "covers": [
+   "3-110"
+  ]
+ },
+ {
+  "id": "3-f104",
+  "f": "What is the end result of a descriptive study?",
+  "a": "A hypothesis.",
+  "w": "Analytical studies then test it.",
+  "r": "Excel Community Medicine, pdf p.31",
+  "covers": [
+   "3-111"
+  ]
+ },
+ {
+  "id": "3-f105",
+  "f": "What does a bimodal age incidence curve suggest?",
+  "a": "Non-homogeneity.",
+  "w": "Two groups or causes, as in leukaemia.",
+  "r": "Excel Community Medicine, pdf p.32",
+  "covers": [
+   "3-112"
+  ]
+ },
+ {
+  "id": "3-f106",
+  "f": "Country-level association that fails in individuals is what?",
+  "a": "Ecological fallacy.",
+  "w": "Group data do not apply to individuals.",
+  "r": "",
+  "covers": [
+   "3-113"
+  ]
+ },
+ {
+  "id": "3-f107",
+  "f": "Cross-sectional studies are useful for what?",
+  "a": "Chronic diseases (prevalence).",
+  "w": "A single snapshot, e.g. examining a whole population for cholera carriers.",
+  "r": "Excel Community Medicine, pdf p.33",
+  "covers": [
+   "3-114",
+   "3-115"
+  ]
+ },
+ {
+  "id": "3-f108",
+  "f": "Is a case control study expensive compared with a cohort study?",
+  "a": "No, it is relatively inexpensive.",
+  "w": "It needs fewer subjects and no long follow up, and gives quick results.",
+  "r": "Excel Community Medicine, pdf p.50",
+  "covers": [
+   "3-116"
+  ]
+ },
+ {
+  "id": "3-f109",
+  "f": "Which bias is typical of case control studies when collecting past history?",
+  "a": "Recall bias.",
+  "w": "Cases remember exposures differently from controls.",
+  "r": "Excel Community Medicine, pdf p.36",
+  "covers": [
+   "3-118",
+   "3-150"
+  ]
+ },
+ {
+  "id": "3-f110",
+  "f": "Best design for a food poisoning outbreak in the keyed answer?",
+  "a": "Case control study.",
+  "w": "Comparing food histories of ill and well people is quick.",
+  "x": "A retrospective cohort fits when the whole group is known.",
+  "r": "",
+  "covers": [
+   "3-119"
+  ]
+ },
+ {
+  "id": "3-f111",
+  "f": "What is the key criterion for controls?",
+  "a": "The studied factor should be absent.",
+  "w": "Controls are free of disease but similar to cases.",
+  "r": "",
+  "covers": [
+   "3-120"
+  ]
+ },
+ {
+  "id": "3-f112",
+  "f": "What is the cross product ad/bc in a 2 x 2 table?",
+  "a": "Odds ratio.",
+  "w": "It estimates risk from exposure in a case control study.",
+  "r": "Excel Community Medicine, pdf p.35",
+  "covers": [
+   "3-121",
+   "3-122"
+  ]
+ },
+ {
+  "id": "3-f113",
+  "f": "Can absolute risk be computed from 500 cases and 500 controls?",
+  "a": "No.",
+  "w": "Case control studies give no incidence; only odds ratio (16 here).",
+  "r": "",
+  "covers": [
+   "3-123"
+  ]
+ },
+ {
+  "id": "3-f114",
+  "f": "What are the basic steps of a cohort study?",
+  "a": "Select study and comparison groups, obtain data, follow up, analyse.",
+  "w": "Follow up is the defining step.",
+  "r": "",
+  "covers": [
+   "3-124"
+  ]
+ },
+ {
+  "id": "3-f115",
+  "f": "Grouping workers by radiation exposure and following them 10 years is which design?",
+  "a": "Cohort study.",
+  "w": "Exposure first, outcome later.",
+  "r": "",
+  "covers": [
+   "3-125"
+  ]
+ },
+ {
+  "id": "3-f116",
+  "f": "What is a drawback of cohort studies?",
+  "a": "The study itself may alter people's behaviour.",
+  "w": "Observation over time changes behaviour (Hawthorne effect).",
+  "r": "",
+  "covers": [
+   "3-126"
+  ]
+ },
+ {
+  "id": "3-f117",
+  "f": "A study done now on babies born in 1970 is which type of study, as keyed?",
+  "a": "Retrospective (historical cohort).",
+  "w": "The exposures and outcomes have already occurred.",
+  "c": "Answer follows the Excel book key.",
+  "r": "",
+  "covers": [
+   "3-127"
+  ]
+ },
+ {
+  "id": "3-f118",
+  "f": "What does experimental epidemiology deal with?",
+  "a": "Intervention.",
+  "w": "The investigator deliberately applies the intervention.",
+  "r": "Excel Community Medicine, pdf p.39",
+  "covers": [
+   "3-128",
+   "3-129"
+  ]
+ },
+ {
+  "id": "3-f119",
+  "f": "What is the difference in incidence between exposed and non-exposed?",
+  "a": "Attributable risk.",
+  "w": "It shows the amount of disease that could be removed.",
+  "x": "Relative risk is the ratio.",
+  "r": "Excel Community Medicine, pdf p.38",
+  "covers": [
+   "3-135",
+   "3-136"
+  ]
+ },
+ {
+  "id": "3-f120",
+  "f": "Systematic error in one direction from an uncalibrated sphygmomanometer is what?",
+  "a": "Bias.",
+  "w": "Random error varies unpredictably.",
+  "r": "Excel Community Medicine, pdf p.47",
+  "covers": [
+   "3-138"
+  ]
+ },
+ {
+  "id": "3-f121",
+  "f": "A statistical association produced by a third common factor is what?",
+  "a": "Indirect association.",
+  "w": "Screen time and obesity are linked via sedentary behaviour.",
+  "r": "Excel Community Medicine, pdf p.42",
+  "covers": [
+   "3-139",
+   "3-140"
+  ]
+ },
+ {
+  "id": "3-f122",
+  "f": "Smoking in a coffee and heart disease or pancreatic cancer study is which variable?",
+  "a": "Confounder.",
+  "w": "Smoking is linked to coffee and independently to disease.",
+  "r": "Excel Community Medicine, pdf p.42",
+  "covers": [
+   "3-141",
+   "3-152"
+  ]
+ },
+ {
+  "id": "3-f123",
+  "f": "What is the basic tool of measurement in epidemiology?",
+  "a": "Rate.",
+  "w": "Rates relate events to the population at risk.",
+  "r": "Excel Community Medicine, pdf p.26",
+  "covers": [
+   "3-142"
+  ]
+ },
+ {
+  "id": "3-f124",
+  "f": "250 hepatitis B cases in 10,000 population. What is prevalence per 1000?",
+  "a": "25.",
+  "w": "250 / 10,000 x 1000.",
+  "r": "",
+  "covers": [
+   "3-143"
+  ]
+ },
+ {
+  "id": "3-f125",
+  "f": "Which study gives the most valid evidence?",
+  "a": "Meta-analysis.",
+  "w": "It pools results of good studies.",
+  "c": "Systematic reviews also sit at the top.",
+  "r": "",
+  "covers": [
+   "3-146"
+  ]
+ },
+ {
+  "id": "3-f126",
+  "f": "Which basic measure underlies strength of association between a suspected cause and disease, as keyed?",
+  "a": "Incidence rate.",
+  "w": "Relative risk is the ratio of incidence in exposed to unexposed; prevalence is affected by duration.",
+  "c": "Flawed option set: relative risk not offered; incidence rate keyed.",
+  "r": "",
+  "covers": [
+   "3-96"
+  ]
+ },
+ {
+  "id": "3-f127",
+  "f": "A hospital's case mix cannot be generalised to the town because of which bias?",
+  "a": "Berksonian bias.",
+  "w": "Admission rates differ among diseases.",
+  "r": "Excel Community Medicine, pdf p.47",
+  "covers": [
+   "3-151"
+  ]
+ },
+ {
+  "id": "3-f128",
+  "f": "For which type of disease is the secondary attack rate used?",
+  "a": "Communicable diseases that spread from person to person, such as measles.",
+  "w": "It needs a primary case and exposed susceptible contacts, so it has no meaning for non-communicable diseases.",
+  "covers": [
+   "3-100"
+  ],
+  "r": ""
+ },
+ {
+  "id": "3-f129",
+  "f": "In a case control study, when have exposure and outcome occurred?",
+  "a": "Both have already occurred before the study starts.",
+  "w": "The study starts with the disease and looks backward from effect to cause.",
+  "covers": [
+   "3-117"
+  ],
+  "r": "Excel Community Medicine, pdf p.33"
+ }
+]

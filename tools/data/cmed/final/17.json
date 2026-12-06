@@ -1,0 +1,184 @@
+[
+ {
+  "cids": [
+   "C00730",
+   "C01428"
+  ],
+  "stem": "Non-ionizing radiation refers to electromagnetic radiation of wavelengths longer than those of ionizing radiation. Which of the following is non-ionizing radiation?",
+  "options": {
+   "A": "Alpha particles",
+   "B": "Beta particles",
+   "C": "Gamma rays",
+   "D": "Ultraviolet radiation",
+   "E": "X-rays"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Ultraviolet, visible light, infrared, microwaves and radio waves are non-ionizing. Alpha, beta, gamma and X-rays are ionizing.",
+  "key_note": "Not marked in the source papers; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00966"
+  ],
+  "stem": "A doctor working in a radio-oncology department should be aware of the hazards of which radiation, commonly used in radiotherapy?",
+  "options": {
+   "A": "Alpha rays",
+   "B": "Beta rays",
+   "C": "Gamma rays",
+   "D": "Delta rays",
+   "E": "Protons"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Teletherapy units (e.g. cobalt-60) emit gamma rays, which are highly penetrating and are the main occupational hazard in radiotherapy departments.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00247"
+  ],
+  "stem": "The delayed somatic effect of radiation is:",
+  "options": {
+   "A": "Radiation sickness",
+   "B": "Acute radiation sickness",
+   "C": "Leukaemia",
+   "D": "Chromosome mutation",
+   "E": "Point mutation"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Delayed somatic effects include leukaemia and other cancers, cataract and shortened life span. Radiation sickness is an immediate effect, and mutations are genetic effects.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00429"
+  ],
+  "stem": "Workers exposed to ionizing radiation face long-term health risks. Which are the most likely?",
+  "options": {
+   "A": "Skin rashes and respiratory problems",
+   "B": "Increased risk of cancer and genetic mutations",
+   "C": "Immediate neurological damage and coma",
+   "D": "Chronic fatigue and immune system failure",
+   "E": "Short-term gastrointestinal upset"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Chronic low-dose exposure causes stochastic effects: cancers (especially leukaemia) and genetic mutations. Neurological and gastrointestinal effects follow acute high doses.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00741"
+  ],
+  "stem": "Health care workers in a radiology department are at higher risk of developing:",
+  "options": {
+   "A": "Lung cancer",
+   "B": "Skin cancer",
+   "C": "Leukaemia",
+   "D": "Aplastic anaemia",
+   "E": "Hypothyroidism"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Bone marrow is highly radiosensitive, and leukaemia is the classic malignancy of chronic occupational exposure to ionizing radiation.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01233"
+  ],
+  "stem": "A patient living near a uranium mine develops chronic respiratory symptoms and is diagnosed with lung cancer. Which radioactive gas is most likely responsible?",
+  "options": {
+   "A": "Carbon monoxide",
+   "B": "Methane",
+   "C": "Radon",
+   "D": "Nitrogen dioxide",
+   "E": "Sulphur dioxide"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Radon is a colourless, odourless radioactive gas from uranium decay; its inhaled decay products are the second leading cause of lung cancer after smoking.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01229",
+   "C01398"
+  ],
+  "stem": "A 50-year-old farmer who works long hours outdoors during peak sunlight is diagnosed with squamous cell carcinoma of the skin. Which environmental factor is most likely contributing?",
+  "options": {
+   "A": "Chronic exposure to carbon monoxide from vehicles",
+   "B": "Contact with heavy metals from industrial sources",
+   "C": "Exposure to UV radiation, increased by ozone layer depletion",
+   "D": "Inhalation of particulate matter due to air pollution",
+   "E": "Prolonged exposure to ground-level ozone from smog"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Prolonged ultraviolet exposure is the main risk factor for skin cancers, and depletion of the stratospheric ozone layer increases UV reaching the earth.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01110"
+  ],
+  "stem": "A welder presents with severe eye pain, photophobia and a foreign body sensation 6 hours after work. This is most likely due to exposure to:",
+  "options": {
+   "A": "Infrared radiation",
+   "B": "Ionizing radiation",
+   "C": "Intense visible light",
+   "D": "Ultraviolet radiation",
+   "E": "Laser beams"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "The welding arc emits UV that causes photokeratitis (welder's flash, arc eye) after a latent period of 6 to 12 hours. Infrared causes cataract (glassblower's cataract).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01429"
+  ],
+  "stem": "What is the most appropriate protective measure against X-ray exposure?",
+  "options": {
+   "A": "Shielding with a glass sheet",
+   "B": "Shielding with thick clothes",
+   "C": "Shielding with a lead apron",
+   "D": "Use of a radiation scanner",
+   "E": "Wearing a dosimeter"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Lead is dense and absorbs X-rays, so lead aprons and shields protect staff. A dosimeter only monitors dose and gives no protection.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01327"
+  ],
+  "stem": "A diagnostic radiology technician has received cumulative low-dose ionizing radiation despite working in a modern facility. What is the most effective primary prevention strategy?",
+  "options": {
+   "A": "Wearing a cloth mask",
+   "B": "Using personal dosimeter badges",
+   "C": "Annual blood screening",
+   "D": "Placing lead shielding barriers in the work area",
+   "E": "Taking antioxidant supplements"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Primary prevention removes or reduces exposure, and lead shielding does that. Dosimeters monitor exposure and blood screening detects harm (secondary prevention).",
+  "key_note": "Option E written by reviewer; the source had four options.",
+  "figure": ""
+ }
+]

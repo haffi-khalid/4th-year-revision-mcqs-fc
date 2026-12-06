@@ -1,0 +1,256 @@
+[
+ {
+  "cids": [
+   "C00283"
+  ],
+  "stem": "A middle-aged female presents with foul-smelling purulent nasal discharge and crusting. Biopsy shows Mikulicz cells and Russell bodies. Which organism is responsible for this disease?",
+  "options": {
+   "A": "Streptococcus pneumoniae",
+   "B": "Klebsiella pneumoniae",
+   "C": "Frisch bacillus (Klebsiella rhinoscleromatis)",
+   "D": "Haemophilus influenzae",
+   "E": "Moraxella catarrhalis"
+  },
+  "answer": "C",
+  "explanation": "Mikulicz cells and Russell bodies are diagnostic of rhinoscleroma, caused by the Gram-negative Klebsiella rhinoscleromatis (Frisch bacillus). Its first stage resembles atrophic rhinitis with foul discharge and crusts.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00247"
+  ],
+  "stem": "A 30-year-old male presents with a polypoidal mass in the nose. Histopathology of the biopsy shows Russell bodies and Mikulicz cells. What is the most likely diagnosis?",
+  "options": {
+   "A": "Lupus vulgaris",
+   "B": "Rhinoscleroma",
+   "C": "Rhinosporidiosis",
+   "D": "Syphilis",
+   "E": "Wegener's granulomatosis"
+  },
+  "answer": "B",
+  "explanation": "Mikulicz cells (large foamy macrophages containing the bacilli) and Russell bodies (eosinophilic inclusions in plasma cells) are the diagnostic features of rhinoscleroma. Rhinosporidiosis shows sporangia full of spores.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01082"
+  ],
+  "stem": "Rhinoscleroma is treated by all of the following EXCEPT:",
+  "options": {
+   "A": "Streptomycin",
+   "B": "Rifampicin",
+   "C": "Radiotherapy",
+   "D": "Surgical dilatation of stenosis",
+   "E": "Tetracycline"
+  },
+  "answer": "C",
+  "explanation": "Rhinoscleroma is treated with prolonged antibiotics (streptomycin with tetracycline, or rifampicin, ciprofloxacin), steroids to reduce fibrosis, and surgery for stenosis. Radiotherapy is not a treatment.",
+  "key_note": "Source option D 'Puncture and lavage' (also not a recognised treatment) was replaced and option E added by reviewer to remove a second correct answer; answer unchanged.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01111",
+   "C01052"
+  ],
+  "stem": "Low-grade tuberculous infection of the nasal vestibule is called:",
+  "options": {
+   "A": "Rhinoscleroma",
+   "B": "Lupus vulgaris",
+   "C": "Lichen planus",
+   "D": "Rhinitis sicca",
+   "E": "Ozaena"
+  },
+  "answer": "B",
+  "explanation": "Lupus vulgaris is a low-grade tuberculous infection of the nasal vestibule and skin of the nose and face, with brown 'apple-jelly' nodules. It may perforate the cartilaginous septum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00287",
+   "C00336",
+   "C01916",
+   "C01898",
+   "C00932",
+   "C00976"
+  ],
+  "stem": "A 30-year-old male presents with haemoptysis, blood-stained nasal discharge, crusting, saddle deformity and septal perforation. He denies any nasal trauma or surgery. ESR is raised, chest X-ray shows multiple lung cavities and urine shows red cells, casts and albumin. What is the most likely diagnosis?",
+  "options": {
+   "A": "Tuberculosis",
+   "B": "Syphilis",
+   "C": "Bronchogenic carcinoma",
+   "D": "Wegener's granulomatosis",
+   "E": "Sarcoidosis"
+  },
+  "answer": "D",
+  "explanation": "The triad of upper airway (nasal crusting, septal perforation, saddle nose), lung (cavitating nodules) and kidney (glomerulonephritis with red cell casts) involvement is Wegener's granulomatosis (granulomatosis with polyangiitis).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02066"
+  ],
+  "stem": "A patient presents with nasal obstruction and crusting. Examination reveals a perforation of the nasal septum. Biopsy shows vasculitis with granulomatous inflammation and c-ANCA is positive. What is the diagnosis?",
+  "options": {
+   "A": "Sarcoidosis",
+   "B": "Rhinoscleroma",
+   "C": "Granulomatosis with polyangiitis (Wegener's)",
+   "D": "Syphilis",
+   "E": "Tuberculosis"
+  },
+  "answer": "C",
+  "explanation": "Necrotising granulomatous vasculitis with positive c-ANCA (anti-proteinase 3) is diagnostic of granulomatosis with polyangiitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00113",
+   "C01986",
+   "C00969"
+  ],
+  "stem": "A 35-year-old man complains of nasal pain and congestion. On anterior rhinoscopy the whole septum is hyperaemic with a granular appearance. His ESR is 80 mm per hour and urine shows RBC casts on microscopy. Which of the following tests will confirm the diagnosis?",
+  "options": {
+   "A": "CRP",
+   "B": "Tuberculin test",
+   "C": "Urinary proteins",
+   "D": "c-ANCA",
+   "E": "Kveim test"
+  },
+  "answer": "D",
+  "explanation": "This is Wegener's granulomatosis. c-ANCA is positive in most cases of active disease and is highly specific, so with tissue biopsy it confirms the diagnosis. The Kveim test is for sarcoidosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01121"
+  ],
+  "stem": "Mucormycosis is a fungal infection of the nose and paranasal sinuses which may invade the brain. It is mostly seen in patients:",
+  "options": {
+   "A": "With chronic renal failure",
+   "B": "With uncontrolled hypertension",
+   "C": "With uncontrolled diabetes",
+   "D": "Taking antibiotics",
+   "E": "With chronic sinusitis"
+  },
+  "answer": "C",
+  "explanation": "Mucor thrives in acidotic, high-glucose tissue, so uncontrolled diabetes (especially ketoacidosis) is the classic predisposing factor, along with immunosuppression.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01223"
+  ],
+  "stem": "Which organism is very lethal and can cause death in a patient with fungal sinusitis?",
+  "options": {
+   "A": "Candida",
+   "B": "Aspergillus niger",
+   "C": "Aspergillus fumigatus",
+   "D": "Curvularia",
+   "E": "Mucor"
+  },
+  "answer": "E",
+  "explanation": "Mucor invades blood vessels, causing thrombosis and black necrosis, and spreads rapidly to the orbit and brain, giving a high mortality.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00021",
+   "C01814",
+   "C00401",
+   "C01894",
+   "C01918",
+   "C01205"
+  ],
+  "stem": "A 65-year-old diabetic woman develops fever, nasal congestion, facial pain and swelling of the right orbit and face over 6 days. Nasal endoscopy shows congested nasal mucosa with black necrotic areas (black eschar) on both sides. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute sinusitis",
+   "B": "Allergic fungal sinusitis",
+   "C": "Mucormycosis",
+   "D": "Malignancy",
+   "E": "Orbital cellulitis"
+  },
+  "answer": "C",
+  "explanation": "Black necrotic eschar in the nose of an uncontrolled diabetic with rapid orbitofacial spread is mucormycosis, an angioinvasive fungus. Allergic fungal sinusitis occurs in immunocompetent atopic patients and causes polyps, not necrosis.",
+  "key_note": "One paper mark (handwritten letter) chose B (Allergic fungal sinusitis); correct is C: black necrosis in a diabetic is invasive mucormycosis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01972",
+   "C00141",
+   "C00419",
+   "C01888"
+  ],
+  "stem": "A 40-year-old diabetic lady presents with severe pain in the nose and throat. On examination there are black crusts on the nasal turbinates and a black necrotic patch on the hard palate. Which of these will be the best treatment option?",
+  "options": {
+   "A": "Oral antifungals with debridement",
+   "B": "Immunotherapy and antifungals",
+   "C": "Systemic steroids and painkillers",
+   "D": "Surgical debridement followed by systemic antifungals",
+   "E": "Topical antifungals and nasal irrigation"
+  },
+  "answer": "D",
+  "explanation": "Treatment of mucormycosis is aggressive surgical debridement followed by systemic (intravenous) amphotericin B; oral or topical antifungals are inadequate and steroids worsen it.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01032"
+  ],
+  "stem": "Which of the following fungal infections presents with bilateral multiple nasal polyps?",
+  "options": {
+   "A": "Acute fulminant fungal sinusitis",
+   "B": "Allergic fungal sinusitis",
+   "C": "Fungal ball (mycetoma)",
+   "D": "Chronic invasive fungal sinusitis",
+   "E": "Granulomatous fungal sinusitis"
+  },
+  "answer": "B",
+  "explanation": "Allergic fungal rhinosinusitis is a hypersensitivity to fungi (often Aspergillus) in atopic immunocompetent patients, producing bilateral ethmoidal polyps and thick allergic mucin. A fungal ball is usually confined to one sinus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01035"
+  ],
+  "stem": "Surgery is done in a patient with suspected fungal sinusitis. In which solution should the specimen be sent for fungal culture?",
+  "options": {
+   "A": "10% formalin",
+   "B": "5% glucose",
+   "C": "Normal saline",
+   "D": "Sodium bicarbonate",
+   "E": "Silver nitrate solution"
+  },
+  "answer": "C",
+  "explanation": "Specimens for culture must stay alive, so they are sent fresh in sterile normal saline. Formalin fixes and kills the organisms and is used only for histopathology.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02075"
+  ],
+  "stem": "A patient presents with unilateral nasal polyps. CT scan shows a hyperdense, heterogeneous mass in the maxillary sinus with areas of calcific density. This is highly suggestive of:",
+  "options": {
+   "A": "Inverted papilloma",
+   "B": "Antrochoanal polyp",
+   "C": "Allergic fungal rhinosinusitis",
+   "D": "Squamous cell carcinoma",
+   "E": "Esthesioneuroblastoma"
+  },
+  "answer": "C",
+  "explanation": "Inspissated fungal mucin with heavy metals and calcium gives heterogeneous hyperdense areas on CT, typical of allergic fungal sinusitis or a fungal ball. Antrochoanal polyps are uniformly soft tissue density.",
+  "key_note": "",
+  "figure": ""
+ }
+]

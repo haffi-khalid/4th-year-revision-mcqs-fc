@@ -1,0 +1,508 @@
+[
+ {
+  "id": "14-f1",
+  "f": "How many indicators are on WHO's short list for global monitoring of reproductive health?",
+  "a": "17",
+  "w": "The list was drawn up after the 1994 Cairo conference shifted thinking to reproductive health, and covers maternal and newborn health, family planning and STIs/HIV.",
+  "r": "",
+  "covers": [
+   "14-1"
+  ]
+ },
+ {
+  "id": "14-f2",
+  "f": "Name the four pillars of safe motherhood.",
+  "a": "Family planning, antenatal care, clean and safe delivery, essential obstetric care",
+  "w": "They rest on primary health care and equity for women. Female literacy helps but is not a pillar.",
+  "h": "FANC-E: Family, Antenatal, Natal (clean), Care (obstetric)",
+  "x": "Picking female literacy or immunisation as a pillar.",
+  "r": "Excel Community Medicine, pdf p.251",
+  "covers": [
+   "14-2",
+   "14-3"
+  ]
+ },
+ {
+  "id": "14-f3",
+  "f": "How many pillars does the expanded Safe Motherhood model have?",
+  "a": "6",
+  "w": "The original four plus postnatal care and post-abortion care.",
+  "r": "",
+  "covers": [
+   "14-4"
+  ]
+ },
+ {
+  "id": "14-f4",
+  "f": "Most common cause of maternal death in developing countries?",
+  "a": "Haemorrhage",
+  "w": "Antepartum and especially postpartum bleeding leads, followed by hypertensive disorders and sepsis.",
+  "r": "Excel Community Medicine, pdf p.237",
+  "covers": [
+   "14-5"
+  ]
+ },
+ {
+  "id": "14-f5",
+  "f": "What is the denominator of the maternal mortality ratio?",
+  "a": "100,000 live births",
+  "w": "Maternal deaths per 100,000 live births in the same year. The maternal mortality rate instead uses women aged 15-49.",
+  "x": "Using total women or total births instead of live births.",
+  "r": "Excel Community Medicine, pdf p.236",
+  "covers": [
+   "14-6"
+  ]
+ },
+ {
+  "id": "14-f6",
+  "f": "What is the key purpose of the first antenatal visit in the first trimester?",
+  "a": "Confirm the pregnancy (pregnancy test)",
+  "w": "Once pregnancy is confirmed, baseline haemoglobin, blood group, Rh and urine tests follow.",
+  "r": "Excel Community Medicine, pdf p.239",
+  "covers": [
+   "14-7"
+  ]
+ },
+ {
+  "id": "14-f7",
+  "f": "Minimum number of essential antenatal visits in the standard local (focused) schedule?",
+  "a": "4",
+  "w": "Visits: before 12 weeks, at 24 weeks, at 32-34 weeks and at 36 weeks. This is for women who cannot attend monthly.",
+  "x": "Confusing it with the WHO 2016 figure of 8.",
+  "r": "Excel Community Medicine, pdf p.239",
+  "covers": [
+   "14-8"
+  ]
+ },
+ {
+  "id": "14-f8",
+  "f": "Minimum number of antenatal contacts in the WHO 2016 model?",
+  "a": "8",
+  "w": "Eight contacts are linked to fewer perinatal deaths and better care experience.",
+  "x": "Answering 4, which is the older local minimum.",
+  "c": "Local texts teach 4 visits; the MCQ specifies the 2016 WHO model, so 8.",
+  "r": "",
+  "covers": [
+   "14-9"
+  ]
+ },
+ {
+  "id": "14-f9",
+  "f": "In the minimum 4-visit schedule, when is the second visit after booking in the first trimester?",
+  "a": "24 weeks",
+  "w": "Then 32-34 weeks and 36 weeks.",
+  "r": "Excel Community Medicine, pdf p.239",
+  "covers": [
+   "14-10"
+  ]
+ },
+ {
+  "id": "14-f10",
+  "f": "Which examination is NOT repeated at every antenatal visit?",
+  "a": "Blood group and Rh factor",
+  "w": "They do not change, so they are done once at booking. Weight, BP, urine and fetal checks are repeated.",
+  "r": "Excel Community Medicine, pdf p.239",
+  "covers": [
+   "14-11"
+  ]
+ },
+ {
+  "id": "14-f11",
+  "f": "Average weight gain in a normal pregnancy?",
+  "a": "About 10-12 kg",
+  "w": "Roughly 12 kg for a woman with normal BMI, which falls in the 8-12 kg band.",
+  "x": "Quoting newer IOM ranges (11.5-16 kg) when the exam follows the textbook.",
+  "c": "One MCQ gives 12 kg and the other the 8-12 kg band; both match the 10-12 kg textbook figure.",
+  "r": "Excel Community Medicine, pdf p.239",
+  "covers": [
+   "14-12",
+   "14-13"
+  ]
+ },
+ {
+  "id": "14-f12",
+  "f": "How many extra kcal per day are advised in pregnancy?",
+  "a": "350 kcal",
+  "w": "This applies in the second and third trimesters. Lactation needs about 550-600 extra.",
+  "x": "Mixing up with the lactation figure.",
+  "c": "One MCQ keys 350 kcal and another keys 200-300 kcal in trimesters 2 and 3; match the option offered.",
+  "r": "Excel Community Medicine, pdf p.270",
+  "covers": [
+   "14-14"
+  ]
+ },
+ {
+  "id": "14-f13",
+  "f": "When in pregnancy is extra energy intake needed?",
+  "a": "Second and third trimesters (about 200-300 kcal extra)",
+  "w": "Energy needs barely change in the first trimester; fetal growth is rapid later.",
+  "r": "",
+  "covers": [
+   "14-15"
+  ]
+ },
+ {
+  "id": "14-f14",
+  "f": "Which of these is NOT in itself a high-risk pregnancy?",
+  "a": "A third pregnancy (third gravida)",
+  "w": "Grand multiparity (more than 5) is high risk, as are malpresentation, short stature, elderly primigravida and APH.",
+  "x": "Counting any multigravida as high risk.",
+  "r": "Excel Community Medicine, pdf p.237",
+  "covers": [
+   "14-16"
+  ]
+ },
+ {
+  "id": "14-f15",
+  "f": "Which finding in a primigravida is a high-risk sign when BP and Hb are normal?",
+  "a": "Short stature (Excel: primigravida under 5 feet; she is 134 cm)",
+  "w": "Short stature raises the risk of cephalopelvic disproportion.",
+  "r": "Excel Community Medicine, pdf p.237",
+  "covers": [
+   "14-17"
+  ]
+ },
+ {
+  "id": "14-f16",
+  "f": "Which symptom in pre-eclampsia should make a woman report at once?",
+  "a": "Upper abdominal (epigastric) pain",
+  "w": "It warns of impending eclampsia, HELLP or abruption. Ankle swelling alone is common and not alarming.",
+  "x": "Treating foot swelling as the danger sign.",
+  "r": "",
+  "covers": [
+   "14-18"
+  ]
+ },
+ {
+  "id": "14-f17",
+  "f": "Which first-trimester infection (fever, rash, cervical nodes) most strongly justifies termination?",
+  "a": "Rubella",
+  "w": "Congenital rubella syndrome gives cataract, deafness and heart defects.",
+  "r": "Excel Community Medicine, pdf p.239",
+  "covers": [
+   "14-19"
+  ]
+ },
+ {
+  "id": "14-f18",
+  "f": "Which maternal infection in early pregnancy can cause congenital anomalies such as limb hypoplasia and skin scarring?",
+  "a": "Chickenpox (varicella)",
+  "w": "It causes congenital varicella syndrome.",
+  "r": "",
+  "covers": [
+   "14-20"
+  ]
+ },
+ {
+  "id": "14-f19",
+  "f": "How is Rh isoimmunisation prevented in an Rh negative mother with an Rh positive partner?",
+  "a": "Give anti-D immunoglobulin after delivery",
+  "w": "It destroys fetal Rh positive cells before the mother becomes sensitised.",
+  "r": "",
+  "covers": [
+   "14-21"
+  ]
+ },
+ {
+  "id": "14-f20",
+  "f": "Within what time should anti-D be given after delivery?",
+  "a": "72 hours",
+  "w": "Also give after any sensitising event.",
+  "r": "",
+  "covers": [
+   "14-22"
+  ]
+ },
+ {
+  "id": "14-f21",
+  "f": "Care from onset of labour to delivery of the placenta is called what?",
+  "a": "Intrapartum (intranatal) care",
+  "w": "Postpartum care starts after the placenta is delivered.",
+  "r": "",
+  "covers": [
+   "14-23"
+  ]
+ },
+ {
+  "id": "14-f22",
+  "f": "Puerperal sepsis is classed as a complication of which period?",
+  "a": "Postnatal period (puerperium)",
+  "w": "Infection of the genital tract within 6 weeks of delivery, though the germs are often introduced at an unclean delivery.",
+  "r": "Excel Community Medicine, pdf p.241",
+  "covers": [
+   "14-24"
+  ]
+ },
+ {
+  "id": "14-f23",
+  "f": "When does puerperal sepsis after abortion usually appear?",
+  "a": "Early postpartum period",
+  "w": "It appears in the first days after the procedure.",
+  "r": "",
+  "covers": [
+   "14-25"
+  ]
+ },
+ {
+  "id": "14-f24",
+  "f": "What does an Apgar score of 4 at 5 minutes mean?",
+  "a": "The baby is at risk and needs prompt action",
+  "w": "7-10 good, 4-6 moderately depressed, 0-3 severely depressed.",
+  "r": "Excel Community Medicine, pdf p.242",
+  "covers": [
+   "14-26"
+  ]
+ },
+ {
+  "id": "14-f25",
+  "f": "Apgar: pink, slow irregular breathing, heart rate under 100, good tone, good reflexes. Score?",
+  "a": "8",
+  "w": "Colour 2, respiration 1, heart rate 1, tone 2, reflex 2.",
+  "r": "",
+  "covers": [
+   "14-27"
+  ]
+ },
+ {
+  "id": "14-f26",
+  "f": "What is rooming-in?",
+  "a": "Keeping the baby's crib beside the mother's bed day and night",
+  "w": "It promotes bonding and on-demand breastfeeding.",
+  "x": "Choosing bonding, which is a benefit and not the name.",
+  "r": "Excel Community Medicine, pdf p.241",
+  "covers": [
+   "14-28",
+   "14-29"
+  ]
+ },
+ {
+  "id": "14-f27",
+  "f": "A fetus is stillborn at 30 weeks. Which death category?",
+  "a": "Perinatal death",
+  "w": "Late fetal death after 28 weeks plus early neonatal deaths make up perinatal mortality.",
+  "x": "Calling it neonatal or infant death, which apply only to live births.",
+  "r": "Excel Community Medicine, pdf p.250",
+  "covers": [
+   "14-30"
+  ]
+ },
+ {
+  "id": "14-f28",
+  "f": "How long is the neonatal period?",
+  "a": "First 28 days",
+  "w": "The first 7 days are the early neonatal period.",
+  "r": "Excel Community Medicine, pdf p.250",
+  "covers": [
+   "14-31"
+  ]
+ },
+ {
+  "id": "14-f29",
+  "f": "Best single indicator of MCH services in a community?",
+  "a": "Infant mortality rate (IMR)",
+  "w": "Perinatal mortality is more specific to obstetric care, but IMR is the standard answer for MCH overall.",
+  "x": "Choosing perinatal mortality.",
+  "r": "",
+  "covers": [
+   "14-32"
+  ]
+ },
+ {
+  "id": "14-f30",
+  "f": "Leading cause of death in under-5 children in developing countries?",
+  "a": "Pneumonia (acute respiratory infection)",
+  "w": "Diarrhoea follows.",
+  "r": "",
+  "covers": [
+   "14-33"
+  ]
+ },
+ {
+  "id": "14-f31",
+  "f": "Define preterm birth.",
+  "a": "Born before 37 completed weeks",
+  "w": "Term is 37 to under 42 weeks, post-term 42 weeks or more.",
+  "r": "Excel Community Medicine, pdf p.242",
+  "covers": [
+   "14-34"
+  ]
+ },
+ {
+  "id": "14-f32",
+  "f": "WHO definition of low birth weight?",
+  "a": "Less than 2500 g",
+  "w": "VLBW is under 1500 g and ELBW under 1000 g.",
+  "r": "Excel Community Medicine, pdf p.242",
+  "covers": [
+   "14-35"
+  ]
+ },
+ {
+  "id": "14-f33",
+  "f": "Which maternal factor does NOT cause low birth weight?",
+  "a": "Maternal obesity",
+  "w": "It tends to cause macrosomia. Malnutrition, infection, close spacing and anaemia cause LBW.",
+  "r": "",
+  "covers": [
+   "14-36"
+  ]
+ },
+ {
+  "id": "14-f34",
+  "f": "Main risk factor in a mother of a 1.6 kg term baby (small for date)?",
+  "a": "Smoking",
+  "w": "Nicotine vasoconstriction and carbon monoxide hypoxia restrict fetal growth.",
+  "r": "",
+  "covers": [
+   "14-37"
+  ]
+ },
+ {
+  "id": "14-f35",
+  "f": "Commonest cause of death in babies under 1.5 kg?",
+  "a": "Atelectasis (respiratory distress from surfactant lack)",
+  "w": "Extreme prematurity gives surfactant deficiency.",
+  "r": "Excel Community Medicine, pdf p.243",
+  "covers": [
+   "14-38"
+  ]
+ },
+ {
+  "id": "14-f36",
+  "f": "Best early intervention for a stable premature LBW newborn?",
+  "a": "Kangaroo Mother Care",
+  "w": "Skin-to-skin contact plus exclusive breastfeeding prevents hypothermia and infection.",
+  "r": "",
+  "covers": [
+   "14-39"
+  ]
+ },
+ {
+  "id": "14-f37",
+  "f": "Which neonate is at higher than normal risk?",
+  "a": "A baby with birth weight under 2.5 kg",
+  "w": "Low birth weight is the first at-risk criterion.",
+  "x": "Thinking a term primigravida birth is itself high risk.",
+  "c": "Source key marked a primigravida option; the final key is low birth weight.",
+  "r": "",
+  "covers": [
+   "14-40"
+  ]
+ },
+ {
+  "id": "14-f38",
+  "f": "Best single measure of growth in a 6-month-old?",
+  "a": "Weight for age",
+  "w": "It is plotted on the growth chart; height changes too slowly to show recent faltering.",
+  "r": "Excel Community Medicine, pdf p.243",
+  "covers": [
+   "14-41"
+  ]
+ },
+ {
+  "id": "14-f39",
+  "f": "What does a weight in the red zone of the growth chart mean?",
+  "a": "Severe malnutrition (below -3 SD)",
+  "w": "Green is normal and yellow (-2 to -3 SD) is moderate malnutrition.",
+  "r": "",
+  "covers": [
+   "14-42"
+  ]
+ },
+ {
+  "id": "14-f40",
+  "f": "Below what percentage of expected weight for age is an infant at risk?",
+  "a": "70%",
+  "w": "This corresponds to second and third degree malnutrition.",
+  "r": "",
+  "covers": [
+   "14-43"
+  ]
+ },
+ {
+  "id": "14-f41",
+  "f": "Which hormone causes milk ejection (let-down)?",
+  "a": "Oxytocin",
+  "w": "Suckling releases it from the posterior pituitary. Prolactin drives milk production.",
+  "x": "Answering prolactin.",
+  "r": "",
+  "covers": [
+   "14-44"
+  ]
+ },
+ {
+  "id": "14-f42",
+  "f": "Which statement about breastfeeding is true?",
+  "a": "Colostrum contains antibodies",
+  "w": "It is rich in secretory IgA and anti-infective factors.",
+  "r": "Excel Community Medicine, pdf p.245",
+  "covers": [
+   "14-45"
+  ]
+ },
+ {
+  "id": "14-f43",
+  "f": "Which vitamin is high in colostrum?",
+  "a": "Vitamin A",
+  "w": "Beta-carotene gives colostrum its yellow colour. Milk is low in vitamin K.",
+  "r": "",
+  "covers": [
+   "14-46"
+  ]
+ },
+ {
+  "id": "14-f44",
+  "f": "When should breastfeeding be started after birth?",
+  "a": "Within the first hour (local policy says within 30 minutes)",
+  "w": "Early initiation gives colostrum and improves neonatal survival.",
+  "x": "Delaying until after a rest or bath.",
+  "c": "One MCQ keys within half an hour (local policy) and another 1 hour (WHO); match the option offered.",
+  "r": "",
+  "covers": [
+   "14-47",
+   "14-48"
+  ]
+ },
+ {
+  "id": "14-f45",
+  "f": "WHO duration of exclusive breastfeeding?",
+  "a": "6 months",
+  "w": "Then complementary foods with breastfeeding up to 2 years or more.",
+  "r": "Excel Community Medicine, pdf p.246",
+  "covers": [
+   "14-49"
+  ],
+  "c": "Excel's older text says breast milk alone suffices for 4-5 months; current WHO advice and the exam key are 6 months."
+ },
+ {
+  "id": "14-f46",
+  "f": "At what age should complementary feeding start?",
+  "a": "6 months",
+  "w": "Breast milk alone no longer meets energy and iron needs.",
+  "r": "Excel Community Medicine, pdf p.246",
+  "covers": [
+   "14-50"
+  ],
+  "c": "Excel's older text starts weaning at 4-5 months; current WHO advice and the exam key are 6 months."
+ },
+ {
+  "id": "14-f47",
+  "f": "Primary purpose of Baby Friendly Hospital programmes?",
+  "a": "Protect, promote and support breastfeeding",
+  "w": "Practices include early initiation, rooming-in and no formula or bottles.",
+  "r": "",
+  "covers": [
+   "14-51"
+  ]
+ },
+ {
+  "id": "14-f48",
+  "f": "Breastfeeding advice after caesarean section?",
+  "a": "Feed on demand (about every 2 hours, 8-12 times a day)",
+  "w": "C-section is no reason to delay or restrict feeding.",
+  "r": "",
+  "covers": [
+   "14-52"
+  ]
+ }
+]

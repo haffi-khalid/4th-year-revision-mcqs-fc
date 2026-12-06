@@ -1,0 +1,411 @@
+[
+ {
+  "cids": [
+   "C01604",
+   "C01516"
+  ],
+  "stem": "In a cadaveric dissection, the total length of the adult oesophagus was measured. It was about:",
+  "options": {
+   "A": "30 cm",
+   "B": "20 cm",
+   "C": "25 cm",
+   "D": "40 cm",
+   "E": "15 cm"
+  },
+  "answer": "C",
+  "explanation": "The oesophagus is a fibromuscular tube about 25 cm long, running from the lower end of the pharynx (C6) to the cardiac end of the stomach (T11). 40 cm is the distance of the cardia from the upper incisors, not the length of the oesophagus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00317"
+  ],
+  "stem": "The second normal constriction of the oesophagus lies at what distance from the upper incisor teeth?",
+  "options": {
+   "A": "15 cm",
+   "B": "20 cm",
+   "C": "25 cm",
+   "D": "30 cm",
+   "E": "40 cm"
+  },
+  "answer": "C",
+  "explanation": "The second constriction, where the arch of aorta and left main bronchus cross the oesophagus (T4), is about 25 cm from the upper incisors. The first is at the pharyngo-oesophageal junction (15 cm) and the third at the diaphragm (40 cm).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01698"
+  ],
+  "stem": "Normal constrictions of the oesophagus are present at all of the following distances from the upper incisor teeth EXCEPT:",
+  "options": {
+   "A": "10 cm",
+   "B": "15 cm",
+   "C": "25 cm",
+   "D": "40 cm",
+   "E": "27 cm"
+  },
+  "answer": "A",
+  "explanation": "Normal constrictions lie at 15 cm (cricopharyngeal), 25 cm (aortic arch), 27 cm (left main bronchus) and 40 cm (diaphragm). At 10 cm from the incisors the scope is still in the pharynx.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01612"
+  ],
+  "stem": "An ENT surgeon is performing rigid oesophagoscopy in an adult. The usual length of the adult oesophagoscope is:",
+  "options": {
+   "A": "30 cm",
+   "B": "25 cm",
+   "C": "15 cm",
+   "D": "40 cm",
+   "E": "45 cm"
+  },
+  "answer": "E",
+  "explanation": "The cardia lies about 40 cm from the upper incisors, so an adult oesophagoscope must be longer than this; the standard adult scope is about 45 cm. Its length and lumen vary with the age of the patient.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01691"
+  ],
+  "stem": "Odynophagia means:",
+  "options": {
+   "A": "Pain during swallowing",
+   "B": "Difficulty in swallowing",
+   "C": "Bad odour from the mouth",
+   "D": "A psychiatric disease",
+   "E": "Difficulty in opening the mouth"
+  },
+  "answer": "A",
+  "explanation": "Odynophagia is pain on swallowing, whereas dysphagia is difficulty in swallowing. Halitosis is bad breath and trismus is difficulty in opening the mouth.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00500"
+  ],
+  "stem": "A young patient presents with a history of dysphagia more to solids than to liquids. The first investigation you will do is:",
+  "options": {
+   "A": "Barium swallow",
+   "B": "Oesophagoscopy",
+   "C": "Laryngoscopy",
+   "D": "CT scan chest",
+   "E": "Lateral neck soft tissue X-ray"
+  },
+  "answer": "A",
+  "explanation": "Barium swallow is the safe, simple first investigation for dysphagia: it shows the site and nature of an obstruction (stricture, web, growth, pouch) and guides later oesophagoscopy and biopsy. Dysphagia first to solids suggests mechanical obstruction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01254",
+   "C01942",
+   "C01619",
+   "C01620",
+   "C01767",
+   "C01597",
+   "C01542",
+   "C01567",
+   "C01596",
+   "C00508"
+  ],
+  "stem": "A 45-year-old woman complains of dysphagia, angular stomatitis, koilonychia and inflammation of the tongue. Her complete blood picture shows haemoglobin 8 g/dl with raised total iron binding capacity, suggesting iron deficiency anaemia. The likely diagnosis is:",
+  "options": {
+   "A": "Cardiac achalasia",
+   "B": "Plummer-Vinson syndrome",
+   "C": "Oesophageal stricture",
+   "D": "Diffuse oesophagitis",
+   "E": "Diffuse oesophageal spasm"
+  },
+  "answer": "B",
+  "explanation": "Dysphagia with iron deficiency anaemia, glossitis, angular stomatitis and koilonychia is the classical picture of Plummer-Vinson (Paterson-Brown-Kelly) syndrome, usually in women past 40. The dysphagia is due to a postcricoid web.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00425",
+   "C01997"
+  ],
+  "stem": "A middle-aged woman complains of difficulty in swallowing. Her barium swallow shows an upper oesophageal web. Which clinical sign will you look for on examination?",
+  "options": {
+   "A": "Cyanosis",
+   "B": "Clubbing",
+   "C": "White nails",
+   "D": "Jaundice",
+   "E": "Pallor"
+  },
+  "answer": "E",
+  "explanation": "An upper oesophageal (postcricoid) web in a middle-aged woman is Plummer-Vinson syndrome, which is due to iron deficiency anaemia, so pallor (with koilonychia and angular stomatitis) is expected.",
+  "key_note": "One version of this question was unmarked; answer confirmed by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01995"
+  ],
+  "stem": "A 46-year-old woman presents with dysphagia for 3 months. Her CBC report shows iron deficiency anaemia. Which hypopharyngeal subsite is most likely to be involved in this patient?",
+  "options": {
+   "A": "Pyriform sinus",
+   "B": "Postcricoid region",
+   "C": "Posterior pharyngeal wall",
+   "D": "Aryepiglottic fold",
+   "E": "Arytenoids"
+  },
+  "answer": "B",
+  "explanation": "Iron deficiency anaemia with dysphagia in a woman suggests Plummer-Vinson syndrome, where the web and the later carcinoma arise in the postcricoid region. About 10% of these patients develop postcricoid carcinoma.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00099"
+  ],
+  "stem": "A 45-year-old multiparous woman complains of progressive dysphagia for solids for the last 6 months. On general examination she looks pale with angular cheilitis, and her hands show koilonychia. The readily available test which will give a clue about the diagnosis is:",
+  "options": {
+   "A": "Serum ferritin levels",
+   "B": "Complete blood examination",
+   "C": "Serum iron binding capacity",
+   "D": "Barium swallow",
+   "E": "X-ray soft tissue neck, lateral view"
+  },
+  "answer": "A",
+  "explanation": "The picture is Plummer-Vinson syndrome, whose basis is iron deficiency; a low serum ferritin is the single most useful test confirming depleted iron stores. A complete blood count shows microcytic anaemia but does not prove iron deficiency, and barium swallow shows the web.",
+  "key_note": "Paper keys disagreed: most marked serum ferritin, but two copies marked complete blood examination (B), which is also a reasonable first clue; serum ferritin kept as the better answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00382"
+  ],
+  "stem": "A 40-year-old woman presents with relative dysphagia for solids, recurrent inflammation of the tongue and excoriation of the angles of the mouth for 6 months. On examination she is pale. Which is the most appropriate investigation to reach the diagnosis in this patient?",
+  "options": {
+   "A": "Barium swallow",
+   "B": "Blood complete picture",
+   "C": "Oesophagoscopy and biopsy",
+   "D": "Total iron binding capacity",
+   "E": "CT scan of neck with contrast"
+  },
+  "answer": "A",
+  "explanation": "This is Plummer-Vinson syndrome, and the diagnosis is made by barium swallow showing a web in the postcricoid region. Blood tests show the anaemia but not the cause of the dysphagia.",
+  "key_note": "The two source versions differed in one option (blood complete picture or CT neck); both included here.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01725"
+  ],
+  "stem": "A 45-year-old woman presents with gradually increasing dysphagia for 1.5 years. There is no significant weight loss and no neck lump. She has koilonychia, a smooth tongue and fissures at the angles of the mouth. Barium swallow shows a smooth stricture at the upper end of the oesophagus. What is the best next step?",
+  "options": {
+   "A": "Endoscopy and dilatation",
+   "B": "Endoscopy and biopsy",
+   "C": "MRI of neck",
+   "D": "X-ray chest",
+   "E": "Complete blood picture and ESR"
+  },
+  "answer": "B",
+  "explanation": "This is a postcricoid web of Plummer-Vinson syndrome, which is premalignant, so oesophagoscopy with biopsy is needed first to exclude malignancy; dilatation of the web can be done at the same sitting once carcinoma is excluded.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01287"
+  ],
+  "stem": "The chance of developing postcricoid carcinoma in patients with Plummer-Vinson syndrome is about:",
+  "options": {
+   "A": "30%",
+   "B": "10%",
+   "C": "80%",
+   "D": "90%",
+   "E": "25%"
+  },
+  "answer": "B",
+  "explanation": "About 10% of patients with Plummer-Vinson syndrome develop postcricoid carcinoma; the syndrome also predisposes to cancer of the tongue, buccal mucosa, pharynx, oesophagus and stomach.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00223",
+   "C00316"
+  ],
+  "stem": "A middle-aged woman complains of difficulty in swallowing. Her barium swallow shows an upper oesophageal web. Her haemoglobin is 8 g/dl and her ferritin is low. What is the best treatment option?",
+  "options": {
+   "A": "Endoscopic dilatation of web",
+   "B": "Surgical removal of web",
+   "C": "Biopsy of tissue from web",
+   "D": "Iron supplementation",
+   "E": "Folic acid supplementation"
+  },
+  "answer": "D",
+  "explanation": "Treatment of Plummer-Vinson syndrome is first correction of iron deficiency with oral or parenteral iron, which often relieves the dysphagia; dilatation of the web with bougies is added if dysphagia persists.",
+  "key_note": "One paper key marked A (endoscopic dilatation); correct is D, since iron replacement is the primary treatment and dilatation is only added if needed.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00383",
+   "C00264",
+   "C00511",
+   "C01284"
+  ],
+  "stem": "A 45-year-old man has had relative dysphagia for 6 months, more for liquids than solids. ENT examination is unremarkable. Barium swallow shows a dilated oesophagus with a rat-tail narrowing at the lower end. What is the most probable diagnosis?",
+  "options": {
+   "A": "Achalasia cardia",
+   "B": "Carcinoma oesophagus",
+   "C": "Globus pharyngeus",
+   "D": "Hiatus hernia",
+   "E": "Plummer-Vinson syndrome"
+  },
+  "answer": "A",
+  "explanation": "Dysphagia more to liquids than solids (the reverse of strictures and cancer) with a dilated oesophagus and a smooth, narrowed rat-tail or bird-beak lower end is achalasia cardia. Carcinoma shows an irregular narrow lumen without proximal dilatation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01602"
+  ],
+  "stem": "A 40-year-old woman has progressive dysphagia for 6 months. It was initially associated with a burning sensation in the chest and frequent hoarseness, for which she has been treated by a gastroenterologist. There is no significant weight loss. Barium swallow shows a smooth stricture in the lower part with dilatation of the oesophagus above it. What is the most likely diagnosis?",
+  "options": {
+   "A": "Carcinoma lower end of oesophagus",
+   "B": "Achalasia cardia",
+   "C": "Stricture due to reflux oesophagitis",
+   "D": "Congenital stricture lower end of oesophagus",
+   "E": "Stricture due to corrosive ingestion"
+  },
+  "answer": "C",
+  "explanation": "Long-standing heartburn and hoarseness (reflux laryngitis) followed by progressive dysphagia with a smooth lower stricture and no weight loss is a benign peptic stricture from gastro-oesophageal reflux. Achalasia gives dysphagia mainly for liquids with nocturnal regurgitation, not a reflux history.",
+  "key_note": "Paper keys disagreed (one marked B, achalasia cardia); correct is C, as the reflux history and smooth stricture point to a peptic stricture.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01613"
+  ],
+  "stem": "A 40-year-old overweight woman has recurrent hoarseness, burning sensation in the chest, recurrent sore throat and dysphagia for 2 years. On examination the throat is congested and the laryngeal inlet and vocal cords are congested. What is the most probable diagnosis?",
+  "options": {
+   "A": "Carcinoma hypopharynx",
+   "B": "Gastro-oesophageal reflux",
+   "C": "Carcinoma larynx",
+   "D": "Cardiac achalasia",
+   "E": "Chronic laryngitis"
+  },
+  "answer": "B",
+  "explanation": "Heartburn with hoarseness, sore throat and posterior laryngeal congestion in an obese patient is laryngopharyngeal reflux from gastro-oesophageal reflux disease. Reflux causes posterior laryngitis, contact ulcers and even laryngeal stenosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01599",
+   "C01390",
+   "C01398"
+  ],
+  "stem": "An 8-year-old boy has had dysphagia for solids for one year, and barium swallow shows a stricture in the oesophagus. The most common cause of oesophageal stricture in children is:",
+  "options": {
+   "A": "Diphtheria",
+   "B": "Achalasia cardia",
+   "C": "Corrosive intake",
+   "D": "Coin ingestion",
+   "E": "Carcinoma"
+  },
+  "answer": "C",
+  "explanation": "Accidental ingestion of corrosives (acids or alkalis) is the commonest cause of oesophageal stricture in children; stricture formation begins about 2 weeks after the burn.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01733",
+   "C01603"
+  ],
+  "stem": "A 40-year-old woman who has had reflux for 15 years develops rapidly increasing dysphagia over 2 months and is losing weight. Carcinoma oesophagus is suspected. Which investigation is mandatory to confirm the diagnosis?",
+  "options": {
+   "A": "Barium swallow",
+   "B": "Blood ESR and CP",
+   "C": "Oesophagoscopy and biopsy",
+   "D": "CT scan neck and chest",
+   "E": "pH and manometry studies"
+  },
+  "answer": "C",
+  "explanation": "A tissue diagnosis is mandatory, so oesophagoscopy with biopsy confirms carcinoma; barium swallow only suggests it (irregular narrow lumen) and CT is used for staging.",
+  "key_note": "One paper key marked A (barium swallow); correct is C because only biopsy confirms malignancy. Options D and E edited by reviewer to remove a non-investigation option.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00507"
+  ],
+  "stem": "A 35-year-old woman complains of a persistent lump in the throat and sticking of food during swallowing for 2 years. Lateral soft tissue neck X-ray, barium swallow, endoscopy, blood picture, electrolytes, pH and manometry studies are all normal. What is the possible cause?",
+  "options": {
+   "A": "Severe oesophagitis",
+   "B": "Gastro-oesophageal reflux",
+   "C": "Globus pharyngeus (hystericus)",
+   "D": "Hiatus hernia",
+   "E": "Plummer-Vinson syndrome"
+  },
+  "answer": "C",
+  "explanation": "Globus pharyngeus is a functional feeling of a lump in the throat, often worse between meals, with no true dysphagia and normal investigations. Treatment is reassurance.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00373",
+   "C01261"
+  ],
+  "stem": "A 50-year-old woman underwent rigid oesophagoscopy for dilatation of an oesophageal stricture. The same afternoon she developed dyspnoea and stabbing chest pain. Her pulse is 120/min and of low volume. What is the most likely diagnosis?",
+  "options": {
+   "A": "Acute myocardial infarction",
+   "B": "Dissecting aortic aneurysm",
+   "C": "Oesophageal perforation",
+   "D": "Pulmonary embolism"
+  },
+  "answer": "C",
+  "explanation": "Dilatation of strictures is a common cause of oesophageal perforation; thoracic rupture presents with chest or interscapular pain, fever, shock and surgical emphysema, and can lead to fatal mediastinitis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01729"
+  ],
+  "stem": "A 40-year-old man is received in the ward after a difficult oesophagoscopy, and you suspect oesophageal perforation. Which is the earliest clinical sign to look for?",
+  "options": {
+   "A": "Surgical emphysema",
+   "B": "Shock",
+   "C": "Pain in chest and back",
+   "D": "Dysphagia",
+   "E": "Raised pulse and respiratory rate"
+  },
+  "answer": "A",
+  "explanation": "Dhingra notes that after perforation at oesophagoscopy surgical emphysema of the neck develops within an hour or so, along with interscapular pain; shock and fever come later. Pain is an early symptom, but surgical emphysema is the earliest sign to look for.",
+  "key_note": "Pain in the chest and back (C) is also an early feature; the question is weak, and A is kept per the source key and Dhingra.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00429"
+  ],
+  "stem": "A patient presented with a foreign body impacted in the oesophagus, which was retrieved by rigid oesophagoscopy. During the procedure there was slight suspicion of perforation of the cervical oesophagus. What will you do?",
+  "options": {
+   "A": "Start IV antibiotics",
+   "B": "Start IV fluids",
+   "C": "Start IV analgesics",
+   "D": "Pass NG tube and keep patient nil by mouth",
+   "E": "Do barium swallow"
+  },
+  "answer": "A",
+  "explanation": "Early cervical oesophageal perforation is managed conservatively: oral feeds stopped, nutrition intravenously and high dose intravenous antibiotics, with drainage only if suppuration develops. Blind passage of a nasogastric tube risks enlarging the tear, and barium should not be used where perforation is suspected.",
+  "key_note": "",
+  "figure": ""
+ }
+]

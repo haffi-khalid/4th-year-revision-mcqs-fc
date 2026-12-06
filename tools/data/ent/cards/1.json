@@ -1,0 +1,257 @@
+[
+ {
+  "id": "1-f1",
+  "covers": [
+   "1-1"
+  ],
+  "f": "Which type of cartilage forms the pinna?",
+  "a": "Yellow elastic cartilage",
+  "w": "One elastic plate shapes the whole pinna except the lobule, which holds only fat and fibrous tissue.",
+  "h": "Pinna bends and springs back: elastic.",
+  "x": "Hyaline or fibroelastic cartilage.",
+  "r": "Dhingra 6th ed, pdf p.17"
+ },
+ {
+  "id": "1-f2",
+  "covers": [
+   "1-2"
+  ],
+  "f": "On which surface of the pinna is the skin tightly stuck to the perichondrium?",
+  "a": "The lateral surface",
+  "w": "Because skin is tight there, haematoma or perichondritis cannot spread and the swelling is tense and painful.",
+  "x": "Choosing the medial (cranial) surface, where skin is looser.",
+  "r": "Dhingra 6th ed, pdf p.17"
+ },
+ {
+  "id": "1-f3",
+  "covers": [
+   "1-3",
+   "1-4",
+   "1-5"
+  ],
+  "f": "What are the length and parts of the adult external auditory canal?",
+  "a": "About 24 mm: outer 8 mm cartilaginous, inner 16 mm bony",
+  "w": "The canal runs from the concha to the drum; one third cartilage and two thirds bone.",
+  "h": "8 + 16 = 24.",
+  "x": "Confusing it with the 36 mm Eustachian tube.",
+  "r": "Dhingra 6th ed, pdf p.17"
+ },
+ {
+  "id": "1-f4",
+  "covers": [
+   "1-6"
+  ],
+  "f": "Where is the narrowest part (isthmus) of the external auditory canal?",
+  "a": "About 6 mm lateral to the tympanic membrane",
+  "w": "Foreign bodies pushed medial to the isthmus get impacted and are hard to remove.",
+  "x": "Placing the narrowest part at the meatus.",
+  "r": "Dhingra 6th ed, pdf p.17"
+ },
+ {
+  "id": "1-f5",
+  "covers": [
+   "1-7"
+  ],
+  "f": "What type of glands are the ceruminous glands?",
+  "a": "Modified apocrine sweat glands",
+  "w": "They lie in the skin of the cartilaginous canal and with sebaceous glands make wax.",
+  "x": "Calling them sebaceous or eccrine.",
+  "r": ""
+ },
+ {
+  "id": "1-f6",
+  "covers": [
+   "1-8"
+  ],
+  "f": "Through which structures can parotid infection reach the external ear canal?",
+  "a": "Fissures of Santorini",
+  "w": "These are gaps in the cartilage of the canal floor that link the canal with the parotid region.",
+  "x": "Incisura terminalis, which is the cartilage-free gap used for the endaural incision.",
+  "r": "Dhingra 6th ed, pdf p.17"
+ },
+ {
+  "id": "1-f7",
+  "covers": [
+   "1-9"
+  ],
+  "f": "Which germ layers form the tympanic membrane?",
+  "a": "All three: ectoderm (outer), mesoderm (middle fibrous), endoderm (inner mucosa)",
+  "w": "Each of the three layers of the drum has a different embryonic origin.",
+  "x": "Thinking it is purely ectodermal.",
+  "r": "Dhingra 6th ed, pdf p.27"
+ },
+ {
+  "id": "1-f8",
+  "covers": [
+   "1-10",
+   "1-13"
+  ],
+  "f": "What are the parts and layers of the tympanic membrane?",
+  "a": "Pars tensa (large, lower) and pars flaccida (small, upper); three layers: epithelial, fibrous, mucosal",
+  "w": "The pars flaccida (Shrapnell's membrane) has a weak fibrous layer, so retraction pockets and cholesteatoma start there.",
+  "h": "Flaccid = floppy, goes in first.",
+  "x": "Saying the drum has two layers.",
+  "r": "Dhingra 6th ed, pdf p.18"
+ },
+ {
+  "id": "1-f9",
+  "covers": [
+   "1-11"
+  ],
+  "f": "In which quadrant of the drum is the cone of light seen?",
+  "a": "Anteroinferior quadrant",
+  "w": "The light cone runs from the umbo to the rim because the drum slopes obliquely facing that way.",
+  "x": "Posteroinferior quadrant.",
+  "r": "Dhingra 6th ed, pdf p.17"
+ },
+ {
+  "id": "1-f10",
+  "covers": [
+   "1-12"
+  ],
+  "f": "Is the stapes footplate a visible landmark on otoscopy of a normal drum?",
+  "a": "No. It lies deep in the oval window and cannot be seen.",
+  "w": "Landmarks seen on a normal drum are the handle and lateral process of malleus, umbo, cone of light and annulus.",
+  "r": "Dhingra 6th ed, pdf p.17"
+ },
+ {
+  "id": "1-f11",
+  "covers": [
+   "1-14"
+  ],
+  "f": "What forms the anterior boundary of Prussak's space?",
+  "a": "The lateral malleal ligament",
+  "w": "Prussak's space lies behind the pars flaccida and above the lateral process of malleus; pars flaccida is its lateral wall.",
+  "x": "Choosing pars flaccida, which is the lateral wall.",
+  "r": "Dhingra 6th ed, pdf p.464"
+ },
+ {
+  "id": "1-f12",
+  "covers": [
+   "1-15",
+   "1-16",
+   "1-17",
+   "1-18"
+  ],
+  "f": "What does the middle ear cleft include, and what does it not include?",
+  "a": "Eustachian tube, tympanic cavity, aditus, antrum and mastoid air cells; not the drum, bony labyrinth or vestibular aqueduct",
+  "w": "The drum belongs to the external ear and the labyrinth and vestibular aqueduct to the inner ear.",
+  "h": "Cleft = tube + cavity + mastoid.",
+  "x": "Counting the tympanic membrane or labyrinth as part of the cleft.",
+  "r": "Dhingra 6th ed, pdf p.19"
+ },
+ {
+  "id": "1-f13",
+  "covers": [
+   "1-19"
+  ],
+  "f": "What names are given to the part of the middle ear cavity above the level of the drum?",
+  "a": "Attic, also called epitympanum or epitympanic recess (all three are correct)",
+  "w": "The cavity is divided into epitympanum (attic), mesotympanum opposite the pars tensa, and hypotympanum below.",
+  "x": "Mesotympanum, which lies opposite the pars tensa.",
+  "r": "Dhingra 6th ed, pdf p.19"
+ },
+ {
+  "id": "1-f14",
+  "covers": [
+   "1-20",
+   "1-21"
+  ],
+  "f": "Which wall of the middle ear carries the Eustachian tube opening and the canal for tensor tympani?",
+  "a": "The anterior wall",
+  "w": "The tube opens low and the tensor tympani canal opens above it; a thin plate separates the wall from the internal carotid artery.",
+  "h": "Tube comes from the front.",
+  "x": "Medial wall, where the tensor tendon later turns round the processus cochleariformis.",
+  "r": "Dhingra 6th ed, pdf p.20"
+ },
+ {
+  "id": "1-f15",
+  "covers": [
+   "1-22"
+  ],
+  "f": "On which wall of the middle ear is the pyramid?",
+  "a": "The posterior wall (not the medial wall)",
+  "w": "The medial wall bears the promontory, oval and round windows, processus cochleariformis and facial canal.",
+  "x": "Listing the pyramid with the medial wall.",
+  "r": "Dhingra 6th ed, pdf p.20"
+ },
+ {
+  "id": "1-f16",
+  "covers": [
+   "1-23"
+  ],
+  "f": "On which wall of the middle ear is the facial recess?",
+  "a": "The posterior wall, lateral to the pyramid (not the medial wall)",
+  "w": "It lies lateral to the pyramid and is opened in posterior tympanotomy; the sinus tympani lies medial to the pyramid.",
+  "x": "Putting the facial recess on the medial wall.",
+  "r": "Dhingra 6th ed, pdf p.20"
+ },
+ {
+  "id": "1-f17",
+  "covers": [
+   "1-24"
+  ],
+  "f": "Which structure produces the promontory on the medial wall?",
+  "a": "Basal turn of the cochlea",
+  "w": "The tympanic plexus lies on the surface of this bulge.",
+  "x": "Facial canal or semicircular canal.",
+  "r": "Dhingra 6th ed, pdf p.20"
+ },
+ {
+  "id": "1-f18",
+  "covers": [
+   "1-25"
+  ],
+  "f": "What closes the oval window?",
+  "a": "The footplate of the stapes, held by the annular ligament",
+  "w": "The oval window is above and behind the promontory; the round window is below it and closed by the secondary tympanic membrane.",
+  "x": "Swapping the oval and round windows.",
+  "r": "Dhingra 6th ed, pdf p.22"
+ },
+ {
+  "id": "1-f19",
+  "covers": [
+   "1-26"
+  ],
+  "f": "The stapes footplate in the oval window opens into which space?",
+  "a": "The vestibule",
+  "w": "The oval window is in the lateral wall of the vestibule; vestibular perilymph continues into the scala vestibuli.",
+  "x": "Scala vestibuli, which is only continuous with the vestibule.",
+  "c": "Source paper key gave scala vestibuli; the MCQ answer is vestibule (Dhingra: oval window in lateral wall of vestibule).",
+  "r": "Dhingra 6th ed, pdf p.24"
+ },
+ {
+  "id": "1-f20",
+  "covers": [
+   "1-27"
+  ],
+  "f": "Which structure causes a bluish hypotympanic mass when the floor of the middle ear is dehiscent?",
+  "a": "The jugular bulb",
+  "w": "The floor is a thin bone plate over the jugular bulb.",
+  "x": "Internal carotid artery, which is related to the anterior wall.",
+  "r": "Dhingra 6th ed, pdf p.20"
+ },
+ {
+  "id": "1-f21",
+  "covers": [
+   "1-28",
+   "1-29"
+  ],
+  "f": "What is MacEwen's triangle and what does it mark?",
+  "a": "The suprameatal triangle that marks the position of the mastoid antrum",
+  "w": "It lies behind and above the canal and the antrum is about 12 to 15 mm deep to it in adults.",
+  "x": "Trautmann's triangle, a medial landmark near the sigmoid sinus.",
+  "r": "Dhingra 6th ed, pdf p.21"
+ },
+ {
+  "id": "1-f22",
+  "covers": [
+   "1-30"
+  ],
+  "f": "From which structure does the stapes footplate develop?",
+  "a": "The otic capsule",
+  "w": "The rest of the stapes comes from the second arch; malleus and incus come from the first arch.",
+  "x": "Second arch, which forms the stapes suprastructure.",
+  "r": "Dhingra 6th ed, pdf p.27"
+ }
+]

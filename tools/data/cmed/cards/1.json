@@ -1,0 +1,542 @@
+[
+ {
+  "id": "1-f1",
+  "f": "WHO definition of health?",
+  "a": "A state of complete physical, mental and social well-being, not merely absence of disease or infirmity.",
+  "w": "The 1948 WHO definition is positive and holistic. Absence of disease is only the narrow biomedical view.",
+  "covers": [
+   "1-1"
+  ],
+  "h": "Three dimensions: physical, mental, social.",
+  "x": "Choosing 'absence of disease' or 'ability to work'.",
+  "r": "Excel Community Medicine, pdf p.16"
+ },
+ {
+  "id": "1-f2",
+  "f": "Sickness is a state of what?",
+  "a": "Social dysfunction (the role the person takes on in society).",
+  "w": "Disease is physiological or psychological dysfunction, illness is the subjective feeling of being unwell, sickness is the social role.",
+  "covers": [
+   "1-2"
+  ],
+  "h": "Disease = body, Illness = feeling, Sickness = society.",
+  "x": "Confusing sickness with the subjective feeling, which is illness.",
+  "r": "Excel Community Medicine, pdf p.16"
+ },
+ {
+  "id": "1-f3",
+  "f": "After how long is a disease conventionally called chronic?",
+  "a": "More than 3 months.",
+  "w": "Self-limiting conditions of shorter duration are acute.",
+  "covers": [
+   "1-3"
+  ],
+  "x": "Picking 6 months or 1 year.",
+  "r": ""
+ },
+ {
+  "id": "1-f4",
+  "f": "Which of the four Lalonde health fields has the largest impact on health?",
+  "a": "Lifestyle.",
+  "w": "The 1974 Lalonde Report (Canada) named lifestyle, environment, human biology and health care organisation, and judged lifestyle the most important.",
+  "covers": [
+   "1-4"
+  ],
+  "x": "Choosing health care services as the main determinant.",
+  "r": ""
+ },
+ {
+  "id": "1-f5",
+  "f": "Through what does public health work, in Winslow's definition?",
+  "a": "Organised community efforts.",
+  "w": "Winslow (1920) defined public health as the science and art of preventing disease, prolonging life and promoting health through organised community efforts.",
+  "covers": [
+   "1-5"
+  ],
+  "r": "Excel Community Medicine, pdf p.4"
+ },
+ {
+  "id": "1-f6",
+  "f": "What distinguishes community medicine from clinical medicine?",
+  "a": "Its focus on the community: community diagnosis, prevention and health promotion.",
+  "w": "Clinical medicine diagnoses and treats the individual patient, while community medicine takes the community as the patient.",
+  "covers": [
+   "1-6"
+  ],
+  "x": "Choosing individual diagnosis and treatment.",
+  "r": "Excel Community Medicine, pdf p.22"
+ },
+ {
+  "id": "1-f7",
+  "f": "Which SDG is the health-specific goal?",
+  "a": "SDG 3 (good health and well-being).",
+  "w": "SDG 3 aims to ensure healthy lives and promote well-being for all at all ages. SDG 1 is no poverty, 2 zero hunger, 4 quality education.",
+  "covers": [
+   "1-7"
+  ],
+  "r": ""
+ },
+ {
+  "id": "1-f8",
+  "f": "Health for All by 2000 AD means a level of health that lets people lead what kind of life?",
+  "a": "A socially and economically productive life.",
+  "w": "The Alma-Ata (1978) goal covers both social and economic productivity, not economic productivity alone.",
+  "covers": [
+   "1-8"
+  ],
+  "x": "Choosing 'economically productive life' only.",
+  "c": "The source paper marked 'economically productive life'; the correct WHO wording is 'socially and economically productive life'.",
+  "r": "Excel Community Medicine, pdf p.8"
+ },
+ {
+  "id": "1-f9",
+  "f": "Who wrote 'Airs, Waters and Places' and is called the first epidemiologist and Father of Medicine?",
+  "a": "Hippocrates.",
+  "w": "He linked disease to environment and lifestyle.",
+  "covers": [
+   "1-9"
+  ],
+  "x": "Mixing up with John Snow (father of public health).",
+  "r": "Excel Community Medicine, pdf p.362"
+ },
+ {
+  "id": "1-f10",
+  "f": "Who introduced the smallpox vaccine in 1796?",
+  "a": "Edward Jenner.",
+  "w": "Jenner showed that cowpox inoculation protected against smallpox. Pasteur developed rabies and anthrax vaccines later.",
+  "covers": [
+   "1-10"
+  ],
+  "x": "Pasteur is the answer for germ theory, not smallpox vaccine.",
+  "r": ""
+ },
+ {
+  "id": "1-f11",
+  "f": "Who gave the germ theory of disease?",
+  "a": "Louis Pasteur.",
+  "w": "Pasteur established that specific microbes cause disease. Koch later proved specific agents with his postulates.",
+  "covers": [
+   "1-11"
+  ],
+  "x": "Koch (postulates), Ross (malaria), Reed (yellow fever).",
+  "r": "Excel Community Medicine, pdf p.362"
+ },
+ {
+  "id": "1-f12",
+  "f": "James Lind's use of citrus fruit to prevent scurvy is an example of what level of prevention?",
+  "a": "Primary prevention (specific protection).",
+  "w": "Citrus fruit given before scurvy appeared prevented the disease from occurring.",
+  "covers": [
+   "1-12"
+  ],
+  "r": "Excel Community Medicine, pdf p.10"
+ },
+ {
+  "id": "1-f13",
+  "f": "What determines the initiation of the disease process in man?",
+  "a": "Interaction of agent, host and environment.",
+  "w": "In the prepathogenesis phase the three factors exist separately. Disease starts only when they interact (epidemiological triad).",
+  "covers": [
+   "1-13"
+  ],
+  "x": "Choosing the agent alone.",
+  "r": "Excel Community Medicine, pdf p.7"
+ },
+ {
+  "id": "1-f14",
+  "f": "A 3-year-old has night blindness, dry conjunctiva and corneal haziness. What type of agent is responsible?",
+  "a": "Nutritional (vitamin A deficiency).",
+  "w": "These are features of vitamin A deficiency, a nutrient deficiency agent.",
+  "covers": [
+   "1-14"
+  ],
+  "x": "Choosing biological because it is a child.",
+  "r": "Excel Community Medicine, pdf p.7"
+ },
+ {
+  "id": "1-f15",
+  "f": "Who proposed the web of causation?",
+  "a": "MacMahon and Pugh.",
+  "w": "Disease arises from many interrelated factors rather than a single cause, so it suits chronic and also communicable disease.",
+  "covers": [
+   "1-15"
+  ],
+  "r": ""
+ },
+ {
+  "id": "1-f16",
+  "f": "Which science studies the relationship between organisms and their environment?",
+  "a": "Ecology.",
+  "w": "Ergonomics, by contrast, fits the job to the worker.",
+  "covers": [
+   "1-16"
+  ],
+  "r": "Excel Community Medicine, pdf p.172"
+ },
+ {
+  "id": "1-f17",
+  "f": "Which model of health stresses harmony between man and his environment?",
+  "a": "Ecological model.",
+  "w": "It views health as a dynamic equilibrium between man and environment. The biomedical model sees health only as absence of disease.",
+  "covers": [
+   "1-17"
+  ],
+  "r": ""
+ },
+ {
+  "id": "1-f18",
+  "f": "What characterises the prepathogenesis stage of disease?",
+  "a": "Exposure to the causal agent or risk factors, with no disease yet.",
+  "w": "Agent, host and environment are present but man is not yet involved. Symptoms and markers belong to the pathogenesis phase.",
+  "covers": [
+   "1-18"
+  ],
+  "x": "Choosing early markers or symptoms.",
+  "r": "Excel Community Medicine, pdf p.7"
+ },
+ {
+  "id": "1-f19",
+  "f": "When does the pathogenesis phase of natural history begin?",
+  "a": "When the disease agent enters the human host.",
+  "w": "Before entry (prepathogenesis) the agent, host and environment are only interacting outside the body.",
+  "covers": [
+   "1-43"
+  ],
+  "r": "Excel Community Medicine, pdf p.7"
+ },
+ {
+  "id": "1-f20",
+  "f": "A person has raised blood sugar but no symptoms. Which stage of disease is this?",
+  "a": "Subclinical (presymptomatic) stage.",
+  "w": "Pathological change is detectable by tests, but there are no symptoms. It lies below the surface of the iceberg.",
+  "covers": [
+   "1-20"
+  ],
+  "r": ""
+ },
+ {
+  "id": "1-f21",
+  "f": "What is the graphic representation of the variation in manifestations of disease called?",
+  "a": "Spectrum of disease.",
+  "w": "It ranges from subclinical to severe and fatal. Natural history is the course over time without intervention.",
+  "covers": [
+   "1-21"
+  ],
+  "x": "Confusing it with natural history.",
+  "r": "Excel Community Medicine, pdf p.17"
+ },
+ {
+  "id": "1-f22",
+  "f": "What forms the tip of the iceberg of disease?",
+  "a": "Diagnosed cases under treatment.",
+  "w": "Undiagnosed, presymptomatic, subclinical cases and carriers lie in the hidden submerged part.",
+  "covers": [
+   "1-22"
+  ],
+  "r": "Excel Community Medicine, pdf p.17"
+ },
+ {
+  "id": "1-f23",
+  "f": "What is prevention of the emergence of risk factors or risk behaviour in a population, such as tobacco control legislation?",
+  "a": "Primordial prevention.",
+  "w": "It stops risk factors from appearing at all, for example by discouraging children from harmful lifestyles. Primary prevention acts once risk factors exist.",
+  "covers": [
+   "1-23",
+   "1-24"
+  ],
+  "h": "Primordial = before the risk factor.",
+  "x": "Calling tobacco legislation specific protection or primary prevention.",
+  "r": "Excel Community Medicine, pdf p.8"
+ },
+ {
+  "id": "1-f24",
+  "f": "Educating people to reduce salt intake to prevent hypertension is which level of prevention?",
+  "a": "Primary prevention (population strategy).",
+  "w": "Salt intake is an existing risk factor being reduced, and the books list this under primary prevention of hypertension.",
+  "covers": [
+   "1-28"
+  ],
+  "x": "Choosing primordial prevention.",
+  "c": "The source key gave primordial; Excel and Park list salt reduction under primary prevention.",
+  "r": "Excel Community Medicine, pdf p.12"
+ },
+ {
+  "id": "1-f25",
+  "f": "Intervention in the prepathogenesis phase of disease is which level of prevention?",
+  "a": "Primary prevention.",
+  "w": "Its two modes are health promotion and specific protection, both applied before disease starts.",
+  "covers": [
+   "1-25"
+  ],
+  "r": "Excel Community Medicine, pdf p.8"
+ },
+ {
+  "id": "1-f26",
+  "f": "Health promotion belongs to which level of prevention?",
+  "a": "Primary prevention.",
+  "w": "Primary prevention has two modes: health promotion and specific protection.",
+  "covers": [
+   "1-26"
+  ],
+  "r": "Excel Community Medicine, pdf p.8"
+ },
+ {
+  "id": "1-f27",
+  "f": "A smoker with obesity and a family history of heart disease is advised exercise and to stop smoking. Which level of prevention is this?",
+  "a": "Primary prevention.",
+  "w": "Risk factors are already present but disease has not occurred, so modifying them is primary prevention.",
+  "covers": [
+   "1-27"
+  ],
+  "x": "Calling it primordial.",
+  "r": ""
+ },
+ {
+  "id": "1-f28",
+  "f": "Which level and mode of prevention is immunisation, such as oral polio vaccine?",
+  "a": "Specific protection (primary prevention).",
+  "w": "It protects against one particular disease. Health promotion is non-specific.",
+  "covers": [
+   "1-29",
+   "1-54"
+  ],
+  "x": "Calling it health promotion.",
+  "r": "Excel Community Medicine, pdf p.10"
+ },
+ {
+  "id": "1-f29",
+  "f": "Vitamin K given to newborns to prevent haemorrhagic disease is which mode of prevention?",
+  "a": "Specific protection.",
+  "w": "It protects against one specific condition. Health promotion is general and not disease-specific.",
+  "covers": [
+   "1-30"
+  ],
+  "r": ""
+ },
+ {
+  "id": "1-f30",
+  "f": "Defluoridation of fluoride-rich water is which level of prevention?",
+  "a": "Primary prevention (specific protection).",
+  "w": "Removing excess fluoride prevents fluorosis from occurring at all.",
+  "covers": [
+   "1-31"
+  ],
+  "r": "Excel Community Medicine, pdf p.364"
+ },
+ {
+  "id": "1-f31",
+  "f": "Protective gear and ventilation to reduce worker exposure to dust is mainly which level of prevention?",
+  "a": "Primary prevention (specific protection).",
+  "w": "They remove exposure before disease occurs. Check-ups add a secondary element but the main thrust is primary.",
+  "covers": [
+   "1-32"
+  ],
+  "r": ""
+ },
+ {
+  "id": "1-f32",
+  "f": "Antenatal detection of diseases that may complicate pregnancy is which level of prevention?",
+  "a": "Secondary prevention.",
+  "w": "This is early diagnosis and prompt treatment of existing disease.",
+  "covers": [
+   "1-33"
+  ],
+  "x": "Calling it primary prevention.",
+  "c": "The source paper ticked primary prevention; the stem describes detection of existing disease, which is secondary.",
+  "r": ""
+ },
+ {
+  "id": "1-f33",
+  "f": "Which level of prevention are screening tests such as blood pressure screening and mammography?",
+  "a": "Secondary prevention (early diagnosis and treatment).",
+  "w": "Screening aims at early diagnosis and prompt treatment before complications.",
+  "covers": [
+   "1-34",
+   "1-35",
+   "1-45"
+  ],
+  "x": "Calling mammography primary prevention.",
+  "r": "Excel Community Medicine, pdf p.9"
+ },
+ {
+  "id": "1-f34",
+  "f": "Chemotherapy for tuberculosis is classified as which level of prevention?",
+  "a": "Secondary prevention.",
+  "w": "Treating active TB is early diagnosis and prompt treatment for the patient. It also reduces transmission in the community.",
+  "covers": [
+   "1-36"
+  ],
+  "x": "Preventive isoniazid or BCG would be primary prevention.",
+  "r": "Excel Community Medicine, pdf p.11"
+ },
+ {
+  "id": "1-f35",
+  "f": "Which measures are typical of tertiary prevention, for example after a stroke?",
+  "a": "Disability limitation and rehabilitation.",
+  "w": "Rehabilitation restores function and limits the effect of established disability.",
+  "covers": [
+   "1-37",
+   "1-38"
+  ],
+  "r": "Excel Community Medicine, pdf p.9"
+ },
+ {
+  "id": "1-f36",
+  "f": "A child who has lost his hands cannot perform activities in the normal manner. What is this called?",
+  "a": "Disability.",
+  "w": "Disability is restriction or lack of ability to perform an activity in the normal range. The loss of the hands is the impairment.",
+  "covers": [
+   "1-39"
+  ],
+  "h": "Impairment, Disability, Handicap in sequence.",
+  "x": "Calling it impairment or handicap.",
+  "r": "Excel Community Medicine, pdf p.10"
+ },
+ {
+  "id": "1-f37",
+  "f": "A person cannot get a job because of defective vision. What is this?",
+  "a": "Handicap.",
+  "w": "Handicap is the social disadvantage that prevents a normal role. The defective vision itself is the impairment.",
+  "covers": [
+   "1-40"
+  ],
+  "r": "Excel Community Medicine, pdf p.10"
+ },
+ {
+  "id": "1-f38",
+  "f": "When did WHO declare global eradication of smallpox?",
+  "a": "May 1980.",
+  "w": "The last natural case was in Somalia in 1977, certification came in December 1979, and the World Health Assembly declared it in May 1980.",
+  "covers": [
+   "1-41"
+  ],
+  "x": "Choosing 1977 or 1979.",
+  "r": "Excel Community Medicine, pdf p.6"
+ },
+ {
+  "id": "1-f39",
+  "f": "What is the course of a disease as it evolves without any intervention called?",
+  "a": "Natural history of disease.",
+  "w": "It runs from prepathogenesis to recovery, disability or death in the absence of treatment or prevention.",
+  "covers": [
+   "1-42"
+  ],
+  "r": "Excel Community Medicine, pdf p.6"
+ },
+ {
+  "id": "1-f40",
+  "f": "A rule that every motorcyclist should wear a helmet falls under which level of prevention?",
+  "a": "Primary prevention (specific protection).",
+  "w": "A helmet protects against head injury before injury occurs.",
+  "covers": [
+   "1-44"
+  ],
+  "x": "Calling it primordial.",
+  "r": "Excel Community Medicine, pdf p.364"
+ },
+ {
+  "id": "1-f41",
+  "f": "After a stroke, a patient with residual leg weakness is advised physiotherapy. What type of assistance is this?",
+  "a": "Rehabilitation.",
+  "w": "It restores a person with residual disability to the highest possible function. Disability limitation is treatment during illness to prevent disability.",
+  "covers": [
+   "1-46"
+  ],
+  "x": "Choosing disability limitation.",
+  "r": "Excel Community Medicine, pdf p.11"
+ },
+ {
+  "id": "1-f42",
+  "f": "Which term describes WHO's programme to remove polio from the whole world?",
+  "a": "Disease eradication.",
+  "w": "Eradication is termination of all transmission by extermination of the agent worldwide. Only smallpox has been eradicated so far.",
+  "covers": [
+   "1-47"
+  ],
+  "r": "Excel Community Medicine, pdf p.6"
+ },
+ {
+  "id": "1-f43",
+  "f": "Which term describes work to remove tuberculosis from large geographical areas?",
+  "a": "Disease elimination.",
+  "w": "Elimination is interruption of transmission in a large region. Eradication is worldwide.",
+  "covers": [
+   "1-48"
+  ],
+  "h": "Eradication = Earth, elimination = area.",
+  "x": "Choosing eradication.",
+  "c": "The paper key marked eradication; removal from large areas is elimination.",
+  "r": "Excel Community Medicine, pdf p.6"
+ },
+ {
+  "id": "1-f44",
+  "f": "Which discipline is 'the art and science of health promotion, disease prevention, disability limitation and rehabilitation'?",
+  "a": "Preventive medicine.",
+  "w": "It now covers all levels of prevention.",
+  "covers": [
+   "1-49"
+  ],
+  "r": ""
+ },
+ {
+  "id": "1-f45",
+  "f": "Down syndrome is due to which type of agent factor?",
+  "a": "Chromosomal (genetic) factor.",
+  "w": "It is due to trisomy 21, a genetic agent factor.",
+  "covers": [
+   "1-50"
+  ],
+  "r": ""
+ },
+ {
+  "id": "1-f46",
+  "f": "The shift from 'health care for the people' to 'health care by the people' reflects what?",
+  "a": "Community responsibility (community participation).",
+  "w": "Care by the people means community involvement, an essence of primary health care.",
+  "covers": [
+   "1-51"
+  ],
+  "r": ""
+ },
+ {
+  "id": "1-f47",
+  "f": "Iodised salt in iodine-deficient areas is which mode of prevention?",
+  "a": "Specific protection.",
+  "w": "It targets one specific disease, iodine deficiency disorders, within primary prevention.",
+  "covers": [
+   "1-52"
+  ],
+  "x": "Calling it health promotion.",
+  "r": ""
+ },
+ {
+  "id": "1-f48",
+  "f": "Which person is called the 'Father of public health'?",
+  "a": "John Snow.",
+  "w": "He traced the 1854 London cholera outbreak to the Broad Street pump. Hippocrates is father of medicine.",
+  "covers": [
+   "1-53"
+  ],
+  "x": "Choosing Pasteur or cholera.",
+  "c": "Excel's own MCQ key gives 'Cholera' as father of public health when it is an option; when only persons are listed, John Snow is the answer.",
+  "r": "Excel Community Medicine, pdf p.362"
+ },
+ {
+  "id": "1-f49",
+  "f": "What are the four levels of prevention in order?",
+  "a": "Primordial, primary, secondary, tertiary.",
+  "w": "Primordial stops risk factors appearing, primary prevents disease onset, secondary detects early and treats, tertiary limits disability and rehabilitates.",
+  "covers": [],
+  "r": "Excel Community Medicine, pdf p.8"
+ },
+ {
+  "id": "1-f50",
+  "f": "With which stage does the natural history of disease begin?",
+  "a": "The stage of susceptibility.",
+  "w": "Natural history starts before disease, while the person is susceptible and exposed to risk factors (prepathogenesis), and ends in recovery, disability or death.",
+  "covers": [
+   "1-19"
+  ],
+  "r": ""
+ }
+]

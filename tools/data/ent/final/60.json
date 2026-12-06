@@ -1,0 +1,408 @@
+[
+ {
+  "cids": [
+   "C01538"
+  ],
+  "stem": "The neutral position of the vocal cords, from which both adduction and abduction take place, is the:",
+  "options": {
+   "A": "Median position",
+   "B": "Paramedian position",
+   "C": "Cadaveric (intermediate) position",
+   "D": "Slightly abducted position",
+   "E": "Both median and paramedian"
+  },
+  "answer": "C",
+  "explanation": "The cadaveric or intermediate position, 3.5 mm from the midline, is the neutral position of the cricoarytenoid joint. It is seen when both recurrent and superior laryngeal nerves are paralysed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00516"
+  ],
+  "stem": "A post-thyroidectomy patient has hoarseness and severe respiratory distress. Indirect laryngoscopy shows both vocal cords in the paramedian position. Which important abductor muscle is paralysed?",
+  "options": {
+   "A": "Cricothyroid",
+   "B": "Posterior cricoarytenoid",
+   "C": "Vocalis",
+   "D": "Interarytenoid",
+   "E": "Thyroarytenoid"
+  },
+  "answer": "B",
+  "explanation": "The posterior cricoarytenoid is the only abductor of the vocal cords. With bilateral recurrent laryngeal nerve injury it is paralysed and the cords stay near the midline, narrowing the airway.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01363"
+  ],
+  "stem": "Unilateral vocal cord paralysis mainly causes:",
+  "options": {
+   "A": "Aspiration",
+   "B": "Stridor",
+   "C": "Dyspnoea",
+   "D": "Dysphagia",
+   "E": "Hoarseness"
+  },
+  "answer": "E",
+  "explanation": "Unilateral recurrent laryngeal nerve paralysis changes the voice but usually causes no airway obstruction, as the healthy cord still abducts. About a third of patients are asymptomatic.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01387"
+  ],
+  "stem": "Unilateral vocal cord paralysis may occur due to:",
+  "options": {
+   "A": "Viral infection",
+   "B": "Thyroidectomy",
+   "C": "Mediastinal lesion",
+   "D": "Bronchogenic carcinoma",
+   "E": "All of the above"
+  },
+  "answer": "E",
+  "explanation": "Causes of recurrent laryngeal nerve paralysis include thyroid surgery, neuritis (viral), mediastinal lesions such as bronchogenic carcinoma, aortic aneurysm and nodes, and idiopathic cases.",
+  "key_note": "Option D added by reviewer to make five options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01275",
+   "C01593"
+  ],
+  "stem": "On indirect laryngoscopy one vocal cord is immobile. The most common cause of unilateral vocal cord paralysis is:",
+  "options": {
+   "A": "Thyroid surgery",
+   "B": "Thoracic surgery",
+   "C": "Stroke",
+   "D": "Idiopathic",
+   "E": "Tuberculosis"
+  },
+  "answer": "A",
+  "explanation": "Surgical trauma, chiefly thyroid surgery, is the commonest cause of vocal cord paralysis in standard teaching. Idiopathic cases are a substantial minority but are not the commonest.",
+  "key_note": "One paper key marked D (Idiopathic); correct is A: thyroid surgery is the commonest cause in standard teaching.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01768"
+  ],
+  "stem": "Which nerve is more prone to damage, being the most commonly paralysed laryngeal nerve?",
+  "options": {
+   "A": "External laryngeal nerve",
+   "B": "Internal laryngeal nerve",
+   "C": "Right recurrent laryngeal nerve",
+   "D": "Left recurrent laryngeal nerve",
+   "E": "Vagus nerve"
+  },
+  "answer": "D",
+  "explanation": "The left recurrent laryngeal nerve has a longer course, looping under the aortic arch into the mediastinum, so it is exposed to more lesions and is paralysed more often than the right.",
+  "key_note": "Source stem said 'after neck trauma'; stem broadened because the longer mediastinal course, not neck trauma, explains the left side predominance.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01559"
+  ],
+  "stem": "Which nerves are frequently damaged in thyroid surgery?",
+  "options": {
+   "A": "Vagus nerve and superior laryngeal nerve",
+   "B": "External laryngeal nerve and internal laryngeal nerve",
+   "C": "Recurrent laryngeal nerve and superior laryngeal nerve (external branch)",
+   "D": "Superior laryngeal nerve only",
+   "E": "Hypoglossal nerve"
+  },
+  "answer": "C",
+  "explanation": "The recurrent laryngeal nerve is at risk near the inferior thyroid artery and the external branch of the superior laryngeal nerve near the superior thyroid pedicle.",
+  "key_note": "Option E added by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00348",
+   "C00409",
+   "C01801",
+   "C00216",
+   "C01937",
+   "C01578"
+  ],
+  "stem": "A 32-year-old lady underwent thyroidectomy for colloid goitre, after which she developed hoarseness. Indirect laryngoscopy shows an immobile vocal cord in the paramedian position. Which nerve is most likely injured?",
+  "options": {
+   "A": "External laryngeal",
+   "B": "Internal laryngeal",
+   "C": "Recurrent laryngeal",
+   "D": "Superior laryngeal",
+   "E": "Hypoglossal"
+  },
+  "answer": "C",
+  "explanation": "A paramedian immobile cord after thyroidectomy is recurrent laryngeal nerve paralysis; the intact cricothyroid (superior laryngeal nerve) keeps the cord near the midline.",
+  "key_note": "Fifth option written by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00040"
+  ],
+  "stem": "A 55-year-old woman develops hoarseness immediately after thyroidectomy for follicular carcinoma. Indirect laryngoscopy shows the left vocal cord immobile and lying in the cadaveric position. What is the most probable cause?",
+  "options": {
+   "A": "Injury to the left superior laryngeal nerve only",
+   "B": "Infiltration of the vocal cord by thyroid carcinoma",
+   "C": "Injury to the left recurrent laryngeal nerve only",
+   "D": "Injury to both recurrent laryngeal nerves",
+   "E": "Injury to both the superior and recurrent laryngeal nerves on the left side"
+  },
+  "answer": "E",
+  "explanation": "A cadaveric cord means all laryngeal muscles on that side are paralysed, i.e. combined recurrent and superior (external) laryngeal nerve injury; Dhingra names thyroid surgery as its commonest cause. Isolated recurrent nerve injury leaves the cord median or paramedian.",
+  "key_note": "Most paper keys marked left recurrent laryngeal nerve, which is the best answer only when a combined-injury option is absent; correct here is E per Dhingra.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01277"
+  ],
+  "stem": "After thyroid surgery a patient has hoarseness and respiratory distress on exertion. Indirect laryngoscopy will most likely show:",
+  "options": {
+   "A": "Bilateral vocal cord paralysis with the cords near the midline",
+   "B": "Bilateral vocal cord paralysis with the cords away from the midline in the cadaveric position",
+   "C": "One cord in the lateral position",
+   "D": "Loss of tension in one cord",
+   "E": "One cord normal and the other near the midline and immobile"
+  },
+  "answer": "A",
+  "explanation": "Bilateral recurrent nerve (abductor) paralysis leaves both cords median or paramedian, so the airway is narrow and dyspnoea and stridor worsen on exertion. A single paralysed cord rarely causes respiratory distress.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01532"
+  ],
+  "stem": "In bilateral abductor paralysis, the vocal cords lie in which position?",
+  "options": {
+   "A": "Median",
+   "B": "Paramedian",
+   "C": "Slight abduction",
+   "D": "Full abduction",
+   "E": "Either median or paramedian"
+  },
+  "answer": "E",
+  "explanation": "With bilateral recurrent laryngeal nerve paralysis the unopposed cricothyroid keeps both cords in the median or paramedian position, giving a good voice but a poor airway.",
+  "key_note": "Paper key marked A (Median); correct is E: Dhingra states the cords lie in median or paramedian position.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01279",
+   "C01355",
+   "C01360",
+   "C01590"
+  ],
+  "stem": "A 35-year-old patient has a good voice but severe dyspnoea. Which lesion is most likely?",
+  "options": {
+   "A": "Bilateral recurrent laryngeal nerve paralysis",
+   "B": "Bilateral superior laryngeal nerve paralysis",
+   "C": "Unilateral recurrent laryngeal nerve paralysis",
+   "D": "Unilateral vagus nerve paralysis",
+   "E": "Bilateral vagus nerve paralysis"
+  },
+  "answer": "A",
+  "explanation": "In bilateral recurrent nerve paralysis both cords meet near the midline, so the voice is good but the airway is inadequate. Bilateral vagal (combined) paralysis gives aphonia and aspiration instead.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01280",
+   "C01589"
+  ],
+  "stem": "A 35-year-old patient has slight dysphonia without dyspnoea. Which lesion is most likely?",
+  "options": {
+   "A": "Bilateral recurrent laryngeal nerve paralysis",
+   "B": "Unilateral superior laryngeal nerve paralysis",
+   "C": "Unilateral recurrent laryngeal nerve paralysis",
+   "D": "Unilateral vagus nerve paralysis",
+   "E": "Bilateral vagus nerve paralysis"
+  },
+  "answer": "C",
+  "explanation": "Unilateral recurrent nerve paralysis leaves the cord paramedian, so the voice is only mildly affected and the airway is adequate. A vagal lesion gives a cadaveric cord with a breathy voice and aspiration.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01359"
+  ],
+  "stem": "In which of the following may the voice be good without dyspnoea?",
+  "options": {
+   "A": "Bilateral vocal cord paralysis with the cords near the midline",
+   "B": "Bilateral vocal cord paralysis with the cords away from the midline in the cadaveric position",
+   "C": "Laryngomalacia",
+   "D": "Left unilateral recurrent laryngeal nerve paralysis",
+   "E": "Reinke's oedema"
+  },
+  "answer": "D",
+  "explanation": "In unilateral recurrent nerve paralysis about a third of patients are asymptomatic, and the voice improves as the healthy cord crosses the midline to compensate. The airway stays adequate.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01356"
+  ],
+  "stem": "The voice is hoarse in the beginning but recovers with the passage of time in:",
+  "options": {
+   "A": "Bilateral vocal cord paralysis with the cords near the midline",
+   "B": "Bilateral vocal cord paralysis with the cords away from the midline in the cadaveric position",
+   "C": "Laryngomalacia",
+   "D": "Unilateral vocal cord paralysis",
+   "E": "Vocal cord polyp"
+  },
+  "answer": "D",
+  "explanation": "In unilateral paralysis the healthy cord gradually crosses the midline to meet the paralysed one, so the voice improves with time.",
+  "key_note": "One copy offered both paramedian and cadaveric unilateral options and marked cadaveric; compensation is best with a paramedian cord, so the version without that split was used.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01357",
+   "C01591"
+  ],
+  "stem": "Tracheostomy has no role to play in:",
+  "options": {
+   "A": "Bilateral vocal cord paralysis with the cords near the midline",
+   "B": "Bilateral vocal cord paralysis with the cords away from the midline in the cadaveric position",
+   "C": "Severe laryngomalacia",
+   "D": "Left unilateral vocal cord paralysis",
+   "E": "Carcinoma hypopharynx with airway obstruction"
+  },
+  "answer": "D",
+  "explanation": "Unilateral paralysis leaves an adequate airway, so tracheostomy is not needed. Bilateral abductor paralysis needs it for the airway and bilateral combined paralysis needs it for aspiration and toilet.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01592"
+  ],
+  "stem": "Vocal cord medialisation (thyroplasty type I) will help in:",
+  "options": {
+   "A": "Bilateral vocal cord paralysis with the cords near the midline",
+   "B": "Bilateral vocal cord paralysis with the cords away from the midline in the cadaveric position",
+   "C": "Laryngomalacia",
+   "D": "Left unilateral vocal cord paralysis",
+   "E": "Bilateral recurrent laryngeal nerve paralysis"
+  },
+  "answer": "D",
+  "explanation": "Medialisation brings an uncompensated paralysed cord towards the midline so the healthy cord can meet it, improving voice and cough. In bilateral midline cords it would worsen the airway.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01628"
+  ],
+  "stem": "Bowing of the vocal cords occurs in:",
+  "options": {
+   "A": "Presbylarynx",
+   "B": "Reinke's oedema",
+   "C": "Vocal cord haemorrhage",
+   "D": "Denervation of the vocal cords",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "A denervated cord loses tension and becomes atrophic, so it looks bowed or wavy. Reinke's oedema and haemorrhage make the cord swollen, not bowed.",
+  "key_note": "Flawed: presbylarynx (age-related atrophy) also causes bowing per Dhingra; the paper key D is accepted as the intended answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01241"
+  ],
+  "stem": "The most common cause of bilateral recurrent laryngeal nerve paralysis is:",
+  "options": {
+   "A": "Laryngeal trauma",
+   "B": "Iatrogenic damage during total thyroidectomy",
+   "C": "A tumour mass in the upper mediastinum",
+   "D": "Toxic polyneuropathy of the recurrent laryngeal nerves",
+   "E": "Acute subglottic laryngitis"
+  },
+  "answer": "B",
+  "explanation": "Surgical trauma at thyroidectomy is the most important cause of bilateral abductor paralysis, with neuritis next. Mediastinal tumours usually affect only the left nerve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01375",
+   "C01579"
+  ],
+  "stem": "After total thyroidectomy, removal of the endotracheal tube in the recovery room is followed by severe airway obstruction and stridor. The drain is working and the wound looks fine. The most likely diagnosis is:",
+  "options": {
+   "A": "Subglottic oedema",
+   "B": "Subglottic spread of cancer",
+   "C": "Laryngospasm",
+   "D": "Arytenoid dislocation",
+   "E": "Bilateral vocal cord paralysis"
+  },
+  "answer": "E",
+  "explanation": "Stridor straight after extubation with no wound haematoma suggests bilateral recurrent nerve injury, leaving both cords near the midline; it needs reintubation or tracheostomy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01869",
+   "C01743",
+   "C00582"
+  ],
+  "stem": "A 34-year-old woman develops dyspnoea and stridor 2 weeks after thyroid surgery. Laryngoscopy shows both vocal cords immobile in the paramedian position. What is the best line of treatment at this stage?",
+  "options": {
+   "A": "Bilateral lateralisation of the vocal cords",
+   "B": "Emergency tracheostomy",
+   "C": "Unilateral lateralisation of the vocal cord",
+   "D": "Laser-assisted arytenoidectomy",
+   "E": "Thyroplasty"
+  },
+  "answer": "B",
+  "explanation": "At this early stage the airway must be secured by tracheostomy, as nerve function may still recover. Lateralisation or arytenoidectomy is considered only in long-standing cases.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01488"
+  ],
+  "stem": "A 60-year-old man with bronchogenic carcinoma presents with vocal cord paralysis. Which nerve is most likely involved?",
+  "options": {
+   "A": "Left recurrent laryngeal nerve",
+   "B": "Left superior laryngeal nerve",
+   "C": "Right recurrent laryngeal nerve",
+   "D": "Right superior laryngeal nerve",
+   "E": "Right vagus nerve trunk"
+  },
+  "answer": "A",
+  "explanation": "The left recurrent laryngeal nerve hooks under the aortic arch in the mediastinum, where hilar and mediastinal spread of lung cancer involves it.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01870",
+   "C01515"
+  ],
+  "stem": "A 75-year-old male chronic smoker has cough, haemoptysis and hoarseness for 2 months. Indirect laryngoscopy shows a paralysed left vocal cord. The most likely diagnosis is:",
+  "options": {
+   "A": "Bronchogenic carcinoma",
+   "B": "Laryngeal tuberculosis",
+   "C": "Post-cricoid carcinoma",
+   "D": "Squamous cell carcinoma of the larynx",
+   "E": "Viral neuritis of the left recurrent laryngeal nerve"
+  },
+  "answer": "A",
+  "explanation": "Bronchogenic carcinoma is an important cause of left recurrent nerve paralysis and must be excluded by chest X-ray, bronchoscopy and biopsy in any unexplained left cord palsy, especially in a smoker with haemoptysis.",
+  "key_note": "",
+  "figure": ""
+ }
+]

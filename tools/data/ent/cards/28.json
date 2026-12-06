@@ -1,0 +1,103 @@
+[
+ {
+  "id": "28-f1",
+  "f": "Which organism and which histological features define rhinoscleroma?",
+  "a": "Klebsiella rhinoscleromatis (Frisch bacillus); Mikulicz cells and Russell bodies",
+  "w": "Mikulicz cells are foamy macrophages containing bacilli; Russell bodies are eosinophilic plasma cell inclusions. The first stage resembles atrophic rhinitis.",
+  "x": "Rhinosporidiosis shows sporangia with spores instead.",
+  "r": "Dhingra 6th ed, pdf p.171",
+  "covers": [
+   "28-1",
+   "28-2"
+  ]
+ },
+ {
+  "id": "28-f2",
+  "f": "Which is NOT a treatment of rhinoscleroma?",
+  "a": "Radiotherapy",
+  "w": "Treatment is prolonged antibiotics (streptomycin with tetracycline, or rifampicin, ciprofloxacin), steroids to limit fibrosis, and surgery for stenosis.",
+  "r": "Dhingra 6th ed, pdf p.171",
+  "covers": [
+   "28-3"
+  ]
+ },
+ {
+  "id": "28-f3",
+  "f": "What is low-grade tuberculous infection of the nasal vestibule called?",
+  "a": "Lupus vulgaris",
+  "w": "It gives brown apple-jelly nodules of nose and face and may perforate the cartilaginous septum.",
+  "r": "Dhingra 6th ed, pdf p.172",
+  "covers": [
+   "28-4"
+  ]
+ },
+ {
+  "id": "28-f4",
+  "f": "Nasal crusting, septal perforation, saddle nose, lung cavities and red cell casts in urine: diagnosis, and confirmatory test?",
+  "a": "Wegener's granulomatosis (granulomatosis with polyangiitis); c-ANCA positive",
+  "w": "Upper airway, lung and kidney involvement with necrotising granulomatous vasculitis. c-ANCA (anti-proteinase 3) with biopsy confirms it.",
+  "h": "Triad: nose, lung, kidney.",
+  "x": "Kveim test is for sarcoidosis.",
+  "r": "",
+  "covers": [
+   "28-5",
+   "28-6",
+   "28-7"
+  ]
+ },
+ {
+  "id": "28-f5",
+  "f": "Which fungus causes lethal invasive sinusitis with black eschar, and in whom?",
+  "a": "Mucor (mucormycosis) in uncontrolled diabetics, especially with ketoacidosis",
+  "w": "It is angioinvasive, causing thrombosis and black necrosis with rapid spread to orbit and brain.",
+  "h": "Black eschar plus diabetes = Mucor.",
+  "x": "Allergic fungal sinusitis occurs in immunocompetent atopics with polyps, not necrosis.",
+  "r": "Dhingra 6th ed, pdf p.174",
+  "covers": [
+   "28-8",
+   "28-9",
+   "28-10"
+  ]
+ },
+ {
+  "id": "28-f6",
+  "f": "Best treatment of mucormycosis of the nose and palate?",
+  "a": "Surgical debridement followed by systemic (IV) amphotericin B",
+  "w": "Oral or topical antifungals are inadequate and steroids worsen it.",
+  "r": "Dhingra 6th ed, pdf p.174",
+  "covers": [
+   "28-11"
+  ]
+ },
+ {
+  "id": "28-f7",
+  "f": "Which fungal sinus disease presents with bilateral multiple nasal polyps?",
+  "a": "Allergic fungal sinusitis",
+  "w": "It is a hypersensitivity to fungi (often Aspergillus) in atopic immunocompetent patients, with thick allergic mucin.",
+  "x": "A fungal ball is usually in one sinus.",
+  "r": "Dhingra 6th ed, pdf p.211",
+  "covers": [
+   "28-12"
+  ]
+ },
+ {
+  "id": "28-f8",
+  "f": "In what medium is a specimen for fungal culture sent?",
+  "a": "Normal saline (fresh)",
+  "w": "Organisms must stay alive. Formalin kills them and is used only for histopathology.",
+  "r": "",
+  "covers": [
+   "28-13"
+  ]
+ },
+ {
+  "id": "28-f9",
+  "f": "Hyperdense heterogeneous maxillary sinus mass with calcific areas on CT, with unilateral polyps: suggests?",
+  "a": "Allergic fungal rhinosinusitis",
+  "w": "Inspissated fungal mucin with heavy metals and calcium gives hyperdense areas. Antrochoanal polyps are uniform soft tissue density.",
+  "r": "Dhingra 6th ed, pdf p.211",
+  "covers": [
+   "28-14"
+  ]
+ }
+]

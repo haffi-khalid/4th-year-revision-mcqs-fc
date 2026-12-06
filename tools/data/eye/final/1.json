@@ -1,0 +1,1081 @@
+[
+ {
+  "cids": [
+   "C00104"
+  ],
+  "stem": "From which embryonic layer does the crystalline lens develop?",
+  "options": {
+   "A": "Surface ectoderm",
+   "B": "Neuroectoderm",
+   "C": "Mesoderm",
+   "D": "Neural crest",
+   "E": "Endoderm"
+  },
+  "answer": "A",
+  "explanation": "The lens placode is a thickening of surface ectoderm that invaginates to form the lens vesicle. Neuroectoderm forms the retina and the epithelium of the iris and ciliary body.",
+  "key_note": "The source listed 'Surface ectoderm' twice; the duplicate was replaced by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00824"
+  ],
+  "stem": "Regarding the crystalline lens, all of the following are true EXCEPT:",
+  "options": {
+   "A": "It is derived from neural crest ectoderm",
+   "B": "It consists of about 35% protein",
+   "C": "It is suspended by the zonule, which contains the protein fibrillin",
+   "D": "New lens fibres are formed throughout life by the lens epithelium at the equator",
+   "E": "It continues to grow throughout life"
+  },
+  "answer": "A",
+  "explanation": "The lens develops from surface ectoderm, not neural crest. It is about 65% water and 35% protein, and equatorial epithelial cells keep laying down new fibres so the lens grows throughout life.",
+  "key_note": "Options D and E reworded by reviewer because as printed (anterior capsule forms new fibres; fully developed at birth) they were also false.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00816"
+  ],
+  "stem": "Which of the following structures is derived from embryonic mesoderm?",
+  "options": {
+   "A": "Lens capsule",
+   "B": "Ciliary muscle",
+   "C": "Retinal pigment epithelium",
+   "D": "Levator palpebrae superioris",
+   "E": "Corneal endothelium"
+  },
+  "answer": "D",
+  "explanation": "Fibres of the extraocular muscles, including levator, come from mesoderm. The ciliary muscle and corneal endothelium are neural crest derivatives, the RPE is neuroectoderm and the lens capsule is surface ectoderm (Jatoi).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01460"
+  ],
+  "stem": "Coloboma of the optic disc is due to failure of closure of the:",
+  "options": {
+   "A": "Primary optic vesicle",
+   "B": "Neural crest",
+   "C": "Lens vesicle",
+   "D": "Embryonic (choroidal) fissure",
+   "E": "Branchial arch"
+  },
+  "answer": "D",
+  "explanation": "The embryonic fissure on the inferior aspect of the optic cup and stalk normally closes around the sixth to seventh week; failure leaves an inferonasal coloboma of the iris, choroid or disc.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01514"
+  ],
+  "stem": "The bony orbit is made up of how many bones?",
+  "options": {
+   "A": "3",
+   "B": "5",
+   "C": "6",
+   "D": "7",
+   "E": "8"
+  },
+  "answer": "D",
+  "explanation": "Seven bones form the orbit: frontal, zygomatic, maxilla, sphenoid, ethmoid, lacrimal and palatine.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01499"
+  ],
+  "stem": "Which one of the following bones does NOT form part of the orbit?",
+  "options": {
+   "A": "Palatine",
+   "B": "Frontal",
+   "C": "Zygomatic",
+   "D": "Nasal",
+   "E": "Ethmoid"
+  },
+  "answer": "D",
+  "explanation": "The nasal bone forms the bridge of the nose and does not contribute to the orbital walls; the palatine adds a small part of the floor at the apex.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00286"
+  ],
+  "stem": "The floor of the orbit is formed by which bones?",
+  "options": {
+   "A": "Palatine, sphenoid and maxilla",
+   "B": "Maxilla, zygomatic and palatine",
+   "C": "Lacrimal, maxilla and zygomatic",
+   "D": "Sphenoid and maxilla",
+   "E": "Frontal and maxilla"
+  },
+  "answer": "B",
+  "explanation": "The orbital floor is formed mainly by the maxilla, with the zygomatic bone laterally and the orbital process of the palatine posteriorly. The thin maxillary part medial to the infraorbital groove is where blow-out fractures occur.",
+  "key_note": "One paper's handwritten key marked A (palatine, sphenoid and maxilla); correct is B, since the sphenoid does not form the floor.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00823"
+  ],
+  "stem": "Regarding the anterior orbital rim, which statement is correct?",
+  "options": {
+   "A": "It is formed entirely by the frontal bone",
+   "B": "It forms part of the trochlear fossa",
+   "C": "It is crossed by the external nasal branch of the nasociliary nerve",
+   "D": "It is the site of attachment of the orbital septum",
+   "E": "It is commonly involved in a blow-out fracture"
+  },
+  "answer": "D",
+  "explanation": "The orbital septum attaches to the periosteum of the rim at the arcus marginalis. A pure blow-out fracture by definition spares the rim, and the trochlear fossa lies just behind the rim on the frontal bone.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Option A replaced by reviewer because as printed (includes the anterior lacrimal crest) it was also true.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00822"
+  ],
+  "stem": "Regarding the inferior orbital fissure, which statement is correct?",
+  "options": {
+   "A": "It connects the orbit to the middle cranial fossa",
+   "B": "It transmits the zygomatic nerve",
+   "C": "It transmits the oculomotor nerve",
+   "D": "It transmits the main lymphatic drainage of the orbit",
+   "E": "It is separated from the superior orbital fissure by the sphenoid strut"
+  },
+  "answer": "B",
+  "explanation": "The inferior orbital fissure links the orbit with the pterygopalatine and infratemporal fossae and carries the maxillary and zygomatic nerves and a branch of the inferior ophthalmic vein. The orbit has no true lymphatics, and the sphenoid strut separates the superior orbital fissure from the optic canal.",
+  "key_note": "Options A and C reworded by reviewer because as printed (connects to the pterygopalatine fossa; transmits the inferior ophthalmic vein) they were also true.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00818"
+  ],
+  "stem": "All of the following pass through the superior orbital fissure EXCEPT:",
+  "options": {
+   "A": "Ophthalmic artery",
+   "B": "Lacrimal branch of the trigeminal nerve",
+   "C": "Abducens nerve",
+   "D": "Superior ophthalmic vein",
+   "E": "Sympathetic supply to the eye"
+  },
+  "answer": "A",
+  "explanation": "The ophthalmic artery enters the orbit through the optic canal with the optic nerve. The superior orbital fissure carries the lacrimal, frontal and nasociliary nerves, cranial nerves III, IV and VI, the superior ophthalmic vein and sympathetic fibres.",
+  "key_note": "The source was a multiple-true item (B, C, D and E all pass through the fissure; paper marked C); reworded as EXCEPT by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00545",
+   "C00574"
+  ],
+  "stem": "The optic canal transmits:",
+  "options": {
+   "A": "Optic nerve only",
+   "B": "Optic nerve and ophthalmic artery",
+   "C": "Optic nerve and central retinal artery",
+   "D": "Oculomotor nerve",
+   "E": "Superior ophthalmic vein"
+  },
+  "answer": "B",
+  "explanation": "The optic canal carries the optic nerve with its meninges, the ophthalmic artery and sympathetic fibres. The central retinal artery is a branch of the ophthalmic artery that enters the nerve within the orbit.",
+  "key_note": "One paper marked C (optic nerve and central retinal artery) and a recall version said 'optic disc'; correct is B, the optic canal carries the ophthalmic artery. Option E added by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01687"
+  ],
+  "stem": "All extraocular muscles take origin from the apex of the orbit EXCEPT:",
+  "options": {
+   "A": "Superior oblique",
+   "B": "Inferior oblique",
+   "C": "Superior rectus",
+   "D": "Inferior rectus",
+   "E": "Lateral rectus"
+  },
+  "answer": "B",
+  "explanation": "The inferior oblique arises from the orbital floor just lateral to the nasolacrimal canal, at the front of the orbit. The recti arise from the annulus of Zinn and the superior oblique from the sphenoid body near the apex.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01697"
+  ],
+  "stem": "Which extraocular muscle originates from the floor of the orbit?",
+  "options": {
+   "A": "Superior rectus",
+   "B": "Superior oblique",
+   "C": "Inferior rectus",
+   "D": "Inferior oblique",
+   "E": "Lateral rectus"
+  },
+  "answer": "D",
+  "explanation": "The inferior oblique is the only extraocular muscle arising from the anterior orbital floor, from the maxilla lateral to the lacrimal fossa.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00821"
+  ],
+  "stem": "Regarding levator palpebrae superioris, all are true EXCEPT:",
+  "options": {
+   "A": "It arises from the lesser wing of the sphenoid bone",
+   "B": "It separates the trochlear and frontal nerves from the superior rectus",
+   "C": "It attaches to the superior conjunctival fornix and the medial and lateral palpebral ligaments",
+   "D": "It lies superior to Whitnall's ligament",
+   "E": "Its aponeurosis passes through orbicularis oculi to insert into the skin of the upper eyelid"
+  },
+  "answer": "D",
+  "explanation": "Whitnall's (superior transverse) ligament is a condensation of the levator sheath lying above the muscle where it becomes the aponeurosis, so the muscle lies beneath it. Levator arises from the lesser wing above the optic canal and its horns attach to the palpebral ligaments.",
+  "key_note": "Option B reworded by reviewer because as printed (separates the nerves from the orbital roof) it was also false.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00328"
+  ],
+  "stem": "Which extraocular muscle is supplied by the contralateral oculomotor subnucleus?",
+  "options": {
+   "A": "Superior rectus",
+   "B": "Inferior rectus",
+   "C": "Levator palpebrae superioris",
+   "D": "Medial rectus",
+   "E": "Inferior oblique"
+  },
+  "answer": "A",
+  "explanation": "Fibres from the superior rectus subnucleus cross to supply the opposite superior rectus. Levator is supplied by a single midline central caudal nucleus serving both sides; the other muscles are ipsilateral.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00820"
+  ],
+  "stem": "Regarding the left oculomotor nucleus, which statement is correct?",
+  "options": {
+   "A": "It supplies the right inferior oblique muscle",
+   "B": "It supplies the right inferior rectus muscle",
+   "C": "It supplies the left superior rectus muscle",
+   "D": "It lies close to the left red nucleus",
+   "E": "It is connected to the right abducens nucleus via the right medial longitudinal fasciculus"
+  },
+  "answer": "D",
+  "explanation": "The oculomotor nucleus lies in the midbrain at the level of the superior colliculus, and its fascicles pass through the ipsilateral red nucleus. It supplies the ipsilateral inferior oblique and inferior rectus but the contralateral superior rectus, and its link to the right abducens nucleus runs in the left MLF.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00485"
+  ],
+  "stem": "Regarding the abducent nerve, which statement is correct?",
+  "options": {
+   "A": "It is the most slender cranial nerve",
+   "B": "Its nucleus lies in the floor of the third ventricle",
+   "C": "It enters the orbit within the tendinous ring",
+   "D": "It lies medial to the internal carotid artery in the cavernous sinus",
+   "E": "It contains parasympathetic nerve fibres"
+  },
+  "answer": "C",
+  "explanation": "The sixth nerve passes through the superior orbital fissure within the annulus of Zinn to reach the lateral rectus. Its nucleus is in the pons under the floor of the fourth ventricle, it lies lateral to the carotid in the sinus, and the trochlear is the most slender nerve.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00409"
+  ],
+  "stem": "Which of the following nerve fibres synapse in the ciliary ganglion?",
+  "options": {
+   "A": "Nasociliary nerve fibres",
+   "B": "Parasympathetic fibres from the oculomotor nerve",
+   "C": "Sympathetic fibres from the carotid plexus",
+   "D": "Parasympathetic fibres from the facial nerve",
+   "E": "Abducent nerve fibres"
+  },
+  "answer": "B",
+  "explanation": "Preganglionic parasympathetic fibres from the Edinger-Westphal nucleus travel in the nerve to the inferior oblique and synapse in the ciliary ganglion; postganglionic short ciliary nerves supply the sphincter pupillae and ciliary muscle. Sensory and sympathetic fibres pass through without synapsing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00287"
+  ],
+  "stem": "The parasympathetic nerve supply to the lacrimal gland travels through which structure?",
+  "options": {
+   "A": "Cavernous sinus",
+   "B": "Lesser petrosal nerve",
+   "C": "Pterygopalatine ganglion",
+   "D": "Otic ganglion",
+   "E": "Stylomastoid foramen"
+  },
+  "answer": "C",
+  "explanation": "Secretomotor fibres leave the facial nerve as the greater petrosal nerve, join the nerve of the pterygoid canal and synapse in the pterygopalatine ganglion before reaching the gland via the zygomatic and lacrimal nerves. The lesser petrosal and otic ganglion serve the parotid.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00486"
+  ],
+  "stem": "Regarding the nasociliary nerve, all are true EXCEPT:",
+  "options": {
+   "A": "It gives off the supratrochlear nerve which innervates the medial forehead",
+   "B": "It supplies the lateral wall of the nose",
+   "C": "It innervates the cornea",
+   "D": "It carries sympathetic fibres from the internal carotid plexus",
+   "E": "It supplies the sphenoidal air sinus"
+  },
+  "answer": "A",
+  "explanation": "The supratrochlear nerve is a branch of the frontal nerve. The nasociliary gives the long ciliary nerves to the cornea (carrying sympathetic fibres to the dilator), the ethmoidal nerves to the nasal wall and sinuses, and the infratrochlear nerve.",
+  "key_note": "One paper (printed 'axillary nerve') marked C (innervates the cornea); correct is A, as the cornea is supplied by nasociliary branches while supratrochlear comes from the frontal nerve.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00487"
+  ],
+  "stem": "Regarding the facial nerve, all are true EXCEPT:",
+  "options": {
+   "A": "It supplies the muscles of the second pharyngeal arch",
+   "B": "It does not contain sensory fibres",
+   "C": "It supplies secretomotor fibres to the submandibular gland",
+   "D": "It exits the skull through the stylomastoid foramen",
+   "E": "It lies lateral to the external carotid artery within the parotid gland"
+  },
+  "answer": "B",
+  "explanation": "The facial nerve carries taste fibres from the anterior two-thirds of the tongue via the chorda tympani and some cutaneous sensation, so it is not purely motor. It supplies the second arch muscles and, through the chorda tympani, the submandibular and sublingual glands.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00817"
+  ],
+  "stem": "Regarding the facial nerve, all are true EXCEPT:",
+  "options": {
+   "A": "It exits the skull through the stylomastoid foramen",
+   "B": "Its branches cross superficial to the temporomandibular joint region",
+   "C": "It passes between the two lobes of the parotid gland",
+   "D": "It transmits the parasympathetic supply to the lacrimal gland via its first branch, the greater petrosal nerve",
+   "E": "It supplies the tensor tympani"
+  },
+  "answer": "E",
+  "explanation": "Tensor tympani is a first arch muscle supplied by the mandibular nerve; the facial nerve supplies the stapedius. The greater petrosal nerve, its first branch from the geniculate ganglion, carries the lacrimal secretomotor fibres.",
+  "key_note": "Paper marked B (crosses the temporomandibular joint), which was loosely worded and is clarified here; E is clearly false because tensor tympani is supplied by the mandibular nerve.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01469"
+  ],
+  "stem": "Regarding the nerves of the eye, which statement is correct?",
+  "options": {
+   "A": "The pupil is constricted by fibres in the long ciliary nerves",
+   "B": "Short ciliary nerves supply the dilator pupillae",
+   "C": "Long ciliary nerves supply the dilator pupillae",
+   "D": "Long ciliary nerves are purely sensory",
+   "E": "The extraocular muscles are supplied by four cranial nerves"
+  },
+  "answer": "C",
+  "explanation": "Sympathetic fibres reach the dilator pupillae through the long ciliary nerves, which also carry corneal sensation. Parasympathetic constrictor fibres run in the short ciliary nerves, and the extraocular muscles are supplied by three cranial nerves (III, IV and VI).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00827"
+  ],
+  "stem": "Regarding the middle cerebral artery, which statement is correct?",
+  "options": {
+   "A": "It supplies the anterior portion of the visual cortex",
+   "B": "It supplies the optic tract",
+   "C": "It supplies Broca's area",
+   "D": "It supplies the third nerve nucleus",
+   "E": "It enters the skull through the foramen spinosum"
+  },
+  "answer": "C",
+  "explanation": "The middle cerebral artery supplies the lateral surface of the hemisphere including Broca's area and the optic radiation; the visual cortex is mainly supplied by the posterior cerebral artery. The middle meningeal artery, not the middle cerebral, passes through the foramen spinosum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01479"
+  ],
+  "stem": "The ophthalmic artery is a branch of the:",
+  "options": {
+   "A": "Ciliary artery",
+   "B": "Superficial temporal artery",
+   "C": "Internal carotid artery",
+   "D": "Frontal artery",
+   "E": "Central retinal artery"
+  },
+  "answer": "C",
+  "explanation": "The ophthalmic artery arises from the internal carotid artery as it leaves the cavernous sinus and enters the orbit through the optic canal; the central retinal and ciliary arteries are its branches.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00407"
+  ],
+  "stem": "Regarding the vortex veins, which statement is correct?",
+  "options": {
+   "A": "They drain the venous system of the retina",
+   "B": "They drain the venous system of the choroid",
+   "C": "They emerge from the sclera at the equator",
+   "D": "They have extensive anastomoses",
+   "E": "There are on average 12 vortex veins in each eye"
+  },
+  "answer": "B",
+  "explanation": "Usually four to seven vortex veins drain the choroid (and iris and ciliary body) and pierce the sclera behind the equator to join the ophthalmic veins. The retina drains through the central retinal vein.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00488"
+  ],
+  "stem": "Regarding the ocular circulation, all are true EXCEPT:",
+  "options": {
+   "A": "Only about 4% of the total blood supply to the eye goes to the retina",
+   "B": "Choroidal blood flow per gram is about ten times that of the grey matter of the brain",
+   "C": "Autoregulation occurs in both the retinal and choroidal circulations",
+   "D": "A rise in PaCO2 of 1 mmHg increases retinal blood flow by about 3%",
+   "E": "Hypoxia causes dilatation of the retinal blood vessels"
+  },
+  "answer": "C",
+  "explanation": "The retinal circulation autoregulates well, but the high-flow choroidal circulation is mainly under sympathetic control with little autoregulation. Retinal vessels dilate in response to hypoxia and hypercapnia.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00118"
+  ],
+  "stem": "The outer layers of the sensory retina (photoreceptors up to the outer plexiform layer) receive their blood supply mainly from which artery?",
+  "options": {
+   "A": "Cilioretinal artery",
+   "B": "Central retinal artery",
+   "C": "Long posterior ciliary artery",
+   "D": "Short posterior ciliary artery",
+   "E": "Ophthalmic artery"
+  },
+  "answer": "D",
+  "explanation": "The outer retina is avascular and nourished by diffusion from the choriocapillaris, which is fed by the short posterior ciliary arteries. The central retinal artery supplies the inner retina.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00543",
+   "C00572"
+  ],
+  "stem": "The main blood supply of the inner retina is from the:",
+  "options": {
+   "A": "Central retinal artery",
+   "B": "Short posterior ciliary arteries",
+   "C": "Choroidal circulation",
+   "D": "Supraorbital artery",
+   "E": "Anterior ciliary arteries"
+  },
+  "answer": "A",
+  "explanation": "Branches of the central retinal artery run in the nerve fibre layer and supply the inner retina down to the inner nuclear layer. The outer retina depends on the choroid.",
+  "key_note": "One paper printed 'outer retina' with Central retinal artery marked; the outer retina is supplied by the choroid, so the stem follows the recall version (inner retina), which matches the marked answer. Option E added by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00324"
+  ],
+  "stem": "The cornea has how many layers (classical description)?",
+  "options": {
+   "A": "Seven",
+   "B": "Five",
+   "C": "Three",
+   "D": "Two",
+   "E": "Endothelium only"
+  },
+  "answer": "B",
+  "explanation": "The classical five layers are epithelium, Bowman's layer, stroma, Descemet's membrane and endothelium (Jatoi). A thin pre-Descemet (Dua's) layer has since been described, but five remains the standard exam answer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00647"
+  ],
+  "stem": "Which statement about the anatomy of the normal cornea is most appropriate?",
+  "options": {
+   "A": "Bowman's layer makes up 90% of the cornea",
+   "B": "The cornea is 650 micrometres thick centrally",
+   "C": "The endothelium is a double layer of polygonal cells",
+   "D": "It is densely innervated",
+   "E": "It has a deep stromal arterial plexus"
+  },
+  "answer": "D",
+  "explanation": "The cornea is the most densely innervated tissue in the body, via the long ciliary nerves (Jatoi). It is avascular, about 520 to 540 micrometres thick centrally, the stroma forms 90% of its thickness and the endothelium is a single layer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01045"
+  ],
+  "stem": "The central thickness of the cornea is about:",
+  "options": {
+   "A": "0.5 mm",
+   "B": "0.9 mm",
+   "C": "1 mm",
+   "D": "2 mm",
+   "E": "None of the above"
+  },
+  "answer": "A",
+  "explanation": "The cornea is thinnest centrally at about 0.5 to 0.54 mm and thickens to about 0.65 to 1 mm at the periphery (Jatoi).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00411"
+  ],
+  "stem": "Regarding the corneal stroma, which statement is correct?",
+  "options": {
+   "A": "It measures about 500 micrometres thick",
+   "B": "It transmits 90% of the incoming light",
+   "C": "It derives most of its oxygen from the precorneal tear film",
+   "D": "It is acellular, which accounts for its transparency",
+   "E": "Its collagen lamellae are obliquely oriented in the posterior third of the cornea"
+  },
+  "answer": "A",
+  "explanation": "The stroma forms about 90% of a 540 micrometre cornea, so it is roughly 500 micrometres thick. It contains keratocytes, and its transparency comes from the regular spacing of collagen fibrils kept dehydrated by the endothelial pump.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00412"
+  ],
+  "stem": "Regarding the corneal endothelium, which statement is correct?",
+  "options": {
+   "A": "It maintains the integrity of the corneal stroma through an ATP-dependent Na+/K+ pump",
+   "B": "It receives its nutrients from the blood vessels surrounding the cornea",
+   "C": "It undergoes multiplication in response to trauma",
+   "D": "It contains loose junctions between adjacent cells",
+   "E": "It produces the corneal stroma"
+  },
+  "answer": "A",
+  "explanation": "The endothelial Na+/K+ ATPase pump keeps the stroma relatively dehydrated and therefore clear. It is nourished by the aqueous, joined by tight junctions, and does not divide, so lost cells are replaced by spreading of neighbours.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00777"
+  ],
+  "stem": "The cornea is supplied by nerves derived from the:",
+  "options": {
+   "A": "Trochlear nerve",
+   "B": "Trigeminal nerve",
+   "C": "Abducent nerve",
+   "D": "Facial nerve",
+   "E": "Oculomotor nerve"
+  },
+  "answer": "B",
+  "explanation": "Corneal sensation comes from the ophthalmic division of the trigeminal nerve through the long ciliary branches of the nasociliary nerve; this is the afferent limb of the corneal reflex.",
+  "key_note": "Option E taken from another version of the same question.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01119"
+  ],
+  "stem": "The nerve supply of the cornea is from the:",
+  "options": {
+   "A": "Supraorbital nerve",
+   "B": "Nasociliary nerve",
+   "C": "Lacrimal nerve",
+   "D": "Infraorbital nerve",
+   "E": "Facial nerve"
+  },
+  "answer": "B",
+  "explanation": "The long ciliary nerves, branches of the nasociliary nerve (V1), form a plexus at the limbus and supply the cornea (Jatoi).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00815"
+  ],
+  "stem": "The avascular coat of the eye is the:",
+  "options": {
+   "A": "Sclera",
+   "B": "Cornea",
+   "C": "Retina",
+   "D": "Choroid",
+   "E": "Iris"
+  },
+  "answer": "B",
+  "explanation": "The cornea has no blood vessels or lymphatics, which is essential for its transparency; it is nourished by the aqueous, tears and the perilimbal plexus.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00612",
+   "C01825",
+   "C01942"
+  ],
+  "stem": "Which is the major refractive surface of the eye?",
+  "options": {
+   "A": "Anterior surface of the cornea",
+   "B": "Posterior surface of the cornea",
+   "C": "Anterior surface of the lens",
+   "D": "Posterior surface of the lens",
+   "E": "Anterior surface of the vitreous"
+  },
+  "answer": "A",
+  "explanation": "The largest change in refractive index is at the air-tear film interface, so the anterior corneal surface contributes about +48 D, while the posterior surface is about -5 D (Jatoi).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01117",
+   "C01614"
+  ],
+  "stem": "Which structure makes the largest contribution to the refractive power of the eye?",
+  "options": {
+   "A": "Vitreous humour",
+   "B": "Lens",
+   "C": "Cornea",
+   "D": "Aqueous humour",
+   "E": "Iris"
+  },
+  "answer": "C",
+  "explanation": "The cornea provides about +43 D of the eye's roughly +60 D, about two-thirds of total power; the lens contributes about +15 to +20 D but can change it for accommodation.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01977"
+  ],
+  "stem": "What is the line passing from the point of fixation through the nodal point of the eye to the fovea called?",
+  "options": {
+   "A": "Anatomical axis",
+   "B": "Angle kappa",
+   "C": "Visual axis",
+   "D": "Primary deviation",
+   "E": "Reference axis"
+  },
+  "answer": "C",
+  "explanation": "The visual axis joins the fixation point, the nodal point and the fovea. The angle between it and the pupillary axis is angle kappa.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00947"
+  ],
+  "stem": "Aqueous humour is produced into which chamber?",
+  "options": {
+   "A": "Anterior chamber",
+   "B": "Posterior chamber",
+   "C": "Posterior segment",
+   "D": "Trabecular chamber",
+   "E": "Uveal chamber"
+  },
+  "answer": "B",
+  "explanation": "Aqueous is secreted by the non-pigmented epithelium of the ciliary processes into the posterior chamber, then flows through the pupil into the anterior chamber to drain at the angle.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01202",
+   "C01201"
+  ],
+  "stem": "Regarding aqueous humour, which statement is correct?",
+  "options": {
+   "A": "It is produced by the pars plana of the ciliary body",
+   "B": "It flows from the anterior chamber through the pupil into the posterior chamber",
+   "C": "The trabecular meshwork drains into the canal of Schlemm",
+   "D": "Its main drainage is through the uveoscleral outflow pathway",
+   "E": "Pilocarpine decreases aqueous humour production"
+  },
+  "answer": "C",
+  "explanation": "About 90% of aqueous leaves via the trabecular meshwork into Schlemm's canal; uveoscleral outflow is the minor route. Aqueous is made by the pars plicata (ciliary processes), and pilocarpine lowers IOP by increasing trabecular outflow.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00489"
+  ],
+  "stem": "An increase in intraocular pressure occurs with:",
+  "options": {
+   "A": "Normal blinking",
+   "B": "Coughing",
+   "C": "Pupillary dilatation",
+   "D": "Head-down position",
+   "E": "All of the above"
+  },
+  "answer": "E",
+  "explanation": "Blinking and lid squeezing, coughing and Valsalva, a head-down posture (raised episcleral venous pressure) and mydriasis can all raise IOP.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00413"
+  ],
+  "stem": "Regarding the lens, which statement is correct?",
+  "options": {
+   "A": "90% of the weight of the lens is water",
+   "B": "It has no sensory innervation",
+   "C": "The capsule is thicker posteriorly than anteriorly",
+   "D": "It has an equatorial diameter of about 15 mm",
+   "E": "In eyes dilated with atropine, the thickness of the lens is increased"
+  },
+  "answer": "B",
+  "explanation": "The lens has no nerves or blood vessels. It is about 65% water, its capsule is thicker anteriorly, its diameter is about 9 to 10 mm, and atropine relaxes accommodation so the lens becomes thinner.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00414"
+  ],
+  "stem": "Regarding the lens, which statement is correct?",
+  "options": {
+   "A": "The anterior capsule is 10 times thicker than the posterior capsule",
+   "B": "The anterior surface has a greater radius of curvature than the posterior surface",
+   "C": "During accommodation the lens moves away from the cornea",
+   "D": "The lens absorbs long wavelengths more effectively than short wavelengths",
+   "E": "The lens is supplied by the ophthalmic nerve"
+  },
+  "answer": "B",
+  "explanation": "The anterior surface is flatter (radius about 10 mm) than the posterior surface (about 6 mm). The lens absorbs short-wavelength (ultraviolet and blue) light, moves slightly forward in accommodation, and has no nerve supply.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00514"
+  ],
+  "stem": "The lens capsule is thinnest at the:",
+  "options": {
+   "A": "Anterior pole",
+   "B": "Lateral equator",
+   "C": "Superior pole",
+   "D": "Posterior pole",
+   "E": "Inferior pole"
+  },
+  "answer": "D",
+  "explanation": "The capsule is thickest near the anterior equator and thinnest at the posterior pole, which is why the posterior capsule ruptures easily during cataract surgery.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01143"
+  ],
+  "stem": "Which ocular structure continues to grow throughout adult life?",
+  "options": {
+   "A": "Cornea",
+   "B": "Sclera",
+   "C": "Iris",
+   "D": "Lens",
+   "E": "Retina"
+  },
+  "answer": "D",
+  "explanation": "Equatorial lens epithelium keeps producing new fibres throughout life while old fibres are compacted into the nucleus, so the lens enlarges and hardens with age.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01169"
+  ],
+  "stem": "The lens derives its nourishment from:",
+  "options": {
+   "A": "Air",
+   "B": "Iris",
+   "C": "Vitreous",
+   "D": "Perilimbal capillaries",
+   "E": "Aqueous humour"
+  },
+  "answer": "E",
+  "explanation": "The adult lens is avascular and receives glucose and oxygen by diffusion from the aqueous humour.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01419"
+  ],
+  "stem": "Regarding the retina, which statement is correct?",
+  "options": {
+   "A": "It is thickest at the ora serrata",
+   "B": "Its outer third is avascular",
+   "C": "Amacrine cell bodies are located in the outer nuclear layer",
+   "D": "It is separated from the choroid only by the internal limiting membrane",
+   "E": "The ganglion cells extend from the internal to the external limiting membrane"
+  },
+  "answer": "B",
+  "explanation": "The outer retina (photoreceptors and outer nuclear layer) contains no retinal vessels and is nourished by the choriocapillaris. The retina is thinnest at the ora serrata and foveola, amacrine cells lie in the inner nuclear layer, and Bruch's membrane separates it from the choroid.",
+  "key_note": "Option A reworded by reviewer because as printed (thinnest at the ora serrata) it was also true (Jatoi).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00544",
+   "C00573"
+  ],
+  "stem": "The macula is primarily responsible for:",
+  "options": {
+   "A": "Peripheral vision",
+   "B": "Night vision",
+   "C": "Central, detailed vision with high visual acuity",
+   "D": "Motion detection",
+   "E": "Dark adaptation"
+  },
+  "answer": "C",
+  "explanation": "The macula, and especially the fovea with its dense cones, gives sharp central and colour vision. Night vision and peripheral motion detection are rod functions.",
+  "key_note": "Option E added by reviewer; the source paper had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00634"
+  ],
+  "stem": "What is the most sensitive and visually important part of the retina called?",
+  "options": {
+   "A": "Temporal retina",
+   "B": "Nasal retina",
+   "C": "Optic disc",
+   "D": "Macula",
+   "E": "Fovea"
+  },
+  "answer": "E",
+  "explanation": "The fovea centralis at the centre of the macula has tightly packed cones, each with its own ganglion cell, and gives the highest visual acuity (Jatoi).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01424"
+  ],
+  "stem": "Which part of the retina contains cones but no rods?",
+  "options": {
+   "A": "Fovea centralis",
+   "B": "Macula lutea outside the fovea",
+   "C": "Optic disc",
+   "D": "Peripheral retina",
+   "E": "None of the above"
+  },
+  "answer": "A",
+  "explanation": "The foveola contains only cones, giving maximal acuity; rod density peaks about 20 degrees from fixation. The optic disc has no photoreceptors of either type (the blind spot).",
+  "key_note": "Stem reworded by reviewer from 'rods are absent at', because the optic disc also lacks rods.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01361"
+  ],
+  "stem": "What is the main function of the rods of the retina?",
+  "options": {
+   "A": "Stereopsis",
+   "B": "Colour vision",
+   "C": "Night vision",
+   "D": "Accommodation",
+   "E": "Fusion"
+  },
+  "answer": "C",
+  "explanation": "Rods contain rhodopsin and are very sensitive to dim light, providing scotopic (night) vision; cones serve colour and fine detail.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00637"
+  ],
+  "stem": "The normal pinkish-orange colour of the fundus is due to which structure?",
+  "options": {
+   "A": "Bruch's membrane",
+   "B": "Photoreceptor layer",
+   "C": "Choriocapillaris",
+   "D": "Retinal capillaries",
+   "E": "Pigment epithelium"
+  },
+  "answer": "C",
+  "explanation": "The fundus glow comes from blood in the choroidal circulation, chiefly the choriocapillaris, seen through the transparent retina and modified by RPE pigment.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00639"
+  ],
+  "stem": "What is the anterior-most part of the retina, where it meets the ciliary epithelium, called?",
+  "options": {
+   "A": "Oral bays",
+   "B": "Schwalbe's line",
+   "C": "Pars plana",
+   "D": "Pars plicata",
+   "E": "Ora serrata"
+  },
+  "answer": "E",
+  "explanation": "The sensory retina ends anteriorly at the scalloped ora serrata, where it becomes continuous with the non-pigmented epithelium of the pars plana.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00826"
+  ],
+  "stem": "Regarding Bruch's membrane, which statement is correct?",
+  "options": {
+   "A": "Its innermost layer is the basement membrane of the retinal pigment epithelium",
+   "B": "It terminates at the anterior border of the choroid",
+   "C": "It is separated from the choroid by the suprachoroidal space",
+   "D": "It is continuous with the internal non-pigmented layer of the ciliary body",
+   "E": "It has a central collagenous layer"
+  },
+  "answer": "A",
+  "explanation": "Bruch's membrane has five layers: RPE basement membrane, inner collagenous, central elastic, outer collagenous and choriocapillaris basement membrane. It continues forward under the pigmented ciliary epithelium, and the suprachoroidal space lies between choroid and sclera.",
+  "key_note": "Option A wording clarified by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00825"
+  ],
+  "stem": "Regarding the meibomian glands, which statement is correct?",
+  "options": {
+   "A": "They are sudoriferous glands",
+   "B": "They communicate with the eyelash follicles",
+   "C": "They open anterior to the grey line",
+   "D": "They contribute secretions to the deepest layer of the tear film",
+   "E": "They number approximately 25 in each eyelid"
+  },
+  "answer": "E",
+  "explanation": "There are about 25 to 30 meibomian glands in the upper lid and fewer in the lower lid. They are modified sebaceous glands opening behind the grey line and form the superficial lipid layer of the tear film; the glands of Zeis open into lash follicles.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00739"
+  ],
+  "stem": "The diameter of the optic disc is about:",
+  "options": {
+   "A": "1 mm",
+   "B": "3 mm",
+   "C": "1.5 mm",
+   "D": "2.8 mm",
+   "E": "4.5 mm"
+  },
+  "answer": "C",
+  "explanation": "The optic disc is a pink, roughly circular area about 1.5 mm across, so it is used as the unit (disc diameter) for measuring fundus lesions (Jatoi).",
+  "key_note": "One paper had conflicting marks, with an asterisk on B (3 mm); correct is C, 1.5 mm (Jatoi).",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00504"
+  ],
+  "stem": "The blind spot corresponds to the:",
+  "options": {
+   "A": "Fovea centralis",
+   "B": "Optic disc",
+   "C": "Macula",
+   "D": "Equatorial region",
+   "E": "Ora serrata"
+  },
+  "answer": "B",
+  "explanation": "The optic disc has no photoreceptors, so it produces the physiological blind spot about 15 degrees temporal to fixation in the visual field.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00483"
+  ],
+  "stem": "Myelin sheaths of optic nerve fibres are normally present behind (proximal to) the:",
+  "options": {
+   "A": "Optic disc",
+   "B": "Lamina cribrosa",
+   "C": "Optic chiasm",
+   "D": "Lateral geniculate body",
+   "E": "Vitreous"
+  },
+  "answer": "B",
+  "explanation": "Retinal nerve fibres are unmyelinated, which keeps the retina transparent; myelination starts as the fibres pass through the lamina cribrosa. Myelin anterior to it shows as myelinated nerve fibres.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00819"
+  ],
+  "stem": "Regarding each optic nerve, which statement is correct?",
+  "options": {
+   "A": "It contains about 120 million nerve fibres",
+   "B": "50% of its fibres come from the macular region of the retina",
+   "C": "Myelination is virtually complete at birth",
+   "D": "Pial vessels are the major blood supply throughout most of its course",
+   "E": "Its fibres are axons of the retinal bipolar cells"
+  },
+  "answer": "D",
+  "explanation": "Apart from the region of the disc and the anterior orbital part supplied by the circle of Zinn and central retinal artery, the optic nerve is supplied by the pial plexus. It carries about 1.2 million ganglion cell axons, and myelination continues after birth.",
+  "key_note": "Option A reworded by reviewer because as printed (1 million fibres) it was approximately true.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01140"
+  ],
+  "stem": "The dural sheath of the optic nerve is continuous with which layer of the eyeball?",
+  "options": {
+   "A": "Conjunctiva",
+   "B": "Episclera",
+   "C": "Sclera",
+   "D": "Choroid",
+   "E": "Retina"
+  },
+  "answer": "C",
+  "explanation": "The dura covering the optic nerve blends with the outer layers of the sclera at the back of the globe, while the arachnoid and pia end near the lamina cribrosa.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01415"
+  ],
+  "stem": "The optic nerve is composed of nerve fibres originating from which cells of the retina?",
+  "options": {
+   "A": "Rods and cones",
+   "B": "Bipolar cells",
+   "C": "Ganglion cells",
+   "D": "Amacrine cells",
+   "E": "Astrocytes"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The axons of retinal ganglion cells form the nerve fibre layer and converge at the disc to form the optic nerve. Rods and cones are first order and bipolar cells second order neurons.",
+  "key_note": "Source listed bipolar cells twice; one duplicate replaced with amacrine cells by reviewer.",
+  "figure": ""
+ }
+]

@@ -34,6 +34,18 @@ small{display:block;color:var(--mute);font-size:13px;margin-top:20px}
 <script>
 // EDIT THIS LIST when adding a subject. Each link is relative to the site root.
 const SUBJECTS = [
+{name: "ENT", links: [
+  {href: "ent/quiz.html", title: "MCQ Practice", desc: "1,309 MCQs with answers and explanations"},
+  {href: "ent/flashcards.html", title: "Flashcards", desc: "1,049 tap-to-flip cards"}
+]},
+{name: "Ophthalmology", links: [
+  {href: "eye/quiz.html", title: "MCQ Practice", desc: "1,378 MCQs with answers and explanations"},
+  {href: "eye/flashcards.html", title: "Flashcards", desc: "944 tap-to-flip cards"}
+]},
+{name: "Community Medicine", links: [
+  {href: "cmed/quiz.html", title: "MCQ Practice", desc: "1,341 MCQs with answers and explanations"},
+  {href: "cmed/flashcards.html", title: "Flashcards", desc: "1,107 tap-to-flip cards"}
+]},
 ];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 document.getElementById('list').innerHTML=SUBJECTS.map(s=>`<h2>${esc(s.name)}</h2>`+s.links.map(l=>`<a class="btn" href="${esc(l.href)}"><b>${esc(l.title)}</b><span>${esc(l.desc)}</span></a>`).join('')).join('');

@@ -1,0 +1,218 @@
+[
+ {
+  "id": "33-f1",
+  "f": "Which arteries form Kiesselbach's plexus (Little's area)?",
+  "a": "Anterior ethmoidal, septal branch of superior labial, septal branch of sphenopalatine and greater palatine arteries.",
+  "w": "They anastomose on the anteroinferior septum.",
+  "h": "GASS: Greater palatine, Anterior ethmoidal, Sphenopalatine, Superior labial.",
+  "x": "Posterior ethmoidal, lesser palatine, ascending palatine, infraorbital and inferior labial arteries do not take part.",
+  "r": "Dhingra 6th ed, pdf p.191",
+  "covers": [
+   "33-1",
+   "33-2",
+   "33-3",
+   "33-4"
+  ]
+ },
+ {
+  "id": "33-f2",
+  "f": "Where is Kiesselbach's plexus located?",
+  "a": "On the anteroinferior part of the nasal septum.",
+  "w": "It is exposed to dry air and finger trauma. Woodruff's plexus lies below the posterior end of the inferior turbinate.",
+  "r": "Dhingra 6th ed, pdf p.191",
+  "covers": [
+   "33-5"
+  ]
+ },
+ {
+  "id": "33-f3",
+  "f": "What is the commonest site of epistaxis, and what proportion arises there?",
+  "a": "Little's area on the anteroinferior septum, about 90%.",
+  "w": "Children and young adults bleed almost entirely from here.",
+  "r": "Dhingra 6th ed, pdf p.192",
+  "covers": [
+   "33-6",
+   "33-7"
+  ]
+ },
+ {
+  "id": "33-f4",
+  "f": "Which artery is the main source of posterior epistaxis?",
+  "a": "Sphenopalatine artery (from the maxillary artery, entering via the sphenopalatine foramen).",
+  "w": "It supplies most of the posterior nasal cavity and is the target of endoscopic ligation.",
+  "x": "Posterior ethmoidal artery comes from the ophthalmic (internal carotid) system.",
+  "r": "Dhingra 6th ed, pdf p.192",
+  "covers": [
+   "33-8"
+  ]
+ },
+ {
+  "id": "33-f5",
+  "f": "What is the commonest category of cause of epistaxis?",
+  "a": "Idiopathic (no cause found).",
+  "w": "When a cause is found it is trauma in the young and hypertension or arteriosclerosis in the old.",
+  "r": "",
+  "covers": [
+   "33-9",
+   "33-12"
+  ]
+ },
+ {
+  "id": "33-f6",
+  "f": "What is the commonest cause of epistaxis in children?",
+  "a": "Fingernail trauma (nose picking).",
+  "w": "It damages the exposed vessels of Little's area.",
+  "r": "Dhingra 6th ed, pdf p.191",
+  "covers": [
+   "33-10"
+  ]
+ },
+ {
+  "id": "33-f7",
+  "f": "What is the commonest cause of epistaxis in the elderly?",
+  "a": "Hypertension (high blood pressure).",
+  "w": "Posterior bleeding after 40 years is typically spontaneous with hypertension or arteriosclerosis.",
+  "r": "Dhingra 6th ed, pdf p.193",
+  "covers": [
+   "33-11"
+  ]
+ },
+ {
+  "id": "33-f8",
+  "f": "A young patient with recurrent nosebleeds, telangiectasias on the tongue and a family history has which disease?",
+  "a": "Hereditary haemorrhagic telangiectasia (Osler-Weber-Rendu), autosomal dominant.",
+  "w": "Thin-walled telangiectasias of nasal mucosa, lips and tongue bleed repeatedly.",
+  "r": "",
+  "covers": [
+   "33-13"
+  ]
+ },
+ {
+  "id": "33-f9",
+  "f": "Which test best explains epistaxis in dengue fever?",
+  "a": "Complete blood count with platelet count.",
+  "w": "Bleeding in dengue is mainly from thrombocytopenia.",
+  "r": "",
+  "covers": [
+   "33-14"
+  ]
+ },
+ {
+  "id": "33-f10",
+  "f": "A patient on warfarin has epistaxis. Which listed test best checks coagulation?",
+  "a": "APTT (the true test for warfarin is PT/INR).",
+  "w": "Warfarin affects factors II, VII, IX and X. Bleeding time, platelet count and Hess test assess platelets and capillaries.",
+  "c": "Question is flawed: PT/INR is the proper warfarin test but was not offered, so APTT is the keyed answer.",
+  "r": "",
+  "covers": [
+   "33-15"
+  ]
+ },
+ {
+  "id": "33-f11",
+  "f": "In a patient with heavy nasal bleeding and breathlessness after trauma, what is done first?",
+  "a": "Secure the airway.",
+  "w": "Resuscitation follows ABC; aspiration and airway loss come before local bleeding control.",
+  "r": "",
+  "covers": [
+   "33-16"
+  ]
+ },
+ {
+  "id": "33-f12",
+  "f": "What is the first aid for epistaxis in a child?",
+  "a": "Sit upright, lean forward, pinch the soft part of the nose for about 5 minutes, with cold compresses.",
+  "w": "Pinching compresses Little's area; leaning forward (Trotter's position) prevents swallowing or aspiration of blood.",
+  "x": "Pressing on the bony bridge or tilting the head back does not help.",
+  "r": "Dhingra 6th ed, pdf p.194",
+  "covers": [
+   "33-17",
+   "33-18",
+   "33-19"
+  ]
+ },
+ {
+  "id": "33-f13",
+  "f": "What is the treatment for a single visible bleeding point at Little's area?",
+  "a": "Chemical cautery with silver nitrate after topical anaesthesia.",
+  "w": "It is cheap and available in every ENT clinic. Packing is for profuse active bleeding.",
+  "r": "Dhingra 6th ed, pdf p.194",
+  "covers": [
+   "33-20",
+   "33-21",
+   "33-22"
+  ]
+ },
+ {
+  "id": "33-f14",
+  "f": "Which material is used for anterior nasal packing?",
+  "a": "Ribbon gauze (about 1 m) soaked in liquid paraffin, BIPP or antibiotic ointment, layered floor to roof.",
+  "w": "Loose cotton fragments and is hard to remove.",
+  "r": "Dhingra 6th ed, pdf p.194",
+  "covers": [
+   "33-23"
+  ]
+ },
+ {
+  "id": "33-f15",
+  "f": "Which is NOT a complication of nasal packing: sinusitis, toxic shock syndrome or septal haematoma?",
+  "a": "Septal haematoma.",
+  "w": "Septal haematoma follows trauma or septal surgery; prolonged packing causes sinusitis and toxic shock.",
+  "r": "",
+  "covers": [
+   "33-24"
+  ]
+ },
+ {
+  "id": "33-f16",
+  "f": "When are anterior nasal packs usually removed?",
+  "a": "After 24 to 48 hours.",
+  "w": "Longer retention risks sinusitis and toxic shock syndrome; antibiotics cover longer packing.",
+  "r": "Dhingra 6th ed, pdf p.194",
+  "covers": [
+   "33-25"
+  ]
+ },
+ {
+  "id": "33-f17",
+  "f": "How is posterior epistaxis in an elderly hypertensive first managed?",
+  "a": "Anterior plus posterior nasal packing (or Foley catheter) with admission.",
+  "w": "Arterial ligation is reserved for failure of packing.",
+  "r": "Dhingra 6th ed, pdf p.194",
+  "covers": [
+   "33-26"
+  ]
+ },
+ {
+  "id": "33-f18",
+  "f": "Posterior nasal packing is NOT indicated in which condition?",
+  "a": "Antrochoanal polyp.",
+  "w": "Posterior packs help after adenoidectomy bleeding, angiofibroma excision and uncontrolled posterior bleeding.",
+  "r": "",
+  "covers": [
+   "33-27"
+  ]
+ },
+ {
+  "id": "33-f19",
+  "f": "Which organism causes toxic shock syndrome after nasal packing?",
+  "a": "Staphylococcus aureus (TSST-1 producing).",
+  "w": "Fever, hypotension and confusion follow retained packs; systemic antibiotics are given if packs stay longer than 24 to 48 hours.",
+  "r": "",
+  "covers": [
+   "33-28",
+   "33-29"
+  ]
+ },
+ {
+  "id": "33-f20",
+  "f": "How is epistaxis on intravenous heparin managed?",
+  "a": "Stop heparin and give protamine sulphate.",
+  "w": "Protamine neutralises heparin; vitamin K and fresh frozen plasma reverse warfarin.",
+  "x": "Do not give vitamin K for heparin.",
+  "r": "",
+  "covers": [
+   "33-30"
+  ]
+ }
+]

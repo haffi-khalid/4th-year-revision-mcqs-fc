@@ -1,0 +1,160 @@
+[
+ {
+  "id": "23-f1",
+  "f": "What is the ocular effect of atropine and other cycloplegics?",
+  "a": "Mydriasis and cycloplegia (paralysis of accommodation).",
+  "w": "They block muscarinic receptors of sphincter pupillae and ciliary muscle. They can raise IOP in narrow angles.",
+  "r": "",
+  "covers": [
+   "23-1",
+   "23-21"
+  ]
+ },
+ {
+  "id": "23-f2",
+  "f": "Which mydriatic has no cycloplegic action?",
+  "a": "Phenylephrine.",
+  "w": "It is an alpha-1 agonist acting on the dilator pupillae, not the ciliary muscle.",
+  "r": "",
+  "covers": [
+   "23-2"
+  ]
+ },
+ {
+  "id": "23-f3",
+  "f": "Which mydriatic-cycloplegic is longest acting?",
+  "a": "Atropine (7 to 14 days).",
+  "w": "Cyclopentolate lasts about 24 hours and tropicamide 4 to 6 hours.",
+  "r": "",
+  "covers": [
+   "23-3",
+   "23-4"
+  ]
+ },
+ {
+  "id": "23-f4",
+  "f": "Which mydriatic is short acting and used for fundus examination and cataract surgery?",
+  "a": "Tropicamide.",
+  "w": "Onset in 20 to 30 minutes, lasts 4 to 6 hours, often combined with phenylephrine.",
+  "x": "Choosing atropine for routine dilation.",
+  "r": "",
+  "covers": [
+   "23-5",
+   "23-6",
+   "23-7"
+  ]
+ },
+ {
+  "id": "23-f5",
+  "f": "Which drug is used for cycloplegic refraction in a school-age child?",
+  "a": "Cyclopentolate 1%.",
+  "w": "It acts within an hour. Atropine is kept for young children with high hypermetropia or accommodative esotropia.",
+  "r": "",
+  "covers": [
+   "23-8"
+  ]
+ },
+ {
+  "id": "23-f6",
+  "f": "Which drop is a topical anaesthetic?",
+  "a": "Proparacaine (Alcaine) 0.5%.",
+  "w": "Diclofenac is an NSAID and timolol a beta blocker.",
+  "r": "",
+  "covers": [
+   "23-9"
+  ]
+ },
+ {
+  "id": "23-f7",
+  "f": "Are topical anaesthetics used to treat corneal ulcer?",
+  "a": "No, never.",
+  "w": "Repeated use delays epithelial healing and causes toxic keratopathy.",
+  "r": "",
+  "covers": [
+   "23-10"
+  ]
+ },
+ {
+  "id": "23-f8",
+  "f": "What is ciprofloxacin and how does it act?",
+  "a": "A fluoroquinolone antibiotic inhibiting DNA gyrase.",
+  "w": "Penicillins, cephalosporins, vancomycin and bacitracin inhibit cell wall synthesis instead.",
+  "x": "Calling it a cell wall inhibitor.",
+  "r": "",
+  "covers": [
+   "23-11",
+   "23-12"
+  ]
+ },
+ {
+  "id": "23-f9",
+  "f": "Which is NOT a route of ocular steroid administration?",
+  "a": "Sublingual.",
+  "w": "Routes: drops, ointment, periocular and intravitreal injection, oral and intravenous.",
+  "r": "",
+  "covers": [
+   "23-13"
+  ]
+ },
+ {
+  "id": "23-f10",
+  "f": "Topical steroids are contraindicated in which corneal ulcer?",
+  "a": "Dendritic (herpes simplex) ulcer.",
+  "w": "They enhance viral replication and can cause a geographic ulcer or perforation.",
+  "r": "",
+  "covers": [
+   "23-14"
+  ]
+ },
+ {
+  "id": "23-f11",
+  "f": "What is the commonest side effect of topical steroids?",
+  "a": "Raised intraocular pressure.",
+  "w": "Steroid responders have reduced trabecular outflow, so IOP must be monitored.",
+  "r": "",
+  "covers": [
+   "23-15"
+  ]
+ },
+ {
+  "id": "23-f12",
+  "f": "Which cataract does long-term steroid use cause?",
+  "a": "Posterior subcapsular cataract.",
+  "w": "It lies on the visual axis, causing glare in bright light and a dim red reflex.",
+  "r": "Jatoi, pdf p.313",
+  "covers": [
+   "23-16",
+   "23-17"
+  ]
+ },
+ {
+  "id": "23-f13",
+  "f": "Which drug causes bilateral visual loss with poor colour vision and a normal fundus?",
+  "a": "Ethambutol (toxic optic neuropathy).",
+  "w": "Colour vision loss is an early sign, so patients on it need monitoring.",
+  "r": "Jatoi, pdf p.313",
+  "covers": [
+   "23-18"
+  ]
+ },
+ {
+  "id": "23-f14",
+  "f": "Which drug can worsen myasthenia gravis?",
+  "a": "Gentamicin (aminoglycosides).",
+  "w": "They impair neuromuscular transmission and can precipitate a crisis.",
+  "r": "",
+  "covers": [
+   "23-19"
+  ]
+ },
+ {
+  "id": "23-f15",
+  "f": "Can eye drops cause systemic adverse effects?",
+  "a": "Yes.",
+  "w": "Drops drain via the nasolacrimal duct and are absorbed; timolol can cause bronchospasm or bradycardia.",
+  "r": "",
+  "covers": [
+   "23-20"
+  ]
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "17-f1",
+  "f": "What field defect follows a midline (sagittal) lesion of the optic chiasma?",
+  "a": "Bitemporal hemianopia",
+  "w": "The crossing nasal retinal fibres serve the temporal fields.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.252",
+  "covers": [
+   "17-1"
+  ]
+ },
+ {
+  "id": "17-f2",
+  "f": "What is the commonest cause of bitemporal hemianopia?",
+  "a": "Pituitary adenoma (for example a prolactinoma), compressing the chiasm from below.",
+  "w": "The tumour compresses the chiasm from below. Others are craniopharyngioma and suprasellar meningioma.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.252",
+  "covers": [
+   "17-2",
+   "17-3"
+  ]
+ },
+ {
+  "id": "17-f3",
+  "f": "In a pituitary tumour, which part of the field is lost first?",
+  "a": "Upper temporal quadrants",
+  "w": "Pressure from below first damages the inferonasal crossing fibres.",
+  "h": "",
+  "x": "Bitemporal hemianopia is not always present.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "17-4"
+  ]
+ },
+ {
+  "id": "17-f4",
+  "f": "What defect follows a left optic tract lesion?",
+  "a": "Right homonymous hemianopia (usually incongruous)",
+  "w": "The left tract carries left temporal and right nasal fibres, serving the right field. A right tract lesion gives a left defect.",
+  "h": "",
+  "x": "Macular sparing is typical of occipital, not tract, lesions.",
+  "c": "",
+  "r": "Jatoi, pdf p.252",
+  "covers": [
+   "17-5",
+   "17-6"
+  ]
+ },
+ {
+  "id": "17-f5",
+  "f": "Which lesion gives homonymous hemianopia together with RAPD?",
+  "a": "Optic tract",
+  "w": "Pupil fibres leave the tract before the lateral geniculate body, so the RAPD is in the contralateral eye.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.252",
+  "covers": [
+   "17-7"
+  ]
+ },
+ {
+  "id": "17-f6",
+  "f": "Homonymous hemianopia with macular sparing and no RAPD localises to where?",
+  "a": "Occipital lobe",
+  "w": "PCA occlusion causes a congruous hemianopia and the macula is spared because of dual blood supply.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.252",
+  "covers": [
+   "17-8",
+   "17-12"
+  ]
+ },
+ {
+  "id": "17-f7",
+  "f": "Which artery occlusion causes right homonymous hemianopia?",
+  "a": "Left posterior cerebral artery",
+  "w": "It infarcts the left occipital cortex, which serves the right half field of both eyes.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.252",
+  "covers": [
+   "17-10"
+  ]
+ },
+ {
+  "id": "17-f8",
+  "f": "What field defect follows a left parietal lobe lesion?",
+  "a": "Right inferior homonymous quadrantanopia",
+  "w": "Superior optic radiation fibres serve the inferior field (pie in the floor).",
+  "h": "",
+  "x": "Temporal lobe lesions give pie in the sky.",
+  "c": "",
+  "r": "Jatoi, pdf p.252",
+  "covers": [
+   "17-11"
+  ]
+ },
+ {
+  "id": "17-f9",
+  "f": "Why does an arcuate (Bjerrum) scotoma with nasal step occur in glaucoma?",
+  "a": "Loss of retinal ganglion cells",
+  "w": "Defects follow the arcuate pattern of the retinal nerve fibre layer.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "17-13"
+  ]
+ },
+ {
+  "id": "17-f10",
+  "f": "Which field defect follows a right hemisphere (posterior circulation) ischaemic stroke?",
+  "a": "Left homonymous hemianopia.",
+  "w": "Any lesion behind the chiasm gives a contralateral homonymous defect; occipital infarcts from posterior cerebral artery occlusion are typical.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Jatoi, pdf p.252",
+  "covers": [
+   "17-9"
+  ]
+ }
+]

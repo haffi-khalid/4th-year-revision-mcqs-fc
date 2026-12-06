@@ -1,0 +1,436 @@
+[
+ {
+  "id": "27-f1",
+  "f": "Sneezing, watery nasal discharge, fever and body ache for 2 days: which organism (Pseudomonas, adenovirus, HIV, E. coli, Aspergillus) is most likely?",
+  "a": "Adenovirus (a virus; rhinovirus is the other classic cause)",
+  "w": "The common cold is a droplet-spread viral infection. Bacteria invade only secondarily and turn the discharge mucopurulent.",
+  "x": "Pseudomonas, E. coli and Aspergillus are not primary causes.",
+  "r": "Dhingra 6th ed, pdf p.167",
+  "covers": [
+   "27-1"
+  ]
+ },
+ {
+  "id": "27-f2",
+  "f": "Which paranasal sinus infection is the classic complication of the common cold?",
+  "a": "Maxillary sinusitis",
+  "w": "Secondary bacterial infection spreads from the nose to the sinuses; otitis media, pharyngitis and chest infection can also follow.",
+  "x": "Quinsy, facial palsy and inverted papilloma are not complications.",
+  "r": "Dhingra 6th ed, pdf p.167",
+  "covers": [
+   "27-2"
+  ]
+ },
+ {
+  "id": "27-f3",
+  "f": "Which treatment has no role in the common cold?",
+  "a": "Steroid nasal spray",
+  "w": "The cold is self-limiting and is treated symptomatically with rest, fluids, analgesics, steam and decongestants.",
+  "r": "Dhingra 6th ed, pdf p.167",
+  "covers": [
+   "27-3"
+  ]
+ },
+ {
+  "id": "27-f4",
+  "f": "Which virus is the textbook cause of persistent cacosmia (parosmia) weeks after a flu-like illness?",
+  "a": "Influenza virus (post-influenzal olfactory neuritis)",
+  "w": "Misdirected regeneration of olfactory fibres gives perverted smell with disgusting odours.",
+  "x": "Coronavirus also causes post-viral parosmia, but the keyed and textbook answer is influenza (post-influenzal neuritis).",
+  "r": "Dhingra 6th ed, pdf p.157",
+  "covers": [
+   "27-4"
+  ]
+ },
+ {
+  "id": "27-f5",
+  "f": "Which disease is an IgE-mediated hypersensitivity of the nasal mucosa to airborne allergens, investigated by skin prick testing?",
+  "a": "Allergic rhinitis",
+  "w": "It is a type I hypersensitivity of the nasal mucosa. Skin prick tests demonstrate the allergen; in vasomotor rhinitis all allergy tests are negative.",
+  "x": "Vasomotor rhinitis looks similar but is non-allergic.",
+  "r": "Dhingra 6th ed, pdf p.183",
+  "covers": [
+   "27-5",
+   "27-19"
+  ]
+ },
+ {
+  "id": "27-f6",
+  "f": "What type of hypersensitivity reaction underlies allergic rhinitis?",
+  "a": "Type I (IgE-mediated, immediate)",
+  "w": "Allergen bridges IgE fixed on mast cells, which degranulate and release histamine and other mediators.",
+  "h": "Type ONE = IgE, immediate.",
+  "x": "It is not type II.",
+  "r": "",
+  "covers": [
+   "27-6",
+   "27-10"
+  ]
+ },
+ {
+  "id": "27-f7",
+  "f": "On which cells is allergen-specific IgE fixed in allergic rhinitis, and which cell has the major role?",
+  "a": "Mast cells (and blood basophils)",
+  "w": "On re-exposure the allergen cross-links the IgE and the mast cell degranulates, releasing histamine, leukotrienes and prostaglandins. Eosinophils (not neutrophils) are seen on nasal smear.",
+  "r": "Dhingra 6th ed, pdf p.182",
+  "covers": [
+   "27-7",
+   "27-8"
+  ]
+ },
+ {
+  "id": "27-f8",
+  "f": "Which drug class has a definite role in managing allergic rhinitis?",
+  "a": "Local (intranasal) corticosteroids",
+  "w": "Topical nasal steroids are among the most effective drugs. The disease is IgE mediated, often coexists with asthma, and the discharge is watery not purulent.",
+  "r": "Dhingra 6th ed, pdf p.183",
+  "covers": [
+   "27-9"
+  ]
+ },
+ {
+  "id": "27-f9",
+  "f": "Commonest cause of perennial allergic rhinitis?",
+  "a": "House dust mite",
+  "w": "Year-round allergens (dust mite, then animal dander, moulds, cockroach) cause perennial disease; pollens cause the seasonal form.",
+  "x": "Pollen is seasonal, not perennial.",
+  "r": "",
+  "covers": [
+   "27-11"
+  ]
+ },
+ {
+  "id": "27-f10",
+  "f": "Itchy nose and eyes with sneezing only in February to April, normal examination: diagnosis?",
+  "a": "Seasonal allergic rhinitis (hay fever)",
+  "w": "Symptoms limited to the pollen season point to seasonal allergy; perennial disease persists all year.",
+  "r": "",
+  "covers": [
+   "27-12"
+  ]
+ },
+ {
+  "id": "27-f11",
+  "f": "Earliest and cardinal symptom of seasonal allergic rhinitis?",
+  "a": "Paroxysmal sneezing (often 10 to 20 at a time)",
+  "w": "Sneezing is followed by watery discharge, obstruction and itching.",
+  "r": "Dhingra 6th ed, pdf p.182",
+  "covers": [
+   "27-13"
+  ]
+ },
+ {
+  "id": "27-f12",
+  "f": "Sneezing, rhinorrhoea, itching of nose, throat and eyes, occasional wheeze and a family history: diagnosis?",
+  "a": "Allergic rhinitis",
+  "w": "Itching, associated asthma and a family history of atopy are typical. Vasomotor rhinitis lacks itching and atopy.",
+  "r": "",
+  "covers": [
+   "27-14"
+  ]
+ },
+ {
+  "id": "27-f13",
+  "f": "What does the nasal mucosa look like in allergic rhinitis?",
+  "a": "Pale, bluish and swollen (oedematous)",
+  "w": "Turbinates are swollen with watery discharge. Infective rhinitis gives a red, congested mucosa.",
+  "h": "Pale and blue = allergy; red = infection.",
+  "r": "Dhingra 6th ed, pdf p.182",
+  "covers": [
+   "27-15",
+   "27-16"
+  ]
+ },
+ {
+  "id": "27-f14",
+  "f": "Which complaint is NOT part of allergic rhinitis itself?",
+  "a": "Shortness of breath",
+  "w": "Sneezing, rhinorrhoea, blockage and itch are cardinal. Breathlessness means associated asthma.",
+  "r": "",
+  "covers": [
+   "27-17"
+  ]
+ },
+ {
+  "id": "27-f15",
+  "f": "Which nasal lesion is NOT a feature of allergy: ethmoidal polyps or antrochoanal polyp?",
+  "a": "Antrochoanal polyp",
+  "w": "It is a single unilateral polyp from the maxillary sinus. Allergy can be associated with bilateral ethmoidal polyps.",
+  "r": "",
+  "covers": [
+   "27-18"
+  ]
+ },
+ {
+  "id": "27-f16",
+  "f": "First-line investigation to confirm allergic rhinitis and identify the allergen?",
+  "a": "Skin prick test",
+  "w": "It is the excellent first-line method. RAST is reserved for when skin testing is unsuitable (dermatographism, patient on antihistamines).",
+  "x": "Exam key here is skin prick, not RAST.",
+  "r": "Dhingra 6th ed, pdf p.183",
+  "covers": [
+   "27-20"
+  ]
+ },
+ {
+  "id": "27-f17",
+  "f": "Which test measures allergen-specific IgE in the serum?",
+  "a": "RAST (radioallergosorbent test)",
+  "w": "It is an in vitro test. RIST measures total IgE; skin tests show the skin reaction rather than measuring antibody.",
+  "h": "RAST = specific, RIST = total.",
+  "r": "Dhingra 6th ed, pdf p.183",
+  "covers": [
+   "27-21"
+  ]
+ },
+ {
+  "id": "27-f18",
+  "f": "Best line of treatment in allergic rhinitis?",
+  "a": "Allergen avoidance",
+  "w": "It is the first and best measure and works best when a single allergen is responsible.",
+  "r": "Dhingra 6th ed, pdf p.183",
+  "covers": [
+   "27-22"
+  ]
+ },
+ {
+  "id": "27-f19",
+  "f": "Most effective house dust mite avoidance measure?",
+  "a": "Plastic (impermeable) covers for mattress and pillows",
+  "w": "Encasing bedding blocks mite allergen. Dry dusting spreads allergen into the air.",
+  "x": "Dry dusting makes it worse.",
+  "r": "Dhingra 6th ed, pdf p.183",
+  "covers": [
+   "27-23"
+  ]
+ },
+ {
+  "id": "27-f20",
+  "f": "Drug of choice for allergic rhinitis in a patient who must not be sedated at work?",
+  "a": "Intranasal corticosteroid spray",
+  "w": "It is the most effective first-line monotherapy for moderate to severe disease and does not sedate. First-generation antihistamines sedate and decongestants cause rebound.",
+  "r": "Dhingra 6th ed, pdf p.184",
+  "covers": [
+   "27-24"
+  ]
+ },
+ {
+  "id": "27-f21",
+  "f": "Best treatment for a patient severely troubled by allergic rhinitis?",
+  "a": "Oral non-sedating antihistamine plus intranasal corticosteroid",
+  "w": "Combination therapy is recommended for severe symptoms. Topical decongestants give brief relief and cause rebound congestion.",
+  "r": "Dhingra 6th ed, pdf p.184",
+  "covers": [
+   "27-25"
+  ]
+ },
+ {
+  "id": "27-f22",
+  "f": "How are mast cell stabilisers such as sodium cromoglycate used in rhinitis?",
+  "a": "As prophylaxis (started before allergen exposure, e.g. seasonal rhinitis)",
+  "w": "They prevent mast cell degranulation, so they do not work once the reaction has started. They are not the main treatment.",
+  "x": "Not 'all of the above'; they are not the main line.",
+  "r": "Dhingra 6th ed, pdf p.183",
+  "covers": [
+   "27-26"
+  ]
+ },
+ {
+  "id": "27-f23",
+  "f": "Topical ipratropium bromide nasal spray is used for which rhinitis?",
+  "a": "Allergic rhinitis (it controls watery rhinorrhoea)",
+  "w": "It blocks parasympathetic secretion. It also helps vasomotor rhinitis, but the exam key is allergic rhinitis.",
+  "x": "Exam key A even though D is also defensible.",
+  "r": "Dhingra 6th ed, pdf p.184",
+  "covers": [
+   "27-27"
+  ]
+ },
+ {
+  "id": "27-f24",
+  "f": "Main problems with immunotherapy (hyposensitisation) in allergic rhinitis?",
+  "a": "Needs exact allergen identification, about 3 years of injections, and risk of anaphylaxis (all of these)",
+  "w": "It is costly and demanding, and systemic reactions can be severe.",
+  "r": "Dhingra 6th ed, pdf p.184",
+  "covers": [
+   "27-28"
+  ]
+ },
+ {
+  "id": "27-f25",
+  "f": "Drug helpful in aspirin-intolerant asthmatic with vasomotor-type rhinitis and sensitivity to strong smells?",
+  "a": "Corticosteroids (topical, short systemic courses)",
+  "w": "They settle the hyper-reactive mucosa and asthma. Aspirin, NSAIDs and beta blockers can provoke bronchospasm.",
+  "r": "",
+  "covers": [
+   "27-29"
+  ]
+ },
+ {
+  "id": "27-f26",
+  "f": "What is vasomotor rhinitis, and how is it subdivided?",
+  "a": "Non-allergic, non-infective rhinitis from autonomic imbalance; eosinophilic (NARES) and non-eosinophilic types",
+  "w": "All allergy tests are negative.",
+  "x": "It is not an allergic process.",
+  "r": "Dhingra 6th ed, pdf p.185",
+  "covers": [
+   "27-30"
+  ]
+ },
+ {
+  "id": "27-f27",
+  "f": "Obstruction and rhinorrhoea triggered by temperature change, congested enlarged turbinates, thin discharge: diagnosis?",
+  "a": "Vasomotor rhinitis",
+  "w": "Non-specific triggers with congested hypertrophic turbinates fit. Allergic rhinitis has pale bluish mucosa and itching.",
+  "r": "Dhingra 6th ed, pdf p.185",
+  "covers": [
+   "27-31"
+  ]
+ },
+ {
+  "id": "27-f28",
+  "f": "Vidian neurectomy is done for which rhinitis?",
+  "a": "Vasomotor rhinitis with intractable rhinorrhoea",
+  "w": "It cuts the parasympathetic secretomotor fibres to the nose when drugs fail.",
+  "r": "Dhingra 6th ed, pdf p.185",
+  "covers": [
+   "27-32"
+  ]
+ },
+ {
+  "id": "27-f29",
+  "f": "Prolonged use of topical decongestant drops or spray causes what?",
+  "a": "Rhinitis medicamentosa",
+  "w": "Rebound vasodilatation on wearing off makes the patient use more and more, until the spray stops working and obstruction becomes persistent.",
+  "r": "Dhingra 6th ed, pdf p.183",
+  "covers": [
+   "27-33",
+   "27-34",
+   "27-35"
+  ]
+ },
+ {
+  "id": "27-f30",
+  "f": "Which drugs should not be used beyond 5 to 7 days because they cause rhinitis medicamentosa?",
+  "a": "Topical alpha-agonist decongestants (xylometazoline, ephedrine drops)",
+  "w": "Rebound congestion and turbinate hypertrophy follow prolonged use. Steroid and saline sprays do not do this.",
+  "x": "Steroid sprays are safe in this respect.",
+  "r": "Dhingra 6th ed, pdf p.183",
+  "covers": [
+   "27-36",
+   "27-37"
+  ]
+ },
+ {
+  "id": "27-f31",
+  "f": "Treatment of rhinitis medicamentosa?",
+  "a": "Stop the decongestant (short steroid course to wean)",
+  "w": "Turbinate reduction is only for persistent hypertrophy.",
+  "r": "Dhingra 6th ed, pdf p.185",
+  "covers": [
+   "27-38"
+  ]
+ },
+ {
+  "id": "27-f32",
+  "f": "Most common complaint in hypertrophic rhinitis?",
+  "a": "Nasal obstruction",
+  "w": "Thickened, fibrosed turbinates, especially the inferior, shrink little with vasoconstrictors.",
+  "r": "Dhingra 6th ed, pdf p.168",
+  "covers": [
+   "27-39"
+  ]
+ },
+ {
+  "id": "27-f33",
+  "f": "Nasal obstruction with congested mucosa and hypertrophied turbinates in a 45-year-old: diagnosis?",
+  "a": "Hypertrophic rhinitis",
+  "w": "It often follows long-standing rhinitis. Allergic rhinitis gives a pale bluish mucosa.",
+  "x": "Vasomotor rhinitis can look similar; exam key is hypertrophic.",
+  "r": "",
+  "covers": [
+   "27-40"
+  ]
+ },
+ {
+  "id": "27-f34",
+  "f": "Young girl with wide nasal cavities full of foul crusts and recurrent epistaxis: diagnosis?",
+  "a": "Atrophic rhinitis",
+  "w": "Primary form starts around puberty, commoner in females. Epistaxis occurs when crusts separate. Foreign body or rhinolith is usually unilateral.",
+  "r": "Dhingra 6th ed, pdf p.169",
+  "covers": [
+   "27-41"
+  ]
+ },
+ {
+  "id": "27-f35",
+  "f": "Which condition has roomy nasal cavities with visible nasopharyngeal wall?",
+  "a": "Ozaena (atrophic rhinitis)",
+  "w": "Turbinates atrophy and bone resorbs, widening the cavity.",
+  "r": "Dhingra 6th ed, pdf p.169",
+  "covers": [
+   "27-42"
+  ]
+ },
+ {
+  "id": "27-f36",
+  "f": "Woman with anosmia, foul smell that makes others avoid her, and nasal surgery long ago: diagnosis?",
+  "a": "Secondary atrophic rhinitis (after excessive nasal surgery)",
+  "w": "The patient herself is anosmic (merciful anosmia) while others notice the foetor.",
+  "h": "Merciful anosmia.",
+  "r": "Dhingra 6th ed, pdf p.169",
+  "covers": [
+   "27-43"
+  ]
+ },
+ {
+  "id": "27-f37",
+  "f": "Primary atrophic rhinitis: which sex is mainly affected and when does it begin?",
+  "a": "Commoner in females, starting around puberty (it does not affect males only)",
+  "w": "Epistaxis, merciful anosmia and foetor are typical.",
+  "r": "Dhingra 6th ed, pdf p.168",
+  "covers": [
+   "27-44"
+  ]
+ },
+ {
+  "id": "27-f38",
+  "f": "Which finding is NOT present in atrophic rhinitis?",
+  "a": "Hypertrophied turbinates",
+  "w": "Turbinates are atrophic, sometimes mere ridges. Obstruction comes from large crusts despite wide cavities.",
+  "r": "Dhingra 6th ed, pdf p.169",
+  "covers": [
+   "27-45"
+  ]
+ },
+ {
+  "id": "27-f39",
+  "f": "Which solution is painted on the nose after crust removal in atrophic rhinitis?",
+  "a": "25% glucose in glycerine",
+  "w": "It inhibits the proteolytic organisms causing the foul smell. Alkaline nasal douching is used first to remove crusts.",
+  "r": "Dhingra 6th ed, pdf p.169",
+  "covers": [
+   "27-46"
+  ]
+ },
+ {
+  "id": "27-f40",
+  "f": "Most relevant surgical management of atrophic rhinitis with wide crusted cavities?",
+  "a": "Young's operation (nostril closure)",
+  "w": "Closing the nostrils lets the mucosa recover and crusting reduce. Turbinate-reducing operations would worsen the wide cavities.",
+  "r": "Dhingra 6th ed, pdf p.169",
+  "covers": [
+   "27-47"
+  ]
+ },
+ {
+  "id": "27-f41",
+  "f": "What does Young's operation involve in atrophic rhinitis?",
+  "a": "Complete closure of both nostrils just inside the vestibule (reopened after 6 months or later)",
+  "w": "The mucosa may revert to normal during closure. Partial closure is the modified Young's operation.",
+  "r": "Dhingra 6th ed, pdf p.169",
+  "covers": [
+   "27-48"
+  ]
+ }
+]

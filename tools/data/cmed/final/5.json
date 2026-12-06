@@ -1,0 +1,1000 @@
+[
+ {
+  "cids": [
+   "C00645"
+  ],
+  "stem": "A group of 4th year students is researching risk factors among patients of coronary heart disease (CHD). Which risk factor has the highest statistical significance with the incidence of CHD?",
+  "options": {
+   "A": "Hypertension",
+   "B": "High serum cholesterol",
+   "C": "Alcoholism",
+   "D": "Decreased physical activity",
+   "E": "Cigarette smoking"
+  },
+  "answer": "B",
+  "explanation": "Elevated serum (plasma) cholesterol is the risk factor with very high statistical significance for CHD incidence; smoking and hypertension are major risk factors too but cholesterol is the classic answer.",
+  "key_note": "Paper key marked E (Cigarette smoking); the reference book lists plasma cholesterol as the risk factor with very high statistical significance for CHD, so B is correct.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00702"
+  ],
+  "stem": "The upper limit of serum cholesterol beyond which there is a definite increased risk of ischaemic heart disease is:",
+  "options": {
+   "A": "150 mg/dl",
+   "B": "175 mg/dl",
+   "C": "200 mg/dl",
+   "D": "225 mg/dl",
+   "E": "250 mg/dl"
+  },
+  "answer": "C",
+  "explanation": "Serum cholesterol should be kept below 200 mg/dl; values above this carry a clearly rising CHD risk.",
+  "key_note": "The reference book quotes a threshold of 220 mg/dl, which is not offered here; 200 mg/dl, the accepted desirable upper limit, is the best available option.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01554"
+  ],
+  "stem": "Which one of the following is NOT a risk factor for coronary heart disease?",
+  "options": {
+   "A": "Oral contraceptives",
+   "B": "Alcohol abuse",
+   "C": "High fibre diet",
+   "D": "Type A personality",
+   "E": "Diabetes"
+  },
+  "answer": "C",
+  "explanation": "A high fibre diet is protective against CHD; oral contraceptives, alcohol abuse, type A personality and diabetes all raise risk.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00139"
+  ],
+  "stem": "Primordial prevention in coronary heart disease involves:",
+  "options": {
+   "A": "Control of blood pressure",
+   "B": "Preserving a healthy lifestyle in children",
+   "C": "Screening high risk persons",
+   "D": "Regular health check-ups",
+   "E": "Laboratory based investigations"
+  },
+  "answer": "B",
+  "explanation": "Primordial prevention stops risk factors from emerging at all, so it targets healthy lifestyles from childhood; BP control and screening are primary and secondary prevention.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00153"
+  ],
+  "stem": "Tertiary prevention in coronary heart disease is:",
+  "options": {
+   "A": "Cessation of smoking",
+   "B": "Dietary modification",
+   "C": "Drug trials",
+   "D": "Identifying high risk people",
+   "E": "Coronary artery bypass grafting"
+  },
+  "answer": "E",
+  "explanation": "Tertiary prevention (disability limitation and rehabilitation) applies after disease is established, such as CABG; stopping smoking and diet change are primary, finding high risk people is secondary.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00389",
+   "C00917",
+   "C01671"
+  ],
+  "stem": "A 10-year-old boy presents with fever, generalised weakness and profuse sweating for one week, with multiple joint pains and arrhythmia. Investigations show raised ESR and CRP and a serum ASO titre of 400 Todd units. What is the most likely diagnosis?",
+  "options": {
+   "A": "Dengue fever",
+   "B": "Hepatitis B",
+   "C": "Malaria",
+   "D": "Rheumatic fever",
+   "E": "Rickets"
+  },
+  "answer": "D",
+  "explanation": "Fever, migratory joint pains and carditis in a school-age child with a raised ASO titre (evidence of recent streptococcal infection) and acute phase reactants indicate acute rheumatic fever.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00566"
+  ],
+  "stem": "The most serious clinical manifestation of rheumatic fever is:",
+  "options": {
+   "A": "Carditis",
+   "B": "Chorea",
+   "C": "Migratory polyarthritis",
+   "D": "Subcutaneous nodules",
+   "E": "Erythema marginatum"
+  },
+  "answer": "A",
+  "explanation": "Carditis is the only manifestation that leaves permanent damage (rheumatic heart disease) and causes death; migratory polyarthritis is the most common but heals completely.",
+  "key_note": "Paper key marked C (Migratory polyarthritis), which is the most common manifestation; the most serious is carditis.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01498"
+  ],
+  "stem": "Which virus has been implicated in the causation of rheumatic fever?",
+  "options": {
+   "A": "E. coli",
+   "B": "Staphylococcus",
+   "C": "Clostridium tetani",
+   "D": "Coxsackie virus",
+   "E": "Clostridium difficile"
+  },
+  "answer": "D",
+  "explanation": "Coxsackie B4 virus has been implicated as a possible co-factor in rheumatic fever; all the other options are bacteria, not viruses.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00703"
+  ],
+  "stem": "The non-modifiable risk factor for rheumatoid arthritis is:",
+  "options": {
+   "A": "Obesity",
+   "B": "Sedentary life",
+   "C": "Smoking",
+   "D": "Family history",
+   "E": "Weight"
+  },
+  "answer": "D",
+  "explanation": "Family history (genetic predisposition) cannot be changed; obesity, inactivity, smoking and weight are modifiable.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01470"
+  ],
+  "stem": "Which of the following is a non-modifiable risk factor for rheumatoid arthritis?",
+  "options": {
+   "A": "Gender",
+   "B": "Weight",
+   "C": "Cholesterol",
+   "D": "Marital age",
+   "E": "Sedentary habits"
+  },
+  "answer": "A",
+  "explanation": "Female gender is a fixed risk factor for rheumatoid arthritis (about three times commoner in women); weight, cholesterol and activity can be modified.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01555"
+  ],
+  "stem": "Which one of the following factors will lead to hypertension?",
+  "options": {
+   "A": "High protein diet",
+   "B": "High sodium intake",
+   "C": "Body mass index of 25",
+   "D": "Hypervitaminosis A",
+   "E": "High HDL"
+  },
+  "answer": "B",
+  "explanation": "High salt (sodium) intake raises blood pressure; high HDL is protective and a BMI of 25 is only at the upper limit of normal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00998"
+  ],
+  "stem": "A 45-year-old hypertensive bank manager is used to a high salt intake. Which type of salt would be less harmful for him?",
+  "options": {
+   "A": "Fluoride",
+   "B": "Potassium",
+   "C": "Chromium",
+   "D": "Manganese",
+   "E": "Zinc"
+  },
+  "answer": "B",
+  "explanation": "Potassium salt substitutes lower blood pressure, while sodium raises it; replacing sodium chloride with potassium chloride is advised for hypertensives.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00521"
+  ],
+  "stem": "An 80 kg, 50-year-old man is found to have a BP of 135/80 mmHg. The most important step in primary prevention of hypertension in him is to:",
+  "options": {
+   "A": "Advise lipid profile",
+   "B": "Reduce weight",
+   "C": "Ensure patient compliance",
+   "D": "Take antihypertensive treatment",
+   "E": "Advise an ECG"
+  },
+  "answer": "B",
+  "explanation": "His BP is in the high normal range, so lifestyle change, especially weight reduction, is the primary preventive step; drugs are not indicated.",
+  "key_note": "Source printed B and E with the same text (Reduce weight); option E replaced by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00148",
+   "C00914",
+   "C01386"
+  ],
+  "stem": "A 35-year-old man who is hypertensive, a smoker and has a family history of diabetes and obesity suddenly becomes unconscious. CT scan shows a haemorrhagic stroke. The main risk factor for stroke in this man is:",
+  "options": {
+   "A": "Hypertension",
+   "B": "Diabetes",
+   "C": "Obesity",
+   "D": "Smoking",
+   "E": "Age"
+  },
+  "answer": "A",
+  "explanation": "Hypertension is the single most important risk factor for both haemorrhagic and ischaemic stroke at any age; diabetes, obesity and smoking contribute less.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00149"
+  ],
+  "stem": "Cancer is regarded as a modern slow epidemic. The most common site of cancer in men and women combined, worldwide, is:",
+  "options": {
+   "A": "Lung",
+   "B": "Stomach",
+   "C": "Colorectal",
+   "D": "Liver",
+   "E": "Oral cavity"
+  },
+  "answer": "A",
+  "explanation": "Lung cancer is the most common cancer worldwide when both sexes are combined and the leading cause of cancer death.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00146"
+  ],
+  "stem": "The most common site of cancer among females worldwide is:",
+  "options": {
+   "A": "Cervix",
+   "B": "Breast",
+   "C": "Oral cavity",
+   "D": "Lung",
+   "E": "Stomach"
+  },
+  "answer": "B",
+  "explanation": "Breast cancer is the commonest cancer in women worldwide; cervical cancer is second in many developing countries.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01552"
+  ],
+  "stem": "Which cancer is the leading cause of cancer death among women, with Pakistan having one of the highest incidences in Asia?",
+  "options": {
+   "A": "Oral cancer",
+   "B": "Lung cancer",
+   "C": "Cervical cancer",
+   "D": "Breast cancer",
+   "E": "Ovarian cancer"
+  },
+  "answer": "D",
+  "explanation": "Breast cancer is the leading cancer killer of women, and Pakistan has one of the highest breast cancer rates in Asia (about 1 in 9 women).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00918"
+  ],
+  "stem": "Which of the following is a non-modifiable risk factor for breast cancer?",
+  "options": {
+   "A": "High blood pressure",
+   "B": "Age",
+   "C": "Obesity",
+   "D": "Hypercholesterolaemia",
+   "E": "Smoking"
+  },
+  "answer": "B",
+  "explanation": "Increasing age (with female sex and family history) is a fixed risk factor for breast cancer; obesity can be modified, and hypertension and cholesterol are not established risk factors.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01353"
+  ],
+  "stem": "There is enough evidence that high dietary fat consumption is a risk factor for:",
+  "options": {
+   "A": "Carcinoma breast",
+   "B": "Carcinoma oesophagus",
+   "C": "Carcinoma stomach",
+   "D": "Carcinoma liver",
+   "E": "Carcinoma oral cavity"
+  },
+  "answer": "A",
+  "explanation": "High fat diets are linked with cancers of the breast and colon; oesophagus and oral cavity relate to tobacco and alcohol, liver to hepatitis B/C and aflatoxin.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00151"
+  ],
+  "stem": "The first step of breast cancer awareness is:",
+  "options": {
+   "A": "Mammography",
+   "B": "Breast self-examination",
+   "C": "Fine needle biopsy",
+   "D": "Breast ultrasound",
+   "E": "Breast MRI"
+  },
+  "answer": "B",
+  "explanation": "Breast self-examination is the simplest first step in awareness, teaching every woman to notice a lump early; the other options are investigations.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00704"
+  ],
+  "stem": "The pink ribbon campaign promotes breast cancer awareness and screening. The most sensitive and specific screening tool for breast cancer is:",
+  "options": {
+   "A": "Fine needle aspiration biopsy",
+   "B": "Breast self-examination",
+   "C": "Mammography",
+   "D": "Palpation by physician",
+   "E": "CT scan"
+  },
+  "answer": "C",
+  "explanation": "Mammography is the most sensitive and specific screening method and detects lesions before they are palpable; FNAC is diagnostic, not a screening test.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00916"
+  ],
+  "stem": "A 25-year-old woman with a positive family history of breast cancer wants to be screened for it. Which investigation will you advise for early detection?",
+  "options": {
+   "A": "Chest radiography",
+   "B": "Mammography",
+   "C": "Blood CP and ESR",
+   "D": "Blood progesterone level",
+   "E": "Tumour markers"
+  },
+  "answer": "B",
+  "explanation": "Of the options, mammography is the screening test for breast cancer; blood tests and tumour markers are not used for screening.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00140"
+  ],
+  "stem": "The chief suspect virus in cancer of the cervix is:",
+  "options": {
+   "A": "Cytomegalovirus",
+   "B": "Human papilloma virus",
+   "C": "Hepatitis B virus",
+   "D": "Epstein-Barr virus",
+   "E": "H1N1 influenza virus"
+  },
+  "answer": "B",
+  "explanation": "High risk HPV types (16 and 18) cause almost all cervical cancers; EBV is linked to nasopharyngeal carcinoma and Burkitt lymphoma, hepatitis B to liver cancer.",
+  "key_note": "One paper also had a pen circle on C (Hepatitis B); the correct answer is B.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00150"
+  ],
+  "stem": "Mesothelioma is a cancer of the:",
+  "options": {
+   "A": "Meninges",
+   "B": "Lungs",
+   "C": "Peritoneum",
+   "D": "Muscles",
+   "E": "Pleura"
+  },
+  "answer": "E",
+  "explanation": "Mesothelioma arises from mesothelium, most commonly the pleura, and is strongly linked to asbestos; peritoneal mesothelioma is much rarer.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00142"
+  ],
+  "stem": "The most reliable test for screening of diabetes is:",
+  "options": {
+   "A": "Fasting blood sugar",
+   "B": "Random blood sugar",
+   "C": "Glucose tolerance test",
+   "D": "Urine sugar",
+   "E": "Urine routine examination"
+  },
+  "answer": "A",
+  "explanation": "Blood sugar testing is used for screening, and fasting blood glucose is simple and reliable; urine sugar has a sensitivity of only 10-50%, and the OGTT is a diagnostic rather than a mass screening test.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00978"
+  ],
+  "stem": "A 44-year-old obese, hypertensive man presents with polydipsia. He ate parathas and kebabs for breakfast today. The gold standard laboratory investigation to diagnose diabetes would be:",
+  "options": {
+   "A": "Random blood sugar",
+   "B": "Oral glucose tolerance test",
+   "C": "Urine sugar",
+   "D": "Serum lipid profile",
+   "E": "Stool routine examination"
+  },
+  "answer": "B",
+  "explanation": "The oral glucose tolerance test (2-hour value after 75 g glucose) is the gold standard for diagnosing diabetes; a random sugar after a heavy meal is only a pointer.",
+  "key_note": "Options B to D were not visible in the source photo and were written by the reviewer; the handwritten key was B.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00271"
+  ],
+  "stem": "A 45-year-old man has a two week history of polydipsia and polyuria. His random blood glucose is 200 mg/dl and there are no ketones in the urine. The most suitable plan for him is:",
+  "options": {
+   "A": "Start a regular oral hypoglycaemic",
+   "B": "Reassure and reassess after 2 months",
+   "C": "Restricted diet and reassess after 10 days",
+   "D": "Admit him to hospital",
+   "E": "Start insulin therapy immediately"
+  },
+  "answer": "C",
+  "explanation": "A symptomatic adult without ketosis is managed first with diet (and lifestyle) and early review; drugs are added only if diet fails, and insulin or admission is not needed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00520"
+  ],
+  "stem": "A 45-year-old morbidly obese man presents with polyuria and polydipsia. His blood sugar is 240 mg/dl. The most likely diagnosis is:",
+  "options": {
+   "A": "Diabetes mellitus type 1",
+   "B": "Diabetes mellitus type 2",
+   "C": "Maturity onset diabetes of the young",
+   "D": "Diabetes insipidus (neurogenic)",
+   "E": "Metabolic syndrome"
+  },
+  "answer": "B",
+  "explanation": "Obesity, middle age and hyperglycaemia with osmotic symptoms point to type 2 diabetes; type 1 and MODY present young, and diabetes insipidus does not raise blood sugar.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00646"
+  ],
+  "stem": "A 20-year-old man is brought to emergency with abdominal pain followed by loss of consciousness. His mother says he had polydipsia and polyphagia for a few days. Blood sugar is 700 mg/dl and urinary ketones are positive. The likely diagnosis is:",
+  "options": {
+   "A": "Hyperosmolar coma",
+   "B": "Diabetic ketoacidosis",
+   "C": "Diabetes mellitus type 2",
+   "D": "Diabetes insipidus",
+   "E": "Vasovagal syncope"
+  },
+  "answer": "B",
+  "explanation": "A young patient with very high sugar, ketonuria, abdominal pain and coma has diabetic ketoacidosis; hyperosmolar state occurs in older type 2 patients without significant ketosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00915",
+   "C00999"
+  ],
+  "stem": "An 80-year-old diabetic man on oral hypoglycaemic drugs is brought with sudden loss of consciousness. He skipped his breakfast today. The first laboratory investigation would be:",
+  "options": {
+   "A": "Blood sugar level",
+   "B": "ECG",
+   "C": "Glycosylated haemoglobin",
+   "D": "Urinary glucose",
+   "E": "Urinary ketones"
+  },
+  "answer": "A",
+  "explanation": "A diabetic on treatment who misses a meal and collapses most likely has hypoglycaemia, so an immediate blood glucose is the first test; HbA1c shows long-term control only.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00613"
+  ],
+  "stem": "A 40-year-old woman on oral antidiabetics for 5 years with poor sugar control comes for a routine check-up. The test that gives a long-term index of glucose control is:",
+  "options": {
+   "A": "Standard oral glucose tolerance test",
+   "B": "Random blood sugar",
+   "C": "Glycosylated haemoglobin",
+   "D": "Urine sugar examination",
+   "E": "Fasting blood sugar"
+  },
+  "answer": "C",
+  "explanation": "Glycosylated haemoglobin (HbA1c) reflects average blood glucose over the previous 2-3 months; the OGTT is a diagnostic test, not a measure of control.",
+  "key_note": "Paper key marked A (Standard oral glucose test); correct is C, HbA1c.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00705",
+   "C00997"
+  ],
+  "stem": "Which of the following is the most common cause of death in diabetes?",
+  "options": {
+   "A": "Hyperglycaemia",
+   "B": "Hypoglycaemia",
+   "C": "Infection",
+   "D": "Ketoacidosis",
+   "E": "Diabetic coma"
+  },
+  "answer": "D",
+  "explanation": "Among the acute complications listed, ketoacidosis is the classic killer, especially in type 1 diabetes; overall, most diabetics now die of cardiovascular disease, which is not offered.",
+  "key_note": "Flawed question: the commonest cause of death in diabetics overall is cardiovascular disease, which is not an option; ketoacidosis, the paper key, is the accepted answer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00147"
+  ],
+  "stem": "BMI stands for:",
+  "options": {
+   "A": "Body measurement index",
+   "B": "Body mass index",
+   "C": "Bone mass index",
+   "D": "Basal mass index",
+   "E": "Basal metabolic index"
+  },
+  "answer": "B",
+  "explanation": "BMI is the body mass index, weight in kg divided by height in metres squared, the standard index for obesity.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00141"
+  ],
+  "stem": "A man weighs 80 kg and is 2 metres tall. His body mass index (BMI) will be:",
+  "options": {
+   "A": "17",
+   "B": "18",
+   "C": "19",
+   "D": "20",
+   "E": "25"
+  },
+  "answer": "D",
+  "explanation": "BMI = weight (kg) / height (m) squared = 80 / 4 = 20 kg/m2, which is in the normal range.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00144"
+  ],
+  "stem": "The body mass index of an underweight person is:",
+  "options": {
+   "A": "Less than 30.5",
+   "B": "Less than 35.5",
+   "C": "Less than 18.5",
+   "D": "Less than 24.9",
+   "E": "Less than 28.5"
+  },
+  "answer": "C",
+  "explanation": "WHO: BMI below 18.5 is underweight, 18.5-24.9 normal, 25-29.9 pre-obese and 30 or more obese.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00701",
+   "C01675"
+  ],
+  "stem": "According to the WHO classification, a BMI of 25-29.99 falls into which category?",
+  "options": {
+   "A": "Normal weight",
+   "B": "Pre-obese",
+   "C": "Obese class I",
+   "D": "Obese class II",
+   "E": "Obese class III"
+  },
+  "answer": "B",
+  "explanation": "BMI 25.0-29.9 is pre-obese (overweight); class I obesity starts at 30.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00152"
+  ],
+  "stem": "Obesity in an adult male is defined as a body mass index of more than:",
+  "options": {
+   "A": "2",
+   "B": "10",
+   "C": "15",
+   "D": "30",
+   "E": "45"
+  },
+  "answer": "D",
+  "explanation": "In adults of either sex, a BMI of 30 or more defines obesity.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01258"
+  ],
+  "stem": "The BMI of a 45-year-old man is 31.5. He would be labelled as:",
+  "options": {
+   "A": "Normal",
+   "B": "Pre-obese",
+   "C": "Moderately obese",
+   "D": "Severely obese",
+   "E": "Very severely obese"
+  },
+  "answer": "C",
+  "explanation": "BMI 30.0-34.9 is obese class I (moderately obese); 35-39.9 is severely obese and 40 or more very severely obese.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00770",
+   "C01071"
+  ],
+  "stem": "To raise awareness and reduce the prevalence of smoking globally, WHO celebrates World No Tobacco Day every year on:",
+  "options": {
+   "A": "31st January",
+   "B": "31st March",
+   "C": "31st May",
+   "D": "31st July",
+   "E": "31st August"
+  },
+  "answer": "C",
+  "explanation": "World No Tobacco Day is observed every year on 31st May.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01070"
+  ],
+  "stem": "Tobacco smoke contains a large number of carcinogenic chemicals. The number of known carcinogens in it is:",
+  "options": {
+   "A": "More than 30",
+   "B": "More than 45",
+   "C": "More than 65",
+   "D": "More than 70",
+   "E": "More than 95"
+  },
+  "answer": "D",
+  "explanation": "Tobacco smoke contains over 7000 chemicals, of which at least 70 are known carcinogens (WHO).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01448"
+  ],
+  "stem": "The substance that makes it difficult for chronic smokers to quit is:",
+  "options": {
+   "A": "Aldehydes",
+   "B": "Heavy metals",
+   "C": "Nicotine",
+   "D": "Nitrosamines",
+   "E": "Tar"
+  },
+  "answer": "C",
+  "explanation": "Nicotine is the addictive component of tobacco; tar and nitrosamines are the main carcinogens.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00480"
+  ],
+  "stem": "Statistically, what proportion of long-term (chain) smokers are killed by smoking?",
+  "options": {
+   "A": "One fourth",
+   "B": "One third",
+   "C": "Half",
+   "D": "Three fourths",
+   "E": "Nearly all of them"
+  },
+  "answer": "C",
+  "explanation": "WHO states that tobacco kills up to half of its long-term users.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00771",
+   "C01077"
+  ],
+  "stem": "Tobacco use is associated with malignancies of many organs. Which of the following is NOT a classic site of tobacco related cancer?",
+  "options": {
+   "A": "Bladder",
+   "B": "Lungs",
+   "C": "Nasal septum",
+   "D": "Oral cavity",
+   "E": "Pharynx"
+  },
+  "answer": "C",
+  "explanation": "Tobacco causes cancers of the lung, oral cavity, pharynx, larynx, oesophagus, bladder and pancreas; the nasal septum is not a recognised site.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00138"
+  ],
+  "stem": "Oral cancer is most commonly associated with:",
+  "options": {
+   "A": "Chewable tobacco",
+   "B": "Drinking alcohol",
+   "C": "Radiation exposure",
+   "D": "Smoking",
+   "E": "Chewing gum"
+  },
+  "answer": "A",
+  "explanation": "In South Asia, chewing tobacco (paan, gutka, naswar) is the main cause of oral cancer; smoking and alcohol add to the risk but are less important here.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00772"
+  ],
+  "stem": "A 40-year-old labourer who is a chain smoker presents with cough for 2 months. The commonest disease among smokers is:",
+  "options": {
+   "A": "Carcinoma of urinary bladder",
+   "B": "Carcinoma of lung",
+   "C": "Chronic bronchitis",
+   "D": "Ischaemic heart disease",
+   "E": "Mouth ulcers"
+  },
+  "answer": "C",
+  "explanation": "Chronic bronchitis is the commonest smoking related illness, and a chronic cough fits it; lung cancer is the most feared but less common.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00487"
+  ],
+  "stem": "Tobacco cessation is best promoted at the primary prevention level by:",
+  "options": {
+   "A": "Screening for COPD",
+   "B": "Health education and behaviour change",
+   "C": "Nicotine replacement therapy",
+   "D": "Spirometry",
+   "E": "Palliative care"
+  },
+  "answer": "B",
+  "explanation": "Primary prevention acts before disease develops, mainly through health education and behaviour change; screening and spirometry are secondary, palliative care tertiary.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01014"
+  ],
+  "stem": "The most important factor that makes a smoking cessation programme successful is:",
+  "options": {
+   "A": "The desire of the smoker to quit",
+   "B": "Availability of replacement therapy",
+   "C": "A well planned programme",
+   "D": "Advice by a competent doctor",
+   "E": "Follow-up programme"
+  },
+  "answer": "A",
+  "explanation": "No cessation method works unless the smoker is motivated; the smoker's own desire to quit is the single most important factor.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00638"
+  ],
+  "stem": "A 40-year-old executive who smokes three packs a day wants to quit but has relapsed three times, saying pressure at work made him go back to smoking. The most suitable method to increase long-term smoking abstinence is:",
+  "options": {
+   "A": "Nicotine chewing gum",
+   "B": "Counselling",
+   "C": "Reassurance",
+   "D": "Behaviour modification",
+   "E": "Motivation"
+  },
+  "answer": "D",
+  "explanation": "He is already motivated but relapses under stress, so behaviour modification (changing triggers and coping habits) gives long-term abstinence; nicotine gum only relieves withdrawal.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00371"
+  ],
+  "stem": "Injury caused by the use of physical force or power against oneself, another person or a group, resulting in injury, death or psychological harm, is called:",
+  "options": {
+   "A": "Accidental injury",
+   "B": "Intentional injury",
+   "C": "Non-intentional injury",
+   "D": "Roadside injury",
+   "E": "Sports injury"
+  },
+  "answer": "B",
+  "explanation": "Intentional injuries (violence, self-harm, assault, war) involve deliberate use of force; accidents such as falls and road traffic injuries are unintentional.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00919",
+   "C01040"
+  ],
+  "stem": "Intentional injuries include:",
+  "options": {
+   "A": "Violent attacks",
+   "B": "Road traffic accidents",
+   "C": "Falls",
+   "D": "Burns",
+   "E": "Carbon monoxide poisoning"
+  },
+  "answer": "A",
+  "explanation": "Violent attacks are deliberate and so intentional; road accidents, falls, burns and CO poisoning are usually unintentional.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00504"
+  ],
+  "stem": "In prevention of road traffic accidents, the most effective measure is:",
+  "options": {
+   "A": "Licensing of drivers",
+   "B": "Provision of seat belts",
+   "C": "Enforcement of traffic laws",
+   "D": "Periodic inspection of vehicles",
+   "E": "Medical inspection of drivers every six months"
+  },
+  "answer": "C",
+  "explanation": "Enforcement of traffic laws (speed limits, drink driving, helmets and seat belts) prevents the most accidents; seat belts reduce injury severity rather than preventing the accident.",
+  "key_note": "One paper had a circle on B (Provision of seat belts) as well as a handwritten C; correct is C.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00920"
+  ],
+  "stem": "Which of the following does NOT prevent road traffic accidents themselves?",
+  "options": {
+   "A": "Avoiding over speeding",
+   "B": "Provision of traffic signals",
+   "C": "Provision of seat belts in vehicles",
+   "D": "Obeying traffic rules",
+   "E": "Traffic education programmes for the public"
+  },
+  "answer": "C",
+  "explanation": "Seat belts reduce the severity of injury once a crash happens but do not prevent the crash; speed control, signals, rule observance and education prevent accidents.",
+  "key_note": "Source options A and D (over speeding, violation of traffic rules) were causes rather than preventive measures, making the question flawed; reworded lightly, paper key C kept.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00821"
+  ],
+  "stem": "King cobra produces which type of venom?",
+  "options": {
+   "A": "Endotoxin",
+   "B": "Exotoxin",
+   "C": "Haemotoxic",
+   "D": "Pericardiotoxic",
+   "E": "Neurotoxic"
+  },
+  "answer": "E",
+  "explanation": "Cobras and kraits (elapids) produce neurotoxic venom causing ptosis and respiratory paralysis; vipers produce haemotoxic venom.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00431"
+  ],
+  "stem": "After a snake bite, a hiker develops severe swelling, pain and tissue necrosis at the bite site. Which type of venom is most likely responsible?",
+  "options": {
+   "A": "Cardiotoxic venom",
+   "B": "Cytotoxic venom",
+   "C": "Haemotoxic venom",
+   "D": "Myotoxic venom",
+   "E": "Neurotoxic venom"
+  },
+  "answer": "B",
+  "explanation": "Local swelling, pain and necrosis are caused by cytotoxic (tissue damaging) venom, typical of vipers; neurotoxic venom causes paralysis with little local reaction.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00750"
+  ],
+  "stem": "A 40-year-old man is brought to a rural health centre within 5 minutes of a snake bite. There is no swelling or oozing of blood at the bite site. The management in this situation is:",
+  "options": {
+   "A": "Observation",
+   "B": "Anti-venom serum",
+   "C": "Anti-tetanus serum",
+   "D": "Give antibiotics",
+   "E": "Give analgesics"
+  },
+  "answer": "A",
+  "explanation": "Many bites are dry bites, so with no local or systemic signs the patient is reassured, immobilised and observed for 24 hours; anti-venom is given only when envenomation appears.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01442"
+  ],
+  "stem": "An unfortunate incident that happens unexpectedly and unintentionally, typically resulting in damage or injury, is called:",
+  "options": {
+   "A": "Accident",
+   "B": "Catastrophe",
+   "C": "Disaster",
+   "D": "Terrorism",
+   "E": "Violence"
+  },
+  "answer": "A",
+  "explanation": "An accident is an unexpected, unplanned and unintended event causing injury or damage. A disaster is on a scale needing outside help, and terrorism and violence are intentional.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00276"
+  ],
+  "stem": "A 50-year-old man is brought to a basic health unit 12 hours after a snake bite. The wound shows multiple small puncture marks with mild swelling. There are no other local or systemic signs of envenomation, but the patient is very anxious. The management for this patient is:",
+  "options": {
+   "A": "Anti-rabies vaccine",
+   "B": "Reassurance",
+   "C": "Antibiotics",
+   "D": "Tourniquet",
+   "E": "Polyvalent anti-snake venom"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "No envenomation 12 hours after the bite means a dry or non-venomous bite, so reassurance is the management. Antivenom is given only for signs of envenomation, and a tourniquet is harmful.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01636"
+  ],
+  "stem": "Coronary heart disease is very prevalent because of poor lifestyle, which can be modified. An example of a non-modifiable risk factor is:",
+  "options": {
+   "A": "High blood pressure",
+   "B": "Age",
+   "C": "Obesity",
+   "D": "Hypercholesterolaemia",
+   "E": "Smoking"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Age, sex, genetic factors and family history cannot be changed. Blood pressure, obesity, cholesterol and smoking are modifiable.",
+  "key_note": "",
+  "figure": ""
+ }
+]

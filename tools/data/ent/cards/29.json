@@ -1,0 +1,261 @@
+[
+ {
+  "id": "29-f1",
+  "f": "Commonest congenital anomaly of the nose?",
+  "a": "Choanal atresia",
+  "w": "Dermoids, gliomas and meningoceles are much rarer.",
+  "r": "",
+  "covers": [
+   "29-1"
+  ]
+ },
+ {
+  "id": "29-f2",
+  "f": "Persistence of which structure causes choanal atresia?",
+  "a": "Bucconasal membrane",
+  "w": "It normally ruptures to connect the nasal cavity with the nasopharynx.",
+  "r": "Dhingra 6th ed, pdf p.178",
+  "covers": [
+   "29-2"
+  ]
+ },
+ {
+  "id": "29-f3",
+  "f": "Bony versus membranous proportion in choanal atresia?",
+  "a": "About 90% bony, 10% membranous",
+  "w": "Unilateral atresia is commoner and may be found only in adult life; bilateral atresia is the emergency. Treatment is surgical.",
+  "x": "Do not say mostly membranous.",
+  "r": "Dhingra 6th ed, pdf p.178",
+  "covers": [
+   "29-3"
+  ]
+ },
+ {
+  "id": "29-f4",
+  "f": "Presentation of bilateral choanal atresia in a newborn?",
+  "a": "Respiratory distress and cyanosis relieved by crying (cyclical)",
+  "w": "Newborns are obligate nose breathers; crying opens the mouth airway. The anterior nose looks normal because the block is posterior.",
+  "r": "Dhingra 6th ed, pdf p.178",
+  "covers": [
+   "29-4",
+   "29-5"
+  ]
+ },
+ {
+  "id": "29-f5",
+  "f": "Immediate life-saving measure in a cyanosed newborn with bilateral choanal atresia?",
+  "a": "Oral airway (e.g. McGovern nipple)",
+  "w": "It bypasses the nasal block and usually avoids tracheostomy.",
+  "r": "Dhingra 6th ed, pdf p.178",
+  "covers": [
+   "29-6"
+  ]
+ },
+ {
+  "id": "29-f6",
+  "f": "Definitive surgery for bilateral choanal atresia?",
+  "a": "Transnasal endoscopic repair with stenting",
+  "w": "The atretic plate is opened after the oral airway. The transpalatal route is the older alternative.",
+  "r": "Dhingra 6th ed, pdf p.178",
+  "covers": [
+   "29-7"
+  ]
+ },
+ {
+  "id": "29-f7",
+  "f": "Infant nasal mass that enlarges on crying: diagnosis?",
+  "a": "Meningoencephalocele",
+  "w": "Expansion on crying shows intracranial communication. A glioma is firm and does not enlarge on crying.",
+  "r": "",
+  "covers": [
+   "29-8"
+  ]
+ },
+ {
+  "id": "29-f8",
+  "f": "What must be excluded before calling an infant's nasal mass a polyp?",
+  "a": "Meningocele (or encephalocele, glioma)",
+  "w": "Aspirate and image first; removal can cause CSF leak and meningitis.",
+  "r": "Dhingra 6th ed, pdf p.190",
+  "covers": [
+   "29-9"
+  ]
+ },
+ {
+  "id": "29-f9",
+  "f": "Which is NOT a cause of unilateral nasal obstruction: septal perforation?",
+  "a": "Septal perforation",
+  "w": "It does not block the airway; it causes crusting and whistling.",
+  "r": "Dhingra 6th ed, pdf p.188",
+  "covers": [
+   "29-10"
+  ]
+ },
+ {
+  "id": "29-f10",
+  "f": "Which is NOT a cause of bilateral nasal obstruction: antrochoanal polyp?",
+  "a": "Antrochoanal polyp",
+  "w": "It is single and unilateral. Atrophic rhinitis gives a sensation of blockage despite wide cavities.",
+  "r": "Dhingra 6th ed, pdf p.189",
+  "covers": [
+   "29-11"
+  ]
+ },
+ {
+  "id": "29-f11",
+  "f": "Toddler with unilateral foul blood-stained nasal discharge: diagnosis?",
+  "a": "Foreign body in the nose",
+  "w": "It is a foreign body until proved otherwise. Rhinolith is similar but usually in older children and adults.",
+  "r": "Dhingra 6th ed, pdf p.176",
+  "covers": [
+   "29-12"
+  ]
+ },
+ {
+  "id": "29-f12",
+  "f": "Toddler with months of unilateral foul discharge not settling with medicines: next step?",
+  "a": "Examination under general anaesthesia",
+  "w": "Find and remove the foreign body; many are not radio-opaque, so X-ray can miss them.",
+  "r": "Dhingra 6th ed, pdf p.176",
+  "covers": [
+   "29-13"
+  ]
+ },
+ {
+  "id": "29-f13",
+  "f": "Long-standing unilateral foul bloody discharge with a stony hard, gritty mass on the nasal floor: diagnosis?",
+  "a": "Rhinolith",
+  "w": "A foreign body nucleus becomes encrusted with calcium and magnesium salts; the mass grates on probing.",
+  "h": "Stone in the nose.",
+  "r": "Dhingra 6th ed, pdf p.176",
+  "covers": [
+   "29-14",
+   "29-29"
+  ]
+ },
+ {
+  "id": "29-f14",
+  "f": "Which nasal foreign body needs urgent removal and how in an uncooperative child?",
+  "a": "Button battery; under general anaesthesia (cuffed tube) with a hook",
+  "w": "It causes rapid alkali and electrical burns of the septum.",
+  "r": "",
+  "covers": [
+   "29-15",
+   "29-16"
+  ]
+ },
+ {
+  "id": "29-f15",
+  "f": "Best instrument to remove a rounded nasal foreign body?",
+  "a": "Blunt hook (e.g. eustachian catheter) passed behind it",
+  "w": "Pull it forward along the floor. Forceps tend to push round objects back.",
+  "r": "Dhingra 6th ed, pdf p.176",
+  "covers": [
+   "29-17"
+  ]
+ },
+ {
+  "id": "29-f16",
+  "f": "Best instrument for a metallic nasal foreign body?",
+  "a": "Foreign body hook",
+  "w": "Most foreign bodies come out through the nostril; external approaches are for large impacted rhinoliths.",
+  "r": "",
+  "covers": [
+   "29-18"
+  ]
+ },
+ {
+  "id": "29-f17",
+  "f": "What are nasal maggots and how are they treated?",
+  "a": "Fly larvae (myiasis); instil chloroform and turpentine oil, then remove",
+  "w": "This kills or immobilises them; then pick out and douche or suction.",
+  "x": "Exam key D (full treatment); the usual fly is Chrysomyia.",
+  "r": "Dhingra 6th ed, pdf p.177",
+  "covers": [
+   "29-19"
+  ]
+ },
+ {
+  "id": "29-f18",
+  "f": "Most common cause of CSF rhinorrhoea?",
+  "a": "Trauma (accidental or surgical)",
+  "w": "Head injury, FESS, polypectomy and pituitary surgery are typical.",
+  "r": "Dhingra 6th ed, pdf p.178",
+  "covers": [
+   "29-20"
+  ]
+ },
+ {
+  "id": "29-f19",
+  "f": "Unilateral clear watery discharge that gushes on bending forward and cannot be sniffed back: diagnosis?",
+  "a": "CSF rhinorrhoea",
+  "w": "Nasal mucus can be sniffed back and stiffens a handkerchief; CSF does not.",
+  "r": "Dhingra 6th ed, pdf p.179",
+  "covers": [
+   "29-21",
+   "29-22"
+  ]
+ },
+ {
+  "id": "29-f20",
+  "f": "Clear unilateral dribble on bending forward 2 months after a road accident: diagnosis?",
+  "a": "CSF rhinorrhoea (skull base fracture)",
+  "w": "No sneezing or blockage fits CSF rather than rhinitis.",
+  "r": "",
+  "covers": [
+   "29-23"
+  ]
+ },
+ {
+  "id": "29-f21",
+  "f": "Where does CSF leak after polypectomy or septal surgery?",
+  "a": "Cribriform plate / ethmoid roof",
+  "w": "Rough handling of the perpendicular plate can fracture the attached cribriform plate.",
+  "r": "Dhingra 6th ed, pdf p.178",
+  "covers": [
+   "29-24",
+   "29-25"
+  ]
+ },
+ {
+  "id": "29-f22",
+  "f": "Test to confirm that nasal fluid is CSF?",
+  "a": "Beta-2 transferrin",
+  "w": "Confirm first, then localise the leak with HRCT or MRI.",
+  "r": "Dhingra 6th ed, pdf p.179",
+  "covers": [
+   "29-26"
+  ]
+ },
+ {
+  "id": "29-f23",
+  "f": "Confirming fluid is CSF when beta-2 transferrin is not available?",
+  "a": "Compare biochemistry (esp. sugar) with the patient's CSF from lumbar puncture",
+  "w": "CSF sugar itself may be low, e.g. in meningitis, so a paired comparison is most reliable.",
+  "r": "Dhingra 6th ed, pdf p.179",
+  "covers": [
+   "29-27"
+  ]
+ },
+ {
+  "id": "29-f24",
+  "f": "First imaging to find the site of a CSF leak?",
+  "a": "High-resolution CT (1 to 2 mm coronal and axial)",
+  "w": "Beta-2 transferrin confirms CSF but does not localise. MRI and intrathecal fluorescein are added if needed.",
+  "r": "Dhingra 6th ed, pdf p.179",
+  "covers": [
+   "29-28"
+  ]
+ },
+ {
+  "id": "29-f25",
+  "f": "Beta-2 transferrin is specific for CSF in nasal fluid. Which two other body fluids contain it?",
+  "a": "Perilymph and aqueous humour",
+  "w": "Nasal mucus and tears never contain it, so finding it in nasal fluid confirms CSF.",
+  "x": "Glucose testing of the fluid is no longer relied upon.",
+  "r": "Dhingra 6th ed, pdf p.179",
+  "covers": [],
+  "h": "",
+  "c": ""
+ }
+]

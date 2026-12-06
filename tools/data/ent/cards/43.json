@@ -1,0 +1,389 @@
+[
+ {
+  "id": "43-f1",
+  "f": "What are the limits of the oral cavity?",
+  "a": "Lips to the junction of hard and soft palate above and the circumvallate papillae below",
+  "w": "The soft palate and faucial pillars belong to the oropharynx.",
+  "covers": [
+   "43-1"
+  ],
+  "x": "Soft palate is not oral cavity.",
+  "r": "Dhingra 6th ed, pdf p.231"
+ },
+ {
+  "id": "43-f2",
+  "f": "Which subsite listed belongs to the oral cavity rather than the oropharynx: retromolar trigone or soft palate?",
+  "a": "Retromolar trigone",
+  "w": "Oral subsites are lip, buccal mucosa, gingivae, retromolar trigone, hard palate, oral tongue and floor of mouth.",
+  "covers": [
+   "43-2",
+   "43-3"
+  ],
+  "x": "Soft palate, tonsil and base of tongue are oropharynx.",
+  "r": "Dhingra 6th ed, pdf p.231"
+ },
+ {
+  "id": "43-f3",
+  "f": "Which part of the tongue is not in the oral cavity?",
+  "a": "Posterior one-third (base of tongue)",
+  "w": "It lies behind the circumvallate papillae and is oropharyngeal. Only the anterior two-thirds is oral tongue.",
+  "covers": [
+   "43-4"
+  ],
+  "r": "Dhingra 6th ed, pdf p.231"
+ },
+ {
+  "id": "43-f4",
+  "f": "Where does lymph from the tip of the tongue drain first?",
+  "a": "Submental nodes",
+  "w": "The lateral border drains to submandibular and deep cervical nodes, and the base drains bilaterally to deep cervical nodes.",
+  "covers": [
+   "43-5"
+  ],
+  "h": "Tip goes to chin nodes.",
+  "x": "The keyed answer is submental, not submandibular.",
+  "r": "Dhingra 6th ed, pdf p.231"
+ },
+ {
+  "id": "43-f5",
+  "f": "What is herpangina?",
+  "a": "A coxsackie A viral infection of children with vesicles on the pillars, soft palate and uvula",
+  "w": "It settles within about a week. It is not herpes simplex and not neoplastic.",
+  "covers": [
+   "43-6"
+  ],
+  "r": "Dhingra 6th ed, pdf p.232"
+ },
+ {
+  "id": "43-f6",
+  "f": "A child with fever, odynophagia and clustered vesicles and ulcers on the hard palate has what?",
+  "a": "Primary herpes simplex (herpetic gingivostomatitis)",
+  "w": "Vesicles rupture into ulcers with fever and nodes. Aphthous ulcers spare the hard palate and cause no fever.",
+  "covers": [
+   "43-7"
+  ],
+  "r": "Dhingra 6th ed, pdf p.232"
+ },
+ {
+  "id": "43-f7",
+  "f": "What causes oral thrush, and who gets it?",
+  "a": "Candida albicans; infants and patients on antibiotics or steroids, diabetics, immunocompromised",
+  "w": "White curd-like patches wipe off leaving a red base. Treated with antifungals, not antibiotics.",
+  "covers": [
+   "43-8",
+   "43-9"
+  ],
+  "h": "Wipes off means thrush.",
+  "x": "Leukoplakia does not wipe off.",
+  "r": "Dhingra 6th ed, pdf p.232"
+ },
+ {
+  "id": "43-f8",
+  "f": "Painful gum and oral ulcers with dirty membrane and foul breath: best single test?",
+  "a": "Throat swab for staining and smear",
+  "w": "This is Vincent infection from fusiform bacilli and spirochaetes, which are diagnosed on smear rather than culture.",
+  "covers": [
+   "43-10"
+  ],
+  "x": "Culture is not the best test.",
+  "r": "Dhingra 6th ed, pdf p.232"
+ },
+ {
+  "id": "43-f9",
+  "f": "What are Koplik spots pathognomonic of?",
+  "a": "Measles",
+  "w": "Small white spots on a red base opposite the molars appear in the prodrome before the rash.",
+  "covers": [
+   "43-11"
+  ],
+  "r": "Dhingra 6th ed, pdf p.269"
+ },
+ {
+  "id": "43-f10",
+  "f": "What is the commonest cause of oral and pharyngeal ulceration?",
+  "a": "Aphthous ulcers",
+  "w": "Recurrent aphthous ulceration is by far the commonest cause.",
+  "covers": [
+   "43-12"
+  ],
+  "r": ""
+ },
+ {
+  "id": "43-f11",
+  "f": "Describe minor aphthous ulcers and their usual treatment.",
+  "a": "Small recurrent painful ulcers healing in about 2 weeks without scarring; topical corticosteroids",
+  "w": "Severe cases may need silver nitrate cautery, tetracycline rinses or topical lignocaine.",
+  "covers": [
+   "43-13",
+   "43-16"
+  ],
+  "r": "Dhingra 6th ed, pdf p.233"
+ },
+ {
+  "id": "43-f12",
+  "f": "Which deficiency is most commonly associated with recurrent aphthous ulcers?",
+  "a": "Vitamin B12 deficiency",
+  "w": "Haematinic deficiencies (B12, folate, iron) are linked, so check them in recurrent cases.",
+  "covers": [
+   "43-14"
+  ],
+  "x": "Iron and folate are also associated, but B12 is the keyed answer.",
+  "c": "The exam key is B12; iron and folate are also associated.",
+  "r": "Dhingra 6th ed, pdf p.233"
+ },
+ {
+  "id": "43-f13",
+  "f": "Which site do aphthous ulcers characteristically spare?",
+  "a": "The hard palate (and gingivae)",
+  "w": "They affect movable mucosa such as lips, cheeks, tongue, floor of mouth and soft palate.",
+  "covers": [
+   "43-15"
+  ],
+  "x": "They do not usually occur on the hard palate.",
+  "r": "Dhingra 6th ed, pdf p.233"
+ },
+ {
+  "id": "43-f14",
+  "f": "Recurrent oral and scrotal ulcers with eye redness and knee pain make what diagnosis?",
+  "a": "Behcet syndrome",
+  "w": "It is the triad of oral ulcers, genital ulcers and uveitis, with joint and skin involvement.",
+  "covers": [
+   "43-17"
+  ],
+  "x": "Reiter disease has urethritis, conjunctivitis and arthritis, without painful scrotal ulcers.",
+  "r": "Dhingra 6th ed, pdf p.233"
+ },
+ {
+  "id": "43-f15",
+  "f": "How is pemphigus vulgaris treated?",
+  "a": "Systemic steroids with cytotoxic (immunosuppressant) drugs",
+  "w": "It is an autoimmune blistering disease, so antibiotics and vitamins do not control it.",
+  "covers": [
+   "43-18"
+  ],
+  "r": "Dhingra 6th ed, pdf p.234"
+ },
+ {
+  "id": "43-f16",
+  "f": "Is geographical tongue a congenital condition?",
+  "a": "No; it is an acquired, migratory and usually painless glossitis",
+  "w": "Red patches without papillae have irregular white keratotic borders that change shape.",
+  "covers": [
+   "43-19"
+  ],
+  "r": "Dhingra 6th ed, pdf p.235"
+ },
+ {
+  "id": "43-f17",
+  "f": "A child cannot protrude the tongue past the lower incisors and has speech difficulty. Diagnosis and treatment?",
+  "a": "Ankyloglossia (tongue tie); release the frenulum transversely and close vertically",
+  "w": "Significant restriction can impair speech.",
+  "covers": [
+   "43-20"
+  ],
+  "r": "Dhingra 6th ed, pdf p.235"
+ },
+ {
+  "id": "43-f18",
+  "f": "Pan chewing with progressive trismus and dysphagia suggests what?",
+  "a": "Oral submucous fibrosis",
+  "w": "Areca nut causes fibrous bands in the soft palate, pillars and cheeks. It is premalignant.",
+  "covers": [
+   "43-21"
+  ],
+  "r": "Dhingra 6th ed, pdf p.235"
+ },
+ {
+  "id": "43-f19",
+  "f": "What is a ranula, and from which gland does it arise?",
+  "a": "A mucus retention cyst of the sublingual gland in the floor of the mouth",
+  "w": "It is bluish and translucent, and the plunging type extends through mylohyoid into the neck. It is not a tumour and is diagnosed clinically.",
+  "covers": [
+   "43-22",
+   "43-23",
+   "43-24",
+   "43-25"
+  ],
+  "h": "Frog belly cyst, blue.",
+  "x": "It is not a neoplasm and not parotid.",
+  "r": "Dhingra 6th ed, pdf p.239"
+ },
+ {
+  "id": "43-f20",
+  "f": "How are ranulas treated according to size?",
+  "a": "Small: excision (usually with the sublingual gland); large: marsupialisation",
+  "w": "Simple incision and drainage recurs.",
+  "covers": [
+   "43-26",
+   "43-27"
+  ],
+  "r": "Dhingra 6th ed, pdf p.239"
+ },
+ {
+  "id": "43-f21",
+  "f": "How should a mucous retention cyst of the oral cavity be treated?",
+  "a": "Surgical excision",
+  "w": "Mucous retention cysts, such as a mucocele of the lip, are treated by surgical excision.",
+  "covers": [
+   "43-28"
+  ],
+  "r": "Dhingra 6th ed, pdf p.239"
+ },
+ {
+  "id": "43-f22",
+  "f": "Which tooth extraction most often causes an oroantral fistula among the listed options?",
+  "a": "Upper second premolar",
+  "w": "Roots of the upper premolars and molars lie close to the antral floor.",
+  "covers": [
+   "43-29"
+  ],
+  "x": "Upper molars are also closely related to the antrum.",
+  "c": "Dhingra also names upper molars; the MCQ options leave premolar as the single best answer.",
+  "r": "Dhingra 6th ed, pdf p.201"
+ },
+ {
+  "id": "43-f23",
+  "f": "What is the commonest premalignant lesion of the oral cavity?",
+  "a": "Leukoplakia",
+  "w": "A white patch that cannot be labelled as any other disease; dysplasia or speckled change calls for excision. Erythroplakia and submucous fibrosis are other premalignant conditions.",
+  "covers": [
+   "43-30",
+   "43-31"
+  ],
+  "r": "Dhingra 6th ed, pdf p.239"
+ },
+ {
+  "id": "43-f24",
+  "f": "What is the commonest site of leukoplakia in the oral cavity?",
+  "a": "Buccal mucosa",
+  "w": "Floor of mouth and ventral tongue are sites of higher malignant risk, not higher frequency.",
+  "covers": [
+   "43-32"
+  ],
+  "r": "Dhingra 6th ed, pdf p.239"
+ },
+ {
+  "id": "43-f25",
+  "f": "Which oral lesion has the highest malignant potential?",
+  "a": "Erythroplakia",
+  "w": "Rates of dysplasia and malignant change are far higher than in leukoplakia, so biopsy every patch.",
+  "covers": [
+   "43-33"
+  ],
+  "h": "Red is dread.",
+  "r": "Dhingra 6th ed, pdf p.240"
+ },
+ {
+  "id": "43-f26",
+  "f": "A patient refused surgery for a premalignant oral lesion, which later turned malignant. Which lesion is most likely?",
+  "a": "Leukoplakia",
+  "w": "Dysplastic or speckled leukoplakia is excised. Submucous fibrosis is managed medically.",
+  "covers": [
+   "43-34"
+  ],
+  "r": ""
+ },
+ {
+  "id": "43-f27",
+  "f": "Which syndrome predisposes to postcricoid carcinoma and oral leukoplakia?",
+  "a": "Plummer-Vinson syndrome",
+  "w": "Iron deficiency, glossitis and a postcricoid web form the syndrome.",
+  "covers": [
+   "43-35"
+  ],
+  "r": "Dhingra 6th ed, pdf p.241"
+ },
+ {
+  "id": "43-f28",
+  "f": "What is the commonest histology of oral cavity cancer?",
+  "a": "Squamous cell carcinoma",
+  "w": "More than 90 percent are squamous, arising from the lining mucosa.",
+  "covers": [
+   "43-36"
+  ],
+  "r": "Dhingra 6th ed, pdf p.242"
+ },
+ {
+  "id": "43-f29",
+  "f": "What is the main cause of buccal mucosa carcinoma in Pakistan?",
+  "a": "Naswar (smokeless tobacco) held in the sulcus",
+  "w": "The cancer arises where the quid or tobacco is kept. Smoking matters more for palate, larynx and lung.",
+  "covers": [
+   "43-37"
+  ],
+  "r": "Dhingra 6th ed, pdf p.241"
+ },
+ {
+  "id": "43-f30",
+  "f": "Which factor is a common cause of tongue cancer in South Asia?",
+  "a": "Tobacco, pan and betel nut chewing",
+  "w": "Most are squamous cancers of the lateral border in men aged 50 to 70, spreading first to neck nodes.",
+  "covers": [
+   "43-38"
+  ],
+  "x": "They do not spread first to the lungs.",
+  "r": "Dhingra 6th ed, pdf p.242"
+ },
+ {
+  "id": "43-f31",
+  "f": "What is the commonest site of squamous carcinoma of the oral tongue?",
+  "a": "Lateral border (middle third)",
+  "w": "The ventral surface is also common; tip and dorsum are uncommon.",
+  "covers": [
+   "43-39"
+  ],
+  "r": "Dhingra 6th ed, pdf p.242"
+ },
+ {
+  "id": "43-f32",
+  "f": "A non-healing lateral tongue ulcer with weight loss and painless neck nodes in an elderly smoker is what?",
+  "a": "Squamous cell carcinoma of the tongue",
+  "w": "It is cancer until proved otherwise.",
+  "covers": [
+   "43-40"
+  ],
+  "r": ""
+ },
+ {
+  "id": "43-f33",
+  "f": "A tongue ulcer not healing for months in a smoker: next step?",
+  "a": "Biopsy of the ulcer",
+  "w": "Any oral ulcer persisting beyond 2 to 3 weeks needs biopsy before treatment or imaging.",
+  "covers": [
+   "43-41"
+  ],
+  "r": ""
+ },
+ {
+  "id": "43-f34",
+  "f": "Which biopsy confirms a suspected oral cancer?",
+  "a": "Incisional biopsy from the ulcer edge",
+  "w": "Excisional biopsy compromises later resection margins, and node FNAC does not diagnose the primary.",
+  "covers": [
+   "43-42"
+  ],
+  "r": ""
+ },
+ {
+  "id": "43-f35",
+  "f": "Best treatment keyed for a small T1N0 well-differentiated tongue carcinoma?",
+  "a": "Radiotherapy (equal to surgery in T1N0)",
+  "w": "Chemotherapy and cryotherapy are not curative alone.",
+  "covers": [
+   "43-43"
+  ],
+  "x": "Many surgeons prefer wide local excision today.",
+  "c": "The exam key is radiotherapy; surgery is equally valid for T1.",
+  "r": "Dhingra 6th ed, pdf p.243"
+ },
+ {
+  "id": "43-f36",
+  "f": "What upstages a lower alveolus cancer to T4a?",
+  "a": "Invasion through cortical bone into the mandible (medullary bone)",
+  "w": "Superficial erosion of bone or tooth socket alone is not enough.",
+  "covers": [
+   "43-44"
+  ],
+  "r": "Dhingra 6th ed, pdf p.243"
+ }
+]

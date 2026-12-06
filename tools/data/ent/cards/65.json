@@ -1,0 +1,209 @@
+[
+ {
+  "id": "65-f1",
+  "f": "Commonest site of lodgement of an inhaled foreign body?",
+  "a": "Right main bronchus",
+  "w": "It is wider, shorter and more in line with the trachea.",
+  "r": "Dhingra 6th ed, pdf p.336",
+  "covers": [
+   "65-1"
+  ]
+ },
+ {
+  "id": "65-f2",
+  "f": "Which inhaled foreign body is most harmful?",
+  "a": "A peanut (vegetable matter)",
+  "w": "It is irritant, causing vegetal bronchitis, and swells over time.",
+  "r": "Dhingra 6th ed, pdf p.336",
+  "covers": [
+   "65-2"
+  ]
+ },
+ {
+  "id": "65-f3",
+  "f": "Type of stridor with a tracheal foreign body?",
+  "a": "Expiratory stridor or asthmatoid wheeze (audible slap and palpatory thud)",
+  "w": "Inspiratory stridor and hoarseness suggest a laryngeal site.",
+  "r": "",
+  "covers": [
+   "65-3"
+  ]
+ },
+ {
+  "id": "65-f4",
+  "f": "Sudden choking, cough and cyanosis in an afebrile toddler suggests what?",
+  "a": "Foreign body inhalation",
+  "w": "Epiglottitis has high fever; a web is present from birth.",
+  "r": "",
+  "covers": [
+   "65-4"
+  ]
+ },
+ {
+  "id": "65-f5",
+  "f": "Sudden unilateral wheeze after unsupervised play in a toddler?",
+  "a": "Foreign body inhalation",
+  "w": "Asthma gives bilateral wheeze.",
+  "x": "Do not label it asthma.",
+  "r": "",
+  "covers": [
+   "65-5"
+  ]
+ },
+ {
+  "id": "65-f6",
+  "f": "Right wheeze with tracheal shift to the left in a child?",
+  "a": "Right bronchial foreign body (check valve, obstructive emphysema)",
+  "w": "Air trapped in the right lung pushes the mediastinum left.",
+  "r": "",
+  "covers": [
+   "65-6",
+   "65-8"
+  ]
+ },
+ {
+  "id": "65-f7",
+  "f": "Features pointing to a tracheobronchial foreign body?",
+  "a": "Choking and gagging history, unilateral hyperinflation, lobar atelectasis (all)",
+  "w": "Early partial obstruction gives emphysema; complete gives collapse.",
+  "r": "",
+  "covers": [
+   "65-7"
+  ]
+ },
+ {
+  "id": "65-f8",
+  "f": "Management of a clear choking history with persistent cough?",
+  "a": "Bronchoscopy",
+  "w": "A radiolucent foreign body may not show on X-ray.",
+  "r": "",
+  "covers": [
+   "65-9"
+  ]
+ },
+ {
+  "id": "65-f9",
+  "f": "First aid for an adult choking on a laryngeal bolus?",
+  "a": "Heimlich manoeuvre (abdominal thrusts)",
+  "w": "It is for laryngeal foreign bodies, not tracheal or bronchial ones.",
+  "r": "",
+  "covers": [
+   "65-10",
+   "65-11"
+  ]
+ },
+ {
+  "id": "65-f10",
+  "f": "Last resort when the Heimlich manoeuvre fails and no equipment is available?",
+  "a": "Cricothyrotomy",
+  "w": "It is the quickest life-saving airway.",
+  "r": "",
+  "covers": [
+   "65-12",
+   "65-13"
+  ]
+ },
+ {
+  "id": "65-f11",
+  "f": "Immediate treatment of a toddler with a suspected laryngeal foreign body and cyanosis?",
+  "a": "Direct laryngoscopy and removal",
+  "w": "It diagnoses and treats at once.",
+  "x": "Blind intubation may push it down.",
+  "c": "MCQ 65-13 keeps cricothyrotomy and 65-14 keeps direct laryngoscopy, depending on options offered.",
+  "r": "",
+  "covers": [
+   "65-14"
+  ]
+ },
+ {
+  "id": "65-f12",
+  "f": "Commonest site of oesophageal foreign body impaction?",
+  "a": "Cricopharyngeal sphincter (upper end)",
+  "w": "Coins are held up at the sphincter.",
+  "r": "",
+  "covers": [
+   "65-15"
+  ]
+ },
+ {
+  "id": "65-f13",
+  "f": "Which is NOT an oesophageal constriction?",
+  "a": "Left subclavian artery",
+  "w": "Constrictions are the cricopharynx, aortic arch and left main bronchus, and the diaphragm.",
+  "r": "Dhingra 6th ed, pdf p.355",
+  "covers": [
+   "65-16"
+  ]
+ },
+ {
+  "id": "65-f14",
+  "f": "Distance of the cricopharynx from the upper incisors?",
+  "a": "About 15 cm",
+  "w": "The aortic arch and bronchus are at 25 cm, diaphragm at 40 cm.",
+  "r": "Dhingra 6th ed, pdf p.355",
+  "covers": [
+   "65-17"
+  ]
+ },
+ {
+  "id": "65-f15",
+  "f": "Sudden absolute dysphagia after a meal with neck pain in a denture wearer?",
+  "a": "Foreign body oesophagus",
+  "w": "Dentures reduce palatal sensation.",
+  "r": "",
+  "covers": [
+   "65-18"
+  ]
+ },
+ {
+  "id": "65-f16",
+  "f": "Which sign suggests an impacted upper oesophageal foreign body?",
+  "a": "Pooling of saliva in the pyriform fossa (Jackson sign)",
+  "w": "It indicates obstruction of the food passage, not the airway.",
+  "r": "",
+  "covers": [
+   "65-19"
+  ]
+ },
+ {
+  "id": "65-f17",
+  "f": "First step for an asymptomatic child who swallowed a coin?",
+  "a": "X-ray of the neck and chest (add the abdomen if the coin is not seen)",
+  "w": "It shows the level and decides about endoscopy.",
+  "r": "",
+  "covers": [
+   "65-20"
+  ]
+ },
+ {
+  "id": "65-f18",
+  "f": "Treatment of a coin lodged at the cricopharynx?",
+  "a": "Rigid oesophagoscopy under general anaesthesia",
+  "w": "Oesophagotomy is only for objects that cannot be removed endoscopically.",
+  "r": "",
+  "covers": [
+   "65-21"
+  ]
+ },
+ {
+  "id": "65-f19",
+  "f": "Choking episode then inability to swallow anything in a child?",
+  "a": "Oesophageal foreign body: do oesophagoscopy under GA",
+  "w": "Do it even if X-rays are normal.",
+  "r": "",
+  "covers": [
+   "65-22"
+  ]
+ },
+ {
+  "id": "65-f20",
+  "f": "Suspected oesophageal perforation during oesophagoscopy: next step?",
+  "a": "Involve the thoracic surgery team",
+  "w": "Thoracic perforation causes fatal mediastinitis and needs repair within about 6 hours.",
+  "x": "Avoid barium; use water-soluble contrast.",
+  "r": "Dhingra 6th ed, pdf p.357",
+  "covers": [
+   "65-23"
+  ]
+ }
+]

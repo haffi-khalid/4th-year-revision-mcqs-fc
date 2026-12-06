@@ -1,0 +1,529 @@
+[
+ {
+  "cids": [
+   "C00280",
+   "C00980"
+  ],
+  "stem": "Kiesselbach's plexus (Little's area) is formed by which group of arteries?",
+  "options": {
+   "A": "Superior labial, anterior ethmoidal, greater palatine and sphenopalatine arteries",
+   "B": "Superior labial, posterior ethmoidal, greater palatine and spheno-ethmoidal arteries",
+   "C": "Superior labial, anterior ethmoidal, lesser palatine and sphenopalatine arteries",
+   "D": "Inferior labial, anterior ethmoidal, greater palatine and sphenopalatine arteries",
+   "E": "Anterior ethmoidal, posterior ethmoidal, greater palatine and sphenopalatine arteries"
+  },
+  "answer": "A",
+  "explanation": "Four arteries anastomose at Little's area: anterior ethmoidal, septal branch of superior labial, septal branch of sphenopalatine and greater palatine (mnemonic GASS). The posterior ethmoidal, lesser palatine and inferior labial arteries do not take part.",
+  "key_note": "One paper keyed 'None of the above' for a version that misprinted sphenopalatine as 'spheno-ethmoidal'; the correct combination is A.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01412"
+  ],
+  "stem": "Which of the following arteries does not contribute to Kiesselbach's plexus?",
+  "options": {
+   "A": "Greater palatine artery",
+   "B": "Ascending palatine artery",
+   "C": "Sphenopalatine artery",
+   "D": "Anterior ethmoidal artery",
+   "E": "Superior labial artery"
+  },
+  "answer": "B",
+  "explanation": "Kiesselbach's plexus is formed by the greater palatine, anterior ethmoidal, sphenopalatine and superior labial arteries (GASS). The ascending palatine artery is a branch of the facial artery supplying the soft palate and tonsil.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01655",
+   "C00973"
+  ],
+  "stem": "A 10-year-old boy has recurrent small anterior nosebleeds from Little's area. Which of the following arteries does not take part in Kiesselbach's plexus?",
+  "options": {
+   "A": "Anterior ethmoidal artery",
+   "B": "Greater palatine artery",
+   "C": "Posterior ethmoidal artery",
+   "D": "Superior labial artery",
+   "E": "Sphenopalatine artery"
+  },
+  "answer": "C",
+  "explanation": "The posterior ethmoidal artery supplies the posterosuperior septum and lateral wall and is not part of Little's area. The other four form the plexus (GASS).",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00513"
+  ],
+  "stem": "Little's area is supplied by all of the following except:",
+  "options": {
+   "A": "Sphenopalatine artery",
+   "B": "Infraorbital artery",
+   "C": "Anterior ethmoidal artery",
+   "D": "Septal branch of superior labial artery",
+   "E": "Greater palatine artery"
+  },
+  "answer": "B",
+  "explanation": "Little's area receives the anterior ethmoidal, septal branch of superior labial, sphenopalatine and greater palatine arteries. The infraorbital artery supplies the lateral nasal wall via its anterior superior dental branch, not the septum.",
+  "key_note": "One printed key marked A (Sphenopalatine artery); correct is B, as the sphenopalatine artery is one of the four arteries of Little's area.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01049"
+  ],
+  "stem": "Kiesselbach's plexus is located at the:",
+  "options": {
+   "A": "Posterior end of inferior turbinate",
+   "B": "Near the sphenopalatine foramen",
+   "C": "Anteroinferior part of the nasal septum",
+   "D": "Posterosuperior part of the nasal septum",
+   "E": "Vestibule of nose"
+  },
+  "answer": "C",
+  "explanation": "Little's area lies on the anteroinferior septum just above the vestibule, exposed to drying inspired air and fingernail trauma. Woodruff's plexus, below the posterior end of the inferior turbinate, is the site of posterior bleeds.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01044"
+  ],
+  "stem": "The most common site for epistaxis is:",
+  "options": {
+   "A": "Anterior end of inferior turbinate",
+   "B": "Anterior end of the middle turbinate",
+   "C": "Upper part and roof of the nasal cavity",
+   "D": "Anteroinferior part of the nasal septum",
+   "E": "Posterosuperior part of the nasal septum"
+  },
+  "answer": "D",
+  "explanation": "About 90% of nosebleeds arise from Little's area on the anteroinferior part of the septum.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01891"
+  ],
+  "stem": "A 5-year-old boy presents to ENT OPD with repeated episodes of epistaxis. Which statement about his condition is most likely true?",
+  "options": {
+   "A": "Bleeding usually occurs from Little's area",
+   "B": "Cause of bleeding is usually hereditary",
+   "C": "This area is supplied by internal carotid artery only",
+   "D": "Usually there is venous bleeding",
+   "E": "Bleeding occurs from posterior part of nasal cavity"
+  },
+  "answer": "A",
+  "explanation": "In children and young adults almost all epistaxis is anterior, from Little's area, usually from fingernail trauma or drying. Posterior bleeds are a disease of older, hypertensive patients.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C02050"
+  ],
+  "stem": "Which branch of the maxillary artery enters the nasal cavity through the sphenopalatine foramen and is the main artery responsible for posterior epistaxis?",
+  "options": {
+   "A": "Greater palatine artery",
+   "B": "Sphenopalatine artery",
+   "C": "Posterior ethmoidal artery",
+   "D": "Infraorbital artery",
+   "E": "Pharyngeal artery"
+  },
+  "answer": "B",
+  "explanation": "The sphenopalatine artery enters through the sphenopalatine foramen behind the middle turbinate and supplies most of the posterior nasal cavity, so it is the usual source of posterior bleeds and the target of endoscopic ligation. The posterior ethmoidal artery comes from the ophthalmic (internal carotid) system.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00933",
+   "C00977"
+  ],
+  "stem": "The most common cause of epistaxis is:",
+  "options": {
+   "A": "Fracture nasal bone",
+   "B": "Angiofibroma",
+   "C": "Idiopathic",
+   "D": "Hypertension",
+   "E": "Blood diseases"
+  },
+  "answer": "C",
+  "explanation": "In most patients no definite cause is found, so idiopathic is the commonest category. When a cause is found, it is usually local trauma in the young and hypertension or arteriosclerosis in the elderly.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00934"
+  ],
+  "stem": "The most common cause of epistaxis in children is:",
+  "options": {
+   "A": "Fingernail trauma",
+   "B": "Fracture nasal bone",
+   "C": "Bleeding disorders",
+   "D": "Angiofibroma",
+   "E": "Hereditary haemorrhagic telangiectasia"
+  },
+  "answer": "A",
+  "explanation": "Digital trauma (nose picking) to the exposed vessels of Little's area is the commonest identifiable cause of nosebleeds in children.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01192"
+  ],
+  "stem": "The most common cause of epistaxis in an elderly patient is:",
+  "options": {
+   "A": "Nose picking",
+   "B": "Carcinoma nasal cavity",
+   "C": "High blood pressure",
+   "D": "Granulomatous disease of nose",
+   "E": "Haemangioma of nasal septum"
+  },
+  "answer": "C",
+  "explanation": "Posterior epistaxis after 40 years of age is typically spontaneous and associated with hypertension and arteriosclerosis.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01114",
+   "C01043"
+  ],
+  "stem": "Regarding epistaxis, choose the best answer:",
+  "options": {
+   "A": "The most common site is the lateral wall of nose",
+   "B": "It is more common in cold climate",
+   "C": "Intractable cases are managed by ligation of internal carotid artery",
+   "D": "Intractable cases are managed by ligation of both external and internal carotid arteries",
+   "E": "It is mostly idiopathic in nature"
+  },
+  "answer": "E",
+  "explanation": "Most cases have no definable cause. The commonest site is Little's area on the septum, and the internal carotid artery is never ligated for epistaxis; the ethmoidal arteries or external carotid branches are tackled instead.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00154"
+  ],
+  "stem": "A young patient has severe nosebleeds. On examination he has multiple bleeding spots on the nasal septum and multiple telangiectasias on the tongue. His father had a similar problem. His bleeding is due to:",
+  "options": {
+   "A": "Idiopathic varicosities",
+   "B": "Nasal picking",
+   "C": "Hypertension",
+   "D": "Osler-Weber-Rendu syndrome",
+   "E": "Liver cirrhosis"
+  },
+  "answer": "D",
+  "explanation": "Hereditary haemorrhagic telangiectasia (Osler-Weber-Rendu) is autosomal dominant, with thin-walled telangiectasias on the nasal mucosa, lips and tongue that bleed recurrently.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00953"
+  ],
+  "stem": "A 45-year-old man with dengue fever, admitted to the medical ward, develops bleeding from both nasal cavities. Which investigation is most helpful to find the cause of his epistaxis?",
+  "options": {
+   "A": "Activated partial thromboplastin time",
+   "B": "Blood complete picture (with platelet count)",
+   "C": "Dengue serology",
+   "D": "Prothrombin time",
+   "E": "Clotting time"
+  },
+  "answer": "B",
+  "explanation": "Bleeding in dengue is mainly due to thrombocytopenia, which a complete blood picture with platelet count shows. Serology only confirms the diagnosis already made.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00111"
+  ],
+  "stem": "A young woman developed deep vein thrombosis while on oral contraceptive pills and was started on warfarin. She then started bleeding from the nose. The best test to check her coagulation status is:",
+  "options": {
+   "A": "Bleeding time",
+   "B": "Clotting time",
+   "C": "Platelet count",
+   "D": "Activated partial thromboplastin time",
+   "E": "Hess test"
+  },
+  "answer": "D",
+  "explanation": "Warfarin is monitored by PT/INR, which is not offered; of the options, APTT is the only clotting-factor test and is also prolonged by warfarin (factors II, IX, X). Bleeding time, platelet count and Hess test assess platelets and capillaries, and whole-blood clotting time is crude.",
+  "key_note": "One paper marked B (Clotting time); D is the best available option, though the question is flawed because PT/INR, the true test for warfarin, is not listed.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01201"
+  ],
+  "stem": "A patient after a road traffic accident presents to the emergency department with severe bleeding from the nose, shortness of breath and multiple wounds. The first thing you will do is:",
+  "options": {
+   "A": "Pass an IV cannula",
+   "B": "Anterior nasal packing",
+   "C": "Pinch the nose",
+   "D": "Secure the airway",
+   "E": "Blood transfusion"
+  },
+  "answer": "D",
+  "explanation": "Resuscitation follows ABC: a breathless patient with heavy nasal bleeding is at risk of aspiration and airway loss, so the airway is secured before circulation and local control of bleeding.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00157"
+  ],
+  "stem": "A 7-year-old girl starts a unilateral nosebleed at school. Which of the following measures can be used to stop her bleeding while she is being shifted to hospital?",
+  "options": {
+   "A": "Apply vasoconstrictive drops",
+   "B": "Injection tranexamic acid (Transamine)",
+   "C": "Make her sit upright",
+   "D": "Pinch her nose",
+   "E": "Pack her nose with cotton"
+  },
+  "answer": "D",
+  "explanation": "Pinching the soft part of the nose with thumb and index finger for about 5 minutes compresses the vessels of Little's area and stops most childhood bleeds; it needs no equipment.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00484"
+  ],
+  "stem": "A young boy presents with epistaxis. What is the first aid treatment?",
+  "options": {
+   "A": "Pressure and pinch on the bridge of the nose",
+   "B": "Anterior nasal packing",
+   "C": "Ice packs",
+   "D": "Pinch the soft part of the nose",
+   "E": "Pinch the soft part of the nose and apply ice packs"
+  },
+  "answer": "E",
+  "explanation": "First aid is pinching the soft (alar) part of the nose for about 5 minutes, which compresses Little's area, with cold compresses to cause reflex vasoconstriction. Pressing on the bony bridge does not compress the bleeding point.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01045"
+  ],
+  "stem": "A 20-year-old man has recurrent mild to moderate epistaxis. What will you advise him to do during an acute episode at home?",
+  "options": {
+   "A": "Lie supine with head up",
+   "B": "Lie supine with head down",
+   "C": "Sit upright with backward inclination",
+   "D": "Rinse the head with cold water",
+   "E": "Sit upright, lean forward and pinch the nose"
+  },
+  "answer": "E",
+  "explanation": "Trotter's position: sitting and leaning forward lets blood drain out rather than be swallowed or aspirated, while pinching compresses Little's area. Lying back or tilting the head back sends blood into the pharynx.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00037",
+   "C01162",
+   "C01818",
+   "C01833",
+   "C01855",
+   "C01980",
+   "C01047",
+   "C01061",
+   "C01074"
+  ],
+  "stem": "A 10-year-old boy comes to OPD with recurrent epistaxis from the left nostril for the last three weeks. On examination there is no active bleeding, but a bleeding point is visible on the anterior part of the left side of the nasal septum. The most appropriate management is:",
+  "options": {
+   "A": "Anterior nasal packing",
+   "B": "Chemical cautery",
+   "C": "Nasal decongestants",
+   "D": "Pinching the nose",
+   "E": "Vessel ligation"
+  },
+  "answer": "B",
+  "explanation": "A visible bleeding point on the anterior septum with recurrent bleeds is treated by chemical cautery with silver nitrate after topical anaesthesia. Packing is for active profuse bleeding, and pinching is only first aid for an active bleed.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00129",
+   "C00139"
+  ],
+  "stem": "A young boy presents to the ENT emergency with a right-sided nosebleed. On examination he has a single arterial bleeding point at Little's area. What is the readily available and cheap way of dealing with this problem?",
+  "options": {
+   "A": "Laser",
+   "B": "Cryotherapy",
+   "C": "Bipolar diathermy",
+   "D": "Silver nitrate cautery",
+   "E": "Anterior nasal packing"
+  },
+  "answer": "D",
+  "explanation": "A silver nitrate stick is cheap, available in every ENT clinic and effective for a single visible point in Little's area. Laser, cryotherapy and bipolar diathermy need equipment, and packing is unnecessary for a localised point.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00117"
+  ],
+  "stem": "Which of the following materials can be used for chemical cauterisation of a bleeding point on the nasal septum?",
+  "options": {
+   "A": "Silver nitrate",
+   "B": "Diathermy",
+   "C": "Acetic acid",
+   "D": "Liquid nitrogen",
+   "E": "Sodium hydroxide"
+  },
+  "answer": "A",
+  "explanation": "A bead of silver nitrate (or a silver nitrate stick) is the standard chemical cauterant for septal bleeding points. Diathermy is electrical, not a material, and liquid nitrogen is cryotherapy.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01046"
+  ],
+  "stem": "Which material is most appropriate for anterior nasal packing?",
+  "options": {
+   "A": "Spongostan",
+   "B": "Ribbon gauze",
+   "C": "Cotton",
+   "D": "Cotton in glove fingerstall",
+   "E": "Rubber sponge"
+  },
+  "answer": "B",
+  "explanation": "Classic anterior packing uses about 1 m of ribbon gauze soaked in liquid paraffin (or BIPP), layered from floor to roof. Loose cotton fragments and is hard to remove.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00489"
+  ],
+  "stem": "All are true for nasal packing except:",
+  "options": {
+   "A": "It is made of ribbon gauze",
+   "B": "BIPP is used",
+   "C": "Polyfax ointment is used",
+   "D": "Toxic shock syndrome may occur",
+   "E": "Septal haematoma may develop"
+  },
+  "answer": "E",
+  "explanation": "Packs are ribbon gauze impregnated with BIPP, paraffin or antibiotic ointment such as Polyfax, and prolonged packing can cause sinusitis and toxic shock syndrome. Septal haematoma follows trauma or septal surgery, not packing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01048"
+  ],
+  "stem": "Anterior nasal packing was done in a 25-year-old woman with severe epistaxis. After what time should the packs usually be removed?",
+  "options": {
+   "A": "3 to 6 hours",
+   "B": "6 to 12 hours",
+   "C": "24 to 48 hours",
+   "D": "5 to 7 days",
+   "E": "After 1 week"
+  },
+  "answer": "C",
+  "explanation": "Packs are removed after about 24 hours if bleeding has stopped and sometimes kept for 2 to 3 days under systemic antibiotics; longer retention risks sinusitis and toxic shock syndrome.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01902"
+  ],
+  "stem": "A 60-year-old woman presents to the emergency department with profuse nasal bleeding. BP is 170/100 mmHg and Hb 10.3 g/dl. On examination the bleeding point is at the level of the middle turbinate and blood is dribbling posteriorly. How will you manage her?",
+  "options": {
+   "A": "Anterior nasal packing",
+   "B": "Posterior nasal packing",
+   "C": "Anterior and posterior nasal packing",
+   "D": "Sphenopalatine artery ligation",
+   "E": "External carotid artery ligation"
+  },
+  "answer": "C",
+  "explanation": "Posterior epistaxis in an elderly hypertensive is first controlled with a postnasal pack (or Foley catheter) combined with an anterior pack, with admission. Arterial ligation is reserved for failure of packing.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01069"
+  ],
+  "stem": "Posterior nasal packing is indicated in all of the following situations except:",
+  "options": {
+   "A": "Severe posterior epistaxis",
+   "B": "Antrochoanal polyp",
+   "C": "Reactionary post-adenoidectomy bleeding",
+   "D": "After removal of nasopharyngeal angiofibroma",
+   "E": "Bleeding not controlled by anterior packing"
+  },
+  "answer": "B",
+  "explanation": "Postnasal packs control haemorrhage from the posterior nasal cavity and nasopharynx, as after adenoidectomy or angiofibroma excision. An antrochoanal polyp is simply removed and needs no posterior pack.",
+  "key_note": "Option E written by reviewer; the source paper had four options.",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00125",
+   "C01919",
+   "C01970"
+  ],
+  "stem": "A 25-year-old woman developed toxic shock syndrome during management of her severe epistaxis. Which of the following is the likely cause?",
+  "options": {
+   "A": "Silver nitrate cautery",
+   "B": "Galvanocautery",
+   "C": "Tranexamic acid (Transamine) injection",
+   "D": "Anterior nasal packing",
+   "E": "Vitamin K injection"
+  },
+  "answer": "D",
+  "explanation": "Retained nasal packs allow toxin-producing Staphylococcus aureus to multiply, causing toxic shock syndrome; hence systemic antibiotics are given when packs stay beyond 24 to 48 hours.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C01987",
+   "C00126"
+  ],
+  "stem": "A 26-year-old man had anterior nasal packing for severe epistaxis after a road traffic accident. The next day he presents with high-grade fever, hypotension and confusion. Which organism is most likely responsible?",
+  "options": {
+   "A": "Streptococcus pneumoniae",
+   "B": "Haemophilus influenzae",
+   "C": "Staphylococcus aureus",
+   "D": "Moraxella catarrhalis",
+   "E": "Escherichia coli"
+  },
+  "answer": "C",
+  "explanation": "Fever, hypotension and confusion after nasal packing suggest toxic shock syndrome, caused by TSST-1 producing Staphylococcus aureus colonising the pack.",
+  "key_note": "",
+  "figure": ""
+ },
+ {
+  "cids": [
+   "C00132",
+   "C00952"
+  ],
+  "stem": "A man was put on intravenous heparin for venous thromboembolism and developed epistaxis. What will you do?",
+  "options": {
+   "A": "Stop heparin and give blood transfusion",
+   "B": "Stop heparin and give normal saline infusion",
+   "C": "Stop heparin and give fresh frozen plasma",
+   "D": "Stop heparin and give protamine sulphate",
+   "E": "Stop heparin and give vitamin K"
+  },
+  "answer": "D",
+  "explanation": "Protamine sulphate binds and neutralises heparin. Vitamin K and fresh frozen plasma reverse warfarin, not heparin.",
+  "key_note": "",
+  "figure": ""
+ }
+]

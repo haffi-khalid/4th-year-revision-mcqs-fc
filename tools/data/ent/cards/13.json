@@ -1,0 +1,242 @@
+[
+ {
+  "id": "13-f1",
+  "f": "Which part of the ear is primarily diseased in otosclerosis?",
+  "a": "The otic capsule (bony labyrinth).",
+  "w": "Spongy vascular bone replaces the dense enchondral layer of the capsule, most often just in front of the oval window, and fixes the stapes footplate.",
+  "h": "Otic capsule, not the membranous labyrinth.",
+  "x": "Do not choose saccule, utricle or canals; the membranous parts are not the primary site.",
+  "r": "Dhingra 6th ed, pdf p.101",
+  "covers": [
+   "13-1"
+  ]
+ },
+ {
+  "id": "13-f2",
+  "f": "At what age does hearing loss in otosclerosis usually begin?",
+  "a": "Between 20 and 30 years.",
+  "w": "Onset is typically in the twenties, painless and slowly progressive; it is rare before 10 and after 40.",
+  "h": "Twenties.",
+  "c": "Some paper keys give 30 to 40 years; the book gives the twenties.",
+  "r": "Dhingra 6th ed, pdf p.101",
+  "covers": [
+   "13-2"
+  ]
+ },
+ {
+  "id": "13-f3",
+  "f": "What is the sex incidence of otosclerosis?",
+  "a": "Females are affected about twice as often as males.",
+  "w": "The disease is commoner in women, so 'both sexes equally' is the false statement in feature lists.",
+  "h": "F:M about 2:1.",
+  "x": "The drum is normal and Rinne is negative, so those are true features.",
+  "r": "Dhingra 6th ed, pdf p.101",
+  "covers": [
+   "13-3"
+  ]
+ },
+ {
+  "id": "13-f4",
+  "f": "What is the effect of pregnancy on otosclerosis?",
+  "a": "It may start or worsen it, so hearing loss and tinnitus increase.",
+  "w": "Hormonal and metabolic changes of pregnancy activate otosclerotic foci; a young pregnant woman with family history and bilateral conductive loss is otosclerosis until proved otherwise.",
+  "h": "Pregnancy fans the focus.",
+  "r": "Dhingra 6th ed, pdf p.101",
+  "covers": [
+   "13-4",
+   "13-9"
+  ]
+ },
+ {
+  "id": "13-f5",
+  "f": "What is paracusis willisii and in which disease is it seen?",
+  "a": "The patient hears better in a noisy place than in quiet; it is a feature of otosclerosis.",
+  "w": "In noise the speaker raises his voice above the background, and the conductively deaf ear copes with this louder speech better than with normal speech.",
+  "h": "Better in the din.",
+  "r": "Dhingra 6th ed, pdf p.102",
+  "covers": [
+   "13-5",
+   "13-6",
+   "13-10"
+  ]
+ },
+ {
+  "id": "13-f6",
+  "f": "What is Schwartze sign and what does it mean?",
+  "a": "A reddish (flamingo) hue of the promontory seen through a normal drum, showing an active vascular otosclerotic focus.",
+  "w": "It is seen only in a minority of early, active cases.",
+  "h": "Flamingo flush = active focus.",
+  "r": "Dhingra 6th ed, pdf p.102",
+  "covers": [
+   "13-7"
+  ]
+ },
+ {
+  "id": "13-f7",
+  "f": "What does the tympanic membrane look like in otosclerosis?",
+  "a": "Normal and mobile.",
+  "w": "The loss is conductive from stapes fixation behind an intact drum, with bone conduction dip at 2000 Hz and onset in the twenties.",
+  "h": "Normal drum, deaf ear.",
+  "r": "Dhingra 6th ed, pdf p.102",
+  "covers": [
+   "13-8"
+  ]
+ },
+ {
+  "id": "13-f8",
+  "f": "A young adult has slowly progressive bilateral hearing loss, normal drums and a family history. What is the diagnosis?",
+  "a": "Otosclerosis.",
+  "w": "A normal drum with bilateral conductive loss, tinnitus, a 2 kHz bone conduction dip and a family history together fit otosclerosis; the tympanogram may be normal early.",
+  "h": "Normal drum plus conductive loss plus family history.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.102",
+  "covers": [
+   "13-11",
+   "13-13"
+  ],
+  "x": "Do not think of serous otitis or ossicular disruption when the drum and the tympanogram are normal."
+ },
+ {
+  "id": "13-f9",
+  "f": "What is Carhart's notch and at which frequency is it maximal?",
+  "a": "A dip in the bone conduction curve of otosclerosis, maximal at 2000 Hz (2 kHz).",
+  "w": "It is an artefact of stapes fixation and disappears after successful stapedectomy.",
+  "h": "Carhart = 2 kHz.",
+  "x": "A dip at 4 kHz suggests noise-induced hearing loss.",
+  "r": "Dhingra 6th ed, pdf p.102",
+  "covers": [
+   "13-14",
+   "13-15"
+  ]
+ },
+ {
+  "id": "13-f10",
+  "f": "Which tympanogram type is expected in otosclerosis?",
+  "a": "Type As (shallow peak, stiff system).",
+  "w": "A fixed stapes stiffens the chain and lowers the peak height; type Ad is ossicular disruption and type B is middle ear fluid.",
+  "h": "s for stiff.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.39",
+  "covers": [
+   "13-12",
+   "13-16"
+  ],
+  "x": "The tympanogram can be normal very early in the disease."
+ },
+ {
+  "id": "13-f11",
+  "f": "What does the 'double ring' sign on CT of the temporal bone indicate?",
+  "a": "Cochlear otosclerosis (otospongiotic bone around the cochlea).",
+  "w": "Demineralised foci around the cochlea give a halo; with a type As tympanogram and absent reflexes this confirms otosclerosis.",
+  "h": "Halo around the cochlea.",
+  "r": "",
+  "covers": [
+   "13-17"
+  ]
+ },
+ {
+  "id": "13-f12",
+  "f": "Which drug has been tried medically in an active otosclerotic focus?",
+  "a": "Sodium fluoride.",
+  "w": "It is given to hasten maturity of the active focus and arrest cochlear loss, but it does not cure and is not generally recommended.",
+  "h": "Fluoride hardens bone.",
+  "r": "Dhingra 6th ed, pdf p.103",
+  "covers": [
+   "13-18"
+  ]
+ },
+ {
+  "id": "13-f13",
+  "f": "What is the treatment of choice for otosclerosis?",
+  "a": "Stapedectomy or stapedotomy with a prosthesis.",
+  "w": "The fixed stapes is replaced by a piston between incus and oval window and about 90% improve; a hearing aid is for those unfit or unwilling.",
+  "h": "Replace the fixed stapes.",
+  "x": "Meniere's disease is a contraindication, not an indication.",
+  "r": "Dhingra 6th ed, pdf p.103",
+  "covers": [
+   "13-19",
+   "13-20"
+  ]
+ },
+ {
+  "id": "13-f14",
+  "f": "Which surgical option is advised for otosclerosis with a Schwartze sign and conductive loss?",
+  "a": "Stapedotomy.",
+  "w": "The surgical option for otosclerosis is stapes surgery, ideally planned once the active red focus has matured.",
+  "r": "Dhingra 6th ed, pdf p.103",
+  "covers": [
+   "13-21"
+  ]
+ },
+ {
+  "id": "13-f15",
+  "f": "Is chemical labyrinthectomy a treatment for otosclerosis?",
+  "a": "No. It is used for intractable Meniere's disease.",
+  "w": "Intratympanic gentamicin destroys vestibular function and has no role in a conductive loss from stapes fixation.",
+  "r": "Dhingra 6th ed, pdf p.119",
+  "covers": [
+   "13-22"
+  ]
+ },
+ {
+  "id": "13-f16",
+  "f": "Is a good speech discrimination score a contraindication to stapes surgery?",
+  "a": "No. A score of 60% or more is a requirement for stapes surgery.",
+  "w": "Contraindications are the only hearing ear, associated Meniere's disease, young children, and divers, athletes or frequent air travellers.",
+  "h": "Good SDS is needed, not forbidden.",
+  "r": "Dhingra 6th ed, pdf p.103",
+  "covers": [
+   "13-23"
+  ]
+ },
+ {
+  "id": "13-f17",
+  "f": "What is removed in stapedectomy?",
+  "a": "The stapes superstructure and the footplate (all or part).",
+  "w": "A prosthesis is then placed between the incus and the oval window; stapedotomy makes only a small hole in the footplate.",
+  "r": "Dhingra 6th ed, pdf p.103",
+  "covers": [
+   "13-24"
+  ]
+ },
+ {
+  "id": "13-f18",
+  "f": "During stapedectomy, which structure is irritated by a prosthesis that is too long, causing sudden vertigo?",
+  "a": "The saccule.",
+  "w": "The saccule lies against the inner surface of the footplate in the vestibule.",
+  "r": "",
+  "covers": [
+   "13-25"
+  ]
+ },
+ {
+  "id": "13-f19",
+  "f": "A patient after stapedectomy gets vertigo and sensorineural loss on sneezing. What is the diagnosis?",
+  "a": "Perilymph fistula.",
+  "w": "A perilymph leak around the prosthesis at the oval window makes pressure changes provoke symptoms; the fistula test may be positive.",
+  "h": "Sneeze plus vertigo after stapes surgery.",
+  "r": "Dhingra 6th ed, pdf p.103",
+  "covers": [
+   "13-26"
+  ]
+ },
+ {
+  "id": "13-f20",
+  "f": "Which types of hearing loss can occur in otosclerosis?",
+  "a": "Conductive (stapedial), sensorineural (cochlear) and mixed.",
+  "w": "Stapes fixation gives conductive loss, cochlear involvement gives sensorineural loss, and both give mixed loss.",
+  "r": "Dhingra 6th ed, pdf p.102",
+  "covers": [
+   "13-27"
+  ]
+ },
+ {
+  "id": "13-f21",
+  "f": "What audiometric criteria select a patient for stapes surgery?",
+  "a": "Air conduction threshold 30 dB or worse, air bone gap of at least 15 dB and speech discrimination 60% or more.",
+  "w": "These show a handicapping, truly conductive loss with a cochlea able to use the gain.",
+  "h": "30, 15, 60.",
+  "r": "Dhingra 6th ed, pdf p.103",
+  "covers": []
+ }
+]

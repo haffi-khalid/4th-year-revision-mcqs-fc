@@ -1,0 +1,168 @@
+[
+ {
+  "id": "59-f1",
+  "covers": [
+   "59-1"
+  ],
+  "f": "What is stridor?",
+  "a": "Noisy breathing from turbulent airflow through a partially narrowed airway; a sign, not a disease",
+  "w": "History and examination decide which investigations are needed.",
+  "x": "Not every case needs the same investigations.",
+  "c": "Option A is also a recognised description; C is the best single answer.",
+  "r": ""
+ },
+ {
+  "id": "59-f2",
+  "covers": [
+   "59-2"
+  ],
+  "f": "In which phase can stridor occur?",
+  "a": "Inspiration, expiration or both (inspiratory, expiratory or biphasic)",
+  "w": "Inspiratory suggests supraglottis or pharynx, expiratory suggests thoracic trachea or bronchi, biphasic suggests glottis, subglottis or cervical trachea.",
+  "h": "Site decides phase.",
+  "r": ""
+ },
+ {
+  "id": "59-f3",
+  "covers": [
+   "59-3"
+  ],
+  "f": "Which is the narrowest part of the airway in children?",
+  "a": "Subglottis",
+  "w": "It lies at the complete cricoid ring, so a little oedema or stenosis causes marked stridor.",
+  "h": "Child subglottis, adult glottis.",
+  "r": ""
+ },
+ {
+  "id": "59-f4",
+  "covers": [
+   "59-4"
+  ],
+  "f": "Which is a cause of stridor in children among these: tonsillitis, rhinitis, deviated septum, foreign body, allergic rhinitis?",
+  "a": "Inhaled foreign body",
+  "w": "A foreign body in the larynx or trachea narrows the airway. Nasal conditions cause nasal block, not stridor.",
+  "r": ""
+ },
+ {
+  "id": "59-f5",
+  "covers": [
+   "59-5"
+  ],
+  "f": "Which condition does NOT cause stridor?",
+  "a": "Nasopharyngeal carcinoma",
+  "w": "It lies above the airway route and presents with neck nodes, epistaxis, nasal block or ear symptoms.",
+  "r": ""
+ },
+ {
+  "id": "59-f6",
+  "covers": [
+   "59-6"
+  ],
+  "f": "Which is NOT a cause of stridor: vocal nodule, glottic cancer, supraglottic cancer, laryngomalacia, foreign body?",
+  "a": "Vocal nodule",
+  "w": "Nodules are small lesions at the anterior and middle third junction of the cords and cause hoarseness, not obstruction.",
+  "r": ""
+ },
+ {
+  "id": "59-f7",
+  "covers": [
+   "59-7"
+  ],
+  "f": "Which is NOT a cause of congenital stridor?",
+  "a": "Acute epiglottitis",
+  "w": "It is an acquired infective cause. Webs, subglottic stenosis, laryngomalacia and vascular anomalies are congenital.",
+  "r": ""
+ },
+ {
+  "id": "59-f8",
+  "covers": [
+   "59-8",
+   "59-9"
+  ],
+  "f": "What is the commonest congenital laryngeal anomaly and the commonest cause of infant stridor?",
+  "a": "Laryngomalacia",
+  "w": "A flaccid supraglottis is sucked in on inspiration. Stridor starts at or soon after birth and usually settles by 2 years. Congenital cord paralysis is second.",
+  "h": "Floppy larynx, commonest.",
+  "r": ""
+ },
+ {
+  "id": "59-f9",
+  "covers": [
+   "59-10",
+   "59-11",
+   "59-12"
+  ],
+  "f": "What is seen in laryngomalacia on laryngoscopy?",
+  "a": "Omega-shaped long epiglottis with floppy aryepiglottic folds",
+  "w": "The epiglottis is elongated and curled on itself and the folds prolapse inward on inspiration. The larynx is an exaggerated infantile type.",
+  "h": "Omega epiglottis.",
+  "x": "A pinhole subglottis suggests subglottic stenosis.",
+  "r": ""
+ },
+ {
+  "id": "59-f10",
+  "covers": [
+   "59-13",
+   "59-14",
+   "59-15"
+  ],
+  "f": "What are the key features and management of laryngomalacia?",
+  "a": "Inspiratory stridor worse on crying, better when prone, normal cry, resolves by about 2 years; usually observation only",
+  "w": "Supraglottoplasty or rarely tracheostomy is kept for severe obstruction or failure to thrive.",
+  "h": "Prone and quiet is better.",
+  "x": "Stridor is not expiratory and prone position helps, not worsens.",
+  "r": ""
+ },
+ {
+  "id": "59-f11",
+  "covers": [
+   "59-16"
+  ],
+  "f": "A 2-month-old has biphasic stridor and dry cough. Most likely diagnosis?",
+  "a": "Congenital subglottic stenosis",
+  "w": "Biphasic stridor comes from glottis, subglottis or cervical trachea. Laryngomalacia gives inspiratory stridor.",
+  "x": "Laryngomalacia is inspiratory only.",
+  "r": ""
+ },
+ {
+  "id": "59-f12",
+  "covers": [
+   "59-17"
+  ],
+  "f": "A newborn has a weak cry and hoarseness. Most likely diagnosis?",
+  "a": "Vocal cord palsy",
+  "w": "An abnormal weak or hoarse cry means a lesion at the cords, such as paralysis or web. The cry is normal in laryngomalacia, subglottic stenosis and haemangioma.",
+  "r": ""
+ },
+ {
+  "id": "59-f13",
+  "covers": [
+   "59-18",
+   "59-19"
+  ],
+  "f": "Which congenital laryngeal anomaly causes choking, coughing and cyanosis on feeds from failure of fusion of the cricoid lamina?",
+  "a": "Laryngeal (laryngo-oesophageal) cleft",
+  "w": "It is a posterior midline defect between larynx and oesophagus, causing aspiration with feeds.",
+  "x": "H-type tracheo-oesophageal fistula looks similar but is not a laryngeal anomaly.",
+  "r": ""
+ },
+ {
+  "id": "59-f14",
+  "covers": [
+   "59-20"
+  ],
+  "f": "What is the first-line medical therapy for subglottic haemangioma in its proliferative phase?",
+  "a": "Propranolol",
+  "w": "A compressible bluish subglottic lesion with recurrent croup-like stridor is a haemangioma. Steroids, tracheostomy and CO2 laser remain alternatives.",
+  "x": "Do not choose steroids as first line.",
+  "r": ""
+ },
+ {
+  "id": "59-f15",
+  "covers": [],
+  "f": "Which infant airway condition gives stridor that worsens on crying and eases in the prone position?",
+  "a": "Laryngomalacia",
+  "w": "Crying increases inspiratory suction on the floppy supraglottis, prone position pulls the tongue base forward.",
+  "r": ""
+ }
+]

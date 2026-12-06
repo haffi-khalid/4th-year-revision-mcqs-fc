@@ -1,0 +1,331 @@
+[
+ {
+  "id": "25-f1",
+  "f": "What forms the skeleton of the nasal tip?",
+  "a": "Alar (lower lateral) cartilages.",
+  "w": "Their medial and lateral crura shape the tip. Upper lateral cartilages support the middle third of the dorsum.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.149",
+  "covers": [
+   "25-1"
+  ]
+ },
+ {
+  "id": "25-f2",
+  "f": "Is the nasal vestibule lined by respiratory mucosa?",
+  "a": "No, it is lined by skin with vibrissae, sebaceous and sweat glands.",
+  "w": "Respiratory (ciliated columnar) mucosa begins only beyond the limen nasi.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.150",
+  "covers": [
+   "25-2"
+  ]
+ },
+ {
+  "id": "25-f3",
+  "f": "Severe pain, redness and tenderness of the nasal tip: diagnosis?",
+  "a": "Furuncle (boil) of the nose.",
+  "w": "It is an infection of a hair follicle in the vestibule with exquisite pain and tenderness.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.160",
+  "covers": [
+   "25-3"
+  ]
+ },
+ {
+  "id": "25-f4",
+  "f": "Commonest organism in a nasal furuncle?",
+  "a": "Staphylococcus aureus.",
+  "w": "It infects the hair follicles of the vestibule.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.160",
+  "covers": [
+   "25-4"
+  ]
+ },
+ {
+  "id": "25-f5",
+  "f": "Commonest site of a nasal boil?",
+  "a": "Vestibule of the nose.",
+  "w": "It arises from hair follicles in hair-bearing vestibular skin.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.160",
+  "covers": [
+   "25-5"
+  ]
+ },
+ {
+  "id": "25-f6",
+  "f": "Which is NOT a feature of a nasal furuncle: pain, swelling, tenderness or epistaxis?",
+  "a": "Epistaxis.",
+  "w": "The infection is in vestibular skin, not the vascular septal mucosa.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.160",
+  "covers": [
+   "25-6"
+  ]
+ },
+ {
+  "id": "25-f7",
+  "f": "Two main predisposing factors for recurrent nasal boils?",
+  "a": "Diabetes mellitus and nose scratching or picking.",
+  "w": "Picking the nose or plucking vibrissae introduces staphylococci; diabetes lowers resistance and favours recurrence.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.160",
+  "covers": [
+   "25-7"
+  ]
+ },
+ {
+  "id": "25-f8",
+  "f": "Recurrent nasal boils in a middle-aged adult: best next step?",
+  "a": "Investigate for diabetes mellitus.",
+  "w": "Antibiotics treat each episode but recurrence continues until the cause is controlled.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "25-8"
+  ]
+ },
+ {
+  "id": "25-f9",
+  "f": "How is nasal furunculosis managed, and what must be avoided?",
+  "a": "Antibiotics (systemic and topical), warm compresses and analgesics; never squeeze it.",
+  "w": "Squeezing can spread infection to the cavernous sinus.",
+  "h": "",
+  "x": "Do not squeeze or incise early.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.160",
+  "covers": [
+   "25-9"
+  ]
+ },
+ {
+  "id": "25-f10",
+  "f": "What is rhinophyma?",
+  "a": "A benign tumour of the nasal tip from sebaceous gland hypertrophy.",
+  "w": "It is slow growing, seen in men past middle age, often with long-standing acne rosacea. Treat by paring with knife or CO2 laser.",
+  "h": "",
+  "x": "",
+  "c": "Association with acne rosacea is also true; the exam key is benign tumour.",
+  "r": "Dhingra 6th ed, pdf p.159",
+  "covers": [
+   "25-10",
+   "25-11"
+  ]
+ },
+ {
+  "id": "25-f11",
+  "f": "Isolated hump on the nasal dorsum with normal septum and airway: operation?",
+  "a": "Reduction rhinoplasty.",
+  "w": "Septorhinoplasty is only needed if a septal deformity coexists.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.158",
+  "covers": [
+   "25-12"
+  ]
+ },
+ {
+  "id": "25-f12",
+  "f": "Saddle deformity of the nose: best treatment?",
+  "a": "Augmentation rhinoplasty.",
+  "w": "The depressed dorsum is filled with cartilage (septal or auricular) or iliac bone; autografts are preferred over synthetic implants.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.158",
+  "covers": [
+   "25-13"
+  ]
+ },
+ {
+  "id": "25-f13",
+  "f": "Most common facial fracture, and how is it diagnosed?",
+  "a": "Nasal bone fracture; diagnosed mainly clinically.",
+  "w": "Palpation shows deformity, tenderness, crepitus and mobility. X-rays may miss it.",
+  "h": "",
+  "x": "A normal X-ray does not exclude a nasal fracture.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.197",
+  "covers": [
+   "25-14",
+   "25-16"
+  ]
+ },
+ {
+  "id": "25-f14",
+  "f": "What is the simplest nasal fracture caused by minimal trauma?",
+  "a": "Chevallet fracture.",
+  "w": "It is a simple vertical fracture of the septal cartilage from the anterior nasal spine.",
+  "h": "",
+  "x": "Jarjavay is a horizontal septal fracture from a frontal blow.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.162",
+  "covers": [
+   "25-15"
+  ]
+ },
+ {
+  "id": "25-f15",
+  "f": "Nasal bone fracture on X-ray with no deformity: treatment?",
+  "a": "None.",
+  "w": "Only displaced fractures need reduction; always exclude a septal haematoma.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.197",
+  "covers": [
+   "25-17"
+  ]
+ },
+ {
+  "id": "25-f16",
+  "f": "Fresh nasal fracture seen before swelling develops: when to reduce?",
+  "a": "Immediately, by closed reduction.",
+  "w": "Without oedema the deformity is clear and accurate manipulation is possible.",
+  "h": "",
+  "x": "",
+  "c": "Dhingra also accepts delayed reduction at 5-7 days; exam key is immediate when no swelling.",
+  "r": "Dhingra 6th ed, pdf p.197",
+  "covers": [
+   "25-18",
+   "25-20"
+  ]
+ },
+ {
+  "id": "25-f17",
+  "f": "Nasal fracture with swelling already present: when to reduce?",
+  "a": "After oedema settles, about 5 to 7 days.",
+  "w": "By 2 weeks bones start to unite and closed reduction becomes difficult.",
+  "h": "",
+  "x": "Waiting 2 weeks is too late.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.197",
+  "covers": [
+   "25-19",
+   "25-21"
+  ]
+ },
+ {
+  "id": "25-f18",
+  "f": "Which instrument reduces a fractured nasal septum?",
+  "a": "Asch's forceps.",
+  "w": "Walsham's forceps are used to disimpact and realign fractured nasal bones.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.197",
+  "covers": [
+   "25-22"
+  ]
+ },
+ {
+  "id": "25-f19",
+  "f": "First priority in severe midfacial trauma?",
+  "a": "Securing the airway.",
+  "w": "Midface fractures obstruct the airway by blood, displaced tissue and swelling; fixation waits.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.196",
+  "covers": [
+   "25-23"
+  ]
+ },
+ {
+  "id": "25-f20",
+  "f": "Most common injury associated with maxillofacial trauma?",
+  "a": "Brain (head) injury.",
+  "w": "Forces breaking the face are transmitted to the cranium; still exclude cervical spine injury.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.196",
+  "covers": [
+   "25-24"
+  ]
+ },
+ {
+  "id": "25-f21",
+  "f": "In children with maxillofacial trauma, is cervical spine injury more likely in the upper or lower spine?",
+  "a": "The upper cervical spine; a greater risk of LOWER cervical injury is the false statement.",
+  "w": "Their cervical injuries are upper because of a large head; intracranial injury is more frequent and midface fractures are rare in young children.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "25-25"
+  ]
+ },
+ {
+  "id": "25-f22",
+  "f": "Anterior open bite may follow all except which fracture?",
+  "a": "Naso-orbito-ethmoid fracture does not cause it.",
+  "w": "Open bite follows fractures displacing the tooth-bearing bones, such as Le Fort maxillary and bilateral condylar fractures.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.200",
+  "covers": [
+   "25-26"
+  ]
+ },
+ {
+  "id": "25-f23",
+  "f": "Which part of the orbit is involved in a classic blow-out fracture?",
+  "a": "The orbital floor.",
+  "w": "A blunt blow to the globe fractures the floor, herniating contents into the maxillary antrum.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.199",
+  "covers": [
+   "25-27"
+  ]
+ },
+ {
+  "id": "25-f24",
+  "f": "Diplopia, enophthalmos and a tear-drop opacity on Waters' view after eye trauma: diagnosis?",
+  "a": "Blow-out fracture of the orbit.",
+  "w": "Herniated orbital fat in the antrum gives the tear-drop; inferior rectus entrapment causes diplopia.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.199",
+  "covers": [
+   "25-28"
+  ]
+ },
+ {
+  "id": "25-f25",
+  "f": "Blow-out fracture: is there exophthalmos?",
+  "a": "No, enophthalmos occurs.",
+  "w": "Orbital contents herniate into the antrum. The floor can be reduced transantrally (Caldwell-Luc).",
+  "h": "",
+  "x": "Exophthalmos is the false statement.",
+  "c": "",
+  "r": "Dhingra 6th ed, pdf p.199",
+  "covers": [
+   "25-29"
+  ]
+ }
+]

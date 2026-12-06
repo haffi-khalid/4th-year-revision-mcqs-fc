@@ -1,0 +1,208 @@
+[
+ {
+  "id": "11-f1",
+  "f": "What is cholesteatoma?",
+  "a": "A sac of keratin debris lined by keratinising squamous epithelium",
+  "w": "Skin in the wrong place; it contains no cholesterol.",
+  "x": "Cholesterol granuloma is a different lesion.",
+  "r": "Dhingra 6th ed, pdf p.82",
+  "covers": [
+   "11-1"
+  ]
+ },
+ {
+  "id": "11-f2",
+  "f": "What are the accepted theories of acquired cholesteatoma formation?",
+  "a": "Invagination of a retraction pocket, epithelial invasion through a perforation, squamous metaplasia and basal cell hyperplasia (congenital rests for congenital type); otosclerosis is not one",
+  "w": "Accepted theories: congenital rests, invagination, epithelial invasion, metaplasia and basal cell hyperplasia.",
+  "x": "Otosclerosis is a disease of the otic capsule bone.",
+  "r": "Dhingra 6th ed, pdf p.82",
+  "covers": [
+   "11-2"
+  ]
+ },
+ {
+  "id": "11-f3",
+  "f": "Commonest bacteria in chronic suppurative otitis media?",
+  "a": "Pseudomonas aeruginosa and Staphylococcus aureus",
+  "w": "Proteus and E. coli also occur.",
+  "x": "Strep pneumoniae and H. influenzae are acute otitis media organisms.",
+  "r": "Dhingra 6th ed, pdf p.85",
+  "covers": [
+   "11-3"
+  ]
+ },
+ {
+  "id": "11-f4",
+  "f": "First ossicular part eroded in CSOM with cholesteatoma?",
+  "a": "Long process of incus",
+  "w": "It has a tenuous blood supply and lies in the path of disease; stapes superstructure is next.",
+  "r": "Dhingra 6th ed, pdf p.84",
+  "covers": [
+   "11-4"
+  ]
+ },
+ {
+  "id": "11-f5",
+  "f": "Usual cause of tympanosclerosis?",
+  "a": "Infection (previous otitis media)",
+  "w": "Hyalinisation and calcification of the fibrous layer follow healed inflammation.",
+  "x": "Also seen after grommets, but infection is commonest.",
+  "r": "Dhingra 6th ed, pdf p.85",
+  "covers": [
+   "11-5"
+  ]
+ },
+ {
+  "id": "11-f6",
+  "f": "Where is the perforation in tubotympanic CSOM?",
+  "a": "Central, in the pars tensa",
+  "w": "Profuse mucoid odourless discharge accompanies it.",
+  "h": "Safe = central.",
+  "x": "Attic, marginal perforation and retraction pocket belong to atticoantral disease.",
+  "r": "Dhingra 6th ed, pdf p.84",
+  "covers": [
+   "11-6",
+   "11-9"
+  ]
+ },
+ {
+  "id": "11-f7",
+  "f": "Main symptom of tubotympanic CSOM?",
+  "a": "Profuse mucopurulent ear discharge",
+  "w": "Mucosal disease gives non-offensive discharge.",
+  "r": "",
+  "covers": [
+   "11-7"
+  ]
+ },
+ {
+  "id": "11-f8",
+  "f": "Which is NOT seen in tubotympanic CSOM?",
+  "a": "Marginal perforation",
+  "w": "A perforation reaching the annulus is a hallmark of atticoantral disease.",
+  "r": "Dhingra 6th ed, pdf p.84",
+  "covers": [
+   "11-8"
+  ]
+ },
+ {
+  "id": "11-f9",
+  "f": "Long-standing profuse odourless discharge with central pars tensa perforation: diagnosis?",
+  "a": "Tubotympanic (safe) CSOM",
+  "w": "Profuse non-offensive discharge with a central perforation is safe disease.",
+  "r": "Dhingra 6th ed, pdf p.84",
+  "covers": [
+   "11-10",
+   "11-11"
+  ]
+ },
+ {
+  "id": "11-f10",
+  "f": "Chronic cough, low fever, purulent ear discharge and multiple drum perforations: diagnosis?",
+  "a": "Tuberculous otitis media",
+  "w": "Multiple perforations are characteristic.",
+  "r": "Dhingra 6th ed, pdf p.89",
+  "covers": [
+   "11-12"
+  ]
+ },
+ {
+  "id": "11-f11",
+  "f": "Perforation typical of atticoantral CSOM?",
+  "a": "Posterosuperior marginal (or attic) perforation",
+  "w": "Cholesteatoma forms through these.",
+  "x": "Central perforations indicate tubotympanic disease.",
+  "r": "Dhingra 6th ed, pdf p.84",
+  "covers": [
+   "11-13"
+  ]
+ },
+ {
+  "id": "11-f12",
+  "f": "Discharge in atticoantral disease with cholesteatoma and granulations?",
+  "a": "Scanty, foul smelling, painless, may be blood stained",
+  "w": "Bleeding from granulations stains it.",
+  "x": "Mucoid discharge needs mucosal disease.",
+  "r": "",
+  "covers": [
+   "11-14",
+   "11-15"
+  ]
+ },
+ {
+  "id": "11-f13",
+  "f": "Schwartze sign: which disease?",
+  "a": "Active otosclerosis, not CSOM",
+  "w": "It is a flamingo pink flush on the promontory.",
+  "r": "Dhingra 6th ed, pdf p.102",
+  "covers": [
+   "11-16"
+  ]
+ },
+ {
+  "id": "11-f14",
+  "f": "Best initial treatment of active tubotympanic CSOM?",
+  "a": "Aural toilet with topical antibiotic ear drops",
+  "w": "Dry the ear first, then repair the perforation.",
+  "x": "Mastoid exploration is for unsafe disease.",
+  "r": "Dhingra 6th ed, pdf p.86",
+  "covers": [
+   "11-17"
+  ]
+ },
+ {
+  "id": "11-f15",
+  "f": "Dry central perforation with conductive loss: treatment of choice?",
+  "a": "Myringoplasty",
+  "w": "It stops recurrent infection and improves hearing; a diver with a dead ear still needs it to keep water out.",
+  "r": "",
+  "covers": [
+   "11-18",
+   "11-20"
+  ]
+ },
+ {
+  "id": "11-f16",
+  "f": "Commonest graft for myringoplasty?",
+  "a": "Temporalis fascia",
+  "w": "Thin, strong, low metabolic demand and in the same field; tragal perichondrium is the alternative.",
+  "r": "Dhingra 6th ed, pdf p.421",
+  "covers": [
+   "11-19"
+  ]
+ },
+ {
+  "id": "11-f17",
+  "f": "Scanty foul discharge with pearly white keratin in pars flaccida: best treatment?",
+  "a": "Mastoid exploration (modified radical mastoidectomy)",
+  "w": "This is attic cholesteatoma; antibiotics only reduce discharge.",
+  "r": "",
+  "covers": [
+   "11-21"
+  ]
+ },
+ {
+  "id": "11-f18",
+  "f": "Cholesteatoma in attic and mastoid with ossicular erosion: surgery?",
+  "a": "Modified radical (or radical) mastoidectomy",
+  "w": "Canal wall down surgery clears the matrix; ossicular reconstruction may be staged.",
+  "x": "Antibiotics and suction do not remove the matrix.",
+  "r": "",
+  "covers": [
+   "11-22",
+   "11-23"
+  ]
+ },
+ {
+  "id": "11-f19",
+  "f": "Indications for radical mastoidectomy, and where is it not used?",
+  "a": "Unsafe CSOM in a dead ear or disease not otherwise clearable; not for acute mastoiditis",
+  "w": "Acute mastoiditis needs cortical mastoidectomy, which preserves the middle ear.",
+  "r": "",
+  "covers": [
+   "11-24",
+   "11-25"
+  ]
+ }
+]

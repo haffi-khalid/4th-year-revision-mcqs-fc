@@ -1,0 +1,676 @@
+[
+ {
+  "id": "16-f1",
+  "f": "Which carbohydrate is the sugar of milk?",
+  "a": "Lactose",
+  "w": "Lactose is a disaccharide of glucose plus galactose, found only in milk.",
+  "x": "Galactose is just one component, not the milk sugar itself.",
+  "r": "Excel Community Medicine, pdf p.277",
+  "covers": [
+   "16-1"
+  ]
+ },
+ {
+  "id": "16-f2",
+  "f": "Under which macronutrient group is dietary fibre (cellulose) classed, and what is its use in constipation?",
+  "a": "Carbohydrate (non-starch polysaccharide); it adds bulk and relieves constipation",
+  "w": "Cellulose cannot be digested but it holds water and bulks the stool, so it stimulates bowel movement and helps prevent chronic disease.",
+  "x": "Do not pick protein or fat just because the patient is thin.",
+  "r": "Excel Community Medicine, pdf p.271",
+  "covers": [
+   "16-2",
+   "16-3"
+  ]
+ },
+ {
+  "id": "16-f3",
+  "f": "How many kcal per gram do fat and carbohydrate give?",
+  "a": "Fat 9 kcal/g; carbohydrate 4 kcal/g (protein 4, alcohol 7)",
+  "w": "Fat gives more than twice the energy of carbohydrate or protein per gram.",
+  "h": "Fat 9, carb and protein 4, alcohol 7.",
+  "r": "Excel Community Medicine, pdf p.272",
+  "covers": [
+   "16-4",
+   "16-50"
+  ]
+ },
+ {
+  "id": "16-f4",
+  "f": "About how much cholesterol does one whole egg (60 to 65 g) contain?",
+  "a": "About 200 mg",
+  "w": "All of it is in the yolk. The 300 mg figure is the daily upper limit of dietary cholesterol, not the egg content.",
+  "x": "Confusing 300 mg/day limit with the egg content.",
+  "c": "Paper key had 300 mg; the audited MCQ answer is 200 mg.",
+  "r": "",
+  "covers": [
+   "16-5"
+  ]
+ },
+ {
+  "id": "16-f5",
+  "f": "Are arginine and proline essential or non-essential amino acids?",
+  "a": "Non-essential (arginine is semi-essential during growth)",
+  "w": "The body can make these, so they need not come from the diet.",
+  "x": "Leucine, lysine, valine, threonine, phenylalanine and methionine are essential.",
+  "r": "",
+  "covers": [
+   "16-6",
+   "16-55"
+  ]
+ },
+ {
+  "id": "16-f6",
+  "f": "What is the limiting amino acid in pulses, and in cereals?",
+  "a": "Pulses: methionine. Cereals: lysine",
+  "w": "Eating cereal with pulses (roti with dal) supplies each missing amino acid, which is mutual supplementation.",
+  "h": "Pulses lack Methionine, cereals lack Lysine.",
+  "x": "Reversing the two.",
+  "r": "",
+  "covers": [
+   "16-7",
+   "16-57"
+  ]
+ },
+ {
+  "id": "16-f7",
+  "f": "Which food protein is taken as the reference protein?",
+  "a": "Egg protein",
+  "w": "It has all essential amino acids in ideal proportion and near 100% utilisation, so other proteins are compared with it.",
+  "r": "",
+  "covers": [
+   "16-8"
+  ]
+ },
+ {
+  "id": "16-f8",
+  "f": "What is net protein utilization (NPU)?",
+  "a": "Digestibility coefficient multiplied by biological value (divided by 100)",
+  "w": "It is the percentage of ingested nitrogen retained in the body and measures protein quality.",
+  "x": "NPU is not a measure of the body's protein state.",
+  "r": "",
+  "covers": [
+   "16-9"
+  ]
+ },
+ {
+  "id": "16-f9",
+  "f": "When is protein need per kg body weight highest, and what is the adult allowance?",
+  "a": "Highest in infancy; adult allowance is 1 g/kg/day",
+  "w": "Infants grow rapidly so they need about 2 g/kg or more.",
+  "x": "Newer revisions use about 0.83 g/kg, but 1 g/kg is the textbook figure.",
+  "r": "Excel Community Medicine, pdf p.271",
+  "covers": [
+   "16-10",
+   "16-54"
+  ]
+ },
+ {
+  "id": "16-f10",
+  "f": "What are the recommended shares of total energy from protein, fat and carbohydrate?",
+  "a": "Protein 10 to 15%, fat 15 to 30%, carbohydrate 55 to 75%",
+  "w": "A diet with 15% protein, 40% fat and 45% carbohydrate has acceptable protein but too much fat and too little carbohydrate.",
+  "x": "Calling the whole diet balanced because protein is in range.",
+  "r": "Excel Community Medicine, pdf p.286",
+  "covers": [
+   "16-11",
+   "16-12"
+  ]
+ },
+ {
+  "id": "16-f11",
+  "f": "How is adult male BMR estimated from body surface area?",
+  "a": "About 40 kcal per m2 per hour, times 24",
+  "w": "Surface area 1.75 m2 gives 40 x 1.75 x 24 = 1680 kcal/day; 2.25 m2 gives 2160 kcal/day.",
+  "r": "",
+  "covers": [
+   "16-13",
+   "16-52"
+  ]
+ },
+ {
+  "id": "16-f12",
+  "f": "Which of these are fat-soluble vitamins?",
+  "a": "A, D, E (tocopherol) and K",
+  "w": "Biotin, niacin, pantothenic acid and pyridoxine are water-soluble B-complex vitamins.",
+  "h": "ADEK.",
+  "r": "Excel Community Medicine, pdf p.272",
+  "covers": [
+   "16-14"
+  ]
+ },
+ {
+  "id": "16-f13",
+  "f": "What is the order of appearance of vitamin A deficiency eye signs?",
+  "a": "Night blindness, conjunctival xerosis, Bitot's spots, corneal xerosis (then ulceration and keratomalacia)",
+  "w": "Night blindness is earliest; corneal involvement is late and severe.",
+  "h": "Night, Conjunctiva, Bitot, Cornea.",
+  "r": "",
+  "covers": [
+   "16-15"
+  ]
+ },
+ {
+  "id": "16-f14",
+  "f": "What is the umbrella term for all eye signs of vitamin A deficiency, and its most severe lesion?",
+  "a": "Xerophthalmia; keratomalacia is the most severe lesion",
+  "w": "WHO groups night blindness through keratomalacia under xerophthalmia.",
+  "r": "Excel Community Medicine, pdf p.287",
+  "covers": [
+   "16-16",
+   "16-68"
+  ]
+ },
+ {
+  "id": "16-f15",
+  "f": "Night blindness with Bitot's spots (even with recurrent diarrhoea) points to which deficiency?",
+  "a": "Vitamin A",
+  "w": "Night blindness is the earliest symptom, and Bitot's spots are foamy triangular conjunctival patches. Diarrhoea both causes and results from the deficiency.",
+  "x": "Bone deformity points to vitamin D, dermatitis to niacin.",
+  "r": "",
+  "covers": [
+   "16-17",
+   "16-18",
+   "16-69"
+  ]
+ },
+ {
+  "id": "16-f16",
+  "f": "What is the treatment of a child with night blindness or xerophthalmia?",
+  "a": "High-dose vitamin A (200,000 IU for a child over 1 year); cod liver oil is a rich source",
+  "w": "It is an urgent eye emergency; glasses or antibiotics do not help.",
+  "x": "Diet advice (green leafy vegetables) is long-term prevention, not the immediate treatment.",
+  "r": "",
+  "covers": [
+   "16-19",
+   "16-71"
+  ]
+ },
+ {
+  "id": "16-f17",
+  "f": "Which vitamin is given during polio campaigns to reduce measles complications?",
+  "a": "Vitamin A",
+  "w": "It lowers measles complications and deaths in children.",
+  "r": "",
+  "covers": [
+   "16-20"
+  ]
+ },
+ {
+  "id": "16-f18",
+  "f": "Which vitamin is called the anti-infective vitamin?",
+  "a": "Vitamin A",
+  "w": "It maintains epithelial barriers and immunity, so supplements reduce infection and child mortality.",
+  "x": "Vitamin C is not the anti-infective vitamin.",
+  "c": "Paper key marked E (vitamin C) with a question mark; the audited answer is vitamin A.",
+  "r": "",
+  "covers": [
+   "16-21"
+  ]
+ },
+ {
+  "id": "16-f19",
+  "f": "Is vitamin A fat or water soluble, and which is its richest natural source?",
+  "a": "Fat soluble; fish (cod, shark) liver oil is the richest source",
+  "w": "It is stored in the liver as retinyl palmitate. Carrots and mango give carotene, which is less efficiently converted.",
+  "r": "",
+  "covers": [
+   "16-66",
+   "16-67"
+  ]
+ },
+ {
+  "id": "16-f20",
+  "f": "Which serum test confirms vitamin A deficiency in a child with dry, thickened, wrinkled conjunctiva?",
+  "a": "Serum retinol (low, below 20 mcg/dL)",
+  "w": "The picture is conjunctival xerosis of vitamin A deficiency.",
+  "r": "Excel Community Medicine, pdf p.280",
+  "covers": [
+   "16-70"
+  ]
+ },
+ {
+  "id": "16-f21",
+  "f": "Which vitamin deficiency causes beriberi, and which nutrient does rice milling remove?",
+  "a": "Thiamine (vitamin B1); milling removes thiamine from the outer layer and germ",
+  "w": "Polished rice diets cause beriberi; parboiling before milling preserves thiamine.",
+  "r": "Excel Community Medicine, pdf p.287",
+  "covers": [
+   "16-22",
+   "16-74"
+  ]
+ },
+ {
+  "id": "16-f22",
+  "f": "A chronic alcoholic with anorexia, painful legs and ataxic gait lacks which vitamin?",
+  "a": "Thiamine (B1)",
+  "w": "Alcoholism gives thiamine deficiency: dry beriberi neuropathy and Wernicke ataxia.",
+  "r": "",
+  "covers": [
+   "16-23"
+  ]
+ },
+ {
+  "id": "16-f23",
+  "f": "What is the commonest lesion of riboflavin deficiency?",
+  "a": "Angular stomatitis",
+  "w": "It is used as an index of riboflavin status in children; cheilosis and glossitis also occur.",
+  "r": "",
+  "covers": [
+   "16-24"
+  ]
+ },
+ {
+  "id": "16-f24",
+  "f": "Which deficiency causes dermatitis, diarrhoea and dementia, and which staple food is linked?",
+  "a": "Niacin (B3): pellagra; maize eaters",
+  "w": "Maize niacin is bound and its excess leucine interferes with niacin use.",
+  "h": "Three Ds (dermatitis, diarrhoea, dementia), then death.",
+  "x": "Pairing scurvy or pernicious anaemia with B vitamins wrongly.",
+  "r": "Excel Community Medicine, pdf p.287",
+  "covers": [
+   "16-25",
+   "16-26",
+   "16-27",
+   "16-75"
+  ]
+ },
+ {
+  "id": "16-f25",
+  "f": "Which vitamin is given with anti-TB drugs to prevent peripheral neuropathy?",
+  "a": "Pyridoxine (B6)",
+  "w": "Isoniazid antagonises pyridoxine.",
+  "r": "",
+  "covers": [
+   "16-28"
+  ]
+ },
+ {
+  "id": "16-f26",
+  "f": "Which vitamin lacks in a strict vegetarian or fruit-and-vegetable only dieter with macrocytic anaemia, and what anaemia does folate or B12 deficiency cause?",
+  "a": "Vitamin B12; megaloblastic (macrocytic) anaemia",
+  "w": "B12 is found only in animal foods. Folate and B12 are needed for DNA synthesis.",
+  "x": "Microcytic hypochromic anaemia is the iron deficiency picture.",
+  "r": "Excel Community Medicine, pdf p.287",
+  "covers": [
+   "16-29",
+   "16-76",
+   "16-77"
+  ]
+ },
+ {
+  "id": "16-f27",
+  "f": "Swollen bleeding gums, painful limbs and haemorrhagic rash in a child fed only cow's milk indicate which deficiency, and what else does that vitamin do?",
+  "a": "Vitamin C (scurvy); it also aids iron absorption and wound healing",
+  "w": "Cow's milk is poor in vitamin C. Infantile scurvy causes subperiosteal bleeding with pseudoparalysis. Vitamin C reduces ferric to ferrous iron and is needed for collagen.",
+  "r": "Excel Community Medicine, pdf p.287",
+  "covers": [
+   "16-30",
+   "16-78",
+   "16-79"
+  ]
+ },
+ {
+  "id": "16-f28",
+  "f": "Which vitamin aids calcium absorption and what does its deficiency cause?",
+  "a": "Vitamin D; rickets in children, osteomalacia in adults (which deforms the pelvis and obstructs labour)",
+  "w": "Calcitriol increases intestinal absorption of calcium and phosphorus. Convulsions from low calcium, spinal deformity and a wide wrist are clues to rickets.",
+  "x": "Osteomalacia is the adult form, not for a 2-year-old.",
+  "r": "Excel Community Medicine, pdf p.287",
+  "covers": [
+   "16-31",
+   "16-72",
+   "16-97"
+  ]
+ },
+ {
+  "id": "16-f29",
+  "f": "What is the common dietary source of vitamin K?",
+  "a": "Green leafy vegetables (also made by gut bacteria)",
+  "w": "Fresh green leaves are the main dietary source; intestinal flora also synthesise it.",
+  "r": "",
+  "covers": [
+   "16-32"
+  ]
+ },
+ {
+  "id": "16-f30",
+  "f": "Which vitamin is given at birth to prevent haemorrhagic disease of the newborn?",
+  "a": "Vitamin K (1 mg IM)",
+  "w": "Newborns have low prothrombin stores and no established gut flora to make vitamin K.",
+  "r": "",
+  "covers": [
+   "16-73"
+  ]
+ },
+ {
+  "id": "16-f31",
+  "f": "What is the main cause of anaemia in Pakistani women of reproductive age, and the likely deficiency in a pregnant woman with Hb 9 g/dl?",
+  "a": "Insufficient dietary iron; iron deficiency",
+  "w": "Pregnancy anaemia is Hb below 11 g/dl. Worms and menstrual loss contribute less than low intake and poor bioavailability.",
+  "r": "",
+  "covers": [
+   "16-33",
+   "16-34"
+  ]
+ },
+ {
+  "id": "16-f32",
+  "f": "What is the most sensitive test for iron status?",
+  "a": "Serum ferritin",
+  "w": "It reflects iron stores and falls first.",
+  "r": "",
+  "covers": [
+   "16-35"
+  ]
+ },
+ {
+  "id": "16-f33",
+  "f": "A neck swelling in a hilly area (Murree), even a small euthyroid goitre, is due to which deficiency and what is the key advice?",
+  "a": "Iodine; use iodized salt",
+  "w": "Soil iodine is low in hilly areas. Weakness and constipation suggest hypothyroidism. FNAC is for nodules.",
+  "r": "",
+  "covers": [
+   "16-36",
+   "16-94"
+  ]
+ },
+ {
+  "id": "16-f34",
+  "f": "What is the best index for surveillance of iodine deficiency?",
+  "a": "Urinary iodine excretion",
+  "w": "About 90% of ingested iodine is excreted in urine, so it shows recent intake.",
+  "r": "",
+  "covers": [
+   "16-37"
+  ]
+ },
+ {
+  "id": "16-f35",
+  "f": "Among wheat flour, fresh fruits, ground nuts, white rice and fresh vegetables, which is the best vehicle for iodine fortification?",
+  "a": "Wheat flour",
+  "w": "Fortification needs a processed staple eaten steadily by everyone; fresh produce cannot be fortified. In practice salt is the usual iodine vehicle.",
+  "x": "If salt is offered, choose salt.",
+  "c": "Paper key marked fresh vegetables; audited answer is wheat flour among these options.",
+  "r": "",
+  "covers": [
+   "16-38"
+  ]
+ },
+ {
+  "id": "16-f36",
+  "f": "How can endemic cretinism (hypotonia, myxoedematous face, macroglossia, hernia) be prevented?",
+  "a": "Iodized salt for the mother in child-bearing age",
+  "w": "The disorder comes from maternal iodine deficiency, so adequacy before and during pregnancy is needed.",
+  "r": "",
+  "covers": [
+   "16-80"
+  ]
+ },
+ {
+  "id": "16-f37",
+  "f": "Which mineral deficiency is associated with dental caries?",
+  "a": "Fluoride (water fluoride below 0.5 mg/L)",
+  "w": "Excess fluoride causes fluorosis.",
+  "r": "",
+  "covers": [
+   "16-39"
+  ]
+ },
+ {
+  "id": "16-f38",
+  "f": "What sign separates kwashiorkor from marasmus, and which sign is NOT seen in marasmus?",
+  "a": "Oedema is present in kwashiorkor only; hypopigmented sparse hair is also kwashiorkor, not marasmus",
+  "w": "Marasmus shows gross wasting, no fat and a good appetite.",
+  "r": "Excel Community Medicine, pdf p.282",
+  "covers": [
+   "16-40",
+   "16-83"
+  ]
+ },
+ {
+  "id": "16-f39",
+  "f": "Compare weight and signs of marasmus and kwashiorkor.",
+  "a": "Marasmus: below 60% of standard, wasting, no oedema. Kwashiorkor: 60 to 80%, oedema, hair and skin changes, hypoalbuminaemia",
+  "w": "Flaky paint dermatosis, sparse blond hair and a fatty liver belly are kwashiorkor. An alert hungry wasted infant is marasmus.",
+  "x": "Calling a wasted child with oedema marasmus.",
+  "r": "Excel Community Medicine, pdf p.282",
+  "covers": [
+   "16-41",
+   "16-96",
+   "16-84",
+   "16-85"
+  ]
+ },
+ {
+  "id": "16-f40",
+  "f": "What is Shakir's tape and when is MUAC useful?",
+  "a": "A coloured tape for mid upper arm circumference; useful when age is unknown (1 to 5 years)",
+  "w": "MUAC stays near 16 cm between ages 1 and 5. Green above 13.5 cm, red below 12.5 cm.",
+  "r": "Excel Community Medicine, pdf p.280",
+  "covers": [
+   "16-42",
+   "16-43",
+   "16-81"
+  ]
+ },
+ {
+  "id": "16-f41",
+  "f": "What is the normal adult BMI range and the formula?",
+  "a": "18.50 to 24.99; BMI = weight (kg) divided by height (m) squared",
+  "w": "Under 18.5 is underweight, 25 to 29.99 overweight, 30 or more obese. Example: 99 kg at 1.75 m is 32; 75 kg at 1.8 m is 23.",
+  "r": "",
+  "covers": [
+   "16-44",
+   "16-45",
+   "16-53"
+  ]
+ },
+ {
+  "id": "16-f42",
+  "f": "Which is a functional indicator of nutritional status?",
+  "a": "Structural integrity (also host defence, haemostasis, work capacity)",
+  "w": "Skinfold thickness is anthropometric; haemoglobin and albumin are biochemical.",
+  "r": "",
+  "covers": [
+   "16-46"
+  ]
+ },
+ {
+  "id": "16-f43",
+  "f": "What is food fortification, with an example?",
+  "a": "Adding nutrients to food to maintain or improve the diet of a population; adding iodine to salt",
+  "w": "Mixing water in milk or brick powder in chilli is adulteration.",
+  "r": "Excel Community Medicine, pdf p.273",
+  "covers": [
+   "16-47",
+   "16-48"
+  ]
+ },
+ {
+  "id": "16-f44",
+  "f": "Vanilla essence added to custard powder is an example of what?",
+  "a": "A food additive",
+  "w": "Additives are non-nutritive substances added for flavour, colour, texture or keeping quality.",
+  "r": "",
+  "covers": [
+   "16-49"
+  ]
+ },
+ {
+  "id": "16-f45",
+  "f": "Approximately how much carbohydrate reserve does an adult hold?",
+  "a": "About 500 g (100 g liver, 400 g muscle glycogen)",
+  "w": "It supplies only about half a day of energy.",
+  "r": "Excel Community Medicine, pdf p.271",
+  "covers": [
+   "16-51"
+  ]
+ },
+ {
+  "id": "16-f46",
+  "f": "What is the best measure of the body's protein nutrition?",
+  "a": "Serum albumin concentration",
+  "w": "Normal is about 35 g/L. NPU and digestibility measure dietary protein quality, not body status.",
+  "x": "Choosing NPU.",
+  "c": "One paper key marked NPU; audited answer is serum albumin.",
+  "r": "Excel Community Medicine, pdf p.280",
+  "covers": [
+   "16-56"
+  ]
+ },
+ {
+  "id": "16-f47",
+  "f": "Which food is called poor man's meat?",
+  "a": "Pulses",
+  "w": "They have 20 to 25% protein, about twice cereals, and are cheap.",
+  "r": "",
+  "covers": [
+   "16-58"
+  ]
+ },
+ {
+  "id": "16-f48",
+  "f": "What are invisible fats, and which common item is a visible fat?",
+  "a": "Fats hidden in foods like cereals, pulses, nuts, milk, eggs; butter, ghee, oils and vanaspati are visible fats",
+  "w": "Visible fats are separated from their source.",
+  "r": "Excel Community Medicine, pdf p.272",
+  "covers": [
+   "16-59",
+   "16-60"
+  ]
+ },
+ {
+  "id": "16-f49",
+  "f": "What percentage of adipose tissue lipid is triglyceride?",
+  "a": "About 99%",
+  "w": "Triglyceride is the main energy store.",
+  "r": "",
+  "covers": [
+   "16-61"
+  ]
+ },
+ {
+  "id": "16-f50",
+  "f": "Which fats raise and lower LDL?",
+  "a": "Saturated fat (butter) and trans fat (deep fried food) raise LDL; polyunsaturated sunflower oil lowers it",
+  "w": "Repeated heating and hydrogenation make trans fatty acids, which also lower HDL.",
+  "x": "Both butter and oil give 9 kcal/g.",
+  "r": "",
+  "covers": [
+   "16-62",
+   "16-63"
+  ]
+ },
+ {
+  "id": "16-f51",
+  "f": "Phrynoderma (toad skin) is mainly linked to which deficiency?",
+  "a": "Essential fatty acids",
+  "w": "It also appears with vitamin A and B-complex deficiency.",
+  "x": "Do not confuse with xerophthalmia.",
+  "r": "Excel Community Medicine, pdf p.272",
+  "covers": [
+   "16-64"
+  ]
+ },
+ {
+  "id": "16-f52",
+  "f": "Which food has the lowest glycaemic index for diabetics?",
+  "a": "Whole grains",
+  "w": "Their fibre slows glucose absorption. Baked potato, corn flakes and white bread have high GI.",
+  "r": "",
+  "covers": [
+   "16-65"
+  ]
+ },
+ {
+  "id": "16-f53",
+  "f": "A 2-year-old girl, 12 kg, height at 90th percentile, eats little. What is the management?",
+  "a": "Reassure the parents",
+  "w": "Weight and height are normal; appetite normally falls after infancy.",
+  "r": "",
+  "covers": [
+   "16-82"
+  ]
+ },
+ {
+  "id": "16-f54",
+  "f": "Which level of prevention applies to a child with PEM signs already present?",
+  "a": "Secondary: early diagnosis and prompt treatment",
+  "w": "Health promotion and specific protection precede disease.",
+  "r": "",
+  "covers": [
+   "16-86"
+  ]
+ },
+ {
+  "id": "16-f55",
+  "f": "How many extra kcal/day does a lactating mother need in the first 6 months?",
+  "a": "About 550 kcal",
+  "w": "Pregnancy needs about 300 kcal extra. Newer ICMR gives about 600.",
+  "r": "Excel Community Medicine, pdf p.270",
+  "covers": [
+   "16-87"
+  ]
+ },
+ {
+  "id": "16-f56",
+  "f": "Which disease is classically milk-borne, and which is NOT?",
+  "a": "Bovine tuberculosis is milk-borne; typhus is not",
+  "w": "Typhus spreads by lice, fleas and mites. Brucellosis, typhoid and dysentery can be milk-borne. Pasteurisation prevents milk-borne spread.",
+  "r": "Excel Community Medicine, pdf p.277",
+  "covers": [
+   "16-88",
+   "16-89"
+  ]
+ },
+ {
+  "id": "16-f57",
+  "f": "Which disease is meat-borne?",
+  "a": "Taeniasis (undercooked beef or pork)",
+  "w": "Bacillus cereus links to rice, botulism to canned food.",
+  "r": "Excel Community Medicine, pdf p.274",
+  "covers": [
+   "16-90"
+  ]
+ },
+ {
+  "id": "16-f58",
+  "f": "Vomiting 2 to 3 hours after egg salad left overnight: what mechanism?",
+  "a": "Preformed heat-stable enterotoxin (Staphylococcus aureus)",
+  "w": "Incubation of 1 to 6 hours means preformed toxin, not infection.",
+  "r": "",
+  "covers": [
+   "16-91"
+  ]
+ },
+ {
+  "id": "16-f59",
+  "f": "Double vision, dry mouth and dysphagia after home-canned vegetables is what?",
+  "a": "Botulism",
+  "w": "Toxin blocks acetylcholine release giving descending flaccid paralysis; give antitoxin and airway support.",
+  "r": "",
+  "covers": [
+   "16-92"
+  ]
+ },
+ {
+  "id": "16-f60",
+  "f": "What best prevents recurrent school food poisoning outbreaks with many pathogens?",
+  "a": "Mandatory food safety training and certification of kitchen staff",
+  "w": "It addresses poor food handling; keep food above 60 C or below 5 C.",
+  "r": "",
+  "covers": [
+   "16-93"
+  ]
+ },
+ {
+  "id": "16-f61",
+  "f": "Which feature is NOT seen in food poisoning?",
+  "a": "Secondary cases",
+  "w": "Food poisoning affects a group sharing one meal; secondary cases suggest cholera.",
+  "r": "",
+  "covers": [
+   "16-95"
+  ]
+ }
+]
