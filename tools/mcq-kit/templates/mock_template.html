@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>__TITLE__</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1b2433;--mute:#667085;--line:#dde3ec;--acc:#1f3a5f;--ok:#15803d;--okbg:#e7f6ec;--bad:#b42318;--badbg:#fdecea;--warn:#9a5b00;--warnbg:#fff4e0;--chip:#e9eef6;--sel:#dbe7f7}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141c;--card:#18202c;--ink:#e6ebf2;--mute:#98a2b3;--line:#2a3443;--acc:#8fb4e8;--ok:#4ade80;--okbg:#12301f;--bad:#f87171;--badbg:#3a1717;--warn:#fbbf24;--warnbg:#3a2a0e;--chip:#223044;--sel:#20324a}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(10px + env(safe-area-inset-top)) 12px 8px;border-bottom:1px solid var(--line)}
+h1{font-size:17px;margin:0;color:var(--acc)}
+.top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.home{text-decoration:none;color:inherit;opacity:.6;font-weight:400;margin-right:8px}
+button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;cursor:pointer}
+button.on,button.pri{background:var(--acc);color:var(--card);border-color:var(--acc)}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.meta{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px;gap:8px}
+#timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--acc);font-size:16px}
+#timer.low{color:var(--bad)}
+main{max-width:720px;margin:0 auto;padding:14px 12px 110px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px;box-shadow:0 6px 24px rgba(16,24,40,.07);margin-bottom:12px}
+.tag{display:inline-block;font-size:12px;background:var(--chip);color:var(--mute);border-radius:999px;padding:3px 10px;margin:0 4px 10px 0}
+.stem{font-size:17.5px;font-weight:600;line-height:1.4;margin-bottom:14px}
+.opt{display:flex;gap:10px;width:100%;text-align:left;padding:12px;margin:7px 0;border-radius:12px;font-size:15.5px;line-height:1.35;align-items:flex-start;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.opt .l{flex:none;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--chip);font-weight:700;font-size:13.5px}
+.opt.pick{border-color:var(--acc);background:var(--sel)}
+.opt.pick .l{background:var(--acc);color:var(--card)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)} .opt.correct .l{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)} .opt.wrong .l{background:var(--bad);color:#fff}
+.fb{margin-top:12px;border-radius:12px;padding:12px 13px;background:var(--chip)}
+.fb p{margin:6px 0 0}
+.note{margin-top:10px;background:var(--warnbg);color:var(--warn);border-radius:12px;padding:10px 12px;font-size:14.5px}
+.ctl{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.ctl .row{max-width:720px;margin:0 auto;flex-wrap:nowrap}
+.ctl button{flex:1;padding:12px 4px;font-size:15px;font-weight:600}
+#flag.on{background:var(--warnbg);color:var(--warn);border-color:var(--warn)}
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.panel{background:var(--card);width:100%;max-width:720px;max-height:86vh;border-radius:18px 18px 0 0;display:flex;flex-direction:column}
+.ph{display:flex;gap:6px;align-items:center;padding:12px;border-bottom:1px solid var(--line)}
+.ph h2{font-size:16px;margin:0;flex:1}
+.grid{overflow:auto;padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.grid button{padding:10px 0;font-weight:600;font-variant-numeric:tabular-nums}
+.grid .a{background:var(--acc);color:var(--card);border-color:var(--acc)}
+.grid .f{box-shadow:inset 0 0 0 2px var(--warn)}
+.grid .cur{outline:2px solid var(--ink);outline-offset:1px}
+.legend{padding:0 12px 4px;font-size:13px;color:var(--mute)}
+.pf{padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:flex;gap:6px}
+.pf button{flex:1;padding:12px;font-weight:600}
+.big{font-size:40px;font-weight:800;color:var(--acc);line-height:1.1}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+td{padding:6px 2px;border-bottom:1px solid var(--line)} td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 12px}
+.muted{color:var(--mute);font-size:14px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><h1><a href="../index.html" class="home">&#8249; Home</a>__TITLE__</h1><span id="timer"></span></div>
+ <div class="meta" id="examMeta"></div>
+</header>
+<main id="main"></main>
+<div class="ctl hidden" id="ctl"><div class="row">
+ <button id="prev">&#8249; Prev</button><button id="flag">Flag</button><button id="grid">Questions</button><button id="next">Next &#8250;</button>
+</div></div>
+<div class="sheet" id="sheet" hidden><div class="panel">
+ <div class="ph"><h2>Questions</h2><button id="close">Close</button></div>
+ <div class="legend">Filled: answered. Amber ring: flagged. Tap a number to go there.</div>
+ <div class="grid" id="gridList"></div>
+ <div class="pf"><button id="submit" class="pri">Submit paper</button></div>
+</div></div>
+<script>
+const DATA=/*DATA*/[];
+const MIN=__MINUTES__, KEY='__KEY___v1', HKEY='__KEY___hist_v1';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function load(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+let st=load(KEY,null), hist=load(HKEY,[]), i=0, view='all', tick=null;
+const byId={};DATA.forEach(d=>byId[d.id]=d);
+function order(){return (st&&st.order&&st.order.length===DATA.length)?st.order.map(id=>byId[id]).filter(Boolean):DATA}
+function fmt(s){s=Math.max(0,Math.round(s));const m=Math.floor(s/60),x=s%60;return m+':'+String(x).padStart(2,'0')}
+function left(){return st.start+MIN*60000-Date.now()}
+function persist(){save(KEY,st)}
+
+function intro(){
+ clearInterval(tick);$('timer').textContent='';$('ctl').classList.add('hidden');$('examMeta').textContent='';
+ const past=DATA.filter(d=>d.src!=='New question').length;
+ let h=`<div class="card"><p style="margin-top:0">__INTRO__</p>
+ <table><tr><td>Questions</td><td>${DATA.length}</td></tr><tr><td>Time</td><td>${MIN} minutes</td></tr>
+ <tr><td>Past annual exam questions</td><td>${past}</td></tr><tr><td>New questions</td><td>${DATA.length-past}</td></tr></table>
+ <p class="muted">The timer keeps running if you close the page, like a real exam. You can change answers and flag questions until you submit. Answers and explanations are shown after you submit.</p>
+ <label class="muted" style="display:flex;gap:8px;align-items:center;margin:10px 0"><input type="checkbox" id="shuf" style="width:20px;height:20px">Shuffle the question order</label>
+ <button class="pri" id="start" style="width:100%;padding:14px;font-weight:700">Start exam</button></div>`;
+ if(hist.length)h+=`<div class="card"><b>Your attempts</b><table>${hist.slice().reverse().map(a=>`<tr><td>${esc(new Date(a.t).toLocaleDateString())}</td><td>${a.c}/${a.n} (${Math.round(a.c/a.n*100)}%) in ${fmt(a.s)}</td></tr>`).join('')}</table></div>`;
+ $('main').innerHTML=h;
+ $('start').onclick=()=>{let ord=DATA.map(d=>d.id);if($('shuf').checked){for(let k=ord.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[ord[k],ord[j]]=[ord[j],ord[k]]}}
+  st={start:Date.now(),ans:{},flag:[],order:ord,done:0};persist();i=0;exam()};
+}
+
+function exam(){
+ $('ctl').classList.remove('hidden');clearInterval(tick);
+ const upd=()=>{const l=left();$('timer').textContent=fmt(l/1000);$('timer').classList.toggle('low',l<5*60000);if(l<=0)finish(true)};
+ upd();tick=setInterval(upd,1000);show();
+}
+function show(){
+ const L=order(),d=L[i],a=st.ans[d.id];
+ $('examMeta').innerHTML=`<span>Question ${i+1} of ${L.length}</span><span>Answered ${Object.keys(st.ans).length}/${L.length}</span>`;
+ $('main').innerHTML=`<div class="card"><span class="tag">${esc(d.s)}</span><div class="stem">${i+1}. ${esc(d.q)}</div>`+
+  Object.keys(d.o).map(k=>`<button class="opt ${a===k?'pick':''}" data-k="${k}"><span class="l">${k}</span><span>${esc(d.o[k])}</span></button>`).join('')+
+  (a?`<p class="muted" style="margin:8px 0 0">Tap your choice again to clear it.</p>`:'')+`</div>`;
+ $('flag').classList.toggle('on',st.flag.includes(d.id));$('flag').textContent=st.flag.includes(d.id)?'Flagged':'Flag';
+ $('next').textContent=i===L.length-1?'Finish':'Next ›';window.scrollTo({top:0});
+}
+$('main').addEventListener('click',e=>{if(!st||st.done)return;const b=e.target.closest('.opt');if(!b)return;const d=order()[i];
+ if(st.ans[d.id]===b.dataset.k)delete st.ans[d.id];else st.ans[d.id]=b.dataset.k;persist();show()});
+$('prev').onclick=()=>{if(i>0){i--;show()}};
+$('next').onclick=()=>{if(i<DATA.length-1){i++;show()}else openGrid()};
+$('flag').onclick=()=>{const id=order()[i].id;st.flag=st.flag.includes(id)?st.flag.filter(x=>x!==id):st.flag.concat(id);persist();show()};
+function openGrid(){const L=order();
+ $('gridList').innerHTML=L.map((d,k)=>`<button data-i="${k}" class="${st.ans[d.id]?'a':''} ${st.flag.includes(d.id)?'f':''} ${k===i?'cur':''}">${k+1}</button>`).join('');
+ const un=L.length-Object.keys(st.ans).length;$('submit').textContent=un?`Submit paper (${un} unanswered)`:'Submit paper';delete $('submit').dataset.arm;
+ $('sheet').hidden=false}
+$('grid').onclick=openGrid;$('close').onclick=()=>{$('sheet').hidden=true};
+$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('sheet').hidden=true});
+$('gridList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;i=+b.dataset.i;$('sheet').hidden=true;show()});
+$('submit').onclick=()=>{const b=$('submit');if(!b.dataset.arm){b.dataset.arm=1;b.textContent='Tap again to submit and see your score';return}$('sheet').hidden=true;finish(false)};
+document.addEventListener('keydown',e=>{if(!st||st.done||!$('sheet').hidden)return;const d=order()[i];const map={'1':'A','2':'B','3':'C','4':'D','5':'E'};const k=map[e.key]||e.key.toUpperCase();
+ if(d.o[k]){st.ans[d.id]=k;persist();show()}else if(e.key==='ArrowRight')$('next').click();else if(e.key==='ArrowLeft')$('prev').click()});
+
+function finish(timeUp){
+ if(!st||st.done)return;clearInterval(tick);
+ st.done=Math.min(Date.now(),st.start+MIN*60000);st.timeUp=!!timeUp;
+ const c=DATA.filter(d=>st.ans[d.id]===d.a).length;
+ hist.push({t:st.done,c,n:DATA.length,s:(st.done-st.start)/1000});save(HKEY,hist);persist();view='all';results();
+}
+function results(){
+ clearInterval(tick);$('ctl').classList.add('hidden');$('timer').textContent='';
+ const L=order(),c=L.filter(d=>st.ans[d.id]===d.a).length,un=L.filter(d=>!st.ans[d.id]).length,n=L.length;
+ $('examMeta').innerHTML=`<span>Submitted ${esc(new Date(st.done).toLocaleString())}</span><span>${st.timeUp?'Time ran out':''}</span>`;
+ const part=f=>{const g=L.filter(f);return `${g.filter(d=>st.ans[d.id]===d.a).length}/${g.length}`};
+ const secs=[...new Set(L.map(d=>d.s))];
+ let h=`<div class="card"><div class="big">${c}/${n}</div><div class="muted">${Math.round(c/n*100)}% correct, ${n-c-un} wrong, ${un} unanswered, time ${fmt((st.done-st.start)/1000)}</div>
+ <table><tr><td>Past annual exam questions</td><td>${part(d=>d.src!=='New question')}</td></tr><tr><td>New questions</td><td>${part(d=>d.src==='New question')}</td></tr>
+ ${secs.map(s=>`<tr><td>${esc(s)}</td><td>${part(d=>d.s===s)}</td></tr>`).join('')}</table>
+ <button class="pri" id="again" style="width:100%;padding:12px;margin-top:12px;font-weight:600">Take the exam again</button></div>
+ <div class="filters">${[['all','All'],['wrong','Wrong'],['un','Unanswered'],['flag','Flagged']].map(([k,t])=>`<button data-v="${k}" class="${view===k?'on':''}">${t}</button>`).join('')}</div>`;
+ const show=L.map((d,k)=>[d,k]).filter(([d])=>view==='all'||(view==='wrong'&&st.ans[d.id]&&st.ans[d.id]!==d.a)||(view==='un'&&!st.ans[d.id])||(view==='flag'&&st.flag.includes(d.id)));
+ h+=show.length?show.map(([d,k])=>{const p=st.ans[d.id];
+  return `<div class="card"><span class="tag">${esc(d.s)}</span><span class="tag">${esc(d.src)}</span>${p?'':'<span class="tag">Not answered</span>'}<div class="stem">${k+1}. ${esc(d.q)}</div>`+
+  Object.keys(d.o).map(x=>`<div class="opt ${x===d.a?'correct':(x===p?'wrong':'')}"><span class="l">${x}</span><span>${esc(d.o[x])}</span></div>`).join('')+
+  `<div class="fb"><b>${p===d.a?'Correct.':'Answer: '+esc(d.a)+'.'}</b>${d.e?`<p>${esc(d.e)}</p>`:''}${d.p?`<p class="muted">${esc(d.p)}</p>`:''}</div>`+
+  (d.k?`<div class="note"><b>Exam note:</b> ${esc(d.k)}</div>`:'')+`</div>`}).join(''):'<p class="muted" style="text-align:center">Nothing here.</p>';
+ $('main').innerHTML=h;window.scrollTo({top:0});
+ $('again').onclick=()=>{const b=$('again');if(!b.dataset.arm){b.dataset.arm=1;b.textContent='Tap again to start a new attempt';return}st=null;save(KEY,null);intro()};
+ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{view=b.dataset.v;results()});
+}
+let canStore=true;try{localStorage.setItem('__t','1');localStorage.removeItem('__t')}catch(e){canStore=false}
+if(!canStore){const w=document.createElement('div');w.style.cssText='background:#fdecea;color:#b42318;padding:10px 12px;font-size:14px;text-align:center';
+ w.textContent='This view cannot save your answers. Open this page in Chrome or Safari (not the WhatsApp preview).';document.body.prepend(w)}
+if(!st)intro();else if(st.done)results();else if(left()<=0)finish(true);else exam();
+
+</script>
+</body>
+</html>

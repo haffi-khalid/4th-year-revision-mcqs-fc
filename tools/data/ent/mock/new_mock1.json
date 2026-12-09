@@ -1,0 +1,562 @@
+[
+ {
+  "sec": "Ear",
+  "stem": "While wax is being removed from the ear canal of a 30-year-old man, he starts coughing. Stimulation of which nerve explains this?",
+  "options": {
+   "A": "Greater auricular nerve",
+   "B": "Auriculotemporal nerve",
+   "C": "Auricular branch of the vagus (Arnold's nerve)",
+   "D": "Lesser occipital nerve",
+   "E": "Chorda tympani"
+  },
+  "answer": "C",
+  "explanation": "The auricular branch of the vagus (Arnold's nerve) supplies the concha and part of the canal; stimulating it causes a reflex cough during wax removal or syringing.",
+  "page": "Dhingra pdf p.19, 68"
+ },
+ {
+  "sec": "Ear",
+  "stem": "Which tuning fork is ideal for routine clinical tuning fork tests?",
+  "options": {
+   "A": "128 Hz",
+   "B": "256 Hz",
+   "C": "512 Hz",
+   "D": "1024 Hz",
+   "E": "2048 Hz"
+  },
+  "answer": "C",
+  "explanation": "512 Hz is ideal for routine use: lower forks are felt as vibration and higher forks decay too quickly.",
+  "page": "Dhingra pdf p.36"
+ },
+ {
+  "sec": "Ear",
+  "stem": "A 28-year-old man has conductive hearing loss after a head injury. The tympanic membrane is intact. Tympanometry shows very high compliance at ambient pressure (a deep curve). Which tympanogram type is this and what does it suggest?",
+  "options": {
+   "A": "Type A, normal middle ear",
+   "B": "Type As, ossicular fixation",
+   "C": "Type B, fluid in the middle ear",
+   "D": "Type C, negative middle ear pressure",
+   "E": "Type Ad, ossicular discontinuity"
+  },
+  "answer": "E",
+  "explanation": "Type Ad ('d' for deep) shows high compliance at ambient pressure and is seen in ossicular discontinuity or a lax drum. Type As (shallow) is seen in otosclerosis.",
+  "page": "Dhingra pdf p.39-40"
+ },
+ {
+  "sec": "Ear",
+  "stem": "A 25-year-old woman has intermittent mucoid ear discharge on catching a cold. Examination shows a dry central perforation of the pars tensa with an intact ossicular chain. Hearing loss is mild conductive. What is the surgical treatment of choice?",
+  "options": {
+   "A": "Radical mastoidectomy",
+   "B": "Myringoplasty (type I tympanoplasty)",
+   "C": "Modified radical mastoidectomy",
+   "D": "Stapedectomy",
+   "E": "Cortical mastoidectomy"
+  },
+  "answer": "B",
+  "explanation": "This is the safe (tubotympanic) type of CSOM. Repairing the perforation with a graft (myringoplasty, type I tympanoplasty) is the treatment once the ear is dry.",
+  "page": "Dhingra pdf p.45, 84"
+ },
+ {
+  "sec": "Ear",
+  "stem": "A 12-year-old boy with persistent discharge after acute otitis media develops deep pain behind the eye and double vision on looking to the side. Which of the following is the most likely diagnosis?",
+  "options": {
+   "A": "Lateral sinus thrombosis",
+   "B": "Labyrinthitis",
+   "C": "Petrositis (Gradenigo syndrome)",
+   "D": "Extradural abscess",
+   "E": "Bezold abscess"
+  },
+  "answer": "C",
+  "explanation": "Gradenigo syndrome (petrositis) is the triad of ear discharge, retro-orbital (trigeminal) pain and VIth nerve (lateral rectus) palsy.",
+  "page": "Dhingra pdf p.94"
+ },
+ {
+  "sec": "Ear",
+  "stem": "A 20-year-old with chronic ear discharge develops hectic picket-fence fever with rigors. There is oedema over the posterior part of the mastoid. This oedema (Griesinger's sign) is due to:",
+  "options": {
+   "A": "Subperiosteal abscess of the mastoid",
+   "B": "Thrombosis of the mastoid emissary vein",
+   "C": "Postauricular lymphadenitis",
+   "D": "Furunculosis of the meatus",
+   "E": "Facial nerve involvement"
+  },
+  "answer": "B",
+  "explanation": "Griesinger's sign of lateral (sigmoid) sinus thrombophlebitis is oedema over the posterior mastoid caused by thrombosis of the mastoid emissary vein.",
+  "page": "Dhingra pdf p.99"
+ },
+ {
+  "sec": "Ear",
+  "stem": "A 40-year-old woman has episodes of rotatory vertigo lasting hours, with fluctuating low-tone hearing loss, tinnitus and a feeling of fullness in one ear. What is the underlying pathology?",
+  "options": {
+   "A": "Fixation of the stapes footplate",
+   "B": "Degeneration of the vestibular nerve",
+   "C": "Displaced otoconia in the posterior canal",
+   "D": "Endolymphatic hydrops",
+   "E": "Perilymph fistula"
+  },
+  "answer": "D",
+  "explanation": "This is Meniere's disease, whose pathology is endolymphatic hydrops (distension of the endolymphatic system).",
+  "page": "Dhingra pdf p.115"
+ },
+ {
+  "sec": "Ear",
+  "stem": "Intratympanic injection of which drug is used as a 'chemical labyrinthectomy' to control the vertigo of Meniere's disease?",
+  "options": {
+   "A": "Gentamicin",
+   "B": "Amikacin",
+   "C": "Neomycin",
+   "D": "Ciprofloxacin",
+   "E": "Betahistine"
+  },
+  "answer": "A",
+  "explanation": "Gentamicin is mainly vestibulotoxic, so it is injected into the middle ear to destroy vestibular function and control vertigo.",
+  "page": "Dhingra pdf p.119"
+ },
+ {
+  "sec": "Ear",
+  "stem": "A 35-year-old man woke up with weakness of the whole of the right side of his face, including the forehead, 2 days ago. There is no ear discharge or vesicles. What is the drug of choice?",
+  "options": {
+   "A": "Intravenous acyclovir alone",
+   "B": "Oral prednisolone",
+   "C": "Intravenous antibiotics",
+   "D": "Carbamazepine",
+   "E": "Vitamin B complex alone"
+  },
+  "answer": "B",
+  "explanation": "This is Bell's palsy. If the patient reports within a week, prednisolone (about 1 mg/kg/day, then tapered) is the drug of choice; eye care is also needed.",
+  "page": "Dhingra pdf p.110"
+ },
+ {
+  "sec": "Ear",
+  "stem": "A 50-year-old woman has unilateral progressive sensorineural hearing loss and tinnitus. A retrocochlear lesion is suspected. Which is the gold standard investigation for an acoustic neuroma?",
+  "options": {
+   "A": "High resolution CT of the temporal bone",
+   "B": "Brainstem evoked response audiometry",
+   "C": "MRI with gadolinium contrast",
+   "D": "Caloric test",
+   "E": "Plain X-ray of the internal acoustic meatus"
+  },
+  "answer": "C",
+  "explanation": "Gadolinium-enhanced MRI is the gold standard: it can show even a few millimetres of intracanalicular tumour.",
+  "page": "Dhingra pdf p.128"
+ },
+ {
+  "sec": "Ear",
+  "stem": "A 10-year-old girl has a recurrently infected small opening just in front of the crus of the helix. What is this lesion and its embryological cause?",
+  "options": {
+   "A": "First branchial cleft fistula",
+   "B": "Preauricular sinus from faulty fusion of the auricular hillocks",
+   "C": "Dermoid cyst from trapped ectoderm",
+   "D": "Sebaceous cyst",
+   "E": "Accessory auricle"
+  },
+  "answer": "B",
+  "explanation": "A preauricular sinus results from faulty union of the hillocks of the first and second arches; it opens in front of the crus of the helix and has a branching tract lined by squamous epithelium.",
+  "page": "Dhingra pdf p.121"
+ },
+ {
+  "sec": "Nose and paranasal sinuses",
+  "stem": "A 60-year-old man has persistent posterior epistaxis despite posterior nasal packing. Endoscopic ligation of which artery is most appropriate?",
+  "options": {
+   "A": "Anterior ethmoidal artery",
+   "B": "Septal branch of the superior labial artery",
+   "C": "External carotid artery",
+   "D": "Greater palatine artery",
+   "E": "Sphenopalatine artery"
+  },
+  "answer": "E",
+  "explanation": "Bleeding from below the level of the middle turbinate comes from branches of the sphenopalatine artery, which is the vessel ligated endoscopically for posterior epistaxis.",
+  "page": "Dhingra pdf p.191-192"
+ },
+ {
+  "sec": "Nose and paranasal sinuses",
+  "stem": "A patient complains of nasal obstruction. On pulling the cheek laterally, the airflow through that side of the nose improves. This test assesses the:",
+  "options": {
+   "A": "Inferior turbinate",
+   "B": "Nasal valve",
+   "C": "Choana",
+   "D": "Ostiomeatal complex",
+   "E": "Olfactory cleft"
+  },
+  "answer": "B",
+  "explanation": "Cottle's test opens the nasal valve; improved airflow means the obstruction is at the nasal valve.",
+  "page": "Dhingra pdf p.164"
+ },
+ {
+  "sec": "Nose and paranasal sinuses",
+  "stem": "A woman with atrophic rhinitis has foul-smelling crusts that do not respond to alkaline douches. In Young's operation, the surgeon:",
+  "options": {
+   "A": "Closes both nostrils with vestibular skin flaps",
+   "B": "Inserts implants under the septal mucosa",
+   "C": "Removes the inferior turbinates",
+   "D": "Drains the maxillary sinus",
+   "E": "Performs a septoplasty"
+  },
+  "answer": "A",
+  "explanation": "Young's operation deliberately closes the nares with vestibular skin flaps to rest the mucosa in atrophic rhinitis.",
+  "page": "Dhingra pdf p.161"
+ },
+ {
+  "sec": "Nose and paranasal sinuses",
+  "stem": "A farmer who bathes in village ponds has a leafy, bleeding, strawberry-like polypoidal mass in the nose. Histology shows sporangia with endospores. What is the causative organism?",
+  "options": {
+   "A": "Aspergillus fumigatus",
+   "B": "Klebsiella rhinoscleromatis",
+   "C": "Rhinosporidium seeberi",
+   "D": "Mucor",
+   "E": "Mycobacterium leprae"
+  },
+  "answer": "C",
+  "explanation": "Rhinosporidiosis is a chronic granulomatous disease caused by Rhinosporidium seeberi, acquired from ponds shared with animals; the mass bleeds easily.",
+  "page": "Dhingra pdf p.173"
+ },
+ {
+  "sec": "Nose and paranasal sinuses",
+  "stem": "A 40-year-old man has a painless swelling above the medial canthus of the right eye, with the eyeball pushed outward. In which direction does a frontoethmoid mucocele usually displace the eyeball?",
+  "options": {
+   "A": "Upwards and medially",
+   "B": "Upwards and laterally",
+   "C": "Directly backwards",
+   "D": "Downwards and laterally",
+   "E": "Downwards and medially"
+  },
+  "answer": "D",
+  "explanation": "A frontoethmoid mucocele presents above the medial canthus and pushes the eyeball downwards and laterally.",
+  "page": "Dhingra pdf p.214"
+ },
+ {
+  "sec": "Nose and paranasal sinuses",
+  "stem": "A 16-year-old with acute frontal sinusitis develops a soft, doughy swelling on the forehead. What is this called?",
+  "options": {
+   "A": "Pott's puffy tumour",
+   "B": "Mucopyocele",
+   "C": "Orbital cellulitis",
+   "D": "Retention cyst",
+   "E": "Osteoma"
+  },
+  "answer": "A",
+  "explanation": "Osteomyelitis of the frontal bone lets pus collect under the periosteum as a soft doughy swelling, Pott's puffy tumour.",
+  "page": "Dhingra pdf p.214"
+ },
+ {
+  "sec": "Nose and paranasal sinuses",
+  "stem": "A newborn becomes cyanosed when feeding or at rest, and turns pink when crying. A catheter cannot be passed from either nostril into the pharynx. What is the immediate management?",
+  "options": {
+   "A": "Immediate tracheostomy",
+   "B": "Nasal decongestant drops",
+   "C": "Oral airway such as a McGovern nipple",
+   "D": "Nasogastric tube feeding through the nose",
+   "E": "Observation until 6 months of age"
+  },
+  "answer": "C",
+  "explanation": "Bilateral choanal atresia is an emergency because newborns are nose breathers. A feeding nipple with a large hole (McGovern technique) gives an oral airway and usually avoids tracheostomy until definitive repair.",
+  "page": "Dhingra pdf p.178"
+ },
+ {
+  "sec": "Nose and paranasal sinuses",
+  "stem": "Which of the following paranasal sinuses is NOT present at birth?",
+  "options": {
+   "A": "Maxillary",
+   "B": "Anterior ethmoid",
+   "C": "Posterior ethmoid",
+   "D": "Frontal",
+   "E": "None; all are present at birth"
+  },
+  "answer": "D",
+  "explanation": "The maxillary and ethmoid sinuses are present at birth; the frontal sinus develops later in childhood.",
+  "page": "Dhingra pdf p.204"
+ },
+ {
+  "sec": "Nose and paranasal sinuses",
+  "stem": "A 55-year-old man has a unilateral, firm, polypoidal mass arising from the lateral wall of the nose. Biopsy shows a Schneiderian (transitional cell) papilloma with an inverted growth pattern. Which statement is true?",
+  "options": {
+   "A": "It arises from the olfactory mucosa",
+   "B": "It is usually bilateral",
+   "C": "It never recurs after removal",
+   "D": "It is a viral wart of the vestibule",
+   "E": "It can undergo malignant change"
+  },
+  "answer": "E",
+  "explanation": "Inverted papilloma arises from the non-olfactory Schneiderian mucosa, most often the lateral wall, recurs easily and can turn malignant, so it needs complete removal.",
+  "page": "Dhingra pdf p.217-218"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A 30-year-old man who has chewed areca nut (chalia) for years has burning of the mouth with spicy food and progressive difficulty in opening the mouth. The buccal mucosa is pale with vertical fibrous bands. What is the diagnosis?",
+  "options": {
+   "A": "Leukoplakia",
+   "B": "Oral submucous fibrosis",
+   "C": "Lichen planus",
+   "D": "Candidiasis",
+   "E": "Erythroplakia"
+  },
+  "answer": "B",
+  "explanation": "Oral submucous fibrosis is linked to areca nut chewing; fibrous bands cause trismus and it is a precancerous condition.",
+  "page": "Dhingra pdf p.235-236"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A young woman has a translucent, bluish cystic swelling in the floor of the mouth on one side of the frenulum, pushing the tongue up. From which gland does this lesion arise?",
+  "options": {
+   "A": "Submandibular gland",
+   "B": "Parotid gland",
+   "C": "Minor glands of the lip",
+   "D": "Thyroid remnant",
+   "E": "Sublingual gland"
+  },
+  "answer": "E",
+  "explanation": "A ranula arises from the sublingual salivary gland due to obstruction of its ducts; the plunging type extends into the neck.",
+  "page": "Dhingra pdf p.239, 407"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A 45-year-old man has a painful swelling under the jaw that increases during meals and then slowly subsides. Which gland is most commonly involved by salivary calculi?",
+  "options": {
+   "A": "Submandibular",
+   "B": "Parotid",
+   "C": "Sublingual",
+   "D": "Minor salivary glands",
+   "E": "Lacrimal"
+  },
+  "answer": "A",
+  "explanation": "About 90 per cent of salivary stones occur in the submandibular gland and its duct.",
+  "page": "Dhingra pdf p.248"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A 62-year-old male smoker has a soft, painless swelling at the angle of the jaw in the tail of the parotid. A similar swelling is noticed on the other side. What is the most likely diagnosis?",
+  "options": {
+   "A": "Pleomorphic adenoma",
+   "B": "Mucoepidermoid carcinoma",
+   "C": "Adenoid cystic carcinoma",
+   "D": "Warthin tumour (adenolymphoma)",
+   "E": "Haemangioma"
+  },
+  "answer": "D",
+  "explanation": "Warthin tumour affects older men, mostly involves the tail of the parotid and is bilateral in about 10 per cent.",
+  "page": "Dhingra pdf p.249"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "Six months after a superficial parotidectomy, a patient notices sweating and flushing of the skin over the operated area while eating. What is this called?",
+  "options": {
+   "A": "Horner syndrome",
+   "B": "Crocodile tears",
+   "C": "Frey's syndrome",
+   "D": "First bite syndrome",
+   "E": "Ramsay Hunt syndrome"
+  },
+  "answer": "C",
+  "explanation": "Frey's syndrome (gustatory sweating) follows parotid surgery: secretomotor fibres regrow into the sweat glands of the overlying skin.",
+  "page": "Dhingra pdf p.251"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A 19-year-old student has sore throat, fever and malaise. Both tonsils are enlarged and covered with membrane, and there are enlarged nodes in the posterior triangle of the neck with a palpable spleen. Which test will confirm the diagnosis?",
+  "options": {
+   "A": "Paul-Bunnell (monospot) test",
+   "B": "Throat swab for Corynebacterium",
+   "C": "Widal test",
+   "D": "ASO titre",
+   "E": "Mantoux test"
+  },
+  "answer": "A",
+  "explanation": "This is infectious mononucleosis; the Paul-Bunnell (monospot) test shows a high titre of heterophil antibody.",
+  "page": "Dhingra pdf p.274-275"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A 25-year-old man with poor oral hygiene has a painful ulcer on one tonsil covered by a membrane that is easily removed. A smear shows fusiform bacilli and spirochaetes. What is the diagnosis?",
+  "options": {
+   "A": "Diphtheria",
+   "B": "Agranulocytosis",
+   "C": "Vincent's angina",
+   "D": "Infectious mononucleosis",
+   "E": "Tuberculosis of the tonsil"
+  },
+  "answer": "C",
+  "explanation": "Vincent's angina is caused by a fusiform bacillus with a spirochaete (Borrelia vincentii); the membrane comes off easily leaving an irregular ulcer.",
+  "page": "Dhingra pdf p.232, 274"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A 45-year-old obese man snores loudly and his wife says he stops breathing during sleep. He is sleepy in the daytime. Which investigation is the gold standard to diagnose his condition?",
+  "options": {
+   "A": "Lateral X-ray of the neck",
+   "B": "Pulse oximetry alone",
+   "C": "Fibreoptic nasal endoscopy",
+   "D": "Polysomnography",
+   "E": "Epworth sleepiness score"
+  },
+  "answer": "D",
+  "explanation": "Polysomnography is the gold standard for diagnosing obstructive sleep apnoea.",
+  "page": "Dhingra pdf p.293"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A 20-year-old has a smooth, fluctuant, non-tender, non-transilluminant swelling in the upper neck, anterior and deep to the middle third of the sternocleidomastoid. It became larger and painful after a cold. What is the most likely diagnosis?",
+  "options": {
+   "A": "Thyroglossal cyst",
+   "B": "Branchial cyst",
+   "C": "Cystic hygroma",
+   "D": "Carotid body tumour",
+   "E": "Plunging ranula"
+  },
+  "answer": "B",
+  "explanation": "A branchial cyst presents in young adults as a smooth, fluctuant, non-transilluminant swelling in front of the upper sternocleidomastoid that may enlarge with upper respiratory infection.",
+  "page": "Dhingra pdf p.406"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A 6-month-old baby has a soft, multilocular swelling in the posterior triangle of the neck that is brilliantly transilluminant. What is the diagnosis?",
+  "options": {
+   "A": "Branchial cyst",
+   "B": "Lipoma",
+   "C": "Cystic hygroma (lymphangioma)",
+   "D": "Tuberculous cold abscess",
+   "E": "Sternomastoid tumour"
+  },
+  "answer": "C",
+  "explanation": "Cystic hygroma (lymphangioma) is most common in the posterior triangle of infants and is soft, cystic, multilocular and brilliantly transilluminant.",
+  "page": "Dhingra pdf p.407"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "A 60-year-old man has throat discomfort and pain referred to the ear on swallowing. Through which nerve is pain referred to the ear in carcinoma of the pyriform sinus?",
+  "options": {
+   "A": "Glossopharyngeal nerve",
+   "B": "Vagus nerve (via its internal laryngeal branch)",
+   "C": "Auriculotemporal nerve",
+   "D": "Greater auricular nerve",
+   "E": "Hypoglossal nerve"
+  },
+  "answer": "B",
+  "explanation": "The internal laryngeal nerve, a branch of the vagus, supplies the pyriform sinus; pain is referred to the ear through the vagus (Arnold's nerve).",
+  "page": "Dhingra pdf p.143, 256"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "Carcinoma of the nasopharynx most commonly arises from which site?",
+  "options": {
+   "A": "Roof of the nasopharynx",
+   "B": "Torus tubarius",
+   "C": "Fossa of Rosenmuller",
+   "D": "Upper surface of the soft palate",
+   "E": "Adenoid pad"
+  },
+  "answer": "C",
+  "explanation": "The fossa of Rosenmuller, the recess above and behind the torus tubarius, is the commonest site of origin of nasopharyngeal carcinoma.",
+  "page": "Dhingra pdf p.254"
+ },
+ {
+  "sec": "Oral cavity, pharynx and neck",
+  "stem": "In a classical radical neck dissection, which of the following structures is removed?",
+  "options": {
+   "A": "Common carotid artery",
+   "B": "Vagus nerve",
+   "C": "Hypoglossal nerve",
+   "D": "Spinal accessory nerve",
+   "E": "Phrenic nerve"
+  },
+  "answer": "D",
+  "explanation": "Radical neck dissection removes levels I to V with the sternomastoid, internal jugular vein and spinal accessory nerve; modified types preserve one or more of these.",
+  "page": "Dhingra pdf p.403"
+ },
+ {
+  "sec": "Larynx, trachea and oesophagus",
+  "stem": "A 4-year-old child has progressive hoarseness and stridor. Laryngoscopy shows multiple warty growths on the vocal cords. Which organism causes this condition?",
+  "options": {
+   "A": "Herpes simplex virus",
+   "B": "Epstein-Barr virus",
+   "C": "Human papilloma virus types 6 and 11",
+   "D": "Human papilloma virus types 16 and 18",
+   "E": "Haemophilus influenzae"
+  },
+  "answer": "C",
+  "explanation": "Juvenile (recurrent respiratory) papillomatosis is the commonest benign laryngeal neoplasm of children and is caused by HPV types 6 and 11.",
+  "page": "Dhingra pdf p.320"
+ },
+ {
+  "sec": "Larynx, trachea and oesophagus",
+  "stem": "A 35-year-old man with pulmonary tuberculosis develops hoarseness and painful swallowing. Which finding is typical of laryngeal tuberculosis?",
+  "options": {
+   "A": "Bilateral white nodules at the junction of anterior and middle thirds of the cords",
+   "B": "Mouse-nibbled ulceration of the vocal cord and swelling of the interarytenoid region",
+   "C": "Fusiform swelling of both cords along their whole length",
+   "D": "A smooth red mass in the anterior commissure",
+   "E": "A pale, painless ulcer on the epiglottis only"
+  },
+  "answer": "B",
+  "explanation": "Laryngeal tuberculosis mainly affects the posterior larynx: interarytenoid swelling with a mamillated look and mouse-nibbled ulceration of the cord.",
+  "page": "Dhingra pdf p.308"
+ },
+ {
+  "sec": "Larynx, trachea and oesophagus",
+  "stem": "Why does carcinoma limited to the vocal cord (glottic cancer) rarely spread to the neck nodes?",
+  "options": {
+   "A": "The vocal cords have very few lymphatics",
+   "B": "It is always detected within days",
+   "C": "It is usually an adenocarcinoma",
+   "D": "The cords are covered by respiratory epithelium",
+   "E": "It drains only to mediastinal nodes"
+  },
+  "answer": "A",
+  "explanation": "The vocal cords have few lymphatics, so nodal metastasis is almost never seen while the cancer stays on the membranous cord; early hoarseness also helps early diagnosis.",
+  "page": "Dhingra pdf p.324"
+ },
+ {
+  "sec": "Larynx, trachea and oesophagus",
+  "stem": "All the intrinsic muscles of the larynx are supplied by the recurrent laryngeal nerve EXCEPT:",
+  "options": {
+   "A": "Posterior cricoarytenoid",
+   "B": "Lateral cricoarytenoid",
+   "C": "Interarytenoid",
+   "D": "Thyroarytenoid",
+   "E": "Cricothyroid"
+  },
+  "answer": "E",
+  "explanation": "The cricothyroid, the tensor of the cord, is supplied by the external laryngeal nerve, a branch of the superior laryngeal nerve.",
+  "page": "Dhingra pdf p.313"
+ },
+ {
+  "sec": "Larynx, trachea and oesophagus",
+  "stem": "A man chokes on a large piece of meat in a restaurant and cannot breathe. Intubation is not possible. Through which structure is an emergency airway (cricothyrotomy) made?",
+  "options": {
+   "A": "Thyrohyoid membrane",
+   "B": "Second and third tracheal rings",
+   "C": "Cricothyroid membrane",
+   "D": "Cricotracheal membrane",
+   "E": "Hyoid bone"
+  },
+  "answer": "C",
+  "explanation": "Cricothyrotomy opens the airway through the cricothyroid membrane, between the thyroid and cricoid cartilages, below the usual site of a laryngeal foreign body.",
+  "page": "Dhingra pdf p.297, 335"
+ },
+ {
+  "sec": "Larynx, trachea and oesophagus",
+  "stem": "A 35-year-old woman has dysphagia that is worse for liquids than solids and regurgitation of food at night. Barium swallow shows a dilated oesophagus with a smooth narrowing at the lower end. What is the diagnosis?",
+  "options": {
+   "A": "Carcinoma of the oesophagus",
+   "B": "Benign peptic stricture",
+   "C": "Plummer-Vinson syndrome",
+   "D": "Achalasia cardia",
+   "E": "Pharyngeal pouch"
+  },
+  "answer": "D",
+  "explanation": "Achalasia cardia causes dysphagia more for liquids than solids (the reverse of a stricture or cancer) and regurgitation, with a dilated oesophagus above a smooth lower narrowing on barium swallow.",
+  "page": "Dhingra pdf p.359"
+ },
+ {
+  "sec": "Larynx, trachea and oesophagus",
+  "stem": "A child accidentally swallows a corrosive. Which type of corrosive penetrates most deeply and is most destructive to the oesophagus?",
+  "options": {
+   "A": "Dilute acid",
+   "B": "Alkali (lye)",
+   "C": "Bleach diluted in water",
+   "D": "Strong acid",
+   "E": "Detergent"
+  },
+  "answer": "B",
+  "explanation": "Alkalies are more destructive and penetrate deeper into the oesophageal wall; with lye burns the whole oesophagus and stomach may slough.",
+  "page": "Dhingra pdf p.357"
+ }
+]
