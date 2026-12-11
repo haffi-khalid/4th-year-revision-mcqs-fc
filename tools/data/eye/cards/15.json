@@ -315,7 +315,8 @@
   "covers": [
    "15-31",
    "15-98",
-   "15-99"
+   "15-99",
+   "15-154"
   ]
  },
  {
@@ -342,7 +343,8 @@
   "c": "",
   "r": "Jatoi, pdf p.220",
   "covers": [
-   "15-33"
+   "15-33",
+   "15-155"
   ]
  },
  {
@@ -411,7 +413,8 @@
    "15-36",
    "15-37",
    "15-105",
-   "15-107"
+   "15-107",
+   "15-156"
   ]
  },
  {
@@ -1106,6 +1109,59 @@
   "r": "",
   "covers": [
    "15-145"
+  ]
+ },
+ {
+  "id": "15-f81",
+  "f": "How do hard exudates form in diabetic retinopathy?",
+  "a": "Lipoprotein leakage from retinal microaneurysms and damaged capillaries.",
+  "w": "The lipid collects in the outer plexiform layer at the border of chronic oedema.",
+  "r": "",
+  "covers": [
+   "15-150"
+  ]
+ },
+ {
+  "id": "15-f82",
+  "f": "Which fundus sign indicates severe retinal ischaemia?",
+  "a": "Cotton wool spots.",
+  "w": "They are nerve fibre layer infarcts from precapillary arteriole occlusion, marking non-perfused retina.",
+  "x": "Hard exudates and flame haemorrhages reflect leakage, not ischaemia.",
+  "r": "",
+  "covers": [
+   "15-151"
+  ]
+ },
+ {
+  "id": "15-f83",
+  "f": "What causes diabetic macular oedema with cystic spaces on OCT?",
+  "a": "Leakage from microaneurysms and incompetent capillaries.",
+  "w": "Plasma collects as cysts in the outer retina after pericyte loss weakens the capillary wall.",
+  "r": "",
+  "covers": [
+   "15-152"
+  ]
+ },
+ {
+  "id": "15-f84",
+  "f": "Laser burns scattered over the mid and far periphery, sparing macula and disc: which laser?",
+  "a": "Pan-retinal photocoagulation.",
+  "w": "It places 1500 or more burns to ablate ischaemic retina and cut VEGF drive in proliferative disease.",
+  "x": "Focal or grid laser is at the macula for oedema.",
+  "r": "",
+  "covers": [
+   "15-153"
+  ]
+ },
+ {
+  "id": "15-f85",
+  "f": "What happens to the risk of rhegmatogenous retinal detachment as age rises?",
+  "a": "It increases.",
+  "w": "Vitreous liquefaction and posterior vitreous detachment pull on the retina and cause breaks.",
+  "x": "Hypermetropia and raised IOP do not raise the risk.",
+  "r": "",
+  "covers": [
+   "15-157"
   ]
  }
 ]

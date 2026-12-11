@@ -570,5 +570,65 @@
   "covers": [
    "20-44"
   ]
+ },
+ {
+  "id": "20-f44",
+  "f": "Which route of a high-velocity foreign body causes retinal detachment with sparing of the anterior segment?",
+  "a": "Through the sclera well behind the ciliary body, straight into the vitreous.",
+  "w": "It tears the retina while cornea, iris and lens are spared.",
+  "r": "",
+  "covers": [
+   "20-57"
+  ]
+ },
+ {
+  "id": "20-f45",
+  "f": "Which route of a foreign body most likely dislocates the lens?",
+  "a": "Through the sclera over the ciliary body towards the lens equator.",
+  "w": "It ruptures the zonules attached to the ciliary body.",
+  "r": "",
+  "covers": [
+   "20-58"
+  ]
+ },
+ {
+  "id": "20-f46",
+  "f": "Which route of a metal fragment causes traumatic cataract?",
+  "a": "Through the peripheral cornea, across the anterior chamber, striking the lens.",
+  "w": "The capsule is breached and aqueous enters the lens, making it opaque.",
+  "r": "",
+  "covers": [
+   "20-59"
+  ]
+ },
+ {
+  "id": "20-f47",
+  "f": "Which measure best prevents high-velocity fragment injuries in workers?",
+  "a": "Impact-resistant polycarbonate (plastic) goggles.",
+  "w": "They resist shattering; glass goggles or ordinary spectacles can break and add fragments.",
+  "r": "",
+  "covers": [
+   "20-60"
+  ]
+ },
+ {
+  "id": "20-f48",
+  "f": "After trauma with a lid tear, intact cornea and anterior chamber but a soft eye: first step?",
+  "a": "Surgical exploration and repair.",
+  "w": "A soft eye suggests occult posterior globe rupture; patching or drops would miss it.",
+  "r": "",
+  "covers": [
+   "20-61"
+  ]
+ },
+ {
+  "id": "20-f49",
+  "f": "Which investigation is done first for a suspected metallic intraocular foreign body?",
+  "a": "Plain X-ray of the orbit.",
+  "w": "It confirms a radio-opaque body simply; CT then gives size and position.",
+  "r": "",
+  "covers": [
+   "20-62"
+  ]
  }
 ]

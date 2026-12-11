@@ -752,5 +752,16 @@
   "covers": [
    "12-74"
   ]
+ },
+ {
+  "id": "12-f72",
+  "f": "A chronic uveitis eye with a quiet anterior chamber has a visually significant cataract. What is the best plan?",
+  "a": "Control inflammation with steroids, then operate (with perioperative steroid cover).",
+  "w": "Operating in an inflamed eye risks severe flare-up; surgery is ideally after about 3 quiet months.",
+  "x": "Old pigmented KPs can persist for ever and do not mean active disease.",
+  "r": "",
+  "covers": [
+   "12-88"
+  ]
  }
 ]

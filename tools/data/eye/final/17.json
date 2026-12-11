@@ -16,7 +16,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -36,7 +38,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -78,7 +82,9 @@
   "key_note": "Paper key marked A (always occurs); correct is C: chiasmal compression from below affects the upper temporal fields first, and bitemporal hemianopia is not universal.",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -202,7 +208,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -242,7 +250,9 @@
   "key_note": "Paper key marked D; correct is C: macular sparing is explained by the dual (PCA and MCA) blood supply of the occipital pole, and the macula is represented at the occipital pole, not a central part.",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -263,6 +273,26 @@
   "figure": "",
   "years": [
    "2024"
+  ]
+ },
+ {
+  "cids": [
+   "E26-C00079"
+  ],
+  "stem": "A 68-year-old woman with a past history of ischaemic stroke has a congruous homonymous superior quadrantanopia on visual field testing (the upper field on the same side is lost in both eyes). Where is the lesion most likely to be?",
+  "options": {
+   "A": "Frontal lobe",
+   "B": "Occipital lobe",
+   "C": "Optic nerve",
+   "D": "Parietal lobe",
+   "E": "Temporal lobe"
+  },
+  "answer": "E",
+  "explanation": "The inferior optic radiation fibres (Meyer's loop) carrying the upper visual field sweep through the temporal lobe, so a temporal lobe lesion gives a contralateral superior quadrantanopia, 'pie in the sky'. A parietal lesion damages the superior radiation and gives an inferior quadrantanopia.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
   ]
  }
 ]

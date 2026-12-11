@@ -464,5 +464,25 @@
   "h": "",
   "x": "",
   "r": ""
+ },
+ {
+  "id": "6-f45",
+  "f": "Gritty eyes with normal Schirmer and TBUT in a middle-aged woman: which investigation helps?",
+  "a": "Thyroid hormone profile.",
+  "w": "Normal tear tests make Sjogren and evaporative dry eye unlikely, so look for thyroid eye disease.",
+  "r": "",
+  "covers": [
+   "6-63"
+  ]
+ },
+ {
+  "id": "6-f46",
+  "f": "Through which structure is the probe passed in nasolacrimal duct probing?",
+  "a": "The lower punctum.",
+  "w": "The probe then passes via the canaliculus and sac to break the membrane at the valve of Hasner.",
+  "r": "",
+  "covers": [
+   "6-64"
+  ]
  }
 ]

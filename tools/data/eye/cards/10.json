@@ -658,5 +658,58 @@
   "covers": [
    "10-67"
   ]
+ },
+ {
+  "id": "10-f63",
+  "f": "Which systemic disease is most strongly linked to cataract among ankylosing spondylitis, hypertension, hyperthyroidism, MS and TB?",
+  "a": "Ankylosing spondylitis.",
+  "w": "It causes recurrent anterior uveitis, and the inflammation plus steroid treatment gives complicated (posterior subcapsular) cataract.",
+  "h": "Spondylitis, uveitis, then cataract.",
+  "x": "Hyperthyroidism affects lids and orbit, not the lens.",
+  "r": "",
+  "covers": [
+   "10-78"
+  ]
+ },
+ {
+  "id": "10-f64",
+  "f": "Which bedside test confirms a lens opacity when the pupil is normal and acuity is reduced without pinhole improvement?",
+  "a": "Distant direct ophthalmoscopy (red reflex).",
+  "w": "The opacity appears as a dark shadow against the red glow.",
+  "x": "Tonometry, near acuity and fields do not show a lens opacity.",
+  "r": "",
+  "covers": [
+   "10-79"
+  ]
+ },
+ {
+  "id": "10-f65",
+  "f": "An A-scan shows an axial length of 27 to 28 mm. What is the refractive state?",
+  "a": "Axial myopia.",
+  "w": "A long eye focuses light in front of the retina; about 3 D of myopia per extra millimetre.",
+  "r": "",
+  "covers": [
+   "10-80"
+  ]
+ },
+ {
+  "id": "10-f66",
+  "f": "Using IOL power = A-constant minus (2.9 x axial length + 0.9 x corneal power), what power for A-constant 120, axial length 20 mm, K 40 D?",
+  "a": "26 D.",
+  "w": "120 - (58 + 36) = 26 D.",
+  "r": "",
+  "covers": [
+   "10-81"
+  ]
+ },
+ {
+  "id": "10-f67",
+  "f": "In the IOL formula, which variable's error of 1 unit changes lens power most, then least?",
+  "a": "Axial length (2.9 D per mm), then A-constant (1 D), then corneal power (0.9 D per D).",
+  "w": "Each variable's effect equals its multiplier, so accurate axial length biometry matters most.",
+  "r": "",
+  "covers": [
+   "10-82"
+  ]
  }
 ]

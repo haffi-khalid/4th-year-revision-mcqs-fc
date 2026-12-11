@@ -19,7 +19,8 @@
   "figure": "",
   "years": [
    "2023",
-   "2024"
+   "2024",
+   "Compiled file 2023"
   ]
  },
  {
@@ -62,7 +63,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -83,7 +86,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023"
   ]
  },
  {
@@ -149,7 +153,8 @@
   "key_note": "One version asked 'all EXCEPT' with these options and keyed E (Microphthalmos); that form is flawed because only thyrotoxicosis causes exophthalmos, so it is kept in this positive form.",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023"
   ]
  },
  {
@@ -193,7 +198,8 @@
   "figure": "",
   "years": [
    "2023",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -214,7 +220,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023"
   ]
  },
  {
@@ -235,7 +242,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -261,7 +270,9 @@
    "2022",
    "2023",
    "2024",
-   "Compiled file 2023"
+   "2026",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -303,7 +314,8 @@
   "figure": "",
   "years": [
    "2023",
-   "2024"
+   "2024",
+   "Compiled file 2023"
   ]
  },
  {
@@ -326,7 +338,8 @@
   "figure": "",
   "years": [
    "2023",
-   "2024"
+   "2024",
+   "Compiled file 2023"
   ]
  },
  {
@@ -368,7 +381,8 @@
   "figure": "",
   "years": [
    "2023",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -412,7 +426,9 @@
   "figure": "",
   "years": [
    "2024",
-   "Compiled file 2023"
+   "2026",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -458,7 +474,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023"
   ]
  },
  {
@@ -532,7 +549,8 @@
   "years": [
    "2023",
    "2024",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -651,7 +669,8 @@
   "figure": "",
   "years": [
    "2023",
-   "2024"
+   "2024",
+   "Compiled file 2023"
   ]
  },
  {
@@ -807,7 +826,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -879,7 +900,9 @@
   "figure": "",
   "years": [
    "2023",
-   "2025"
+   "2025",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -922,7 +945,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -967,6 +992,86 @@
   "years": [
    "2025",
    "Compiled file 2023"
+  ]
+ },
+ {
+  "cids": [
+   "E26-C00274"
+  ],
+  "stem": "The floor of the orbit is formed by which bones?",
+  "options": {
+   "A": "Palatine, sphenoid and maxillary bones",
+   "B": "Maxillary, zygomatic and palatine bones",
+   "C": "Lacrimal, maxillary and zygomatic bones",
+   "D": "Sphenoid and maxillary bones",
+   "E": "Frontal and maxillary bones"
+  },
+  "answer": "B",
+  "explanation": "The orbital floor is made of the orbital surface of the maxilla, the zygomatic bone and the orbital process of the palatine bone. The lacrimal bone belongs to the medial wall and the sphenoid contributes to the roof and lateral wall.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2026",
+   "Compiled file 2023"
+  ]
+ },
+ {
+  "cids": [
+   "E26-C00009"
+  ],
+  "stem": "Which one of the following best differentiates orbital cellulitis from preseptal cellulitis?",
+  "options": {
+   "A": "Conjunctival congestion",
+   "B": "Fever",
+   "C": "Lid oedema",
+   "D": "Pain",
+   "E": "Ptosis"
+  },
+  "answer": "A",
+  "explanation": "In preseptal cellulitis the globe is not involved, so the conjunctiva is usually not congested, while orbital cellulitis gives conjunctival congestion and chemosis with proptosis and restricted, painful eye movements. Fever, lid oedema, pain and mechanical ptosis occur in both, especially in children.",
+  "key_note": "The source key marked B (Fever); correct is A: fever, lid swelling and pain occur in both, whereas conjunctival congestion and chemosis point to orbital involvement.",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
+  ]
+ },
+ {
+  "cids": [
+   "E26-C00026"
+  ],
+  "stem": "A 3-year-old child presents to the emergency department with swollen lids and high-grade fever. The parents say the child has not been able to open his eyes since the swelling started and that the eye appears to be protruding outwards. Which one of the following is correct regarding this patient?",
+  "options": {
+   "A": "Oral medications are sufficient to control the illness",
+   "B": "Orbital trauma is not a risk factor",
+   "C": "The disease is likely to resolve on its own over the next few days",
+   "D": "This condition can be potentially life threatening",
+   "E": "Vision is never threatened by this condition"
+  },
+  "answer": "D",
+  "explanation": "Fever with lid swelling and proptosis in a child means orbital cellulitis, an ophthalmic and medical emergency that can spread to cause cavernous sinus thrombosis, meningitis or brain abscess. It needs admission and intravenous antibiotics, can threaten vision through optic nerve compression, and trauma is a recognised cause.",
+  "key_note": "Option E written by reviewer; the source paper had only four options.",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
+  ]
+ },
+ {
+  "cids": [
+   "E26-C00027"
+  ],
+  "stem": "A 27-year-old woman presents with a painful swelling at the lid margin that has spread to involve the entire upper lid. Vision, eye movements and pupils are normal. Which one of the following treatments should be started?",
+  "options": {
+   "A": "Intravenous antibiotics",
+   "B": "Oral antibiotics",
+   "C": "Topical antibiotics only",
+   "D": "Topical steroids and antibiotics"
+  },
+  "answer": "B",
+  "explanation": "A stye spreading to the whole lid has become preseptal cellulitis, which is treated with oral (systemic) antibiotics such as co-amoxiclav; topical drops alone do not reach the lid tissues. Intravenous antibiotics are kept for orbital cellulitis or a sick child.",
+  "key_note": "Stem lightly completed (normal vision, movements and pupils) so that it stands alone as preseptal cellulitis.",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
   ]
  }
 ]

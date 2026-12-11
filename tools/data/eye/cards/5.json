@@ -724,5 +724,37 @@
    "5-108"
   ],
   "r": ""
+ },
+ {
+  "id": "5-f67",
+  "f": "From which lid layer does an ulcerated lower lid nodule in an elderly sun-exposed patient arise?",
+  "a": "Basal cell layer (basal cell carcinoma).",
+  "w": "It is a slow growing nodulo-ulcerative rodent ulcer.",
+  "x": "Squamous carcinoma arises from the prickle cell layer.",
+  "r": "",
+  "covers": [
+   "5-109"
+  ]
+ },
+ {
+  "id": "5-f68",
+  "f": "Which finding in a patient with ptosis warrants neuroimaging?",
+  "a": "Ptosis with a dilated pupil.",
+  "w": "Suggests a pupil-involving third nerve palsy, possibly a posterior communicating artery aneurysm.",
+  "x": "Absent lid crease and jaw winking suggest congenital ptosis.",
+  "r": "",
+  "covers": [
+   "5-110"
+  ]
+ },
+ {
+  "id": "5-f69",
+  "f": "Ptosis 3 mm with levator function 5 mm: which operation?",
+  "a": "Levator resection.",
+  "w": "Fair levator function (5 to 7 mm) allows resection; frontalis sling is for poor function.",
+  "r": "",
+  "covers": [
+   "5-111"
+  ]
  }
 ]

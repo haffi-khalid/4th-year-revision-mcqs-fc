@@ -1014,5 +1014,27 @@
   "covers": [
    "11-70"
   ]
+ },
+ {
+  "id": "11-f89",
+  "f": "In acute angle closure with a steamy cornea and mid-dilated fixed pupil, why is the eye digitally hard?",
+  "a": "Because the intraocular pressure is very high.",
+  "w": "High IOP also drives fluid into the cornea (steamy) and the pupil is dilated by ischaemic sphincter paralysis. Treat medically first, iridotomy later.",
+  "x": "The pupil is not dilated by parasympathetic overactivity.",
+  "r": "",
+  "covers": [
+   "11-131"
+  ]
+ },
+ {
+  "id": "11-f90",
+  "f": "Which investigation helps long-term follow-up of glaucomatous cupping alongside fields?",
+  "a": "Serial optic disc (fundus) photography.",
+  "w": "It gives a permanent record of cup disc ratio and rim to compare over time; RNFL OCT also helps.",
+  "x": "B-scan, FFA and macular OCT do not track disc cupping.",
+  "r": "",
+  "covers": [
+   "11-132"
+  ]
  }
 ]

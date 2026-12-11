@@ -333,5 +333,46 @@
   "a": "Oral acetazolamide.",
   "w": "It lowers intraocular pressure but does not reduce orbital volume or inflammation.",
   "r": ""
+ },
+ {
+  "id": "19-f33",
+  "f": "Which bones form the floor of the orbit?",
+  "a": "Maxilla, zygomatic and palatine bones.",
+  "w": "The lacrimal bone is in the medial wall; the sphenoid forms roof and lateral wall parts.",
+  "r": "",
+  "covers": [
+   "19-44"
+  ]
+ },
+ {
+  "id": "19-f34",
+  "f": "Which sign best separates orbital from preseptal cellulitis?",
+  "a": "Conjunctival congestion and chemosis (with proptosis and painful restricted movements).",
+  "w": "Preseptal disease stays in front of the septum, so the globe and conjunctiva are spared.",
+  "x": "Fever and lid oedema occur in both.",
+  "r": "",
+  "covers": [
+   "19-45"
+  ]
+ },
+ {
+  "id": "19-f35",
+  "f": "A febrile child with lid swelling and proptosis: what is the key point?",
+  "a": "Orbital cellulitis is potentially life threatening and needs admission and IV antibiotics.",
+  "w": "It can spread to cavernous sinus thrombosis, meningitis or brain abscess.",
+  "r": "",
+  "covers": [
+   "19-46"
+  ]
+ },
+ {
+  "id": "19-f36",
+  "f": "A stye spreading to the whole upper lid with normal vision and movements: treatment?",
+  "a": "Oral antibiotics.",
+  "w": "It is preseptal cellulitis; topical drops do not reach lid tissue and IV antibiotics are for orbital disease.",
+  "r": "",
+  "covers": [
+   "19-47"
+  ]
  }
 ]

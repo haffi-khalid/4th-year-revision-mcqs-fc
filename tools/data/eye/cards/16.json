@@ -266,7 +266,8 @@
   "c": "",
   "r": "Jatoi, pdf p.246",
   "covers": [
-   "16-30"
+   "16-30",
+   "16-42"
   ]
  },
  {
@@ -385,6 +386,17 @@
   "r": "Jatoi, pdf p.248",
   "covers": [
    "16-40"
+  ]
+ },
+ {
+  "id": "16-f30",
+  "f": "Sudden painless loss of vision with RAPD and normal fundus in a young woman: best investigation?",
+  "a": "MRI of the orbits and brain.",
+  "w": "It shows the inflamed optic nerve and brain plaques that predict multiple sclerosis.",
+  "x": "CT shows neither well.",
+  "r": "",
+  "covers": [
+   "16-41"
   ]
  }
 ]

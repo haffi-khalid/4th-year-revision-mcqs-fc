@@ -59,7 +59,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023"
   ]
  },
  {
@@ -80,7 +81,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -101,7 +104,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -123,7 +128,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023"
   ]
  },
  {
@@ -190,7 +196,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -256,7 +264,8 @@
    "2020",
    "2022",
    "2023",
-   "2024"
+   "2024",
+   "Compiled file 2023"
   ]
  },
  {
@@ -277,7 +286,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -323,7 +334,8 @@
   "figure": "",
   "years": [
    "2023",
-   "2024"
+   "2024",
+   "Compiled file 2023"
   ]
  },
  {
@@ -394,6 +406,8 @@
    "2022",
    "2023",
    "2024",
+   "Compiled file 2023",
+   "Rawal Eye pool",
    "Year not shown"
   ]
  },
@@ -415,7 +429,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -436,7 +451,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -456,7 +473,109 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
+  ]
+ },
+ {
+  "stem": "A 23-year-old man attends the eye clinic for follow-up of allergic conjunctivitis. For the past year he has been using: antazoline four times daily, cyclosporine four times daily, fluorometholone twice daily, sodium cromoglycate four times daily and phenylephrine four times daily. Which of these drugs works by modifying the T-cell associated inflammatory pathway?",
+  "answer": "B",
+  "explanation": "Cyclosporine is a calcineurin inhibitor that blocks T-cell activation and IL-2 production, so it is used as a steroid-sparing agent in severe allergic eye disease. Antazoline is an H1 antihistamine and cromoglycate a mast cell stabiliser.",
+  "cids": [
+   "E26-C00004"
+  ],
+  "options": {
+   "A": "Antazoline",
+   "B": "Cyclosporine",
+   "C": "Fluorometholone",
+   "D": "Sodium cromoglycate",
+   "E": "Phenylephrine"
+  },
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
+  ]
+ },
+ {
+  "stem": "A 23-year-old man attends the eye clinic for follow-up of allergic conjunctivitis. For the past year he has been using: antazoline four times daily, cyclosporine four times daily, fluorometholone twice daily, sodium cromoglycate four times daily and phenylephrine four times daily. Which of these drugs works by reducing the release of histamine?",
+  "answer": "D",
+  "explanation": "Sodium cromoglycate is a mast cell stabiliser: it prevents mast cell degranulation and so reduces histamine release. Antazoline does not reduce release; it blocks H1 receptors after histamine is released.",
+  "cids": [
+   "E26-C00004#S2"
+  ],
+  "options": {
+   "A": "Antazoline",
+   "B": "Cyclosporine",
+   "C": "Fluorometholone",
+   "D": "Sodium cromoglycate",
+   "E": "Phenylephrine"
+  },
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
+  ]
+ },
+ {
+  "stem": "A 23-year-old man attends the eye clinic for follow-up of allergic conjunctivitis. For the past year he has been using: antazoline four times daily, cyclosporine four times daily, fluorometholone twice daily, sodium cromoglycate four times daily and phenylephrine four times daily. The effect of which of these drugs is best seen if it is started before the onset of allergic symptoms?",
+  "answer": "D",
+  "explanation": "Mast cell stabilisers such as sodium cromoglycate act prophylactically and take days to become effective, so they should be started before the allergy season. Antihistamines and steroids act on inflammation that is already present.",
+  "cids": [
+   "E26-C00004#S3"
+  ],
+  "options": {
+   "A": "Antazoline",
+   "B": "Cyclosporine",
+   "C": "Fluorometholone",
+   "D": "Sodium cromoglycate",
+   "E": "Phenylephrine"
+  },
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
+  ]
+ },
+ {
+  "stem": "A 23-year-old man attends the eye clinic for follow-up of allergic conjunctivitis. For the past year he has been using: antazoline four times daily, cyclosporine four times daily, fluorometholone twice daily, sodium cromoglycate four times daily and phenylephrine four times daily. Which of these drugs is used only as a decongestant?",
+  "answer": "E",
+  "explanation": "Phenylephrine is an alpha-1 agonist that constricts conjunctival vessels and whitens the eye; it has no anti-allergic or anti-inflammatory action. Rebound redness can follow prolonged use.",
+  "cids": [
+   "E26-C00004#S4"
+  ],
+  "options": {
+   "A": "Antazoline",
+   "B": "Cyclosporine",
+   "C": "Fluorometholone",
+   "D": "Sodium cromoglycate",
+   "E": "Phenylephrine"
+  },
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
+  ]
+ },
+ {
+  "stem": "A 23-year-old man attends the eye clinic for follow-up of allergic conjunctivitis. For the past year he has been using: antazoline four times daily, cyclosporine four times daily, fluorometholone twice daily, sodium cromoglycate four times daily and phenylephrine four times daily. His allergic symptoms are controlled, but his intraocular pressures are now 22 and 28 mmHg. Which of these drugs is most likely to have caused this?",
+  "answer": "C",
+  "explanation": "Fluorometholone is a topical corticosteroid, and steroid responders develop raised IOP after weeks of use. Fluorometholone is a weaker IOP raiser than prednisolone, but it is the only steroid in this list.",
+  "cids": [
+   "E26-C00004#S5"
+  ],
+  "options": {
+   "A": "Antazoline",
+   "B": "Cyclosporine",
+   "C": "Fluorometholone",
+   "D": "Sodium cromoglycate",
+   "E": "Phenylephrine"
+  },
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
   ]
  }
 ]

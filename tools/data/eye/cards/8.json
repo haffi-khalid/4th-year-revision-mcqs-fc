@@ -1170,5 +1170,25 @@
   "a": "No to both: it has sparse keratocytes.",
   "w": "More cells would scatter light; clarity comes from regular lamellae, avascularity and relative dehydration.",
   "r": ""
+ },
+ {
+  "id": "8-f90",
+  "f": "Traumatic corneal ulcer with circumcorneal congestion: next step?",
+  "a": "Take culture swabs, start treatment, follow up in the outpatient clinic.",
+  "w": "Scrapings for Gram stain and culture come before intensive topical antimicrobials; admission is only for severe cases.",
+  "r": "",
+  "covers": [
+   "8-148"
+  ]
+ },
+ {
+  "id": "8-f91",
+  "f": "An elderly man has a dendritic corneal staining pattern: which history fits?",
+  "a": "Vesicular eruption on the forehead on the same side (herpes zoster ophthalmicus).",
+  "w": "Zoster follows the ophthalmic division of the trigeminal nerve and never crosses the midline.",
+  "r": "",
+  "covers": [
+   "8-149"
+  ]
  }
 ]

@@ -156,5 +156,55 @@
   "covers": [
    "23-20"
   ]
+ },
+ {
+  "id": "23-f16",
+  "f": "Which allergic eye drug works by modifying the T-cell inflammatory pathway?",
+  "a": "Cyclosporine.",
+  "w": "It is a calcineurin inhibitor blocking T-cell activation and IL-2, a steroid-sparing agent.",
+  "r": "",
+  "covers": [
+   "23-22"
+  ]
+ },
+ {
+  "id": "23-f17",
+  "f": "Which allergic eye drug reduces histamine release?",
+  "a": "Sodium cromoglycate (mast cell stabiliser).",
+  "w": "It prevents mast cell degranulation; antazoline only blocks H1 receptors afterwards.",
+  "r": "",
+  "covers": [
+   "23-23"
+  ]
+ },
+ {
+  "id": "23-f18",
+  "f": "Which allergic eye drug works best if started before symptoms begin?",
+  "a": "Sodium cromoglycate.",
+  "w": "Mast cell stabilisers act prophylactically and take days to work.",
+  "r": "",
+  "covers": [
+   "23-24"
+  ]
+ },
+ {
+  "id": "23-f19",
+  "f": "Which allergic eye drug is used only as a decongestant?",
+  "a": "Phenylephrine.",
+  "w": "This alpha-1 agonist constricts conjunctival vessels with no anti-allergic action; rebound redness can follow.",
+  "r": "",
+  "covers": [
+   "23-25"
+  ]
+ },
+ {
+  "id": "23-f20",
+  "f": "Which drug in an allergic eye regimen most likely raised IOP to 28 mmHg?",
+  "a": "Fluorometholone (topical steroid).",
+  "w": "Steroid responders develop raised IOP after weeks, though fluorometholone is weaker than prednisolone.",
+  "r": "",
+  "covers": [
+   "23-26"
+  ]
  }
 ]

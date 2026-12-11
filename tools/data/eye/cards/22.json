@@ -633,5 +633,57 @@
   "covers": [
    "22-89"
   ]
+ },
+ {
+  "id": "22-f58",
+  "f": "Commonest cause of congenital (infantile) esotropia?",
+  "a": "Medial rectus overaction.",
+  "w": "Refractive error is usually normal; hypermetropia causes accommodative esotropia instead.",
+  "r": "",
+  "covers": [
+   "22-90"
+  ]
+ },
+ {
+  "id": "22-f59",
+  "f": "Left hypertropia worse on right gaze and left head tilt: which nerve is palsied?",
+  "a": "Fourth (trochlear) nerve.",
+  "w": "The superior oblique depresses the adducted eye; Bielschowsky test is positive.",
+  "r": "",
+  "covers": [
+   "22-91"
+  ]
+ },
+ {
+  "id": "22-f60",
+  "f": "In a left fourth nerve palsy, which gaze shows the defect best?",
+  "a": "Down and to the right.",
+  "w": "The superior oblique depresses the adducted eye.",
+  "r": "",
+  "covers": [
+   "22-92"
+  ]
+ },
+ {
+  "id": "22-f61",
+  "f": "Fourth nerve palsy: which activity brings out diplopia?",
+  "a": "Reading a book (down gaze), also going down stairs.",
+  "w": "The vertical diplopia is worst in down and in gaze.",
+  "x": "Looking up uses elevators, not the superior oblique.",
+  "r": "",
+  "covers": [
+   "22-93"
+  ]
+ },
+ {
+  "id": "22-f62",
+  "f": "How is diplopia corrected while awaiting recovery in an acute sixth nerve palsy?",
+  "a": "Prismatic lenses.",
+  "w": "Prisms realign the images; surgery waits 6 to 9 months.",
+  "x": "Occlusion removes the image rather than correcting it.",
+  "r": "",
+  "covers": [
+   "22-94"
+  ]
  }
 ]

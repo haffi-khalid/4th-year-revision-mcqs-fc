@@ -60,7 +60,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -175,7 +176,10 @@
    "2023",
    "2024",
    "2025",
-   "Compiled file 2023"
+   "2026",
+   "Compiled file 2023",
+   "Dr Ali practice sets",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -218,7 +222,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -267,7 +272,8 @@
   "figure": "",
   "years": [
    "2025",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -331,7 +337,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Dr Ali practice sets"
   ]
  },
  {
@@ -356,7 +363,8 @@
   "years": [
    "2024",
    "2025",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -377,7 +385,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -400,7 +409,9 @@
   "figure": "",
   "years": [
    "2026",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Dr Ali practice sets",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -423,7 +434,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Dr Ali practice sets"
   ]
  },
  {
@@ -569,7 +581,8 @@
    "2022",
    "2024",
    "2025",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -873,7 +886,8 @@
   "key_note": "The paper key marked D (acid/alkali burns); correct is C: trachoma is the commonest cause of cicatricial entropion.",
   "figure": "",
   "years": [
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Dr Ali practice sets"
   ]
  },
  {
@@ -1067,7 +1081,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -1113,7 +1128,8 @@
   "years": [
    "2024",
    "2025",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -1222,7 +1238,8 @@
    "2020",
    "2022",
    "2024",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -1337,7 +1354,9 @@
    "2020",
    "2022",
    "2024",
-   "Compiled file 2023"
+   "2026",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -1404,7 +1423,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023"
   ]
  },
  {
@@ -1444,7 +1464,8 @@
   "key_note": "The source marks were unclear (one mark was beside Facial nerve, which closes the eye); correct is E, the third nerve.",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023"
   ]
  },
  {
@@ -1564,7 +1585,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2025"
+   "2025",
+   "Compiled file 2023"
   ]
  },
  {
@@ -1588,7 +1610,8 @@
   "years": [
    "2024",
    "2025",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -2091,7 +2114,8 @@
   "years": [
    "2023",
    "2025",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -2151,7 +2175,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023"
   ]
  },
  {
@@ -2178,7 +2203,8 @@
    "2023",
    "2024",
    "2025",
-   "Compiled file 2023"
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -2247,7 +2273,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2023"
+   "2023",
+   "Compiled file 2023",
+   "Rawal Eye pool"
   ]
  },
  {
@@ -2352,6 +2380,66 @@
   "years": [
    "2023",
    "2025"
+  ]
+ },
+ {
+  "cids": [
+   "E26-C00022"
+  ],
+  "stem": "A 67-year-old woman from a high-altitude northern area presents with a growth on the lower lid. The lesion started as a swelling which ulcerated after 3 months and has remained ulcerated since. From which layer of the lid is this lesion most likely to arise?",
+  "options": {
+   "A": "Basal cell layer of the lid epithelium",
+   "B": "Conjunctival epithelium",
+   "C": "Keratinised superficial cells",
+   "D": "Squamous cell layer of the lid epithelium"
+  },
+  "answer": "A",
+  "explanation": "A slowly growing lower lid nodule that ulcerates in an elderly, sun-exposed patient is a nodulo-ulcerative basal cell carcinoma (rodent ulcer), which arises from the basal cell layer of the epidermis. Squamous cell carcinoma arises from the prickle (squamous) cell layer and is far less common on the lids.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
+  ]
+ },
+ {
+  "cids": [
+   "E26-C00023"
+  ],
+  "stem": "Which one of the following would warrant neuroimaging in a patient with ptosis?",
+  "options": {
+   "A": "Ptosis associated with a dilated pupil",
+   "B": "Ptosis associated with absence of the lid crease",
+   "C": "Ptosis associated with jaw winking",
+   "D": "Ptosis associated with a raised brow on the side of the ptosis"
+  },
+  "answer": "A",
+  "explanation": "Ptosis with a dilated pupil suggests a pupil-involving third nerve palsy, which may be caused by a compressive posterior communicating artery aneurysm and needs urgent neuroimaging. An absent lid crease and jaw winking point to congenital ptosis, and a raised brow is just frontalis compensation.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Dr Ali practice sets"
+  ]
+ },
+ {
+  "cids": [
+   "E26-C01309",
+   "E26-C00145"
+  ],
+  "stem": "A patient is to undergo treatment for right eye ptosis. The notes show: marginal reflex distance 1 mm, amount of ptosis 3 mm, levator function 5 mm. Which one of the following surgical procedures is indicated?",
+  "options": {
+   "A": "Disinsertion of the levator aponeurosis",
+   "B": "Frontalis suspension",
+   "C": "Levator resection",
+   "D": "Orbicularis recession",
+   "E": "Tarsal fracture"
+  },
+  "answer": "C",
+  "explanation": "Levator function of 5 to 7 mm is fair, and ptosis with fair or good levator function is corrected by levator resection, the amount resected being greater the poorer the function. Frontalis (brow) suspension is reserved for poor levator function of 4 mm or less.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2023"
   ]
  }
 ]

@@ -751,5 +751,56 @@
   "covers": [
    "21-69"
   ]
+ },
+ {
+  "id": "21-f58",
+  "f": "A diabetic suddenly cannot see distance, 6/12 improving to 6/6 with pinhole: why?",
+  "a": "Lens hydration from high blood sugar (sorbitol), causing a myopic shift.",
+  "w": "The swollen lens becomes more powerful; pinhole improvement shows it is refractive.",
+  "r": "",
+  "covers": [
+   "21-70"
+  ]
+ },
+ {
+  "id": "21-f59",
+  "f": "Right eye corrects to 6/6 but left eye with +2.00 DS stays 6/60: cause?",
+  "a": "Amblyopia.",
+  "w": "Vision stays poor despite full correction, so the loss is developmental, not optical.",
+  "r": "",
+  "covers": [
+   "21-71"
+  ]
+ },
+ {
+  "id": "21-f60",
+  "f": "A 3-year-old holds things close and has 6/12 in both eyes: next step?",
+  "a": "Cycloplegic retinoscopy.",
+  "w": "Strong accommodation in young children makes non-cycloplegic refraction unreliable.",
+  "r": "",
+  "covers": [
+   "21-72"
+  ]
+ },
+ {
+  "id": "21-f61",
+  "f": "A pseudophakic emmetrope wants to see clearly at 25 cm: what add?",
+  "a": "+4.0 D.",
+  "w": "The IOL cannot accommodate, so the add is 1 / 0.25 m = +4.0 D.",
+  "x": "+2.5 D focuses at 40 cm.",
+  "r": "",
+  "covers": [
+   "21-73"
+  ]
+ },
+ {
+  "id": "21-f62",
+  "f": "A presbyope slides his glasses down his nose to read: what explains the relief?",
+  "a": "Effective power of the plus lens increases as it moves away from the eye.",
+  "w": "Presbyopia has progressed, so his add needs increasing.",
+  "r": "",
+  "covers": [
+   "21-74"
+  ]
  }
 ]
