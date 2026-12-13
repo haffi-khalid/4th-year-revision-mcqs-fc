@@ -1,0 +1,302 @@
+[
+ {
+  "sec": "Anterior segment",
+  "topic": "Acute haemorrhagic conjunctivitis",
+  "stem": "During the monsoon, many people in a crowded katchi abadi develop red eyes. A 30-year-old man from there has had both eyes red and watering for one day, starting 2 days after his brother's eyes became red. There are lid swelling, a watery discharge, multiple subconjunctival haemorrhages and fine punctate keratitis. Which organism is the most likely cause?",
+  "options": {
+   "A": "Chlamydia trachomatis",
+   "B": "Herpes simplex virus",
+   "C": "Enterovirus 70",
+   "D": "Neisseria gonorrhoeae",
+   "E": "Haemophilus influenzae"
+  },
+  "answer": "C",
+  "explanation": "Acute haemorrhagic conjunctivitis is caused by enterovirus 70 (a picornavirus); it has an incubation period of 1 to 2 days, spreads rapidly in crowded areas with poor hand washing, and causes bilateral watery red eyes with subconjunctival haemorrhages. It is self-limiting within 1 to 2 weeks.",
+  "page": "Jatoi p.61"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Molluscum contagiosum conjunctivitis",
+  "stem": "An 8-year-old boy has had irritation and a mild mucoid discharge from the left eye for 4 months that has not improved with antibiotic drops. There is a follicular reaction of the left palpebral conjunctiva and a small, pale, waxy nodule with a central umbilication on the left upper lid margin. What is the most appropriate treatment?",
+  "options": {
+   "A": "Removal of the lid lesion",
+   "B": "Topical acyclovir ointment",
+   "C": "Topical steroid drops",
+   "D": "Oral azithromycin",
+   "E": "Continue antibiotic drops for 6 more weeks"
+  },
+  "answer": "A",
+  "explanation": "Viral particles shed from a molluscum nodule on the lid margin into the tear film cause a chronic unilateral follicular conjunctivitis, which settles once the lid lesion is removed by shave excision, cryotherapy, cauterisation or expression. Antivirals, steroids and antibiotics do not treat the source.",
+  "page": "Jatoi p.62-63"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Ocular cicatricial pemphigoid",
+  "stem": "A 68-year-old woman has had red, dry, irritable eyes for 2 years that have not responded to several drops. Both lower fornices are shallow with bands of symblepharon, some lashes rub on the cornea, and she has recurrent blisters in her mouth. A conjunctival biopsy shows antibody deposition along the basement membrane. What is the most likely diagnosis?",
+  "options": {
+   "A": "Trachoma",
+   "B": "Ocular cicatricial pemphigoid",
+   "C": "Stevens-Johnson syndrome",
+   "D": "Vernal keratoconjunctivitis",
+   "E": "Chronic anterior blepharitis"
+  },
+  "answer": "B",
+  "explanation": "Ocular cicatricial pemphigoid is an autoimmune (type 2) blistering disease of mucous membranes in people over 60, mostly women, with progressive conjunctival scarring, forniceal shrinkage, symblepharon and antibodies at the basement membrane on biopsy. Stevens-Johnson syndrome is an acute drug or infection related reaction, not a slowly progressive disease.",
+  "page": "Jatoi p.72"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Conjunctival squamous cell carcinoma",
+  "stem": "A 68-year-old farmer from Bahawalpur has a slowly enlarging, fleshy, gelatinous mass with a papillomatous surface and prominent feeder vessels at the temporal limbus in the interpalpebral zone of the right eye. A biopsy confirms squamous cell carcinoma with no intraocular or orbital spread. What is the treatment of choice?",
+  "options": {
+   "A": "Topical steroid drops with review in 6 weeks",
+   "B": "Bare sclera excision as done for pterygium",
+   "C": "Observation until it reaches the visual axis",
+   "D": "Excision with a 3 to 4 mm clear conjunctival margin",
+   "E": "Enucleation of the eye"
+  },
+  "answer": "D",
+  "explanation": "Conjunctival squamous cell carcinoma, which affects older people in the interpalpebral limbal zone and can invade the cornea, sclera and globe, is treated by excision with a 3 to 4 mm clear margin, with cryotherapy, brachytherapy or topical chemotherapy to reduce recurrence. Enucleation is not needed for a localised tumour.",
+  "page": "Jatoi p.81"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Fuchs endothelial dystrophy",
+  "stem": "A 62-year-old woman complains that the vision in both eyes is blurred on waking and gradually clears during the day. This has worsened slowly over 3 years. Slit lamp examination shows corneal guttata on the endothelium of both eyes with mild stromal oedema; the corneas are of normal shape. What is the most likely diagnosis?",
+  "options": {
+   "A": "Keratoconus",
+   "B": "Band keratopathy",
+   "C": "Lattice dystrophy",
+   "D": "Macular corneal dystrophy",
+   "E": "Fuchs endothelial dystrophy"
+  },
+  "answer": "E",
+  "explanation": "Fuchs endothelial dystrophy is a bilateral endothelial cell loss, more common in women from middle age, passing through guttata, corneal oedema, bullous keratopathy and scarring; vision is worse in the morning because of overnight oedema. Treatment is hypertonic saline and endothelial keratoplasty, whereas lattice and macular dystrophies are stromal and start in early life.",
+  "page": "Jatoi p.105"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Corneal graft rejection",
+  "stem": "A 35-year-old man had a full thickness corneal graft for a central corneal scar 9 months ago and the graft was clear. He stopped his steroid drops 2 weeks ago. He now has redness, photophobia and reduced vision; the donor cornea has become hazy and oedematous with new vessels growing into it. What is the most likely cause?",
+  "options": {
+   "A": "Primary graft failure",
+   "B": "Recurrence of the original disease",
+   "C": "Graft rejection",
+   "D": "Wound leak",
+   "E": "Secondary glaucoma"
+  },
+  "answer": "C",
+  "explanation": "Immunological graft rejection, an antigen-antibody reaction, is the common cause of late graft failure, and topical steroids are given to reduce this risk. Primary graft failure is an early complication due to a poor quality donor cornea.",
+  "page": "Jatoi p.106"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Homocystinuria and ectopia lentis",
+  "stem": "A 12-year-old boy has reduced vision in both eyes. His accommodation is poor, and slit lamp examination shows both lenses displaced inferonasally, with disintegrated zonules. He is also myopic. Which underlying condition is most likely?",
+  "options": {
+   "A": "Marfan syndrome",
+   "B": "Weill-Marchesani syndrome",
+   "C": "Homocystinuria",
+   "D": "Sulphite oxidase deficiency",
+   "E": "Hyperlysinaemia"
+  },
+  "answer": "C",
+  "explanation": "In homocystinuria (cystathionine beta-synthase deficiency) the lens is usually displaced inferonasally in both eyes and accommodation is lost because the zonules disintegrate. In Marfan syndrome the displacement is superotemporal and some accommodation is kept, and in Weill-Marchesani syndrome a small spherical lens moves anteroinferiorly.",
+  "page": "Jatoi p.132-133"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Ghost cell glaucoma",
+  "stem": "A 60-year-old diabetic man, aphakic in the right eye after old cataract surgery, had a vitreous haemorrhage in that eye 3 weeks ago. He now has pain and the IOP is 40 mmHg. Gonioscopy shows an open angle with no new vessels on the iris or angle, and many small khaki coloured cells are circulating in the anterior chamber. What is the most likely diagnosis?",
+  "options": {
+   "A": "Ghost cell glaucoma",
+   "B": "Neovascular glaucoma",
+   "C": "Red cell glaucoma",
+   "D": "Angle recession glaucoma",
+   "E": "Phacolytic glaucoma"
+  },
+  "answer": "A",
+  "explanation": "About two weeks after a vitreous haemorrhage the red cells degenerate into rigid khaki ghost cells, which pass forward (especially in aphakic eyes) and block the trabecular meshwork. Red cell glaucoma is due to fresh red cells in a recent hyphaema, and neovascular glaucoma would show new vessels on the iris.",
+  "page": "Jatoi p.155"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Prevention of sympathetic ophthalmitis",
+  "stem": "A 22-year-old labourer was struck in the right eye by an iron rod 4 days ago. The eye has a large corneoscleral laceration with prolapse of uveal tissue and has no perception of light, with no hope of useful vision. The left eye is normal. To prevent inflammation in the left eye, what is advised?",
+  "options": {
+   "A": "Prophylactic steroid drops in the left eye only",
+   "B": "Primary repair and enucleation only if the left eye becomes inflamed",
+   "C": "Oral antibiotics for two weeks",
+   "D": "Observation with monthly follow up",
+   "E": "Enucleation of the injured eye within the first 10 days"
+  },
+  "answer": "E",
+  "explanation": "Sympathetic ophthalmitis is a bilateral granulomatous panuveitis that follows penetrating injury, especially with uveal incarceration, and most cases start between 2 weeks and 3 months after the injury. Enucleating a blind, badly injured eye within the first 10 days prevents it; waiting until the fellow eye is inflamed is too late for prevention.",
+  "page": "Jatoi p.174-175"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Retinal infection in AIDS",
+  "stem": "A 34-year-old man with AIDS and a very low CD4 count complains of floaters and blurred vision in the left eye. Dilated fundus examination shows an area of retinitis. Which organism is the most common cause of intraocular infection in patients with AIDS?",
+  "options": {
+   "A": "Toxoplasma gondii",
+   "B": "Mycobacterium tuberculosis",
+   "C": "Candida albicans",
+   "D": "Cytomegalovirus",
+   "E": "Treponema pallidum"
+  },
+  "answer": "D",
+  "explanation": "Cytomegalovirus is the most common intraocular infection in AIDS; toxoplasma, fungi, tuberculosis and syphilis are less common causes of retinitis. The most common ocular finding overall is the non-infectious HIV microangiopathy with cotton wool spots.",
+  "page": "Jatoi p.178"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Persistent hyperplastic primary vitreous",
+  "stem": "A full-term baby girl is noticed to have a white pupillary reflex in the right eye a few days after birth. The right eye is smaller than the left. Through the dilated pupil, elongated ciliary processes can be seen drawn towards a whitish membrane behind the lens. What is the most likely diagnosis?",
+  "options": {
+   "A": "Retinoblastoma",
+   "B": "Retinopathy of prematurity",
+   "C": "Persistent hyperplastic primary vitreous",
+   "D": "Coats disease",
+   "E": "Toxocariasis"
+  },
+  "answer": "C",
+  "explanation": "PHPV results from failure of the primary vitreous and its vessels to regress, and presents shortly after birth in a full-term infant with leucocoria, a microphthalmic eye and visible elongated ciliary processes. Retinoblastoma usually presents later in a normal sized eye, and ROP occurs in premature babies.",
+  "page": "Jatoi p.187"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Methanol optic neuropathy",
+  "stem": "Three young men are brought to a district hospital emergency the morning after drinking home-made liquor at a wedding. They have headache, vomiting, abdominal pain and severe loss of vision in both eyes with poorly reacting pupils. Which treatment acts as a competitive inhibitor to stop the toxic effect on the optic nerves?",
+  "options": {
+   "A": "Intravenous methylprednisolone",
+   "B": "Ethyl alcohol",
+   "C": "Intramuscular vitamin B12",
+   "D": "Naloxone",
+   "E": "Oral acetazolamide"
+  },
+  "answer": "B",
+  "explanation": "Methanol is converted into formaldehyde and formic acid, which damage the optic nerves and cause bilateral blindness; ethyl alcohol competes for the same enzyme and is used in treatment. Steroids and vitamins do not block this metabolism.",
+  "page": "Jatoi p.229"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Non-arteritic anterior ischaemic optic neuropathy",
+  "stem": "A 62-year-old diabetic and hypertensive man woke up with painless loss of the lower half of the visual field in his right eye. There is a right relative afferent pupillary defect and a pale, swollen right optic disc. He has no headache, scalp tenderness or jaw claudication, and his ESR and CRP are normal. Insufficient perfusion in which vessels causes this condition?",
+  "options": {
+   "A": "Central retinal artery",
+   "B": "Posterior cerebral artery",
+   "C": "Short posterior ciliary arteries",
+   "D": "Central retinal vein",
+   "E": "Anterior ciliary arteries"
+  },
+  "answer": "C",
+  "explanation": "Non-arteritic AION is due to perfusion insufficiency in the short posterior ciliary arteries, causing infarction of the optic nerve head with a pale swollen disc and an altitudinal field defect; it is linked to diabetes, hypertension and hyperlipidaemia. A normal ESR and CRP with no systemic symptoms make giant cell arteritis unlikely.",
+  "page": "Jatoi p.228"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Staging of retinopathy of prematurity",
+  "stem": "A baby born at 29 weeks gestation weighing 1200 g received oxygen in the nursery. At a screening examination, an elevated pink ridge is seen at the junction of the vascularised posterior retina and the avascular peripheral retina, with small isolated tufts of new vessels behind it. There is no fibrovascular tissue growing into the vitreous. Which stage of ROP is this?",
+  "options": {
+   "A": "Stage 1",
+   "B": "Stage 2",
+   "C": "Stage 3",
+   "D": "Stage 4",
+   "E": "Stage 5"
+  },
+  "answer": "B",
+  "explanation": "Stage 1 is a flat white demarcation line, stage 2 is an elevated ridge in that region (with small isolated vascular tufts behind it), and stage 3 adds extraretinal fibrovascular proliferation into the vitreous. Stages 4 and 5 are partial and total retinal detachment.",
+  "page": "Jatoi p.204-205"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Argyll Robertson pupil",
+  "stem": "A 55-year-old man has small, irregular pupils in both eyes, the left slightly smaller than the right. The pupils do not constrict to bright light and do not dilate in dim light, but they constrict normally when he looks at a near object. Mydriatic drops dilate them poorly. Which pupil abnormality is this?",
+  "options": {
+   "A": "Adie tonic pupil",
+   "B": "Horner syndrome",
+   "C": "Marcus Gunn pupil",
+   "D": "Hutchinson pupil",
+   "E": "Argyll Robertson pupil"
+  },
+  "answer": "E",
+  "explanation": "Argyll Robertson pupils are bilateral, small, irregular pupils with light-near dissociation that dilate poorly, classically due to tertiary neurosyphilis affecting the dorsal midbrain. An Adie pupil also shows light-near dissociation but is large, usually unilateral, and its near response is slow.",
+  "page": "Jatoi p.240"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Binasal hemianopia",
+  "stem": "A 70-year-old hypertensive woman has bilateral atheromatous aneurysms of the internal carotid arteries, each pressing on the lateral side of the optic chiasma. Which visual field defect is she most likely to have?",
+  "options": {
+   "A": "Bitemporal hemianopia",
+   "B": "Binasal hemianopia",
+   "C": "Right homonymous hemianopia",
+   "D": "Superior homonymous quadrantanopia",
+   "E": "Bilateral central scotomas"
+  },
+  "answer": "B",
+  "explanation": "Lateral chiasmal lesions damage the uncrossed temporal retinal fibres of each eye and so produce binasal hemianopia; causes are carotid artery aneurysms and a distended third ventricle. Central chiasmal lesions such as pituitary tumours give bitemporal hemianopia.",
+  "page": "Jatoi p.233"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Grading of hypertensive retinopathy",
+  "stem": "A 32-year-old man with a blood pressure of 210/130 mmHg complains of blurred vision. Fundus examination of both eyes shows generalised and focal arteriolar narrowing, flame-shaped haemorrhages, cotton wool spots, hard exudates and retinal oedema. Both optic discs have sharp margins with no swelling. Which grade of hypertensive retinopathy is this?",
+  "options": {
+   "A": "Grade I",
+   "B": "Grade II",
+   "C": "Grade III",
+   "D": "Grade IV",
+   "E": "Cannot be graded without fluorescein angiography"
+  },
+  "answer": "C",
+  "explanation": "Grade III hypertensive retinopathy adds retinal oedema, flame-shaped haemorrhages, cotton wool spots and hard exudates to the arteriolar narrowing of grades I and II. Grade IV needs optic disc oedema as well, which is absent here, and grading is clinical, by ophthalmoscopy.",
+  "page": "Jatoi p.198"
+ },
+ {
+  "sec": "Adnexa",
+  "topic": "Idiopathic orbital inflammatory disease",
+  "stem": "A 45-year-old man has had pain, redness and swelling of the left eyelids with protrusion of the left eye for 10 days. He has no fever and his thyroid function is normal. There is chemosis, proptosis and painful restriction of eye movements. Orbital imaging shows a diffuse, ill-defined orbital infiltrate, and biopsy shows non-specific inflammation with no infection or tumour. What is the first line treatment?",
+  "options": {
+   "A": "Intravenous antibiotics",
+   "B": "Orbital radiotherapy",
+   "C": "Carbimazole",
+   "D": "Systemic steroids",
+   "E": "Surgical excision of the mass"
+  },
+  "answer": "D",
+  "explanation": "Idiopathic orbital inflammatory disease (pseudotumour) is a non-infective inflammatory orbital infiltrate, unilateral in adults, that responds to oral prednisolone 1 to 1.5 mg/kg. Radiotherapy and cytotoxic drugs are kept for steroid resistant cases.",
+  "page": "Jatoi p.249"
+ },
+ {
+  "sec": "Adnexa",
+  "topic": "Optic nerve glioma",
+  "stem": "A 6-year-old girl with several cafe-au-lait spots on her trunk has had slowly progressive, painless forward protrusion of the left eye over a year. Vision in the left eye is 6/60 with a relative afferent pupillary defect, and the disc is pale. CT shows a fusiform enlargement of the left optic nerve with clear margins. What is the most likely diagnosis?",
+  "options": {
+   "A": "Rhabdomyosarcoma",
+   "B": "Optic nerve sheath meningioma",
+   "C": "Dermoid cyst",
+   "D": "Optic nerve glioma",
+   "E": "Orbital cellulitis"
+  },
+  "answer": "D",
+  "explanation": "Optic nerve glioma is a slowly growing astrocytic tumour of the first decade, associated with neurofibromatosis type 1 in about 30%, causing gradual painless axial proptosis, visual loss and a fusiform enlarged nerve on CT. Rhabdomyosarcoma grows rapidly, and sheath meningioma affects middle-aged women with tram-track calcification.",
+  "page": "Jatoi p.251"
+ },
+ {
+  "sec": "Trauma, refraction, squint and general",
+  "topic": "Antimalarial maculopathy",
+  "stem": "A 48-year-old woman with rheumatoid arthritis has taken an oral medicine daily for 7 years. She now has reduced central vision in both eyes. Each macula shows a central island of pigment surrounded by a depigmented ring of retinal pigment epithelial atrophy (bull's eye maculopathy). Which drug is most likely responsible?",
+  "options": {
+   "A": "Hydroxychloroquine",
+   "B": "Methotrexate",
+   "C": "Prednisolone",
+   "D": "Diclofenac",
+   "E": "Sulfasalazine"
+  },
+  "answer": "A",
+  "explanation": "Chloroquine and hydroxychloroquine, used for malaria, lupus and rheumatoid arthritis, are retinotoxic and cause bull's eye maculopathy with visual loss. Long-term prednisolone instead causes posterior subcapsular cataract, open angle glaucoma and central serous chorioretinopathy.",
+  "page": "Jatoi p.297"
+ }
+]

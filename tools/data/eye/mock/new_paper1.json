@@ -1,0 +1,302 @@
+[
+ {
+  "sec": "Anterior segment",
+  "topic": "Membranous conjunctivitis",
+  "stem": "A 6-year-old unvaccinated boy from a rural village has fever and swollen eyelids with a serous discharge for 3 days. A thick greyish white membrane covers the palpebral and forniceal conjunctiva but not the bulbar conjunctiva. Attempts to peel it off tear the epithelium and cause bleeding. Which organism is the most likely cause?",
+  "options": {
+   "A": "Adenovirus",
+   "B": "Corynebacterium diphtheriae",
+   "C": "Streptococcus pneumoniae",
+   "D": "Neisseria gonorrhoeae",
+   "E": "Staphylococcus aureus"
+  },
+  "answer": "B",
+  "explanation": "A true membrane that bleeds when removed is typical of diphtheria, and every membranous conjunctivitis should be treated as diphtheric (antitoxin plus antibiotics) until proved otherwise. Adenovirus forms a pseudomembrane that peels off easily without bleeding.",
+  "page": "Jatoi p.59"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Phlyctenular keratoconjunctivitis",
+  "stem": "A 10-year-old girl with chronic staphylococcal blepharitis has had watering, irritation and itching of the right eye for 4 days. There is a small, raised, whitish nodule on the bulbar conjunctiva near the limbus, surrounded by a localised area of hyperaemia. The cornea is clear. What is the most appropriate initial treatment?",
+  "options": {
+   "A": "Topical acyclovir ointment",
+   "B": "Excision biopsy of the nodule",
+   "C": "Topical steroid drops",
+   "D": "Topical natamycin drops",
+   "E": "Oral azithromycin single dose"
+  },
+  "answer": "C",
+  "explanation": "This is a phlyctenule, a type IV hypersensitivity nodule to microbial proteins (now mostly staphylococcal), and topical steroids are very effective in promoting resolution. The source of antigen, such as the blepharitis, should also be treated; antivirals, antifungals and excision have no role.",
+  "page": "Jatoi p.71"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Stevens-Johnson syndrome",
+  "stem": "A 20-year-old university student took co-trimoxazole for a urinary infection 10 days ago. He now has fever, malaise, painful red gritty eyes with a conjunctival pseudomembrane, haemorrhagic crusting of the lips, oral erosions, and round skin lesions on his palms with a red centre, a pale ring and an outer red ring. What is the most likely diagnosis?",
+  "options": {
+   "A": "Ocular cicatricial pemphigoid",
+   "B": "Adenoviral keratoconjunctivitis",
+   "C": "Vernal keratoconjunctivitis",
+   "D": "Stevens-Johnson syndrome",
+   "E": "Chemical conjunctivitis"
+  },
+  "answer": "D",
+  "explanation": "An acute vesiculobullous reaction of skin and mucous membranes after a sulphonamide, with target lesions and haemorrhagic lip crusting, is Stevens-Johnson syndrome. Ocular cicatricial pemphigoid is a slowly progressive autoimmune disease of people over 60, not an acute drug reaction.",
+  "page": "Jatoi p.72-73"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Pyogenic granuloma",
+  "stem": "A 40-year-old farmer had excision of a pterygium from the nasal side of his right eye 3 weeks ago. He now notices a soft, pink, fleshy, vascular mass arising exactly at the operation site. It bleeds easily on touch. What is the most likely diagnosis?",
+  "options": {
+   "A": "Recurrent pterygium",
+   "B": "Conjunctival papilloma",
+   "C": "Pinguecula",
+   "D": "Bowen's disease of the conjunctiva",
+   "E": "Pyogenic granuloma"
+  },
+  "answer": "E",
+  "explanation": "A pyogenic granuloma is a fibrovascular proliferative response to an insult such as surgery or trauma, typically appearing a few weeks after pterygium, squint or chalazion surgery as a pink fleshy mass. It usually responds to topical steroids, with excision only for resistant cases; a recurrent pterygium is a slower fibrovascular regrowth onto the cornea.",
+  "page": "Jatoi p.80"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Mooren ulcer",
+  "stem": "A 65-year-old man has had severe pain, watering, photophobia and redness of the left eye for 2 months. There is a crescent-shaped ulcer at the peripheral cornea near the limbus with a raised, overhanging advancing edge. It is spreading around the circumference and towards the centre, leaving behind thinned vascularised cornea. The adjacent sclera is not involved and he has no systemic disease. What is the most likely diagnosis?",
+  "options": {
+   "A": "Fungal keratitis",
+   "B": "Mooren ulcer",
+   "C": "Arcus senilis",
+   "D": "Herpes simplex dendritic ulcer",
+   "E": "Acanthamoeba keratitis"
+  },
+  "answer": "B",
+  "explanation": "Mooren ulcer is a chronic, painful, autoimmune peripheral corneal ulcer with an overhanging advancing edge that spreads circumferentially and centrally, sparing the sclera. Arcus senilis is a painless lipid ring with no ulceration.",
+  "page": "Jatoi p.99"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Interstitial keratitis",
+  "stem": "A 14-year-old boy has gradually reduced vision in both eyes. He has a saddle-shaped nose, notched upper incisors and some hearing loss. Both corneas show deep stromal haze with ghost vessels in the stroma; the epithelium is intact. Which investigation is most useful to find the cause?",
+  "options": {
+   "A": "KOH mount of a corneal scraping",
+   "B": "Schirmer test",
+   "C": "VDRL and FTA-ABS tests",
+   "D": "Corneal topography",
+   "E": "Gram stain of a conjunctival swab"
+  },
+  "answer": "C",
+  "explanation": "Stromal inflammation with ghost vessels and an intact epithelium is interstitial keratitis, and with these stigmata the likely cause is congenital syphilis, confirmed by VDRL and FTA-ABS. KOH and Gram stain look for infective ulcers with epithelial loss, which is not the picture here.",
+  "page": "Jatoi p.100"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Lamellar congenital cataract",
+  "stem": "Which type of congenital cataract is the most common type to present with visual impairment, appearing as a sharply demarcated opacity of one lens layer with clear fibres inside and outside it?",
+  "options": {
+   "A": "Coronary cataract",
+   "B": "Punctate (blue dot) cataract",
+   "C": "Lamellar (zonular) cataract",
+   "D": "Oil droplet cataract",
+   "E": "Membranous cataract"
+  },
+  "answer": "C",
+  "explanation": "Lamellar (zonular) cataract accounts for about 40 to 50% of congenital cataracts, is usually bilateral, and is the most common type presenting with visual impairment. Coronary and punctate (blue dot) cataracts are common but leave the visual axis clear, so vision is not affected.",
+  "page": "Jatoi p.116"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Malignant (ciliary block) glaucoma",
+  "stem": "A 58-year-old woman had a trabeculectomy for primary angle closure glaucoma two days ago. Today the eye is painful, the IOP is 45 mmHg, and the anterior chamber is uniformly very shallow both centrally and peripherally. The peripheral iridectomy is patent and there is no wound leak. What is the most likely diagnosis?",
+  "options": {
+   "A": "Overfiltration through the bleb",
+   "B": "Choroidal detachment",
+   "C": "Phacolytic glaucoma",
+   "D": "Malignant (ciliary block) glaucoma",
+   "E": "Ghost cell glaucoma"
+  },
+  "answer": "D",
+  "explanation": "In malignant glaucoma, which follows glaucoma or cataract surgery, aqueous is misdirected into the vitreous, pushing the lens-iris diaphragm forward so the whole chamber shallows and the IOP rises despite a patent iridectomy. Overfiltration and choroidal detachment also shallow the chamber but with a low IOP.",
+  "page": "Jatoi p.155"
+ },
+ {
+  "sec": "Anterior segment",
+  "topic": "Panophthalmitis",
+  "stem": "A 60-year-old farmer with a neglected infected corneal ulcer of the right eye now has severe eye pain, headache and no useful vision. There is marked lid oedema and hyperaemia, severe chemosis, a cloudy cornea, an anterior chamber full of pus, and painful, restricted movements of the eye. Which condition has developed?",
+  "options": {
+   "A": "Endophthalmitis",
+   "B": "Acute angle closure glaucoma",
+   "C": "Panophthalmitis",
+   "D": "Acute anterior uveitis",
+   "E": "Fungal keratitis with hypopyon"
+  },
+  "answer": "C",
+  "explanation": "Panophthalmitis is inflammation of the whole eyeball including Tenon's capsule, and painful restricted ocular movements are the sign that differentiate it from endophthalmitis. Evisceration is often needed to prevent intracranial spread.",
+  "page": "Jatoi p.173-174"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Central serous chorioretinopathy",
+  "stem": "A 32-year-old male bank manager under great stress at work notices sudden painless blurring of vision in his right eye, with objects looking smaller and distorted. Visual acuity is 6/12 and improves with a weak plus lens. There is a round, shallow elevation of the sensory retina at the macula outlined by a ring reflex. What is the most likely diagnosis?",
+  "options": {
+   "A": "Wet age related macular degeneration",
+   "B": "Optic neuritis",
+   "C": "Central serous chorioretinopathy",
+   "D": "Cystoid macular oedema",
+   "E": "Macular hole"
+  },
+  "answer": "C",
+  "explanation": "CSCR is a localised serous detachment of the neurosensory retina at the macula, typically in young men aged 20 to 40 with stress or steroid use, causing micropsia, metamorphopsia and a hypermetropic shift. It is usually self-limiting; wet ARMD affects older people.",
+  "page": "Jatoi p.212-213"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Retinopathy in toxaemia of pregnancy",
+  "stem": "In pre-eclampsia (toxaemia of pregnancy) with blurred vision, which is the most common fundus finding?",
+  "options": {
+   "A": "Severe retinal arteriolar spasm",
+   "B": "Cotton wool spots",
+   "C": "Exudative retinal detachment",
+   "D": "Optic disc swelling",
+   "E": "Retinal haemorrhages"
+  },
+  "answer": "A",
+  "explanation": "In pre-eclampsia, severe arteriolar spasm is the most common fundus finding, seen in about 70% of cases, starting with the nasal arterioles. Cotton wool spots, haemorrhages and disc swelling come later in the hypoxic stage, and exudative retinal detachment is rare.",
+  "page": "Jatoi p.199"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Risk factors for central retinal vein occlusion",
+  "stem": "Apart from age, hypertension and diabetes, which pre-existing eye condition is a recognised predisposing factor for central retinal vein occlusion?",
+  "options": {
+   "A": "Primary open angle glaucoma",
+   "B": "High myopia",
+   "C": "Senile cataract",
+   "D": "Keratoconus",
+   "E": "Age related macular degeneration"
+  },
+  "answer": "A",
+  "explanation": "Raised intraocular pressure predisposes to retinal vein occlusion, and CRVO is more common in eyes with primary open angle glaucoma, so IOP should be checked in every case. Age, hypertension, diabetes and smoking are the other common factors.",
+  "page": "Jatoi p.199"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Cilioretinal artery sparing",
+  "stem": "A 68-year-old hypertensive man has sudden painless loss of vision in the right eye. The whole retina is pale and oedematous with narrow arteries, except for a tongue-shaped area of normal coloured retina between the optic disc and the fovea, and his central vision is 6/12. Which vessel explains the spared area?",
+  "options": {
+   "A": "Long posterior ciliary artery",
+   "B": "Cilioretinal artery",
+   "C": "Central retinal vein",
+   "D": "Anterior ciliary artery",
+   "E": "Vortex vein"
+  },
+  "answer": "B",
+  "explanation": "A cilioretinal artery, present in about 30% of eyes, arises from the ciliary circulation and supplies the macular area, so it keeps central vision in a central retinal artery occlusion. The rest of the inner retina, supplied by the central retinal artery, becomes pale and oedematous.",
+  "page": "Jatoi p.191"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Asteroid hyalosis",
+  "stem": "A 70-year-old diabetic man attends for a routine fundus check and has no visual complaints. His vision is 6/9 in both eyes. In the right eye, numerous small, white, rounded bodies are seen suspended in an otherwise normal vitreous, moving slightly with eye movement. The left vitreous is clear. What is the most likely diagnosis?",
+  "options": {
+   "A": "Synchysis scintillans",
+   "B": "Vitreous haemorrhage",
+   "C": "Muscae volitantes",
+   "D": "Asteroid hyalosis",
+   "E": "Vitritis"
+  },
+  "answer": "D",
+  "explanation": "Asteroid hyalosis consists of small white calcium-lipid bodies in a normal vitreous, unilateral in 75%, seen in older people and associated with diabetes; it is usually asymptomatic and needs no treatment. Synchysis scintillans is made of cholesterol crystals in a damaged, fluid vitreous and gives a golden shower appearance.",
+  "page": "Jatoi p.186"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Leber hereditary optic neuropathy",
+  "stem": "A 22-year-old man has painless loss of vision in the right eye over a few weeks, and the left eye became affected 6 weeks later. Pupil reactions are nearly normal. Both discs are hyperaemic with peripapillary telangiectasia, and fields show dense centrocaecal scotomas. His maternal uncle lost his vision in the same way at a young age. What is the mode of inheritance of this condition?",
+  "options": {
+   "A": "Autosomal dominant",
+   "B": "Autosomal recessive",
+   "C": "X-linked recessive",
+   "D": "Mitochondrial (maternal)",
+   "E": "Multifactorial"
+  },
+  "answer": "D",
+  "explanation": "This is Leber hereditary optic neuropathy, caused by maternally inherited mitochondrial DNA point mutations; it affects young adults and the fellow eye within weeks or months. The male predominance can suggest X-linked inheritance, but the defect is mitochondrial and passed only through the mother.",
+  "page": "Jatoi p.228"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Hutchinson pupil",
+  "stem": "A 25-year-old motorcyclist is brought in unconscious after a road traffic accident. A CT scan shows a large expanding supratentorial haematoma on the right side. His right pupil is dilated and reacts poorly to light. Compression of which structure explains this pupil?",
+  "options": {
+   "A": "Superficial pupillomotor fibres of the right oculomotor nerve",
+   "B": "Sympathetic fibres in the right cervical chain",
+   "C": "Afferent fibres in the right optic nerve",
+   "D": "Postganglionic fibres in the right ciliary ganglion",
+   "E": "Motor fibres of the right abducent nerve at the petrous apex"
+  },
+  "answer": "A",
+  "explanation": "A Hutchinson pupil is a dilated, poorly reacting pupil in a comatose patient with an expanding supratentorial mass, because the pupillomotor fibres lie superficially in the oculomotor nerve and are compressed first. Sympathetic damage would give a small pupil, not a dilated one.",
+  "page": "Jatoi p.241"
+ },
+ {
+  "sec": "Posterior segment and neuro-ophthalmology",
+  "topic": "Junctional scotoma",
+  "stem": "A 50-year-old woman has gradually lost vision in her right eye over a year and now has hand movements vision with a right relative afferent pupillary defect. Visual field testing of the left eye shows a superior temporal quadrantic defect. MRI shows a mass. Where is the lesion?",
+  "options": {
+   "A": "Right optic tract behind the chiasma",
+   "B": "Junction of the right optic nerve with the chiasma",
+   "C": "Central part of the optic chiasma",
+   "D": "Optic radiation in the left temporal lobe",
+   "E": "Visual cortex of the right occipital lobe"
+  },
+  "answer": "B",
+  "explanation": "A lesion at the proximal end of the optic nerve, where it joins the chiasma, causes ipsilateral visual loss with a defective direct light reflex plus a contralateral superior quadrantanopia (junctional scotoma), usually from a meningioma or pituitary tumour. A central chiasmal lesion gives a bitemporal hemianopia without loss of central vision in one eye.",
+  "page": "Jatoi p.233"
+ },
+ {
+  "sec": "Adnexa",
+  "topic": "Phthiriasis palpebrarum",
+  "stem": "A 35-year-old man complains of severe itching of the margins of both upper eyelids for 3 weeks. The lid margins are red, with blood-stained debris on the lashes, and numerous tiny greyish eggs are firmly stuck to the lashes. Slit lamp examination shows small crab-like organisms holding on to the lash bases. Which organism is responsible?",
+  "options": {
+   "A": "Demodex folliculorum",
+   "B": "Sarcoptes scabiei",
+   "C": "Staphylococcus aureus",
+   "D": "Phthirus pubis",
+   "E": "Molluscum contagiosum virus"
+  },
+  "answer": "D",
+  "explanation": "Phthiriasis palpebrarum is infestation of the lashes by Phthirus pubis (crab louse), usually spread by sexual or close contact, with severe itching, nits on the lashes and blood-stained debris. Treatment is mechanical removal of lice and nits plus topical agents such as yellow mercuric oxide ointment.",
+  "page": "Jatoi p.32"
+ },
+ {
+  "sec": "Adnexa",
+  "topic": "Cavernous sinus thrombosis",
+  "stem": "A 30-year-old labourer had a dental abscess a week ago. He now has high fever, severe headache and vomiting. The left eye was swollen first and now both eyes show periorbital oedema, ptosis, marked chemosis and proptosis, with paralysis of eye movements, mostly of abduction. There is also oedema over the left mastoid process and reduced corneal sensation. What is the most likely diagnosis?",
+  "options": {
+   "A": "Preseptal cellulitis",
+   "B": "Thyroid eye disease",
+   "C": "Cavernous sinus thrombosis",
+   "D": "Carotid-cavernous fistula",
+   "E": "Idiopathic orbital inflammatory disease"
+  },
+  "answer": "C",
+  "explanation": "Cavernous sinus thrombosis follows spreading infection from the nose, sinuses, ears or teeth, starts on one side and becomes bilateral in more than half the cases, with ophthalmoplegia (sixth nerve most often), reduced corneal sensation and mastoid oedema as an early sign. It is life threatening and needs intravenous broad spectrum antibiotics.",
+  "page": "Jatoi p.252"
+ },
+ {
+  "sec": "Trauma, refraction, squint and general",
+  "topic": "Aniseikonia",
+  "stem": "A 62-year-old man had cataract extraction in the right eye without an intraocular lens and was given a +10 D spectacle lens for that eye. His left eye is phakic and nearly emmetropic. With the new glasses each eye sees clearly on its own, but with both eyes open he sees double and cannot fuse the images. What is the most likely cause?",
+  "options": {
+   "A": "Posterior capsule opacification",
+   "B": "Aniseikonia",
+   "C": "Sixth nerve palsy",
+   "D": "Irregular astigmatism",
+   "E": "Amblyopia"
+  },
+  "answer": "B",
+  "explanation": "Aniseikonia is a difference in the size of the images of the two eyes; if it exceeds about 5% the brain cannot fuse them and diplopia results, as with a unilateral aphakic spectacle. It is corrected with a contact lens, an intraocular lens or other refractive surgery.",
+  "page": "Jatoi p.278"
+ }
+]
