@@ -357,5 +357,84 @@
   "covers": [
    "15-38"
   ]
+ },
+ {
+  "f": "Which contraceptive methods are permanent?",
+  "a": "Vasectomy (male) and tubal ligation (female).",
+  "w": "Condoms, diaphragms, pills and injectables are reversible spacing methods.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-39"
+  ],
+  "id": "15-f36"
+ },
+ {
+  "f": "Which metal gives IUCDs such as Multiload their strong anti-fertility effect?",
+  "a": "Copper.",
+  "w": "Copper alters the endometrium and cervical mucus and impairs sperm. In ML-Cu 250 and 375 the number is the copper surface area in square mm. Barium only makes a device visible on X-ray.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-40",
+   "15-41"
+  ],
+  "id": "15-f37"
+ },
+ {
+  "f": "A 30-year-old with an IUCD has vaginal bleeding. Which is least important to look for: pelvic infection, dysmenorrhoea, heavy periods or endometrial cancer?",
+  "a": "Endometrial cancer.",
+  "w": "Bleeding, pain and pelvic infection are recognised IUCD effects. IUCDs do not cause endometrial cancer.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-42"
+  ],
+  "id": "15-f38"
+ },
+ {
+  "f": "Which contraceptive is best for a young nulliparous woman?",
+  "a": "Oral contraceptive pills.",
+  "w": "Almost fully effective and fertility returns quickly. IUCDs suit women who have borne a child; depot injections delay fertility.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-43"
+  ],
+  "id": "15-f39"
+ },
+ {
+  "f": "Pills in a woman smoker over 35 years raise the risk of what?",
+  "a": "Coronary heart disease (myocardial infarction).",
+  "w": "Oestrogen promotes thrombosis, which smoking and age magnify. Combined pills are contraindicated.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-44"
+  ],
+  "id": "15-f40"
+ },
+ {
+  "f": "Which is a depot (slow releasing) contraceptive: diaphragm, vaginal sponge, spermicide or subcutaneous implant?",
+  "a": "Subcutaneous implant.",
+  "w": "Injectables (DMPA, NET-EN) and vaginal rings are also slow releasing hormonal methods. The diaphragm, cap, sponge and spermicides are barrier methods.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "15-45"
+  ],
+  "id": "15-f41"
  }
 ]

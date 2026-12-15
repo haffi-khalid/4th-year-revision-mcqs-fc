@@ -640,7 +640,8 @@
   "w": "Incubation of 1 to 6 hours means preformed toxin, not infection.",
   "r": "",
   "covers": [
-   "16-91"
+   "16-91",
+   "16-115"
   ]
  },
  {
@@ -672,5 +673,226 @@
   "covers": [
    "16-95"
   ]
+ },
+ {
+  "f": "Which is NOT an essential amino acid: valine, isoleucine, phenylalanine, serine?",
+  "a": "Serine.",
+  "w": "The body can make serine. Histidine is the extra essential amino acid in children.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-98"
+  ],
+  "id": "16-f62"
+ },
+ {
+  "f": "Which is NOT a B-complex vitamin: niacin, pantothenic acid, pyridoxine, biotin, calciferol?",
+  "a": "Calciferol.",
+  "w": "It is vitamin D, a fat-soluble vitamin. B vitamins are water soluble.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-99"
+  ],
+  "id": "16-f63"
+ },
+ {
+  "f": "After measles, children get corneal scarring and blindness. Which deficiency?",
+  "a": "Vitamin A.",
+  "w": "Measles depletes vitamin A, leading to keratomalacia. Every child with measles should get vitamin A.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-100"
+  ],
+  "id": "16-f64"
+ },
+ {
+  "f": "By Waterlow, normal weight for height but height for age below minus 2 SD is what?",
+  "a": "Stunting (chronic malnutrition).",
+  "w": "Low weight for height is wasting, which is acute malnutrition.",
+  "h": "Stunted = tall missing, chronic.",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-101"
+  ],
+  "id": "16-f65"
+ },
+ {
+  "f": "Why does a tin of canned food bulge?",
+  "a": "Gas from bacteria (anaerobes such as Clostridium).",
+  "w": "Discard swollen cans because of the risk of botulism.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-102"
+  ],
+  "id": "16-f66"
+ },
+ {
+  "f": "What is the specific treatment of botulism?",
+  "a": "Antisera (trivalent antitoxin against A, B and E).",
+  "w": "The disease is due to preformed toxin, so antitoxin is given early with respiratory support.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-103"
+  ],
+  "id": "16-f67"
+ },
+ {
+  "f": "What proportion of energy should dietary fat give in a prudent diet?",
+  "a": "20 to 30 percent of total energy.",
+  "w": "Saturated fat should be below 10 percent. Protein supplies about 10 to 15 percent.",
+  "h": "",
+  "x": "",
+  "c": "A wider range of 15 to 30 percent is also taught; both have the same upper limit of 30 percent.",
+  "r": "",
+  "covers": [
+   "16-104"
+  ],
+  "id": "16-f68"
+ },
+ {
+  "f": "What is the first clinical eye sign of vitamin A deficiency?",
+  "a": "Conjunctival xerosis.",
+  "w": "Night blindness is the earliest symptom, but the first sign is a dry, dull, wrinkled conjunctiva. Bitot's spots follow.",
+  "h": "",
+  "x": "Answering night blindness (a symptom).",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-105"
+  ],
+  "id": "16-f69"
+ },
+ {
+  "f": "What is the best proxy community indicator of vitamin A deficiency?",
+  "a": "High infant (and under five) mortality rate.",
+  "w": "Deficiency lowers resistance to measles and diarrhoea, raising child deaths.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-106"
+  ],
+  "id": "16-f70"
+ },
+ {
+  "f": "Well-fed girls never allowed outdoors for 5 years became short. Which vitamin deficiency is likely?",
+  "a": "Vitamin D.",
+  "w": "No sunlight means no skin synthesis, so calcium absorption and bone growth suffer.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-107"
+  ],
+  "id": "16-f71"
+ },
+ {
+  "f": "Why is vitamin D deficiency more common in people with very dark skin, such as Black Africans?",
+  "a": "Their melanin filters out ultraviolet B rays, so less vitamin D3 is made in the skin.",
+  "w": "UVB converts 7-dehydrocholesterol to vitamin D3. The effect is greatest when sunlight exposure is limited.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-108"
+  ],
+  "id": "16-f72"
+ },
+ {
+  "f": "Vitamin K deficiency in cholestatic jaundice lowers which clotting factor?",
+  "a": "Prothrombin (also factors VII, IX, X).",
+  "w": "Bile salts are needed to absorb fat-soluble vitamin K.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-109"
+  ],
+  "id": "16-f73"
+ },
+ {
+  "f": "A pregnant woman has glossitis and macrocytic anaemia. Which deficiency?",
+  "a": "Folic acid.",
+  "w": "Folate need rises in pregnancy. Iron deficiency gives microcytic hypochromic anaemia.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-110"
+  ],
+  "id": "16-f74"
+ },
+ {
+  "f": "Which food has the Government of Pakistan adopted for iron fortification?",
+  "a": "Wheat flour.",
+  "w": "It is the staple eaten daily. Salt carries iodine and vanaspati ghee carries vitamins A and D.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-111"
+  ],
+  "id": "16-f75"
+ },
+ {
+  "f": "Which mineral deficiency is an important preventable cause of mental retardation?",
+  "a": "Iodine.",
+  "w": "Thyroid hormones are needed for brain development. Cretinism is the severest form.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-112"
+  ],
+  "id": "16-f76"
+ },
+ {
+  "f": "Prevalence of which disorder is the most sensitive pointer to environmental iodine deficiency: goitre, cretinism or neonatal hypothyroidism?",
+  "a": "Neonatal hypothyroidism.",
+  "w": "The newborn thyroid is very sensitive to lack of iodine, so it helps to monitor a salt programme.",
+  "h": "",
+  "x": "",
+  "c": "For routine surveillance of iodine intake the best index is urinary iodine excretion.",
+  "r": "",
+  "covers": [
+   "16-113"
+  ],
+  "id": "16-f77"
+ },
+ {
+  "f": "Turmeric with lead chromate, milk with water and starch are examples of what?",
+  "a": "Adulteration.",
+  "w": "Adulteration is mixing or substituting substances that lower quality or harm, usually for profit.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "16-114"
+  ],
+  "id": "16-f78"
  }
 ]

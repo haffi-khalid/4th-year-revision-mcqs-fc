@@ -224,7 +224,8 @@
  {
   "id": "6-f18",
   "covers": [
-   "6-19"
+   "6-19",
+   "6-60"
   ],
   "f": "Which vaccine does a baby born in hospital get on day one (EPI Pakistan)?",
   "a": "OPV-0 (zero dose), with BCG and hepatitis B birth dose.",
@@ -407,7 +408,8 @@
  {
   "id": "6-f32",
   "covers": [
-   "6-34"
+   "6-34",
+   "6-65"
   ],
   "f": "A woman at 37 weeks has never had tetanus toxoid. What is the plan?",
   "a": "Give TT1 now and TT2 at least 4 weeks later (after delivery), then continue to 5 doses.",
@@ -460,7 +462,8 @@
   "id": "6-f36",
   "covers": [
    "6-38",
-   "6-39"
+   "6-39",
+   "6-66"
   ],
   "f": "How soon should HBIG plus hepatitis B vaccine be given to a baby of an HBsAg positive mother?",
   "a": "As soon as possible, within 12 hours of birth.",
@@ -690,5 +693,122 @@
   "x": "",
   "c": "Paper key marked sputum for AFB; the answer is BCG scar.",
   "r": ""
+ },
+ {
+  "id": "6-f54",
+  "f": "Why are non-live vaccine doses repeated at 4 week intervals?",
+  "a": "Summation of immune responses",
+  "w": "Each dose adds to the last and recalls memory cells, so antibody rises to a protective level.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "6-57"
+  ]
+ },
+ {
+  "id": "6-f55",
+  "f": "What does BCG stand for?",
+  "a": "Bacille Calmette Guerin",
+  "w": "Calmette and Guerin attenuated a bovine tubercle bacillus to make this live vaccine.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "6-58"
+  ]
+ },
+ {
+  "id": "6-f56",
+  "f": "What are the dose and route of BCG in a newborn?",
+  "a": "0.05 ml intradermal",
+  "w": "Give 0.05 ml under 1 year and 0.1 ml in older children, strictly intradermal over the deltoid.",
+  "h": "",
+  "x": "Deeper injection risks abscess and lymphadenitis.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "6-59"
+  ]
+ },
+ {
+  "id": "6-f57",
+  "f": "How long does immunity from measles vaccine last?",
+  "a": "Long lasting, probably lifelong",
+  "w": "It is a live vaccine; immunity appears about 11 to 12 days after the dose.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "6-61"
+  ]
+ },
+ {
+  "id": "6-f58",
+  "f": "Within how long of exposure can measles vaccine protect contacts?",
+  "a": "Within 3 days (72 hours)",
+  "w": "Vaccine immunity develops faster than natural measles incubates.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "6-62"
+  ]
+ },
+ {
+  "id": "6-f59",
+  "f": "Which polio vaccine suits a child on radiotherapy during an outbreak?",
+  "a": "Inactivated polio vaccine (IPV)",
+  "w": "Radiotherapy suppresses immunity, so live OPV risks vaccine-associated paralysis.",
+  "h": "",
+  "x": "Not OPV.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "6-63"
+  ]
+ },
+ {
+  "id": "6-f60",
+  "f": "A child who had a DT booster 2 years ago is a diphtheria contact. What is needed?",
+  "a": "Nothing more; keep under surveillance",
+  "w": "A contact with primary or booster immunization within 2 years needs no further dose.",
+  "h": "",
+  "x": "",
+  "c": "Textbook rule. The paper key was DT booster with penicillin, and current practice gives antibiotic prophylaxis to all close contacts.",
+  "r": "",
+  "covers": [
+   "6-64"
+  ]
+ },
+ {
+  "id": "6-f61",
+  "f": "A vaccinated health worker with adequate anti-HBs has a needle prick from an HBsAg positive patient. What is advised?",
+  "a": "Nothing more is required",
+  "w": "A documented protective response (anti-HBs 10 mIU/ml or more) means he is protected.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "6-67"
+  ]
+ },
+ {
+  "id": "6-f62",
+  "f": "Which rabies vaccine is the safest for post-exposure use?",
+  "a": "Human diploid cell vaccine",
+  "w": "Cell culture vaccines are free of nerve tissue and are highly immunogenic. Sheep brain vaccine can cause neuroparalytic reactions.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "6-68"
+  ]
  }
 ]

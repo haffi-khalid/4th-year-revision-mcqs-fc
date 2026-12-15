@@ -16,8 +16,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -57,9 +57,9 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2022",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -312,8 +312,7 @@
   "years": [
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -378,8 +377,7 @@
   "years": [
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -421,6 +419,195 @@
   "figure": "",
   "years": [
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00075"
+  ],
+  "stem": "A typically shy 16-year-old who, over a period of weeks, becomes loud, socially intrusive and boastful and starts a campaign for election to the city council would raise suspicion of:",
+  "options": {
+   "A": "Obsessive compulsive disorder",
+   "B": "Emerging mania",
+   "C": "Major depression",
+   "D": "Generalised anxiety disorder",
+   "E": "Paranoia"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A clear change from the usual personality with grandiosity, overconfidence, talkativeness and disinhibition lasting more than a week suggests mania. Paranoia is marked by extreme suspicion, not by an expansive mood.",
+  "key_note": "Two of the wrong options were added by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00912"
+  ],
+  "stem": "A mother brings her 10-year-old boy to a psychiatrist. Whenever he gets close to school he develops severe abdominal pain, which settles on coming back home. His IQ is within normal limits and his academic record is satisfactory. The presentation is suggestive of:",
+  "options": {
+   "A": "Juvenile delinquency",
+   "B": "Psychosomatic disorder",
+   "C": "Mental retardation",
+   "D": "Educational difficulties",
+   "E": "Habit disorder"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Physical pain triggered by an emotional stress (going to school) and relieved when the stress is removed is a psychosomatic disorder. Normal IQ and good school results exclude mental retardation and educational difficulties.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00908"
+  ],
+  "stem": "'Ganja' is obtained from:",
+  "options": {
+   "A": "Coca leaves",
+   "B": "Poppy seeds",
+   "C": "Cannabis indica",
+   "D": "Ergot alkaloid plant",
+   "E": "Lathyrus sativus"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Ganja is the dried flowering tops of the cannabis (Indian hemp) plant, which also yields bhang and charas. Coca leaves give cocaine and the poppy plant gives opium.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00909"
+  ],
+  "stem": "Which of the following drugs of abuse causes sedation?",
+  "options": {
+   "A": "Cocaine",
+   "B": "Amphetamine",
+   "C": "Opium",
+   "D": "LSD",
+   "E": "Mescaline"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Opium is a narcotic that depresses the central nervous system, causing sedation and pain relief. Cocaine and amphetamine are stimulants, while LSD and mescaline are hallucinogens.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00892"
+  ],
+  "stem": "Which of the following is known as the 'superman' drug?",
+  "options": {
+   "A": "Nicotine",
+   "B": "Amphetamine",
+   "C": "Ethyl alcohol",
+   "D": "Cocaine",
+   "E": "Marijuana"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Amphetamines are called superman drugs because they greatly boost energy, alertness, endurance and self-confidence. Cocaine is also a stimulant, but the textbook nickname belongs to amphetamines.",
+  "key_note": "Answered by reviewer; no key in the source paper.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00913"
+  ],
+  "stem": "A patient with minor mental changes tells a psychiatrist that his mood drops on rebound whenever he does not take the drug he has been using for constant mental stimulation. The drug is most likely to be:",
+  "options": {
+   "A": "Benzodiazepines",
+   "B": "Heroin",
+   "C": "Methadone",
+   "D": "Morphine",
+   "E": "Amphetamines"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Amphetamines are central nervous system stimulants, and stopping them produces a rebound low mood (the crash). All the other options are depressants, not stimulants.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00891"
+  ],
+  "stem": "A 40-year-old man is brought to hospital by his brother with gastritis. The brother reports that the patient is dependent on a substance. Examination shows signs of peripheral neuropathy and cirrhosis of the liver. The substance most likely to be abused is:",
+  "options": {
+   "A": "Alcohol",
+   "B": "Cannabis",
+   "C": "Caffeine",
+   "D": "Tobacco",
+   "E": "Cocaine"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Chronic alcohol abuse explains all three findings: gastritis from direct irritation, cirrhosis from liver damage, and peripheral neuropathy from toxicity and thiamine deficiency.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00914"
+  ],
+  "stem": "A 30-year-old man presents with loss of appetite and weight and admits to dependence on a substance. On examination he has palmar erythema and an ataxic gait. The substance most likely to be abused is:",
+  "options": {
+   "A": "Barbiturates",
+   "B": "Heroin",
+   "C": "Alcohol",
+   "D": "Tobacco",
+   "E": "Cocaine"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Palmar erythema is a sign of chronic liver disease and ataxic gait reflects cerebellar damage, a combination typical of chronic alcoholism. Barbiturates can cause unsteadiness but not palmar erythema.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01334",
+   "C26-C01105"
+  ],
+  "stem": "The study of ageing is called:",
+  "options": {
+   "A": "Eugenics",
+   "B": "Gerontology",
+   "C": "Geriatrics",
+   "D": "Paediatrics",
+   "E": "Demography"
+  },
+  "answer": "B",
+  "explanation": "Gerontology is the study of the physical and psychological changes of old age, including its social and medical aspects. Geriatrics (clinical gerontology) is the medical care of the aged.",
+  "key_note": "One paper marked Geriatrics; correct is Gerontology, because geriatrics is the care of the aged. The source paper had only four options; the fifth was written by reviewer.",
+  "figure": "",
+  "years": [
+   "2024"
   ]
  }
 ]

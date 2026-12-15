@@ -124,6 +124,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -145,8 +146,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -167,6 +168,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -253,11 +255,11 @@
   "key_note": "One paper key marked B (regular visits to families); correct is C: regulatory means enforcement through law.",
   "figure": "",
   "years": [
+   "2021",
    "2022",
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -317,6 +319,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -338,6 +341,7 @@
   "key_note": "One compiled key marked D (Panel discussion); correct is E: devising a plan by experts working together is a workshop.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -386,8 +390,7 @@
    "2024",
    "2025",
    "2026",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -488,8 +491,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2024",
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -510,6 +512,344 @@
   "figure": "",
   "years": [
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00235",
+   "C26-C01103"
+  ],
+  "stem": "All of the following are cultural barriers to communication EXCEPT:",
+  "options": {
+   "A": "Illiteracy",
+   "B": "Invisibility",
+   "C": "Attitudes",
+   "D": "Taboos",
+   "E": "Customs"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Invisibility, like noise and congestion, is an environmental barrier. Cultural barriers arise from people's background: illiteracy, customs, beliefs, taboos, religion and attitudes.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021",
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00237"
+  ],
+  "stem": "Psychological barriers to communication include all of the following EXCEPT:",
+  "options": {
+   "A": "Noise",
+   "B": "Neurosis",
+   "C": "Comprehension difficulties",
+   "D": "Level of intelligence",
+   "E": "Emotional disturbances"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Noise is an environmental barrier, along with invisibility and congestion. Psychological barriers lie in the mind of the receiver: emotional disturbance, neurosis, level of intelligence and difficulty in comprehension.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00236"
+  ],
+  "stem": "The following are channels of the mass approach in health education EXCEPT:",
+  "options": {
+   "A": "Television",
+   "B": "Radio",
+   "C": "Microphones",
+   "D": "Newspapers",
+   "E": "Internet"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A microphone only amplifies the voice for an audience that is already present, so it is an aid to group teaching such as a lecture. Television, radio, newspapers and the internet reach very large, scattered populations.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00525"
+  ],
+  "stem": "Health education is a process that informs, motivates and helps people to adopt healthy lifestyles and practices. Which one of the following is NOT a feature of health education?",
+  "options": {
+   "A": "Knowledge is actively acquired",
+   "B": "It develops reflexive behaviour",
+   "C": "The process is behaviour centred",
+   "D": "It disciplines primitive desires",
+   "E": "It appeals to reason"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Health education develops reflective behaviour, training people to think and judge before acting. Reflexive (impulsive) behaviour is what propaganda aims at, together with appeal to emotion and spoon-fed knowledge.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00515"
+  ],
+  "stem": "International health professionals refer to the overall process of promoting health programmes as:",
+  "options": {
+   "A": "Social marketing",
+   "B": "Health marketing",
+   "C": "Medical advertisement",
+   "D": "Medical marketing",
+   "E": "Social advertisement"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Health marketing is the overall process of creating, communicating and delivering health information and programmes using marketing methods. Social marketing is broader: it applies marketing to any social cause, not only health.",
+  "key_note": "The wording is loose, as social marketing is also widely used for health programmes; the paper key (Health marketing) is kept.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00238"
+  ],
+  "stem": "Among the approaches used to bring about change in health behaviour, the best approach is the:",
+  "options": {
+   "A": "Regulatory approach",
+   "B": "Service approach",
+   "C": "Health education approach",
+   "D": "Primary health care approach",
+   "E": "None of the above"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "The health education approach is slower, but its results are more lasting because people understand the reason and decide for themselves. Change forced by law or handed over as a service tends to fade when the enforcement or the service stops.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00239"
+  ],
+  "stem": "Which of the following is characteristic of the health education approach?",
+  "options": {
+   "A": "It applies legislative measures",
+   "B": "It orders the people",
+   "C": "It gives autonomy to the people",
+   "D": "It provides services to the people",
+   "E": "All of the above"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "In the health education approach people are informed and then left free to make their own choices. Legislation and orders belong to the regulatory approach, and providing facilities belongs to the service approach.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00242"
+  ],
+  "stem": "Which one of the following is NOT a principle of health education?",
+  "options": {
+   "A": "Interest",
+   "B": "Motivation",
+   "C": "Participation",
+   "D": "Legal help",
+   "E": "Feedback"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Principles of health education include credibility, interest, participation, motivation, comprehension, reinforcement, learning by doing, known to unknown, setting an example, good human relations, feedback and use of leaders. Legal measures belong to the regulatory approach.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00532"
+  ],
+  "stem": "After a thorough study of the socio-demographic characteristics of a population, a relevant method of health education against smoking was used. On reassessment after 2 years, no change in the behaviour of the smokers was noted. What is most likely to have been missing from this programme?",
+  "options": {
+   "A": "Reinforcement",
+   "B": "Knowledge of cultures",
+   "C": "Knowledge of beliefs",
+   "D": "Required devotion",
+   "E": "Appropriate methods"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Reinforcement means repeating the message at intervals, and a single exposure is soon forgotten. The population had been studied and a relevant method chosen, so lack of cultural knowledge or a wrong method is not the problem.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00244"
+  ],
+  "stem": "The AIETA model of health education is an acronym made from the initial letters of its successive steps. All of the following are steps of this model EXCEPT:",
+  "options": {
+   "A": "Action",
+   "B": "Interest",
+   "C": "Evaluation",
+   "D": "Trial",
+   "E": "Adoption"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "AIETA stands for Awareness, Interest, Evaluation, Trial and Adoption. The first A is Awareness, not Action.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01248"
+  ],
+  "stem": "Which of the following is a very effective method of health education for bringing about change in the health behaviour of people?",
+  "options": {
+   "A": "Panel discussion",
+   "B": "Symposium",
+   "C": "Group discussion",
+   "D": "Workshop",
+   "E": "Lecture"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Group discussion lets people freely exchange ideas and reach a decision together, and group support makes the change last. A lecture or symposium is mostly one-way with little audience participation.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00245"
+  ],
+  "stem": "Which one of the following is NOT a rule of good group discussion?",
+  "options": {
+   "A": "Express ideas clearly and concisely",
+   "B": "Listen to what others say",
+   "C": "Interrupt when others are speaking",
+   "D": "Make only relevant remarks",
+   "E": "Accept criticism gracefully"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Members should wait their turn and never interrupt a speaker. Clear expression, listening, relevant remarks and accepting criticism gracefully are the standard rules.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00243"
+  ],
+  "stem": "Discussion methods are very effective in health education. Which one of the following methods is NOT followed by a discussion?",
+  "options": {
+   "A": "Conference",
+   "B": "Panel discussion",
+   "C": "Symposium",
+   "D": "Workshop",
+   "E": "Role playing"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "A symposium is a series of speeches by experts on a selected subject, with no discussion among the speakers. Role play is normally followed by discussion of the problem that was acted out.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00531"
+  ],
+  "stem": "On World Children's Day a hospital held a tableau to demonstrate the importance of ORS in dehydration, against a backdrop showing ORS, breastfeeding and MCH services. This method of health education is known as:",
+  "options": {
+   "A": "Poster competition",
+   "B": "Role playing",
+   "C": "Symposium",
+   "D": "Lecture",
+   "E": "Learning by doing"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A tableau is a dramatised presentation in which a group acts out a situation, which is role playing (sociodrama). Learning by doing would need the audience to practise the skill themselves.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01250"
+  ],
+  "stem": "Which of the following methods is a useful educational device for school children?",
+  "options": {
+   "A": "Demonstration",
+   "B": "Role playing",
+   "C": "Simulation exercise",
+   "D": "Group discussion",
+   "E": "Lecture"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Role playing is particularly useful for school children because acting out a situation holds their interest and gets them to take part actively.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01249"
+  ],
+  "stem": "The best teaching opportunity for a health worker in the community is while:",
+  "options": {
+   "A": "Giving a health talk at home",
+   "B": "Demonstrating to a group of mothers",
+   "C": "Examining mothers and children",
+   "D": "Completing the records",
+   "E": "Vaccinating children"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Demonstration to a group shows mothers how to perform a skill, works on the principle that seeing is believing, and reaches several families at once. During examination or vaccination the worker's attention is on the procedure.",
+  "key_note": "One paper marked examining mothers and children; correct is demonstrating to a group of mothers, as given in Excel.",
+  "figure": "",
+  "years": [
+   "2024"
   ]
  }
 ]

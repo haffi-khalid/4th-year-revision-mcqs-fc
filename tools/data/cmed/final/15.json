@@ -17,8 +17,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2024",
+   "Class file 2025"
   ]
  },
  {
@@ -205,6 +205,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -266,6 +267,7 @@
   "key_note": "The source marked A (Copper T); correct is C: the reference book states T devices cause less bleeding and suit nulliparous women, whereas the Lippes loop causes more bleeding.",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -327,8 +329,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2024",
+   "Class file 2025"
   ]
  },
  {
@@ -348,7 +350,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -449,6 +451,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -513,6 +516,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -617,6 +621,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -658,6 +663,7 @@
   "key_note": "Two papers marked C (Progestasert); correct is B: previous ectopic pregnancy contraindicates all IUCDs, and Progestasert is linked to a relatively higher ectopic rate.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -787,7 +793,148 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01225"
+  ],
+  "stem": "Which one of the following is a permanent method of contraception?",
+  "options": {
+   "A": "Condom",
+   "B": "Diaphragm",
+   "C": "Injectable contraceptive",
+   "D": "Oral contraceptive pills",
+   "E": "Vasectomy"
+  },
+  "answer": "E",
+  "explanation": "Vasectomy (male) and tubal ligation (female) are the terminal, permanent methods. Condoms, diaphragms, pills and injectables are all spacing (reversible) methods.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01224"
+  ],
+  "stem": "Which metal used in intrauterine contraceptive devices has a strong anti-fertility effect?",
+  "options": {
+   "A": "Copper",
+   "B": "Lead",
+   "C": "Barium",
+   "D": "Zinc",
+   "E": "Silicon"
+  },
+  "answer": "A",
+  "explanation": "Metallic copper increases the cellular response of the endometrium, alters cervical mucus and impairs sperm motility and survival, so it is used in second generation IUCDs. Barium sulphate is added to the device only to make it visible on X-ray.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00507"
+  ],
+  "stem": "The \"Multiload\" device is a type of intrauterine contraceptive device (IUCD) that contains:",
+  "options": {
+   "A": "Silver",
+   "B": "Progesterone",
+   "C": "Copper",
+   "D": "Zinc",
+   "E": "Oestrogen"
+  },
+  "answer": "C",
+  "explanation": "Multiload devices (ML-Cu-250 and ML-Cu-375) are second generation copper IUCDs; the number is the surface area of copper in square mm. Progesterone is found in the third generation device Progestasert.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00787"
+  ],
+  "stem": "A 30-year-old woman fitted with an IUCD comes for post-insertion examination and complains of vaginal bleeding. Which of the following is the least important to look for in this patient?",
+  "options": {
+   "A": "Breakthrough vaginal bleeding",
+   "B": "Hypermenorrhoea",
+   "C": "Pelvic infection",
+   "D": "Dysmenorrhoea",
+   "E": "Endometrial cancer"
+  },
+  "answer": "E",
+  "explanation": "Bleeding, pain and pelvic infection are the recognised side effects of an IUCD and must be looked for. IUCDs do not cause endometrial cancer, which is also very unlikely at 30 years of age.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01222"
+  ],
+  "stem": "Which contraceptive method is best recommended for a young nulliparous woman?",
+  "options": {
+   "A": "Oral contraceptive pills",
+   "B": "IUCD",
+   "C": "Condom",
+   "D": "Vaginal ring",
+   "E": "Depot formulations"
+  },
+  "answer": "A",
+  "explanation": "Combined pills are almost 100% effective if taken regularly and fertility returns quickly on stopping. The ideal IUCD candidate has borne at least one child, depot injections can delay the return of fertility, and condoms have a higher failure rate.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00797"
+  ],
+  "stem": "Use of oral contraceptives by women smokers over 35 years of age is associated with an increased risk of:",
+  "options": {
+   "A": "Cervical cancer",
+   "B": "Breast carcinoma",
+   "C": "Chronic bronchitis",
+   "D": "Coronary heart disease",
+   "E": "Peripheral neuropathy"
+  },
+  "answer": "D",
+  "explanation": "Oestrogen in the pill promotes thrombosis, and with smoking and age over 35 years the risk of myocardial infarction rises sharply. Combined pills are therefore contraindicated in smokers above 35 years.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01220"
+  ],
+  "stem": "Which one of the following is a depot (slow releasing) contraceptive formulation?",
+  "options": {
+   "A": "Diaphragm",
+   "B": "Spermicide",
+   "C": "Vaginal cap",
+   "D": "Vaginal sponge",
+   "E": "Subcutaneous implants"
+  },
+  "answer": "E",
+  "explanation": "Depot or slow releasing hormonal formulations are injectables (DMPA, NET-EN), subcutaneous implants (Norplant) and vaginal rings. The diaphragm, cap, sponge and spermicides are barrier methods.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
   ]
  }
 ]

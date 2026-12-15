@@ -400,7 +400,9 @@
  {
   "id": "8-f29",
   "covers": [
-   "8-49"
+   "8-49",
+   "8-98",
+   "8-117"
   ],
   "f": "What is the mode?",
   "a": "The most frequently occurring value in a data set.",
@@ -881,7 +883,9 @@
  },
  {
   "id": "8-f61",
-  "covers": [],
+  "covers": [
+   "8-109"
+  ],
   "f": "What does a p value of 0.05 mean as a cutoff?",
   "a": "A 5% chance of a result this extreme arising by chance if the null hypothesis is true.",
   "w": "Below 0.05 the result is called statistically significant by convention.",
@@ -892,7 +896,9 @@
  },
  {
   "id": "8-f62",
-  "covers": [],
+  "covers": [
+   "8-110"
+  ],
   "f": "Which test compares two means?",
   "a": "Student's t-test (z-test for large samples).",
   "w": "Use t-test for two means, ANOVA for three or more.",
@@ -900,5 +906,207 @@
   "x": "",
   "c": "",
   "r": "Excel Community Medicine, pdf p.159"
+ },
+ {
+  "id": "8-f68",
+  "f": "What is the 'line of best fit' in statistics?",
+  "a": "The regression line drawn through a scatter diagram.",
+  "w": "It is placed so that squared distances of points from it are smallest. The scatter diagram is only the plotted points.",
+  "r": "",
+  "covers": [
+   "8-96"
+  ]
+ },
+ {
+  "id": "8-f69",
+  "f": "Which measure of central tendency is affected by the size of every observation?",
+  "a": "Mean.",
+  "w": "It is the sum of all values divided by their number, so changing any value changes it. Median and mode do not use every value.",
+  "x": "SD also uses all values but measures dispersion.",
+  "r": "",
+  "covers": [
+   "8-97"
+  ]
+ },
+ {
+  "id": "8-f70",
+  "f": "What does the mean, median and mode order show about the skew of a distribution?",
+  "a": "Mean > median > mode means positive skew; reverse means negative skew.",
+  "w": "A few very high values pull the mean towards the right tail. Example: mean 262, median 228, mode 196 is positively skewed.",
+  "r": "",
+  "covers": [
+   "8-99"
+  ]
+ },
+ {
+  "id": "8-f71",
+  "f": "Which of these is NOT an absolute measure of dispersion: range, mean deviation, variance, coefficient of range, SD?",
+  "a": "Coefficient of range.",
+  "w": "Absolute measures have the units of the data. Coefficients are unit free ratios and so relative measures.",
+  "r": "",
+  "covers": [
+   "8-100"
+  ]
+ },
+ {
+  "id": "8-f72",
+  "f": "Why is the range of little use in analytical statistics?",
+  "a": "It uses only the two extreme values, so it does not show spread around the mean.",
+  "w": "It is also unstable from sample to sample, so significance tests use SD and standard error. It is still simple, has the units of the variable and is used to find the class interval (range / number of groups).",
+  "r": "",
+  "covers": [
+   "8-101",
+   "8-102"
+  ]
+ },
+ {
+  "id": "8-f73",
+  "f": "Which pair of measures is most commonly used to summarise numerical data?",
+  "a": "Mean and standard deviation.",
+  "w": "Both use every observation and together define the normal curve.",
+  "r": "",
+  "covers": [
+   "8-103"
+  ]
+ },
+ {
+  "id": "8-f74",
+  "f": "In a normal distribution, what proportion of values lie below the mean?",
+  "a": "50%.",
+  "w": "Mean equals median, so half lie below and half above. Mean plus or minus 1 SD holds about 68%.",
+  "r": "",
+  "covers": [
+   "8-104"
+  ]
+ },
+ {
+  "id": "8-f75",
+  "f": "How do you find the proportion beyond a value in a normal distribution?",
+  "a": "Find how many SD the value is from the mean, then use 68%, 95%, 99.7% and halve for one tail.",
+  "w": "Example: BP 132 with mean 126 and SD 6 is 1 SD above, so (100 - 68) / 2 = 16%. Count 4800 with mean 7600 and SD 1400 is 2 SD below, so 2.5%.",
+  "x": "Using 32% or 5% counts both tails.",
+  "r": "",
+  "covers": [
+   "8-105",
+   "8-106"
+  ]
+ },
+ {
+  "id": "8-f76",
+  "f": "How do you calculate the standard error of the mean?",
+  "a": "SD / square root of n.",
+  "w": "Example: 68% range 2500 to 3500 gives SD 500, SE = 500 / 10 = 50. A 95% range 1900 to 3100 gives 2 SD = 600, SD 300, SE = 300 / 15 = 20.",
+  "x": "The SD is not the standard error.",
+  "r": "",
+  "covers": [
+   "8-107",
+   "8-118"
+  ]
+ },
+ {
+  "id": "8-f77",
+  "f": "What are the 95% confidence limits for a population mean?",
+  "a": "Mean plus or minus 1.96 (about 2) x standard error.",
+  "w": "It is made from the mean and its standard error. Example: mean 200, SE 5 gives 200 plus or minus 10 = 190 to 210.",
+  "r": "",
+  "covers": [
+   "8-108",
+   "8-120"
+  ]
+ },
+ {
+  "id": "8-f78",
+  "f": "Mean Hb is 12 with SD 2 in 100 women. What is the 95% confidence interval for the population mean?",
+  "a": "11.6 to 12.4.",
+  "w": "SE = 2 / 10 = 0.2, so the interval is 12 plus or minus 2 x 0.2.",
+  "x": "Use SE, not SD, for the population mean.",
+  "r": "",
+  "covers": [
+   "8-119"
+  ]
+ },
+ {
+  "id": "8-f79",
+  "f": "Relative risk is which type of variable?",
+  "a": "Numerical continuous.",
+  "w": "It is a ratio of two incidence rates (for example 48.0 / 25.4 = 1.9) and can take decimals. It is not a proportion.",
+  "r": "",
+  "covers": [
+   "8-111"
+  ]
+ },
+ {
+  "id": "8-f80",
+  "f": "How is relative frequency of a class calculated?",
+  "a": "Class frequency / total of all frequencies x 100.",
+  "w": "Example: 102 fourth year students out of 498 gives 20.5%. Age group 77 out of 115 gives 67%.",
+  "x": "77 is the count, not the percentage.",
+  "r": "",
+  "covers": [
+   "8-112",
+   "8-113",
+   "8-114"
+  ]
+ },
+ {
+  "id": "8-f81",
+  "f": "Which average is best for further mathematical manipulation?",
+  "a": "Mean.",
+  "w": "It uses every observation, so it feeds SD, standard error and the t-test.",
+  "r": "",
+  "covers": [
+   "8-115"
+  ]
+ },
+ {
+  "id": "8-f82",
+  "f": "How do you find the median of an odd number of observations?",
+  "a": "Arrange in order and take the middle value.",
+  "w": "Example: 8, 12, 15, 16, 18, 23, 24, 27, 30 has median 18, the 5th value.",
+  "x": "Do not pick the middle of the unsorted list.",
+  "r": "",
+  "covers": [
+   "8-116"
+  ]
+ },
+ {
+  "id": "8-f83",
+  "f": "A researcher sets the level of significance at 0.05 and finds p = 0.01. What does this mean?",
+  "a": "A significant difference; the null hypothesis is rightly rejected.",
+  "w": "The p value is below the cut-off, so chance alone is unlikely to explain it.",
+  "r": "",
+  "covers": [
+   "8-121"
+  ]
+ },
+ {
+  "id": "8-f84",
+  "f": "What is the formula for chi-square?",
+  "a": "Sum of (O - E)^2 / E over all cells.",
+  "w": "O is observed and E expected frequency. Without the summation it gives one cell only.",
+  "r": "",
+  "covers": [
+   "8-122"
+  ]
+ },
+ {
+  "id": "8-f85",
+  "f": "What does SPSS stand for?",
+  "a": "Statistical Package for the Social Sciences.",
+  "w": "It is software widely used to enter and analyse research data.",
+  "r": "",
+  "covers": [
+   "8-123"
+  ]
+ },
+ {
+  "id": "8-f86",
+  "f": "What does S stand for in SMART research objectives?",
+  "a": "Specific.",
+  "w": "SMART means Specific, Measurable, Achievable, Relevant, Time-bound.",
+  "r": "",
+  "covers": [
+   "8-124"
+  ]
  }
 ]

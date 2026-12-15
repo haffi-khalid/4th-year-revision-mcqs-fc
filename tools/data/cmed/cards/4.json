@@ -328,7 +328,8 @@
  {
   "id": "4-f91",
   "covers": [
-   "4-96"
+   "4-96",
+   "4-200"
   ],
   "f": "A newborn has cataract, deafness and patent ductus arteriosus. Which maternal infection, and when?",
   "a": "Rubella in the first trimester (congenital rubella syndrome).",
@@ -380,7 +381,8 @@
  {
   "id": "4-f93",
   "covers": [
-   "4-21"
+   "4-21",
+   "4-173"
   ],
   "f": "A boy in a school hostel develops chickenpox. What is the best step?",
   "a": "Isolate the boy until all lesions have crusted (about 6 days after the rash).",
@@ -1226,7 +1228,8 @@
   "c": "",
   "r": "Excel Community Medicine, pdf p.65",
   "covers": [
-   "4-124"
+   "4-124",
+   "4-190"
   ],
   "h": "",
   "x": ""
@@ -1552,7 +1555,8 @@
  {
   "id": "4-f134",
   "covers": [
-   "4-74"
+   "4-74",
+   "24-74"
   ],
   "f": "What is the characteristic feature of tetanus?",
   "a": "Muscle spasm (rigidity), such as lockjaw.",
@@ -2016,5 +2020,668 @@
   ],
   "h": "",
   "x": ""
+ },
+ {
+  "id": "4-f155",
+  "f": "Which of these is NOT a zoonosis: anthrax, brucellosis, leptospirosis, rabies, scabies?",
+  "a": "Scabies",
+  "w": "Human scabies is the mite Sarcoptes scabiei var. hominis and passes person to person by skin contact. The others come from vertebrate animals.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-171"
+  ]
+ },
+ {
+  "id": "4-f156",
+  "f": "Which complication of measles appears years after the illness?",
+  "a": "Subacute sclerosing panencephalitis (SSPE)",
+  "w": "It shows as mental deterioration, myoclonus and paralysis. Pneumonia, otitis media and gastroenteritis are early complications.",
+  "h": "SSPE is the Slow one: years, not days",
+  "x": "Myocarditis and pneumonia are not late.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-172"
+  ]
+ },
+ {
+  "id": "4-f157",
+  "f": "A mother has chickenpox around delivery. What is the baby's risk and what is given at birth?",
+  "a": "Severe neonatal varicella; give VZIG to the baby at birth",
+  "w": "Rash from 5 days before to 2 days after delivery means the baby lacks maternal antibody.",
+  "h": "",
+  "x": "Treating the mother does not replace VZIG for the baby.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-174",
+   "4-202"
+  ]
+ },
+ {
+  "id": "4-f158",
+  "f": "A painful vesicular rash along one sensory nerve root in a person who had chickenpox: what is it?",
+  "a": "Herpes zoster (shingles)",
+  "w": "Varicella zoster virus stays latent in sensory ganglia and reactivates in one dermatome.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-175"
+  ]
+ },
+ {
+  "id": "4-f159",
+  "f": "A fully immunized child has clinical diphtheria. What is added to penicillin?",
+  "a": "Diphtheria antitoxin (passive immunization), without delay",
+  "w": "Antitoxin neutralises toxin before it binds tissues, whatever the vaccine history. Toxoid acts too slowly for treatment.",
+  "h": "",
+  "x": "Past immunization does not replace antitoxin in a clinical case.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-176"
+  ]
+ },
+ {
+  "id": "4-f160",
+  "f": "For how long is a child with whooping cough traditionally isolated?",
+  "a": "About 4 weeks (or until the paroxysms stop)",
+  "w": "An untreated child stays infectious about 3 weeks into the paroxysmal stage. Antibiotics shorten infectivity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-177"
+  ]
+ },
+ {
+  "id": "4-f161",
+  "f": "Which drug is the chemoprophylaxis for close contacts of meningococcal meningitis?",
+  "a": "Rifampicin",
+  "w": "It clears meningococci from the nasopharynx. Penicillin treats the case but does not reliably remove carriage.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-178"
+  ]
+ },
+ {
+  "id": "4-f162",
+  "f": "Which test is the method of choice for confirming pulmonary TB cases under the TB control programme?",
+  "a": "Sputum smear microscopy for AFB",
+  "w": "It is quick, cheap and finds the infectious cases. Mantoux shows only infection, not disease.",
+  "h": "",
+  "x": "",
+  "c": "Culture is the laboratory gold standard; smear is the programme answer.",
+  "r": "",
+  "covers": [
+   "4-179"
+  ]
+ },
+ {
+  "id": "4-f163",
+  "f": "When is the Mantoux test read?",
+  "a": "48 to 72 hours after injection (conventionally day 3, 72 h), by induration",
+  "w": "It is a delayed hypersensitivity reaction. Measure the induration, not the redness.",
+  "h": "",
+  "x": "Erythema is not measured.",
+  "c": "Exam key 72 hours; 48 hours is also acceptable.",
+  "r": "",
+  "covers": [
+   "4-180"
+  ]
+ },
+ {
+  "id": "4-f164",
+  "f": "What does DOTS stand for?",
+  "a": "Directly observed treatment, short course",
+  "w": "A trained person watches each dose swallowed, which ensures compliance and prevents relapse and resistance.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-181"
+  ]
+ },
+ {
+  "id": "4-f165",
+  "f": "On which date is World TB Day?",
+  "a": "24th March",
+  "w": "It marks Koch's 1882 announcement of the tubercle bacillus. 7 April is World Health Day, 31 May World No Tobacco Day.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-182"
+  ]
+ },
+ {
+  "id": "4-f166",
+  "f": "Which measure is NOT recommended in a cholera outbreak?",
+  "a": "Mass chemoprophylaxis",
+  "w": "It does not stop spread, is short-lived and breeds resistance. Safe water, sanitation, early case care and notification are the mainstays.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-183"
+  ]
+ },
+ {
+  "id": "4-f167",
+  "f": "What is the traditional isolation period for hepatitis A?",
+  "a": "3 weeks",
+  "w": "Faecal shedding is highest before jaundice. Many current guidelines allow about 1 week after jaundice onset.",
+  "h": "",
+  "x": "",
+  "c": "Paper key appeared to be 4 weeks; textbook teaching is 3 weeks.",
+  "r": "",
+  "covers": [
+   "4-184"
+  ]
+ },
+ {
+  "id": "4-f168",
+  "f": "Which is NOT a route of hepatitis B transmission: mosquito bite, transfusion, sex, mother to child, shared needles?",
+  "a": "Mosquito bite",
+  "w": "Hepatitis B spreads by blood and body fluids (parenteral, sexual, perinatal). Mosquito spread is not shown.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-185"
+  ]
+ },
+ {
+  "id": "4-f169",
+  "f": "What is the commonest mode of hepatitis C transmission in Pakistan?",
+  "a": "Reuse or sharing of needles, blades and syringes (unsafe injections)",
+  "w": "Transfusion is very efficient but causes fewer cases overall. Sexual and perinatal spread are low.",
+  "h": "",
+  "x": "Do not answer blood transfusion.",
+  "c": "Paper key may have marked transfusion; unsafe injections is the usual Pakistan teaching.",
+  "r": "",
+  "covers": [
+   "4-186"
+  ]
+ },
+ {
+  "id": "4-f170",
+  "f": "What is the rate of mother to child transmission of hepatitis C?",
+  "a": "About 5 percent on average (range 2 to 8 percent)",
+  "w": "Risk rises if the mother also has HIV or a high viral load.",
+  "h": "",
+  "x": "",
+  "c": "Published ranges vary; answer follows the paper key (2 to 8 percent).",
+  "r": "",
+  "covers": [
+   "4-187"
+  ]
+ },
+ {
+  "id": "4-f171",
+  "f": "Which age group is mainly infected by hepatitis E?",
+  "a": "Young adults (about 15 to 40 years), not young children",
+  "w": "It is water borne, with epidemics in Pakistan, incubation about 22 to 60 days and a high death rate in pregnancy. Hepatitis A is the childhood one.",
+  "h": "",
+  "x": "Under 5 years is wrong.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-188"
+  ]
+ },
+ {
+  "id": "4-f172",
+  "f": "What is the common name of classical dengue fever?",
+  "a": "Break-bone fever",
+  "w": "Severe muscle, joint and bone pain accompany the high fever.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-189"
+  ]
+ },
+ {
+  "id": "4-f173",
+  "f": "What is the incubation period of dengue haemorrhagic fever?",
+  "a": "Usually 3 to 10 days, up to 14 days (range 2 to 14 days)",
+  "w": "The 2 to 7 day figure is the duration of fever, not incubation.",
+  "h": "",
+  "c": "Paper key marked 2 to 7 days; book says 3 to 10 days.",
+  "r": "",
+  "covers": [
+   "4-191"
+  ]
+ },
+ {
+  "id": "4-f174",
+  "f": "Which drug is strictly contraindicated in dengue?",
+  "a": "Aspirin",
+  "w": "It impairs platelets and can trigger bleeding, and risks Reye syndrome in children. Paracetamol is the antipyretic of choice.",
+  "h": "",
+  "x": "Ibuprofen and other NSAIDs also avoided.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-192"
+  ]
+ },
+ {
+  "id": "4-f175",
+  "f": "Which malaria parasite causes the most severe disease?",
+  "a": "Plasmodium falciparum (malignant tertian)",
+  "w": "Heavy parasitaemia and red cells blocking small vessels cause cerebral malaria, severe anaemia, renal failure and death.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-193"
+  ]
+ },
+ {
+  "id": "4-f176",
+  "f": "At what temperature does the malaria parasite develop best in the mosquito?",
+  "a": "20 to 30 C",
+  "w": "Sporogony slows below about 16 C and very high heat kills the parasite and the vector.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-194"
+  ]
+ },
+ {
+  "id": "4-f177",
+  "f": "Besides rabies vaccine and immunoglobulin, what is done for multiple transdermal dog bites?",
+  "a": "Wash and leave the wound open (no immediate suturing), and give tetanus toxoid",
+  "w": "Suturing can drive the virus into the tissues. These bites are category III, so both vaccine and immunoglobulin are needed too.",
+  "h": "",
+  "x": "Do not leave out the immunoglobulin.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-195"
+  ]
+ },
+ {
+  "id": "4-f178",
+  "f": "Which measure controls scabies in a crowded settlement?",
+  "a": "Increase the quantity and accessibility of water",
+  "w": "Scabies is a water-washed disease, spread when there is too little water for washing. Filtering or chlorinating does not help.",
+  "h": "Washed, not drunk",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-196"
+  ]
+ },
+ {
+  "id": "4-f179",
+  "f": "What is the first step in controlling a communicable disease's spread?",
+  "a": "Early diagnosis",
+  "w": "Notification, isolation, treatment and disinfection can follow only after the case is recognised.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-197"
+  ]
+ },
+ {
+  "id": "4-f180",
+  "f": "Which method best sterilizes glassware and glass syringes?",
+  "a": "Hot air oven (dry heat)",
+  "w": "It keeps items dry and does not damage glass; also used for oils and powders. Autoclave is for dressings, linen and media.",
+  "h": "",
+  "x": "Autoclave is not the best for glassware.",
+  "c": "Paper key marked autoclave; hot air oven is the standard answer.",
+  "r": "",
+  "covers": [
+   "4-198"
+  ]
+ },
+ {
+  "id": "4-f181",
+  "f": "Which disinfectant is used for cholera stool?",
+  "a": "Bleaching powder (chlorine)",
+  "w": "Mixed with the stool and left to stand, chlorine readily kills Vibrio cholerae. Formaldehyde is for fumigating rooms.",
+  "h": "",
+  "x": "Cetrimide and hexachlorophene are skin antiseptics.",
+  "c": "Paper key marked formaldehyde; bleaching powder is the recommended agent.",
+  "r": "",
+  "covers": [
+   "4-199"
+  ]
+ },
+ {
+  "id": "4-f182",
+  "f": "A non-pregnant woman has just had rubella. What prevents congenital rubella in a future pregnancy?",
+  "a": "Advise avoiding conception for about 12 weeks",
+  "w": "It lets the viraemia clear first. Natural infection already gives lasting immunity, so vaccine adds nothing.",
+  "h": "",
+  "x": "",
+  "c": "12 weeks is the traditional teaching; after rubella vaccine, current advice is about 1 month.",
+  "r": "",
+  "covers": [
+   "4-201"
+  ]
+ },
+ {
+  "id": "4-f183",
+  "f": "A teenager has acute encephalopathy with fatty liver after a recent rash illness. What is it, and which illness came first?",
+  "a": "Reye syndrome, after chickenpox",
+  "w": "It can follow chickenpox or influenza, especially when aspirin was given.",
+  "h": "",
+  "x": "Not measles or mumps.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-203"
+  ]
+ },
+ {
+  "id": "4-f184",
+  "f": "What is the management of mumps?",
+  "a": "Supportive: rest, analgesics and balanced diet",
+  "w": "It is self-limiting with no specific treatment. Antibiotics do not help.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-204"
+  ]
+ },
+ {
+  "id": "4-f185",
+  "f": "What is the drug of choice for whooping cough?",
+  "a": "Erythromycin (a macrolide)",
+  "w": "Ampicillin, co-trimoxazole and tetracycline are only alternatives.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-205"
+  ]
+ },
+ {
+  "id": "4-f186",
+  "f": "Why are antibiotics given in the established paroxysmal stage of pertussis?",
+  "a": "To control secondary bacterial infection",
+  "w": "Paroxysms are due to toxin damage, so antibiotics do not shorten the illness; given early they cut spread.",
+  "h": "",
+  "x": "They do not reduce spasms in this stage.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-206"
+  ]
+ },
+ {
+  "id": "4-f187",
+  "f": "After how long of cough is a person investigated for pulmonary TB?",
+  "a": "Cough of 2 weeks or more",
+  "w": "WHO and the national programme use a 2 week cut-off for sputum examination.",
+  "h": "",
+  "c": "Older textbooks give 3 weeks; current is 2 weeks.",
+  "r": "",
+  "covers": [
+   "4-207"
+  ]
+ },
+ {
+  "id": "4-f188",
+  "f": "Which test confirms TB disease prevalence in a community survey?",
+  "a": "Sputum culture",
+  "w": "Culture is definitive and more sensitive than smear. Tuberculin test shows infection only.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-208"
+  ]
+ },
+ {
+  "id": "4-f189",
+  "f": "Which TB category is a patient who took anti-TB drugs for under 4 weeks and is still smear positive?",
+  "a": "New case",
+  "w": "Treatment failure is judged only when smear stays positive at 5 months or later.",
+  "h": "",
+  "x": "Not failure or defaulter.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-209"
+  ]
+ },
+ {
+  "id": "4-f190",
+  "f": "Which anti-TB drug causes peripheral neuropathy?",
+  "a": "Isoniazid",
+  "w": "It depletes pyridoxine (B6); pyridoxine prevents it. Ethambutol causes optic neuritis and streptomycin ototoxicity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-210"
+  ]
+ },
+ {
+  "id": "4-f191",
+  "f": "How is bovine TB (ileocaecal) usually acquired?",
+  "a": "From raw, unpasteurised milk of infected cattle",
+  "w": "Mycobacterium bovis causes mainly intestinal disease. Contact with a case spreads the human strain by droplets.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-211"
+  ]
+ },
+ {
+  "id": "4-f192",
+  "f": "Rice water stools 20 to 30 times a day with vomiting and shock: diagnosis?",
+  "a": "Cholera",
+  "w": "Profuse painless watery stool with rapid dehydration is typical. Amoebic dysentery gives bloody mucoid stool.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-212"
+  ]
+ },
+ {
+  "id": "4-f193",
+  "f": "Symptom-free food handlers have Salmonella Typhi in stool. What do they need?",
+  "a": "Treatment of the carrier state: ampicillin plus probenecid for about 6 weeks",
+  "w": "They can start an outbreak, so they stay away from food handling until cleared.",
+  "h": "",
+  "x": "No treatment is wrong.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-213"
+  ]
+ },
+ {
+  "id": "4-f194",
+  "f": "What is the commonest manifestation of salmonellosis?",
+  "a": "Acute gastroenteritis",
+  "w": "It appears 12 to 24 hours after contaminated eggs, meat or milk. Focal disease is uncommon.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-214"
+  ]
+ },
+ {
+  "id": "4-f195",
+  "f": "Which mosquito is black with white spots or stripes, and what does it spread?",
+  "a": "Aedes aegypti (tiger mosquito): dengue, also yellow fever, chikungunya, Zika",
+  "w": "It breeds in stored clean water, such as tanks, and bites by day.",
+  "h": "Tiger stripes",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-215"
+  ]
+ },
+ {
+  "id": "4-f196",
+  "f": "Fever, petechiae, low platelets and raised haematocrit: diagnosis?",
+  "a": "Dengue haemorrhagic fever",
+  "w": "The rising haematocrit reflects plasma leakage, not seen in malaria or chikungunya.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-216"
+  ]
+ },
+ {
+  "id": "4-f197",
+  "f": "Painful swollen lymph nodes and a fatal pneumonia in an outbreak: which disease?",
+  "a": "Plague (Yersinia pestis)",
+  "w": "Buboes mean bubonic plague; pneumonic plague spreads person to person by droplets.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-217"
+  ]
+ },
+ {
+  "id": "4-f198",
+  "f": "A baby at 8 days has lockjaw and rigidity after cord care with cow dung. Diagnosis?",
+  "a": "Neonatal tetanus (tetanus neonatorum)",
+  "w": "Clostridium tetani spores entered through the unclean cord, and the mother had no toxoid.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-218"
+  ]
+ },
+ {
+  "id": "4-f199",
+  "f": "Which test is taught as 100 percent specific for leprosy?",
+  "a": "FLA-ABS (fluorescent leprosy antibody absorption) test",
+  "w": "It detects antibody specific to M. leprae and can find subclinical infection. Histamine test only shows nerve damage.",
+  "h": "",
+  "x": "",
+  "c": "Paper key marked the histamine test; FLA-ABS is the textbook answer.",
+  "r": "",
+  "covers": [
+   "4-219"
+  ]
+ },
+ {
+  "id": "4-f200",
+  "f": "Mucopurulent cervicitis with a friable cervix and intermenstrual bleeding: commonest cause?",
+  "a": "Chlamydia trachomatis",
+  "w": "It is the commonest bacterial cause. Gonococcus can look similar but is less typical.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-220"
+  ]
+ },
+ {
+  "id": "4-f201",
+  "f": "Purulent conjunctivitis after sexual contact with diplococci on smear: organism?",
+  "a": "Gonococcus (Neisseria gonorrhoeae)",
+  "w": "Hyperacute copious pus fits gonococcal infection. Meningococci are also diplococci but this setting points to gonococcus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-221"
+  ]
+ },
+ {
+  "id": "4-f202",
+  "f": "Itching with thick white curd-like vaginal discharge: organism?",
+  "a": "Candida albicans",
+  "w": "Discharge sticks to an inflamed wall. Trichomonas gives frothy green-yellow discharge.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-222"
+  ]
+ },
+ {
+  "id": "4-f203",
+  "f": "Thin homogeneous fishy-smelling discharge, worse after coitus, no inflammation: diagnosis?",
+  "a": "Bacterial vaginosis",
+  "w": "Alkaline semen releases amines, giving the fishy smell.",
+  "h": "Fishy and no itch",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-223"
+  ]
+ },
+ {
+  "id": "4-f204",
+  "f": "For how long should hands be rubbed together with soap?",
+  "a": "At least 20 seconds",
+  "w": "Cover palms, backs, between fingers, thumbs and nails. The whole procedure takes about 40 to 60 seconds.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-224"
+  ]
+ },
+ {
+  "id": "4-f205",
+  "f": "Which method reliably kills bacterial spores and is used for hospital linen?",
+  "a": "Autoclaving (steam under pressure, 121 C for 15 to 20 minutes)",
+  "w": "Steam penetrates fabric and kills spores. Boiling and 70 percent alcohol do not kill spores.",
+  "h": "",
+  "x": "Boiling only disinfects.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "4-225",
+   "4-226"
+  ]
  }
 ]

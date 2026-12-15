@@ -28,7 +28,8 @@
   "r": "Excel Community Medicine, pdf p.124",
   "covers": [
    "G9-3",
-   "G9-4"
+   "G9-4",
+   "G9-9"
   ]
  },
  {
@@ -72,5 +73,49 @@
   "covers": [
    "G9-8"
   ]
+ },
+ {
+  "id": "G9-f8",
+  "covers": [
+   "G9-10"
+  ],
+  "f": "Petechiae and rectal bleeding after snakebite are caused by which venom component?",
+  "a": "Thromboplastin (viper venom)",
+  "w": "It triggers clotting and uses up clotting factors, so the patient bleeds.",
+  "x": "Neurotoxin and cholinesterase are elapid.",
+  "r": ""
+ },
+ {
+  "id": "G9-f9",
+  "covers": [
+   "G9-11"
+  ],
+  "f": "Viper bite with intense local reaction and bleeding: what is the usual cause of early death?",
+  "a": "Circulatory collapse",
+  "w": "Vasculotoxic venom kills early by haemorrhage and shock. Respiratory paralysis is the cause in cobra and krait bites.",
+  "r": "",
+  "x": "Renal failure is a later complication."
+ },
+ {
+  "id": "G9-f10",
+  "covers": [
+   "G9-12"
+  ],
+  "f": "What is the treatment of choice in poisonous snakebite?",
+  "a": "Anti-snake venom",
+  "w": "It is the only specific treatment because it neutralises circulating venom.",
+  "x": "Suction and reassurance are not definitive.",
+  "r": ""
+ },
+ {
+  "id": "G9-f11",
+  "covers": [
+   "G9-13"
+  ],
+  "f": "What is the commonly taught rule for using expired anti-snake venom?",
+  "a": "Up to one year beyond expiry with a 25% increase in dose",
+  "w": "The exam rule raises the dose to make up for lost potency; in-date antivenom is always preferred.",
+  "x": "Exam point, not clinical guidance.",
+  "r": ""
  }
 ]

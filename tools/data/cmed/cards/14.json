@@ -504,5 +504,122 @@
   "covers": [
    "14-52"
   ]
+ },
+ {
+  "f": "What is the main reason for induced abortion among married women in urban slums of Pakistan?",
+  "a": "Unwanted pregnancies (unmet need for family planning).",
+  "w": "Married women mostly end unplanned pregnancies because of poor access to contraception.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "14-53"
+  ],
+  "id": "14-f49"
+ },
+ {
+  "f": "Is 500 mg calcium daily enough in pregnancy with 40 mg iron and 0.5 mg folic acid?",
+  "a": "No, calcium is too low (need about 1000 to 1200 mg).",
+  "w": "Iron 30 to 60 mg and folic acid 0.4 to 0.5 mg are adequate.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "14-54"
+  ],
+  "id": "14-f50"
+ },
+ {
+  "f": "Which is NOT a pregnancy warning sign: headache, blurred vision, fits, foot swelling, varicose veins?",
+  "a": "Varicose veins.",
+  "w": "They are a minor ailment of pregnancy. The others may signal pre-eclampsia or eclampsia, although mild ankle swelling alone is often harmless.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "14-55"
+  ],
+  "id": "14-f51"
+ },
+ {
+  "f": "Growth retardation, microcephaly and developmental delay in a baby suggest use of which substance by the mother in pregnancy?",
+  "a": "Alcohol (fetal alcohol syndrome).",
+  "w": "Alcohol crosses the placenta and damages the developing brain.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "14-56"
+  ],
+  "id": "14-f52"
+ },
+ {
+  "f": "What is the commonest cause of Down syndrome?",
+  "a": "An extra chromosome 21 (trisomy 21).",
+  "w": "Usually non-disjunction in maternal meiosis, with risk rising with maternal age. Turner is 45,X.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "14-57"
+  ],
+  "id": "14-f53"
+ },
+ {
+  "f": "A hypertensive 34-year-old primigravida with a 5 hour first stage has postpartum haemorrhage. Which contributed most: age, parity, hypertension or labour length?",
+  "a": "Hypertension.",
+  "w": "It raises PPH risk through abruption, low platelets and clotting problems. A 5 hour first stage is not prolonged.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "14-58"
+  ],
+  "id": "14-f54"
+ },
+ {
+  "f": "What is failure of a fetus to reach its expected growth in the uterus called?",
+  "a": "Intrauterine growth restriction (IUGR).",
+  "w": "Low birth weight and small for gestational age describe the baby's size regardless of cause.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "14-59"
+  ],
+  "id": "14-f55"
+ },
+ {
+  "f": "What is the single most critical factor for neonatal survival?",
+  "a": "Birth weight.",
+  "w": "Mortality rises steeply below 2.5 kg. Infection and multiple gestation act mostly through low birth weight.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "14-60"
+  ],
+  "id": "14-f56"
+ },
+ {
+  "f": "Which birth order carries a higher than normal neonatal risk?",
+  "a": "Birth order of 5th or more.",
+  "w": "Grand multiparity brings obstetric complications and maternal depletion, so these are at-risk infants.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "14-61"
+  ],
+  "id": "14-f57"
  }
 ]

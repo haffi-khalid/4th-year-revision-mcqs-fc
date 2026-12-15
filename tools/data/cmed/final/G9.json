@@ -40,6 +40,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026",
    "Class file 2025"
@@ -132,8 +133,8 @@
   "key_note": "One paper marked D (Vitamin A deficiency); correct is B, cataract, the leading cause of blindness in Pakistan.",
   "figure": "",
   "years": [
-   "2025",
-   "Year not shown"
+   "2021",
+   "2025"
   ]
  },
  {
@@ -176,6 +177,111 @@
   "figure": "",
   "years": [
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00835"
+  ],
+  "stem": "A 30-year-old woman is bitten by a snake. She complains of giddiness, lethargy, muscular weakness and spreading paralysis. The type of snake involved is:",
+  "options": {
+   "A": "Sea snake",
+   "B": "Green pit viper",
+   "C": "Elapid snake",
+   "D": "Bamboo snake",
+   "E": "Russell's viper"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Elapid snakes (cobra and krait) have neurotoxic venom, which causes giddiness, weakness and spreading paralysis. Viper venom is vasculotoxic and causes bleeding, while sea snake venom is myotoxic and causes muscle stiffness and pain.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00836"
+  ],
+  "stem": "A 7-year-old child is brought to hospital with a history of snakebite. On examination there are petechial haemorrhages and bleeding from the rectum. The toxic principle in the snake venom responsible for these signs is:",
+  "options": {
+   "A": "Proteolysin",
+   "B": "Neurotoxin",
+   "C": "Cholinesterase",
+   "D": "Hyaluronidase",
+   "E": "Thromboplastin"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Thromboplastin in viper venom triggers clotting and uses up the clotting factors, so the patient bleeds. Cholinesterase and neurotoxin are typical of elapid venom, and hyaluronidase only helps the venom to spread.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00838"
+  ],
+  "stem": "A 45-year-old man is brought to the emergency department with a history of snakebite. There is intense local pain, swelling and ecchymosis at the site of the bite. A few hours later he starts bleeding from the gums, followed by coma and death. The most probable cause of death is:",
+  "options": {
+   "A": "Respiratory paralysis",
+   "B": "Circulatory collapse",
+   "C": "Renal failure",
+   "D": "Sepsis",
+   "E": "Pulmonary embolism"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Intense local reaction with bleeding points to a viper bite, whose vasculotoxic venom kills early by haemorrhage and shock (circulatory collapse). Respiratory paralysis is the cause of death in cobra and krait bites, and renal failure is a later complication.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00089"
+  ],
+  "stem": "The treatment of choice in poisonous snakebite is:",
+  "options": {
+   "A": "Anti-snake venom",
+   "B": "Reassurance",
+   "C": "Suction",
+   "D": "Symptomatic treatment",
+   "E": "Thorough washing of the wound"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Anti-snake venom is the only specific treatment because it neutralises the circulating venom. Reassurance, immobilisation and wound care are first aid or supportive measures.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00090"
+  ],
+  "stem": "According to the commonly taught rule, anti-snake venom that has passed its expiry date can be used:",
+  "options": {
+   "A": "Up to four months beyond expiry with a 10% increase in dose",
+   "B": "Up to one year beyond expiry with a 25% increase in dose",
+   "C": "Up to one year beyond expiry with a 30% increase in dose",
+   "D": "Up to six months beyond expiry with a 25% increase in dose",
+   "E": "Up to six months beyond expiry with a 30% increase in dose"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The exam rule is one year beyond expiry with the dose raised by 25% to make up for lost potency. In practice in-date antivenom is always preferred.",
+  "key_note": "The paper key is kept; this rule is not given in the reference book (Excel), so treat it as an exam point and not as clinical guidance.",
+  "figure": "",
+  "years": [
+   "2021"
   ]
  }
 ]

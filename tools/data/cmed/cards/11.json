@@ -859,5 +859,331 @@
   "covers": [
    "11-55"
   ]
+ },
+ {
+  "f": "What is the acceptable pH range of drinking water according to WHO?",
+  "a": "6.5 to 8.5.",
+  "w": "Below this water corrodes pipes; above it taste suffers and chlorination works less well.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-101"
+  ],
+  "id": "11-f84"
+ },
+ {
+  "f": "Drinking hard, calcium rich water is linked with protection against which disease?",
+  "a": "Atherosclerosis (cardiovascular disease).",
+  "w": "Hard water areas report less cardiovascular disease. Protection from gastroenteritis would come from low organic contamination, not from the minerals.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-102"
+  ],
+  "id": "11-f85"
+ },
+ {
+  "f": "Which method softens water to zero hardness?",
+  "a": "Base exchange (Permutit) process.",
+  "w": "Calcium and magnesium are exchanged for sodium, removing both temporary and permanent hardness. Boiling and lime remove only temporary hardness.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-103"
+  ],
+  "id": "11-f86"
+ },
+ {
+  "f": "A well lies within 10 feet of an insanitary bore-hole latrine. Which disease is most likely from drinking its water: typhoid, ancylostomiasis or trachoma?",
+  "a": "Typhoid.",
+  "w": "The latrine contaminates the well with faeces, and typhoid is a classic faeco-oral water-borne disease. Hookworm enters through the skin and trachoma spreads by flies and contact.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-104"
+  ],
+  "id": "11-f87"
+ },
+ {
+  "f": "A positive multiple tube test of water indicates what?",
+  "a": "Coliform organisms (presumptive coliform count, MPN per 100 ml).",
+  "w": "Acid and gas production in MacConkey's lactose bile salt broth estimates the most probable number of coliforms.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-105"
+  ],
+  "id": "11-f88"
+ },
+ {
+  "f": "Which is a bacteriological indicator of faecal contamination of water: Clostridium perfringens, Salmonella typhi or Pseudomonas aeruginosa?",
+  "a": "Clostridium perfringens.",
+  "w": "The indicators are E. coli and other coliforms, faecal streptococci and Clostridium perfringens. Salmonella typhi is a water-borne pathogen, not an indicator.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-106"
+  ],
+  "id": "11-f89"
+ },
+ {
+  "f": "What is the standard recommended RANGE of fluoride in drinking water in a warm country?",
+  "a": "0.5 to 0.8 mg/L.",
+  "w": "People in warm countries drink more water, so the range is set a little lower. Above 1.5 mg/L there is a risk of dental fluorosis.",
+  "h": "",
+  "x": "",
+  "c": "About 1 mg/L is the single figure quoted for protection against caries. Asked for one protective level, say about 1 mg/L; asked for the recommended range, say 0.5 to 0.8 mg/L.",
+  "r": "",
+  "covers": [
+   "11-107"
+  ],
+  "id": "11-f90"
+ },
+ {
+  "f": "Fluorosis (including genu valgum) is seen in fluoride-rich areas with which staple diet?",
+  "a": "Jowar (sorghum).",
+  "w": "Sorghum promotes fluoride retention in the body.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-108"
+  ],
+  "id": "11-f91"
+ },
+ {
+  "f": "What does 'ripening' of a slow sand filter mean?",
+  "a": "Formation of the biological (zoogleal, vital) layer.",
+  "w": "It forms over a few days on the sand surface. A blocked slow filter is cleaned by scraping, a rapid filter by back washing.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-109"
+  ],
+  "id": "11-f92"
+ },
+ {
+  "f": "A rapid sand filter slows due to loss of head. How is it corrected?",
+  "a": "Back washing (reversing the flow through the sand bed).",
+  "w": "Scraping the top layer is for slow sand filters.",
+  "h": "",
+  "x": "Scraping the sand, which is for slow filters.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-110"
+  ],
+  "id": "11-f93"
+ },
+ {
+  "f": "Which substance mainly does the disinfecting when chlorine is added to water?",
+  "a": "Hypochlorous acid (HOCl).",
+  "w": "The hypochlorite ion contributes little. This is why chlorine works best near pH 7.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-111"
+  ],
+  "id": "11-f94"
+ },
+ {
+  "f": "Which chlorine agent gives stable, persistent residual chlorine with little taste change?",
+  "a": "Chloramines.",
+  "w": "They are chlorine and ammonia compounds; the drawback is slower action than free chlorine.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-112"
+  ],
+  "id": "11-f95"
+ },
+ {
+  "f": "Which chlorination method suits heavily polluted river water of fluctuating quality on a large scale?",
+  "a": "Superchlorination followed by dechlorination.",
+  "w": "A large dose is added and the excess removed. Tablets and the double pot method are for small supplies.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-113"
+  ],
+  "id": "11-f96"
+ },
+ {
+  "f": "What is Horrocks' apparatus used for, and what dose does it give?",
+  "a": "Chlorine demand of water; it gives the dose of bleaching powder.",
+  "w": "The first cup to turn distinctly blue with starch iodide shows the amount needed for a known volume. Residual chlorine is tested by orthotolidine.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-114",
+   "11-115"
+  ],
+  "id": "11-f97"
+ },
+ {
+  "f": "Well water got the right bleaching powder dose and overnight contact. Is it fit to drink?",
+  "a": "Yes, fit for consumption.",
+  "w": "A well needs at least 1 hour of contact, so overnight is ample. Residual chlorine should be at least 0.5 mg/L.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-116"
+  ],
+  "id": "11-f98"
+ },
+ {
+  "f": "Bleaching powder with only 10 percent available chlorine was used, 1 hour contact. What to do?",
+  "a": "Rechlorinate.",
+  "w": "Good bleaching powder has about 33 percent, so the dose was too small. More waiting cannot fix an inadequate dose.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-117"
+  ],
+  "id": "11-f99"
+ },
+ {
+  "f": "What is the soiling index an indicator of?",
+  "a": "Air pollution.",
+  "w": "It measures the stain on white filter paper after a known volume of air passes through.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-118"
+  ],
+  "id": "11-f100"
+ },
+ {
+  "f": "Which contaminant is estimated in all air pollution surveys?",
+  "a": "Sulphur dioxide.",
+  "w": "It is the standard index pollutant of urban and industrial air. Smoke index is a measure, not a contaminant.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-119"
+  ],
+  "id": "11-f101"
+ },
+ {
+  "f": "What is the process in which land loses its biological potential, ending in desert conditions?",
+  "a": "Desertification.",
+  "w": "Deforestation and soil erosion are causes that contribute to it.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-120"
+  ],
+  "id": "11-f102"
+ },
+ {
+  "f": "What most likely killed prisoners in the crowded Black Hole of Calcutta?",
+  "a": "Heat retention (heat and humidity in still air).",
+  "w": "In crowded, unventilated rooms the body cannot lose heat. Oxygen lack and carbon dioxide excess are not the main cause.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-121"
+  ],
+  "id": "11-f103"
+ },
+ {
+  "f": "A family of 5 has only 30 sq ft of floor space per person. Which problem is most likely: psychosocial, typhoid or malaria?",
+  "a": "Psychosocial problems (overcrowding).",
+  "w": "The standard is at least 50 sq ft per person. Overcrowding causes irritability, anxiety, poor sleep and respiratory infection spread.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-122"
+  ],
+  "id": "11-f104"
+ },
+ {
+  "f": "A soldier at 12,000 feet develops pulmonary oedema. What is the best immediate measure?",
+  "a": "Shift him to a lower altitude (with oxygen).",
+  "w": "This is high altitude pulmonary oedema from hypoxic vasoconstriction. Descent is life-saving; diuretics and antibiotics do not correct hypoxia.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-123"
+  ],
+  "id": "11-f105"
+ },
+ {
+  "f": "At which frequency range does temporary hearing loss from noise occur?",
+  "a": "4000 to 6000 Hz.",
+  "w": "This temporary threshold shift recovers after exposure. Repeated exposure near 100 dB makes it permanent.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-124"
+  ],
+  "id": "11-f106"
+ },
+ {
+  "f": "Above what noise level may the ear drum rupture?",
+  "a": "160 dB.",
+  "w": "The threshold of pain is lower, about 140 dB.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-125"
+  ],
+  "id": "11-f107"
+ },
+ {
+  "f": "Which is the most insanitary method of refuse disposal?",
+  "a": "Dumping (open dumping).",
+  "w": "Refuse is exposed to flies and rodents, smells and pollutes water. Controlled tipping is the most satisfactory where land is available.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "11-126"
+  ],
+  "id": "11-f108"
  }
 ]

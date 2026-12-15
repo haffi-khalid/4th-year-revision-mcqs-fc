@@ -115,11 +115,12 @@
    "D": "Non-maleficence",
    "E": "Confidentiality"
   },
-  "answer": "A",
-  "explanation": "Telling participants they may withdraw at any time without penalty is an essential element of informed consent, the research ethics principle that puts respect for autonomy into practice.",
-  "key_note": "Not marked in the source paper; answer by reviewer. Autonomy underlies it, but informed consent is the specific research principle being applied.",
+  "answer": "B",
+  "explanation": "The right to leave a study at any time, without penalty, protects the participant as a person who decides freely: the principle of autonomy (respect for persons). Informed consent is the process by which this principle is put into practice.",
+  "key_note": "Corrected: this was earlier answered as informed consent. A second paper keys respect for autonomy, and autonomy is the ethical principle, while informed consent is how it is applied.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -141,7 +142,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -163,6 +164,46 @@
   "figure": "",
   "years": [
    "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00072"
+  ],
+  "stem": "All of the following are principles of medical ethics EXCEPT:",
+  "options": {
+   "A": "Beneficence",
+   "B": "Justice",
+   "C": "Confidentiality",
+   "D": "Non-maleficence",
+   "E": "Punishment"
+  },
+  "answer": "E",
+  "explanation": "The four basic principles are autonomy, beneficence, non-maleficence and justice, and confidentiality is an accepted ethical duty of the doctor. Punishment is not a principle of medical ethics.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00073"
+  ],
+  "stem": "Autonomy is one of the main principles of bioethics. The word means:",
+  "options": {
+   "A": "Selfishness",
+   "B": "The right to be selfish",
+   "C": "Self-awareness",
+   "D": "Self-promotion",
+   "E": "Self-governance"
+  },
+  "answer": "E",
+  "explanation": "Autonomy comes from the Greek autos (self) and nomos (rule), so it means self-governance: a competent person decides for himself or herself. This is the basis of informed consent.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
   ]
  }
 ]

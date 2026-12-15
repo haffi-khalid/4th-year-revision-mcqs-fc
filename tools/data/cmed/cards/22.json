@@ -44,9 +44,9 @@
  },
  {
   "id": "22-f5",
-  "f": "Which principle includes the right to withdraw from research at any time?",
-  "a": "Informed consent",
-  "w": "It puts autonomy into practice.",
+  "f": "Which ethical principle underlies the right to withdraw from research at any time?",
+  "a": "Autonomy (respect for persons)",
+  "w": "Informed consent is the process that puts this principle into practice.",
   "r": "",
   "covers": [
    "22-6"
@@ -61,5 +61,26 @@
   "covers": [
    "22-8"
   ]
+ },
+ {
+  "id": "22-f7",
+  "covers": [
+   "22-9"
+  ],
+  "f": "Which is not a principle of medical ethics: beneficence, justice, non-maleficence or punishment?",
+  "a": "Punishment",
+  "w": "The four basic principles are autonomy, beneficence, non-maleficence and justice.",
+  "r": ""
+ },
+ {
+  "id": "22-f8",
+  "covers": [
+   "22-10"
+  ],
+  "f": "What does the word autonomy literally mean?",
+  "a": "Self-governance",
+  "w": "From Greek autos (self) and nomos (rule): a competent person decides for himself. It is the basis of informed consent.",
+  "x": "Not selfishness.",
+  "r": ""
  }
 ]

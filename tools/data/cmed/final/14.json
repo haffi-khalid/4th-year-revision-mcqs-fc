@@ -39,6 +39,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -104,8 +105,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2023",
+   "2024",
+   "Class file 2025"
   ]
  },
  {
@@ -127,6 +129,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "2025"
   ]
@@ -172,6 +175,8 @@
   "key_note": "One variant was not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2021",
+   "2024",
    "2025",
    "2026",
    "Class file 2025"
@@ -239,6 +244,8 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2023",
    "2025",
    "Class file 2025"
   ]
@@ -262,6 +269,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "Class file 2025"
   ]
@@ -351,6 +359,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "Class file 2025"
   ]
@@ -394,6 +403,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -460,6 +470,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -594,6 +605,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "Class file 2025"
   ]
@@ -658,9 +670,9 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2022",
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -748,7 +760,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -772,11 +784,12 @@
   "key_note": "Two variants were not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2021",
    "2022",
+   "2024",
    "2025",
    "2026",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -797,9 +810,9 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2022",
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -841,6 +854,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2025"
   ]
  },
@@ -908,11 +922,11 @@
   "key_note": "Some variants were not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2023",
    "2024",
    "2025",
    "2026",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1023,6 +1037,7 @@
   "key_note": "One variant was not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "2025",
    "Class file 2025"
@@ -1048,6 +1063,8 @@
   "key_note": "Some variants were not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2021",
+   "2023",
    "2024",
    "2025",
    "Class file 2025"
@@ -1072,8 +1089,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2026",
-   "Year not shown"
+   "2024",
+   "2026"
   ]
  },
  {
@@ -1095,6 +1112,7 @@
   "key_note": "One variant was not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1140,6 +1158,7 @@
   "key_note": "Some variants were not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2023",
    "2024",
    "2025",
    "Class file 2025"
@@ -1163,7 +1182,198 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00786"
+  ],
+  "stem": "Induced abortion is common among married women in an urban slum area of Rawalpindi. Keeping in mind the reproductive health services of Pakistan, the most likely reason for these abortions is:",
+  "options": {
+   "A": "Illegitimacy",
+   "B": "Unwanted pregnancies",
+   "C": "Anaemia",
+   "D": "Undernourished females",
+   "E": "Infections"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Among married women, induced abortion mostly ends an unplanned or unwanted pregnancy, reflecting unmet need for family planning and poor access to contraception. Illegitimacy is unlikely because these women are married, and anaemia, undernutrition and infection are not usual reasons for seeking abortion.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00785"
+  ],
+  "stem": "A 14 weeks pregnant woman comes to the gynae OPD with no complaints, to ask about her additional requirements during pregnancy. She is already taking 500 mg of calcium, 40 mg of iron and 0.5 mg of folic acid daily. What is the correct comment on her present micronutrient intake?",
+  "options": {
+   "A": "Excess of iron",
+   "B": "Less folic acid",
+   "C": "Adequate calcium and iron",
+   "D": "Less calcium",
+   "E": "Less iron and folic acid"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Calcium needs in pregnancy are about 1000-1200 mg per day (WHO advises 1.5-2 g of supplemental calcium where dietary intake is low), so 500 mg is too little. Her iron (30-60 mg recommended) and folic acid (0.4-0.5 mg recommended) are adequate.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00178"
+  ],
+  "stem": "Antenatal care includes teaching the mother the warning signs of pregnancy that can be dangerous for her or the baby. Which of the following is NOT a warning sign?",
+  "options": {
+   "A": "Swelling of feet",
+   "B": "Fits",
+   "C": "Blurring of vision",
+   "D": "Headache",
+   "E": "Varicose veins"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Varicose veins are a common minor ailment of pregnancy, caused by progesterone and pressure of the uterus on the pelvic veins. Headache, blurred vision, fits and swelling of the feet can point to pre-eclampsia or eclampsia and need prompt assessment, although mild ankle swelling alone is often harmless.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00534"
+  ],
+  "stem": "A 28-year-old pregnant woman, gravida 2 para 1, visits the antenatal clinic at 32 weeks of gestation. She is a known alcoholic. Her blood pressure is 120/80 mmHg and Hb is 12.5 g/dl. Ultrasound suggests intrauterine growth retardation and microcephaly, and the baby later shows developmental delay. Which factor most likely caused these fetal conditions?",
+  "options": {
+   "A": "Maternal age",
+   "B": "Parity",
+   "C": "Anaemia",
+   "D": "Hypertension",
+   "E": "Alcohol consumption"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Growth retardation, microcephaly and developmental delay form the picture of fetal alcohol syndrome, because alcohol crosses the placenta and damages the developing brain. Her age, parity, Hb and blood pressure are all normal.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00792"
+  ],
+  "stem": "A woman delivers a baby boy with Down syndrome at term. The most likely cause is:",
+  "options": {
+   "A": "An extra chromosome 21",
+   "B": "No second sex chromosome",
+   "C": "Phenotypic effect only",
+   "D": "An extra Y chromosome",
+   "E": "Oligospermia"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Down syndrome is trisomy 21, usually due to non-disjunction during maternal meiosis, and the risk rises with maternal age. A missing second sex chromosome gives Turner syndrome (45,X), and an extra Y gives 47,XYY.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00793"
+  ],
+  "stem": "A 34-year-old primigravida, labelled hypertensive during the antenatal period, had a normal vaginal delivery in a hospital. Her first stage of labour lasted 5 hours. She then had a postpartum haemorrhage. The most likely contributing cause was:",
+  "options": {
+   "A": "Primigravidity",
+   "B": "Age of the mother",
+   "C": "Hypertension",
+   "D": "Long first stage of labour",
+   "E": "Untrained birth attendant"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Hypertensive disease of pregnancy raises the risk of postpartum haemorrhage through placental abruption, low platelets and clotting problems. A 5 hour first stage is not prolonged in a primigravida, and a hospital delivery makes an untrained attendant unlikely.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01092",
+   "C26-C01324"
+  ],
+  "stem": "Failure of a fetus to reach its expected growth while still in the uterus is called:",
+  "options": {
+   "A": "Preterm baby",
+   "B": "Small for gestational age",
+   "C": "Low birth weight baby",
+   "D": "Intrauterine growth restriction (IUGR)",
+   "E": "Post-term baby"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "IUGR means the fetus fails to achieve its growth potential in utero. Low birth weight (under 2.5 kg) and small for gestational age (below the 10th percentile) describe the weight for a baby regardless of the cause, and a small baby may simply be constitutionally small.",
+  "key_note": "Last option written by reviewer.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00509"
+  ],
+  "stem": "The single most critical factor in determining neonatal survival is:",
+  "options": {
+   "A": "Birth weight",
+   "B": "Intrauterine infection",
+   "C": "Birth order",
+   "D": "Multiple gestation",
+   "E": "Sex of the baby"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Birth weight is the strongest single predictor of newborn survival: mortality rises steeply as weight falls below 2.5 kg. Infection and multiple gestation act largely by causing preterm or low birth weight babies.",
+  "key_note": "Last option written by reviewer; the source paper had four options.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00183"
+  ],
+  "stem": "A resident in the neonatal ICU is researching risk factors for neonatal mortality. Which of the following is associated with a greater than normal risk for a neonate?",
+  "options": {
+   "A": "Birth weight of 3 kg",
+   "B": "Birth after 37 weeks of gestation",
+   "C": "Birth order of 5th or more",
+   "D": "Second birth order",
+   "E": "Maternal age of 20-30 years"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Babies of birth order 5 or more are classed as at-risk infants, as grand multiparity brings more obstetric complications and maternal depletion. A 3 kg weight, birth at term, second birth order and a mother aged 20-30 years are all favourable.",
+  "key_note": "Last two options written by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
   ]
  }
 ]

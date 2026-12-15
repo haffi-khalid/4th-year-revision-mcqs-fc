@@ -27,7 +27,8 @@
   "covers": [
    "7-3",
    "7-4",
-   "7-5"
+   "7-5",
+   "7-46"
   ],
   "x": "Calling it mass screening.",
   "r": "Excel Community Medicine, pdf p.390"
@@ -365,7 +366,9 @@
   "f": "What is the specificity of a test?",
   "a": "The ability to correctly identify those without the disease: true negatives / (true negatives + false positives) x 100.",
   "w": "A highly specific test has few false positives.",
-  "covers": [],
+  "covers": [
+   "7-49"
+  ],
   "r": "Excel Community Medicine, pdf p.144"
  },
  {
@@ -377,5 +380,121 @@
    "7-27"
   ],
   "r": "Excel Community Medicine, pdf p.146"
+ },
+ {
+  "id": "7-f36",
+  "f": "What is screening?",
+  "a": "Active search for unrecognised disease in apparently healthy people using rapidly applied tests.",
+  "w": "Key words are unrecognised disease, apparently healthy and rapid tests.",
+  "r": "",
+  "covers": [
+   "7-45"
+  ]
+ },
+ {
+  "id": "7-f37",
+  "f": "What type of screening is done when a person attends a health service for some other reason?",
+  "a": "Opportunistic screening.",
+  "w": "The finding is incidental to the visit. Example: hepatitis B found when a bleeding pregnant woman has her blood tested before transfusion.",
+  "r": "",
+  "covers": [
+   "7-47"
+  ]
+ },
+ {
+  "id": "7-f38",
+  "f": "What does the accuracy of a screening test depend on?",
+  "a": "Its validity (sensitivity and specificity).",
+  "w": "Validity is how well it separates the diseased from the non-diseased. Reliability and precision only show repeatable results.",
+  "r": "",
+  "covers": [
+   "7-48"
+  ]
+ },
+ {
+  "id": "7-f39",
+  "f": "In a screening test with overlapping values, what are healthy people above the cut-off called?",
+  "a": "False positives.",
+  "w": "They are wrongly labelled diseased. Diseased people below the cut-off are false negatives.",
+  "r": "",
+  "covers": [
+   "7-50"
+  ]
+ },
+ {
+  "id": "7-f40",
+  "f": "In a screening 2 x 2 table, how are sensitivity and the false negative rate worked out?",
+  "a": "Sensitivity = TP / (TP + FN); false negative rate = FN / (TP + FN) = 100% minus sensitivity.",
+  "w": "Example: TP 12, FN 28, so sensitivity 12 / 40 = 30% and false negative rate 28 / 40 = 70%.",
+  "r": "",
+  "covers": [
+   "7-51",
+   "7-56"
+  ]
+ },
+ {
+  "id": "7-f41",
+  "f": "In a screening 2 x 2 table, how are specificity and the false positive rate worked out?",
+  "a": "Specificity = TN / (TN + FP); false positive rate = FP / (TN + FP) = 100% minus specificity.",
+  "w": "Example: TN 42, FP 18, so specificity 42 / 60 = 70% and false positive rate 18 / 60 = 30%.",
+  "r": "",
+  "covers": [
+   "7-52",
+   "7-55"
+  ]
+ },
+ {
+  "id": "7-f42",
+  "f": "How are positive and negative predictive values calculated?",
+  "a": "PPV = TP / (TP + FP); NPV = TN / (TN + FN).",
+  "w": "Example: PPV 12 / 30 = 40%; NPV 42 / 70 = 60%. Another: TP 400, FP 50 gives PPV 400 / 450 = 88.9% (the exam option is 88%).",
+  "r": "",
+  "covers": [
+   "7-53",
+   "7-54",
+   "7-58"
+  ]
+ },
+ {
+  "id": "7-f43",
+  "f": "How is the accuracy of a screening test calculated?",
+  "a": "(TP + TN) / total tested x 100.",
+  "w": "Example: (12 + 42) / 100 = 54%.",
+  "r": "",
+  "covers": [
+   "7-57"
+  ]
+ },
+ {
+  "id": "7-f44",
+  "f": "How do false positives and specificity affect the positive predictive value (PPV)?",
+  "a": "Many false positives make the PPV low; high specificity makes it high.",
+  "w": "PPV is true positives out of all positives. High specificity means few false positives, so most positive results are true.",
+  "r": "",
+  "covers": [
+   "7-59",
+   "7-60"
+  ]
+ },
+ {
+  "id": "7-f45",
+  "f": "With fixed sensitivity and specificity, what makes predictive values change from one population to another?",
+  "a": "Disease prevalence: the higher it is, the higher the positive predictive value.",
+  "w": "Sensitivity and specificity belong to the test and are taken as constant, but more of the positive results are true when the disease is commoner.",
+  "r": "",
+  "covers": [
+   "7-61",
+   "7-62"
+  ]
+ },
+ {
+  "id": "7-f46",
+  "f": "If screening yield rises over 3 years with the same sensitivity and specificity, what has increased?",
+  "a": "Prevalence of the disease.",
+  "w": "Yield depends on test sensitivity and disease prevalence, so with the test unchanged prevalence must have risen.",
+  "r": "",
+  "covers": [
+   "7-63"
+  ]
  }
 ]

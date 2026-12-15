@@ -16,7 +16,29 @@
   "key_note": "Paper key A kept. Option E (stridor in a calm child, which is also a severe sign needing referral) replaced by reviewer with 'Runny nose' so only one answer is correct.",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00518"
+  ],
+  "stem": "The primary benefit of the Integrated Management of Neonatal and Childhood Illness (IMNCI) strategy is that it:",
+  "options": {
+   "A": "Addresses all major health issues affecting children",
+   "B": "Enhances community participation and family practices",
+   "C": "Promotes equity",
+   "D": "Is cost-effective",
+   "E": "Promotes preventive and curative services"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "The main advantage of IMNCI is that it systematically addresses the most important causes of childhood illness and death together, rather than one disease at a time. Equity, cost-effectiveness and combining prevention with cure are further advantages that follow from this.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
   ]
  }
 ]

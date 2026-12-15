@@ -61,8 +61,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2023",
+   "Class file 2025"
   ]
  },
  {
@@ -148,6 +148,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "Class file 2025"
   ]
@@ -213,6 +214,71 @@
   "figure": "",
   "years": [
    "2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01341",
+   "C26-C01119"
+  ],
+  "stem": "During radioactive decay, cobalt-60 (used in teletherapy units) emits which type of rays that are used for treatment?",
+  "options": {
+   "A": "X-rays",
+   "B": "Alpha rays",
+   "C": "Beta rays",
+   "D": "Gamma rays",
+   "E": "Ultraviolet rays"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Cobalt-60 gives off high-energy, deeply penetrating gamma rays, which are used in teletherapy for cancer. It also releases a low-energy beta particle, but this is absorbed by the source capsule and is not used for treatment.",
+  "key_note": "Stem clarified and fifth option written by reviewer, because cobalt-60 also emits beta particles.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01354",
+   "C26-C01130"
+  ],
+  "stem": "Which rays are commonly used for both diagnostic and therapeutic purposes in medicine?",
+  "options": {
+   "A": "X-rays",
+   "B": "Alpha rays",
+   "C": "Gamma rays",
+   "D": "Ultraviolet rays",
+   "E": "Beta rays"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "X-rays are used for diagnosis (radiography, fluoroscopy, CT) and, at high energy, for radiotherapy of cancer. Gamma rays also have both uses, in nuclear scans and cobalt therapy, but X-rays are by far the most common.",
+  "key_note": "Gamma rays are also defensible; the paper key (X-rays) is kept as the best answer. Fifth option written by reviewer.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00790"
+  ],
+  "stem": "A 30-year-old married woman is advised an X-ray of the abdomen. To prevent a radiation hazard to a possible baby, the doctor should first take a history of:",
+  "options": {
+   "A": "Hypersensitivity to radiation",
+   "B": "Menstrual cycle",
+   "C": "Previous exposure to X-rays",
+   "D": "Previous abortions",
+   "E": "Genetic history"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The date of the last menstrual period shows whether she could be pregnant, since the embryo is very sensitive to radiation. Non-urgent abdominal X-rays in women of reproductive age are best done in the first 10 days of the cycle (the ten-day rule).",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
   ]
  }
 ]

@@ -83,6 +83,8 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
+   "2024",
    "Class file 2025"
   ]
  },
@@ -230,6 +232,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2021",
    "2025"
   ]
  },
@@ -251,6 +254,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "Class file 2025"
   ]
@@ -273,6 +277,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "Class file 2025"
   ]
@@ -338,8 +343,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2024",
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -360,7 +364,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -428,8 +432,7 @@
   "years": [
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -625,6 +628,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -803,10 +807,10 @@
   "key_note": "One paper's pen mark was on A (Hydatid disease); all printed keys and the correct answer are Schistosomiasis.",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -893,8 +897,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -938,8 +942,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1046,6 +1050,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -1068,8 +1073,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1111,8 +1116,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1202,8 +1207,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1245,6 +1250,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -1330,6 +1336,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1520,6 +1527,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
   ]
  },
@@ -1541,7 +1549,410 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01237"
+  ],
+  "stem": "The best method for arthropod control is:",
+  "options": {
+   "A": "Environmental control",
+   "B": "Chemical control",
+   "C": "Biological control",
+   "D": "Genetic control",
+   "E": "Cultural control"
+  },
+  "answer": "A",
+  "explanation": "Environmental control (source reduction, drainage, refuse disposal, safe water storage) removes breeding places, so its effect is lasting. Chemical control is quick but is limited by insecticide resistance and pollution.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01239"
+  ],
+  "stem": "The mechanism of action of mineral oils used in mosquito control is:",
+  "options": {
+   "A": "Stomach poison",
+   "B": "Contact poison",
+   "C": "Cuts off the oxygen supply to mosquito larvae and pupae",
+   "D": "Prevents adults from laying eggs",
+   "E": "Inhibits the reproductive cycle of the target organism"
+  },
+  "answer": "C",
+  "explanation": "Oil spreads as a thin film over the water surface and cuts off the air supply of larvae and pupae, which must come to the surface to breathe. Paris green, in contrast, is a stomach poison.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01114",
+   "C26-C01120",
+   "C26-C01342"
+  ],
+  "stem": "A mosquito with white dots (white stripes) on a black body is brought to an entomologist. It is most likely:",
+  "options": {
+   "A": "Anopheles",
+   "B": "Aedes aegypti",
+   "C": "Culex",
+   "D": "Sandfly",
+   "E": "Mansonia"
+  },
+  "answer": "B",
+  "explanation": "Aedes aegypti, the \"tiger mosquito\", is recognised by white markings on its black body and legs. It bites by day and transmits dengue, yellow fever, chikungunya and Zika.",
+  "key_note": "The source listed only four options; the options Culex and Mansonia were written by reviewer.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00921"
+  ],
+  "stem": "A man has fever with rigors, chills and lethargy. His blood film shows crescent-shaped gametocytes. Which arthropod transmits this disease?",
+  "options": {
+   "A": "Mosquito",
+   "B": "Louse",
+   "C": "Tick",
+   "D": "Mite",
+   "E": "Flea"
+  },
+  "answer": "A",
+  "explanation": "Crescent-shaped gametocytes are diagnostic of Plasmodium falciparum malaria, which is transmitted by the bite of the female Anopheles mosquito.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00127"
+  ],
+  "stem": "The house fly is called a mechanical vector because:",
+  "options": {
+   "A": "Its mechanism as a vector is well known",
+   "B": "The infectious agent changes its form inside it",
+   "C": "The infectious agent multiplies inside it",
+   "D": "The infectious agent both changes its form and multiplies inside it",
+   "E": "The infectious agent neither changes its form nor multiplies inside it"
+  },
+  "answer": "E",
+  "explanation": "In mechanical transmission the agent is simply carried on the legs, body, vomit or faeces of the fly, without development or multiplication. If the agent multiplies or develops inside the vector, the transmission is biological.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00057"
+  ],
+  "stem": "All of the following diseases are spread by the house fly EXCEPT:",
+  "options": {
+   "A": "Cholera",
+   "B": "Dysentery",
+   "C": "Kala-azar",
+   "D": "Polio",
+   "E": "Typhoid fever"
+  },
+  "answer": "C",
+  "explanation": "Kala-azar (visceral leishmaniasis) is transmitted by the bite of the sandfly. The house fly mechanically carries faeco-oral infections such as cholera, dysentery, typhoid and polio.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00252"
+  ],
+  "stem": "All of the following diseases are spread by the sandfly EXCEPT:",
+  "options": {
+   "A": "Cutaneous leishmaniasis",
+   "B": "Kala-azar",
+   "C": "Oroya fever",
+   "D": "Oriental sore",
+   "E": "Q fever"
+  },
+  "answer": "E",
+  "explanation": "The sandfly (Phlebotomus) transmits kala-azar, cutaneous leishmaniasis (oriental sore), sandfly fever and Oroya fever. Q fever is caused by Coxiella burnetii, with ticks as its arthropod vector and inhalation as the usual route in man.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00253"
+  ],
+  "stem": "All of the following diseases are louse-borne or caused by lice EXCEPT:",
+  "options": {
+   "A": "Epidemic typhus",
+   "B": "Pediculosis",
+   "C": "Relapsing fever",
+   "D": "Trench fever",
+   "E": "Tularaemia"
+  },
+  "answer": "E",
+  "explanation": "Lice cause pediculosis and transmit epidemic typhus, epidemic relapsing fever and trench fever. Tularaemia is transmitted by hard ticks and by contact with infected animals such as rabbits.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00257"
+  ],
+  "stem": "The vector of plague is the:",
+  "options": {
+   "A": "Mite",
+   "B": "Mosquito",
+   "C": "Flea",
+   "D": "Sandfly",
+   "E": "Tick"
+  },
+  "answer": "C",
+  "explanation": "Bubonic plague (Yersinia pestis) is transmitted by the bite of an infected rat flea, chiefly Xenopsylla cheopis. Rat fleas also transmit endemic (murine) typhus.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00280"
+  ],
+  "stem": "All of the following diseases are spread by ticks EXCEPT:",
+  "options": {
+   "A": "Kyasanur Forest disease (KFD)",
+   "B": "Q fever",
+   "C": "Relapsing fever",
+   "D": "Rocky Mountain spotted fever",
+   "E": "Scrub typhus"
+  },
+  "answer": "E",
+  "explanation": "Scrub typhus is transmitted by the larva (chigger) of the trombiculid mite. Hard ticks transmit KFD and Rocky Mountain spotted fever, while soft ticks transmit Q fever and endemic relapsing fever.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01238"
+  ],
+  "stem": "Rickettsial organisms are transmitted by:",
+  "options": {
+   "A": "Air",
+   "B": "Water",
+   "C": "Rodents",
+   "D": "Arthropod vectors",
+   "E": "Soil"
+  },
+  "answer": "D",
+  "explanation": "Rickettsial diseases are spread by arthropods: louse (epidemic typhus), flea (endemic typhus), mite (scrub typhus) and tick (spotted fevers). Rodents may be reservoirs but are not the usual direct route to man.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00911"
+  ],
+  "stem": "A 23-year-old married woman has vaginal itching and discharge. Speculum examination shows a foul-smelling greenish-yellow discharge. What is the most likely diagnosis?",
+  "options": {
+   "A": "Candidiasis",
+   "B": "Trichomoniasis",
+   "C": "Syphilis",
+   "D": "Pelvic inflammatory disease",
+   "E": "Gonorrhoea"
+  },
+  "answer": "B",
+  "explanation": "A foul-smelling, frothy, greenish-yellow discharge with itching is typical of Trichomonas vaginalis. Candidiasis also itches, but its discharge is thick, white and curd-like without a foul smell.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00247"
+  ],
+  "stem": "\"Brain-eating\" infection (primary amoebic meningoencephalitis) is caused by:",
+  "options": {
+   "A": "Schistosoma japonicum",
+   "B": "Fasciola hepatica",
+   "C": "Necator americanus",
+   "D": "Naegleria fowleri",
+   "E": "Taenia saginata"
+  },
+  "answer": "D",
+  "explanation": "Naegleria fowleri is a free-living amoeba of warm fresh or poorly chlorinated water. It enters through the nose, passes along the olfactory nerves and causes a rapidly fatal meningoencephalitis.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00248"
+  ],
+  "stem": "All of the following are nematodes EXCEPT:",
+  "options": {
+   "A": "Ancylostoma duodenale",
+   "B": "Ascaris lumbricoides",
+   "C": "Dracunculus medinensis",
+   "D": "Entamoeba histolytica",
+   "E": "Enterobius vermicularis"
+  },
+  "answer": "D",
+  "explanation": "Entamoeba histolytica is a protozoon (single-celled amoeba). Hookworm, roundworm, guinea worm and pinworm are all nematodes.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00069"
+  ],
+  "stem": "Ribbon-like helminth parasites are known as:",
+  "options": {
+   "A": "Roundworms",
+   "B": "Tapeworms",
+   "C": "Hookworms",
+   "D": "Pinworms",
+   "E": "Amoebae"
+  },
+  "answer": "B",
+  "explanation": "Tapeworms (cestodes) are flat, segmented and ribbon-like. Roundworms, hookworms and pinworms are cylindrical nematodes, and amoebae are protozoa.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00246"
+  ],
+  "stem": "Which parasitic infection has been eradicated from Pakistan?",
+  "options": {
+   "A": "Ancylostoma duodenale",
+   "B": "Ascaris lumbricoides",
+   "C": "Dracunculus medinensis",
+   "D": "Giardia lamblia",
+   "E": "Hymenolepis nana"
+  },
+  "answer": "C",
+  "explanation": "Guinea worm disease (dracunculiasis), spread by drinking water containing infected cyclops, was eliminated from Pakistan in the 1990s through safe water, filtering of drinking water and case containment. The other infections still occur in the country.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00065"
+  ],
+  "stem": "Each of the following statements regarding hookworm infection is true EXCEPT:",
+  "options": {
+   "A": "Hookworm infection can cause pneumonia (pneumonitis)",
+   "B": "It is acquired when the filariform larva penetrates the skin",
+   "C": "It is caused by Necator americanus",
+   "D": "It is diagnosed by finding trophozoites in the stool",
+   "E": "None of the above"
+  },
+  "answer": "D",
+  "explanation": "Hookworm is diagnosed by finding its eggs in the stool; trophozoites are a stage of protozoa such as Entamoeba and Giardia. Larvae penetrate the skin and migrate through the lungs, where they can cause pneumonitis.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00249"
+  ],
+  "stem": "A cost-effective way for an individual to prevent hookworm disease is:",
+  "options": {
+   "A": "Periodic deworming",
+   "B": "Safe excreta disposal",
+   "C": "Safe water supply",
+   "D": "Not walking barefoot",
+   "E": "Washing hands after using the toilet and before eating"
+  },
+  "answer": "D",
+  "explanation": "Hookworm larvae in contaminated soil penetrate the bare skin of the feet, so wearing footwear is a cheap and direct way to block infection. Safe water supply does not help, because hookworm is not mainly a water-borne infection.",
+  "key_note": "Debatable question: sanitary excreta disposal is the key long-term measure for a whole community; the paper key (not walking barefoot) is kept.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00250"
+  ],
+  "stem": "All of the following typically cause anaemia in man EXCEPT:",
+  "options": {
+   "A": "Ancylostoma duodenale",
+   "B": "Ascaris lumbricoides",
+   "C": "Leishmania donovani",
+   "D": "Malarial parasite",
+   "E": "Diphyllobothrium latum (fish tapeworm)"
+  },
+  "answer": "B",
+  "explanation": "Ascaris lives free in the gut lumen and does not suck blood; its main effects are malnutrition, intestinal obstruction and pneumonitis. Hookworm causes blood loss, malaria destroys red cells, kala-azar causes hypersplenism and marrow involvement, and the fish tapeworm takes up vitamin B12, which can cause megaloblastic anaemia.",
+  "key_note": "The last option in the paper was Taenia saginata, which also does not typically cause anaemia, so reviewer replaced it. The paper key (Ascaris lumbricoides) is unchanged.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00904"
+  ],
+  "stem": "A 30-year-old man has haematuria at the end of micturition without pain, urgency or frequency. Urine microscopy shows oval eggs. He is most probably suffering from:",
+  "options": {
+   "A": "Vesical calculus",
+   "B": "Carcinoma of the bladder",
+   "C": "Urinary schistosomiasis",
+   "D": "Trichomonas vaginalis infection",
+   "E": "Renal cell carcinoma"
+  },
+  "answer": "C",
+  "explanation": "Painless terminal haematuria with oval, terminal-spined eggs in the urine is diagnostic of Schistosoma haematobium infection. Stones and tumours can cause haematuria but do not produce eggs in the urine.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
   ]
  }
 ]

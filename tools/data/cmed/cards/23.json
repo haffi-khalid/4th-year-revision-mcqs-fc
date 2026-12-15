@@ -87,7 +87,8 @@
   "x": "Textbook answer is simply gerontology; the paper key option (geriatric gerontology) is kept.",
   "r": "Excel Community Medicine, pdf p.352",
   "covers": [
-   "23-9"
+   "23-9",
+   "23-29"
   ]
  },
  {
@@ -200,5 +201,79 @@
   "covers": [
    "23-20"
   ]
+ },
+ {
+  "id": "23-f21",
+  "covers": [
+   "23-21"
+  ],
+  "f": "A shy 16-year-old becomes loud, intrusive and boastful and plans to stand for council. What is suspected?",
+  "a": "Emerging mania",
+  "w": "A clear change from usual personality with grandiosity and disinhibition lasting over a week suggests mania.",
+  "x": "Paranoia means suspicion, not expansive mood.",
+  "r": ""
+ },
+ {
+  "id": "23-f22",
+  "covers": [
+   "23-22"
+  ],
+  "f": "A boy with normal IQ and school results gets severe abdominal pain near school that settles at home. What is it?",
+  "a": "Psychosomatic disorder",
+  "w": "Physical pain triggered by emotional stress and relieved when the stress goes.",
+  "r": ""
+ },
+ {
+  "id": "23-f23",
+  "covers": [
+   "23-23"
+  ],
+  "f": "Which plant yields ganja?",
+  "a": "Cannabis indica (Indian hemp)",
+  "w": "Ganja is the dried flowering tops; the plant also gives bhang and charas.",
+  "x": "Coca gives cocaine; poppy gives opium.",
+  "r": ""
+ },
+ {
+  "id": "23-f24",
+  "covers": [
+   "23-24"
+  ],
+  "f": "Which drug of abuse causes sedation: cocaine, amphetamine, opium or LSD?",
+  "a": "Opium",
+  "w": "A narcotic that depresses the CNS. Cocaine and amphetamine are stimulants; LSD is a hallucinogen.",
+  "r": ""
+ },
+ {
+  "id": "23-f25",
+  "covers": [
+   "23-25"
+  ],
+  "f": "Which drug is known as the superman drug?",
+  "a": "Amphetamine",
+  "w": "It greatly boosts energy, alertness, endurance and self-confidence.",
+  "r": ""
+ },
+ {
+  "id": "23-f26",
+  "covers": [
+   "23-26"
+  ],
+  "f": "A person gets a rebound low mood on missing a drug used for constant mental stimulation. Is it a benzodiazepine, heroin, morphine or amphetamine?",
+  "a": "Amphetamine",
+  "w": "It is a CNS stimulant and stopping it causes a crash. Benzodiazepines, heroin and morphine are depressants.",
+  "r": ""
+ },
+ {
+  "id": "23-f27",
+  "covers": [
+   "23-27",
+   "23-28"
+  ],
+  "f": "Gastritis, cirrhosis and neuropathy, or palmar erythema with ataxic gait, point to dependence on which substance?",
+  "a": "Alcohol",
+  "w": "Chronic alcohol use damages the stomach, liver (cirrhosis, palmar erythema), nerves and cerebellum.",
+  "x": "Barbiturates do not cause palmar erythema.",
+  "r": ""
  }
 ]

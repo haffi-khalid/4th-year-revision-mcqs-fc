@@ -216,7 +216,8 @@
   "w": "Long duration builds up high prevalence even with low incidence.",
   "r": "Excel Community Medicine, pdf p.30",
   "covers": [
-   "3-22"
+   "3-22",
+   "3-178"
   ]
  },
  {
@@ -238,7 +239,8 @@
   "r": "Excel Community Medicine, pdf p.28",
   "covers": [
    "3-24",
-   "3-97"
+   "3-97",
+   "3-164"
   ]
  },
  {
@@ -270,7 +272,8 @@
   "x": "A point source needs a single exposure.",
   "r": "Excel Community Medicine, pdf p.45",
   "covers": [
-   "3-27"
+   "3-27",
+   "3-186"
   ]
  },
  {
@@ -406,7 +409,8 @@
   "x": "Cohort studies give incidence.",
   "r": "Excel Community Medicine, pdf p.33",
   "covers": [
-   "3-38"
+   "3-38",
+   "3-192"
   ]
  },
  {
@@ -513,7 +517,8 @@
   "r": "Excel Community Medicine, pdf p.50",
   "covers": [
    "3-50",
-   "3-51"
+   "3-51",
+   "3-193"
   ]
  },
  {
@@ -1066,7 +1071,8 @@
   "r": "Excel Community Medicine, pdf p.44",
   "covers": [
    "3-104",
-   "3-105"
+   "3-105",
+   "3-185"
   ]
  },
  {
@@ -1181,7 +1187,8 @@
   "r": "Excel Community Medicine, pdf p.35",
   "covers": [
    "3-121",
-   "3-122"
+   "3-122",
+   "3-197"
   ]
  },
  {
@@ -1361,5 +1368,351 @@
    "3-117"
   ],
   "r": "Excel Community Medicine, pdf p.33"
+ },
+ {
+  "id": "3-f130",
+  "f": "Which of these is NOT a feature of a ratio: separate quantities, numerator part of the denominator, same time frame?",
+  "a": "Numerator being part of the denominator.",
+  "w": "In a ratio the two quantities are separate, as in doctors to population. If the numerator is included in the denominator it is a proportion.",
+  "x": "Do not call a measure a ratio when the numerator sits inside the denominator.",
+  "r": "",
+  "covers": [
+   "3-162"
+  ]
+ },
+ {
+  "id": "3-f131",
+  "f": "What single title covers deaths from diarrhoea, measles cases, accidents and drug addicts together?",
+  "a": "Health related data.",
+  "w": "The list mixes mortality, morbidity and a behaviour, so only the broad term fits. No denominator is given, so none of it is a rate.",
+  "r": "",
+  "covers": [
+   "3-163"
+  ]
+ },
+ {
+  "id": "3-f132",
+  "f": "A single case of polio appears in a country where polio is eradicated. Is it endemic, epidemic or sporadic?",
+  "a": "Epidemic.",
+  "w": "Epidemic means cases above normal expectancy. Where the expected number is zero, even one case exceeds it.",
+  "x": "Sporadic is for a disease that still occurs irregularly, not one that is eradicated.",
+  "r": "",
+  "covers": [
+   "3-165"
+  ]
+ },
+ {
+  "id": "3-f133",
+  "f": "What does an agent with high infectivity but low pathogenicity typically produce?",
+  "a": "Many carriers or subclinical infections (carrier state).",
+  "w": "High infectivity means it readily infects hosts, but low pathogenicity means few become ill, so many stay symptomless.",
+  "r": "",
+  "covers": [
+   "3-166"
+  ]
+ },
+ {
+  "id": "3-f134",
+  "f": "Which group's immunity best interrupts the chain of transmission?",
+  "a": "The herd (a high immune proportion of the group).",
+  "w": "When enough of the group is immune, the agent finds too few susceptibles and spread stops, protecting even non-immune people.",
+  "x": "Immunising one susceptible host protects mainly that person.",
+  "r": "",
+  "covers": [
+   "3-167"
+  ]
+ },
+ {
+  "id": "3-f135",
+  "f": "What shape of epidemic curve does a person to person disease like measles give?",
+  "a": "Polymodal, with several peaks about one incubation period apart.",
+  "w": "Each generation of cases infects the next, giving successive peaks (propagated epidemic). Common source outbreaks give a single peak.",
+  "r": "",
+  "covers": [
+   "3-168"
+  ]
+ },
+ {
+  "id": "3-f136",
+  "f": "How is the secondary attack rate calculated when some contacts are immune?",
+  "a": "Secondary cases / susceptible contacts x 100, leaving out the immune and the primary cases.",
+  "w": "Example: 100 children, 28 immune, 2 primary cases, 14 further cases gives 14 / 70 = 20%. Another: 100 - 60 immune - 1 primary = 39, and 26 / 39 = 67%.",
+  "x": "Keeping primary cases or immune people in the denominator gives a wrong, lower figure.",
+  "r": "",
+  "covers": [
+   "3-169",
+   "3-181"
+  ]
+ },
+ {
+  "id": "3-f137",
+  "f": "How are person-years of observation calculated when people are followed for different periods?",
+  "a": "Sum of (number of persons x years followed) for each group.",
+  "w": "Example: (50 x 0.5) + (100 x 1) + (100 x 3) + (200 x 5) = 1425 person-years. Incidence rate = new cases / person-years, so 10 cases in 500 persons over 2 years is 10 per 1000 person-years.",
+  "x": "Do not forget to multiply by the years of follow-up.",
+  "r": "",
+  "covers": [
+   "3-170",
+   "3-172",
+   "3-182"
+  ]
+ },
+ {
+  "id": "3-f138",
+  "f": "In a cohort 2 x 2 table, how do you get the incidence (absolute risk) in the exposed and in the non-exposed?",
+  "a": "Exposed: a / (a + b). Non-exposed: c / (c + d).",
+  "w": "Only the group's own members form the denominator. Example: 300 of 500 exposed got disease, so risk is 300 / 500 = 0.6; non-exposed 50 / 680.",
+  "x": "Dividing by the whole study population is wrong.",
+  "r": "",
+  "covers": [
+   "3-171",
+   "3-196"
+  ]
+ },
+ {
+  "id": "3-f139",
+  "f": "Which design best shows that exposure came before disease (temporal sequence)?",
+  "a": "Longitudinal (cohort) study.",
+  "w": "The same people are observed over time, so exposure is known to precede outcome. A cross-sectional study records both at one moment.",
+  "r": "",
+  "covers": [
+   "3-173"
+  ]
+ },
+ {
+  "id": "3-f140",
+  "f": "What bias arises when the researcher puts wealthy patients in one group and poor in the other?",
+  "a": "Selection bias.",
+  "w": "The investigator chose who went where, so the groups differ from the start. Random allocation prevents it.",
+  "x": "Wealth then also confounds, but the error is in selection.",
+  "r": "",
+  "covers": [
+   "3-174"
+  ]
+ },
+ {
+  "id": "3-f141",
+  "f": "Which features of an association increase the likelihood that it is causal?",
+  "a": "Temporality, strength, dose response, consistency, plausibility, coherence and specificity.",
+  "w": "These are the criteria used to judge causation. A spurious association is produced by bias and is not real, so it argues against causation.",
+  "r": "",
+  "covers": [
+   "3-175"
+  ]
+ },
+ {
+  "id": "3-f142",
+  "f": "Migrants' descendants take up the disease rates of the host country. What does this support?",
+  "a": "An environmental effect.",
+  "w": "Their genes are unchanged, so a shift towards host country rates points to environment (diet, lifestyle).",
+  "r": "",
+  "covers": [
+   "3-176"
+  ]
+ },
+ {
+  "id": "3-f143",
+  "f": "Which study compares migrants with those who stayed home and with the host population to show environmental effect?",
+  "a": "Migrant study.",
+  "w": "If migrants' rates move towards the host country, environment is responsible.",
+  "r": "",
+  "covers": [
+   "3-189"
+  ]
+ },
+ {
+  "id": "3-f144",
+  "f": "If disease rates in migrants stay the same as in their home country, what does this suggest?",
+  "a": "A genetic effect.",
+  "w": "With a new environment but unchanged rates, genes are the likely cause.",
+  "r": "",
+  "covers": [
+   "3-190"
+  ]
+ },
+ {
+  "id": "3-f145",
+  "f": "Which rate shows the magnitude of a health problem in a community?",
+  "a": "Prevalence.",
+  "w": "Prevalence counts all existing cases and shows total load for planning services. Incidence counts only new cases and suits cause studies.",
+  "r": "",
+  "covers": [
+   "3-177"
+  ]
+ },
+ {
+  "id": "3-f146",
+  "f": "How do you work out the incidence rate when some people already have the condition at the start?",
+  "a": "New cases / (population minus existing cases) x 1000.",
+  "w": "People already ill are not at risk. Example: 75 / (1500 - 75) x 1000 = 53 per 1000. Without prior cases: 10 / 800 x 1000 = 12.5 per 1000.",
+  "x": "Using the whole population gives the tempting 50.",
+  "r": "",
+  "covers": [
+   "3-179",
+   "3-180"
+  ]
+ },
+ {
+  "id": "3-f147",
+  "f": "What type of trend is a rise in pneumonia admissions every winter?",
+  "a": "Seasonal trend.",
+  "w": "It recurs in the same months each year. Cyclical trends span several years and secular trends many decades.",
+  "r": "",
+  "covers": [
+   "3-183"
+  ]
+ },
+ {
+  "id": "3-f148",
+  "f": "Two separate seasonal peaks of malaria in a year give what type of distribution?",
+  "a": "Bimodal.",
+  "w": "Two peaks are bimodal; one is unimodal and more than two is multimodal.",
+  "r": "",
+  "covers": [
+   "3-184"
+  ]
+ },
+ {
+  "id": "3-f149",
+  "f": "A scabies infection passes from doctor to wife to son over days. What pattern is this?",
+  "a": "Serial (person to person) transmission.",
+  "w": "It spreads by close contact from one case to the next, not from one shared source.",
+  "r": "",
+  "covers": [
+   "3-187"
+  ]
+ },
+ {
+  "id": "3-f150",
+  "f": "A lower Alzheimer rate in Native Americans is a variation by which person characteristic?",
+  "a": "Ethnicity.",
+  "w": "Descriptive epidemiology describes disease by age, sex and ethnicity, and does not by itself show the cause.",
+  "r": "",
+  "covers": [
+   "3-188"
+  ]
+ },
+ {
+  "id": "3-f151",
+  "f": "What is a published description of the illness, diagnosis and treatment of one patient called?",
+  "a": "Case report.",
+  "w": "A case series describes a group with the same condition. Neither has a comparison group.",
+  "r": "",
+  "covers": [
+   "3-191"
+  ]
+ },
+ {
+  "id": "3-f152",
+  "f": "How do you tell a prospective from a retrospective cohort study?",
+  "a": "Prospective: follow from exposure forward to outcome. Retrospective: exposure and outcome already occurred, taken from past records.",
+  "w": "Example: 5000 people grouped by lipids and tracked for stroke is prospective; veterans grouped by past Agent Orange exposure and asked about cancer is retrospective.",
+  "r": "",
+  "covers": [
+   "3-193",
+   "3-194"
+  ]
+ },
+ {
+  "id": "3-f153",
+  "f": "Which study design is it when the investigator allocates treatment to compare surgery alone with surgery plus radiation?",
+  "a": "Clinical trial (experimental study).",
+  "w": "The investigator assigns the intervention. In cohort and case control studies the investigator only observes.",
+  "r": "",
+  "covers": [
+   "3-195"
+  ]
+ },
+ {
+  "id": "3-f154",
+  "f": "What is the attributable fraction and how is it calculated?",
+  "a": "(Incidence in exposed - incidence in non-exposed) / incidence in exposed x 100.",
+  "w": "It is the proportion of disease in the exposed that would go if the risk factor were removed, such as lung cancer prevented by stopping smoking.",
+  "x": "Attributable risk is the plain difference, not a proportion.",
+  "r": "",
+  "covers": [
+   "3-198"
+  ]
+ },
+ {
+  "id": "3-f155",
+  "f": "More accidents occur in blue cars. Why can you not say blue car drivers are at higher risk?",
+  "a": "The comparison is based on counts, not rates.",
+  "w": "There may simply be more blue cars. Accidents must be divided by the number of cars of each colour first.",
+  "r": "",
+  "covers": [
+   "3-199"
+  ]
+ },
+ {
+  "id": "3-f156",
+  "f": "Which Hill criterion means the same result is found by different researchers in different settings?",
+  "a": "Consistency.",
+  "w": "Replication across places and designs supports causation, as for smoking and lung cancer.",
+  "r": "",
+  "covers": [
+   "3-200"
+  ]
+ },
+ {
+  "id": "3-f157",
+  "f": "Smoking causes many diseases. Which causal criterion does this weaken?",
+  "a": "Specificity.",
+  "w": "Specificity means one cause for one effect. Smoking lacks it, but causation still stands since the other criteria are met.",
+  "r": "",
+  "covers": [
+   "3-201"
+  ]
+ },
+ {
+  "id": "3-f158",
+  "f": "A food is claimed to cause skin cancer but no mechanism is known. Which criterion is missing?",
+  "a": "Biological plausibility.",
+  "w": "The link must make sense in known biology, as ultraviolet light does for skin cancer.",
+  "r": "",
+  "covers": [
+   "3-202"
+  ]
+ },
+ {
+  "id": "3-f159",
+  "f": "Which Hill criterion is met when junk food intake comes before coronary heart disease?",
+  "a": "Temporal association.",
+  "w": "The exposure must precede the disease, which is essential for any causal relationship.",
+  "x": "Consistency means the same finding in different studies.",
+  "r": "",
+  "covers": [
+   "3-206"
+  ]
+ },
+ {
+  "id": "3-f160",
+  "f": "Which diseases are the textbook examples of man as the obligate (only) host?",
+  "a": "Measles and typhoid fever.",
+  "w": "Man is the only host. Rabies, plague and brucellosis are zoonoses, and malaria also needs the mosquito.",
+  "r": "",
+  "covers": [
+   "3-203"
+  ]
+ },
+ {
+  "id": "3-f161",
+  "f": "What is an inanimate object such as a towel, bedding or spoon soiled with infective material called?",
+  "a": "Fomite.",
+  "w": "Fomites spread infection indirectly. A vector is a living carrier such as an insect.",
+  "r": "",
+  "covers": [
+   "3-204"
+  ]
+ },
+ {
+  "id": "3-f162",
+  "f": "What is the correct order of steps after confirming an epidemic?",
+  "a": "Search for cases, analyse data, test hypothesis, write report.",
+  "w": "Cases are found and recorded, analysed by time, place and person, a hypothesis is formed and tested, and the report is written last.",
+  "r": "",
+  "covers": [
+   "3-205"
+  ]
  }
 ]

@@ -16,6 +16,7 @@
   "key_note": "Paper key marked E (Cigarette smoking); the reference book lists plasma cholesterol as the risk factor with very high statistical significance for CHD, so B is correct.",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -36,6 +37,7 @@
   "key_note": "The reference book quotes a threshold of 220 mg/dl, which is not offered here; 200 mg/dl, the accepted desirable upper limit, is the best available option.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -118,9 +120,11 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
+   "2023",
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -282,8 +286,10 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2021",
+   "2022",
+   "2023",
+   "Class file 2025"
   ]
  },
  {
@@ -363,7 +369,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -383,6 +390,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2025"
   ]
  },
@@ -423,6 +431,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -443,7 +452,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -463,8 +473,8 @@
   "key_note": "One paper also had a pen circle on C (Hepatitis B); the correct answer is B.",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2023",
+   "Class file 2025"
   ]
  },
  {
@@ -484,7 +494,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021"
   ]
  },
  {
@@ -607,8 +617,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2024",
-   "Year not shown"
+   "2021",
+   "2022",
+   "2024"
   ]
  },
  {
@@ -628,6 +639,7 @@
   "key_note": "Paper key marked A (Standard oral glucose test); correct is C, HbA1c.",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -731,6 +743,8 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
+   "2024",
    "2025",
    "Class file 2025"
   ]
@@ -772,6 +786,8 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2024",
    "2025"
   ]
  },
@@ -899,9 +915,9 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -982,6 +998,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -1025,9 +1042,10 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1047,6 +1065,7 @@
   "key_note": "One paper had a circle on B (Provision of seat belts) as well as a handwritten C; correct is C.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -1068,7 +1087,8 @@
   "key_note": "Source options A and D (over speeding, violation of traffic rules) were causes rather than preventive measures, making the question flawed; reworded lightly, paper key C kept.",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1088,7 +1108,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021"
   ]
  },
  {
@@ -1170,8 +1190,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2024",
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -1192,7 +1211,469 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00871"
+  ],
+  "stem": "A 49-year-old black African male smoker with a positive family history of hypertension presents with constant headache. His blood pressure is 140/90 mmHg. The modifiable risk factor in this case is:",
+  "options": {
+   "A": "Male sex",
+   "B": "African race",
+   "C": "Positive family history",
+   "D": "Smoking",
+   "E": "Age"
+  },
+  "answer": "D",
+  "explanation": "Smoking is a behaviour he can stop, so it is modifiable. Age, sex, race and family history are fixed and cannot be changed.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01199"
+  ],
+  "stem": "Which of the following is the most common manifestation of rheumatic fever?",
+  "options": {
+   "A": "Carditis",
+   "B": "Chorea",
+   "C": "Migratory polyarthritis",
+   "D": "Subcutaneous nodules",
+   "E": "Erythema marginatum"
+  },
+  "answer": "C",
+  "explanation": "Migratory polyarthritis of the large joints is the commonest major manifestation of acute rheumatic fever. Carditis is the most serious one because it leaves permanent valve damage.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00874"
+  ],
+  "stem": "During a health education session on non-communicable diseases in a female community, you inform them that genetics and family history make a woman more prone to:",
+  "options": {
+   "A": "Cataract",
+   "B": "Stroke",
+   "C": "Breast cancer",
+   "D": "Oral cancer",
+   "E": "Liver cirrhosis"
+  },
+  "answer": "C",
+  "explanation": "A family history in a first degree relative and inherited genes such as BRCA1 and BRCA2 clearly raise the risk of breast cancer. Oral cancer and cirrhosis are mainly due to tobacco, alcohol and viral hepatitis.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00010"
+  ],
+  "stem": "A 30-year-old nulliparous woman who has routinely used contraceptives for the last four years is diagnosed with cervical cancer. Which of the following is the most probable risk factor for cancer of the cervix in her?",
+  "options": {
+   "A": "Late marriage",
+   "B": "High fat diet",
+   "C": "Nulliparity",
+   "D": "Use of oral contraceptive pills",
+   "E": "High socioeconomic status"
+  },
+  "answer": "D",
+  "explanation": "Prolonged use of oral contraceptive pills is a recognised cofactor with HPV infection for cervical cancer. Early marriage, high parity and low socioeconomic status raise the risk, so late marriage, nulliparity and high status do not fit.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00788"
+  ],
+  "stem": "A 52-year-old postmenopausal woman who has never been able to conceive presents with anorexia, weight loss, nausea, abdominal discomfort, bloating and fullness, with no history of vaginal bleeding. She has a family history of gynaecological cancer, and a pelvic mass is felt on examination. Malignancy should be suspected at which of the following sites?",
+  "options": {
+   "A": "Ovary",
+   "B": "Fallopian tube",
+   "C": "Endometrium",
+   "D": "Cervix or vagina",
+   "E": "Non-gynaecological organ"
+  },
+  "answer": "A",
+  "explanation": "Ovarian cancer is typically silent and presents late with vague abdominal symptoms, bloating and a pelvic mass; nulliparity and family history are risk factors. Endometrial and cervical cancers usually present with abnormal vaginal bleeding.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00876"
+  ],
+  "stem": "Dietary factors have a strong influence on the development of cancers. Gastric carcinoma has been linked mainly with:",
+  "options": {
+   "A": "High fat intake",
+   "B": "Beef consumption",
+   "C": "Smoked fish",
+   "D": "Presence of nitrosamines",
+   "E": "High dietary fibre content"
+  },
+  "answer": "D",
+  "explanation": "Nitrosamines, formed from nitrates and nitrites in preserved foods, are the carcinogens linked with gastric cancer. Smoked fish is also associated with stomach cancer, but nitrosamines are the specific causal agent asked for.",
+  "key_note": "Smoked fish is also a recognised dietary association; nitrosamines, the paper key, is the best answer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00868"
+  ],
+  "stem": "Cigarette smoking increases the risk of acquiring cancer of the:",
+  "options": {
+   "A": "Liver",
+   "B": "Bones",
+   "C": "Ovaries",
+   "D": "Uterus",
+   "E": "Oesophagus"
+  },
+  "answer": "E",
+  "explanation": "Oesophageal cancer is a classic tobacco related cancer, along with cancers of the lung, oral cavity, pharynx, larynx, bladder and pancreas. Bone and uterine cancers are not typical smoking related cancers.",
+  "key_note": "Liver cancer also has some association with smoking, but the oesophagus is the classic site and the paper key.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00879"
+  ],
+  "stem": "Cancer registration is important for any cancer control programme, as it provides a base for assessing the magnitude of the problem and planning the necessary action. If the population covered by a population based cancer registry is 6 million, it is considered to be:",
+  "options": {
+   "A": "Inadequate",
+   "B": "Very small",
+   "C": "Adequate",
+   "D": "Very large",
+   "E": "Unusually large"
+  },
+  "answer": "C",
+  "explanation": "The optimum population base for a population based cancer registry is about 5-7 million, so 6 million is adequate.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00011"
+  ],
+  "stem": "While measuring skin fold thickness to assess obesity, the sum of all the measurements should be:",
+  "options": {
+   "A": "Less than 40 mm in boys and 50 mm in girls",
+   "B": "Less than 30 mm in boys and 40 mm in girls",
+   "C": "Less than 50 mm in boys and 40 mm in girls",
+   "D": "Less than 60 mm in boys and 70 mm in girls",
+   "E": "Less than 20 mm in boys and 30 mm in girls"
+  },
+  "answer": "A",
+  "explanation": "The sum of the mid-triceps, biceps, subscapular and suprailiac skin folds, measured with Harpenden calipers, should be under 40 mm in boys and under 50 mm in girls. Higher totals indicate obesity.",
+  "key_note": "Some wrong options were written by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00009"
+  ],
+  "stem": "Which one of the following is NOT used for the assessment of obesity?",
+  "options": {
+   "A": "Body weight",
+   "B": "Skin fold thickness",
+   "C": "Total body calcium level",
+   "D": "Waist circumference",
+   "E": "Body mass index"
+  },
+  "answer": "C",
+  "explanation": "Obesity is assessed by body weight, body mass index, skin fold thickness and waist circumference. Total body water, potassium and density can also estimate body fat, but total body calcium reflects bone mineral.",
+  "key_note": "Fifth option written by reviewer; the source had four.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01336",
+   "C26-C01107"
+  ],
+  "stem": "A person has a BMI of 45. In which category does this BMI fall?",
+  "options": {
+   "A": "Normal",
+   "B": "Pre-obese",
+   "C": "Obese class I",
+   "D": "Obese class II",
+   "E": "Obese class III"
+  },
+  "answer": "E",
+  "explanation": "A BMI of 40 or more is obese class III (very severe or morbid obesity). Class I is 30.0-34.9 and class II is 35.0-39.9.",
+  "key_note": "One option added by reviewer; the source had four.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00013"
+  ],
+  "stem": "Hazards of obesity do NOT include:",
+  "options": {
+   "A": "Varicose veins",
+   "B": "Abdominal hernia",
+   "C": "Hypotension",
+   "D": "Flat foot",
+   "E": "Diabetes"
+  },
+  "answer": "C",
+  "explanation": "Obesity leads to hypertension, not hypotension. It also predisposes to diabetes, varicose veins, abdominal hernia and flat feet.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00003"
+  ],
+  "stem": "Obesity does NOT result in:",
+  "options": {
+   "A": "Anxiety",
+   "B": "Frustration",
+   "C": "Loneliness",
+   "D": "Depression",
+   "E": "Self satisfaction"
+  },
+  "answer": "E",
+  "explanation": "Obesity carries psychological costs such as anxiety, frustration, loneliness and depression because of poor body image and social stigma. Self satisfaction is not one of its effects.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00027"
+  ],
+  "stem": "Excessively obese individuals are typically NOT:",
+  "options": {
+   "A": "Withdrawn",
+   "B": "Self-conscious",
+   "C": "Lonely",
+   "D": "Confident",
+   "E": "Secret eaters"
+  },
+  "answer": "D",
+  "explanation": "Severe obesity is commonly associated with low self-esteem, social withdrawal, loneliness and secret eating. Confidence is usually reduced.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00019"
+  ],
+  "stem": "Prevention and control of obesity include all of the following EXCEPT:",
+  "options": {
+   "A": "Weight control",
+   "B": "Consumption of high energy food",
+   "C": "Prevention of weight gain",
+   "D": "Using a high fibre diet",
+   "E": "Regular physical exercise"
+  },
+  "answer": "B",
+  "explanation": "High energy food creates a positive energy balance and causes weight gain. Prevention relies on weight control, a high fibre diet with less fat and sugar, and regular exercise.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00023"
+  ],
+  "stem": "Which one of the following eating habits reduces obesity?",
+  "options": {
+   "A": "Eating in between meals",
+   "B": "Preference for sweets",
+   "C": "Eating a high fibre diet",
+   "D": "Eating a high energy diet",
+   "E": "Increased fat content in the diet"
+  },
+  "answer": "C",
+  "explanation": "Dietary fibre adds bulk and satiety with few calories, so total energy intake falls. Snacking, sweets, fats and energy dense foods all promote weight gain.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00002"
+  ],
+  "stem": "Which one of the following drugs can be used to help prevent obesity?",
+  "options": {
+   "A": "Corticosteroids",
+   "B": "Appetite suppressing drugs",
+   "C": "Beta adrenergic blockers",
+   "D": "Insulin",
+   "E": "Anabolic steroids"
+  },
+  "answer": "B",
+  "explanation": "Appetite suppressants reduce food intake and are used only as an adjunct to diet and exercise, which remain the main measures. Corticosteroids, insulin and beta blockers tend to cause weight gain.",
+  "key_note": "Some wrong options were written by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00865"
+  ],
+  "stem": "A 40-year-old executive who smokes three packs of cigarettes a day wants to quit but is having great difficulty. He has tried three times before, but says that pressure at work mounted and he had to go back to smoking. Which of the following is the most important factor in determining the failure of smoking cessation?",
+  "options": {
+   "A": "Age of 40 years",
+   "B": "Number of cigarettes",
+   "C": "Stress at work",
+   "D": "Half-hearted attempts to quit",
+   "E": "Type A personality"
+  },
+  "answer": "D",
+  "explanation": "The smoker's own firm desire to quit decides success, so half-hearted attempts are the main reason for failure. Stress at work is only a trigger that a determined quitter learns to cope with.",
+  "key_note": "Debatable question, since heavy smoking (nicotine dependence) and stress also cause relapse; the paper key, half-hearted attempts, is kept as motivation is the accepted deciding factor.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00867"
+  ],
+  "stem": "A 40-year-old executive who smokes three packs of cigarettes a day wants to quit but has relapsed three times because of pressure at work. Of the following, the most suitable aid to increase his long-term smoking abstinence is:",
+  "options": {
+   "A": "Nicotine chewing gum",
+   "B": "Sedation",
+   "C": "Daily injection of nicotine",
+   "D": "Pan chewing",
+   "E": "Anxiolytic"
+  },
+  "answer": "A",
+  "explanation": "Nicotine chewing gum is an accepted replacement therapy that eases withdrawal and improves quit rates. Nicotine injections are not used, sedatives and anxiolytics do not treat dependence, and pan chewing adds a new cancer risk.",
+  "key_note": "When behaviour modification is offered for this same scenario, choose it; among these choices nicotine gum is correct.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01044"
+  ],
+  "stem": "Which of the following is the most common cause of death from unintentional (accidental) injuries?",
+  "options": {
+   "A": "Road traffic accidents",
+   "B": "Drowning",
+   "C": "Falls",
+   "D": "Burns",
+   "E": "Poisoning"
+  },
+  "answer": "A",
+  "explanation": "Road traffic accidents are the leading cause of unintentional injury deaths worldwide, ahead of falls, drowning, burns and poisoning.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00299"
+  ],
+  "stem": "Causes of road traffic accidents include all of the following EXCEPT:",
+  "options": {
+   "A": "Overspeeding and overtaking",
+   "B": "Addiction",
+   "C": "Mechanical faults in vehicles",
+   "D": "Provision of seat belts in vehicles",
+   "E": "Overloading"
+  },
+  "answer": "D",
+  "explanation": "Overspeeding, overtaking, overloading, mechanical faults and driving under the influence of drugs or alcohol all cause accidents. Seat belts are a safety measure that reduces injury.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00033"
+  ],
+  "stem": "A UN survey has placed Pakistan 4th in vehicular accidents. Of the following, which is the most effective preventive strategy to control accidents in the country?",
+  "options": {
+   "A": "Education programme for the public",
+   "B": "Maintenance of vehicles",
+   "C": "Reconstruction of roads",
+   "D": "Provision of more ambulances",
+   "E": "Building more trauma centres"
+  },
+  "answer": "A",
+  "explanation": "Most accidents are due to human error, so safety education of road users is the best choice in this list; it is often called the vaccine against accidents. Ambulances and trauma centres only help after the accident has happened.",
+  "key_note": "When enforcement of traffic laws is offered, that is the preferred answer. Last two options written by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00303"
+  ],
+  "stem": "The majority of deaths of car drivers in road traffic accidents can be prevented by fastening:",
+  "options": {
+   "A": "Seat belts",
+   "B": "Safety helmets",
+   "C": "Leather clothing",
+   "D": "Goggles",
+   "E": "Gloves"
+  },
+  "answer": "A",
+  "explanation": "Seat belts stop the driver being thrown against the car interior or ejected, and cut the risk of death by about half. Helmets, leather clothing, goggles and gloves protect motorcyclists.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
   ]
  }
 ]

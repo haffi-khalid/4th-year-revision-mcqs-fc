@@ -16,7 +16,8 @@
   "w": "Teletherapy machines and radioactive sources emit gamma rays, which are highly penetrating.",
   "r": "",
   "covers": [
-   "17-2"
+   "17-2",
+   "17-11"
   ]
  },
  {
@@ -84,5 +85,31 @@
   "x": "A dosimeter does not protect.",
   "c": "",
   "r": "Excel Community Medicine, pdf p.295, p.296"
+ },
+ {
+  "id": "17-f9",
+  "f": "Which rays are most commonly used for both diagnosis and treatment?",
+  "a": "X-rays",
+  "w": "Used in radiography, CT and, at high energy, radiotherapy. Gamma rays also serve both but are less common.",
+  "h": "",
+  "x": "",
+  "c": "Gamma rays are also defensible; key is X-rays.",
+  "r": "",
+  "covers": [
+   "17-12"
+  ]
+ },
+ {
+  "id": "17-f10",
+  "f": "What should be asked first before an abdominal X-ray in a married woman of childbearing age?",
+  "a": "Menstrual history (last menstrual period)",
+  "w": "It shows whether she could be pregnant, since the embryo is radiosensitive. Non-urgent films are done in the first 10 days of the cycle.",
+  "h": "Ten-day rule",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "17-13"
+  ]
  }
 ]

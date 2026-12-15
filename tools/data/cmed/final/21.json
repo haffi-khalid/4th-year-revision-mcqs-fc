@@ -79,10 +79,10 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "2024",
    "2026",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -100,6 +100,27 @@
   "answer": "E",
   "explanation": "School health standards require combined door and window area of at least 25% of the floor area, with windows about 2.5 feet above the floor for cross ventilation.",
   "key_note": "Source option D read '0%', corrected to 20%.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00888"
+  ],
+  "stem": "Kyphosis and scoliosis occur in school children with the use of:",
+  "options": {
+   "A": "Zero desk",
+   "B": "Minus desk",
+   "C": "Both zero and plus desks",
+   "D": "Both zero and minus desks",
+   "E": "Plus desk"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "In a plus desk the edge of the desk lies in front of the edge of the chair, leaving a gap, so the child has to bend forward and develops postural deformities. Minus and zero desks let the child sit erect with the back supported, so both are recommended, and minus is the best.",
+  "key_note": "",
   "figure": "",
   "years": [
    "Year not shown"

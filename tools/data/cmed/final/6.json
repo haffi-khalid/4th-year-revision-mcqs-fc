@@ -17,8 +17,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -61,8 +61,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -104,10 +104,10 @@
   "key_note": "One student's pen circle was on B (four); correct is A: there are five immunoglobulin classes.",
   "figure": "",
   "years": [
+   "2021",
    "2022",
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -170,6 +170,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026",
    "Class file 2025"
   ]
@@ -215,11 +216,11 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2022",
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -282,7 +283,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -409,6 +410,7 @@
   "key_note": "Excel's EPI table is outdated; current Pakistan EPI as taught in Pakistani MBBS takes precedence over it, and the answer follows the current schedule.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -729,6 +731,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "2025",
    "Class file 2025"
@@ -752,6 +755,7 @@
   "key_note": "The paper key marked C (immunoglobulin to the newborn); correct is D: immunizing the mother is the best prevention, and TIG is only a stop-gap after an unclean birth.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -797,6 +801,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "Class file 2025"
   ]
@@ -820,6 +825,7 @@
   "key_note": "One paper marked D (within 24 hours); correct is C: HBIG with vaccine is recommended within 12 hours of birth.",
   "figure": "",
   "years": [
+   "2021",
    "2025"
   ]
  },
@@ -883,6 +889,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2025"
   ]
  },
@@ -1119,6 +1126,8 @@
   "key_note": "The source option read \"Quarantine for 10 days\"; the correct quarantine period is 6 days (Excel, IHR), so the period was removed from the option.",
   "figure": "",
   "years": [
+   "2023",
+   "2024",
    "Class file 2025"
   ]
  },
@@ -1140,6 +1149,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1183,6 +1193,7 @@
   "key_note": "Options D and E written by reviewer; the source had three options.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1203,7 +1214,263 @@
   "key_note": "Source key marked E (sputum for AFB); correct is C: the BCG scar is the field marker of BCG immunisation.",
   "figure": "",
   "years": [
+   "2023",
+   "2024",
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00565"
+  ],
+  "stem": "A 6 weeks old boy received the first doses of DPT, polio and hepatitis B vaccines and was called back after 4 weeks for the next doses. The likely reason for calling him again is:",
+  "options": {
+   "A": "Loss of immune memory",
+   "B": "Stimulation of macrophages",
+   "C": "Summation of immune responses",
+   "D": "Replication of lymphocytes",
+   "E": "Immune tolerance"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Non-live vaccines (DPT, hepatitis B) give only a weak primary response. Repeated doses at 4 week intervals add to one another and recall memory cells, so antibody rises to a high, lasting protective level.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00276"
+  ],
+  "stem": "BCG stands for:",
+  "options": {
+   "A": "Bacille Calmette Guerin",
+   "B": "Bacille Calmark Guerin",
+   "C": "Bacille Calmette Gram",
+   "D": "Bacterial Culture of Guerin",
+   "E": "Bovine Calmette Globulin"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "BCG is named after Calmette and Guerin, who attenuated a bovine strain of the tubercle bacillus to make this live vaccine.",
+  "key_note": "Options C, D and E written by reviewer; they were cut off in the source photo.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00273"
+  ],
+  "stem": "The dose and route of BCG vaccine for a newborn baby is:",
+  "options": {
+   "A": "0.01 ml intradermal",
+   "B": "0.05 ml intradermal",
+   "C": "0.5 ml intradermal",
+   "D": "0.05 ml intramuscular",
+   "E": "0.5 ml subcutaneous"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "BCG is given strictly intradermally over the deltoid: 0.05 ml in newborns and infants under 1 year, and 0.1 ml in older children. Deeper injection increases the risk of abscess and lymphadenitis.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00571"
+  ],
+  "stem": "A primigravida delivered a baby boy in the obstetric ward of a hospital. The doctor referred the baby on the same day to the EPI centre for vaccination with:",
+  "options": {
+   "A": "BCG only",
+   "B": "BCG + OPV",
+   "C": "DPT only",
+   "D": "DPT + HBV + OPV",
+   "E": "OPV only"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "At birth the baby gets BCG and the zero dose of OPV. DPT (as pentavalent) starts at 6 weeks, so it is not given on day one.",
+  "key_note": "The current Pakistan EPI also gives a hepatitis B birth dose; BCG + OPV is the most complete correct option here.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00816"
+  ],
+  "stem": "An outbreak of measles occurred in a rural area and the local government planned mass immunization of children. Immunity conferred by measles vaccine lasts for:",
+  "options": {
+   "A": "1 year",
+   "B": "5 years",
+   "C": "10 years",
+   "D": "15 years",
+   "E": "Life long"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Measles vaccine is a live vaccine. Immunity appears about 11-12 days after vaccination and is long lasting, probably for life.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00817",
+   "C26-C00570"
+  ],
+  "stem": "In a day care centre one child has measles. The contacts aged 9-12 months can be protected with measles vaccine, provided that it is given within:",
+  "options": {
+   "A": "1 day of exposure",
+   "B": "3 days of exposure",
+   "C": "5 days of exposure",
+   "D": "7 days of exposure",
+   "E": "10 days of exposure"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Vaccine-induced immunity develops faster than natural infection incubates (about 10 days), so measles vaccine given within 3 days (72 hours) of exposure can prevent the disease.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00568"
+  ],
+  "stem": "A 1 year old child is receiving radiotherapy for carcinoma. A polio case has been detected in his locality. To protect him against poliomyelitis, the paediatrician should give:",
+  "options": {
+   "A": "Human normal immunoglobulin",
+   "B": "Human specific immunoglobulin",
+   "C": "Oral polio vaccine",
+   "D": "Inactivated polio vaccine",
+   "E": "Chemoprophylaxis with antiviral drugs"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Radiotherapy suppresses immunity, so live vaccines such as OPV are contraindicated because of the risk of vaccine-associated paralysis. Inactivated polio vaccine contains killed virus and is safe.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00566"
+  ],
+  "stem": "A mother brings her 4 year old child, who was in close contact with a case of diphtheria in school. The child received a booster dose of DT 2 years ago. What is the line of management for this child?",
+  "options": {
+   "A": "Booster dose of DT with penicillin",
+   "B": "Active and passive immunization",
+   "C": "Active and passive immunization with chemoprophylaxis",
+   "D": "Only keep under surveillance for 1 week",
+   "E": "Nothing more required"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "By the textbook rule, a contact whose primary course or booster was received within the previous 2 years needs no further action. If more than 2 years have passed a booster of DT is given, and only non-immunized contacts need antitoxin, antibiotic and vaccine.",
+  "key_note": "The paper key was a DT booster with penicillin. Excel says no further action if the booster was within the previous 2 years. This child is right on the borderline, and current practice is to give antibiotic prophylaxis to all close contacts.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00560"
+  ],
+  "stem": "A woman in the seventh month of pregnancy reports to the antenatal clinic for the first time. The recommended immunization is with:",
+  "options": {
+   "A": "Tetanus toxoid",
+   "B": "Hepatitis B vaccine",
+   "C": "Rubella vaccine",
+   "D": "Pneumococcal vaccine",
+   "E": "Tetanus immunoglobulin"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Every unimmunized pregnant woman needs two doses of tetanus toxoid at least 4 weeks apart, the second ideally 3 weeks or more before delivery, to prevent maternal and neonatal tetanus. Rubella vaccine is live and contraindicated in pregnancy.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00564",
+   "C26-C00569"
+  ],
+  "stem": "A pregnant woman is found to be HBsAg positive on antenatal screening. What measure would you suggest to prevent hepatitis B infection in her child?",
+  "options": {
+   "A": "Active immunization of the baby only",
+   "B": "Active and passive immunization of the baby at birth",
+   "C": "Passive immunization of the baby only",
+   "D": "Active immunization of the mother",
+   "E": "Reassurance only"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "The newborn needs both hepatitis B immunoglobulin, for immediate protection, and hepatitis B vaccine, for lasting protection, at different sites soon after birth. Vaccinating the mother is useless because she is already infected.",
+  "key_note": "Options reworded by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00561"
+  ],
+  "stem": "A medical student got an accidental prick while drawing blood from a hepatitis B positive patient. He completed his hepatitis B vaccination course last year and his anti-HBs response was adequate. What would you recommend for him?",
+  "options": {
+   "A": "Booster dose of hepatitis B vaccine",
+   "B": "Single dose of passive immunization",
+   "C": "Both active and passive immunization",
+   "D": "Two doses of immunoglobulin 30 days apart",
+   "E": "Nothing required"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "A fully vaccinated person with a documented protective response (anti-HBs 10 mIU/ml or more) needs no post-exposure prophylaxis. Two doses of HBIG a month apart are for exposed people who failed to respond to vaccination.",
+  "key_note": "The paper key was two doses of immunoglobulin 30 days apart, which applies only to people who did not respond to the vaccine. The adequate anti-HBs response was added to the stem by reviewer; if it is not known, the titre should be checked first.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01187"
+  ],
+  "stem": "The safest vaccine for post-exposure prophylaxis against rabies in humans is:",
+  "options": {
+   "A": "Sheep brain vaccine",
+   "B": "Inactivated duck embryo vaccine",
+   "C": "Human diploid cell vaccine",
+   "D": "Inactivated chick embryo vaccine",
+   "E": "Nervous tissue vaccine"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Human diploid cell vaccine is a cell culture vaccine free of nerve tissue and animal protein, so it is highly immunogenic with very few reactions. Sheep brain (nervous tissue) vaccine can cause neuroparalytic reactions.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
   ]
  }
 ]

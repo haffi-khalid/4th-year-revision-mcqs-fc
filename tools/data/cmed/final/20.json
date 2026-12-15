@@ -17,6 +17,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "Class file 2025"
   ]
@@ -38,6 +39,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "Class file 2025"
   ]
  },
@@ -181,8 +183,7 @@
   "key_note": "One paper marked B (Disaster mitigation) with a question mark; correct is A: preparedness puts systems and resources in place for prompt assistance.",
   "figure": "",
   "years": [
-   "2024",
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -224,6 +225,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026",
    "Class file 2025"
   ]
@@ -245,6 +247,7 @@
   "key_note": "One source had C (Disposal of dead bodies) in bold; correct is B, as given by the other paper keys.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026",
    "Class file 2025"
@@ -267,6 +270,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -311,9 +315,10 @@
   },
   "answer": "B",
   "explanation": "In triage the seriously injured whose outcome can be dramatically improved by prompt care (red tag) get the highest priority. Moribund patients with little chance of benefit get the lowest priority, so this is not simply first come first served.",
-  "key_note": "",
+  "key_note": "Papers disagree: another paper keys victims with better prognosis on priority. The book gives first priority to serious cases whose outcome prompt care can change, and last priority to those beyond help. Confirm with your teacher.",
   "figure": "",
   "years": [
+   "2024",
    "Class file 2025"
   ]
  },
@@ -420,10 +425,10 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2022",
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -444,8 +449,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -488,6 +492,106 @@
   "figure": "",
   "years": [
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00025"
+  ],
+  "stem": "Meteorological disasters include all of the following EXCEPT:",
+  "options": {
+   "A": "Storms",
+   "B": "Hurricanes",
+   "C": "Tornadoes",
+   "D": "Railway accidents",
+   "E": "Cyclones"
+  },
+  "answer": "D",
+  "explanation": "Meteorological disasters are weather related: storms, hurricanes, cyclones, tornadoes, cold spells, heat waves and drought. Train crashes are classed under accidents, which are man-made disasters.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00035"
+  ],
+  "stem": "The steps of pre-disaster management include all of the following EXCEPT:",
+  "options": {
+   "A": "Planning",
+   "B": "Organizing",
+   "C": "Staffing",
+   "D": "Budgeting",
+   "E": "Authority and responsibility"
+  },
+  "answer": "E",
+  "explanation": "The steps of pre-disaster management are planning, organization, staffing, training, coordination, reporting and budgeting (mnemonic POST-CoRB). Limits of authority and responsibility are only a topic taught within training, not a separate step.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00007"
+  ],
+  "stem": "In pre-disaster management, the planning process is divided into how many steps?",
+  "options": {
+   "A": "7 steps",
+   "B": "6 steps",
+   "C": "3 steps",
+   "D": "4 steps",
+   "E": "11 steps"
+  },
+  "answer": "C",
+  "explanation": "Planning has three steps: determining the available resources and situation, defining the objectives, and deciding the policy and action during a disaster. Do not confuse this with the seven steps of pre-disaster management as a whole (POST-CoRB).",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00015"
+  ],
+  "stem": "In disaster management, the main duties of the health team include all of the following EXCEPT:",
+  "options": {
+   "A": "Provision of shelter",
+   "B": "Patient referral",
+   "C": "Ambulatory care",
+   "D": "Camp sanitation",
+   "E": "Provision of first aid"
+  },
+  "answer": "A",
+  "explanation": "The health team gives first aid, emergency care, ambulatory care and patient referral, and looks after health aspects such as sanitation. Shelter is provided by the relief and administrative agencies.",
+  "key_note": "Camp sanitation is also missing from the reference book list of health team duties, but it is a public health task, so provision of shelter is the best answer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00001"
+  ],
+  "stem": "In disaster management, the information recorded on the patient's tag does NOT include:",
+  "options": {
+   "A": "Name",
+   "B": "Age",
+   "C": "Place of origin",
+   "D": "Ambulatory care",
+   "E": "Triage category"
+  },
+  "answer": "D",
+  "explanation": "Every patient should carry a tag stating name, age, place of origin, triage category, diagnosis and initial treatment. Ambulatory care is a service, not an item on the tag.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
   ]
  }
 ]

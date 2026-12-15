@@ -226,5 +226,162 @@
   "covers": [
    "18-22"
   ]
+ },
+ {
+  "id": "18-f23",
+  "covers": [
+   "18-25",
+   "18-26"
+  ],
+  "f": "Which communication barriers are environmental, not cultural or psychological?",
+  "a": "Noise, invisibility and congestion",
+  "w": "Cultural barriers are illiteracy, customs, taboos and attitudes; psychological ones are emotional disturbance, neurosis, intelligence and comprehension.",
+  "r": ""
+ },
+ {
+  "id": "18-f24",
+  "covers": [
+   "18-27"
+  ],
+  "f": "Which is not a channel of the mass approach: television, radio, newspapers or a microphone?",
+  "a": "Microphone",
+  "w": "A microphone only amplifies the voice for a group already present, so it aids group teaching.",
+  "r": ""
+ },
+ {
+  "id": "18-f25",
+  "covers": [
+   "18-28"
+  ],
+  "f": "Health education develops which kind of behaviour: reflective or reflexive?",
+  "a": "Reflective behaviour",
+  "w": "It trains people to think and judge before acting. Impulsive (reflexive) behaviour is the aim of propaganda.",
+  "x": "Not reflexive.",
+  "r": ""
+ },
+ {
+  "id": "18-f26",
+  "covers": [
+   "18-29"
+  ],
+  "f": "What is the overall process of promoting health programmes called internationally?",
+  "a": "Health marketing",
+  "w": "Health marketing uses marketing methods to create, communicate and deliver health information and programmes.",
+  "r": "",
+  "c": "Social marketing is also widely used for health programmes; the paper key is health marketing."
+ },
+ {
+  "id": "18-f27",
+  "covers": [
+   "18-30"
+  ],
+  "f": "Which approach to health behaviour change gives the most lasting results?",
+  "a": "Health education approach",
+  "w": "It is slower, but people understand and decide for themselves. Change forced by law or handed over as a service fades when the force or service stops.",
+  "r": ""
+ },
+ {
+  "id": "18-f28",
+  "covers": [
+   "18-31"
+  ],
+  "f": "What is characteristic of the health education approach?",
+  "a": "It gives autonomy to the people",
+  "w": "People are informed and then free to choose. Law and orders belong to the regulatory approach; facilities to the service approach.",
+  "r": ""
+ },
+ {
+  "id": "18-f29",
+  "covers": [
+   "18-32"
+  ],
+  "f": "Is legal help a principle of health education?",
+  "a": "No; it belongs to the regulatory approach",
+  "w": "Principles include credibility, interest, participation, motivation, comprehension, reinforcement and feedback.",
+  "r": ""
+ },
+ {
+  "id": "18-f30",
+  "covers": [
+   "18-33"
+  ],
+  "f": "A well chosen anti-smoking programme suited the population but showed no change after 2 years. Which principle of health education was missing?",
+  "a": "Reinforcement",
+  "w": "Repeating the message at intervals is needed, since a single exposure is soon forgotten.",
+  "r": ""
+ },
+ {
+  "id": "18-f31",
+  "covers": [
+   "18-34"
+  ],
+  "f": "What does AIETA stand for?",
+  "a": "Awareness, Interest, Evaluation, Trial, Adoption",
+  "w": "These are the successive steps of the model.",
+  "x": "The first A is Awareness, not Action.",
+  "r": ""
+ },
+ {
+  "id": "18-f32",
+  "covers": [
+   "18-35"
+  ],
+  "f": "Which is most effective for changing health behaviour: lecture, symposium, panel discussion or group discussion?",
+  "a": "Group discussion",
+  "w": "People exchange ideas and decide together, and group support makes the change last. Lectures and symposia are mostly one way.",
+  "r": ""
+ },
+ {
+  "id": "18-f33",
+  "covers": [
+   "18-36"
+  ],
+  "f": "Which is not a rule of good group discussion: listening, relevant remarks, interrupting or accepting criticism?",
+  "a": "Interrupting others",
+  "w": "Members wait their turn.",
+  "r": ""
+ },
+ {
+  "id": "18-f34",
+  "covers": [
+   "18-37"
+  ],
+  "f": "Which method is not followed by discussion: conference, panel, symposium, workshop or role play?",
+  "a": "Symposium",
+  "w": "A symposium is a series of speeches by experts with no discussion among the speakers.",
+  "r": ""
+ },
+ {
+  "id": "18-f35",
+  "covers": [
+   "18-38"
+  ],
+  "f": "A tableau showing the importance of ORS is which method of health education?",
+  "a": "Role playing",
+  "w": "A dramatised presentation in which a group acts out a situation is role playing (sociodrama).",
+  "x": "Not learning by doing.",
+  "r": ""
+ },
+ {
+  "id": "18-f36",
+  "covers": [
+   "18-39"
+  ],
+  "f": "Which method is the useful educational device for school children: lecture, demonstration, group discussion or role playing?",
+  "a": "Role playing",
+  "w": "Acting out a situation holds children's interest and makes them take part.",
+  "r": ""
+ },
+ {
+  "id": "18-f37",
+  "covers": [
+   "18-40"
+  ],
+  "f": "Which is a community health worker's best teaching opportunity: examining mothers, vaccinating children or demonstrating to a group of mothers?",
+  "a": "Demonstrating to a group of mothers",
+  "w": "Seeing is believing, and a group demonstration reaches several families at once.",
+  "x": "During examination or vaccination the worker's attention is on the procedure.",
+  "r": "",
+  "c": "One paper marked examining mothers and children; it was corrected."
  }
 ]

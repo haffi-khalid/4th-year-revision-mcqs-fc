@@ -411,7 +411,8 @@
    "5-35",
    "5-36",
    "5-37",
-   "5-38"
+   "5-38",
+   "5-69"
   ],
   "f": "What are the WHO BMI categories?",
   "a": "Under 18.5 underweight; 18.5 to 24.9 normal; 25 to 29.9 pre-obese; 30 or more obese (30 to 34.9 class I, moderate).",
@@ -476,7 +477,8 @@
  {
   "id": "5-f37",
   "covers": [
-   "5-43"
+   "5-43",
+   "5-65"
   ],
   "f": "Which is NOT a classic tobacco-related cancer site: lung, oral cavity, larynx, bladder, nasal septum?",
   "a": "Nasal septum.",
@@ -528,7 +530,8 @@
  {
   "id": "5-f41",
   "covers": [
-   "5-47"
+   "5-47",
+   "5-76"
   ],
   "f": "What is the most important factor for a successful smoking cessation programme?",
   "a": "The smoker's own desire to quit.",
@@ -581,7 +584,8 @@
  {
   "id": "5-f45",
   "covers": [
-   "5-52"
+   "5-52",
+   "5-79"
   ],
   "f": "Which measure does NOT prevent road accidents themselves: speed control, signals, seat belts, public education?",
   "a": "Seat belts.",
@@ -656,5 +660,240 @@
   "x": "",
   "c": "",
   "r": "Excel Community Medicine, pdf p.118"
+ },
+ {
+  "f": "A smoker with a family history of hypertension: which risk factor is modifiable?",
+  "a": "Smoking.",
+  "w": "It is a behaviour that can be stopped. Age, sex, race and family history are fixed.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-59"
+  ],
+  "id": "5-f51"
+ },
+ {
+  "f": "What is the most common manifestation of rheumatic fever?",
+  "a": "Migratory polyarthritis.",
+  "w": "Carditis is the most serious because it leaves valve damage.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-60"
+  ],
+  "id": "5-f52"
+ },
+ {
+  "f": "Family history and genes (BRCA1, BRCA2) raise the risk of which cancer in women?",
+  "a": "Breast cancer (the same genes also raise ovarian cancer risk).",
+  "w": "Oral cancer and cirrhosis are mainly due to tobacco, alcohol and hepatitis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-61"
+  ],
+  "id": "5-f53"
+ },
+ {
+  "f": "A nulliparous woman on oral contraceptives for years gets cervical cancer. Which is the likely risk factor: nulliparity, late marriage or the pills?",
+  "a": "Prolonged use of oral contraceptive pills.",
+  "w": "It is a cofactor with HPV. Early marriage, high parity and low socioeconomic status raise the risk, so the other two do not fit.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-62"
+  ],
+  "id": "5-f54"
+ },
+ {
+  "f": "A postmenopausal nulligravid woman has bloating, weight loss and a pelvic mass without bleeding. Which cancer site?",
+  "a": "Ovary.",
+  "w": "Ovarian cancer is silent and presents late. Endometrial and cervical cancers usually cause abnormal bleeding.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-63"
+  ],
+  "id": "5-f55"
+ },
+ {
+  "f": "Which carcinogen formed in preserved foods is mainly linked with gastric carcinoma?",
+  "a": "Nitrosamines.",
+  "w": "They form from nitrates and nitrites. Smoked fish is also associated, but nitrosamines are the specific agent.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-64"
+  ],
+  "id": "5-f56"
+ },
+ {
+  "f": "What population size is adequate for a population based cancer registry?",
+  "a": "About 5 to 7 million, so 6 million is adequate.",
+  "w": "It gives a base to assess the cancer burden and plan control.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-66"
+  ],
+  "id": "5-f57"
+ },
+ {
+  "f": "What should the sum of four skin fold thicknesses be in a non-obese child?",
+  "a": "Under 40 mm in boys and under 50 mm in girls.",
+  "w": "Triceps, biceps, subscapular and suprailiac folds with Harpenden calipers. Higher totals mean obesity.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-67"
+  ],
+  "id": "5-f58"
+ },
+ {
+  "f": "Which is NOT used to assess obesity: BMI, skin fold, waist circumference, total body calcium?",
+  "a": "Total body calcium.",
+  "w": "It reflects bone mineral, not body fat.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-68"
+  ],
+  "id": "5-f59"
+ },
+ {
+  "f": "Which is NOT a hazard of obesity: hypertension, diabetes, hernia, hypotension?",
+  "a": "Hypotension.",
+  "w": "Obesity causes hypertension, diabetes, varicose veins, hernia and flat feet.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-70"
+  ],
+  "id": "5-f60"
+ },
+ {
+  "f": "What are the psychological effects of obesity?",
+  "a": "Anxiety, depression, loneliness, low self-esteem (not self satisfaction or confidence).",
+  "w": "Poor body image and stigma lower confidence and cause social withdrawal.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-71",
+   "5-72"
+  ],
+  "id": "5-f61"
+ },
+ {
+  "f": "Which is NOT part of obesity prevention: weight control, high fibre diet, high energy food, exercise?",
+  "a": "Consumption of high energy food.",
+  "w": "It causes positive energy balance and weight gain.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-73"
+  ],
+  "id": "5-f62"
+ },
+ {
+  "f": "Which eating habit reduces obesity: eating between meals, a high fibre diet or a high energy diet?",
+  "a": "A high fibre diet.",
+  "w": "Fibre adds bulk and satiety with few calories. Snacks, sweets and fats promote gain.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-74"
+  ],
+  "id": "5-f63"
+ },
+ {
+  "f": "Which drugs may help prevent obesity, and how are they used?",
+  "a": "Appetite suppressing drugs, only as an adjunct to diet and exercise.",
+  "w": "Steroids, insulin and beta blockers tend to cause weight gain.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-75"
+  ],
+  "id": "5-f64"
+ },
+ {
+  "f": "Of nicotine chewing gum, sedatives, anxiolytics and pan chewing, which best helps a relapsing smoker stay off cigarettes?",
+  "a": "Nicotine chewing gum (nicotine replacement).",
+  "w": "It eases withdrawal. Sedatives do not treat dependence and pan chewing adds cancer risk.",
+  "h": "",
+  "x": "",
+  "c": "If behaviour modification is also offered for a smoker who relapses under work stress, choose that; nicotine gum only relieves withdrawal.",
+  "r": "",
+  "covers": [
+   "5-77"
+  ],
+  "id": "5-f65"
+ },
+ {
+  "f": "What is the most common cause of death from unintentional injuries?",
+  "a": "Road traffic accidents.",
+  "w": "They lead worldwide, ahead of falls, drowning, burns and poisoning.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-78"
+  ],
+  "id": "5-f66"
+ },
+ {
+  "f": "Of public education, vehicle maintenance, road reconstruction, ambulances and trauma centres, which best prevents road accidents?",
+  "a": "Public education (safety education of road users).",
+  "w": "Most accidents are due to human error. Ambulances and trauma centres help only after the accident.",
+  "h": "",
+  "x": "",
+  "c": "Enforcement of traffic laws is the most effective measure overall, so choose it whenever it is offered. It is not in this list.",
+  "r": "",
+  "covers": [
+   "5-80"
+  ],
+  "id": "5-f67"
+ },
+ {
+  "f": "What can prevent most deaths of car drivers in road accidents?",
+  "a": "Fastening seat belts.",
+  "w": "They stop ejection and impact with the interior, cutting death risk by about half. They do not prevent the crash itself. Helmets are for motorcyclists.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "5-81"
+  ],
+  "id": "5-f68"
  }
 ]

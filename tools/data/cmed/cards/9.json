@@ -775,5 +775,190 @@
   "h": "",
   "x": "",
   "c": ""
+ },
+ {
+  "id": "9-f60",
+  "covers": [
+   "9-71"
+  ],
+  "f": "What is the primary function of a population census?",
+  "a": "To count the population",
+  "w": "It is a complete head count at one time. Rates and ratios are worked out afterwards.",
+  "r": ""
+ },
+ {
+  "id": "9-f61",
+  "covers": [
+   "9-72",
+   "9-73"
+  ],
+  "f": "What do we call a raw total of people, births or deaths that has no denominator?",
+  "a": "A count (absolute number)",
+  "w": "Rates, ratios and proportions relate one quantity to another; a count does not. 10,000 births is a count, not a CBR.",
+  "r": ""
+ },
+ {
+  "id": "9-f62",
+  "covers": [
+   "9-74"
+  ],
+  "f": "What are all the children born in the same year called as a group?",
+  "a": "Birth cohort",
+  "w": "A cohort shares a common experience in a defined time period. A birth cohort reaches school age together and enters the same class.",
+  "r": ""
+ },
+ {
+  "id": "9-f63",
+  "covers": [
+   "9-75"
+  ],
+  "f": "What shape is Pakistan's population pyramid?",
+  "a": "Broad based (triangular)",
+  "w": "High fertility gives many children. Rectangular is the stationary type of developed countries.",
+  "r": ""
+ },
+ {
+  "id": "9-f64",
+  "covers": [
+   "9-76",
+   "9-77"
+  ],
+  "f": "A pyramid bulge or sharp loss limited to working-age males suggests what?",
+  "a": "Male migration: bulge is in-migration, sharp narrowing is out-migration",
+  "w": "Men moving for work change one side of the working ages only. High fertility widens the base.",
+  "r": ""
+ },
+ {
+  "id": "9-f65",
+  "covers": [
+   "9-78"
+  ],
+  "f": "What is continued population growth after fertility reaches replacement level, due to many young people, called?",
+  "a": "Population momentum",
+  "w": "The many young people still pass through childbearing years, so births exceed deaths for decades.",
+  "x": "Not demographic trap.",
+  "r": ""
+ },
+ {
+  "id": "9-f66",
+  "covers": [
+   "9-79"
+  ],
+  "f": "What does the 'old balance' mean in demographic transition?",
+  "a": "High fertility and high mortality",
+  "w": "Many births replace many deaths. Low fertility with low mortality is the new balance.",
+  "r": ""
+ },
+ {
+  "id": "9-f67",
+  "covers": [
+   "9-80"
+  ],
+  "f": "How does better health care affect the birth rate in stage 3 of demographic transition?",
+  "a": "It lowers the birth rate",
+  "w": "More children survive and family planning becomes available, so couples choose smaller families. Improved health care is the exam answer for the cause of the stage 3 fall.",
+  "r": ""
+ },
+ {
+  "id": "9-f68",
+  "covers": [
+   "9-81"
+  ],
+  "f": "What is the denominator of the general fertility rate?",
+  "a": "Women of child bearing age (15-49 years)",
+  "w": "GFR = live births / women aged 15-49 x 1000. Crude birth rate uses the total population.",
+  "r": ""
+ },
+ {
+  "id": "9-f69",
+  "covers": [
+   "9-82"
+  ],
+  "f": "Which fertility rate is the sensitive indicator of family planning achievement?",
+  "a": "Age specific fertility rate",
+  "w": "It shows change in births at each maternal age, so it detects the effect of family planning early.",
+  "r": ""
+ },
+ {
+  "id": "9-f70",
+  "covers": [
+   "9-83"
+  ],
+  "f": "What does a gross reproduction rate of 3.5 mean?",
+  "a": "A woman bears 3.5 daughters on average in her lifetime",
+  "w": "GRR assumes no mortality. NRR allows for deaths, so it is lower than GRR.",
+  "r": ""
+ },
+ {
+  "id": "9-f71",
+  "covers": [
+   "9-84"
+  ],
+  "f": "A wide gap between GRR and NRR reflects what?",
+  "a": "High female mortality",
+  "w": "GRR 3.5 and NRR 2.41 in Burkina Faso show many deaths; UK 0.86 and 0.85 shows low mortality.",
+  "r": ""
+ },
+ {
+  "id": "9-f72",
+  "covers": [
+   "9-85"
+  ],
+  "f": "Replacement level fertility corresponds to which net reproduction rate?",
+  "a": "NRR of 1",
+  "w": "Each woman is replaced by one surviving daughter, about a two-child norm.",
+  "x": "Not 2. NRR counts daughters only, which is about two children in all.",
+  "r": ""
+ },
+ {
+  "id": "9-f73",
+  "covers": [
+   "9-86"
+  ],
+  "f": "NRR of 1 needs effective family planning by at least what share of eligible couples?",
+  "a": "60%",
+  "w": "NRR of 1 is about a two-child norm, which is reached only when most eligible couples use contraception effectively.",
+  "r": ""
+ },
+ {
+  "id": "9-f74",
+  "covers": [
+   "9-87"
+  ],
+  "f": "What is the denominator of the abortion rate?",
+  "a": "Women aged 15-49 years",
+  "w": "Abortion rate = abortions / women of child bearing age x 1000. With live births as denominator it is the abortion ratio.",
+  "r": ""
+ },
+ {
+  "id": "9-f75",
+  "covers": [
+   "9-88"
+  ],
+  "f": "Which is the most useful single measure of mortality?",
+  "a": "Age specific death rate",
+  "w": "Risk of dying differs with age, so ASDR allows fair comparison. Crude death rate is distorted by age structure.",
+  "x": "Not crude death rate.",
+  "r": ""
+ },
+ {
+  "id": "9-f76",
+  "covers": [
+   "9-89"
+  ],
+  "f": "Why do standardized mortality rates differ from crude rates?",
+  "a": "Difference in age composition of the populations compared",
+  "w": "Standardization applies a common standard population and removes the age effect.",
+  "r": ""
+ },
+ {
+  "id": "9-f77",
+  "covers": [
+   "9-90"
+  ],
+  "f": "What is needed for the direct method of standardization?",
+  "a": "Age specific death rates of the populations compared",
+  "w": "They are applied to a standard population. If not available, use the indirect method (SMR).",
+  "r": ""
  }
 ]

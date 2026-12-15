@@ -684,8 +684,126 @@
   "a": "Anthracosis is coal dust; woolsorter's disease is inhaled anthrax spores",
   "w": "Anthracosis is not anthrax.",
   "covers": [
-   "13-72"
+   "13-72",
+   "13-77"
   ],
   "r": ""
+ },
+ {
+  "f": "Hand-arm vibration syndrome is which type of occupational hazard?",
+  "a": "Physical hazard.",
+  "w": "Vibration is a physical agent like heat, cold, noise and radiation. Vibrating tools cause white fingers.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "13-73"
+  ],
+  "id": "13-f69"
+ },
+ {
+  "f": "Which is the commonest occupational infection risk for health care workers?",
+  "a": "Hepatitis B.",
+  "w": "Needle-stick transmission risk is up to about 30 percent, versus about 3 percent for hepatitis C and 0.3 percent for HIV. Vaccinate all workers.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "13-74"
+  ],
+  "id": "13-f70"
+ },
+ {
+  "f": "A compressed air worker has cough, dyspnoea and joint pains. What is the diagnosis?",
+  "a": "Air (gas) embolism, as in caisson disease.",
+  "w": "On rapid decompression nitrogen bubbles cause joint pains (bends) and cough with dyspnoea (chokes).",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "13-75"
+  ],
+  "id": "13-f71"
+ },
+ {
+  "f": "A worker exposed to 90 dB noise at 2000 Hz for 8 hours a day has tinnitus and deafness. Is the cause loudness, frequency or duration?",
+  "a": "Loudness of the sound.",
+  "w": "Auditory fatigue appears at about 90 dB, above the 85 dB most people tolerate. The ear is most vulnerable near 4000 Hz, not 2000 Hz, and 8 hours is a normal working day.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "13-76"
+  ],
+  "id": "13-f72"
+ },
+ {
+  "f": "A roofing worker has dyspnoea and calcified parietal pleural plaques with honeycomb lung. Diagnosis?",
+  "a": "Asbestosis.",
+  "w": "Roofing sheets and insulation contain asbestos, and calcified pleural plaques are its hallmark. Silicosis gives upper zone nodules and eggshell hilar calcification.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "13-78"
+  ],
+  "id": "13-f73"
+ },
+ {
+  "f": "What are Burtonian lines?",
+  "a": "Blue lines on the gums (chronic lead poisoning).",
+  "w": "They are lead sulphide deposits along the gum margin. White nail lines (Mees' lines) suggest arsenic.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "13-79"
+  ],
+  "id": "13-f74"
+ },
+ {
+  "f": "Colic and microcytic anaemia with basophilic stippling in a rubber worker point to what?",
+  "a": "Lead poisoning.",
+  "w": "Lead blocks haem synthesis enzymes. Benzene and radiation cause marrow aplasia without colic.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "13-80"
+  ],
+  "id": "13-f75"
+ },
+ {
+  "f": "A 3 year old has colic, constipation, pallor and a blue gum line. Diagnosis?",
+  "a": "Lead poisoning.",
+  "w": "Children get it from chewing lead-painted toys or flaking paint.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "13-81"
+  ],
+  "id": "13-f76"
+ },
+ {
+  "f": "Which cancer is NOT occupational: bladder, mesothelioma, lung, liver angiosarcoma, breast?",
+  "a": "Breast cancer.",
+  "w": "Bladder is linked to aniline dyes and rubber, mesothelioma and lung to asbestos, liver angiosarcoma to vinyl chloride. Breast cancer is hormonal, reproductive and genetic.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "13-82"
+  ],
+  "id": "13-f77"
  }
 ]

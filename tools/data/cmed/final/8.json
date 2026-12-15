@@ -58,7 +58,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -120,7 +121,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -162,10 +163,10 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2022",
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -186,7 +187,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -206,6 +207,7 @@
   "key_note": "One paper key marked Nominal data; correct is C: the categories have a natural order, which makes them ordinal.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -247,7 +249,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -267,7 +270,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -287,7 +291,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -307,6 +311,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026",
    "Class file 2025"
@@ -349,7 +354,7 @@
   "key_note": "Debatable: Excel p.151 gives a pulse-rate example under discrete data (counting students with pulse 72) and under continuous data (measuring the pulse of a class). The paper key (continuous) is kept; confirm with your teacher.",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -433,8 +438,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2021",
+   "Class file 2025"
   ]
  },
  {
@@ -495,7 +500,8 @@
   "key_note": "Flawed item: an ogive is also normally drawn for continuous data, but the expected exam answer is the histogram.",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -558,7 +564,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -578,7 +585,8 @@
   "key_note": "Poorly worded item; the paper key B is kept because bar charts are the standard way to show ordinal data.",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -600,6 +608,7 @@
   "figure": "",
   "years": [
    "2021",
+   "2024",
    "2025"
   ]
  },
@@ -681,7 +690,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -762,7 +772,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -802,7 +813,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2021"
+   "2021",
+   "2024"
   ]
  },
  {
@@ -822,7 +834,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -845,8 +858,7 @@
   "figure": "",
   "years": [
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -889,6 +901,7 @@
   "figure": "",
   "years": [
    "2021",
+   "2024",
    "Class file 2025"
   ]
  },
@@ -969,8 +982,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -990,6 +1002,8 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
+   "2024",
    "Class file 2025"
   ]
  },
@@ -1091,8 +1105,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1132,7 +1146,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1152,8 +1167,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1173,7 +1188,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -1193,6 +1208,7 @@
   "key_note": "One paper key marked A (Standard deviation); correct is D: SD is obtained only after taking the square root of the variance.",
   "figure": "",
   "years": [
+   "2024",
    "2026",
    "Class file 2025"
   ]
@@ -1234,6 +1250,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2025"
   ]
  },
@@ -1254,6 +1271,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026",
    "Class file 2025"
@@ -1301,8 +1319,7 @@
   "figure": "",
   "years": [
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1325,8 +1342,7 @@
   "figure": "",
   "years": [
    "2021",
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -1348,9 +1364,10 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2024",
    "2025",
-   "2026",
-   "Year not shown"
+   "2026"
   ]
  },
  {
@@ -1370,7 +1387,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021"
   ]
  },
  {
@@ -1410,6 +1427,7 @@
   "key_note": "One paper key marked A (58%); correct is B: 68% of values lie within 1 SD of the mean.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1432,8 +1450,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -1475,6 +1492,7 @@
   "key_note": "One paper key marked C (210 and 240); correct is D: the 95% limits are symmetrical about the mean, 230 plus or minus 20.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -1556,6 +1574,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026",
    "Class file 2025"
   ]
@@ -1577,7 +1596,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -1598,6 +1617,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -1679,6 +1699,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1739,7 +1760,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -1779,7 +1800,7 @@
   "key_note": "The paper key marked A (research design); correct is B: the research question comes first and decides the design.",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -1799,7 +1820,7 @@
   "key_note": "The paper key marked B (Confounder); correct is A: the definition given is that of an extraneous variable, of which a confounder is one type.",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -1819,6 +1840,7 @@
   "key_note": "One mark circled D (Thesis) while the handwritten key was C; correct is C: the thesis is written after the research is done.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1965,7 +1987,599 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00099"
+  ],
+  "stem": "In statistics, the 'line of best fit' is the:",
+  "options": {
+   "A": "Frequency polygon",
+   "B": "Line diagram",
+   "C": "Ogive",
+   "D": "Scatter diagram",
+   "E": "Diagonal line of regression analysis"
+  },
+  "answer": "E",
+  "explanation": "The line of best fit is the regression line drawn through the points of a scatter diagram so that the squared distances of the points from it are smallest. The scatter diagram is only the plot of the points; the line through them is the regression line.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00111",
+   "C26-C00113"
+  ],
+  "stem": "Which measure of central tendency uses the whole data, so that it is affected by the magnitude of every observation in the data set?",
+  "options": {
+   "A": "Range",
+   "B": "Mode",
+   "C": "Mean",
+   "D": "Median",
+   "E": "Standard deviation"
+  },
+  "answer": "C",
+  "explanation": "The arithmetic mean is the sum of all observations divided by their number, so changing any single value changes it. The median depends on the middle position and the mode on the most frequent value. Standard deviation also uses every value, but it is a measure of dispersion.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00107"
+  ],
+  "stem": "In a frequency distribution curve, the peak (highest point) of the curve is formed by the:",
+  "options": {
+   "A": "Mean",
+   "B": "Median",
+   "C": "Mode",
+   "D": "Mean deviation",
+   "E": "Standard deviation"
+  },
+  "answer": "C",
+  "explanation": "The peak of a frequency curve lies over the most frequently occurring value, which is the mode. The mean and median lie at the peak only when the curve is symmetrical.",
+  "key_note": "The start of the stem was not visible in the source photo; completed by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00674",
+   "C26-C00707",
+   "C26-C00729"
+  ],
+  "stem": "A nutritional research team followed serum vitamin B12 levels in 125 children for five years. The results were: mean 262 pg/mL, median 228 pg/mL and mode 196 pg/mL. From these data, it can be concluded that the distribution is:",
+  "options": {
+   "A": "Normal",
+   "B": "Positively skewed",
+   "C": "Negatively skewed",
+   "D": "Bimodal",
+   "E": "Unable to be identified"
+  },
+  "answer": "B",
+  "explanation": "When mean > median > mode, a few very high values pull the mean towards the right tail, so the curve is positively (right) skewed. In negative skew the order is reversed, and in a normal distribution all three are equal.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00125"
+  ],
+  "stem": "All of the following are absolute measures of dispersion EXCEPT:",
+  "options": {
+   "A": "Range",
+   "B": "Mean deviation",
+   "C": "Variance",
+   "D": "Coefficient of range",
+   "E": "Standard deviation"
+  },
+  "answer": "D",
+  "explanation": "Absolute measures are expressed in the units of the data (variance in squared units). Coefficients, such as the coefficient of range and coefficient of variation, are unit-free ratios and are therefore relative measures of dispersion.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00108"
+  ],
+  "stem": "All of the following are properties of the range EXCEPT:",
+  "options": {
+   "A": "It is used to calculate the class interval",
+   "B": "It tends to increase as the sample size increases",
+   "C": "It is more subject to sampling fluctuation than the variance and standard deviation",
+   "D": "It tells us the spread of the observations around the mean",
+   "E": "It depends only on the two extreme values"
+  },
+  "answer": "D",
+  "explanation": "Range is simply the maximum minus the minimum value, so it says nothing about how observations are scattered around the mean; mean deviation and standard deviation do that. Class interval = range / number of groups.",
+  "key_note": "The fourth option was partly cut off and the fifth was not visible in the source photo; completed by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00126"
+  ],
+  "stem": "All of the following are advantages of the range EXCEPT:",
+  "options": {
+   "A": "It is the simplest measure of dispersion",
+   "B": "Its unit is the same as the unit of the variable measured",
+   "C": "It is used to calculate class intervals",
+   "D": "It shows the boundaries of the scatter of the data",
+   "E": "It is used in analytical statistics"
+  },
+  "answer": "E",
+  "explanation": "Range uses only the two extreme values and is unstable from sample to sample, so it is of little use in analytical (inferential) statistics. Tests of significance rely on the standard deviation and standard error.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00105"
+  ],
+  "stem": "The most commonly used pair of measures of central tendency and dispersion is:",
+  "options": {
+   "A": "Mean and range",
+   "B": "Mode and range",
+   "C": "Mean and standard deviation",
+   "D": "Median and standard deviation",
+   "E": "Mean and variance"
+  },
+  "answer": "C",
+  "explanation": "Numerical data are usually summarised as mean with standard deviation, because both use every observation and together they define the normal curve. Variance is less convenient because it is in squared units.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00663"
+  ],
+  "stem": "In a sample of 49 individuals, the mean total leukocyte count is 7600 cells/mm3 with a standard deviation of 1400 cells/mm3. If the total leukocyte count follows a normal distribution, 50% of the individuals will have values:",
+  "options": {
+   "A": "Between 6200 and 9000",
+   "B": "Between 7400 and 7800",
+   "C": "Below 6200 or above 9000",
+   "D": "Below 7600",
+   "E": "Above 9000"
+  },
+  "answer": "D",
+  "explanation": "In a normal distribution the mean equals the median, so half of the observations lie below the mean (7600) and half above it. The range 6200 to 9000 is the mean plus or minus 1 SD, which holds about 68% of values.",
+  "key_note": "The standard deviation was added by reviewer to make the question complete.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00711"
+  ],
+  "stem": "In a class of 134 medical students, the mean systolic blood pressure was 126 mm Hg with a standard deviation of 6 mm Hg. If the blood pressures are normally distributed, what proportion of the students will have a systolic blood pressure above 132 mm Hg?",
+  "options": {
+   "A": "0.5%",
+   "B": "2.5%",
+   "C": "5%",
+   "D": "16%",
+   "E": "32%"
+  },
+  "answer": "D",
+  "explanation": "132 mm Hg is exactly 1 SD above the mean (126 + 6). About 68% of values lie within 1 SD of the mean, leaving 32% outside, half of which (16%) lie above. The 32% figure includes both tails.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00664"
+  ],
+  "stem": "In a sample of 49 individuals, the mean total leukocyte count is 7600 cells/mm3 with a standard deviation of 1400 cells/mm3. If the counts are normally distributed, the probability that a randomly selected individual has a count below 4800 cells/mm3 is about:",
+  "options": {
+   "A": "1%",
+   "B": "2.5%",
+   "C": "5%",
+   "D": "10%",
+   "E": "16.5%"
+  },
+  "answer": "B",
+  "explanation": "4800 is 2 SD below the mean (7600 - 2 x 1400). About 95% of values lie within 2 SD, leaving 5% outside, which is 2.5% in each tail. The 5% figure counts both tails.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00666"
+  ],
+  "stem": "Birth weights of infants at 40 weeks gestational age are approximately normally distributed with a mean of 3000 g. Roughly 68% of such infants weigh between 2500 g and 3500 g at birth. If a sample of 100 infants is studied, the standard error of the mean would be:",
+  "options": {
+   "A": "50 g",
+   "B": "100 g",
+   "C": "200 g",
+   "D": "250 g",
+   "E": "500 g"
+  },
+  "answer": "A",
+  "explanation": "68% of values lie within 1 SD of the mean, so SD = 500 g. Standard error = SD / square root of n = 500 / 10 = 50 g. The 500 g figure is the SD, not the standard error.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00104"
+  ],
+  "stem": "The confidence interval (for a population mean) is calculated with the help of the:",
+  "options": {
+   "A": "Median and standard deviation",
+   "B": "Mean and variance",
+   "C": "Mean and sample size",
+   "D": "Mean and its standard error",
+   "E": "Standard deviation and sample size"
+  },
+  "answer": "D",
+  "explanation": "The 95% confidence interval = sample mean plus or minus 1.96 x standard error. The standard error already combines the SD and the sample size (SD / square root of n).",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00670"
+  ],
+  "stem": "A medical journal reports that the difference in mortality from laryngeal squamous cell carcinoma between smokers and non-smokers was significant at p < 0.05. This statement means that:",
+  "options": {
+   "A": "The investigator rejects the null hypothesis, although such results could occur purely by chance at most 5 times out of 100",
+   "B": "There is a difference between the mortality rates of smokers and non-smokers 5% of the time",
+   "C": "The null hypothesis claims that there is a difference between the mortality rates of smokers and non-smokers",
+   "D": "A causal relationship between smoking and mortality is established by this study",
+   "E": "There are insufficient data, as the total numbers of smokers and non-smokers were not given"
+  },
+  "answer": "A",
+  "explanation": "p < 0.05 means that, if there were truly no difference, results like these would arise by chance fewer than 5 times in 100, so the null hypothesis of no difference is rejected. Statistical significance alone does not prove causation.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00708",
+   "C26-C01072",
+   "C26-C01330",
+   "C26-C01159"
+  ],
+  "stem": "Serum cholesterol levels were recorded in two groups of people and the mean levels of the two groups were compared. The most appropriate statistical test to determine whether the means differ significantly is:",
+  "options": {
+   "A": "Chi-square test",
+   "B": "Correlation analysis",
+   "C": "F test (ANOVA)",
+   "D": "Student's t-test",
+   "E": "Regression analysis"
+  },
+  "answer": "D",
+  "explanation": "The t-test compares the means of a quantitative variable between two groups. ANOVA is used for three or more groups, and the chi-square test for qualitative data (proportions).",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00717",
+   "C26-C00375"
+  ],
+  "stem": "The incidence of bladder cancer is 48.0 per 100,000 males per year in cigarette smokers and 25.4 per 100,000 in non-smokers. The relative risk of bladder cancer in smokers compared with non-smokers is an example of which type of variable?",
+  "options": {
+   "A": "Categorical variable",
+   "B": "Ordinal data",
+   "C": "Numerical, continuous variable",
+   "D": "Numerical, discrete variable",
+   "E": "Proportion"
+  },
+  "answer": "C",
+  "explanation": "Relative risk is a ratio of two incidence rates (48.0 / 25.4 = about 1.9). It can take any value from zero upwards, including decimals, so it is a numerical continuous variable. It is not a proportion, because the numerator is not part of the denominator.",
+  "key_note": "The source stem was incomplete; wording completed by reviewer.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00720"
+  ],
+  "stem": "The relative frequency of a class, expressed as a percentage, is obtained by:",
+  "options": {
+   "A": "Dividing the frequency of that class by the sum of all frequencies",
+   "B": "Multiplying the frequency of that class by 100",
+   "C": "Dividing the frequency of that class by 100",
+   "D": "Dividing the sum of frequencies by 100",
+   "E": "Dividing the frequency of that class by the sum of all frequencies and multiplying by 100"
+  },
+  "answer": "E",
+  "explanation": "Relative frequency (%) = frequency of the class / total of all frequencies x 100. For example, 7 observations out of 25 give a relative frequency of 28%.",
+  "key_note": "The words \"expressed as a percentage\" were added by reviewer, because without multiplying by 100 the same calculation gives the relative frequency as a proportion.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00728"
+  ],
+  "stem": "A medical college has 86 students in final year, 102 in fourth year, 106 in third year, 104 in second year and 100 in first year. The relative frequency of fourth year students is:",
+  "options": {
+   "A": "5.5%",
+   "B": "10.5%",
+   "C": "15.5%",
+   "D": "20.5%",
+   "E": "25.5%"
+  },
+  "answer": "D",
+  "explanation": "The total is 86 + 102 + 106 + 104 + 100 = 498 students. Relative frequency = 102 / 498 x 100 = 20.5%.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00735",
+   "C26-C00712"
+  ],
+  "stem": "In a household survey of ten families, the number of family members by age group was: less than 5 years 21, 5-14 years 16, 15-64 years 77 and 65 years or above 1. The relative frequency of members in the 15-64 years age group is:",
+  "options": {
+   "A": "47%",
+   "B": "57%",
+   "C": "67%",
+   "D": "77%",
+   "E": "87%"
+  },
+  "answer": "C",
+  "explanation": "The total is 21 + 16 + 77 + 1 = 115 members. Relative frequency = 77 / 115 x 100 = 67%. The trap is 77%, which is the count and not the percentage.",
+  "key_note": "The paper key marked 57%; the correct calculation is 77 / 115 x 100 = 67%.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00716"
+  ],
+  "stem": "The median of a series of 20 observations is 10, the mean is 11.5 and the mode is 11. Which of these measures is best suited to further statistical (mathematical) manipulation?",
+  "options": {
+   "A": "Sample size",
+   "B": "Mean",
+   "C": "Median",
+   "D": "Mode",
+   "E": "Range"
+  },
+  "answer": "B",
+  "explanation": "The mean uses every observation in the series, so it can be used in further calculations such as standard deviation, standard error and the t-test. The median and mode depend only on position or frequency.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00714"
+  ],
+  "stem": "The numbers of students per class from class I to class IX in a school are 27, 23, 15, 18, 30, 24, 8, 12 and 16. The median of this series is:",
+  "options": {
+   "A": "12",
+   "B": "15",
+   "C": "16",
+   "D": "18",
+   "E": "23"
+  },
+  "answer": "D",
+  "explanation": "Arrange the values in order first: 8, 12, 15, 16, 18, 23, 24, 27, 30. With nine values the median is the 5th one, which is 18. The trap is 30, the middle value of the unsorted list.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00730"
+  ],
+  "stem": "In a household survey of 10 families, the ages of the heads of families were 32, 32, 36, 48, 34, 46, 35, 44, 36 and 32 years. The mode of this series is:",
+  "options": {
+   "A": "32",
+   "B": "34",
+   "C": "36",
+   "D": "44",
+   "E": "46"
+  },
+  "answer": "A",
+  "explanation": "The mode is the most frequently occurring value. Here 32 occurs three times, while 36 occurs only twice.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00727"
+  ],
+  "stem": "Birth weights of infants born at 36 weeks of gestation are approximately normally distributed, with a mean of 2500 grams. Roughly 95% of such infants weigh between 1900 and 3100 grams at birth. If a sample of 225 infants is studied, the standard error of the mean would be:",
+  "options": {
+   "A": "10",
+   "B": "20",
+   "C": "30",
+   "D": "40",
+   "E": "50"
+  },
+  "answer": "B",
+  "explanation": "The 95% range is the mean plus or minus 2 SD, so 2 SD = 600 g and SD = 300 g. Standard error = SD / square root of n = 300 / 15 = 20 g.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00713"
+  ],
+  "stem": "The mean haemoglobin level of 100 women in a population sample is 12 g/dL with a standard deviation of 2. The 95% confidence interval for the population mean would be:",
+  "options": {
+   "A": "10.4-11.6",
+   "B": "11.6-12.4",
+   "C": "12.4-13.6",
+   "D": "13.6-14.4",
+   "E": "14.4-15.6"
+  },
+  "answer": "B",
+  "explanation": "Standard error = SD / square root of n = 2 / 10 = 0.2. The 95% confidence interval = mean plus or minus 2 SE = 12 plus or minus 0.4, which is 11.6 to 12.4 g/dL. Use the standard error, not the SD, when estimating the population mean.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00734",
+   "C26-C00709"
+  ],
+  "stem": "In a descriptive study the mean is 200 and the standard error is 5. The 95% confidence limits would be:",
+  "options": {
+   "A": "180 to 200",
+   "B": "190 to 200",
+   "C": "180 to 210",
+   "D": "200 to 220",
+   "E": "190 to 210"
+  },
+  "answer": "E",
+  "explanation": "The 95% confidence limits are the mean plus or minus 2 standard errors (exactly 1.96): 200 plus or minus 10 gives 190 to 210.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00718"
+  ],
+  "stem": "A researcher set the level of significance at a p value of 0.05. The calculated p value was 0.01, and the null hypothesis was rejected. The result shows:",
+  "options": {
+   "A": "The null hypothesis was wrongly rejected",
+   "B": "A significant difference",
+   "C": "No difference",
+   "D": "The alternate hypothesis is wrong",
+   "E": "The sample size was small"
+  },
+  "answer": "B",
+  "explanation": "A p value of 0.01 is below the cut-off of 0.05, so a difference this large is unlikely to be due to chance alone. The null hypothesis is correctly rejected and the difference is statistically significant.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00723"
+  ],
+  "stem": "The formula for the chi-square value is:",
+  "options": {
+   "A": "(O - E) / E",
+   "B": "(O - E) / E^2",
+   "C": "(O - E)^2 / N",
+   "D": "Sum of (O - E)^2 / E",
+   "E": "(O - E)^2 / E"
+  },
+  "answer": "D",
+  "explanation": "Chi-square is the sum, over all cells of the table, of (observed - expected) squared divided by expected. The expression without the summation gives the contribution of one cell only.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01043"
+  ],
+  "stem": "In research data analysis, the software name SPSS originally stands for:",
+  "options": {
+   "A": "Statistical Package for the Social Sciences",
+   "B": "Statistical Program for Sample Surveys",
+   "C": "Standard Package for Statistical Studies",
+   "D": "Scientific Program for Social Statistics",
+   "E": "Systematic Processing of Survey Statistics"
+  },
+  "answer": "A",
+  "explanation": "SPSS is the Statistical Package for the Social Sciences, a computer program widely used for entering and analysing research data.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01050",
+   "C26-C01093",
+   "C26-C01325"
+  ],
+  "stem": "Research objectives should be SMART. The letter S in SMART stands for:",
+  "options": {
+   "A": "Scientific",
+   "B": "Specific",
+   "C": "Sustainable",
+   "D": "Structured",
+   "E": "Systematic"
+  },
+  "answer": "B",
+  "explanation": "SMART objectives are Specific, Measurable, Achievable, Relevant (or Realistic) and Time-bound. Specific means the objective states clearly what is to be done, in whom and where.",
+  "key_note": "Fifth option written by reviewer.",
+  "figure": "",
+  "years": [
+   "2024"
   ]
  }
 ]

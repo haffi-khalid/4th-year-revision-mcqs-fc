@@ -142,6 +142,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -162,6 +163,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -328,8 +330,7 @@
   "years": [
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -389,6 +390,8 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2024",
    "Class file 2025"
   ]
  },
@@ -409,6 +412,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
   ]
  },
@@ -489,6 +493,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "Class file 2025"
   ]
  },
@@ -550,6 +555,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "Class file 2025"
   ]
  },
@@ -590,6 +596,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "Class file 2025"
   ]
  },
@@ -613,9 +620,9 @@
   "figure": "",
   "years": [
    "2021",
+   "2022",
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -660,9 +667,9 @@
   "figure": "",
   "years": [
    "2022",
+   "2024",
    "2025",
-   "2026",
-   "Year not shown"
+   "2026"
   ]
  },
  {
@@ -703,6 +710,7 @@
   "key_note": "Stem clarified by reviewer: without the word random, proportionate stratified sampling would also fit.",
   "figure": "",
   "years": [
+   "2021",
    "Class file 2025"
   ]
  },
@@ -723,7 +731,8 @@
   "key_note": "Stem clarified and option E added by reviewer: if a random sample were drawn from every lane, it would be stratified sampling.",
   "figure": "",
   "years": [
-   "2021"
+   "2021",
+   "2024"
   ]
  },
  {
@@ -786,7 +795,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -807,8 +816,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2025",
-   "Year not shown"
+   "2024",
+   "2025"
   ]
  },
  {
@@ -830,8 +839,7 @@
   "figure": "",
   "years": [
    "2024",
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -893,6 +901,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
   ]
  },
@@ -913,7 +922,407 @@
   "key_note": "Option E written by reviewer; the source had four options.",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01181"
+  ],
+  "stem": "The active search for unrecognized disease or defect in apparently healthy people by means of rapidly applied tests or procedures is:",
+  "options": {
+   "A": "Case finding",
+   "B": "Active surveillance",
+   "C": "Screening",
+   "D": "Monitoring",
+   "E": "Passive surveillance"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "This is the standard definition of screening. The key words are unrecognized disease, apparently healthy people and rapidly applied tests.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00693"
+  ],
+  "stem": "Workers of a lead foundry are tested for coproporphyrin in the urine. This type of screening is:",
+  "options": {
+   "A": "Multiphasic",
+   "B": "Targeted",
+   "C": "Research",
+   "D": "Mass",
+   "E": "Opportunistic"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Testing a group selected because of its special exposure is targeted (high risk or selective) screening. Mass screening covers a whole population regardless of risk.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00692"
+  ],
+  "stem": "A woman with antepartum bleeding is to be transfused. Her blood is sent for grouping and hepatitis B screening, and she is found to be hepatitis B positive. This type of screening is:",
+  "options": {
+   "A": "Multiphasic",
+   "B": "Targeted",
+   "C": "Research",
+   "D": "Mass",
+   "E": "Opportunistic"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Opportunistic screening is testing offered when a person comes into contact with health services for some other reason. She came for bleeding, and hepatitis B was picked up by chance.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00697"
+  ],
+  "stem": "Accuracy of a screening test will depend upon its:",
+  "options": {
+   "A": "Validity",
+   "B": "Systematic error",
+   "C": "Reliability",
+   "D": "Random error",
+   "E": "Precision"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Validity means accuracy: how well the test separates those with the disease from those without it, measured by sensitivity and specificity. Reliability and precision only mean that repeated results agree, and they can agree on a wrong value.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01055"
+  ],
+  "stem": "A screening test has a specificity of 95%. This means that:",
+  "options": {
+   "A": "95% of people without the disease will test negative",
+   "B": "95% of people with the disease will test positive",
+   "C": "95% of people who test positive have the disease",
+   "D": "95% of people who test negative do not have the disease",
+   "E": "5% of people with the disease will test negative"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Specificity is the percentage of non-diseased people correctly identified as negative (true negatives). The remaining 5% of non-diseased people will be false positives.",
+  "key_note": "Options written by reviewer; not in the source paper.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00699"
+  ],
+  "stem": "In a screening test the values of healthy and diseased people overlap, and a cut-off point is chosen above which the test is called abnormal. Healthy people whose values lie above the cut-off point are:",
+  "options": {
+   "A": "False positives",
+   "B": "True positives",
+   "C": "False negatives",
+   "D": "True negatives",
+   "E": "Skewed distribution"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Healthy people with an abnormal result are wrongly labelled as diseased, so they are false positives. Diseased people falling below the cut-off are the false negatives.",
+  "key_note": "The source question depended on a graph that was not printed; reworded by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00695"
+  ],
+  "stem": "A screening test for depression was evaluated in 100 people against a psychiatrist's diagnosis. Test positive: 12 had depression and 18 did not. Test negative: 28 had depression and 42 did not. What is the sensitivity of the test?",
+  "options": {
+   "A": "30%",
+   "B": "40%",
+   "C": "54%",
+   "D": "60%",
+   "E": "70%"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Sensitivity = true positives / all diseased = 12 / (12 + 28) = 12 / 40 = 30%.",
+  "key_note": "The 2 x 2 table of the source paper was written into the stem by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00695#S2"
+  ],
+  "stem": "A screening test for depression was evaluated in 100 people against a psychiatrist's diagnosis. Test positive: 12 had depression and 18 did not. Test negative: 28 had depression and 42 did not. What is the specificity of the test?",
+  "options": {
+   "A": "30%",
+   "B": "40%",
+   "C": "54%",
+   "D": "60%",
+   "E": "70%"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Specificity = true negatives / all non-diseased = 42 / (18 + 42) = 42 / 60 = 70%.",
+  "key_note": "The 2 x 2 table of the source paper was written into the stem by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00695#S3"
+  ],
+  "stem": "A screening test for depression was evaluated in 100 people against a psychiatrist's diagnosis. Test positive: 12 had depression and 18 did not. Test negative: 28 had depression and 42 did not. What is the positive predictive value of the test?",
+  "options": {
+   "A": "30%",
+   "B": "40%",
+   "C": "54%",
+   "D": "60%",
+   "E": "70%"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Positive predictive value = true positives / all test positives = 12 / (12 + 18) = 12 / 30 = 40%.",
+  "key_note": "The 2 x 2 table of the source paper was written into the stem by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00695#S4"
+  ],
+  "stem": "A screening test for depression was evaluated in 100 people against a psychiatrist's diagnosis. Test positive: 12 had depression and 18 did not. Test negative: 28 had depression and 42 did not. What is the negative predictive value of the test?",
+  "options": {
+   "A": "30%",
+   "B": "40%",
+   "C": "54%",
+   "D": "60%",
+   "E": "70%"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Negative predictive value = true negatives / all test negatives = 42 / (28 + 42) = 42 / 70 = 60%.",
+  "key_note": "The 2 x 2 table of the source paper was written into the stem by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00695#S5"
+  ],
+  "stem": "A screening test for depression was evaluated in 100 people against a psychiatrist's diagnosis. Test positive: 12 had depression and 18 did not. Test negative: 28 had depression and 42 did not. What is the false positive rate of the test?",
+  "options": {
+   "A": "30%",
+   "B": "40%",
+   "C": "54%",
+   "D": "60%",
+   "E": "70%"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "False positive rate = false positives / all non-diseased = 18 / 60 = 30%. It equals 100% minus the specificity.",
+  "key_note": "The 2 x 2 table of the source paper was written into the stem by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00695#S6"
+  ],
+  "stem": "A screening test for depression was evaluated in 100 people against a psychiatrist's diagnosis. Test positive: 12 had depression and 18 did not. Test negative: 28 had depression and 42 did not. What is the false negative rate of the test?",
+  "options": {
+   "A": "30%",
+   "B": "40%",
+   "C": "54%",
+   "D": "60%",
+   "E": "70%"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "False negative rate = false negatives / all diseased = 28 / 40 = 70%. It equals 100% minus the sensitivity.",
+  "key_note": "The 2 x 2 table of the source paper was written into the stem by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00695#S7"
+  ],
+  "stem": "A screening test for depression was evaluated in 100 people against a psychiatrist's diagnosis. Test positive: 12 had depression and 18 did not. Test negative: 28 had depression and 42 did not. What is the accuracy of the test?",
+  "options": {
+   "A": "30%",
+   "B": "40%",
+   "C": "54%",
+   "D": "60%",
+   "E": "70%"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Accuracy = (true positives + true negatives) / total tested = (12 + 42) / 100 = 54%.",
+  "key_note": "The 2 x 2 table of the source paper was written into the stem by reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00700"
+  ],
+  "stem": "A screening test for diabetes in 1000 people gave these results: 400 true positives, 50 false positives, 50 false negatives and 500 true negatives. What is the positive predictive value of this test?",
+  "options": {
+   "A": "70%",
+   "B": "88%",
+   "C": "68%",
+   "D": "48%",
+   "E": "90%"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Positive predictive value = true positives / all test positives = 400 / (400 + 50) = 88.9%, so 88% is the matching option.",
+  "key_note": "The source table had no row or column labels, so the cells were labelled by reviewer; the exact value is 88.9%.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00702"
+  ],
+  "stem": "A screening test is positive in the majority of cases, but false positives are much more numerous than true positives. This indicates:",
+  "options": {
+   "A": "Low positive predictive value",
+   "B": "Low negative predictive value",
+   "C": "Low accuracy",
+   "D": "High validity",
+   "E": "High specificity"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Positive predictive value is true positives out of all positives. If most positives are false, a positive result seldom means disease, so the positive predictive value is low.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00705"
+  ],
+  "stem": "If the positive predictive value of a test is high, it indicates:",
+  "options": {
+   "A": "Low prevalence",
+   "B": "Low negative predictive value",
+   "C": "Low sensitivity",
+   "D": "High specificity",
+   "E": "Low accuracy"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "High specificity means few false positives, so most positive results are true and the positive predictive value is high. Low prevalence does the opposite and lowers it.",
+  "key_note": "Answered by reviewer; no key in the source paper.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00703"
+  ],
+  "stem": "For a given sensitivity and specificity, the positive predictive value will be higher if the disease under consideration has:",
+  "options": {
+   "A": "High prevalence",
+   "B": "Short carrier state",
+   "C": "High incidence",
+   "D": "Short duration",
+   "E": "High fatality"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "With sensitivity and specificity fixed, predictive value depends on prevalence: the commoner the disease, the more of the positive results are true. Short duration or high fatality would lower the prevalence.",
+  "key_note": "Answered by reviewer; no key in the source paper.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00704"
+  ],
+  "stem": "When we move from one population to another to screen for a given disease with the same test, we expect a change in:",
+  "options": {
+   "A": "Sensitivity",
+   "B": "Specificity",
+   "C": "Validity",
+   "D": "Accuracy",
+   "E": "Predictive value"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Sensitivity and specificity (validity) are properties of the test itself and are taken as constant. Predictive values change with the prevalence of the disease in the population screened.",
+  "key_note": "Answered by reviewer; no key in the source paper.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00691"
+  ],
+  "stem": "The yield of a screening programme using a field test increased over 3 years although the sensitivity and specificity of the test remained the same. This suggests an increase in:",
+  "options": {
+   "A": "Validity",
+   "B": "Accuracy",
+   "C": "Prevalence",
+   "D": "Incidence",
+   "E": "Reliability"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Yield is the amount of previously unrecognized disease found by screening. It depends on the sensitivity of the test and the prevalence of the disease, so if the test is unchanged the prevalence must have risen.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
   ]
  }
 ]

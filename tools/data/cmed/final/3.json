@@ -17,7 +17,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -38,6 +38,7 @@
   "key_note": "One paper also had a tick on D (Endemic) beside the handwritten A; correct is A: high, constant occurrence in all age groups is hyperendemic.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -81,6 +82,7 @@
   "key_note": "One paper had D (Epidemic) in bold as well as A highlighted; correct is A: an outbreak in animals is an epizootic.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026",
    "Class file 2025"
@@ -105,7 +107,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -169,6 +171,7 @@
   "key_note": "One copy had C (Overt illness) in bold as well as A highlighted; correct is A: dormant infection with no shedding is latent infection.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -259,10 +262,10 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2022",
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -327,9 +330,9 @@
   "key_note": "One paper ticked B (Generation time); correct is C: invasion to first sign or symptom is the incubation period.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
-   "2026",
-   "Year not shown"
+   "2026"
   ]
  },
  {
@@ -350,6 +353,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -372,6 +376,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -393,6 +398,7 @@
   "key_note": "One paper marked D (Infection rate) in bold; correct is C: this is the definition of secondary attack rate.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -459,6 +465,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -504,8 +511,7 @@
   "figure": "",
   "years": [
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -571,6 +577,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -614,8 +621,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2025",
-   "Year not shown"
+   "2024",
+   "2025"
   ]
  },
  {
@@ -658,6 +665,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -683,10 +691,11 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2022",
+   "2023",
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -707,6 +716,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -771,6 +781,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -793,6 +804,7 @@
   "key_note": "The paper key ticked C (Experimental); correct is B: Excel's own MCQ key gives analytical for testing aetiological hypotheses.",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -815,9 +827,9 @@
   "key_note": "One copy was not marked; all marked copies give case control study.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
-   "2026",
-   "Year not shown"
+   "2026"
   ]
  },
  {
@@ -844,8 +856,7 @@
   "years": [
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -866,6 +877,7 @@
   "key_note": "One paper marked A (Cross-sectional study) in bold; correct is D: following people over time (cohort, longitudinal) shows natural history, a one-time survey cannot.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -888,6 +900,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -951,7 +964,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -969,11 +982,10 @@
   "answer": "B",
   "answer_text": "",
   "explanation": "Starting from people with the disease and enquiring backwards about past exposure proceeds from effect to cause, which is the case control approach; Excel's own MCQ key gives case control study for this question.",
-  "key_note": "",
+  "key_note": "Another paper keys case series, because no control group is described; the book keys case control study.",
   "figure": "",
   "years": [
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -996,9 +1008,11 @@
   "key_note": "Not marked in the source paper (only an unclear pen mark near E); answer by reviewer.",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
+   "2023",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1021,8 +1035,7 @@
   "figure": "",
   "years": [
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1085,7 +1098,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -1106,8 +1119,7 @@
   "key_note": "One copy had Case control in bold as well as Cohort highlighted; correct is cohort: the study starts with exposure and follows forward in time.",
   "figure": "",
   "years": [
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -1153,8 +1165,7 @@
   "figure": "",
   "years": [
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1175,6 +1186,9 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
+   "2024",
    "2025",
    "2026"
   ]
@@ -1221,6 +1235,7 @@
   "key_note": "One paper marked C (Odds ratio); correct is A: following exposed and unexposed groups forward is a cohort design, which gives relative risk.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -1285,6 +1300,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer. 1.2 is also close to no association, but 0.7 is the only value that shows no excess risk.",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -1306,6 +1322,7 @@
   "key_note": "Flawed question: with only cases and no comparison group a true relative risk cannot be calculated; the paper key 8/2 is kept as the expected exam answer.",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -1332,8 +1349,7 @@
   "years": [
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1377,11 +1393,11 @@
   "key_note": "One copy also had a circle on C (Classic cohort) beside the handwritten E; correct is E: an intervention was applied and its effect measured.",
   "figure": "",
   "years": [
+   "2021",
    "2022",
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1403,8 +1419,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1447,6 +1462,7 @@
   "key_note": "The paper key ticked C (Cohort); correct is D: deliberate intervention in experimental studies raises the most ethical problems.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -1491,6 +1507,7 @@
   "key_note": "One copy was not marked; the marked copy gives spurious association.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -1534,7 +1551,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -1557,10 +1574,12 @@
   "key_note": "One paper marked A (Double blinding) in bold; correct is C: matching controls confounding, blinding controls observer bias.",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
+   "2023",
    "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1603,9 +1622,10 @@
   "key_note": "The source stem called it an observational study, but randomization implies an experimental design; stem reworded so the paper key D fits.",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -1685,7 +1705,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -1705,6 +1725,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1745,8 +1766,10 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2021",
+   "2022",
+   "2023",
+   "Class file 2025"
   ]
  },
  {
@@ -1786,7 +1809,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1806,7 +1830,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -1846,7 +1870,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022",
+   "2024"
   ]
  },
  {
@@ -1866,6 +1892,7 @@
   "key_note": "Stem lightly reworded for clarity.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1906,7 +1933,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -1926,7 +1954,8 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -2026,7 +2055,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -2167,6 +2196,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -2269,6 +2299,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "Class file 2025"
   ]
  },
@@ -2329,7 +2360,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -2389,7 +2421,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -2469,6 +2502,7 @@
   "key_note": "One paper key marked B (Case-control study); correct is A because the whole population was examined once and prevalence compared.",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
   ]
  },
@@ -2489,7 +2523,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -2589,6 +2624,7 @@
   "key_note": "One source marked B (Relative risk); correct is A: the cross-product ratio is the odds ratio.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -2609,6 +2645,8 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
    "2025"
   ]
  },
@@ -2649,7 +2687,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -2669,6 +2708,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
   ]
  },
@@ -2749,7 +2789,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2022"
   ]
  },
  {
@@ -2769,8 +2809,9 @@
   "key_note": "One paper key marked Manipulation or intervention; correct is Randomisation, which the book calls the heart of a controlled trial.",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2022",
+   "2023",
+   "Class file 2025"
   ]
  },
  {
@@ -2790,6 +2831,7 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -2810,6 +2852,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
   ]
  },
@@ -2870,7 +2913,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -2951,6 +2995,8 @@
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
   "years": [
+   "2023",
+   "2024",
    "2025",
    "Class file 2025"
   ]
@@ -3013,6 +3059,8 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
+   "2024",
    "2025",
    "Class file 2025"
   ]
@@ -3056,6 +3104,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2023",
    "Class file 2025"
   ]
  },
@@ -3156,8 +3205,8 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2022",
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -3177,7 +3226,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -3261,6 +3310,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "Class file 2025"
   ]
  },
@@ -3366,6 +3416,9 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2023",
+   "2024",
    "Class file 2025"
   ]
  },
@@ -3406,6 +3459,922 @@
   "answer": "C",
   "explanation": "Virulence is the ability to cause severe disease or death, measured by case fatality. Pathogenicity is the ability to cause clinical disease at all, and infectivity is the ability to infect.",
   "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00124"
+  ],
+  "stem": "All of the following are features of a ratio EXCEPT:",
+  "options": {
+   "A": "It is a relation in size between two random quantities",
+   "B": "Both quantities are selected in the same time frame",
+   "C": "The numerator is not part of the denominator",
+   "D": "Both quantities are separate entities",
+   "E": "The numerator is part of the denominator"
+  },
+  "answer": "E",
+  "explanation": "In a ratio the two quantities are separate, so the numerator is not a component of the denominator (for example, doctor to population ratio). When the numerator is included in the denominator, the measure is a proportion.",
+  "key_note": "The start of the stem was not visible in the source; wording completed by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00608"
+  ],
+  "stem": "A researcher has to report the number of deaths due to diarrhoea, the total cases of measles, the total number of accidents and the total number of drug addicts. The best single title for all of this data is:",
+  "options": {
+   "A": "Mortality data",
+   "B": "Morbidity data",
+   "C": "Case fatality rate",
+   "D": "Addiction rate",
+   "E": "Health related data"
+  },
+  "answer": "E",
+  "explanation": "The list mixes deaths (mortality), disease (morbidity), accidents and a behaviour (addiction), so only the broad title \"health related data\" covers everything. No denominator is given, so none of it is a rate.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00609"
+  ],
+  "stem": "When the total number of deaths due to measles is expressed in relation to the total number of cases of measles, it is called the:",
+  "options": {
+   "A": "Cause specific death rate",
+   "B": "Incidence rate",
+   "C": "Prevalence rate",
+   "D": "Case fatality rate",
+   "E": "Proportional mortality rate"
+  },
+  "answer": "D",
+  "explanation": "Case fatality rate = deaths from a disease / total cases of that disease x 100. Cause specific death rate uses the mid-year population as denominator, and proportional mortality uses total deaths from all causes.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00521"
+  ],
+  "stem": "The emergence of a single case of polio in a country where polio has already been eradicated will be called:",
+  "options": {
+   "A": "Endemic",
+   "B": "Epidemic",
+   "C": "Pandemic",
+   "D": "Sporadic",
+   "E": "Holoendemic"
+  },
+  "answer": "B",
+  "explanation": "An epidemic means cases clearly in excess of normal expectancy. Where polio has been eradicated the expected number is zero, so even one case is an epidemic. Sporadic refers to scattered, infrequent cases of a disease that still occurs irregularly.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00505"
+  ],
+  "stem": "An agent with high infectivity but low pathogenicity typically leads to:",
+  "options": {
+   "A": "Endemic",
+   "B": "Carrier state",
+   "C": "Pandemic",
+   "D": "Clinical case",
+   "E": "Epidemic"
+  },
+  "answer": "B",
+  "explanation": "High infectivity means the agent easily enters and multiplies in hosts, while low pathogenicity means few of them develop clinical disease. The result is many symptomless infected people, that is, carriers.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00506"
+  ],
+  "stem": "Interruption in the chain of transmission of an infectious disease can best be achieved by establishing immunity in which group?",
+  "options": {
+   "A": "Community",
+   "B": "Cases",
+   "C": "Susceptible host",
+   "D": "Subclinical cases",
+   "E": "Herd"
+  },
+  "answer": "E",
+  "explanation": "When a large enough share of the group is immune (herd immunity), the agent meets too few susceptible people to keep spreading, so transmission stops and even the non-immune are protected. Immunising one susceptible host protects mainly that person.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00606"
+  ],
+  "stem": "While investigating an epidemic, an epidemiologist plots the cases by time of onset and gets a polymodal (many-peaked) curve. The most likely disease is:",
+  "options": {
+   "A": "Salmonellosis",
+   "B": "Staphylococcal food poisoning",
+   "C": "Measles",
+   "D": "Typhoid",
+   "E": "Hepatitis A"
+  },
+  "answer": "C",
+  "explanation": "Measles spreads from person to person, giving a propagated epidemic with successive peaks, about one incubation period apart, as each generation of cases infects the next. Food poisoning from a common source gives a single sharp peak.",
+  "key_note": "Hepatitis A and typhoid can also spread from person to person, but measles is the best answer because its successive waves of cases are the classic example.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00605",
+   "C26-C00604",
+   "C26-C00638"
+  ],
+  "stem": "A village has 100 children under five, with measles vaccine coverage of 60% in this age group (assume 100% vaccine efficacy). After one unvaccinated child returned from a visit outside with measles, 26 more children developed measles. The secondary attack rate of measles is about:",
+  "options": {
+   "A": "25%",
+   "B": "40%",
+   "C": "50%",
+   "D": "65%",
+   "E": "67%"
+  },
+  "answer": "E",
+  "explanation": "Susceptible children = 100 - 60 = 40. Excluding the primary case leaves 39, so the secondary attack rate = 26/39 x 100 = 66.7%. The tempting 65% comes from wrongly keeping the primary case in the denominator (26/40).",
+  "key_note": "The paper printed this option as 66%; 26/39 is 66.7%, so it was corrected to 67%.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00602",
+   "C26-C00603"
+  ],
+  "stem": "All persons in a village were examined in two surveys made 2 years apart, and new cases of pulmonary tuberculosis were counted. Households with a culture positive case at the first survey had 500 persons and 10 new cases; households without a culture positive case had 10,000 persons and 10 new cases. What is the incidence of new cases per 1000 person-years in households that HAD a culture positive case?",
+  "options": {
+   "A": "0.02",
+   "B": "0.01",
+   "C": "1.0",
+   "D": "10",
+   "E": "20"
+  },
+  "answer": "D",
+  "explanation": "Person-years = 500 persons x 2 years = 1000. Incidence = 10 new cases per 1000 person-years. The answer 20 is wrong because it ignores the 2 years of observation.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00598#S2",
+   "C26-C00599",
+   "C26-C00626#S2"
+  ],
+  "stem": "In a prospective study of oral contraceptive use and the later risk of endometrial cancer, 1000 women were followed for 5 years. Among users, 245 developed the cancer and 75 did not; among non-users, 50 developed it and 630 did not. What is the incidence (absolute risk) of endometrial cancer among women who did NOT use oral contraceptives?",
+  "options": {
+   "A": "630 / (50 + 630)",
+   "B": "75 / (245 + 75)",
+   "C": "50 / (50 + 630)",
+   "D": "245 / (245 + 75)",
+   "E": "Insufficient data"
+  },
+  "answer": "C",
+  "explanation": "Incidence in the non-exposed = non-exposed who developed disease / all non-exposed = c/(c + d) = 50/680, about 7.4%. A cohort study allows this because the whole non-exposed group is followed up.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00599#S2"
+  ],
+  "stem": "In a prospective study of oral contraceptive use and the later risk of endometrial cancer, 1000 women were followed for 5 years. Among users, 245 developed the cancer and 75 did not; among non-users, 50 developed it and 630 did not. What is the incidence rate of endometrial cancer in person-years among women who USED oral contraceptives?",
+  "options": {
+   "A": "630 / (680 x 5)",
+   "B": "75 / (320 x 5)",
+   "C": "50 / (630 x 5)",
+   "D": "75 / (320 + 5)",
+   "E": "245 / (320 x 5)"
+  },
+  "answer": "E",
+  "explanation": "Person-years = number of persons x years of observation = 320 users x 5 years = 1600. The rate is 245 new cases/1600 person-years, about 153 per 1000 person-years.",
+  "key_note": "The question assumes every woman was observed for the full 5 years; strictly, follow-up time stops when a woman develops the disease.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00615"
+  ],
+  "stem": "A researcher wants to study the time sequence between exposure and disease in order to support causation. Which study design should be preferred?",
+  "options": {
+   "A": "Longitudinal",
+   "B": "Cross-sectional",
+   "C": "Case report",
+   "D": "Case series report",
+   "E": "Quasi experimental"
+  },
+  "answer": "A",
+  "explanation": "Longitudinal (cohort) studies observe the same people over time, so they can show that the exposure came before the disease (temporal association). A cross-sectional study records exposure and disease at the same moment, so it cannot show which came first.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00373"
+  ],
+  "stem": "In a clinical trial, the researcher chose to put the wealthy people in one treatment group and the poor people in the other. This is most likely to introduce which type of bias?",
+  "options": {
+   "A": "Referral",
+   "B": "Confounding",
+   "C": "Classification",
+   "D": "Reporting",
+   "E": "Selection"
+  },
+  "answer": "E",
+  "explanation": "The groups differ from the start because the researcher chose who went where, which is selection bias: like is not compared with like. Random allocation prevents it. Wealth may then act as a confounder, but the error itself lies in how the groups were selected.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00268"
+  ],
+  "stem": "The presence of each of the following increases the likelihood that an association is causal EXCEPT:",
+  "options": {
+   "A": "Biological gradient",
+   "B": "Biological plausibility",
+   "C": "Coherence of association",
+   "D": "Spurious association",
+   "E": "Consistency of association"
+  },
+  "answer": "D",
+  "explanation": "Dose-response (biological gradient), plausibility, coherence and consistency are among the criteria for judging causation, along with temporality, strength and specificity. A spurious association is not real but produced by bias, so it argues against causation.",
+  "key_note": "Only four options in the source; the fifth (consistency of association) was written by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00610",
+   "C26-C00689",
+   "C26-C00877"
+  ],
+  "stem": "Japanese people have a higher rate of stomach cancer and a lower rate of colon cancer than people in the USA. However, third generation descendants of Japanese immigrants to the USA have rates of both cancers similar to those of the US population. This supports the effect of:",
+  "options": {
+   "A": "Environment",
+   "B": "Genetics",
+   "C": "Mutation",
+   "D": "Accidents",
+   "E": "Misinterpretation"
+  },
+  "answer": "A",
+  "explanation": "The descendants keep their genetic background but live in a new environment with a new diet and lifestyle. When their disease rates shift to those of the host country, environmental factors are responsible. If genetics were the main cause, the rates would stay like those in Japan.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00620"
+  ],
+  "stem": "A public health expert is required to estimate the magnitude of a health problem in a community. Which rate should he calculate?",
+  "options": {
+   "A": "Incidence",
+   "B": "Prevalence",
+   "C": "Case fatality",
+   "D": "Proportionate mortality",
+   "E": "Cause specific mortality"
+  },
+  "answer": "B",
+  "explanation": "Prevalence counts all current cases, old and new, so it shows the total load of a health problem and guides planning of beds, staff and services. Incidence counts only new cases and is more useful for studying causes and judging control measures.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00624"
+  ],
+  "stem": "The incidence of pollen allergy in a town is 10 new cases per 1000 population per month, and the mean duration of illness is 3 months. Assuming stable conditions, the prevalence of pollen allergy per 1000 population is:",
+  "options": {
+   "A": "10",
+   "B": "20",
+   "C": "30",
+   "D": "40",
+   "E": "50"
+  },
+  "answer": "C",
+  "explanation": "Prevalence = incidence x mean duration of disease (P = I x D) = 10 x 3 = 30 per 1000. Incidence and duration must be in the same unit of time.",
+  "key_note": "The source did not give the time unit of the incidence; \"per month\" was added by the reviewer so that the keyed answer of 30 is correct.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00640"
+  ],
+  "stem": "In a population of 1500 children under 5 years of age, 75 were already suffering from severe malnutrition at the start of the year. During the year, 75 new cases of severe malnutrition were registered. The incidence rate of severe malnutrition for that year is about:",
+  "options": {
+   "A": "50 / 1000",
+   "B": "53 / 1000",
+   "C": "55 / 1000",
+   "D": "60 / 1000",
+   "E": "63 / 1000"
+  },
+  "answer": "B",
+  "explanation": "Children who already have the condition are not at risk of becoming new cases, so they are removed from the denominator: 75 / (1500 - 75) x 1000 = 52.6, about 53 per 1000. Using all 1500 children gives the tempting but wrong figure of 50.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00690"
+  ],
+  "stem": "In a hospital, 10 patients were admitted with meningococcal meningitis during December. The total number of inpatients in that month was 800. What is the incidence rate of meningococcal meningitis among inpatients for December?",
+  "options": {
+   "A": "11.5 / 1000",
+   "B": "12.5 / 1000",
+   "C": "13.0 / 1000",
+   "D": "9.0 / 1000",
+   "E": "10.5 / 1000"
+  },
+  "answer": "B",
+  "explanation": "Incidence rate = new cases / population at risk x 1000 = 10 / 800 x 1000 = 12.5 per 1000 inpatients for the month.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00678"
+  ],
+  "stem": "In a group of 100 children, 28 are immunized against measles. Two of the children develop measles at the same time, and subsequently 14 more get measles. Assuming the efficacy of the vaccine to be 100%, what is the secondary attack rate?",
+  "options": {
+   "A": "5%",
+   "B": "10%",
+   "C": "20%",
+   "D": "21.5%",
+   "E": "19.4%"
+  },
+  "answer": "C",
+  "explanation": "Remove the 28 immune children and the 2 primary cases from the denominator: 100 - 28 - 2 = 70 susceptible contacts. Secondary attack rate = 14 / 70 x 100 = 20%. Forgetting to exclude the primary cases gives 19.4%.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00676"
+  ],
+  "stem": "In a cohort study of HIV status and the later risk of Pneumocystis pneumonia, 50 HIV-positive volunteers were followed for 6 months, 100 for 1 year, 100 for 3 years and 200 for 5 years. The number of person-years of observation in this study was:",
+  "options": {
+   "A": "9.5",
+   "B": "1425",
+   "C": "Unable to be determined for different periods",
+   "D": "Unable to be determined without a mortality rate",
+   "E": "Unable to be determined without an incidence rate"
+  },
+  "answer": "B",
+  "explanation": "Multiply the people in each group by their years of follow-up and add: (50 x 0.5) + (100 x 1) + (100 x 3) + (200 x 5) = 25 + 100 + 300 + 1000 = 1425 person-years. Person-time is used precisely because people are followed for different periods.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00641"
+  ],
+  "stem": "Every winter, hospital admissions for pneumonia rise. This year also, 358 children with pneumonia were admitted to a paediatric department between January and March. This increased frequency of respiratory infections during the winter months is an example of:",
+  "options": {
+   "A": "Epidemic trend",
+   "B": "Cyclical trend",
+   "C": "Seasonal trend",
+   "D": "Secular trend",
+   "E": "Pandemic trend"
+  },
+  "answer": "C",
+  "explanation": "A rise that returns in the same months every year is a seasonal trend. Cyclical trends repeat over a span of several years, and secular trends are slow changes over decades.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00661"
+  ],
+  "stem": "Increased numbers of malaria cases are reported in two separate periods of the year, August to October and March to April. Such an occurrence of malaria cases in time gives a distribution which is:",
+  "options": {
+   "A": "Unimodal",
+   "B": "Sporadic",
+   "C": "Bimodal",
+   "D": "Endemic",
+   "E": "Multimodal"
+  },
+  "answer": "C",
+  "explanation": "Two separate peaks in a frequency distribution make it bimodal. One peak is unimodal and more than two peaks are multimodal.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00901"
+  ],
+  "stem": "Shortly after a dormitory barbecue at a medical college, students returned to their rooms and 62 out of 74 of them developed acute vomiting and diarrhoea. This epidemic may be labelled as:",
+  "options": {
+   "A": "Point source",
+   "B": "Propagative",
+   "C": "Multiple exposure common source",
+   "D": "Slow epidemic",
+   "E": "Pandemic"
+  },
+  "answer": "A",
+  "explanation": "Everyone was exposed briefly and at the same time to one meal, so all cases appeared together within one incubation period. This is a point source (common source, single exposure) epidemic, and food poisoning is the classic example.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00687"
+  ],
+  "stem": "The incidence of gonorrhoea is continuously increasing in a particular locality. An investigator reveals that mostly sex workers are living in that area. This epidemic may be classified as:",
+  "options": {
+   "A": "Common source, single exposure",
+   "B": "Common source, continuous exposure",
+   "C": "Propagated epidemic",
+   "D": "Slow epidemic",
+   "E": "Modern epidemic"
+  },
+  "answer": "B",
+  "explanation": "The sex workers act as a common source to whom clients are exposed again and again over time, so cases keep rising without one explosive peak. This is the standard textbook example of a common source epidemic with continuous or repeated exposure.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00902"
+  ],
+  "stem": "Dr Saeed noticed slight itching between his fingers after returning home from a clinic. Within 2 days his wife had similar itching, as did his son one day later. He is diagnosed with scabies. This pattern of spread may be classified as:",
+  "options": {
+   "A": "Point source",
+   "B": "Indirect transmission",
+   "C": "Common source",
+   "D": "Serial transmission",
+   "E": "Vehicle borne transmission"
+  },
+  "answer": "D",
+  "explanation": "The infection passed from one person to the next by close contact, which is serial (person to person, propagated) transmission. In a common source or point source outbreak all the family members would have been exposed to the same source.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00688"
+  ],
+  "stem": "Descriptive epidemiology shows that Alzheimer disease becomes more common as a population ages, and that its incidence is low among Native Americans. The low incidence in Native Americans is an example of a variation in disease distribution by:",
+  "options": {
+   "A": "Genetic",
+   "B": "Geographic distribution",
+   "C": "Diet",
+   "D": "Health coverage",
+   "E": "Ethnicity"
+  },
+  "answer": "E",
+  "explanation": "Native Americans are an ethnic group, so a different rate in them is a variation by ethnicity, one of the \"person\" characteristics of descriptive epidemiology along with age and sex. The observation alone does not prove whether genes, diet or another factor is the reason.",
+  "key_note": "Not marked in the source paper; answer by reviewer. The wording was clarified because the original was ambiguous.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00682"
+  ],
+  "stem": "Japan has a higher rate of stomach carcinoma and a lower rate of colon carcinoma than the United States. Which study would you suggest to support an environmental effect on the incidence of these cancers?",
+  "options": {
+   "A": "Migrant studies",
+   "B": "Case control study",
+   "C": "Incidence study",
+   "D": "Case reports",
+   "E": "Mortality survey"
+  },
+  "answer": "A",
+  "explanation": "Migrant studies compare people who moved with their relatives who stayed at home and with the host population. If the migrants' rates shift towards those of the new country, environment is responsible, because their genes have not changed.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00878"
+  ],
+  "stem": "Japan has a low incidence of prostate cancer compared with the United States. Suppose the incidence of prostate carcinoma in Japanese people did not change after they migrated to the United States. This would support a:",
+  "options": {
+   "A": "Nutritional effect",
+   "B": "Environmental effect",
+   "C": "Genetic effect",
+   "D": "Metabolic effect",
+   "E": "Occupational effect"
+  },
+  "answer": "C",
+  "explanation": "If rates stay the same as in the home country despite a new environment, the cause is most likely genetic. If the rates had moved towards those of the host country, environment would be responsible.",
+  "key_note": "One option was printed twice in the source paper; the repeat was replaced by the reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00628"
+  ],
+  "stem": "A 39-year-old man with mild sore throat, fever, malaise and headache is treated with penicillin for presumed streptococcal infection. He returns after a week with hypotension, fever, rash and abdominal pain, and responds well to chloramphenicol after a diagnosis of Rocky Mountain spotted fever is made. The publication of this account would be an example of a:",
+  "options": {
+   "A": "Case series report",
+   "B": "Case control study",
+   "C": "Clinical trial",
+   "D": "Cohort study",
+   "E": "Case report"
+  },
+  "answer": "E",
+  "explanation": "A detailed description of the illness, diagnosis and treatment of a single patient is a case report. A case series describes a group of patients with the same condition; neither has a comparison group.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00683"
+  ],
+  "stem": "To show the importance of hypertension control in a health service, a researcher wants to find the prevalence of hypertension in the community. He chooses a cohort study. For assessing prevalence, this design is:",
+  "options": {
+   "A": "Inappropriate",
+   "B": "Suitable",
+   "C": "Quick",
+   "D": "Feasible",
+   "E": "Good for rare diseases"
+  },
+  "answer": "A",
+  "explanation": "A cohort study starts with people free of the disease and follows them to measure incidence. Prevalence is measured by a cross-sectional study, which counts existing cases at one point in time.",
+  "key_note": "The option \"Expensive\" was also true of a cohort study, so the reviewer replaced it to leave one best answer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00630"
+  ],
+  "stem": "A total of 10,000 war veterans are studied. Combat records show that half had been in areas where a herbicide (Agent Orange) was used and half in areas where it was not used. All are asked to give a history of cancer since discharge. This study is a:",
+  "options": {
+   "A": "Case series report",
+   "B": "Case control study",
+   "C": "Clinical trial",
+   "D": "Cohort study",
+   "E": "Case report"
+  },
+  "answer": "D",
+  "explanation": "The groups are chosen by exposure and then compared for the outcome (cancer), which makes it a cohort study, here a retrospective one. A case control study would start with people who have cancer and people who do not.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00644",
+   "C26-C00677"
+  ],
+  "stem": "An epidemiologist selects 5000 people, some with hyperlipidaemia and some with a normal lipid profile. He keeps track of all the participants to observe who develops a stroke, to confirm that hyperlipidaemia increases the risk of stroke. This study is a:",
+  "options": {
+   "A": "Retrospective cohort study",
+   "B": "Retrospective study",
+   "C": "Prospective study",
+   "D": "Cross-sectional study",
+   "E": "Case series"
+  },
+  "answer": "C",
+  "explanation": "Exposure is recorded now and the participants are followed forward in time until the outcome appears, so it is a prospective (cohort) study. In a retrospective cohort both exposure and outcome have already occurred and are taken from past records.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00680"
+  ],
+  "stem": "A total of 300 newly diagnosed patients with laryngeal cancer are allocated to treatment with either surgical excision alone or surgical excision plus radiation. What is the study design?",
+  "options": {
+   "A": "Case series report",
+   "B": "Case control study",
+   "C": "Clinical trial",
+   "D": "Cohort study",
+   "E": "Case report"
+  },
+  "answer": "C",
+  "explanation": "The investigator himself allocates the treatment and compares the results, so this is an experimental study, a clinical trial. In cohort and case control studies the investigator only observes and does not assign the exposure.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00626",
+   "C26-C00598"
+  ],
+  "stem": "In a cohort study of exogenous estrogen use and the later risk of breast cancer, 1000 premenopausal women were followed for 8 years. Of 500 women who received estrogen, 300 developed breast cancer. Of 500 women who did not receive estrogen, 100 developed breast cancer. The absolute risk (incidence) of breast cancer among women receiving estrogen is:",
+  "options": {
+   "A": "0.2",
+   "B": "0.3",
+   "C": "0.4",
+   "D": "0.6",
+   "E": "0.8"
+  },
+  "answer": "D",
+  "explanation": "Absolute risk in the exposed = a / (a + b) = 300 / (300 + 200) = 0.6. Dividing by all 1000 women gives 0.3, which is wrong because only the exposed women belong in the denominator.",
+  "key_note": "The source table was written into the question by the reviewer. One version had table figures that did not match its keyed answer, so the correct table was used.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00679"
+  ],
+  "stem": "In a study, 30 diseased and 20 non-diseased people had been exposed to a factor, while 20 diseased and 30 non-diseased people had not been exposed. What is the odds ratio?",
+  "options": {
+   "A": "0.44",
+   "B": "1.5",
+   "C": "0.8",
+   "D": "2.25",
+   "E": "2.00"
+  },
+  "answer": "D",
+  "explanation": "Odds ratio = ad / bc = (30 x 30) / (20 x 20) = 900 / 400 = 2.25. The value 0.44 comes from turning the ratio upside down, and 1.5 is the ratio of the two risks (0.6 / 0.4), not of the odds.",
+  "key_note": "The source table was written into the question by the reviewer.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00627",
+   "C26-C00617",
+   "C26-C01154"
+  ],
+  "stem": "The proportion of a disease in the exposed that would be eliminated if the risk factor were removed, for example the proportion of lung cancer in smokers that would be prevented by stopping smoking, is given by the:",
+  "options": {
+   "A": "Relative risk",
+   "B": "Absolute risk",
+   "C": "Attributable fraction",
+   "D": "Odds ratio",
+   "E": "Exposure rate"
+  },
+  "answer": "C",
+  "explanation": "Attributable fraction = (incidence in exposed - incidence in non-exposed) / incidence in exposed x 100, so it is a proportion. Attributable risk is the plain difference between the two incidences and gives the amount of disease, not the proportion.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00632"
+  ],
+  "stem": "Highway patrol statistics revealed that more accidents occurred to blue cars than to cars of any other colour. The inference that a person driving a blue car is at higher risk of an accident than a person driving a car of another colour is:",
+  "options": {
+   "A": "Correct",
+   "B": "Incorrect, because the comparison is not based on rates",
+   "C": "Incorrect, because no control or comparison group is used",
+   "D": "Incorrect, because no test of statistical significance has been made",
+   "E": "Incorrect, because prevalence is used instead of incidence"
+  },
+  "answer": "B",
+  "explanation": "Counts alone cannot show risk. There may simply be more blue cars on the road, so accidents must be divided by the number of cars of each colour (a rate) before comparing. A comparison group, cars of other colours, is already present.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00898"
+  ],
+  "stem": "If the association between two variables reported by one researcher is replicated by other researchers in different settings, the association has:",
+  "options": {
+   "A": "Specificity",
+   "B": "Consistency",
+   "C": "Coherence",
+   "D": "Temporal sequence",
+   "E": "Biological plausibility"
+  },
+  "answer": "B",
+  "explanation": "Consistency means the same result is found again by different workers, in different places and with different study designs. For smoking and lung cancer, many retrospective and prospective studies agree.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00899"
+  ],
+  "stem": "Smoking causes many diseases other than lung cancer. When judging whether the association between smoking and lung cancer is causal, which characteristic does this weaken?",
+  "options": {
+   "A": "Specificity",
+   "B": "Strength of association",
+   "C": "Coherence",
+   "D": "Consistency",
+   "E": "Temporal sequence"
+  },
+  "answer": "A",
+  "explanation": "Specificity means a one-to-one relation between one cause and one effect. Smoking causes many diseases, so it lacks specificity, but this does not disprove causation because the other criteria are met.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00897"
+  ],
+  "stem": "A researcher claims that a particular food causes skin cancer, but no known mechanism can explain how. The association is likely to be rejected as causal for not having:",
+  "options": {
+   "A": "Specificity",
+   "B": "Consistency",
+   "C": "Coherence",
+   "D": "Strength of association",
+   "E": "Biological plausibility"
+  },
+  "answer": "E",
+  "explanation": "Biological plausibility means the link makes sense in the light of known biology. Ultraviolet light causing skin cancer is plausible, while a food with no known mechanism is not.",
+  "key_note": "The phrase about no known mechanism was added by the reviewer to make the question clear.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01186"
+  ],
+  "stem": "Man is the obligate host of which of the following diseases?",
+  "options": {
+   "A": "Rabies",
+   "B": "Typhoid",
+   "C": "Plague",
+   "D": "Brucellosis",
+   "E": "Malaria"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "An obligate host is the only host of an agent; the standard textbook examples are man in measles and typhoid fever. Rabies, plague and brucellosis are zoonoses with animal hosts, and the malaria parasite also needs the Anopheles mosquito.",
+  "key_note": "The paper also listed diphtheria and hepatitis B. Man is essentially the only host of those too, so they were replaced to leave one correct answer; typhoid is the textbook example.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01054",
+   "C26-C01140"
+  ],
+  "stem": "An inanimate object, such as a towel, bedding or a spoon, that is soiled with infective material and can spread infection is called a:",
+  "options": {
+   "A": "Fomite",
+   "B": "Vector",
+   "C": "Host",
+   "D": "Carrier",
+   "E": "Reservoir"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Fomites are inanimate articles (linen, towels, books, utensils) contaminated by infective discharges, and they spread infection indirectly. A vector is a living carrier such as an insect.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Stem completed and some options written by reviewer.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01059"
+  ],
+  "stem": "During the investigation of an epidemic, the correct order of the following steps is:",
+  "options": {
+   "A": "Hypothesis testing, search for cases, data analysis, report writing",
+   "B": "Data analysis, search for cases, report writing, hypothesis testing",
+   "C": "Search for cases, hypothesis testing, report writing, data analysis",
+   "D": "Search for cases, data analysis, hypothesis testing, report writing",
+   "E": "Data analysis, hypothesis testing, search for cases, report writing"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "After verifying the diagnosis and confirming the epidemic, cases are searched for and recorded, the data are analysed by time, place and person, a hypothesis is formulated and tested, and the report is written last.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Options written by reviewer.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01161"
+  ],
+  "stem": "Regular intake of junk food is found to precede the development of coronary heart disease. Which of Hill's criteria of causal association does this satisfy?",
+  "options": {
+   "A": "Strength of association",
+   "B": "Specificity of association",
+   "C": "Consistency of association",
+   "D": "Biological plausibility",
+   "E": "Temporal association"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Temporal association means that exposure to the suspected cause comes before the onset of the disease, which is essential for any causal relationship. Consistency means that the same result is found in different studies and settings.",
+  "key_note": "Options written by reviewer; not in the source paper.",
   "figure": "",
   "years": [
    "2024"

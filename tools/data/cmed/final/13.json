@@ -80,6 +80,7 @@
   "key_note": "Paper keys disagreed (one ticked B, Noise; one marked A); correct is A: heat is the commonest physical hazard in industry per Park.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -146,9 +147,9 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -257,6 +258,7 @@
   "key_note": "Paper key B kept; the reference book does not give a fixed interval for dichromate workers, so learn that frequency depends on the hazard.",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -299,6 +301,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -468,6 +471,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "Class file 2025"
   ]
  },
@@ -531,6 +535,7 @@
   "key_note": "Pen marks on some papers circled A or C; correct is E: 0.5 to 3 microns is the most dangerous size range.",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "2025",
    "Class file 2025"
@@ -598,6 +603,7 @@
   "key_note": "One paper mark circled E (Pneumoconiosis); correct is D: silicosis is the specific disease, pneumoconiosis is only the umbrella term.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -621,10 +627,11 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
+   "2024",
    "2025",
    "2026",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -648,6 +655,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
    "2025",
    "Class file 2025"
@@ -740,8 +748,7 @@
   "years": [
    "2024",
    "2025",
-   "2026",
-   "Year not shown"
+   "2026"
   ]
  },
  {
@@ -765,8 +772,7 @@
   "figure": "",
   "years": [
    "2024",
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -793,8 +799,7 @@
   "years": [
    "2024",
    "2025",
-   "2026",
-   "Year not shown"
+   "2026"
   ]
  },
  {
@@ -817,8 +822,7 @@
   "figure": "",
   "years": [
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -862,9 +866,9 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2024",
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -906,6 +910,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2021",
    "2025"
   ]
  },
@@ -927,8 +932,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "2024",
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -1014,8 +1018,7 @@
   "figure": "",
   "years": [
    "2024",
-   "2025",
-   "Year not shown"
+   "2025"
   ]
  },
  {
@@ -1057,6 +1060,7 @@
   "key_note": "Paper keys disagreed (one ticked A, blood lead; one marked C); C is kept as the textbook screening test, while blood lead confirms exposure.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -1290,8 +1294,8 @@
   "key_note": "Paper keys disagreed (one marked A, lung cancer; one marked C); C is kept as per the reference book, though lung cancer leads in occupational cancer deaths.",
   "figure": "",
   "years": [
-   "2026",
-   "Year not shown"
+   "2024",
+   "2026"
   ]
  },
  {
@@ -1459,6 +1463,7 @@
   "key_note": "Options written by reviewer; not in the source paper.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1565,6 +1570,216 @@
   "figure": "",
   "years": [
    "Class file 2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00514"
+  ],
+  "stem": "In industrial settings, hand-arm vibration syndrome is categorised as being due to a:",
+  "options": {
+   "A": "Physical hazard",
+   "B": "Biological hazard",
+   "C": "Chemical hazard",
+   "D": "Mechanical hazard",
+   "E": "Psychological hazard"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Vibration is a physical agent, like heat, cold, light, noise, pressure and radiation. Prolonged use of vibrating tools such as drills causes spasm of the finger vessels (white fingers). Mechanical hazards are those that cause injuries and accidents, such as unguarded machinery.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00517"
+  ],
+  "stem": "The most common occupational health risk for health care professionals among the following is:",
+  "options": {
+   "A": "Hepatitis B",
+   "B": "Malaria",
+   "C": "AIDS",
+   "D": "Tuberculosis",
+   "E": "Hepatitis C"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Hepatitis B is highly infectious through needle-stick injuries: the risk of transmission to a non-immune worker is up to about 30%, compared with about 3% or less for hepatitis C and 0.3% for HIV. All health care workers should therefore be vaccinated against it.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00591"
+  ],
+  "stem": "A person working in a compressed air chamber presents with cough, dyspnoea and joint pains. This clinical presentation is suggestive of:",
+  "options": {
+   "A": "Pulmonary oedema",
+   "B": "Fat embolism",
+   "C": "Air embolism",
+   "D": "Rupture of spleen",
+   "E": "Myocardial infarction"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "High pressure work carries the risk of air embolism and caisson disease. On rapid decompression, dissolved nitrogen comes out as gas bubbles, which cause joint pains (bends) and cough with dyspnoea (chokes). Fat embolism follows long bone fractures.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00595"
+  ],
+  "stem": "A 50 year old industrial worker presents with whistling and buzzing in the ears and deafness. He has been working 8 hours a day with exposure to noise of 90 dB at 2000 Hz. What is the most likely cause of his condition?",
+  "options": {
+   "A": "Age",
+   "B": "Stress",
+   "C": "Duration of work",
+   "D": "Loudness of the sound",
+   "E": "Frequency of the sound"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Auditory fatigue with whistling and buzzing appears at about 90 dB, above the 85 dB that most people tolerate, so loudness is the cause. The frequency is not the culprit, because the ear is most vulnerable around 4000 Hz, not 2000 Hz, and 8 hours is a normal working day.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00264"
+  ],
+  "stem": "Anthrax is a disease caused by inhalation of:",
+  "options": {
+   "A": "Coal dust",
+   "B": "Cotton dust",
+   "C": "Iron dust",
+   "D": "Silica",
+   "E": "Spores"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Pulmonary anthrax (wool sorter's disease) follows inhalation of Bacillus anthracis spores from infected wool, hair or hides. Do not confuse it with anthracosis, which is caused by coal dust.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00556"
+  ],
+  "stem": "A 35 year old man working in the roofing industry presents with dyspnoea and a chronic dry cough. Chest X-ray shows a \"honeycomb\" appearance and calcified parietal pleural plaques. What is the most likely diagnosis?",
+  "options": {
+   "A": "Anthracosis",
+   "B": "Asbestosis",
+   "C": "Byssinosis",
+   "D": "Silicosis",
+   "E": "Farmer's lung"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Roofing sheets and insulation are classic sources of asbestos, and calcified parietal pleural plaques are the hallmark of asbestos exposure. Silicosis instead gives upper zone nodules with eggshell calcification of the hilar nodes.",
+  "key_note": "The source stem also mentioned pulmonary hyperinflation, which is not a feature of asbestosis, so it was left out.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00262"
+  ],
+  "stem": "Burtonian lines are:",
+  "options": {
+   "A": "Black lines on the nails",
+   "B": "Blue lines on the gums",
+   "C": "Dark lines on the abdomen",
+   "D": "Yellow lines on the hair",
+   "E": "Chalky white lines on the teeth"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Burton's line is a blue line along the gum margin in chronic lead poisoning, due to deposits of lead sulphide. White transverse lines on the nails (Mees' lines) suggest arsenic instead.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00555"
+  ],
+  "stem": "A rubber industry worker presents with abdominal colic and severe anaemia. Blood examination shows basophilic stippling of red cells and microcytic anaemia. What is the likely diagnosis?",
+  "options": {
+   "A": "Lead poisoning",
+   "B": "Benzene poisoning",
+   "C": "Radiation effects",
+   "D": "Sideroblastic anaemia",
+   "E": "Worm infestation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Colic with microcytic anaemia and basophilic stippling of red cells points to lead poisoning, because lead blocks the enzymes of haem synthesis. Benzene and radiation depress the marrow and cause aplastic anaemia, without colic.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00559"
+  ],
+  "stem": "A 3 year old child from a day care centre has had abdominal colic and constipation for 2 days. On examination he is pale and there is a blue line on the gums. What is the most likely diagnosis?",
+  "options": {
+   "A": "Silicosis",
+   "B": "Lead poisoning",
+   "C": "Asbestosis",
+   "D": "Anthracosis",
+   "E": "Siderosis"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Colic, constipation, pallor and a blue line on the gums are the classic picture of inorganic lead poisoning. Young children are at risk from chewing lead-painted toys and flaking paint; the other options are dust diseases of the lungs in workers.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00265"
+  ],
+  "stem": "All of the following cancers are associated with occupational exposure EXCEPT:",
+  "options": {
+   "A": "Bladder cancer",
+   "B": "Breast cancer",
+   "C": "Mesothelioma",
+   "D": "Lung cancer",
+   "E": "Liver cancer"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "Bladder cancer is linked to aniline dyes and rubber, mesothelioma and lung cancer to asbestos, and liver cancer (angiosarcoma) to vinyl chloride. Breast cancer is mainly related to hormonal, reproductive and genetic factors.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
   ]
  }
 ]

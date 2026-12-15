@@ -242,7 +242,9 @@
   "w": "It stops risk factors from appearing at all, for example by discouraging children from harmful lifestyles. Primary prevention acts once risk factors exist.",
   "covers": [
    "1-23",
-   "1-24"
+   "1-24",
+   "1-58",
+   "1-66"
   ],
   "h": "Primordial = before the risk factor.",
   "x": "Calling tobacco legislation specific protection or primary prevention.",
@@ -254,7 +256,8 @@
   "a": "Primary prevention (population strategy).",
   "w": "Salt intake is an existing risk factor being reduced, and the books list this under primary prevention of hypertension.",
   "covers": [
-   "1-28"
+   "1-28",
+   "1-59"
   ],
   "x": "Choosing primordial prevention.",
   "c": "The source key gave primordial; Excel and Park list salt reduction under primary prevention.",
@@ -429,7 +432,8 @@
   "a": "Primary prevention (specific protection).",
   "w": "A helmet protects against head injury before injury occurs.",
   "covers": [
-   "1-44"
+   "1-44",
+   "1-61"
   ],
   "x": "Calling it primordial.",
   "r": "Excel Community Medicine, pdf p.364"
@@ -538,5 +542,109 @@
    "1-19"
   ],
   "r": ""
+ },
+ {
+  "f": "Which of these is NOT part of infirmity: feebleness, ill health, instability, lousiness, weakness?",
+  "a": "Lousiness.",
+  "w": "Infirmity means weakness, feebleness or frailty. Lousiness is lice infestation, an unrelated condition.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "1-55"
+  ],
+  "id": "1-f51"
+ },
+ {
+  "f": "Which is NOT a factor of personal hygiene: exercise, sleep, dental care, avoiding smoking, avoiding hand washing?",
+  "a": "Avoiding hand washing.",
+  "w": "Hand washing is a cornerstone of personal hygiene, so avoiding it is harmful. The other four are healthy habits.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "1-56"
+  ],
+  "id": "1-f52"
+ },
+ {
+  "f": "An uneducated cement worker with poor personal hygiene gets acute diarrhoea. Which host factor is the direct cause: education, occupation or hygiene?",
+  "a": "Poor personal hygiene (a lifestyle host factor).",
+  "w": "Diarrhoea spreads by the faeco-oral route, which hygiene directly interrupts. Age, sex, education and occupation act only indirectly.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "1-57"
+  ],
+  "id": "1-f53"
+ },
+ {
+  "f": "Villagers drink river water. Installing a sanitary well is which type of approach: health promotion, curative or rehabilitation?",
+  "a": "Health promotion (environmental modification).",
+  "w": "Safe water improves the health of the whole community and is not aimed at one disease or at patients.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "1-60"
+  ],
+  "id": "1-f54"
+ },
+ {
+  "f": "What is the main focus of early diagnosis and prompt treatment?",
+  "a": "Identifying the disease (secondary prevention).",
+  "w": "It uses screening and case finding to detect disease early and halt it. Restoring ability is rehabilitation.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "1-62"
+  ],
+  "id": "1-f55"
+ },
+ {
+  "f": "Treating established deep vein thrombosis to stop progression and complications is which mode of intervention?",
+  "a": "Disability limitation.",
+  "w": "Disability limitation is adequate treatment of established disease to arrest it and prevent sequelae. Secondary prevention is early detection and treatment.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "1-63"
+  ],
+  "id": "1-f56"
+ },
+ {
+  "f": "Breast reconstruction after mastectomy for carcinoma is which level of prevention?",
+  "a": "Tertiary prevention (rehabilitation).",
+  "w": "Reconstruction restores form, function and confidence. The mastectomy itself was treatment.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "1-64"
+  ],
+  "id": "1-f57"
+ },
+ {
+  "f": "A factory manager with hearing loss receives a hearing aid. Which type of rehabilitation?",
+  "a": "Medical rehabilitation.",
+  "w": "It restores function, here hearing. Vocational rehabilitation restores earning capacity and social rehabilitation restores family and social relationships.",
+  "h": "Medical = function, vocational = job, social = relationships.",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "1-65"
+  ],
+  "id": "1-f58"
  }
 ]

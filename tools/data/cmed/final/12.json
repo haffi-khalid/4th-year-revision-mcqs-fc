@@ -82,9 +82,10 @@
   "key_note": "One paper copy marked B (Chemical treatment); correct is D: chemical disinfection is for liquid waste and is unsuitable for anatomical waste.",
   "figure": "",
   "years": [
+   "2023",
+   "2024",
    "2025",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -189,6 +190,69 @@
   "figure": "",
   "years": [
    "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01234"
+  ],
+  "stem": "Regarding hospital waste, which one of the following statements is true?",
+  "options": {
+   "A": "Yellow bag is for risk waste",
+   "B": "Black bag is for sharps",
+   "C": "Storage is always away from the site of production, outside the hospital",
+   "D": "Waste can be stored for up to two days",
+   "E": "Blue bag is for sharps"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Risk waste goes into a strong leak-proof yellow bag, and sharps go into a yellow puncture-resistant sealable box. Blue (or black) bags are for non-risk waste. Waste is stored within the hospital grounds near the incinerator, for no longer than 24 hours.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00922"
+  ],
+  "stem": "A hospital wants to set up a method for the safe disposal of infectious waste and has ample funds. What would be the best option?",
+  "options": {
+   "A": "Single chamber incinerator",
+   "B": "Double chamber pyrolytic incinerator",
+   "C": "Microwave irradiation",
+   "D": "Screw-feed technology",
+   "E": "Chemical disinfection"
+  },
+  "answer": "B",
+  "answer_text": "",
+  "explanation": "A double chamber pyrolytic incinerator has very high disinfection efficiency for infectious waste; its main drawback is high investment and operating cost, which is not a problem here. A single chamber incinerator is cheaper but releases significant air pollutants.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00523"
+  ],
+  "stem": "In small and remote health care facilities where incineration and sanitary landfilling are not possible, hospital waste can be managed by:",
+  "options": {
+   "A": "Inertization",
+   "B": "Encapsulation",
+   "C": "Safe burying",
+   "D": "Microwave irradiation",
+   "E": "Wet thermal treatment"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Safe burying in a controlled pit within the premises, with restricted access and a soil cover, is the simple low-cost option for remote facilities. Microwave and wet thermal treatment need equipment and trained staff, and inertization is mainly for pharmaceutical waste, not infectious waste.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2024"
   ]
  }
 ]

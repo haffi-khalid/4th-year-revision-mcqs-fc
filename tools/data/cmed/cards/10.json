@@ -41,7 +41,8 @@
  {
   "id": "10-f4",
   "covers": [
-   "10-6"
+   "10-6",
+   "10-108"
   ],
   "f": "When was the Alma Ata Declaration on primary health care made?",
   "a": "1978",
@@ -95,7 +96,8 @@
    "10-13",
    "10-14",
    "10-15",
-   "10-16"
+   "10-16",
+   "10-98"
   ],
   "f": "Which concept, not equality, is a PHC principle, and what does it mean?",
   "a": "Equity: fair distribution of services according to need",
@@ -178,7 +180,8 @@
  {
   "id": "10-f15",
   "covers": [
-   "10-26"
+   "10-26",
+   "10-114"
   ],
   "f": "A woman returned from a family planning centre because only a male doctor was present. Which criterion was lacking?",
   "a": "Acceptability",
@@ -212,7 +215,9 @@
   "covers": [
    "10-29",
    "10-31",
-   "10-32"
+   "10-32",
+   "10-97",
+   "10-115"
   ],
   "f": "Which facilities are first level care, and what do they provide?",
   "a": "BHU, RHC, dispensaries, MCH centres and hospital OPDs: first contact OPD and emergency care",
@@ -661,5 +666,224 @@
   "w": "How far people actually use services (for example immunization coverage) shows how well care is being provided. Prevalence and incidence are morbidity indicators; literacy and income are socioeconomic.",
   "x": "Prevalence and incidence measure disease, not care.",
   "r": "Excel Community Medicine, pdf p.19"
+ },
+ {
+  "id": "10-f58",
+  "covers": [
+   "10-96"
+  ],
+  "f": "Which of these is not a WHO regional office: Americas, Africa, Australia, Europe, Western Pacific?",
+  "a": "Australia (it belongs to the Western Pacific Region)",
+  "w": "WHO has six regions: Africa, the Americas, South East Asia, Europe, Eastern Mediterranean and Western Pacific.",
+  "x": "There is no Australian regional office.",
+  "r": ""
+ },
+ {
+  "id": "10-f59",
+  "covers": [
+   "10-99"
+  ],
+  "f": "According to PHC teaching, the effectiveness of an intervention depends primarily on which principle?",
+  "a": "Equity",
+  "w": "An intervention improves community health only if it reaches people according to their need, not merely in equal shares.",
+  "x": "Money or equal shares do not guarantee coverage of those in need.",
+  "r": "",
+  "c": "Planning and management is also arguable; equity is the paper and Excel answer."
+ },
+ {
+  "id": "10-f60",
+  "covers": [
+   "10-109"
+  ],
+  "f": "What term means the same opportunity for every individual to take part?",
+  "a": "Equality",
+  "w": "Equality gives everyone the same opportunity; equity differs because it distributes according to need.",
+  "h": "Equality = same, equity = need.",
+  "x": "Do not pick equity.",
+  "r": ""
+ },
+ {
+  "id": "10-f61",
+  "covers": [
+   "10-100",
+   "10-110"
+  ],
+  "f": "Health workers chosen and trained locally, or local leaders helping to run a polio drive, show which PHC principle?",
+  "a": "Community participation",
+  "w": "The community selects, supports and helps deliver the service. Intersectoral coordination needs other government sectors, such as education or agriculture.",
+  "x": "Not intersectoral collaboration.",
+  "r": ""
+ },
+ {
+  "id": "10-f62",
+  "covers": [
+   "10-101"
+  ],
+  "f": "What is the best and most essential feature to make a health programme sustainable?",
+  "a": "Community participation",
+  "w": "A programme lasts after outside support ends only when the community feels ownership and takes part in running it.",
+  "x": "Cost effectiveness alone cannot sustain it.",
+  "r": ""
+ },
+ {
+  "id": "10-f63",
+  "covers": [
+   "10-102"
+  ],
+  "f": "The EPI of 1978 targeted a few vaccine preventable diseases in children. Is this selective or comprehensive PHC?",
+  "a": "Selective approach",
+  "w": "A programme limited to chosen diseases in a defined group is selective; comprehensive PHC covers all elements of care.",
+  "r": ""
+ },
+ {
+  "id": "10-f64",
+  "covers": [
+   "10-103"
+  ],
+  "f": "Pakistan had infrastructure and staff for PHC after 1978. What critical element was missing?",
+  "a": "Leadership in health care",
+  "w": "Committed leadership directs, coordinates and sustains the programme; money and manpower alone do not give results.",
+  "r": ""
+ },
+ {
+  "id": "10-f65",
+  "covers": [
+   "10-105"
+  ],
+  "f": "Sanitary wells are built first and schools delayed because wells cut diarrhoea. Which step of planning is this?",
+  "a": "Prioritization",
+  "w": "Choosing which identified problem to tackle first is setting priorities.",
+  "r": ""
+ },
+ {
+  "id": "10-f66",
+  "covers": [
+   "10-119"
+  ],
+  "f": "Which is the least appropriate criterion for setting health priorities: feasibility of control, prevalence, seriousness, people's demand or the government's objectives?",
+  "a": "The government's objectives",
+  "w": "Priorities rest on magnitude and seriousness of the problem, feasibility of control, and the community's own demand.",
+  "h": "Size, severity, feasibility, felt need.",
+  "x": "Community demand is a valid criterion.",
+  "r": "",
+  "c": "One paper key marked people's demand; it was corrected."
+ },
+ {
+  "id": "10-f67",
+  "covers": [
+   "10-106"
+  ],
+  "f": "Three investigators measure the infant mortality of one place and get similar figures. Which quality of an indicator is this?",
+  "a": "Objectivity (reliability)",
+  "w": "An objective indicator gives the same answer when different people measure it in the same circumstances.",
+  "x": "Agreement does not prove accuracy: all could be wrong in the same way.",
+  "r": ""
+ },
+ {
+  "id": "10-f68",
+  "covers": [
+   "10-107"
+  ],
+  "f": "The IMR rises when an epidemic increases child deaths. Which quality of an indicator is this?",
+  "a": "Sensitivity",
+  "w": "A sensitive indicator changes when the situation it reflects changes.",
+  "r": ""
+ },
+ {
+  "id": "10-f69",
+  "covers": [
+   "10-111"
+  ],
+  "f": "Polio drops taken to every child under five in repeated NIDs are based on which two PHC principles?",
+  "a": "Equity and appropriate technology",
+  "w": "Reaching every child in need is equity; cheap oral drops are appropriate technology. It targets one disease, so it is selective.",
+  "x": "Not comprehensive PHC.",
+  "r": "",
+  "c": "Community participation is also part of the campaign, but this pair is the paper key."
+ },
+ {
+  "id": "10-f70",
+  "covers": [
+   "10-113"
+  ],
+  "f": "Parents live 1.5 hours on foot from the BHU and their children missed polio drops. What was lacking?",
+  "a": "Accessibility",
+  "w": "The vaccine was available but too far away. Acceptability would be refusal, and affordability would be inability to pay.",
+  "r": ""
+ },
+ {
+  "id": "10-f71",
+  "covers": [
+   "10-116"
+  ],
+  "f": "A BHU lady health visitor finds a primigravida with BP 170/100. Where is the first level referral?",
+  "a": "THQ hospital",
+  "w": "The THQ hospital is the first referral level with specialist obstetric care. DHQ and teaching hospitals are higher.",
+  "r": ""
+ },
+ {
+  "id": "10-f72",
+  "covers": [
+   "10-117"
+  ],
+  "f": "A head injury needing advanced trauma life support and specialist care is managed at which level?",
+  "a": "Tertiary level",
+  "w": "Highly specialized care such as neurosurgery and advanced trauma care is tertiary. THQ and DHQ hospitals are secondary.",
+  "r": ""
+ },
+ {
+  "id": "10-f73",
+  "covers": [
+   "10-118"
+  ],
+  "f": "Which indicator is the most sensitive for the availability, use and effectiveness of health services?",
+  "a": "Infant mortality rate",
+  "w": "IMR responds quickly to antenatal care, immunization and treatment of infections.",
+  "x": "Neonatal and perinatal rates mainly reflect obstetric and newborn care.",
+  "r": ""
+ },
+ {
+  "id": "10-f74",
+  "covers": [
+   "10-120"
+  ],
+  "f": "What is the logical sequence in the Donabedian approach to quality?",
+  "a": "Input (structure), process, output (outcome)",
+  "w": "Resources are put in, activities are carried out and results follow.",
+  "r": ""
+ },
+ {
+  "id": "10-f75",
+  "covers": [
+   "10-121"
+  ],
+  "f": "A manager who keeps wastage of resources low is called what?",
+  "a": "Efficient",
+  "w": "Efficiency means achieving results with the least waste of money, manpower, material and time.",
+  "h": "Efficient = low waste; effective = objectives met.",
+  "x": "Not effective.",
+  "r": ""
+ },
+ {
+  "id": "10-f76",
+  "covers": [
+   "10-104"
+  ],
+  "f": "Which four activities does a health information system carry out on health data?",
+  "a": "Collection, processing, analysis and transmission",
+  "w": "These steps turn raw data into the information needed to organize and run health services.",
+  "x": "It is not limited to sentinel reporting, staffing or finance.",
+  "r": ""
+ },
+ {
+  "id": "10-f77",
+  "covers": [
+   "10-112"
+  ],
+  "f": "Free medical camps in an earthquake area save patients the cost of travel. Which PHC principle is the exam answer?",
+  "a": "Appropriate technology",
+  "w": "It means methods that are sound, affordable, accessible and suited to local needs.",
+  "c": "The scenario really describes accessibility and affordability, which were not among the options.",
+  "r": ""
  }
 ]

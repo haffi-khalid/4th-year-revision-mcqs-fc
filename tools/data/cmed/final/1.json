@@ -169,10 +169,12 @@
   "key_note": "The source paper marked C (economically productive life); correct is B: the WHO wording is socially and economically productive. Options D and E written by reviewer.",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
+   "2024",
    "2025",
    "2026",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -193,6 +195,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -258,6 +261,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "2026"
   ]
@@ -280,7 +284,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -450,7 +454,7 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2024"
   ]
  },
  {
@@ -476,9 +480,11 @@
   "key_note": "Options combined from two source variants that each had three options.",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
+   "2024",
    "2025",
-   "2026",
-   "Year not shown"
+   "2026"
   ]
  },
  {
@@ -521,9 +527,11 @@
   "key_note": "One paper key ticked C (Specific protection); correct is A: preventing the risk factor itself from emerging is primordial prevention.",
   "figure": "",
   "years": [
+   "2021",
+   "2022",
+   "2023",
    "2024",
-   "Class file 2025",
-   "Year not shown"
+   "Class file 2025"
   ]
  },
  {
@@ -713,7 +721,8 @@
   "key_note": "The source paper ticked B (Primary prevention); correct is C: the stem describes detection of existing disease, which is early diagnosis (secondary prevention).",
   "figure": "",
   "years": [
-   "Year not shown"
+   "2021",
+   "2022"
   ]
  },
  {
@@ -839,6 +848,7 @@
   "key_note": "",
   "figure": "",
   "years": [
+   "2024",
    "2026"
   ]
  },
@@ -861,8 +871,9 @@
   "key_note": "",
   "figure": "",
   "years": [
-   "Class file 2025",
-   "Year not shown"
+   "2023",
+   "2024",
+   "Class file 2025"
   ]
  },
  {
@@ -951,6 +962,7 @@
   "key_note": "One paper marked A (Primordial) in red text with B also highlighted; correct is B: helmet use is specific protection, a primary prevention measure.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
   ]
  },
@@ -1140,6 +1152,7 @@
   "key_note": "Park and Excel give 'Cholera' as the answer when it is offered as an option; among these options John Snow is the best answer.",
   "figure": "",
   "years": [
+   "2024",
    "2025",
    "Class file 2025"
   ]
@@ -1162,7 +1175,263 @@
   "key_note": "Source showed only 3 options; D and E added by reviewer.",
   "figure": "",
   "years": [
+   "2024",
    "2025"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00060"
+  ],
+  "stem": "Infirmity includes all of the following EXCEPT:",
+  "options": {
+   "A": "Feebleness",
+   "B": "Ill health",
+   "C": "Instability",
+   "D": "Lousiness",
+   "E": "Weakness"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Infirmity means weakness and feebleness, and is loosely used for frailty, unsteadiness and ill health. Lousiness means infestation with lice, which is an unrelated condition.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00092",
+   "C26-C00284"
+  ],
+  "stem": "All of the following are important factors for personal hygiene EXCEPT:",
+  "options": {
+   "A": "Exercise",
+   "B": "Sleep",
+   "C": "Avoiding smoking",
+   "D": "Dental care",
+   "E": "Avoiding hand washing"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Regular hand washing is a cornerstone of personal hygiene, so avoiding it is harmful. Exercise, adequate sleep, dental care and not smoking are all healthy personal habits.",
+  "key_note": "Not marked in the source paper; answer by reviewer.",
+  "figure": "",
+  "years": [
+   "2021"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00900"
+  ],
+  "stem": "An uneducated 30-year-old man who works in a cement factory and has poor personal hygiene presents with acute diarrhoea and dehydration. Which host factor is most likely to have caused this condition?",
+  "options": {
+   "A": "Age",
+   "B": "Sex",
+   "C": "Education",
+   "D": "Occupation",
+   "E": "Poor personal hygiene"
+  },
+  "answer": "E",
+  "answer_text": "",
+  "explanation": "Diarrhoea spreads by the faeco-oral route, so poor personal hygiene (a lifestyle host factor) is the direct cause here. Age, sex, education and occupation are also host factors, but they act only indirectly or not at all in this case.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00607"
+  ],
+  "stem": "Public policies in Pakistan aim to avoid the underlying conditions that lead to a rise in the atmospheric concentration of sulphur dioxide (SO2), in order to protect the health of the people. This is an example of:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Rehabilitation",
+   "E": "Screening"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Primordial prevention stops the risk factor itself (here, air pollution) from emerging in the population, usually through policy and mass measures. Primary prevention acts when the risk factor already exists but disease has not yet begun.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01166"
+  ],
+  "stem": "At which level of prevention is the community as a whole mainly involved, through measures such as mass health education and environmental improvement?",
+  "options": {
+   "A": "Primary prevention",
+   "B": "Secondary prevention",
+   "C": "Tertiary prevention",
+   "D": "Rehabilitation",
+   "E": "Disability limitation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Primary prevention uses a population (mass) strategy of health promotion and specific protection directed at the whole healthy community. Secondary and tertiary prevention deal mainly with people who already have the disease.",
+  "key_note": "Not marked in the source paper; answer by reviewer. Fifth option also written by reviewer.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01337"
+  ],
+  "stem": "Villagers get their water from a river. Installing a sanitary well in the village is which type of approach?",
+  "options": {
+   "A": "Health promotion",
+   "B": "Curative",
+   "C": "Diagnostic",
+   "D": "Rehabilitation",
+   "E": "Disability limitation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Providing safe water is an environmental modification, which is a component of health promotion (primary prevention). It improves the health of the whole community and is not directed at treating patients.",
+  "key_note": "Fifth option written by reviewer; the source paper gave four.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00910"
+  ],
+  "stem": "Wearing a crash helmet to prevent head injury while riding a motorbike is which mode of intervention?",
+  "options": {
+   "A": "Specific protection",
+   "B": "Health promotion",
+   "C": "Early diagnosis and prompt treatment",
+   "D": "Disability limitation",
+   "E": "Rehabilitation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "A helmet guards against one particular hazard, head injury, so it is specific protection. Health promotion improves general health and is not directed against any particular disease or injury.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00619"
+  ],
+  "stem": "Early diagnosis and prompt treatment, as a mode of intervention, is focused mainly on:",
+  "options": {
+   "A": "Disease identification",
+   "B": "Host factors",
+   "C": "Environmental factors",
+   "D": "Restoration of ability",
+   "E": "Behaviour modification"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Early diagnosis and prompt treatment is secondary prevention: it identifies the disease early, for example by screening and case finding, and halts it. Restoration of ability is rehabilitation, while behaviour and environmental change belong to health promotion.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00796"
+  ],
+  "stem": "Management of established deep vein thrombosis to arrest the progression of the disease and prevent its complications is an example of:",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Disability limitation",
+   "E": "Rehabilitation"
+  },
+  "answer": "D",
+  "answer_text": "",
+  "explanation": "Disability limitation means adequate treatment of an established disease to arrest the disease process and prevent further complications and sequelae. Secondary prevention refers to detecting and treating disease at its early stage.",
+  "key_note": "Secondary prevention is a debatable alternative because it also halts disease; disability limitation, the paper key, is preferred because the disease is already established.",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00701"
+  ],
+  "stem": "After excision of the breast for carcinoma, surgical reconstruction of the breast was done. This reflects:",
+  "options": {
+   "A": "Primary prevention",
+   "B": "Secondary prevention",
+   "C": "Tertiary prevention",
+   "D": "Medical treatment",
+   "E": "Surgical treatment"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Reconstruction after mastectomy restores form, function and confidence, so it is rehabilitation, a part of tertiary prevention. The mastectomy itself was the treatment of the disease.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C01327",
+   "C26-C01096",
+   "C26-C01112"
+  ],
+  "stem": "A factory manager with hearing loss is given a hearing aid by the doctor. What kind of rehabilitation is this?",
+  "options": {
+   "A": "Social rehabilitation",
+   "B": "Vocational rehabilitation",
+   "C": "Medical rehabilitation",
+   "D": "Psychological rehabilitation",
+   "E": "Educational rehabilitation"
+  },
+  "answer": "C",
+  "answer_text": "",
+  "explanation": "Medical rehabilitation is restoration of function, and a hearing aid restores the function of hearing. Vocational rehabilitation restores the capacity to earn a livelihood, and social rehabilitation restores family and social relationships.",
+  "key_note": "Last two options written by reviewer; the source paper gave three.",
+  "figure": "",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "cids": [
+   "C26-C00794"
+  ],
+  "stem": "The policy of delaying the marriage of girls until 20 years of age belongs to which level of prevention?",
+  "options": {
+   "A": "Primordial prevention",
+   "B": "Primary prevention",
+   "C": "Secondary prevention",
+   "D": "Disability limitation",
+   "E": "Rehabilitation"
+  },
+  "answer": "A",
+  "answer_text": "",
+  "explanation": "Primordial prevention stops a risk factor from appearing at all. Delaying marriage prevents the risk factor itself (teenage pregnancy), whereas primary prevention acts once the risk factor is already present.",
+  "key_note": "",
+  "figure": "",
+  "years": [
+   "Year not shown"
   ]
  }
 ]

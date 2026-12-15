@@ -176,7 +176,8 @@
   "w": "It removes breeding places of Aedes and Culex and gives lasting control. Drugs and isolation do not reduce vector density.",
   "r": "",
   "covers": [
-   "24-15"
+   "24-15",
+   "24-72"
   ]
  },
  {
@@ -189,7 +190,8 @@
   "r": "Excel Community Medicine, pdf p.349",
   "covers": [
    "24-16",
-   "24-69"
+   "24-69",
+   "24-76"
   ]
  },
  {
@@ -225,7 +227,8 @@
   "r": "Excel Community Medicine, pdf p.349",
   "covers": [
    "24-20",
-   "24-21"
+   "24-21",
+   "24-77"
   ]
  },
  {
@@ -331,7 +334,8 @@
   "h": "Scrub = mite",
   "r": "Excel Community Medicine, pdf p.349",
   "covers": [
-   "24-31"
+   "24-31",
+   "24-81"
   ]
  },
  {
@@ -678,6 +682,201 @@
   "r": "",
   "covers": [
    "24-68"
+  ]
+ },
+ {
+  "id": "24-f64",
+  "f": "How do mineral oils act against mosquitoes?",
+  "a": "They cut off the oxygen supply of larvae and pupae",
+  "w": "A thin film spreads over the water surface and blocks breathing. Paris green is a stomach poison.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-73"
+  ]
+ },
+ {
+  "id": "24-f65",
+  "f": "Crescent-shaped gametocytes on a blood film: which vector transmits the disease?",
+  "a": "Mosquito (female Anopheles); P. falciparum malaria",
+  "w": "Crescentic gametocytes are diagnostic of falciparum malaria.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-75"
+  ]
+ },
+ {
+  "id": "24-f66",
+  "f": "Which of these is NOT spread by sandflies: kala-azar, oriental sore, Oroya fever, Q fever?",
+  "a": "Q fever",
+  "w": "Sandflies carry kala-azar, cutaneous leishmaniasis, sandfly fever and Oroya fever. Q fever is Coxiella, with ticks as vectors.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-78"
+  ]
+ },
+ {
+  "id": "24-f67",
+  "f": "Which of these is NOT louse-borne: epidemic typhus, pediculosis, relapsing fever, trench fever, tularaemia?",
+  "a": "Tularaemia",
+  "w": "It is spread by ticks and by contact with infected animals such as rabbits.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-79"
+  ]
+ },
+ {
+  "id": "24-f68",
+  "f": "Which vector transmits plague?",
+  "a": "Rat flea (Xenopsylla cheopis)",
+  "w": "Rat fleas also transmit endemic murine typhus.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-80"
+  ]
+ },
+ {
+  "id": "24-f69",
+  "f": "How are rickettsial diseases transmitted?",
+  "a": "By arthropod vectors",
+  "w": "Louse (epidemic typhus), flea (endemic typhus), mite (scrub typhus) and tick (spotted fevers). Rodents are reservoirs only.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-82"
+  ]
+ },
+ {
+  "id": "24-f70",
+  "f": "Foul-smelling frothy greenish-yellow vaginal discharge with itching: diagnosis?",
+  "a": "Trichomoniasis (Trichomonas vaginalis)",
+  "w": "Candidiasis itches too but has thick white curd-like discharge without a foul smell.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-83"
+  ]
+ },
+ {
+  "id": "24-f71",
+  "f": "Which organism causes brain-eating primary amoebic meningoencephalitis?",
+  "a": "Naegleria fowleri",
+  "w": "It lives in warm fresh or poorly chlorinated water, enters through the nose and travels along the olfactory nerves.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-84"
+  ]
+ },
+ {
+  "id": "24-f72",
+  "f": "Which of these is NOT a nematode: Ancylostoma, Ascaris, Dracunculus, Entamoeba, Enterobius?",
+  "a": "Entamoeba histolytica",
+  "w": "It is a protozoon. The others are roundworms.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-85"
+  ]
+ },
+ {
+  "id": "24-f73",
+  "f": "What are ribbon-like helminths called?",
+  "a": "Tapeworms (cestodes)",
+  "w": "They are flat and segmented. Roundworms, hookworms and pinworms are cylindrical nematodes.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-86"
+  ]
+ },
+ {
+  "id": "24-f74",
+  "f": "Which parasitic infection has been eradicated from Pakistan?",
+  "a": "Guinea worm (Dracunculus medinensis)",
+  "w": "Safe water, filtering of drinking water and case containment removed it in the 1990s.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-87"
+  ]
+ },
+ {
+  "id": "24-f75",
+  "f": "How is hookworm infection diagnosed?",
+  "a": "By finding eggs in the stool",
+  "w": "Trophozoites belong to protozoa. Filariform larvae penetrate skin and can cause pneumonitis.",
+  "h": "",
+  "x": "Not trophozoites.",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-88"
+  ]
+ },
+ {
+  "id": "24-f76",
+  "f": "What is the cheapest direct way for an individual to prevent hookworm infection?",
+  "a": "Wearing footwear (not walking barefoot)",
+  "w": "Larvae in soil penetrate bare skin of the feet. Safe water does not help.",
+  "h": "",
+  "x": "",
+  "c": "For a whole community, sanitary excreta disposal is the key long-term measure.",
+  "r": "",
+  "covers": [
+   "24-89"
+  ]
+ },
+ {
+  "id": "24-f77",
+  "f": "Which of these does NOT typically cause anaemia: hookworm, Ascaris, kala-azar, malaria, fish tapeworm?",
+  "a": "Ascaris lumbricoides",
+  "w": "It lives in the gut lumen and does not suck blood; it causes malnutrition, obstruction and pneumonitis.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-90"
+  ]
+ },
+ {
+  "id": "24-f78",
+  "f": "Painless terminal haematuria with oval eggs in urine: diagnosis?",
+  "a": "Urinary schistosomiasis (Schistosoma haematobium)",
+  "w": "The eggs have a terminal spine. Stones and tumours do not give eggs in the urine.",
+  "h": "",
+  "x": "",
+  "c": "",
+  "r": "",
+  "covers": [
+   "24-91"
   ]
  }
 ]

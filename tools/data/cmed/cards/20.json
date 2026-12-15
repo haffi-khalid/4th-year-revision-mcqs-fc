@@ -186,5 +186,58 @@
   "covers": [
    "20-22"
   ]
+ },
+ {
+  "id": "20-f19",
+  "covers": [
+   "20-24"
+  ],
+  "f": "Which is not a meteorological disaster: storm, hurricane, tornado, cyclone or railway accident?",
+  "a": "Railway accident",
+  "w": "Meteorological disasters are weather related. Train crashes are man-made accidents.",
+  "r": ""
+ },
+ {
+  "id": "20-f20",
+  "covers": [
+   "20-25"
+  ],
+  "f": "What are the seven steps of pre-disaster management?",
+  "a": "Planning, organization, staffing, training, coordination, reporting, budgeting",
+  "w": "Together they get plans, people, links between agencies and money ready before a disaster strikes.",
+  "h": "POST-CoRB: Planning, Organization, Staffing, Training, Coordination, Reporting, Budgeting.",
+  "x": "Authority and responsibility is not a separate step.",
+  "r": ""
+ },
+ {
+  "id": "20-f21",
+  "covers": [
+   "20-26"
+  ],
+  "f": "Into how many steps is pre-disaster planning divided?",
+  "a": "Three",
+  "w": "Determine resources and the situation, define objectives, and decide policy and action during the disaster.",
+  "x": "Not seven; seven is all of pre-disaster management.",
+  "r": ""
+ },
+ {
+  "id": "20-f22",
+  "covers": [
+   "20-27"
+  ],
+  "f": "Which is not a duty of the health team in a disaster: first aid, referral, camp sanitation or providing shelter?",
+  "a": "Provision of shelter",
+  "w": "Shelter is provided by relief and administrative agencies. The health team gives first aid, ambulatory care, referral and sanitation.",
+  "r": ""
+ },
+ {
+  "id": "20-f23",
+  "covers": [
+   "20-28"
+  ],
+  "f": "Which is not recorded on a disaster patient's tag: name, age, place of origin, triage category or ambulatory care?",
+  "a": "Ambulatory care",
+  "w": "The tag shows name, age, place of origin, triage category, diagnosis and initial treatment. Ambulatory care is a service.",
+  "r": ""
  }
 ]
