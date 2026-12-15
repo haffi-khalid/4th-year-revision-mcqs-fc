@@ -1379,10 +1379,10 @@
    "D": "Only keep under surveillance for 1 week",
    "E": "Nothing more required"
   },
-  "answer": "E",
+  "answer": "A",
   "answer_text": "",
-  "explanation": "By the textbook rule, a contact whose primary course or booster was received within the previous 2 years needs no further action. If more than 2 years have passed a booster of DT is given, and only non-immunized contacts need antitoxin, antibiotic and vaccine.",
-  "key_note": "The paper key was a DT booster with penicillin. Excel says no further action if the booster was within the previous 2 years. This child is right on the borderline, and current practice is to give antibiotic prophylaxis to all close contacts.",
+  "explanation": "Two years have passed since the last dose, so a booster of DT is given, with penicillin to clear any carriage of the organism. Antitoxin is only for non-immunized contacts.",
+  "key_note": "Borderline question. The Excel answer key for this same question is a DT booster with penicillin. Its chapter also says that no further action is needed if the booster was within the previous 2 years. Confirm with your teacher.",
   "figure": "",
   "years": [
    "Year not shown"

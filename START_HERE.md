@@ -177,6 +177,12 @@ Run the pipeline on new files only, in a new work folder, with `existing/<CH>.js
 `build_packages.py`. Reviewers drop repeats. APPEND new items to the end of each published chapter, rebuild with the SAME slug and key.
 Add new cards with new ids for the new MCQs.
 
+### Uploading whole past papers as timed papers
+`build_papers.py REPO SLUG tools/data/<slug>/papers` builds one page per paper file (a file holding several papers gets a list of parts).
+Keep the paper's own wording and order, take answers from the checked bank, and have agents read every question again, because a bank
+match can belong to a different sub-question. uids are only unique inside one work folder, so key changes by paper and uid.
+Page names, part ids and question order must never change once published.
+
 ## 12. Final report to the owner
 
 Files read, raw questions, distinct MCQs, card count, corrected keys (three examples), items dropped and why, anything illegible or

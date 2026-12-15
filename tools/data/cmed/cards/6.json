@@ -775,11 +775,11 @@
  {
   "id": "6-f60",
   "f": "A child who had a DT booster 2 years ago is a diphtheria contact. What is needed?",
-  "a": "Nothing more; keep under surveillance",
-  "w": "A contact with primary or booster immunization within 2 years needs no further dose.",
+  "a": "Booster dose of DT with penicillin",
+  "w": "Two years have passed since the last dose. Penicillin clears any carriage of the organism.",
   "h": "",
   "x": "",
-  "c": "Textbook rule. The paper key was DT booster with penicillin, and current practice gives antibiotic prophylaxis to all close contacts.",
+  "c": "Borderline. This is the Excel answer key; its chapter says nothing more is needed if the booster was within the previous 2 years.",
   "r": "",
   "covers": [
    "6-64"

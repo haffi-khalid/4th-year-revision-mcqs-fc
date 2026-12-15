@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Community_Medicine_(1)</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1b2433;--mute:#667085;--line:#dde3ec;--acc:#1f3a5f;--ok:#15803d;--okbg:#e7f6ec;--bad:#b42318;--badbg:#fdecea;--warn:#9a5b00;--warnbg:#fff4e0;--chip:#e9eef6;--sel:#dbe7f7}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141c;--card:#18202c;--ink:#e6ebf2;--mute:#98a2b3;--line:#2a3443;--acc:#8fb4e8;--ok:#4ade80;--okbg:#12301f;--bad:#f87171;--badbg:#3a1717;--warn:#fbbf24;--warnbg:#3a2a0e;--chip:#223044;--sel:#20324a}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(10px + env(safe-area-inset-top)) 12px 8px;border-bottom:1px solid var(--line)}
+h1{font-size:17px;margin:0;color:var(--acc)}
+.top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.home{text-decoration:none;color:inherit;opacity:.6;font-weight:400;margin-right:8px}
+button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;cursor:pointer}
+button.on,button.pri{background:var(--acc);color:var(--card);border-color:var(--acc)}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.meta{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px;gap:8px}
+#timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--acc);font-size:16px}
+#timer.low{color:var(--bad)}
+main{max-width:720px;margin:0 auto;padding:14px 12px 110px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px;box-shadow:0 6px 24px rgba(16,24,40,.07);margin-bottom:12px}
+.tag{display:inline-block;font-size:12px;background:var(--chip);color:var(--mute);border-radius:999px;padding:3px 10px;margin:0 4px 10px 0}
+.stem{white-space:pre-line;font-size:17.5px;font-weight:600;line-height:1.4;margin-bottom:14px}
+.opt{display:flex;gap:10px;width:100%;text-align:left;padding:12px;margin:7px 0;border-radius:12px;font-size:15.5px;line-height:1.35;align-items:flex-start;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.opt .l{flex:none;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--chip);font-weight:700;font-size:13.5px}
+.opt.pick{border-color:var(--acc);background:var(--sel)}
+.opt.pick .l{background:var(--acc);color:var(--card)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)} .opt.correct .l{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)} .opt.wrong .l{background:var(--bad);color:#fff}
+.fb{margin-top:12px;border-radius:12px;padding:12px 13px;background:var(--chip)}
+.fb p{margin:6px 0 0}
+.note{margin-top:10px;background:var(--warnbg);color:var(--warn);border-radius:12px;padding:10px 12px;font-size:14.5px}
+.ctl{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.ctl .row{max-width:720px;margin:0 auto;flex-wrap:nowrap}
+.ctl button{flex:1;padding:12px 4px;font-size:15px;font-weight:600}
+#flag.on{background:var(--warnbg);color:var(--warn);border-color:var(--warn)}
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.panel{background:var(--card);width:100%;max-width:720px;max-height:86vh;border-radius:18px 18px 0 0;display:flex;flex-direction:column}
+.ph{display:flex;gap:6px;align-items:center;padding:12px;border-bottom:1px solid var(--line)}
+.ph h2{font-size:16px;margin:0;flex:1}
+.grid{overflow:auto;padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.grid button{padding:10px 0;font-weight:600;font-variant-numeric:tabular-nums}
+.grid .a{background:var(--acc);color:var(--card);border-color:var(--acc)}
+.grid .f{box-shadow:inset 0 0 0 2px var(--warn)}
+.grid .cur{outline:2px solid var(--ink);outline-offset:1px}
+.legend{padding:0 12px 4px;font-size:13px;color:var(--mute)}
+.pf{padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:flex;gap:6px}
+.pf button{flex:1;padding:12px;font-weight:600}
+.big{font-size:40px;font-weight:800;color:var(--acc);line-height:1.1}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+td{padding:6px 2px;border-bottom:1px solid var(--line)} td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 12px}
+.muted{color:var(--mute);font-size:14px}
+.part{display:block;text-decoration:none;color:var(--ink)} .part b{display:block;margin-bottom:4px}
+.back{color:var(--acc)}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><h1><a href="../index.html" class="home">&#8249; Home</a>Community_Medicine_(1)</h1><span id="timer"></span></div>
+ <div class="meta" id="examMeta"></div>
+</header>
+<main id="main"></main>
+<div class="ctl hidden" id="ctl"><div class="row">
+ <button id="prev">&#8249; Prev</button><button id="flag">Flag</button><button id="grid">Questions</button><button id="next">Next &#8250;</button>
+</div></div>
+<div class="sheet" id="sheet" hidden><div class="panel">
+ <div class="ph"><h2>Questions</h2><button id="close">Close</button></div>
+ <div class="legend">Filled: answered. Amber ring: flagged. Tap a number to go there.</div>
+ <div class="grid" id="gridList"></div>
+ <div class="pf"><button id="submit" class="pri">Submit paper</button></div>
+</div></div>
+<script>
+// One page per past paper file. A file that holds several papers has several parts, each with its own timer and saved attempts.
+// PARTS order, part ids and question ids must never change once published.
+const PARTS=[{"id": "p1", "t": "", "m": 39, "d": [{"s": "Reproductive and child health", "q": "Colostrum contains which vitamin in rich amount?", "o": {"A": "Vitamin k", "B": "Vitamin A", "C": "Vitamin E", "D": "Vitamin B1"}, "a": "B", "e": "Colostrum is rich in vitamin A (beta-carotene gives its yellow colour), protein and antibodies. Breast milk is low in vitamin K, which is why newborns are given vitamin K at birth.", "k": "", "id": "p1-1"}, {"s": "Reproductive and child health", "q": "Low birth baby in intrauterine is called as?", "o": {"A": "Preterm baby", "B": "Small for gestational age", "C": "Low birth weight (LBW) baby", "D": "Intrauterine growth restriction (IUGR)"}, "a": "D", "e": "IUGR means the fetus fails to achieve its growth potential in utero. Low birth weight (under 2.5 kg) and small for gestational age (below the 10th percentile) describe the weight for a baby regardless of the cause, and a small baby may simply be constitutionally small.", "k": "", "id": "p1-2"}, {"s": "Concepts and epidemiology", "q": "SMART is a widely used framework in research and project planning to ensure objectives are well-defined and achievable. It stands for?", "o": {"A": "Scientific", "B": "Specific", "C": "Sustainable", "D": "Structured"}, "a": "B", "e": "SMART objectives are Specific, Measurable, Achievable, Relevant (or Realistic) and Time-bound. Specific means the objective states clearly what is to be done, in whom and where.", "k": "", "id": "p1-3"}, {"s": "Environment, occupation and nutrition", "q": "Which one of the following is reference protein food?", "o": {"A": "Meat", "B": "Egg", "C": "Beans", "D": "Pulses"}, "a": "B", "e": "Egg protein contains all essential amino acids in ideal proportions and is used with near 100% efficiency, so it is taken as the reference protein against which other proteins are compared.", "k": "", "id": "p1-4"}, {"s": "Concepts and epidemiology", "q": "For a person having hearing loss the doctor gave him hearing aids. What kind of rehabilitation is this?", "o": {"A": "Social rehabilitation", "B": "Vocational rehabilitation", "C": "Medical rehabilitation"}, "a": "C", "e": "Medical rehabilitation is restoration of function, and a hearing aid restores the function of hearing. Vocational rehabilitation restores the capacity to earn a livelihood, and social rehabilitation restores family and social relationships.", "k": "", "id": "p1-5"}, {"s": "Communicable and non-communicable diseases", "q": "Method which used for contaminated water which kills spores too ?", "o": {"A": "Disinfection", "B": "Sterilization", "C": "Chlorination", "D": "Boiling"}, "a": "B", "e": "Sterilization kills all forms of microbial life including bacterial spores. Disinfection kills pathogenic organisms but not necessarily spores, and boiling does not reliably kill spores.", "k": "", "id": "p1-6"}, {"s": "Environment, occupation and nutrition", "q": "Hardness of water is primarily due to which compound in water?", "o": {"A": "Sodium sulfate", "B": "Calcium Bicarbonate", "C": "Magnesium Sulphate", "D": "Sodium Chloride"}, "a": "B", "e": "Calcium bicarbonate causes temporary hardness, removed by boiling. Sulphates and chlorides of calcium and magnesium cause permanent hardness, removed by sodium carbonate or the base exchange (permutit) process.", "k": "Magnesium sulphate also causes hardness (permanent type), so C is partly right. Calcium bicarbonate is the expected answer.", "id": "p1-7"}, {"s": "Concepts and epidemiology", "q": "Which test will be used to compare two quantitative (continuous) variables in a study?", "o": {"A": "Chi-Square", "B": "Anova", "C": "T- Test", "D": "Quasi"}, "a": "C", "e": "The t-test compares the means of a quantitative variable between two groups. ANOVA is used for three or more groups, and the chi-square test is for qualitative data (proportions).", "k": "", "id": "p1-8"}, {"s": "Reproductive and child health", "q": "The most beneficial effect of using condoms compared to other methods of contraception?", "o": {"A": "No STD will occur", "B": "No side effects from hormones", "C": "No pregnancy will occur", "D": "Easier to use than other"}, "a": "A", "e": "Condoms are the method that also protects against sexually transmitted infections, by preventing contact with genital secretions. Other methods also avoid hormones (copper IUCD), and many prevent pregnancy more reliably.", "k": "'No STD will occur' is too absolute: condoms greatly reduce the risk but do not remove it completely. It is still the best option.", "id": "p1-9"}, {"s": "Environment, occupation and nutrition", "q": "In a small town near a cement factory, workers and residents report respiratory issues like coughing and shortness of breath. Health experts suspect exposure to a harmful mineral in the cement dust. What can be the possible mineral?", "o": {"A": "Asbestos", "B": "Silica", "C": "Magnesium", "D": "Iron"}, "a": "B", "e": "Cement dust contains silica, and inhaling it causes cough and breathlessness (silicosis). Asbestos exposure is linked to asbestos cement products, insulation and mining rather than ordinary cement dust.", "k": "", "id": "p1-10"}, {"s": "Environment, occupation and nutrition", "q": "What does the term Ergonomics mean?", "o": {"A": "Make the job suitable for worker", "B": "Make the worker suitable for job"}, "a": "A", "e": "Ergonomics is defined as fitting the job to the worker: machines, tools and work methods are designed around human capabilities. Fitting the worker to the job is the aim of pre-placement examination instead.", "k": "", "id": "p1-11"}, {"s": "Health systems and services", "q": "The study of aging is called as?", "o": {"A": "Eugenics", "B": "Gerontology", "C": "Geriatrics", "D": "Pediatrics"}, "a": "B", "e": "Gerontology is the study of the physical and psychological changes of old age, including its social and medical aspects. Geriatrics (clinical gerontology) is the medical care of the aged.", "k": "The answer marked on this paper is C.", "id": "p1-12"}, {"s": "Concepts and epidemiology", "q": "In a study, data is obtained from past participants. Which might contribute to more confounding?", "o": {"A": "Researcher", "B": "Recall", "C": "Analyzer", "D": "Observer"}, "a": "B", "e": "Participants remember past exposures inaccurately or selectively (cases often remember more than controls). This is recall bias, typical of case control studies.", "k": "The question says confounding, but recall is a type of bias, not a confounder. Recall is still the expected answer.", "id": "p1-13"}, {"s": "Communicable and non-communicable diseases", "q": "A person has a BMI of 45. In which category does this BMI fall in?", "o": {"A": "Normal", "B": "Pre-Obese", "C": "Obese Class II", "D": "Obese Class III"}, "a": "D", "e": "A BMI of 40 or more is obese class III (very severe or morbid obesity). Class I is 30.0-34.9 and class II is 35.0-39.9.", "k": "", "id": "p1-14"}, {"s": "Concepts and epidemiology", "q": "Villagers get water from rivers. Instalment of sanitary well in village is termed as which approach?", "o": {"A": "Health promotion (Community base approach)", "B": "Curative", "C": "Diagnostic", "D": "Rehabilitation"}, "a": "A", "e": "Providing safe water is an environmental modification, which is a component of health promotion (primary prevention). It improves the health of the whole community and is not directed at treating patients.", "k": "", "id": "p1-15"}, {"s": "Reproductive and child health", "q": "Exclusive breastfeeding is recommended for how many months?", "o": {"A": "2 months", "B": "4 months", "C": "6 months", "D": "8 months"}, "a": "C", "e": "WHO recommends exclusive breastfeeding for the first 6 months, then complementary foods with continued breastfeeding up to 2 years or beyond.", "k": "", "id": "p1-16"}, {"s": "Communicable and non-communicable diseases", "q": "If a person has a persistent cough, it is important to investigate pulmonary tuberculosis (TB) after the cough lasts for how much duration?", "o": {"A": "1 week", "B": "2 weeks", "C": "3 weeks", "D": "4 weeks"}, "a": "B", "e": "WHO and the national TB programme define a presumptive pulmonary TB case as anyone with cough for 2 weeks or more, who should have sputum examined. The earlier cut-off was 3 weeks.", "k": "Older textbooks give 3 weeks; 2 weeks is the current cut-off.", "id": "p1-17"}, {"s": "Health systems and services", "q": "The process in which every individual gets an equal opportunity to represent or participate is known as?", "o": {"A": "Equality", "B": "Equity", "C": "Inclusion", "D": "Fair representation"}, "a": "A", "e": "Equality means the same opportunity for every individual. Equity differs because it distributes according to need, so some people receive more than others.", "k": "", "id": "p1-18"}, {"s": "Environment, occupation and nutrition", "q": "During radioactive decay, Cobalt emits which type of rays?", "o": {"A": "X- rays", "B": "Alpha rays", "C": "Beta rays", "D": "Gamma rays"}, "a": "D", "e": "Cobalt-60 gives off high-energy, deeply penetrating gamma rays, which are used in teletherapy for cancer. It also releases a low-energy beta particle, but this is absorbed by the source capsule and is not used for treatment.", "k": "Cobalt-60 also emits beta particles, so C is partly true. Gamma rays are the ones used in treatment and are the expected answer.", "id": "p1-19"}, {"s": "Communicable and non-communicable diseases", "q": "It is brought to an entomologist, a mosquito with white dots on a black body. What is it?", "o": {"A": "Anopheles", "B": "Aedes aegypti", "C": "Citrus beetle", "D": "Sandfly"}, "a": "B", "e": "Aedes aegypti, the \"tiger mosquito\", is recognised by white markings on its black body and legs. It bites by day and transmits dengue, yellow fever, chikungunya and Zika.", "k": "", "id": "p1-20"}, {"s": "Concepts and epidemiology", "q": "During an outspread of a disease, A villager came to hospital, and it was the first case reported by a clinician. What is it called as?", "o": {"A": "Index case", "B": "Primary case", "C": "Secondary case", "D": "Tertiary case"}, "a": "A", "e": "The index case is the first case identified or reported to the investigator. The primary case is the first case that actually occurred, which may be identified only later.", "k": "", "id": "p1-21"}, {"s": "Concepts and epidemiology", "q": "The possible cause of declining birth rates in Stage 3 of demographic transition is?", "o": {"A": "Improvement in healthcare", "B": "Increase in infant mortality", "C": "Decrease in Urbanization"}, "a": "A", "e": "Better health care lets more children survive and makes family planning available, so couples choose smaller families. High infant mortality, early marriage and low female literacy all keep the birth rate high, and urbanization rises rather than falls in this stage.", "k": "", "id": "p1-22"}, {"s": "Environment, occupation and nutrition", "q": "The most effective and widely used method for disposing of human body parts, organs, and other biomedical waste?", "o": {"A": "Composting", "B": "Autoclave", "C": "Incineration", "D": "Landfilling"}, "a": "C", "e": "Human tissues, organs and body parts (anatomical waste) are best destroyed by incineration. Autoclaving suits infectious items but not body parts, and composting or landfilling them is not acceptable.", "k": "", "id": "p1-23"}, {"s": "Environment, occupation and nutrition", "q": "Which method is used for purification of contaminated water on a large scale?", "o": {"A": "Chlorination", "B": "Cl2 gas", "C": "Super Chlorination", "D": "Filtration"}, "a": "C", "e": "Superchlorination means adding a large dose of chlorine and then removing the excess (dechlorination). It is used for heavily polluted water whose quality fluctuates greatly.", "k": "Loosely worded: filtration and ordinary chlorination (usually with chlorine gas) are also used on a large scale. The word contaminated points to superchlorination.", "id": "p1-24"}, {"s": "Communicable and non-communicable diseases", "q": "Cut off value of cholesterol that increases risk of ischemic heart disease?", "o": {"A": "200mg/dl", "B": "240mg/dl", "C": "300mg/dl", "D": "180mg/dl"}, "a": "A", "e": "Serum cholesterol should be kept below 200 mg/dl; values above this carry a clearly rising CHD risk.", "k": "The answer marked on this paper is B. Disputed cut-off. 200 mg/dl is the desirable upper limit, above which risk starts to rise; 240 mg/dl is the level labelled high. The Excel MCQ section quotes 220 mg/dl, which is not offered here.", "id": "p1-25"}, {"s": "Health systems and services", "q": "MDG 5 (Millennium Development Goal 5) focused on improving?", "o": {"A": "Maternal health", "B": "Child health", "C": "Universal education", "D": "Combat HIV, AIDS"}, "a": "A", "e": "MDG 5 was to improve maternal health (reduce MMR by three quarters and achieve universal access to reproductive health). MDG 4 was child mortality and MDG 6 HIV/AIDS and malaria.", "k": "", "id": "p1-26"}, {"s": "Concepts and epidemiology", "q": "Which one of following is the source of ventilation?", "o": {"A": "HVAC system", "B": "Air purifier", "C": "Mechanical fans", "D": "Exhaust vents"}, "a": "D", "e": "Exhaust ventilation removes stale air to the outside, and the vacuum created lets fresh air enter the room. Fans only move the air already in the room, and an air purifier only filters it.", "k": "An HVAC system also ventilates (air conditioning is listed with the mechanical methods), so A is defensible. Exhaust vents is the expected answer.", "id": "p1-27"}, {"s": "Communicable and non-communicable diseases", "q": "A woman has difficulty in speech due to which she failed three times in exams. What type of limitation is this?", "o": {"A": "Disease", "B": "Impairment", "C": "Disability", "D": "Handicap"}, "a": "D", "e": "Handicap is the disadvantage, resulting from an impairment or disability, that prevents a person from fulfilling a normal role such as passing examinations. The difficulty in speaking itself is the disability.", "k": "", "id": "p1-28"}, {"s": "Environment, occupation and nutrition", "q": "Mixing of water and starch in milk. This process is known as?", "o": {"A": "Food fortification", "B": "Food adulteration", "C": "Homogenization", "D": "Pasteurization"}, "a": "B", "e": "Adulteration is the mixing, substitution or removal of substances that lowers the quality of food, usually for profit. Fortification adds nutrients, homogenization breaks up fat globules and pasteurization is heat treatment.", "k": "", "id": "p1-29"}, {"s": "Concepts and epidemiology", "q": "Epidemiological triad for initiation of disease?", "o": {"A": "Agent, Host, Environment", "B": "Pathogen, Immunity, Climate", "C": "Vector, Host, Pathogen", "D": "Bacteria, Virus, Host"}, "a": "A", "e": "The epidemiological triad is agent, host and environment. Disease begins only when the three interact.", "k": "", "id": "p1-30"}, {"s": "Communicable and non-communicable diseases", "q": "Case fatality rate is 100% for which disease?", "o": {"A": "Measles", "B": "Rubella", "C": "Rabies", "D": "Influenza"}, "a": "C", "e": "Once clinical rabies (hydrophobia) develops it is almost invariably fatal, a case fatality rate of about 100%, so prevention by prompt post-exposure prophylaxis is everything.", "k": "", "id": "p1-31"}, {"s": "Environment, occupation and nutrition", "q": "Which rays are used for diagnostic and therapeutic purposes?", "o": {"A": "X rays", "B": "Alpha rays", "C": "Gamma rays", "D": "Ultraviolet rays"}, "a": "A", "e": "X-rays are used for diagnosis (radiography, fluoroscopy, CT) and, at high energy, for radiotherapy of cancer. Gamma rays also have both uses, in nuclear scans and cobalt therapy, but X-rays are by far the most common.", "k": "Gamma rays also have both uses, so C is defensible. X-rays are the expected answer.", "id": "p1-32"}, {"s": "Environment, occupation and nutrition", "q": "The Horrocks Apparatus is used to determine the?", "o": {"A": "Residual chlorine", "B": "Chlorine demand", "C": "Free chlorine", "D": "Total chlorine"}, "a": "B", "e": "Horrocks' apparatus estimates the chlorine demand of water, from which the dose of bleaching powder is worked out. Residual chlorine is tested by the orthotolidine and orthotolidine-arsenite tests.", "k": "", "id": "p1-33"}, {"s": "Reproductive and child health", "q": "Mechanism of action of combined oral contraceptives (COCs)?", "o": {"A": "Inhibiting ovulation", "B": "Promoting fertilization", "C": "Enhancing uterine implantation", "D": "Increasing ovarian follicle release"}, "a": "A", "e": "The oestrogen and progestogen suppress FSH and LH release, so ovulation does not occur. Thickening of cervical mucus is the main action of progestogen-only pills.", "k": "", "id": "p1-34"}, {"s": "Communicable and non-communicable diseases", "q": "Oral polio vaccine (OPV) is recommended over inactivated polio?", "o": {"A": "It covers 90% immunization on first dose", "B": "Free vaccine by WHO", "C": "Herd immunity"}, "a": "C", "e": "Vaccine virus is shed in faeces and spreads to contacts, and OPV gives intestinal immunity that blocks wild virus transmission, producing herd immunity. IPV does neither as well.", "k": "", "id": "p1-35"}, {"s": "Reproductive and child health", "q": "Contraindication for use of Intrauterine devices (IUD's) is?", "o": {"A": "Pregnancy", "B": "Cervical cancer", "C": "Current pelvic infection", "D": "Menstrual irregularities"}, "a": "C", "e": "Current pelvic infection (PID) is an absolute contraindication because inserting an IUCD can worsen and spread the infection. Menstrual irregularity alone is not an absolute contraindication unless there is undiagnosed vaginal bleeding.", "k": "Flawed question: suspected pregnancy and cancer of the cervix are also absolute contraindications in Excel (p.260), so A and B are correct too. Current pelvic infection is the expected answer.", "id": "p1-36"}, {"s": "Concepts and epidemiology", "q": "The most used measure for assessing the fertility of a population?", "o": {"A": "Total Fertility Rate (TFR)", "B": "General Fertility Rate (GFR)", "C": "Net Reproduction Rate (NRR)", "D": "Gross Reproduction Rate (GRR)"}, "a": "A", "e": "TFR is free of the age-sex structure of the population and gives the completed family size, so it is the best single measure of fertility; CBR is the crudest.", "k": "", "id": "p1-37"}, {"s": "Communicable and non-communicable diseases", "q": "Pregnant lady with fever and rash developed in first trimester give birth to baby with congenital cataract, heart anomaly and deafness. It is due to?", "o": {"A": "Toxoplasma gondii", "B": "Rubella", "C": "Measles", "D": "Mumps"}, "a": "B", "e": "Cataract, deafness and heart disease (typically patent ductus arteriosus) form the classic triad of congenital rubella syndrome after first trimester infection; microcephaly and low birth weight may also occur. Toxoplasmosis typically causes chorioretinitis, hydrocephalus and intracranial calcification.", "k": "", "id": "p1-38"}, {"s": "Concepts and epidemiology", "q": "Perinatal deaths are more common in females who give birth in an institutional setting compared to those who give birth at home. Which type of association?", "o": {"A": "Temporal", "B": "Spurious", "C": "Direct", "D": "Indirect"}, "a": "B", "e": "This is a spurious (non-causal) association: hospitals receive more high risk deliveries, so the higher death rate reflects the selection of cases, not harm from hospital delivery.", "k": "", "id": "p1-39"}]}];
+const BASE='mb4y_cmed_communitymedicine1';
+let PT=null,DATA=[],MIN=0,KEY='',HKEY='',byId={};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function load(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+let st=null, hist=[], i=0, view='all', tick=null;
+function order(){return (st&&st.order&&st.order.length===DATA.length)?st.order.map(id=>byId[id]).filter(Boolean):DATA}
+function fmt(s){s=Math.max(0,Math.round(s));const m=Math.floor(s/60),x=s%60;return m+':'+String(x).padStart(2,'0')}
+function left(){return st.start+MIN*60000-Date.now()}
+function persist(){save(KEY,st)}
+
+function intro(){
+ clearInterval(tick);$('timer').textContent='';$('ctl').classList.add('hidden');$('examMeta').textContent='';
+ let h=(PARTS.length>1?`<p style="margin:0 0 10px"><a href="#" class="back">&#8249; All papers in this file</a></p>`:'')+`<div class="card">${PT.t?`<h2 style="font-size:18px;margin:0 0 8px">${esc(PT.t)}</h2>`:''}<p style="margin-top:0">The questions are in the same order as in the paper, 1 mark each. The answers were checked again for this site, so some differ from the ones marked on the paper. An exam note tells you when that happens.</p>
+ <table><tr><td>Questions</td><td>${DATA.length}</td></tr><tr><td>Time</td><td>${MIN} minutes</td></tr></table>
+ <p class="muted">The timer keeps running if you close the page, like a real exam. You can change answers and flag questions until you submit. Answers and explanations are shown after you submit.</p>
+ <label class="muted" style="display:flex;gap:8px;align-items:center;margin:10px 0"><input type="checkbox" id="shuf" style="width:20px;height:20px">Shuffle the question order</label>
+ <button class="pri" id="start" style="width:100%;padding:14px;font-weight:700">Start paper</button></div>`;
+ if(hist.length)h+=`<div class="card"><b>Your attempts</b><table>${hist.slice().reverse().map(a=>`<tr><td>${esc(new Date(a.t).toLocaleDateString())}</td><td>${a.c}/${a.n} (${Math.round(a.c/a.n*100)}%) in ${fmt(a.s)}</td></tr>`).join('')}</table></div>`;
+ $('main').innerHTML=h;
+ $('start').onclick=()=>{let ord=DATA.map(d=>d.id);if($('shuf').checked){for(let k=ord.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[ord[k],ord[j]]=[ord[j],ord[k]]}}
+  st={start:Date.now(),ans:{},flag:[],order:ord,done:0};persist();i=0;exam()};
+}
+
+function exam(){
+ $('ctl').classList.remove('hidden');clearInterval(tick);
+ const upd=()=>{const l=left();$('timer').textContent=fmt(l/1000);$('timer').classList.toggle('low',l<5*60000);if(l<=0)finish(true)};
+ upd();tick=setInterval(upd,1000);show();
+}
+function show(){
+ const L=order(),d=L[i],a=st.ans[d.id];
+ $('examMeta').innerHTML=`<span>${PARTS.length>1?`<a href="#" class="back">All papers</a> &middot; `:''}Question ${i+1} of ${L.length}</span><span>Answered ${Object.keys(st.ans).length}/${L.length}</span>`;
+ $('main').innerHTML=`<div class="card"><span class="tag">${esc(d.s)}</span><div class="stem">${i+1}. ${esc(d.q)}</div>`+
+  Object.keys(d.o).map(k=>`<button class="opt ${a===k?'pick':''}" data-k="${k}"><span class="l">${k}</span><span>${esc(d.o[k])}</span></button>`).join('')+
+  (a?`<p class="muted" style="margin:8px 0 0">Tap your choice again to clear it.</p>`:'')+`</div>`;
+ $('flag').classList.toggle('on',st.flag.includes(d.id));$('flag').textContent=st.flag.includes(d.id)?'Flagged':'Flag';
+ $('next').textContent=i===L.length-1?'Finish':'Next ›';window.scrollTo({top:0});
+}
+$('main').addEventListener('click',e=>{if(!PT||!st||st.done)return;const b=e.target.closest('.opt');if(!b)return;const d=order()[i];
+ if(st.ans[d.id]===b.dataset.k)delete st.ans[d.id];else st.ans[d.id]=b.dataset.k;persist();show()});
+$('prev').onclick=()=>{if(i>0){i--;show()}};
+$('next').onclick=()=>{if(i<DATA.length-1){i++;show()}else openGrid()};
+$('flag').onclick=()=>{const id=order()[i].id;st.flag=st.flag.includes(id)?st.flag.filter(x=>x!==id):st.flag.concat(id);persist();show()};
+function openGrid(){const L=order();
+ $('gridList').innerHTML=L.map((d,k)=>`<button data-i="${k}" class="${st.ans[d.id]?'a':''} ${st.flag.includes(d.id)?'f':''} ${k===i?'cur':''}">${k+1}</button>`).join('');
+ const un=L.length-Object.keys(st.ans).length;$('submit').textContent=un?`Submit paper (${un} unanswered)`:'Submit paper';delete $('submit').dataset.arm;
+ $('sheet').hidden=false}
+$('grid').onclick=openGrid;$('close').onclick=()=>{$('sheet').hidden=true};
+$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('sheet').hidden=true});
+$('gridList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;i=+b.dataset.i;$('sheet').hidden=true;show()});
+$('submit').onclick=()=>{const b=$('submit');if(!b.dataset.arm){b.dataset.arm=1;b.textContent='Tap again to submit and see your score';return}$('sheet').hidden=true;finish(false)};
+document.addEventListener('keydown',e=>{if(!PT||!st||st.done||!$('sheet').hidden)return;const d=order()[i];const map={'1':'A','2':'B','3':'C','4':'D','5':'E','6':'F'};const k=map[e.key]||e.key.toUpperCase();
+ if(d.o[k]){st.ans[d.id]=k;persist();show()}else if(e.key==='ArrowRight')$('next').click();else if(e.key==='ArrowLeft')$('prev').click()});
+
+function finish(timeUp){
+ if(!st||st.done)return;clearInterval(tick);
+ st.done=Math.min(Date.now(),st.start+MIN*60000);st.timeUp=!!timeUp;
+ const c=DATA.filter(d=>st.ans[d.id]===d.a).length;
+ hist.push({t:st.done,c,n:DATA.length,s:(st.done-st.start)/1000});save(HKEY,hist);persist();view='all';results();
+}
+function results(){
+ clearInterval(tick);$('ctl').classList.add('hidden');$('timer').textContent='';
+ const L=order(),c=L.filter(d=>st.ans[d.id]===d.a).length,un=L.filter(d=>!st.ans[d.id]).length,n=L.length;
+ $('examMeta').innerHTML=`<span>Submitted ${esc(new Date(st.done).toLocaleString())}</span><span>${st.timeUp?'Time ran out':''}</span>`;
+ const part=f=>{const g=L.filter(f);return `${g.filter(d=>st.ans[d.id]===d.a).length}/${g.length}`};
+ const secs=[...new Set(L.map(d=>d.s))];
+ let h=`<div class="card"><div class="big">${c}/${n}</div><div class="muted">${Math.round(c/n*100)}% correct, ${n-c-un} wrong, ${un} unanswered, time ${fmt((st.done-st.start)/1000)}</div>
+ <table>${secs.map(s=>`<tr><td>${esc(s)}</td><td>${part(d=>d.s===s)}</td></tr>`).join('')}</table>
+ <button class="pri" id="again" style="width:100%;padding:12px;margin-top:12px;font-weight:600">Take this paper again</button>${PARTS.length>1?'<p style="margin:12px 0 0;text-align:center"><a href="#" class="back">All papers in this file</a></p>':''}</div>
+ <div class="filters">${[['all','All'],['wrong','Wrong'],['un','Unanswered'],['flag','Flagged']].map(([k,t])=>`<button data-v="${k}" class="${view===k?'on':''}">${t}</button>`).join('')}</div>`;
+ const show=L.map((d,k)=>[d,k]).filter(([d])=>view==='all'||(view==='wrong'&&st.ans[d.id]&&st.ans[d.id]!==d.a)||(view==='un'&&!st.ans[d.id])||(view==='flag'&&st.flag.includes(d.id)));
+ h+=show.length?show.map(([d,k])=>{const p=st.ans[d.id];
+  return `<div class="card"><span class="tag">${esc(d.s)}</span>${p?'':'<span class="tag">Not answered</span>'}<div class="stem">${k+1}. ${esc(d.q)}</div>`+
+  Object.keys(d.o).map(x=>`<div class="opt ${x===d.a?'correct':(x===p?'wrong':'')}"><span class="l">${x}</span><span>${esc(d.o[x])}</span></div>`).join('')+
+  `<div class="fb"><b>${p===d.a?'Correct.':'Answer: '+esc(d.a)+'.'}</b>${d.e?`<p>${esc(d.e)}</p>`:''}${d.p?`<p class="muted">${esc(d.p)}</p>`:''}</div>`+
+  (d.k?`<div class="note"><b>Exam note:</b> ${esc(d.k)}</div>`:'')+`</div>`}).join(''):'<p class="muted" style="text-align:center">Nothing here.</p>';
+ $('main').innerHTML=h;window.scrollTo({top:0});
+ $('again').onclick=()=>{const b=$('again');if(!b.dataset.arm){b.dataset.arm=1;b.textContent='Tap again to start a new attempt';return}st=null;save(KEY,null);intro()};
+ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{view=b.dataset.v;results()});
+}
+let canStore=true;try{localStorage.setItem('__t','1');localStorage.removeItem('__t')}catch(e){canStore=false}
+if(!canStore){const w=document.createElement('div');w.style.cssText='background:#fdecea;color:#b42318;padding:10px 12px;font-size:14px;text-align:center';
+ w.textContent='This view cannot save your answers. Open this page in Chrome or Safari (not the WhatsApp preview).';document.body.prepend(w)}
+function list(){
+ clearInterval(tick);PT=null;st=null;$('timer').textContent='';$('ctl').classList.add('hidden');$('sheet').hidden=true;$('examMeta').textContent=PARTS.length+' papers in this file';
+ $('main').innerHTML=PARTS.map(p=>{const h=load(BASE+'_'+p.id+'_hist_v1',[]),s=load(BASE+'_'+p.id+'_v1',null),b=h.length?Math.max(...h.map(a=>Math.round(a.c/a.n*100))):null;
+  return `<a class="card part" href="#${p.id}"><b>${esc(p.t)}</b><span class="muted">${p.d.length} MCQs, ${p.m} minutes${s&&!s.done?', in progress':b!==null?', best score '+b+'%':''}</span></a>`}).join('');
+ window.scrollTo({top:0});
+}
+function go(){
+ const id=location.hash.slice(1),p=PARTS.length===1?PARTS[0]:PARTS.find(x=>x.id===id);
+ if(!p)return list();
+ clearInterval(tick);$('sheet').hidden=true;PT=p;DATA=p.d;MIN=p.m;KEY=BASE+'_'+p.id+'_v1';HKEY=BASE+'_'+p.id+'_hist_v1';byId={};DATA.forEach(d=>byId[d.id]=d);
+ st=load(KEY,null);hist=load(HKEY,[]);i=0;view='all';
+ if(!st)intro();else if(st.done)results();else if(left()<=0)finish(true);else exam();
+}
+window.addEventListener('hashchange',go);go();
+
+</script>
+</body>
+</html>

@@ -18,8 +18,9 @@ main{max-width:520px;margin:0 auto}
 h1{color:var(--acc);font-size:26px;margin:0 0 4px}
 p.sub{color:var(--mute);margin:0 0 22px}
 h2{font-size:17px;margin:22px 0 10px}
+h3{font-size:15px;color:var(--mute);margin:16px 0 8px}
 a.btn{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 10px;text-decoration:none;color:var(--ink);box-shadow:0 4px 18px rgba(16,24,40,.06)}
-a.btn b{display:block;font-size:17px;color:var(--acc)}
+a.btn b{display:block;overflow-wrap:anywhere;font-size:17px;color:var(--acc)}
 a.btn span{color:var(--mute);font-size:14px}
 small{display:block;color:var(--mute);font-size:13px;margin-top:20px}
 </style>
@@ -47,11 +48,23 @@ const SUBJECTS = [
 ]},
 {name: "Community Medicine", links: [
   {href: "cmed/quiz.html", title: "MCQ Practice", desc: "1,718 MCQs with answers and explanations"},
-  {href: "cmed/flashcards.html", title: "Flashcards", desc: "1,415 tap-to-flip cards"}
+  {href: "cmed/flashcards.html", title: "Flashcards", desc: "1,415 tap-to-flip cards"},
+  {head: "Past papers"},
+  {href: "cmed/proff2025.html", title: "Cmed Proff 2025", desc: "120 MCQs, 120 minutes"},
+  {href: "cmed/proff2024.html", title: "Cmed Proff 2024 Solved", desc: "120 MCQs, 120 minutes"},
+  {href: "cmed/proff2023.html", title: "Cmed Proff 2023 Solved", desc: "76 MCQs, 76 minutes"},
+  {href: "cmed/hbs.html", title: "Com Med HBS", desc: "225 MCQs in 3 parts"},
+  {href: "cmed/term12022.html", title: "Community medicine Term 1 2022", desc: "75 MCQs, 75 minutes"},
+  {href: "cmed/communitymedicine1.html", title: "Community_Medicine_(1)", desc: "39 MCQs, 39 minutes"},
+  {href: "cmed/compiled2024.html", title: "Community_Medicine_2024_Compiled", desc: "36 MCQs, 36 minutes"},
+  {href: "cmed/communitymcqs.html", title: "Community_Mcqs", desc: "603 MCQs in 7 parts"},
+  {href: "cmed/randommcqs.html", title: "Random mcqs", desc: "75 MCQs, 75 minutes"},
+  {href: "cmed/classtest.html", title: "community class Test mcqs", desc: "310 MCQs in 15 parts"},
+  {href: "cmed/mcqsbank.html", title: "Community_Medicine_MCQs_bank_Updated", desc: "534 MCQs in 23 parts"}
 ]},
 ];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-document.getElementById('list').innerHTML=SUBJECTS.map(s=>`<h2>${esc(s.name)}</h2>`+s.links.map(l=>`<a class="btn" href="${esc(l.href)}"><b>${esc(l.title)}</b><span>${esc(l.desc)}</span></a>`).join('')).join('');
+document.getElementById('list').innerHTML=SUBJECTS.map(s=>`<h2>${esc(s.name)}</h2>`+s.links.map(l=>l.head?`<h3>${esc(l.head)}</h3>`:`<a class="btn" href="${esc(l.href)}"><b>${esc(l.title)}</b><span>${esc(l.desc)}</span></a>`).join('')).join('');
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>

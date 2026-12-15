@@ -1,0 +1,1152 @@
+{
+"title": "Cmed Proff 2023 Solved",
+"intro": "The questions are in the same order as in the paper, 1 mark each. The answers were checked again for this site, so some differ from the ones marked on the paper. An exam note tells you when that happens.",
+"parts": [
+{
+"id": "p1",
+"t": "",
+"m": 76,
+"d": [
+{
+"s": "Concepts and epidemiology",
+"q": "Prognosis is the prediction of",
+"o": {
+"A": "Cause of illness",
+"B": "Complication of disease",
+"C": "Course of illness",
+"D": "Onset of illness",
+"E": "Outcome of illness"
+},
+"a": "E",
+"e": "Prognosis is the prediction of the probable outcome of a disease (recovery, disability or death). It takes the course into account, but the outcome is what is being forecast.",
+"k": "",
+"id": "p1-1"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "To control the rising incidence of non-communicable diseases, legislation based on tobacco control will be adopted to prevent onset of the risk behavior. This prevention will be;",
+"o": {
+"A": "Primordial prevention",
+"B": "Health promotion",
+"C": "Specific protection",
+"D": "Disability limitation",
+"E": "Rehabilitation"
+},
+"a": "A",
+"e": "Preventing the emergence of a risk behaviour (smoking) in the population is primordial prevention. Specific protection targets a particular disease agent, e.g. immunisation.",
+"k": "",
+"id": "p1-2"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Out of following steps of an Experimental study, the most important step, given the name \"Heart\" is;",
+"o": {
+"A": "Reference Population",
+"B": "Experimental populations",
+"C": "Randomization",
+"D": "Manipulation or Intervention",
+"E": "Follow up"
+},
+"a": "C",
+"e": "Randomisation is the heart of a controlled trial: it eliminates selection bias and makes study and control groups comparable for known and unknown factors.",
+"k": "",
+"id": "p1-3"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A researcher was interested to investigate relationship between development of \"mesothelioma of lungs\" and industrial exposure to asbestos. An appropriate study design he should prefer among the following would be;",
+"o": {
+"A": "Case control study",
+"B": "Cross-sectional comparative study",
+"C": "Experimental studies without control",
+"D": "Descriptive study",
+"E": "Non-Randomized controlled trials"
+},
+"a": "A",
+"e": "Mesothelioma is a rare disease with a very long latency (decades after asbestos exposure), so a case control study comparing past asbestos exposure in cases and controls is the best choice. Deliberate exposure in an experimental study would be unethical.",
+"k": "",
+"id": "p1-4"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In Observational Analytical epidemiological studies if \"Confounding factor\" is not controlled, may distort or confound the results of the study. Confounding can be controlled by;",
+"o": {
+"A": "Proper calibration of measuring instruments",
+"B": "Using closed ended questions",
+"C": "Using double blinding technique",
+"D": "Using matching technique",
+"E": "Using purposive sampling technique"
+},
+"a": "D",
+"e": "Matching controls to cases for confounding variables such as age and sex removes their distorting effect. Double blinding reduces observer and participant bias, not confounding.",
+"k": "",
+"id": "p1-5"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "During an Epidemic of Cholera, Dr Faraz visited the affected village. On first day, he checked first patient Raheem as suffering from Cholera. In his report he labeled him as:",
+"o": {
+"A": "Primary Case",
+"B": "Secondary case",
+"C": "Index case",
+"D": "A carrier",
+"E": "A reservoir"
+},
+"a": "C",
+"e": "The index case is the first case to come to the attention of the investigator. The primary case is the first case of the disease in the community, which may not be the one first detected.",
+"k": "",
+"id": "p1-6"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "If 'A' is true positive, 'B' is false positive, 'C' is false negative, 'D' is true negative, then 'A+C' means:",
+"o": {
+"A": "Total number of diseased",
+"B": "Total number of negative results",
+"C": "Total number of not diseased",
+"D": "Total number of positive results",
+"E": "Total number subjected to screening test"
+},
+"a": "A",
+"e": "True positives plus false negatives are everyone who actually has the disease; A + C is the denominator for sensitivity, A / (A + C).",
+"k": "",
+"id": "p1-7"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A researcher is interested to conduct a research about prevalence of anemia among women of reproductive age group (WORAG) in a rural area. The entire group of WORAG, involved in study, is an example of a:",
+"o": {
+"A": "Confounder",
+"B": "Parameter",
+"C": "Population",
+"D": "Sample",
+"E": "Statistic"
+},
+"a": "C",
+"e": "The whole group about which conclusions are drawn is the population; the women actually examined form the sample.",
+"k": "",
+"id": "p1-8"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Blackwater fever is a type of special manifestation of Malaria which is very fatal. It is caused by;",
+"o": {
+"A": "P. falciparum",
+"B": "P. malariae",
+"C": "P. ovale",
+"D": "P. vivax",
+"E": "P. knowlesi"
+},
+"a": "A",
+"e": "Blackwater fever is massive intravascular haemolysis with haemoglobinuria, a severe complication of P. falciparum malaria, often linked to quinine use.",
+"k": "",
+"id": "p1-9"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Hepatitis B is still nearly not curable. So main choice left with is prevention of it. The most effective strategy to prevent Hepatitis is;",
+"o": {
+"A": "Screening of blood for Hepatitis B before transfusion",
+"B": "Vaccination against Hepatitis B",
+"C": "Not to share razors/ blades/ Syringes",
+"D": "Remain confined to your marriage partner",
+"E": "Avoid unnecessary surgery and blood transfusion"
+},
+"a": "B",
+"e": "Vaccination protects against every route of transmission (blood, needles, sexual and mother to child), so it is the most effective strategy. Blood screening and not sharing razors or syringes each block only one route.",
+"k": "",
+"id": "p1-10"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "In modern life style, eating outside is a common trend. This social change has promoted frequent episodes of Food Poisoning. Among different types of Food Poisoning, few given features are usually present except;",
+"o": {
+"A": "Onset is with vomiting",
+"B": "Tenesmus present",
+"C": "Fever present",
+"D": "Secondary cases occur",
+"E": "Stools frequent containing blood and mucus"
+},
+"a": "D",
+"e": "Food poisoning affects a single group of people who shared a common meal, with no secondary cases. Secondary cases in the neighbourhood are typical of cholera, not food poisoning.",
+"k": "",
+"id": "p1-11"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "HIV has many minor and major manifestations in human body. Its main mode of action is by;",
+"o": {
+"A": "Disturbing hormonal balance",
+"B": "Breaking down immune system",
+"C": "Paralyzing Sensory nerves",
+"D": "Causing thrombosis",
+"E": "Decreasing platelets"
+},
+"a": "B",
+"e": "HIV infects and destroys CD4 T helper lymphocytes, progressively breaking down cell-mediated immunity and leading to opportunistic infections and cancers.",
+"k": "",
+"id": "p1-12"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Incubation Period of HIV infection is;",
+"o": {
+"A": "Six weeks",
+"B": "Six months",
+"C": "One year",
+"D": "Ten years",
+"E": "Uncertain"
+},
+"a": "E",
+"e": "The interval from infection to AIDS varies from months to many years (median around 10 years), so the incubation period is described as uncertain.",
+"k": "",
+"id": "p1-13"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A chemical that is used to prevent infection by killing or inhibiting pathogen growth on living tissues is;",
+"o": {
+"A": "Sterilant",
+"B": "Sanitizer",
+"C": "Disinfectant",
+"D": "Bacteriostatic agent",
+"E": "Antiseptic"
+},
+"a": "E",
+"e": "An antiseptic is applied to living tissues such as skin or wounds to inhibit or kill microorganisms. Disinfectants are used on inanimate objects.",
+"k": "",
+"id": "p1-14"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Coronary heart disease is very prevalent because of poor lifestyle. Modification of life style can improve the condition. But there are many non-modifiable risk factors also for example;",
+"o": {
+"A": "High blood Pressure",
+"B": "Age",
+"C": "Obesity",
+"D": "Hypercholesterolemia",
+"E": "Smoking"
+},
+"a": "B",
+"e": "Age, sex, genetic factors and family history cannot be changed. Blood pressure, obesity, cholesterol and smoking are modifiable.",
+"k": "",
+"id": "p1-15"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 35-year- old man who was hypertensive, smoker and had a positive family history of diabetes and obesity suddenly became unconscious. CT scan was suggestive of hemorrhagic stroke. The main risk factor of stroke in this person is;",
+"o": {
+"A": "Hypertension",
+"B": "Diabetes",
+"C": "Obesity",
+"D": "Smoking",
+"E": "Age"
+},
+"a": "A",
+"e": "Hypertension is the single most important risk factor for both haemorrhagic and ischaemic stroke at any age; diabetes, obesity and smoking contribute less.",
+"k": "",
+"id": "p1-16"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Population of an area X in 2023 is 18,00,000 and annual growth rate is 3.5%. With this growth rate the population of this area will become double in about:",
+"o": {
+"A": "70 years",
+"B": "35 years",
+"C": "20 years",
+"D": "17 years",
+"E": "14 years"
+},
+"a": "C",
+"e": "Doubling time is about 70 divided by the growth rate in percent: 70 / 3.5 = 20 years.",
+"k": "",
+"id": "p1-17"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Tenveer is a permanent resident of Karachi. During census, he was in Lahore. Census people counted him in Lahore instead of Karachi. This type of census was;",
+"o": {
+"A": "Pre- enumeration",
+"B": "Post- enumeration",
+"C": "Just- enumeration",
+"D": "de - facto",
+"E": "de - jure"
+},
+"a": "D",
+"e": "In a de facto census a person is counted where he is found at the time of the census, here Lahore. A de jure census would count him at his usual (permanent) residence, Karachi.",
+"k": "",
+"id": "p1-18"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Haris, 19 years of age, a student of FSc living in a rural area came to the Medical officer of a Basic Health Unit with complaint of Anorexia, weight loss and chronic constipation for consultation and treatment. Which of the below mentioned macronutrient would the Medical officer advise him to use to overcome the problem of constipation.",
+"o": {
+"A": "Protein",
+"B": "Mineral",
+"C": "Vitamin",
+"D": "Cellulose",
+"E": "Fats"
+},
+"a": "D",
+"e": "Cellulose (dietary fibre) absorbs water and adds bulk to the stool, which encourages bowel movements and relieves constipation.",
+"k": "",
+"id": "p1-19"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Out of many sources of animal proteins, one is taken as Reference Protein. Source taken as Reference Protein is;",
+"o": {
+"A": "Red meat",
+"B": "Chicken",
+"C": "Fish",
+"D": "Eggs",
+"E": "Mutton"
+},
+"a": "D",
+"e": "Egg protein contains all essential amino acids in ideal proportions and is used with near 100% efficiency, so it is taken as the reference protein against which other proteins are compared.",
+"k": "",
+"id": "p1-20"
+},
+{
+"s": "Reproductive and child health",
+"q": "Breast Milk is the most expensive gift from nature for a newborn. Breast Feeding should be started within:",
+"o": {
+"A": "Half an hour after birth",
+"B": "An hour after birth",
+"C": "Two hours after birth",
+"D": "Three hours after birth",
+"E": "Seven days after birth"
+},
+"a": "A",
+"e": "The Baby Friendly Hospital Initiative and Pakistan's breastfeeding policy say the newborn should be put to the breast within 30 minutes (half an hour) of a normal birth.",
+"k": "Two standards exist: half an hour is the textbook and national policy answer, while WHO's current wording is within one hour of birth (option B).",
+"id": "p1-21"
+},
+{
+"s": "Reproductive and child health",
+"q": "To improve child health and decrease Infant Mortality, different programs are being launched. One of them is Baby Friendly Hospitals. Primary purpose of this program is;",
+"o": {
+"A": "Increase contraceptive prevalence",
+"B": "Better care of newborn",
+"C": "Promote Breast feeding",
+"D": "Improve vaccination",
+"E": "Control of infections"
+},
+"a": "C",
+"e": "The Baby Friendly Hospital Initiative aims to protect, promote and support breastfeeding through hospital practices such as early initiation, rooming-in and no formula or bottles.",
+"k": "",
+"id": "p1-22"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A baby born full term and alive. He died because of pneumonia at the age of three weeks. This mortality will be categorized as:",
+"o": {
+"A": "Early neonatal",
+"B": "Late neonatal",
+"C": "Post neonatal",
+"D": "Infant",
+"E": "Perinatal"
+},
+"a": "B",
+"e": "Three weeks (21 days) falls in the late neonatal period, from day 7 to day 28. Early neonatal is the first 7 days, and post neonatal is from 28 days to 1 year.",
+"k": "",
+"id": "p1-23"
+},
+{
+"s": "Reproductive and child health",
+"q": "An examination which is not part of antenatal care during each visit is:",
+"o": {
+"A": "Weight of the woman",
+"B": "Blood pressure",
+"C": "Blood grouping",
+"D": "Urine examination",
+"E": "Fetal examination"
+},
+"a": "C",
+"e": "Blood group and Rh factor do not change, so they are tested once at booking; weight, blood pressure, urine for sugar and albumin, and fetal examination are repeated at every visit.",
+"k": "",
+"id": "p1-24"
+},
+{
+"s": "Reproductive and child health",
+"q": "One Main function of Contraceptive Methods is;",
+"o": {
+"A": "To bring out wanted pregnancies",
+"B": "To avoid unwanted pregnancies",
+"C": "To space the pregnancies",
+"D": "To improve fertility woman",
+"E": "To produce permanent infertility"
+},
+"a": "B",
+"e": "Contraception primarily prevents unwanted pregnancies; spacing is one use of it, and only sterilisation is permanent.",
+"k": "",
+"id": "p1-25"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The vital layer is collection of algae, microorganisms and aquatic life. It plays a major role in purification of water. it is formed in;",
+"o": {
+"A": "Rapid sand filter",
+"B": "Slow sand filter",
+"C": "Berkfield filter",
+"D": "Pasteure Chamberland filter",
+"E": "Katadyn filter"
+},
+"a": "B",
+"e": "The vital layer (Schmutzdecke, zoogleal or biological layer) forms on the sand bed of the slow sand filter within a few days; this is called ripening of the filter.",
+"k": "",
+"id": "p1-26"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "To make water fit for drinking, chlorination is the best method. Maximum allowable concentration of free residual Chlorine in drinking water is;",
+"o": {
+"A": "5 mg./L",
+"B": "1.0 mg./L",
+"C": "0.05 mg./L",
+"D": "5.0 mg./L",
+"E": "2.5 mg./L"
+},
+"a": "D",
+"e": "WHO sets the maximum (health-based guideline) value for free chlorine in drinking water at 5 mg/L. The usual recommended level is much lower: a minimum of 0.5 mg/L free residual chlorine after one hour of contact.",
+"k": "Faulty options: A (5 mg/L) and D (5.0 mg/L) are the same value as printed. Option D is probably a misprint for 0.5 mg/L, the figure printed and keyed in a similar local paper. Remember 0.5 mg/L as the recommended minimum and 5 mg/L as the maximum.",
+"id": "p1-27"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Solid human excreta which settle down in the septic tanks is called:",
+"o": {
+"A": "Sullage",
+"B": "Sludge",
+"C": "Sewage",
+"D": "Sewer",
+"E": "Garbage"
+},
+"a": "B",
+"e": "Sludge is the solid matter that settles at the bottom of a septic tank or sedimentation tank, where it is digested anaerobically. Scum is the floating layer.",
+"k": "",
+"id": "p1-28"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "When disease agent undergoes cyclic change only, but does not multiply in the body of vector; this process is called:",
+"o": {
+"A": "Cyclo-developmental transmission",
+"B": "Cyclo-propagative transmission",
+"C": "Incomplete metamorphosis",
+"D": "Mechanical transmission",
+"E": "Propagative transmission"
+},
+"a": "A",
+"e": "In cyclo-developmental transmission the agent develops but does not multiply in the vector, as with microfilariae in mosquitoes. In cyclo-propagative transmission it both develops and multiplies (malaria), and in propagative it only multiplies (plague in fleas).",
+"k": "",
+"id": "p1-29"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The period of time necessary for development of the disease agent in the arthropod, to become infective for human beings, is called:",
+"o": {
+"A": "Incubation period",
+"B": "Infective period",
+"C": "Generation time",
+"D": "Extrinsic incubation period",
+"E": "Period of communicability"
+},
+"a": "D",
+"e": "The extrinsic incubation period is the time the agent needs inside the vector before the vector can transmit it (e.g. 10-14 days for malaria in Anopheles). The incubation period proper refers to development in the human host.",
+"k": "",
+"id": "p1-30"
+},
+{
+"s": "Health systems and services",
+"q": "What is it called if the life expectancy is calculated subtracting probable duration of bed disability and inability to perform major activities?",
+"o": {
+"A": "Disability adjusted life years",
+"B": "Health adjusted life years",
+"C": "Health related quality of life",
+"D": "Physical quality of life index",
+"E": "Sullivan's index"
+},
+"a": "E",
+"e": "Sullivan's index is life expectancy minus the probable duration of bed disability and inability to perform major activities, i.e. expectation of life free of disability.",
+"k": "",
+"id": "p1-31"
+},
+{
+"s": "Health systems and services",
+"q": "The government of Pakistan has included Rota virus vaccine in the EPI program in order to prevent children from highly fatal diarrheal diseases. Which type of health indicator will be the best to show that it is being availed by the population?",
+"o": {
+"A": "Morbidity",
+"B": "Mortality",
+"C": "Health care Delivery",
+"D": "Utilization",
+"E": "Environmental"
+},
+"a": "D",
+"e": "Utilisation rates (e.g. vaccination coverage) show the proportion of people who actually use a service. Health care delivery indicators show availability, such as staff or facilities per population.",
+"k": "",
+"id": "p1-32"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A 40-year-old man has developed progressive visual loss and is unable to work in his current settings. This is an example of:",
+"o": {
+"A": "Impairment",
+"B": "Disability",
+"C": "Handicap",
+"D": "Rehabilitation",
+"E": "Infirmity"
+},
+"a": "C",
+"e": "Handicap is the social disadvantage resulting from an impairment or disability that prevents fulfilment of a normal role, such as employment. Defective vision itself is the impairment.",
+"k": "",
+"id": "p1-33"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "John Snow's investigation of cholera is considered a model for epidemiologic field investigations because it included a:",
+"o": {
+"A": "Heat map",
+"B": "Pie chart",
+"C": "Spot map",
+"D": "Bar graph",
+"E": "Pictogram"
+},
+"a": "C",
+"e": "Snow plotted cholera deaths on a spot map of Soho (1854), which pointed to the Broad Street pump as the source.",
+"k": "",
+"id": "p1-34"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A group of researchers wanted to investigate health effects of a nuclear power plant accident. They followed employees working at the power plant and classified them according to their exposure to ionizing radiation to ascertain outcomes after 10 years. Which study design is best suited for the purpose?",
+"o": {
+"A": "Cross sectional",
+"B": "Case control",
+"C": "Cohort",
+"D": "Randomized Controlled trial",
+"E": "Case Cohort"
+},
+"a": "C",
+"e": "Grouping people by exposure and following them forward for outcomes is a cohort study.",
+"k": "",
+"id": "p1-35"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A test result that indicates that a person does not have a specific disease or condition when the person actually does have the disease or condition is:",
+"o": {
+"A": "True positive",
+"B": "False positive",
+"C": "True negative",
+"D": "False negative"
+},
+"a": "D",
+"e": "A diseased person testing negative is a false negative; a high false negative rate means low sensitivity.",
+"k": "",
+"id": "p1-36"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The hypothesis formulated in such a way that depicts mean of sample 1 is equal to mean of sample 2 is called:",
+"o": {
+"A": "Null hypothesis",
+"B": "Directional hypothesis",
+"C": "Alternate hypothesis",
+"D": "Causal hypothesis",
+"E": "Complex hypothesis"
+},
+"a": "A",
+"e": "The null hypothesis states there is no difference between the groups; a test of significance tries to reject it.",
+"k": "",
+"id": "p1-37"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Out of 11 babies in a hospital, 5 babies weighed over 2.5 and 5 weighed less than 2.5. The value 2.5 represents:",
+"o": {
+"A": "Geometric mean",
+"B": "Arithmetic mean",
+"C": "Median",
+"D": "Mode",
+"E": "Mean deviation"
+},
+"a": "C",
+"e": "The median is the middle value of ordered data, with equal numbers of observations above and below it; with 11 babies it is the 6th value, 2.5 kg.",
+"k": "",
+"id": "p1-38"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The most effective method in order to prevent neonatal tetanus is:",
+"o": {
+"A": "Training of birth attendants",
+"B": "Immunization of adolescent girls",
+"C": "Immunization of pregnant women",
+"D": "Tetanus immunoglobulin to new born",
+"E": "Antibiotic prophylaxis to new born"
+},
+"a": "C",
+"e": "Tetanus toxoid given to the pregnant woman (at least 2 doses) produces antibodies that cross the placenta and protect the newborn; clean delivery practices are the supporting measure.",
+"k": "",
+"id": "p1-39"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which of these TB tests is endorsed by the WHO and recommended as an initial diagnostic test in individuals suspected of multidrug resistant or HIV-associated TB?",
+"o": {
+"A": "HRCT",
+"B": "Montoux Test",
+"C": "TB Mycodot",
+"D": "Gene Xpert",
+"E": "Sputum for AFB"
+},
+"a": "D",
+"e": "GeneXpert MTB/RIF is a rapid cartridge PCR test that detects M. tuberculosis and rifampicin resistance within 2 hours, so WHO recommends it first in suspected MDR-TB and HIV-associated TB. Smear microscopy misses many such cases.",
+"k": "The answer marked on this paper is E.",
+"id": "p1-40"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Case fatality rate for which of the following diseases is 100%?",
+"o": {
+"A": "Cholera",
+"B": "Food poisoning",
+"C": "Malaria",
+"D": "Leishmaniasis",
+"E": "Rabies"
+},
+"a": "E",
+"e": "Once clinical rabies (hydrophobia) develops it is almost invariably fatal, a case fatality rate of about 100%, so prevention by prompt post-exposure prophylaxis is everything.",
+"k": "",
+"id": "p1-41"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Oral cancer is most commonly associated with:",
+"o": {
+"A": "Chewable tobacco",
+"B": "Alcohol",
+"C": "Radiation exposure",
+"D": "Shisha",
+"E": "Naswar"
+},
+"a": "A",
+"e": "In South Asia, chewing tobacco (paan, gutka, naswar) is the main cause of oral cancer; smoking and alcohol add to the risk but are less important here.",
+"k": "",
+"id": "p1-42"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The chief suspect virus in cancer of cervix is:",
+"o": {
+"A": "Cytomegalovirus",
+"B": "Human papilloma virus",
+"C": "Hepatitis B",
+"D": "Epstein-bar virus",
+"E": "H1N1"
+},
+"a": "B",
+"e": "High risk HPV types (16 and 18) cause almost all cervical cancers; EBV is linked to nasopharyngeal carcinoma and Burkitt lymphoma, hepatitis B to liver cancer.",
+"k": "",
+"id": "p1-43"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which stage of demographic transition is it when the birth rate is less than the death rate due to increase in nontraditional life styles?",
+"o": {
+"A": "High Stationary",
+"B": "Early expanding",
+"C": "Late expanding",
+"D": "Low stationary",
+"E": "Declining"
+},
+"a": "E",
+"e": "In the fifth (declining) stage the birth rate falls below the death rate, so the population shrinks, as in some European countries.",
+"k": "",
+"id": "p1-44"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A 22-year-old female presents to your clinic with small diffuse enlargement of thyroid gland. She is asymptomatic. TSH, T4 and T3 are within normal limits. What is the most important advice you would give regarding management?",
+"o": {
+"A": "Get thyroid scan done",
+"B": "Get FNAC done",
+"C": "Intake of iodized salt",
+"D": "Ignore the swelling",
+"E": "Use green vegetables"
+},
+"a": "C",
+"e": "A small diffuse euthyroid goitre in a young woman is most likely due to iodine deficiency, so iodized salt is the key public health measure; FNAC is for nodules.",
+"k": "",
+"id": "p1-45"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A mother brings her two years old child with difficulty in seeing objects at night. What would be your immediate management plan?",
+"o": {
+"A": "Calcium supplementation",
+"B": "Iron fortification",
+"C": "Measles immunization",
+"D": "Regular intake of green leafy vegetables",
+"E": "Vitamin A supplementation"
+},
+"a": "E",
+"e": "Night blindness is the earliest symptom of vitamin A deficiency and needs high-dose vitamin A at once (200,000 IU for a child over one year). Green leafy vegetables help long-term prevention but are not the immediate treatment.",
+"k": "",
+"id": "p1-46"
+},
+{
+"s": "Reproductive and child health",
+"q": "Mother of a one-week baby comes to your clinic. She has had lower segment caesarean section. Which ONE of the following is the most appropriate advice regarding breastfeeding?",
+"o": {
+"A": "Breast feed every two hours or on demand",
+"B": "Breast feed child every 4-5 hours",
+"C": "Do not breast feed until the wound is healed",
+"D": "Do not take any cold beverages while she is breast feeding",
+"E": "Mother's nutritional status has no relation with breast feeding"
+},
+"a": "A",
+"e": "Caesarean section is no reason to delay or restrict breastfeeding; the baby should be fed on demand, about 8-12 times in 24 hours.",
+"k": "",
+"id": "p1-47"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which one of the following is the most important indicator of fertility in the country?",
+"o": {
+"A": "Crude Birth rate",
+"B": "Growth rate",
+"C": "Natural increase rate",
+"D": "Total fertility rate",
+"E": "General fertility Rate"
+},
+"a": "D",
+"e": "TFR is free of the age-sex structure of the population and gives the completed family size, so it is the best single measure of fertility; CBR is the crudest.",
+"k": "",
+"id": "p1-48"
+},
+{
+"s": "Reproductive and child health",
+"q": "Most common cause of maternal mortality is:",
+"o": {
+"A": "Infection",
+"B": "Malnutrition",
+"C": "Toxemia of pregnancy",
+"D": "Hemorrhage",
+"E": "Multiple pregnancies"
+},
+"a": "D",
+"e": "Haemorrhage (antepartum and especially postpartum) is the leading direct cause of maternal death, followed by hypertensive disorders (toxaemia) and sepsis.",
+"k": "",
+"id": "p1-49"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The delayed somatic effect of radiations is:",
+"o": {
+"A": "Radiation sickness",
+"B": "Acute radiation sickness",
+"C": "Leukemia",
+"D": "Chromosome mutation",
+"E": "Point mutation"
+},
+"a": "C",
+"e": "Delayed somatic effects include leukaemia and other cancers, cataract and shortened life span. Radiation sickness is an immediate effect, and mutations are genetic effects.",
+"k": "",
+"id": "p1-50"
+},
+{
+"s": "Health systems and services",
+"q": "One BHU is sufficient for :",
+"o": {
+"A": "2000-5000",
+"B": "5000-10,000",
+"C": "5000-15000",
+"D": "2000- 10,000",
+"E": "3000-5000"
+},
+"a": "B",
+"e": "Each union council has one BHU covering 5,000-10,000 people; 5-10 BHUs are linked to an RHC serving 50,000-100,000.",
+"k": "",
+"id": "p1-51"
+},
+{
+"s": "Health systems and services",
+"q": "The GOBI strategy for improving child health includes promotion of growth monitoring, oral rehydration, breast feeding and immunization. This is a campaign of:",
+"o": {
+"A": "WHO",
+"B": "UNICEF",
+"C": "USAID",
+"D": "UNDP",
+"E": "SIDA"
+},
+"a": "B",
+"e": "GOBI (later GOBI-FFF, adding family planning, female education and food supplementation) was launched by UNICEF as its child survival revolution.",
+"k": "",
+"id": "p1-52"
+},
+{
+"s": "Health systems and services",
+"q": "The most important component of community participation is:",
+"o": {
+"A": "Decision Making",
+"B": "felt needs",
+"C": "monitoring and Evaluation",
+"D": "management",
+"E": "utilization of services"
+},
+"a": "A",
+"e": "Genuine community participation means involving people in decisions about planning and running their own health services; simply using services is passive participation.",
+"k": "The answer marked on this paper is E.",
+"id": "p1-53"
+},
+{
+"s": "Health systems and services",
+"q": "The SDGS are :",
+"o": {
+"A": "A set of 14 goals for world's future, Through 2050",
+"B": "A set of 15 goals for world's future, Through 2030",
+"C": "A set of 17 goals for world's future, Through 2020",
+"D": "A set of 17 goals for world's future, Through 2030",
+"E": "A set of 17 goals for world's future, Through 2025"
+},
+"a": "D",
+"e": "The Sustainable Development Goals are 17 goals adopted by the UN in 2015 to be achieved by 2030; SDG 3 is good health and well-being.",
+"k": "",
+"id": "p1-54"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In investigation of an epidemic the first step is :",
+"o": {
+"A": "Identify the cases",
+"B": "Confirm the diagnosis",
+"C": "Identify the prone people",
+"D": "Identify the causative factors",
+"E": "Start vaccination"
+},
+"a": "B",
+"e": "The first step in investigating an epidemic is verification of the diagnosis, followed by confirmation that an epidemic exists, defining the population at risk, rapid search for cases, data analysis and hypothesis formulation and testing.",
+"k": "",
+"id": "p1-55"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Residents of three villages with three different types of water supply were asked to participate in a study to identify cholera carriers because several cholera deaths had occurred in the recent past. Virtually everyone was present at the time of examination. The proportion of carriers in each village was computed and compare. This study is a:",
+"o": {
+"A": "Cross-sectional study",
+"B": "Case-control study",
+"C": "Concurrent cohort study",
+"D": "Non-concurrent cohort study",
+"E": "Retrospective cohort study"
+},
+"a": "A",
+"e": "Everyone was examined once at a single point in time and the proportion (prevalence) of carriers compared, which is a cross-sectional study. There was no selection by disease status (case control) and no follow-up (cohort).",
+"k": "",
+"id": "p1-56"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Epidemiological measures of effect assess the ______ between an exposure and an outcome.",
+"o": {
+"A": "Strength of the causal mechanisms",
+"B": "Strength of the reversibility",
+"C": "Strength of the association",
+"D": "Strength of a confounding factor",
+"E": "Strength of correlation"
+},
+"a": "C",
+"e": "Measures of effect such as relative risk, odds ratio and attributable risk quantify the strength of the association between exposure and outcome.",
+"k": "",
+"id": "p1-57"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A Schick positive reaction is a circumscribed red flush of 10 - 50 mm diameter appears within 24 - 36 hours reaching its maximum by 4th to 7th day in the test arm showing susceptibility to:",
+"o": {
+"A": "Measles",
+"B": "Tuberculosis",
+"C": "Malaria",
+"D": "Diphtheria",
+"E": "Smallpox"
+},
+"a": "D",
+"e": "The Schick test injects diphtheria toxin intradermally; a positive reaction means no circulating antitoxin, i.e. susceptibility to diphtheria.",
+"k": "",
+"id": "p1-58"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Koplik's spots are the diagnostic signs of one of the following",
+"o": {
+"A": "Rubella",
+"B": "Whooping cough",
+"C": "Measles",
+"D": "Meningitis",
+"E": "Mumps"
+},
+"a": "C",
+"e": "Koplik's spots are small bluish-white spots on a red base on the buccal mucosa opposite the lower molars, appearing in the prodromal stage of measles before the rash. They are pathognomonic of measles, which spreads by respiratory droplets.",
+"k": "",
+"id": "p1-59"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Polio is transmitted through :",
+"o": {
+"A": "Direct contact and faeco-oral route",
+"B": "Droplet infection & direct contact",
+"C": "Faeco oral route and droplet infection",
+"D": "Through fomite",
+"E": "Through fomite and faeco-oral route"
+},
+"a": "C",
+"e": "Poliovirus spreads mainly by the faeco-oral route, and also by droplets from the pharynx in the early phase of infection.",
+"k": "",
+"id": "p1-60"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Waste generated from operation theaters of a tertiary care hospital contains large amount of human tissues, organs and body parts. The method of disposal for such type of waste is",
+"o": {
+"A": "Autoclaving",
+"B": "Chemical treatment",
+"C": "Disposal in municipal landfill",
+"D": "Incineration",
+"E": "Microwave irradiation"
+},
+"a": "D",
+"e": "Anatomical (pathological) waste is best destroyed by incineration. Autoclaving, microwave and chemical treatment are inadequate for anatomical waste, and landfill is not acceptable for recognisable body parts.",
+"k": "",
+"id": "p1-61"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "If you being a field doctor in department of public health, are given a task to visit a low socioeconomic community of a slum and to give report about the immunization status of the community against Tuberculosis. The single most important clue to this immunization is",
+"o": {
+"A": "Montoux test",
+"B": "Tuberculous patients",
+"C": "BCG scar",
+"D": "X-ray chest",
+"E": "Sputum for AFB"
+},
+"a": "C",
+"e": "A BCG scar on the left upper arm is the simple field evidence that a child received BCG. Sputum and X-ray detect disease, not immunisation, and the Mantoux test is unreliable after BCG.",
+"k": "",
+"id": "p1-62"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "You are performing the duties of Airport Medical Officer. An Aircraft has landed from Africa and you found that one of the passengers is not having the vaccination certificate against yellow fever. What would you suggest for him?",
+"o": {
+"A": "Vaccination",
+"B": "Quarantine for 10 days",
+"C": "Isolation for 1 month",
+"D": "Chemoprophylaxis",
+"E": "Passive immunization with non-specific immunoglobulin"
+},
+"a": "B",
+"e": "An unvaccinated traveller from a yellow fever area is quarantined for up to 6 days (the incubation period) from last exposure. Vaccination now would not protect in time.",
+"k": "The period in option B is inaccurate: quarantine for yellow fever is 6 days (the incubation period), not 10. Quarantine is still the correct action.",
+"id": "p1-63"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 10 years old boy presented with complaints of fever, accompanied by profuse sweating for the last 1 week. He also complained of multiple joint pains. Serum ASO titre was increased. The likely diagnosis is:",
+"o": {
+"A": "Malaria",
+"B": "Dengue",
+"C": "Hepatitis B",
+"D": "Rheumatic fever",
+"E": "Rickets"
+},
+"a": "D",
+"e": "Fever with multiple joint pains in a school-age child and a raised ASO titre (evidence of recent streptococcal infection) indicate acute rheumatic fever.",
+"k": "",
+"id": "p1-64"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A four year old child presented in an OPD with signs of edema on limbs, blond sparse hair and dermatosis. His weight was 70% of the standard for his age. The likely condition is:",
+"o": {
+"A": "Nephrotic syndrome",
+"B": "Marasmus",
+"C": "Seborrhoeic dermatitis",
+"D": "Wet beriberi",
+"E": "Kwashiorkor"
+},
+"a": "E",
+"e": "Oedema with hair and skin changes and weight 60-80% of standard is kwashiorkor; marasmus is severe wasting below 60% without oedema.",
+"k": "",
+"id": "p1-65"
+},
+{
+"s": "Health systems and services",
+"q": "Which of the following is a service offered by a super tertiary care hospital?",
+"o": {
+"A": "Diarrheal disease control",
+"B": "Malaria control",
+"C": "Family planning",
+"D": "Cardiac bypass surgery",
+"E": "Immunization through EPI"
+},
+"a": "D",
+"e": "Tertiary (teaching) hospitals provide highly specialized services such as cardiac surgery and neurosurgery. The other options are PHC programmes delivered at first level facilities.",
+"k": "",
+"id": "p1-66"
+},
+{
+"s": "Health systems and services",
+"q": "The WHO regional office EMRO has Head Office in:",
+"o": {
+"A": "Egypt",
+"B": "India",
+"C": "Lebanon",
+"D": "Pakistan",
+"E": "Sudan"
+},
+"a": "A",
+"e": "EMRO is based in Cairo, Egypt. SEARO is in New Delhi, India, and WHO headquarters is in Geneva, Switzerland.",
+"k": "",
+"id": "p1-67"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The basic tool of measurement in epidemiology is based on:",
+"o": {
+"A": "Mean",
+"B": "Rate",
+"C": "Range",
+"D": "Standard deviation",
+"E": "Mean deviation"
+},
+"a": "B",
+"e": "Epidemiology measures disease frequency mainly by rates (with ratios and proportions), which relate events to the population at risk.",
+"k": "",
+"id": "p1-68"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Statistical association between a character (variable) and disease due to the presence of a confounding factor is known as:",
+"o": {
+"A": "Spurious association",
+"B": "Direct association",
+"C": "Indirect association",
+"D": "Temporal association",
+"E": "Specific association"
+},
+"a": "C",
+"e": "An indirect association is a statistical association between a factor and a disease produced by a third common factor, the confounder. Spurious association arises from bias, such as selection bias.",
+"k": "",
+"id": "p1-69"
+},
+{
+"s": "Health systems and services",
+"q": "Indication for admission in hospital in 1 year old who is suffering from acute respiratory infection is:",
+"o": {
+"A": "Chest in drawing",
+"B": "Respiratory rate 40 / min",
+"C": "Cough",
+"D": "Fever",
+"E": "Stridor"
+},
+"a": "A",
+"e": "In the IMNCI chart taught in Pakistan, lower chest indrawing classifies as severe pneumonia needing urgent referral. A rate of 40/min at 1 year is fast breathing (pneumonia, treated at home), and cough or fever alone are not referral signs.",
+"k": "Stridor in a calm child (option E) is also a danger sign needing referral; chest indrawing is the answer the question is looking for.",
+"id": "p1-70"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Male of 40 years of age is having BMI 29. He is",
+"o": {
+"A": "Obese class III",
+"B": "Severely obese class II",
+"C": "Obese class I",
+"D": "Normal",
+"E": "Pre Obese"
+},
+"a": "E",
+"e": "BMI 25.0-29.9 is pre-obese (overweight); class I obesity starts at 30.",
+"k": "",
+"id": "p1-71"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In 2005, Pakistan crude birth rate was 30 births per 1000 population and the crude death rate was 9 deaths per 1000 population. What was the population growth rate of the country in that year assuming no in and out migrations?",
+"o": {
+"A": "2.9 %",
+"B": "2.8 %",
+"C": "2.1 %",
+"D": "2.6 %",
+"E": "2.5 %"
+},
+"a": "C",
+"e": "Growth rate = crude birth rate - crude death rate = 30 - 9 = 21 per 1000 = 2.1%.",
+"k": "",
+"id": "p1-72"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A chronic alcoholic was complaining of loss of appetite and pain in lower legs. On examination his gate was ataxic. He is suffering from deficiency of:",
+"o": {
+"A": "Niacin",
+"B": "Thiamine",
+"C": "Riboflavin",
+"D": "Folate",
+"E": "Pantothenic acid"
+},
+"a": "B",
+"e": "Chronic alcoholics commonly develop thiamine deficiency, giving anorexia, painful peripheral neuropathy (dry beriberi) and ataxia (Wernicke encephalopathy).",
+"k": "",
+"id": "p1-73"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A patient of pulmonary tuberculosis was put on anti-tuberculosis therapy. He was given Rifampicin, INH, Ethambutol and Pyrazinamide He should be advised to have a supplement of:",
+"o": {
+"A": "Niacin",
+"B": "pyridoxine",
+"C": "Riboflavin",
+"D": "Thiamine",
+"E": "Pantothenic acid"
+},
+"a": "B",
+"e": "Isoniazid (INH) is a pyridoxine antagonist, so pyridoxine (vitamin B6) is given with anti-TB treatment to prevent peripheral neuropathy.",
+"k": "",
+"id": "p1-74"
+},
+{
+"s": "Health systems and services",
+"q": "In order to reduce kyphosis, the public health experts recommend following desk for school children?",
+"o": {
+"A": "Plus desk",
+"B": "Minus desk",
+"C": "Zero desk",
+"D": "Steel desk",
+"E": "Wooden desk"
+},
+"a": "B",
+"e": "In a minus (negative) desk the edge of the desk overhangs the seat, so the child sits erect at a proper distance from the desk, preventing kyphosis and scoliosis; plus desks make the child bend forward.",
+"k": "",
+"id": "p1-75"
+},
+{
+"s": "Reproductive and child health",
+"q": "Best single parameter for assessing physical growth in under 5 children is:",
+"o": {
+"A": "Height for age",
+"B": "Weight for age",
+"C": "Mid Arm circumference",
+"D": "Chest circumference",
+"E": "Head circumference"
+},
+"a": "B",
+"e": "Weight for age, plotted on the growth chart, is the single best and most sensitive routine measure of growth in infants and under-5 children; height changes too slowly to detect recent faltering.",
+"k": "",
+"id": "p1-76"
+}
+]
+}
+]
+}

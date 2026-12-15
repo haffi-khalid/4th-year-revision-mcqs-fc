@@ -1,0 +1,1138 @@
+{
+"title": "Random mcqs",
+"intro": "The questions are in the same order as in the paper, 1 mark each. The answers were checked again for this site, so some differ from the ones marked on the paper. An exam note tells you when that happens.",
+"parts": [
+{
+"id": "p1",
+"t": "",
+"m": 75,
+"d": [
+{
+"s": "Concepts and epidemiology",
+"q": "High prevalence of diarrhoea among children under 5 Years was reported. A team was sent for epidemiological studies. After initial collection of data, doctor advised community to drink water after boiling. Before leaving the village, final data was collected to complete the report. What type of study was this?",
+"o": {
+"A": "Case control study",
+"B": "Case serial studies",
+"C": "Cohort classic study",
+"D": "Descriptive study",
+"E": "Interventional study"
+},
+"a": "E",
+"e": "The investigators introduced an intervention (boiling water) and then measured its effect, which makes it an interventional (experimental, community trial) study.",
+"k": "",
+"id": "p1-1"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A study planned in a way that the participant, the investigator and the person analysing the data are not aware of group allocation (control or study) is called:",
+"o": {
+"A": "Double blinding",
+"B": "Single blinding",
+"C": "Triple blinding",
+"D": "All of above",
+"E": "None of above"
+},
+"a": "C",
+"e": "Single blinding hides allocation from participants, double blinding also from the investigator, and triple blinding also from the person analysing the data.",
+"k": "",
+"id": "p1-2"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Combined effect of immigration and emigration is:",
+"o": {
+"A": "Gross migration",
+"B": "Net migration",
+"C": "Population dynamics",
+"D": "Urbanization",
+"E": "Demographic transition"
+},
+"a": "B",
+"e": "Net migration = in-migration minus out-migration, the overall effect of people moving in and out; gross migration is their sum and measures turnover only.",
+"k": "",
+"id": "p1-3"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Natural Increase in Population is:",
+"o": {
+"A": "Births minus Deaths",
+"B": "In Migrations minus out Migrations",
+"C": "Birth plus in migration",
+"D": "Total population plus birth plus in migration",
+"E": "[In migrations + Births] - [Out migration + Deaths]"
+},
+"a": "A",
+"e": "Natural increase is births minus deaths only; adding net migration (in-migration minus out-migration) gives the total population growth.",
+"k": "",
+"id": "p1-4"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Recent demographic statistics of Pakistan show an overall decline in birth and death rates but the birth rate is still higher than the death Rate. Keeping in view the stages of demographic transition, Pakistan is in stage of:",
+"o": {
+"A": "High stationary",
+"B": "Early expanding",
+"C": "Late expanding",
+"D": "Low stationary",
+"E": "Decline phase"
+},
+"a": "C",
+"e": "Both rates falling with births still above deaths defines stage 3, late expanding, which Pakistan has entered.",
+"k": "",
+"id": "p1-5"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Type of presenting Data in a Demographic pyramid is;",
+"o": {
+"A": "Bar chart",
+"B": "Histogram",
+"C": "Pictogram",
+"D": "Pie chart",
+"E": "Venn diagram"
+},
+"a": "B",
+"e": "Age is continuous grouped data, so the pyramid is a pair of back-to-back histograms with age class intervals on the vertical axis and population on the horizontal axis.",
+"k": "",
+"id": "p1-6"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Population of an area X in 2019 is 18,00,000 and annual growth rate is 2%. With this growth rate the population of this area will become double in about:",
+"o": {
+"A": "70 years",
+"B": "35 years",
+"C": "23 years",
+"D": "17 years",
+"E": "14 years"
+},
+"a": "B",
+"e": "Doubling time = 70 / growth rate = 70 / 2 = 35 years; the starting population size does not matter.",
+"k": "",
+"id": "p1-7"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Denominator for infant mortality rate is:",
+"o": {
+"A": "Mid-year population of that year",
+"B": "Number of live births in that year",
+"C": "Number of total births in that year",
+"D": "Number of neonates born in that year",
+"E": "Number of still births in that year"
+},
+"a": "B",
+"e": "IMR uses live births in the same year as denominator; live births plus stillbirths is the denominator for perinatal mortality.",
+"k": "",
+"id": "p1-8"
+},
+{
+"s": "Reproductive and child health",
+"q": "A 16 weeks pregnant lady from a remote area of Punjab comes to the Obstetric OPD for the first antenatal visit. As it is not possible for her to come monthly for antenatal visits, the doctor should advise her to come for the next visit at:",
+"o": {
+"A": "18th week",
+"B": "20th week",
+"C": "24th week",
+"D": "32nd week",
+"E": "38th week"
+},
+"a": "C",
+"e": "In the minimum 4-visit schedule, the second visit is at 24 weeks, followed by 32-34 weeks and 36 weeks.",
+"k": "",
+"id": "p1-9"
+},
+{
+"s": "Reproductive and child health",
+"q": "A woman delivered a dead baby at 30 weeks of gestation. This mortality will be categorized as:",
+"o": {
+"A": "Early neonatal",
+"B": "Late neonatal",
+"C": "Post neonatal",
+"D": "Infant",
+"E": "Perinatal"
+},
+"a": "E",
+"e": "A fetal death after 28 weeks is a stillbirth (late fetal death), and perinatal mortality includes late fetal deaths plus early neonatal deaths (first 7 days). Neonatal and infant deaths apply only to live-born babies.",
+"k": "",
+"id": "p1-10"
+},
+{
+"s": "Reproductive and child health",
+"q": "Low birth weight baby is one who has weight less than -------- at birth.",
+"o": {
+"A": "1.5 kg",
+"B": "2.5 kg",
+"C": "3.5 kg",
+"D": "4.5 kg",
+"E": "1 kg."
+},
+"a": "B",
+"e": "WHO defines low birth weight as less than 2500 g regardless of gestational age; very low birth weight is under 1500 g and extremely low under 1000 g.",
+"k": "",
+"id": "p1-11"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Denominator of Maternal Mortality Ratio is:",
+"o": {
+"A": "Total number of pregnant women in the same year",
+"B": "Total number of deliveries in same year",
+"C": "Total number of live births in same year",
+"D": "Total number of live births weighing over 1000 grams at birth",
+"E": "Total number of live births and still births."
+},
+"a": "C",
+"e": "MMR = maternal deaths / total live births in the same year x 100,000; 100,000 is the multiplier, not the denominator.",
+"k": "",
+"id": "p1-12"
+},
+{
+"s": "Reproductive and child health",
+"q": "Maternal risk factor which does not result in LBW babies:",
+"o": {
+"A": "Malnutrition",
+"B": "Obesity",
+"C": "Infections",
+"D": "Unregulated fertility",
+"E": "Anaemia"
+},
+"a": "B",
+"e": "Maternal obesity, especially with gestational diabetes, tends to produce large babies (macrosomia), whereas malnutrition, infections, closely spaced pregnancies and anaemia all cause LBW.",
+"k": "",
+"id": "p1-13"
+},
+{
+"s": "Health systems and services",
+"q": "Assessment of achievement of stated objectives of a programme is called;",
+"o": {
+"A": "Monitoring",
+"B": "Evaluation",
+"C": "Management",
+"D": "Analysis",
+"E": "Implementation"
+},
+"a": "B",
+"e": "Evaluation measures the extent to which objectives have been achieved. Monitoring is the day-to-day follow up of activities to ensure they proceed as planned.",
+"k": "",
+"id": "p1-14"
+},
+{
+"s": "Health systems and services",
+"q": "The president of an NGO has given all the responsibilities for decision making and problem solving to his subordinates heading the individual projects of the NGO. This leadership style is termed as:",
+"o": {
+"A": "Coaching",
+"B": "Supportive",
+"C": "Delegating",
+"D": "Directing",
+"E": "Authoritative"
+},
+"a": "C",
+"e": "In the delegating style (situational leadership) the leader hands over decisions and problem solving to competent, committed subordinates. Directing gives close supervision, and coaching and supporting are intermediate styles.",
+"k": "",
+"id": "p1-15"
+},
+{
+"s": "Health systems and services",
+"q": "Principles of Health Education include all except",
+"o": {
+"A": "Interest",
+"B": "Motivation",
+"C": "Good human relationship",
+"D": "Order",
+"E": "Reinforcement"
+},
+"a": "D",
+"e": "Recognised principles include credibility, interest (felt needs), participation, motivation, comprehension, reinforcement, learning by doing, known to unknown, setting an example, good human relationship, feedback and leaders. Order is not one of them.",
+"k": "",
+"id": "p1-16"
+},
+{
+"s": "Health systems and services",
+"q": "Regulatory approach in Health promotion means:",
+"o": {
+"A": "Regular booster doses of knowledge",
+"B": "Regular visit to families for health education",
+"C": "Implementation through legal way",
+"D": "Regular community feedback on outcome",
+"E": "Visits of community members for guidance"
+},
+"a": "C",
+"e": "The regulatory approach protects health by legislation and its enforcement, for example laws on smoking, food adulteration or compulsory masks. It is distinct from the service, health education and primary health care approaches.",
+"k": "",
+"id": "p1-17"
+},
+{
+"s": "Health systems and services",
+"q": "In a Rural set up, to promote use of ORS in children having diarrhoea, the best method of communication is;",
+"o": {
+"A": "Symposium",
+"B": "Lectures",
+"C": "Role Playing",
+"D": "workshops",
+"E": "Seminars"
+},
+"a": "C",
+"e": "Preparing and giving ORS is a practical skill, best taught to rural mothers by role playing, which shows the situation and lets them practise it. Lectures are one-way, and symposia, workshops and seminars suit educated or professional groups.",
+"k": "",
+"id": "p1-18"
+},
+{
+"s": "Health systems and services",
+"q": "Didactic method of communication includes",
+"o": {
+"A": "Lectures",
+"B": "Seminars",
+"C": "Workshops",
+"D": "Group Discussions",
+"E": "Sociodrama"
+},
+"a": "A",
+"e": "Didactic communication is one-way, from sender to audience, as in a lecture: knowledge is imposed, there is little audience participation and no feedback. The other options all involve audience participation.",
+"k": "",
+"id": "p1-19"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "300 Syrian refugees had arrived in Canada and been granted permanent resident status by September, 2015. This addition to the total population of Canada can be termed as:",
+"o": {
+"A": "Net-migration",
+"B": "Emigration",
+"C": "In-migration",
+"D": "Outmigration",
+"E": "Urbanization"
+},
+"a": "C",
+"e": "People moving into an area for permanent residence are in-migrants (immigrants); emigration and out-migration describe people leaving.",
+"k": "",
+"id": "p1-20"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "We know that proteins are body-building foods and new tissues cannot be synthesized unless all essential amino acids are present in our daily diet. A poor man who cannot afford to eat animal proteins and is constantly using pulses in his daily diet may suffer from deficiency of;",
+"o": {
+"A": "Arginine",
+"B": "Proline",
+"C": "Glycine",
+"D": "Methionine",
+"E": "Threonine"
+},
+"a": "D",
+"e": "Pulses are deficient in methionine (and cystine), while cereals are deficient in lysine; eating cereals and pulses together makes good this deficit (mutual supplementation).",
+"k": "",
+"id": "p1-21"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Ahmed Ali 18 years of age a student of FSc living in a rural area came to the Medical officer of a Basic Health Unit with complaint of Anorexia, weight loss and chronic constipation for consultation and treatment. Which of the below mentioned macronutrient would the Medical officer advise him to use to overcome the problem of constipation.",
+"o": {
+"A": "Protein",
+"B": "Mineral",
+"C": "Vitamin",
+"D": "Cellulose",
+"E": "Fats"
+},
+"a": "D",
+"e": "Cellulose (dietary fibre) absorbs water and adds bulk to the stool, which encourages bowel movements and relieves constipation.",
+"k": "",
+"id": "p1-22"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Which of the following disease is suggestive of Vitamin A deficiency?",
+"o": {
+"A": "Keratomalacia",
+"B": "Anaemia",
+"C": "Diarrhoea",
+"D": "Bone deformities",
+"E": "Phrenoderma"
+},
+"a": "A",
+"e": "Keratomalacia (softening and melting of the cornea) is the most severe eye lesion of vitamin A deficiency. Phrenoderma is linked to essential fatty acid deficiency.",
+"k": "",
+"id": "p1-23"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Anthropometric measurements are:",
+"o": {
+"A": "Nutritional indicators",
+"B": "Social indicators",
+"C": "Morbidity indicators",
+"D": "Utilization rates",
+"E": "Health care delivery indicator"
+},
+"a": "A",
+"e": "Height, weight, mid-arm circumference and skinfold thickness are anthropometric measurements used as nutritional indicators.",
+"k": "",
+"id": "p1-24"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Dental caries occurs due to deficiency of:",
+"o": {
+"A": "Chlorine",
+"B": "Fluorine",
+"C": "Iodine",
+"D": "Copper",
+"E": "None of the above"
+},
+"a": "B",
+"e": "Fluorine (fluoride) deficiency, with drinking water fluoride below 0.5 mg/litre, is associated with dental caries; excess causes fluorosis.",
+"k": "",
+"id": "p1-25"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "One Gram of fat provides an amount of energy equal to;",
+"o": {
+"A": "4 K Cal",
+"B": "6 K Cal",
+"C": "9 K Cal",
+"D": "12 K Cal",
+"E": "7 K Cal"
+},
+"a": "C",
+"e": "Fats and oils yield 9 kcal per gram, more than twice the 4 kcal per gram given by carbohydrates and proteins.",
+"k": "",
+"id": "p1-26"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Out of the following food items which one is taken as Reference Protein;",
+"o": {
+"A": "Red meat",
+"B": "Chicken",
+"C": "Fish",
+"D": "Egg",
+"E": "Mutton"
+},
+"a": "D",
+"e": "Egg protein contains all essential amino acids in ideal proportions and is used with near 100% efficiency, so it is taken as the reference protein against which other proteins are compared.",
+"k": "",
+"id": "p1-27"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "One of the milk borne diseases is;",
+"o": {
+"A": "Tuberculosis",
+"B": "Shigellosis",
+"C": "Malaria",
+"D": "Hepatitis C",
+"E": "Pneumonia"
+},
+"a": "A",
+"e": "Bovine tuberculosis (Mycobacterium bovis) is the classic milk-borne disease, prevented by pasteurisation. Malaria and pneumonia are not food-borne.",
+"k": "",
+"id": "p1-28"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Term \"Invisible fats\" is used for the fats that are present in:",
+"o": {
+"A": "Butter",
+"B": "Millets",
+"C": "Eggs",
+"D": "Milk",
+"E": "Organ meat"
+},
+"a": "B",
+"e": "Invisible fats are not visible to the naked eye and are present in foods such as cereals (including millets), pulses, nuts, milk and eggs. Butter, ghee and cooking oils are visible fats.",
+"k": "Faulty question: eggs, milk and organ meat also contain invisible fat. Millets is the accepted answer, as cereals are the standard textbook example; butter is the only clearly visible fat listed.",
+"id": "p1-29"
+},
+{
+"s": "Health systems and services",
+"q": "After a disaster, TRIAGE is an approach for;",
+"o": {
+"A": "Immunization of affected people",
+"B": "Provision of food and shelter to the people",
+"C": "Rehabilitation of the affected people",
+"D": "Removal of dead bodies from the area",
+"E": "Prioritization of helping affected people"
+},
+"a": "E",
+"e": "Triage means sorting (selecting) the injured according to the urgency of treatment and chance of survival.",
+"k": "",
+"id": "p1-30"
+},
+{
+"s": "Health systems and services",
+"q": "If we compare losses both in floods and earthquakes, then in an Earthquake there are;",
+"o": {
+"A": "Equal deaths and injuries",
+"B": "Less damage to civic facilities",
+"C": "Less structural loss",
+"D": "More deaths than injuries",
+"E": "More injuries than deaths"
+},
+"a": "E",
+"e": "Earthquakes cause many deaths but an even larger number of severe injuries from collapsing buildings, with heavy structural damage; floods cause relatively few injuries.",
+"k": "",
+"id": "p1-31"
+},
+{
+"s": "Health systems and services",
+"q": "All are topological disasters except;",
+"o": {
+"A": "Avalanches",
+"B": "Cyclones",
+"C": "Floods",
+"D": "Landslides",
+"E": "Storms"
+},
+"a": "E",
+"e": "Storms (including cyclones and hurricanes) are meteorological disasters; floods, avalanches, landslides and mud flows are topological.",
+"k": "Faulty question: cyclones are also meteorological disasters, so option B is equally correct. Storms is the accepted answer because it is the broader group that includes cyclones.",
+"id": "p1-32"
+},
+{
+"s": "Health systems and services",
+"q": "In the component of Triage black colour stands for;",
+"o": {
+"A": "Ambulatory patients",
+"B": "Search and rescue of victims",
+"C": "Highest priority treatment",
+"D": "Medium Priority",
+"E": "Dead (Least priority)"
+},
+"a": "E",
+"e": "Black tags mark the dead or moribund, who get the lowest priority. Green is ambulatory, yellow medium priority and red highest priority.",
+"k": "",
+"id": "p1-33"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A lady health worker was instructed to explain house wives in village about methods generally available for purifying water on an individual or domestic scale (Purification of water on a small scale). Which of the following methods she will not consider to explain?",
+"o": {
+"A": "Boiling of water",
+"B": "Use of Chlorine tablets",
+"C": "Use of Iodine",
+"D": "Use of Potassium permanganate",
+"E": "Use of Slow sand filter"
+},
+"a": "E",
+"e": "Slow sand filtration is a method of large-scale (community) purification. Household methods include boiling, chlorine tablets, bleaching powder, iodine, potassium permanganate and domestic filters.",
+"k": "",
+"id": "p1-34"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Deep well taps the water from;",
+"o": {
+"A": "Below the 1st impervious stratum.",
+"B": "Above the 1st impervious stratum.",
+"C": "More than 100 feet deep.",
+"D": "Springs.",
+"E": "Impounding reservoirs."
+},
+"a": "A",
+"e": "A deep well taps the water-bearing stratum below the first impervious layer, so its water is purer and its supply more constant. Shallow wells tap subsoil water above the first impervious layer.",
+"k": "",
+"id": "p1-35"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "All are considered measures of spread, except:",
+"o": {
+"A": "Coefficient of variance",
+"B": "Mean deviation",
+"C": "Percentile",
+"D": "Range",
+"E": "Standard deviation"
+},
+"a": "C",
+"e": "A single percentile is a measure of position (location) in the data, not of spread; range, mean deviation, SD and coefficient of variation all measure dispersion.",
+"k": "",
+"id": "p1-36"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Denominator for Crude death rate is:",
+"o": {
+"A": "Average monthly population",
+"B": "Mid-Year population",
+"C": "Population at the end of observation",
+"D": "Population at the start of observation",
+"E": "Total annual population"
+},
+"a": "B",
+"e": "CDR = deaths in a year / mid-year population x 1000; the mid-year population estimates the average population at risk over the year.",
+"k": "",
+"id": "p1-37"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Various data measurement tools include the following except;",
+"o": {
+"A": "Count",
+"B": "Rate",
+"C": "Ratio",
+"D": "Range",
+"E": "Proportion"
+},
+"a": "D",
+"e": "Counts, rates, ratios and proportions are the basic tools for expressing and measuring health data (frequency of events); range is a measure of dispersion, not a data measurement tool.",
+"k": "",
+"id": "p1-38"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A toothpaste manufacturing company wanted to conduct a school survey for dental caries. At the end company wanted to distribute small packs of toothpastes along with tooth brushes in sampled population. The best sampling technique would be;",
+"o": {
+"A": "Cluster sampling",
+"B": "Convenience sampling",
+"C": "Purposive sampling",
+"D": "Stratified sampling",
+"E": "Systematic sampling"
+},
+"a": "D",
+"e": "Caries varies with age and class, so stratifying the schoolchildren and sampling randomly from each stratum gives a representative sample.",
+"k": "Cluster sampling of whole schools or classes is also defensible for this loosely worded question.",
+"id": "p1-39"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a village of 300 population: 70% constitute Muslims, 20% Christians and 10% Hindus. We want to take a sample of 10% of the population to study the eating habits of this population. The best method would be;",
+"o": {
+"A": "Convenience sampling",
+"B": "Stratified random sampling",
+"C": "Systematic random sampling",
+"D": "Simple random sampling",
+"E": "Snowball sampling"
+},
+"a": "B",
+"e": "Eating habits differ by religious group, so the population is divided into these strata and a random sample taken from each, ensuring every group is represented.",
+"k": "",
+"id": "p1-40"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A statistic which describes the interval of scores bounded by the 25th and 75th percentile ranks is:",
+"o": {
+"A": "Mean and mode",
+"B": "Inter quartile range",
+"C": "Confidence interval",
+"D": "Standard deviation",
+"E": "Coefficient of Variance"
+},
+"a": "B",
+"e": "The interquartile range is Q3 - Q1 (75th minus 25th percentile) and contains the middle 50% of observations; extreme values do not affect it.",
+"k": "",
+"id": "p1-41"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a study conducted on 8 patients, their pulse rates were found to be 60, 64, 66, 68, 70, 72, 73, and 75 per minute. Their median pulse rate is:",
+"o": {
+"A": "60",
+"B": "68",
+"C": "69",
+"D": "70",
+"E": "75"
+},
+"a": "C",
+"e": "The values are already in order; with 8 values the median is the average of the 4th and 5th values: (68 + 70) / 2 = 69.",
+"k": "",
+"id": "p1-42"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The measure of central tendency used with nominal scale data is the:",
+"o": {
+"A": "Range",
+"B": "Mean",
+"C": "Variance",
+"D": "Median",
+"E": "Mode"
+},
+"a": "E",
+"e": "Nominal categories cannot be added or ordered, so neither mean nor median can be calculated; only the most frequent category (mode) can be stated.",
+"k": "",
+"id": "p1-43"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A 50 years old person is a permanent resident of house # abc, Johar town, Lahore. Yesterday the census team came to his house and took his data. This type of census was;",
+"o": {
+"A": "Pre- enumeration",
+"B": "Post- enumeration",
+"C": "Just- enumeration",
+"D": "de - facto",
+"E": "de - jure"
+},
+"a": "E",
+"e": "A de jure census counts each person at his usual place of residence, which is what happened here; de facto counts people wherever they are found on census day.",
+"k": "",
+"id": "p1-44"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The last 6th census in Pakistan was carried out in the year;",
+"o": {
+"A": "1998",
+"B": "2007",
+"C": "2013",
+"D": "2017",
+"E": "2019"
+},
+"a": "D",
+"e": "The sixth census was held in 2017 (the fifth was in 1998); the seventh, Pakistan's first digital census, followed in 2023.",
+"k": "",
+"id": "p1-45"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 13-year-old boy was brought to the emergency room with a prolapsed rectum. Examination of the rectum reveals small worms that resemble whips attached to the mucosa. A stool sample reveals eggs that are barrel shaped, with bipolar plugs. Which of the following is the most likely cause?",
+"o": {
+"A": "Enterobius vermicularis",
+"B": "Trichuris trichiura",
+"C": "Echinococcus granulosus",
+"D": "Giardia lamblia",
+"E": "Ascaris lumbricoides"
+},
+"a": "B",
+"e": "Trichuris trichiura (whipworm) has barrel or lemon-shaped eggs with bipolar plugs, and heavy infection in children causes rectal prolapse.",
+"k": "",
+"id": "p1-46"
+},
+{
+"s": "Reproductive and child health",
+"q": "Rashid and Saima are married for last two years. They have one son. They have come to a family planning (FP) centre for information about various methods of contraception. Regarding condom, they are informed that it is:",
+"o": {
+"A": "Most effective contraceptive method",
+"B": "Expensive contraceptive method",
+"C": "Not available without doctor's prescription",
+"D": "Provide protection against STDs",
+"E": "Terminal contraceptive method"
+},
+"a": "D",
+"e": "Condoms are cheap, available without prescription and give protection against sexually transmitted infections, but their failure rate (10-12%) is higher than hormonal methods.",
+"k": "",
+"id": "p1-47"
+},
+{
+"s": "Reproductive and child health",
+"q": "A woman, of 40 years age, wants to have an advice on use of spacing contraceptives. She has a family history of cardiac problems and also two past C-sections. The best choice for her would be:",
+"o": {
+"A": "Progesterone only pill",
+"B": "Combined pill",
+"C": "IUC Device",
+"D": "Once a month pill",
+"E": "Combined injectable contraceptive"
+},
+"a": "C",
+"e": "Oestrogen-containing methods are avoided over 40 with cardiac risk, and the progestogen-only pill has a high failure rate. An IUCD is effective, long-acting and has no systemic effects; previous caesarean sections are not a contraindication.",
+"k": "",
+"id": "p1-48"
+},
+{
+"s": "Reproductive and child health",
+"q": "A 30-year-old woman, having two boys, came from a remote village to an MCH Centre for advice on contraception. Her per vaginal examination showed inflamed cervix; she admitted her inability to visit the facility on regular basis. Which method of contraception would be the best for her?",
+"o": {
+"A": "OCPs",
+"B": "IUCD",
+"C": "Tubal ligation",
+"D": "Condoms",
+"E": "Implant"
+},
+"a": "D",
+"e": "Cervicitis suggests possible infection, so an IUCD is contraindicated; condoms protect against STIs, need no clinic visits and are available from shops.",
+"k": "An implant is also defensible because it needs no regular visits; condoms are preferred here because of the cervical infection.",
+"id": "p1-49"
+},
+{
+"s": "Reproductive and child health",
+"q": "100% protection is provided by one of the following spacing contraceptive methods;",
+"o": {
+"A": "IUC devices",
+"B": "Condoms",
+"C": "Cervical caps",
+"D": "Hormonal pills",
+"E": "Spermicidal creams"
+},
+"a": "D",
+"e": "Combined oral pills are the most effective spacing method, almost 100% effective if taken regularly. Condoms fail in about 10-12% and spermicides more often.",
+"k": "No method gives a full 100%. The pill reaches almost that level only with perfect use; in typical use an IUCD fails less often.",
+"id": "p1-50"
+},
+{
+"s": "Reproductive and child health",
+"q": "Which of the following method has an expected failure rate less than 1 pregnancy per 100 women using an IUD over the first year?",
+"o": {
+"A": "Male condom",
+"B": "DMPA (depot medroxy progesterone acetate)",
+"C": "Copper-Bearing Intrauterine Device",
+"D": "OCP (oral contraceptive pills)",
+"E": "Combined patch"
+},
+"a": "C",
+"e": "The copper IUD does not depend on user behaviour, so its typical-use failure is under 1 per 100 women per year. DMPA, pills and the patch fail more often with typical use because doses are missed or late.",
+"k": "The words \"using an IUD\" do not belong in this stem. Read it as: which method has a failure rate of less than 1 per 100 women in the first year of typical use?",
+"id": "p1-51"
+},
+{
+"s": "Reproductive and child health",
+"q": "Which of the following is true regarding tubal sterilization?",
+"o": {
+"A": "The rate of ectopic pregnancy among women after female sterilization is 6 per 10,000 women per year",
+"B": "Increased incidence of dysmenorrhea and menorrhagia",
+"C": "Ovarian cancer risk is increased",
+"D": "Pelvic inflammatory disease risk is increased",
+"E": "Cause hormonal imbalances"
+},
+"a": "A",
+"e": "WHO quotes an ectopic rate of about 6 per 10,000 women per year after sterilisation. Tubal occlusion actually lowers the risk of PID and ovarian cancer and does not alter hormones or periods.",
+"k": "",
+"id": "p1-52"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Where are scabies mites found?",
+"o": {
+"A": "Hair follicles",
+"B": "Sub-epidermal",
+"C": "Stratum corneum",
+"D": "Throughout the skin layers",
+"E": "Skin folds"
+},
+"a": "C",
+"e": "The female Sarcoptes scabiei burrows within the stratum corneum, where she lays her eggs. Skin folds and finger webs describe where lesions are distributed, not the layer the mite inhabits.",
+"k": "",
+"id": "p1-53"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "If you have never been infested with scabies before, how long will it typically begin having symptoms after initial infection?",
+"o": {
+"A": "1 week",
+"B": "3 months",
+"C": "2-6 weeks",
+"D": "4-6 months",
+"E": "A few days to several weeks"
+},
+"a": "C",
+"e": "In a first infestation symptoms appear after 2-6 weeks, the time needed to develop hypersensitivity to the mite. On reinfestation itching starts within 1-4 days because the person is already sensitised.",
+"k": "\"A few days to several weeks\" is too vague for a first infestation; symptoms within a few days are typical of reinfestation.",
+"id": "p1-54"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Each of the following statements concerning Ascaris lumbricoides is correct EXCEPT:",
+"o": {
+"A": "A. lumbricoides can cause pneumonia",
+"B": "A. lumbricoides is one of the largest nematodes",
+"C": "A. lumbricoides is transmitted by ingestion of eggs",
+"D": "Both dogs and cats are intermediate hosts of A. lumbricoides",
+"E": "A. lumbricoides reside in the small intestine"
+},
+"a": "D",
+"e": "Ascaris has no intermediate host; man is infected directly by swallowing eggs. Larval migration through the lungs causes Loeffler's pneumonitis.",
+"k": "",
+"id": "p1-55"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which of the following immunity is obtained during a lifetime?",
+"o": {
+"A": "Acquired immunity",
+"B": "Active immunity",
+"C": "Birth immunity",
+"D": "Passive immunity",
+"E": "None of above"
+},
+"a": "A",
+"e": "Acquired immunity is gained after birth during life, either actively (infection, vaccination) or passively (antibodies). Innate immunity is present from birth.",
+"k": "",
+"id": "p1-56"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A living microbe with reduced virulence that is used for vaccination is considered;",
+"o": {
+"A": "Toxoid",
+"B": "Dormant",
+"C": "Virulent",
+"D": "Attenuated",
+"E": "Dead"
+},
+"a": "D",
+"e": "Attenuated organisms are alive and can multiply but have lost their virulence while keeping antigenicity, as in BCG, OPV and measles vaccine.",
+"k": "",
+"id": "p1-57"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "How many types of antibodies are there?",
+"o": {
+"A": "Five",
+"B": "Four",
+"C": "Three",
+"D": "Two",
+"E": "Six"
+},
+"a": "A",
+"e": "There are five classes: IgG, IgA, IgM, IgD and IgE.",
+"k": "",
+"id": "p1-58"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A Pig, dog or cattle are source of human infection by each of following parasites except :",
+"o": {
+"A": "Echinococcus",
+"B": "Taenia Solium",
+"C": "Taenia Saginata",
+"D": "Ascaris Lumbricoides",
+"E": "None of above"
+},
+"a": "D",
+"e": "Echinococcus comes from dogs, T. solium from pigs and T. saginata from cattle, whereas Ascaris lumbricoides has man as its only host.",
+"k": "",
+"id": "p1-59"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which of following does not protect body surfaces?",
+"o": {
+"A": "Skin",
+"B": "Mucus",
+"C": "Gastric acid",
+"D": "Salivary amylase",
+"E": "Gut micro flora"
+},
+"a": "D",
+"e": "Skin, mucus, gastric acid and normal gut flora are non-specific surface defences. Salivary amylase is a digestive enzyme with no protective barrier role.",
+"k": "",
+"id": "p1-60"
+},
+{
+"s": "Health systems and services",
+"q": "Mental retardation is seen in which of the following;",
+"o": {
+"A": "Down's syndrome",
+"B": "Kwashiorkor",
+"C": "Marasmus",
+"D": "Juvenile diabetes",
+"E": "Congenital HBV infection"
+},
+"a": "A",
+"e": "Down's syndrome (trisomy 21) is the commonest chromosomal cause of mental retardation. Malnutrition, juvenile diabetes and congenital HBV do not characteristically cause it.",
+"k": "",
+"id": "p1-61"
+},
+{
+"s": "Health systems and services",
+"q": "A mentally healthy person has all characteristics except he;",
+"o": {
+"A": "Feels comfortable about himself",
+"B": "Does not accepts his shortcomings",
+"C": "Feels right towards others.",
+"D": "Sets reasonable goals for himself",
+"E": "Has satisfying friendships"
+},
+"a": "B",
+"e": "A mentally healthy person feels comfortable about himself, accepts his own shortcomings, feels right towards others and is able to meet the demands of life. Refusing to accept one's shortcomings is not a feature of mental health.",
+"k": "",
+"id": "p1-62"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Congenitally transmitted parasitic infection is by:",
+"o": {
+"A": "Ascaris Lumbricoides",
+"B": "Toxoplasma Gondi",
+"C": "Trichuris trichiura",
+"D": "Entamoeba Histolytica",
+"E": "Taenia solium"
+},
+"a": "B",
+"e": "Toxoplasma gondii crosses the placenta when a woman acquires primary infection in pregnancy, causing congenital toxoplasmosis. The others are acquired after birth by ingestion.",
+"k": "",
+"id": "p1-63"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Hookworm infection leads to deficiency of;",
+"o": {
+"A": "Vitamin A",
+"B": "Vitamin B12",
+"C": "Iron",
+"D": "Folic acid",
+"E": "Magnesium"
+},
+"a": "C",
+"e": "Hookworms suck blood from the intestinal mucosa (about 0.2 ml per worm per day for Ancylostoma), causing chronic blood loss and iron deficiency anaemia. Vitamin B12 deficiency is linked to the fish tapeworm.",
+"k": "",
+"id": "p1-64"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Parasite transmitted sexually is;",
+"o": {
+"A": "Trichomonas vaginalis",
+"B": "Ascaris Lumbricoides",
+"C": "Giardia lamblia",
+"D": "Entamoeba Histolytica",
+"E": "Taenia solium"
+},
+"a": "A",
+"e": "Trichomonas vaginalis is a flagellate transmitted by sexual intercourse, causing vaginitis with frothy greenish discharge. The others are transmitted by the faecal-oral route or by food.",
+"k": "",
+"id": "p1-65"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The level of temperature at which heat stroke occurs is;",
+"o": {
+"A": "98 to 100 degree Fahrenheit",
+"B": "101 to 103 degree Fahrenheit",
+"C": "104 to 106 degree Fahrenheit",
+"D": "107 to 110 degree Fahrenheit",
+"E": "111 to 113 degree Fahrenheit"
+},
+"a": "D",
+"e": "In heat stroke the heat-regulating mechanism fails and body temperature rises very high (107-110 degree F) with hot dry skin, delirium and coma; in heat hyperpyrexia it is around 106 degree F.",
+"k": "107 to 110 degree F is the traditional textbook range. Current guidelines define heat stroke as a core temperature above 104 degree F with altered consciousness.",
+"id": "p1-66"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Instrument used to measure atmospheric pressure is;",
+"o": {
+"A": "Anemometer",
+"B": "Barometer",
+"C": "Thermometer",
+"D": "Hygrometer",
+"E": "Rain gauge"
+},
+"a": "B",
+"e": "Atmospheric pressure is measured with a barometer (Fortin's mercury or aneroid). An anemometer measures air velocity, a hygrometer humidity and a rain gauge rainfall.",
+"k": "",
+"id": "p1-67"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Formula of ozone gases is;",
+"o": {
+"A": "O2",
+"B": "O3",
+"C": "O4",
+"D": "O5",
+"E": "O6"
+},
+"a": "B",
+"e": "Ozone is triatomic oxygen (O3); the stratospheric ozone layer absorbs harmful ultraviolet radiation.",
+"k": "",
+"id": "p1-68"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The intensity of sound wave that human ear can tolerate normally without any damage is;",
+"o": {
+"A": "85db",
+"B": "95db",
+"C": "100db",
+"D": "140db",
+"E": "150db"
+},
+"a": "A",
+"e": "About 85 dB is well tolerated by most people; auditory fatigue appears around 90 dB and permanent hearing loss with repeated exposure around 100 dB.",
+"k": "",
+"id": "p1-69"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which one of the following is a zoonotic disease?",
+"o": {
+"A": "Anthrax",
+"B": "Chicken pox",
+"C": "Dengue",
+"D": "Typhoid",
+"E": "Syphilis"
+},
+"a": "A",
+"e": "Zoonoses are infections naturally transmitted from vertebrate animals to man; anthrax, rabies, plague and hydatid disease are classic examples. Chickenpox, typhoid and syphilis are purely human infections, and dengue cycles between man and mosquito.",
+"k": "",
+"id": "p1-70"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "How many types of anthrax are there?",
+"o": {
+"A": "1",
+"B": "2",
+"C": "3",
+"D": "4",
+"E": "5"
+},
+"a": "D",
+"e": "Anthrax has four forms: cutaneous (commonest), inhalation (wool-sorters' disease), gastrointestinal and injection anthrax (in injecting drug users). Older texts list only the first three.",
+"k": "",
+"id": "p1-71"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The name of disease in humans that is caused by Yersinia pestis after flea bite is;",
+"o": {
+"A": "Anthrax",
+"B": "Brucellosis",
+"C": "Tetanus",
+"D": "Rabies",
+"E": "Plague"
+},
+"a": "E",
+"e": "Plague is caused by Yersinia pestis and transmitted from rats to man by the rat flea Xenopsylla cheopis.",
+"k": "",
+"id": "p1-72"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Complication of tetanus is;",
+"o": {
+"A": "Air embolism",
+"B": "Bleeding",
+"C": "Cataract",
+"D": "Muscle spasm",
+"E": "Skin cancer"
+},
+"a": "D",
+"e": "Tetanospasmin blocks inhibitory neurotransmitter release, causing generalised muscle rigidity and painful spasms (trismus, risus sardonicus, opisthotonus); spasm of respiratory muscles is the main cause of death.",
+"k": "",
+"id": "p1-73"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Causative agent of Hydatid disease is;",
+"o": {
+"A": "Anthrax",
+"B": "Brucellosis",
+"C": "Tetanus",
+"D": "Echinococcus granulosus",
+"E": "Rabies"
+},
+"a": "D",
+"e": "Hydatid disease is caused by the larval stage of the dog tapeworm Echinococcus granulosus; man is infected by swallowing eggs from dog faeces.",
+"k": "",
+"id": "p1-74"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Licc get their nutrition from;",
+"o": {
+"A": "Human hair",
+"B": "Human body fluids",
+"C": "Human saliva",
+"D": "Blood",
+"E": "Human skin"
+},
+"a": "D",
+"e": "Lice are obligate blood-sucking ectoparasites; both sexes feed on human blood several times a day.",
+"k": "",
+"id": "p1-75"
+}
+]
+}
+]
+}

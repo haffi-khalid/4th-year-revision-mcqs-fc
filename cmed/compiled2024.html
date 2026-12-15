@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Community_Medicine_2024_Compiled</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1b2433;--mute:#667085;--line:#dde3ec;--acc:#1f3a5f;--ok:#15803d;--okbg:#e7f6ec;--bad:#b42318;--badbg:#fdecea;--warn:#9a5b00;--warnbg:#fff4e0;--chip:#e9eef6;--sel:#dbe7f7}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141c;--card:#18202c;--ink:#e6ebf2;--mute:#98a2b3;--line:#2a3443;--acc:#8fb4e8;--ok:#4ade80;--okbg:#12301f;--bad:#f87171;--badbg:#3a1717;--warn:#fbbf24;--warnbg:#3a2a0e;--chip:#223044;--sel:#20324a}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(10px + env(safe-area-inset-top)) 12px 8px;border-bottom:1px solid var(--line)}
+h1{font-size:17px;margin:0;color:var(--acc)}
+.top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.home{text-decoration:none;color:inherit;opacity:.6;font-weight:400;margin-right:8px}
+button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;cursor:pointer}
+button.on,button.pri{background:var(--acc);color:var(--card);border-color:var(--acc)}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.meta{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px;gap:8px}
+#timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--acc);font-size:16px}
+#timer.low{color:var(--bad)}
+main{max-width:720px;margin:0 auto;padding:14px 12px 110px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 16px;box-shadow:0 6px 24px rgba(16,24,40,.07);margin-bottom:12px}
+.tag{display:inline-block;font-size:12px;background:var(--chip);color:var(--mute);border-radius:999px;padding:3px 10px;margin:0 4px 10px 0}
+.stem{white-space:pre-line;font-size:17.5px;font-weight:600;line-height:1.4;margin-bottom:14px}
+.opt{display:flex;gap:10px;width:100%;text-align:left;padding:12px;margin:7px 0;border-radius:12px;font-size:15.5px;line-height:1.35;align-items:flex-start;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.opt .l{flex:none;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--chip);font-weight:700;font-size:13.5px}
+.opt.pick{border-color:var(--acc);background:var(--sel)}
+.opt.pick .l{background:var(--acc);color:var(--card)}
+.opt.correct{border-color:var(--ok);background:var(--okbg)} .opt.correct .l{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)} .opt.wrong .l{background:var(--bad);color:#fff}
+.fb{margin-top:12px;border-radius:12px;padding:12px 13px;background:var(--chip)}
+.fb p{margin:6px 0 0}
+.note{margin-top:10px;background:var(--warnbg);color:var(--warn);border-radius:12px;padding:10px 12px;font-size:14.5px}
+.ctl{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.ctl .row{max-width:720px;margin:0 auto;flex-wrap:nowrap}
+.ctl button{flex:1;padding:12px 4px;font-size:15px;font-weight:600}
+#flag.on{background:var(--warnbg);color:var(--warn);border-color:var(--warn)}
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.panel{background:var(--card);width:100%;max-width:720px;max-height:86vh;border-radius:18px 18px 0 0;display:flex;flex-direction:column}
+.ph{display:flex;gap:6px;align-items:center;padding:12px;border-bottom:1px solid var(--line)}
+.ph h2{font-size:16px;margin:0;flex:1}
+.grid{overflow:auto;padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.grid button{padding:10px 0;font-weight:600;font-variant-numeric:tabular-nums}
+.grid .a{background:var(--acc);color:var(--card);border-color:var(--acc)}
+.grid .f{box-shadow:inset 0 0 0 2px var(--warn)}
+.grid .cur{outline:2px solid var(--ink);outline-offset:1px}
+.legend{padding:0 12px 4px;font-size:13px;color:var(--mute)}
+.pf{padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:flex;gap:6px}
+.pf button{flex:1;padding:12px;font-weight:600}
+.big{font-size:40px;font-weight:800;color:var(--acc);line-height:1.1}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+td{padding:6px 2px;border-bottom:1px solid var(--line)} td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 12px}
+.muted{color:var(--mute);font-size:14px}
+.part{display:block;text-decoration:none;color:var(--ink)} .part b{display:block;margin-bottom:4px}
+.back{color:var(--acc)}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><h1><a href="../index.html" class="home">&#8249; Home</a>Community_Medicine_2024_Compiled</h1><span id="timer"></span></div>
+ <div class="meta" id="examMeta"></div>
+</header>
+<main id="main"></main>
+<div class="ctl hidden" id="ctl"><div class="row">
+ <button id="prev">&#8249; Prev</button><button id="flag">Flag</button><button id="grid">Questions</button><button id="next">Next &#8250;</button>
+</div></div>
+<div class="sheet" id="sheet" hidden><div class="panel">
+ <div class="ph"><h2>Questions</h2><button id="close">Close</button></div>
+ <div class="legend">Filled: answered. Amber ring: flagged. Tap a number to go there.</div>
+ <div class="grid" id="gridList"></div>
+ <div class="pf"><button id="submit" class="pri">Submit paper</button></div>
+</div></div>
+<script>
+// One page per past paper file. A file that holds several papers has several parts, each with its own timer and saved attempts.
+// PARTS order, part ids and question ids must never change once published.
+const PARTS=[{"id": "p1", "t": "", "m": 36, "d": [{"s": "Communicable and non-communicable diseases", "q": "What is the best method to prevent tetanus in newborns?", "o": {"A": "Tetanus toxoid for pregnant women", "B": "Antibiotics for pregnant women", "C": "Tetanus immunoglobulin for newborns", "D": "Tetanus booster for the father"}, "a": "A", "e": "Immunizing the mother with tetanus toxoid passes antitoxin across the placenta and is the key strategy against neonatal tetanus, together with clean delivery and cord care. Immunoglobulin for the newborn is only a stop-gap after an unclean birth.", "k": "", "id": "p1-1"}, {"s": "Communicable and non-communicable diseases", "q": "A 40-year-old male has a BMI of 29. What BMI category does he fall under?", "o": {"A": "Underweight", "B": "Pre-obese", "C": "Obese Class I", "D": "Obese Class II"}, "a": "B", "e": "BMI 25.0-29.9 is pre-obese (overweight); class I obesity starts at 30.", "k": "", "id": "p1-2"}, {"s": "Communicable and non-communicable diseases", "q": "You are a field doctor in a low socioeconomic area and are advised to report on the immunization status of the population. What is the single best test to assess this?", "o": {"A": "Mantoux test", "B": "BCG scar examination", "C": "Chest X-ray", "D": "Sputum AFB test"}, "a": "B", "e": "A BCG scar on the upper arm is simple field evidence that a person received BCG. Sputum and chest X-ray detect disease, not immunization, and the Mantoux test cannot separate vaccination from infection.", "k": "", "id": "p1-3"}, {"s": "Communicable and non-communicable diseases", "q": "Koplik spots are diagnostic of which disease?", "o": {"A": "Diphtheria", "B": "Measles", "C": "Chickenpox", "D": "Rubella"}, "a": "B", "e": "Koplik's spots are small bluish-white spots on a red base on the buccal mucosa opposite the lower molars, appearing in the prodromal stage of measles before the rash. They are pathognomonic of measles, which spreads by respiratory droplets.", "k": "", "id": "p1-4"}, {"s": "Communicable and non-communicable diseases", "q": "The Schick test is used to detect susceptibility to which disease?", "o": {"A": "Diphtheria", "B": "Pertussis", "C": "Tetanus", "D": "Measles"}, "a": "A", "e": "The Schick test injects diphtheria toxin intradermally; a positive reaction means no circulating antitoxin, i.e. susceptibility to diphtheria.", "k": "", "id": "p1-5"}, {"s": "Concepts and epidemiology", "q": "If the population growth rate is 3.5% per year, what is the estimated population doubling time?", "o": {"A": "10 years", "B": "15 years", "C": "20 years", "D": "30 years"}, "a": "C", "e": "Doubling time is about 70 divided by the growth rate in percent: 70 / 3.5 = 20 years.", "k": "", "id": "p1-6"}, {"s": "Concepts and epidemiology", "q": "In a population, the Crude Birth Rate (CBR) is 30 per 1,000, and the Crude Death Rate (CDR) is 9 per 1,000. What is the annual population growth rate?", "o": {"A": "1.5%", "B": "2.1%", "C": "3.0%", "D": "4.5%"}, "a": "B", "e": "Growth rate = CBR - CDR = 30 - 9 = 21 per 1,000 = 2.1% per year.", "k": "", "id": "p1-7"}, {"s": "Communicable and non-communicable diseases", "q": "For a patient with tuberculosis (TB) and HIV co-infection, which test is most reliable for diagnosing tuberculosis?", "o": {"A": "Gene Xpert", "B": "Microdot test", "C": "High-resolution CT (HCRT)", "D": "AFB smear"}, "a": "A", "e": "GeneXpert MTB/RIF is a rapid cartridge PCR test that detects M. tuberculosis and rifampicin resistance within 2 hours, so WHO recommends it first in HIV-associated TB. Smear microscopy misses many such cases because they have few bacilli in the sputum.", "k": "", "id": "p1-8"}, {"s": "Reproductive and child health", "q": "A preterm baby is defined as a baby born before how many weeks of gestation?", "o": {"A": "28 weeks", "B": "28-38 weeks", "C": "39 weeks", "D": "40 weeks"}, "a": "B", "e": "Preterm means born before 37 completed weeks of gestation. The range 28-38 weeks is the only option that fits; 39 and 40 weeks are term.", "k": "Flawed options: the correct cut-off, 37 completed weeks, is not offered. B is the closest.", "id": "p1-9"}, {"s": "Reproductive and child health", "q": "What is the recommended pregnancy weight gain for a healthy outcome?", "o": {"A": "6 kg", "B": "8 kg", "C": "12 kg", "D": "15 kg"}, "a": "C", "e": "A healthy woman gains on average 10-12 kg during pregnancy, about 60,000 kcal in total.", "k": "", "id": "p1-10"}, {"s": "Communicable and non-communicable diseases", "q": "What is the case fatality rate (CFR) for rabies?", "o": {"A": "0%", "B": "10%", "C": "50%", "D": "100%"}, "a": "D", "e": "Once clinical rabies (hydrophobia) develops it is almost invariably fatal, a case fatality rate of about 100%, so prevention by prompt post-exposure prophylaxis is everything.", "k": "", "id": "p1-11"}, {"s": "Concepts and epidemiology", "q": "Which of the following is a basic term in epidemiology?", "o": {"A": "Rate", "B": "Mean", "C": "Range", "D": "Median"}, "a": "A", "e": "Epidemiology measures disease frequency mainly by rates (with ratios and proportions), which relate events to the population at risk.", "k": "", "id": "p1-12"}, {"s": "Concepts and epidemiology", "q": "In a group of 10 children, 5 weigh below 2.5 kg and 5 weigh above 2.5 kg. What is the best measure of central tendency to report in this case?", "o": {"A": "Mean", "B": "Mode", "C": "Median", "D": "Range"}, "a": "C", "e": "The median is the middle value of ordered data, with equal numbers of observations above and below it. Here 5 children lie below and 5 above 2.5 kg, so 2.5 kg marks the median.", "k": "", "id": "p1-13"}, {"s": "Health systems and services", "q": "Which component of the national breastfeeding policy is stringently enforced in government hospitals?", "o": {"A": "No feeding bottles or pacifiers are allowed", "B": "No promotional material about infant formula is allowed", "C": "Mother receives health education about lactation management", "D": "All newborns must be breastfed within 30 minutes of birth", "E": "No water, ghutti, fresh & animal milk is permitted"}, "a": "E", "e": "The core of the policy is exclusive breastfeeding: nothing except breast milk, so no water, ghutti or other milk. The policy also bans feeding bottles and formula promotion in hospitals, and asks for breastfeeding to start within 30 minutes of birth.", "k": "Flawed question: every option is part of the national policy, and the printed key gives three letters (E/A/B). The first one, E, is taken as the best answer.", "id": "p1-14"}, {"s": "Communicable and non-communicable diseases", "q": "In cases of poliomyelitis, the primary source of infection in most instances is:", "o": {"A": "Carrier", "B": "Clinical case", "C": "Animal source", "D": "Latent case", "E": "Subclinical case"}, "a": "E", "e": "Man is the only reservoir of poliovirus, and for every paralytic case there are hundreds of inapparent (subclinical) infections that shed virus in faeces. No chronic carrier state is known.", "k": "", "id": "p1-15"}, {"s": "Concepts and epidemiology", "q": "An agent with high infectivity but low pathogenicity typically leads to:", "o": {"A": "Endemic", "B": "Carrier state", "C": "Pandemic", "D": "Clinical case", "E": "Epidemic"}, "a": "B", "e": "High infectivity means the agent easily enters and multiplies in hosts, while low pathogenicity means few of them develop clinical disease. The result is many symptomless infected people, that is, carriers.", "k": "", "id": "p1-16"}, {"s": "Concepts and epidemiology", "q": "Interruption in the chain of transmission can best be achieved by establishing immunity in which group?", "o": {"A": "Community", "B": "Cases", "C": "Susceptible host", "D": "Subclinical cases", "E": "Herd"}, "a": "E", "e": "When a large enough share of the group is immune (herd immunity), the agent meets too few susceptible people to keep spreading, so transmission stops and even the non-immune are protected. Immunising one susceptible host protects mainly that person.", "k": "", "id": "p1-17"}, {"s": "Reproductive and child health", "q": "The \"Multiload\" device is a type of intrauterine contraceptive device (IUCD) that contains:", "o": {"A": "Silver", "B": "Progesterone", "C": "Copper", "D": "Zinc", "E": "Estrogen"}, "a": "C", "e": "Multiload devices (ML-Cu-250 and ML-Cu-375) are second generation copper IUCDs; the number is the surface area of copper in square mm. Progesterone is found in the third generation device Progestasert.", "k": "", "id": "p1-18"}, {"s": "Concepts and epidemiology", "q": "When an infection is caused by an organism not typically pathogenic but able to cause disease when resistance is lowered, it is called:", "o": {"A": "Infestation", "B": "Opportunistic infection", "C": "Communicable disease", "D": "Iatrogenic disease"}, "a": "B", "e": "Opportunistic infection is caused by organisms that do not normally cause disease but do so when host defences are impaired, as in AIDS or on immunosuppressive drugs. Nosocomial means hospital acquired and iatrogenic means caused by medical intervention.", "k": "", "id": "p1-19"}, {"s": "Reproductive and child health", "q": "The single most critical factor in determining neonatal survival rates is:", "o": {"A": "Birth weight", "B": "Intrauterine infection", "C": "Birth order", "D": "Multiple gestations"}, "a": "A", "e": "Birth weight is the strongest single predictor of newborn survival: mortality rises steeply as weight falls below 2.5 kg. Infection and multiple gestation act largely by causing preterm or low birth weight babies.", "k": "", "id": "p1-20"}, {"s": "Concepts and epidemiology", "q": "If a new treatment prevents death but does not lead to recovery, which of the following will increase?", "o": {"A": "Incidence of disease", "B": "Prevalence of disease will decrease", "C": "Prevalence of disease will increase", "D": "Incidence of disease will decrease"}, "a": "C", "e": "Since P = I x D, a treatment that prolongs life without cure increases the duration of disease and therefore increases prevalence, while incidence (new infections) is not directly changed.", "k": "", "id": "p1-21"}, {"s": "Communicable and non-communicable diseases", "q": "What measure is most effective in the early detection of breast cancer among women?", "o": {"A": "Mammography techniques", "B": "Aspiration cytology", "C": "Public education", "D": "Self-examination technique", "E": "Training of health workers"}, "a": "A", "e": "Mammography is the most sensitive and specific screening method and detects breast lesions before they are palpable. Aspiration cytology is diagnostic, not a screening test.", "k": "Self-examination is also taught for early detection and the paper key showed both, but mammography is the more effective measure and the better single answer.", "id": "p1-22"}, {"s": "Concepts and epidemiology", "q": "The period between the onset of a primary case and the subsequent secondary case is called:", "o": {"A": "Serial interval", "B": "Disease interval", "C": "Lead time", "D": "Generation time", "E": "Latent period"}, "a": "A", "e": "Serial interval is the gap between onset of the primary case and onset of the secondary case; studying it helps estimate the incubation period when the time of infection is unknown.", "k": "", "id": "p1-23"}, {"s": "Health systems and services", "q": "DALYs (Disability-Adjusted Life Years) and QALYs (Quality-Adjusted Life Years) are used to evaluate:", "o": {"A": "Burden of disease", "B": "Resource flow", "C": "Present knowledge of disease", "D": "Determinant of disease", "E": "Cost effectiveness"}, "a": "A", "e": "DALYs combine years of life lost and years lived with disability, so they express the burden of disease in a population. QALYs similarly combine length and quality of life.", "k": "DALYs and QALYs are also used in cost-effectiveness analysis (especially QALYs), so option E is partly true; burden of disease is the expected answer.", "id": "p1-24"}, {"s": "Environment, occupation and nutrition", "q": "In industrial settings, hand and arm vibration syndrome is categorized as a:", "o": {"A": "Physical hazard", "B": "Biological hazard", "C": "Chemical hazard", "D": "Mechanical hazard", "E": "Psychological hazard"}, "a": "A", "e": "Vibration is a physical agent, like heat, cold, light, noise, pressure and radiation. Prolonged use of vibrating tools such as drills causes spasm of the finger vessels (white fingers). Mechanical hazards are those that cause injuries and accidents, such as unguarded machinery.", "k": "", "id": "p1-25"}, {"s": "Health systems and services", "q": "International health professionals refer to the overall process of promoting health programs as:", "o": {"A": "Social marketing", "B": "Health marketing", "C": "Medical advertisement", "D": "Medical marketing", "E": "Social advertisement"}, "a": "B", "e": "Health marketing is the overall process of creating, communicating and delivering health information and programmes using marketing methods. Social marketing is broader: it applies marketing to any social cause, not only health.", "k": "The wording is loose, as social marketing is also widely used for health programmes; Health marketing is the expected answer.", "id": "p1-26"}, {"s": "Environment, occupation and nutrition", "q": "Bronchogenic carcinoma and mesothelioma are strongly associated with which condition?", "o": {"A": "Bagassosis", "B": "Silicosis", "C": "Asbestosis", "D": "Byssinosis", "E": "Anthracosis"}, "a": "C", "e": "Asbestos fibres cause asbestosis and are strongly linked to bronchogenic carcinoma (much more so in smokers) and to mesothelioma of the pleura and peritoneum. Mesothelioma appears after a long latency of 20 to 40 years.", "k": "", "id": "p1-27"}, {"s": "Environment, occupation and nutrition", "q": "The most common occupational health risk for healthcare professionals is:", "o": {"A": "Hepatitis B", "B": "Malaria", "C": "AIDS", "D": "Tuberculosis", "E": "Hepatitis C"}, "a": "A", "e": "Hepatitis B is highly infectious through needle-stick injuries: the risk of transmission to a non-immune worker is up to about 30%, compared with about 3% or less for hepatitis C and 0.3% for HIV. All health care workers should therefore be vaccinated against it.", "k": "", "id": "p1-28"}, {"s": "Health systems and services", "q": "The primary benefit of integrated management of childhood illnesses (IMNCI) is that it:", "o": {"A": "Addresses all major health issues affecting children", "B": "Enhances community participation and family practices", "C": "Promotes equity", "D": "Is cost-effective", "E": "Promotes preventive and curative services"}, "a": "A", "e": "The main advantage of IMNCI is that it systematically addresses the most important causes of childhood illness and death together, rather than one disease at a time. Equity, cost-effectiveness and combining prevention with cure are further advantages that follow from this.", "k": "", "id": "p1-29"}, {"s": "Communicable and non-communicable diseases", "q": "International certificate of the following vaccine is required to travel from Pakistan to Saudi Arabia:", "o": {"A": "Cholera", "B": "Typhoid", "C": "Tetanus", "D": "Diphtheria", "E": "Meningitis"}, "a": "E", "e": "Saudi Arabia requires quadrivalent (ACWY) meningococcal vaccination for pilgrims, given at least 10 days before arrival, after Hajj outbreaks. Travellers from Pakistan also need a polio dose.", "k": "", "id": "p1-30"}, {"s": "Concepts and epidemiology", "q": "The interval between diagnosis of disease at screening and when it would have been detected due to appearance of symptoms is?", "o": {"A": "Incubation period", "B": "Infectivity period", "C": "Lead time", "D": "Serial interval", "E": "Latent period"}, "a": "C", "e": "Lead time is the advantage gained by screening: the period by which diagnosis is brought forward compared with usual diagnosis after symptoms.", "k": "", "id": "p1-31"}, {"s": "Concepts and epidemiology", "q": "Emergence of a single case of polio in a country where polio eradication has occurred will be called:", "o": {"A": "Endemic", "B": "Epidemic", "C": "Pandemic", "D": "Sporadic", "E": "Holo endemic"}, "a": "B", "e": "An epidemic means cases clearly in excess of normal expectancy. Where polio has been eradicated the expected number is zero, so even one case is an epidemic. Sporadic refers to scattered, infrequent cases of a disease that still occurs irregularly.", "k": "", "id": "p1-32"}, {"s": "Environment, occupation and nutrition", "q": "A process in which diminution of biological potential of land occurs which can lead to deserts and complete loss of production and resources is known as:", "o": {"A": "Deforestation", "B": "Forest degradation", "C": "Soil erosion", "D": "Soil sedimentation", "E": "Desertification"}, "a": "E", "e": "Desertification is the reduction or destruction of the biological potential of land, ending in desert-like conditions. Deforestation and soil erosion are causes that contribute to it.", "k": "", "id": "p1-33"}, {"s": "Environment, occupation and nutrition", "q": "In smaller and remote health care facilities where incineration and land filling is not possible, hospital waste management can be done by:", "o": {"A": "Inertization", "B": "Encapsulation", "C": "Safe burying", "D": "Microwave irradiation", "E": "Wet thermal treatment"}, "a": "C", "e": "Safe burying in a controlled pit within the premises, with restricted access and a soil cover, is the simple low-cost option for remote facilities. Microwave and wet thermal treatment need equipment and trained staff, and inertization is mainly for pharmaceutical waste, not infectious waste.", "k": "", "id": "p1-34"}, {"s": "Concepts and epidemiology", "q": "Occurrence of a disease or any health-related event clearly in excess of expected frequency is called an epidemic. An area is declared free of epidemic if:", "o": {"A": "Till the last secondary case recovers", "B": "No new case reported for the incubation period of since last case", "C": "No new case reported for twice the incubation period of disease since the last case", "D": "No new case reported for thrice the incubation period of disease since the last case", "E": "No new Case reported for the six months since the last case"}, "a": "C", "e": "An epidemic is considered over when no new case has occurred for twice the longest incubation period after the last case.", "k": "", "id": "p1-35"}, {"s": "Health systems and services", "q": "Health education is a process that informs motivates and helps people to adopt healthy lifestyles and practices. One of the following is not a feature of health education:", "o": {"A": "Knowledge is actively acquired", "B": "Develops reflexive behavior", "C": "The process is behavior centered", "D": "Disciplines primitive desires", "E": "Appeals to reasons"}, "a": "B", "e": "Health education develops reflective behaviour, training people to think and judge before acting. Reflexive (impulsive) behaviour is what propaganda aims at, together with appeal to emotion and spoon-fed knowledge.", "k": "", "id": "p1-36"}]}];
+const BASE='mb4y_cmed_compiled2024';
+let PT=null,DATA=[],MIN=0,KEY='',HKEY='',byId={};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function load(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+let st=null, hist=[], i=0, view='all', tick=null;
+function order(){return (st&&st.order&&st.order.length===DATA.length)?st.order.map(id=>byId[id]).filter(Boolean):DATA}
+function fmt(s){s=Math.max(0,Math.round(s));const m=Math.floor(s/60),x=s%60;return m+':'+String(x).padStart(2,'0')}
+function left(){return st.start+MIN*60000-Date.now()}
+function persist(){save(KEY,st)}
+
+function intro(){
+ clearInterval(tick);$('timer').textContent='';$('ctl').classList.add('hidden');$('examMeta').textContent='';
+ let h=(PARTS.length>1?`<p style="margin:0 0 10px"><a href="#" class="back">&#8249; All papers in this file</a></p>`:'')+`<div class="card">${PT.t?`<h2 style="font-size:18px;margin:0 0 8px">${esc(PT.t)}</h2>`:''}<p style="margin-top:0">The questions are in the same order as in the paper, 1 mark each. The answers were checked again for this site, so some differ from the ones marked on the paper. An exam note tells you when that happens.</p>
+ <table><tr><td>Questions</td><td>${DATA.length}</td></tr><tr><td>Time</td><td>${MIN} minutes</td></tr></table>
+ <p class="muted">The timer keeps running if you close the page, like a real exam. You can change answers and flag questions until you submit. Answers and explanations are shown after you submit.</p>
+ <label class="muted" style="display:flex;gap:8px;align-items:center;margin:10px 0"><input type="checkbox" id="shuf" style="width:20px;height:20px">Shuffle the question order</label>
+ <button class="pri" id="start" style="width:100%;padding:14px;font-weight:700">Start paper</button></div>`;
+ if(hist.length)h+=`<div class="card"><b>Your attempts</b><table>${hist.slice().reverse().map(a=>`<tr><td>${esc(new Date(a.t).toLocaleDateString())}</td><td>${a.c}/${a.n} (${Math.round(a.c/a.n*100)}%) in ${fmt(a.s)}</td></tr>`).join('')}</table></div>`;
+ $('main').innerHTML=h;
+ $('start').onclick=()=>{let ord=DATA.map(d=>d.id);if($('shuf').checked){for(let k=ord.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[ord[k],ord[j]]=[ord[j],ord[k]]}}
+  st={start:Date.now(),ans:{},flag:[],order:ord,done:0};persist();i=0;exam()};
+}
+
+function exam(){
+ $('ctl').classList.remove('hidden');clearInterval(tick);
+ const upd=()=>{const l=left();$('timer').textContent=fmt(l/1000);$('timer').classList.toggle('low',l<5*60000);if(l<=0)finish(true)};
+ upd();tick=setInterval(upd,1000);show();
+}
+function show(){
+ const L=order(),d=L[i],a=st.ans[d.id];
+ $('examMeta').innerHTML=`<span>${PARTS.length>1?`<a href="#" class="back">All papers</a> &middot; `:''}Question ${i+1} of ${L.length}</span><span>Answered ${Object.keys(st.ans).length}/${L.length}</span>`;
+ $('main').innerHTML=`<div class="card"><span class="tag">${esc(d.s)}</span><div class="stem">${i+1}. ${esc(d.q)}</div>`+
+  Object.keys(d.o).map(k=>`<button class="opt ${a===k?'pick':''}" data-k="${k}"><span class="l">${k}</span><span>${esc(d.o[k])}</span></button>`).join('')+
+  (a?`<p class="muted" style="margin:8px 0 0">Tap your choice again to clear it.</p>`:'')+`</div>`;
+ $('flag').classList.toggle('on',st.flag.includes(d.id));$('flag').textContent=st.flag.includes(d.id)?'Flagged':'Flag';
+ $('next').textContent=i===L.length-1?'Finish':'Next ›';window.scrollTo({top:0});
+}
+$('main').addEventListener('click',e=>{if(!PT||!st||st.done)return;const b=e.target.closest('.opt');if(!b)return;const d=order()[i];
+ if(st.ans[d.id]===b.dataset.k)delete st.ans[d.id];else st.ans[d.id]=b.dataset.k;persist();show()});
+$('prev').onclick=()=>{if(i>0){i--;show()}};
+$('next').onclick=()=>{if(i<DATA.length-1){i++;show()}else openGrid()};
+$('flag').onclick=()=>{const id=order()[i].id;st.flag=st.flag.includes(id)?st.flag.filter(x=>x!==id):st.flag.concat(id);persist();show()};
+function openGrid(){const L=order();
+ $('gridList').innerHTML=L.map((d,k)=>`<button data-i="${k}" class="${st.ans[d.id]?'a':''} ${st.flag.includes(d.id)?'f':''} ${k===i?'cur':''}">${k+1}</button>`).join('');
+ const un=L.length-Object.keys(st.ans).length;$('submit').textContent=un?`Submit paper (${un} unanswered)`:'Submit paper';delete $('submit').dataset.arm;
+ $('sheet').hidden=false}
+$('grid').onclick=openGrid;$('close').onclick=()=>{$('sheet').hidden=true};
+$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('sheet').hidden=true});
+$('gridList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;i=+b.dataset.i;$('sheet').hidden=true;show()});
+$('submit').onclick=()=>{const b=$('submit');if(!b.dataset.arm){b.dataset.arm=1;b.textContent='Tap again to submit and see your score';return}$('sheet').hidden=true;finish(false)};
+document.addEventListener('keydown',e=>{if(!PT||!st||st.done||!$('sheet').hidden)return;const d=order()[i];const map={'1':'A','2':'B','3':'C','4':'D','5':'E','6':'F'};const k=map[e.key]||e.key.toUpperCase();
+ if(d.o[k]){st.ans[d.id]=k;persist();show()}else if(e.key==='ArrowRight')$('next').click();else if(e.key==='ArrowLeft')$('prev').click()});
+
+function finish(timeUp){
+ if(!st||st.done)return;clearInterval(tick);
+ st.done=Math.min(Date.now(),st.start+MIN*60000);st.timeUp=!!timeUp;
+ const c=DATA.filter(d=>st.ans[d.id]===d.a).length;
+ hist.push({t:st.done,c,n:DATA.length,s:(st.done-st.start)/1000});save(HKEY,hist);persist();view='all';results();
+}
+function results(){
+ clearInterval(tick);$('ctl').classList.add('hidden');$('timer').textContent='';
+ const L=order(),c=L.filter(d=>st.ans[d.id]===d.a).length,un=L.filter(d=>!st.ans[d.id]).length,n=L.length;
+ $('examMeta').innerHTML=`<span>Submitted ${esc(new Date(st.done).toLocaleString())}</span><span>${st.timeUp?'Time ran out':''}</span>`;
+ const part=f=>{const g=L.filter(f);return `${g.filter(d=>st.ans[d.id]===d.a).length}/${g.length}`};
+ const secs=[...new Set(L.map(d=>d.s))];
+ let h=`<div class="card"><div class="big">${c}/${n}</div><div class="muted">${Math.round(c/n*100)}% correct, ${n-c-un} wrong, ${un} unanswered, time ${fmt((st.done-st.start)/1000)}</div>
+ <table>${secs.map(s=>`<tr><td>${esc(s)}</td><td>${part(d=>d.s===s)}</td></tr>`).join('')}</table>
+ <button class="pri" id="again" style="width:100%;padding:12px;margin-top:12px;font-weight:600">Take this paper again</button>${PARTS.length>1?'<p style="margin:12px 0 0;text-align:center"><a href="#" class="back">All papers in this file</a></p>':''}</div>
+ <div class="filters">${[['all','All'],['wrong','Wrong'],['un','Unanswered'],['flag','Flagged']].map(([k,t])=>`<button data-v="${k}" class="${view===k?'on':''}">${t}</button>`).join('')}</div>`;
+ const show=L.map((d,k)=>[d,k]).filter(([d])=>view==='all'||(view==='wrong'&&st.ans[d.id]&&st.ans[d.id]!==d.a)||(view==='un'&&!st.ans[d.id])||(view==='flag'&&st.flag.includes(d.id)));
+ h+=show.length?show.map(([d,k])=>{const p=st.ans[d.id];
+  return `<div class="card"><span class="tag">${esc(d.s)}</span>${p?'':'<span class="tag">Not answered</span>'}<div class="stem">${k+1}. ${esc(d.q)}</div>`+
+  Object.keys(d.o).map(x=>`<div class="opt ${x===d.a?'correct':(x===p?'wrong':'')}"><span class="l">${x}</span><span>${esc(d.o[x])}</span></div>`).join('')+
+  `<div class="fb"><b>${p===d.a?'Correct.':'Answer: '+esc(d.a)+'.'}</b>${d.e?`<p>${esc(d.e)}</p>`:''}${d.p?`<p class="muted">${esc(d.p)}</p>`:''}</div>`+
+  (d.k?`<div class="note"><b>Exam note:</b> ${esc(d.k)}</div>`:'')+`</div>`}).join(''):'<p class="muted" style="text-align:center">Nothing here.</p>';
+ $('main').innerHTML=h;window.scrollTo({top:0});
+ $('again').onclick=()=>{const b=$('again');if(!b.dataset.arm){b.dataset.arm=1;b.textContent='Tap again to start a new attempt';return}st=null;save(KEY,null);intro()};
+ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{view=b.dataset.v;results()});
+}
+let canStore=true;try{localStorage.setItem('__t','1');localStorage.removeItem('__t')}catch(e){canStore=false}
+if(!canStore){const w=document.createElement('div');w.style.cssText='background:#fdecea;color:#b42318;padding:10px 12px;font-size:14px;text-align:center';
+ w.textContent='This view cannot save your answers. Open this page in Chrome or Safari (not the WhatsApp preview).';document.body.prepend(w)}
+function list(){
+ clearInterval(tick);PT=null;st=null;$('timer').textContent='';$('ctl').classList.add('hidden');$('sheet').hidden=true;$('examMeta').textContent=PARTS.length+' papers in this file';
+ $('main').innerHTML=PARTS.map(p=>{const h=load(BASE+'_'+p.id+'_hist_v1',[]),s=load(BASE+'_'+p.id+'_v1',null),b=h.length?Math.max(...h.map(a=>Math.round(a.c/a.n*100))):null;
+  return `<a class="card part" href="#${p.id}"><b>${esc(p.t)}</b><span class="muted">${p.d.length} MCQs, ${p.m} minutes${s&&!s.done?', in progress':b!==null?', best score '+b+'%':''}</span></a>`}).join('');
+ window.scrollTo({top:0});
+}
+function go(){
+ const id=location.hash.slice(1),p=PARTS.length===1?PARTS[0]:PARTS.find(x=>x.id===id);
+ if(!p)return list();
+ clearInterval(tick);$('sheet').hidden=true;PT=p;DATA=p.d;MIN=p.m;KEY=BASE+'_'+p.id+'_v1';HKEY=BASE+'_'+p.id+'_hist_v1';byId={};DATA.forEach(d=>byId[d.id]=d);
+ st=load(KEY,null);hist=load(HKEY,[]);i=0;view='all';
+ if(!st)intro();else if(st.done)results();else if(left()<=0)finish(true);else exam();
+}
+window.addEventListener('hashchange',go);go();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,1138 @@
+{
+"title": "Community medicine Term 1 2022",
+"intro": "The questions are in the same order as in the paper, 1 mark each. The answers were checked again for this site, so some differ from the ones marked on the paper. An exam note tells you when that happens.",
+"parts": [
+{
+"id": "p1",
+"t": "",
+"m": 75,
+"d": [
+{
+"s": "Concepts and epidemiology",
+"q": "A person will be labeled as a \"Carrier\" if he has following elements except:",
+"o": {
+"A": "The presence of the disease agent in the body.",
+"B": "The absence of recognizable symptoms and signs of disease.",
+"C": "The shedding of the disease agent in the discharges or excretions.",
+"D": "May not have suffered the concerned disease",
+"E": "Must have recent history of concerned disease"
+},
+"a": "E",
+"e": "The three elements of a carrier state are presence of the agent, absence of clinical illness and shedding of the agent. Healthy carriers never had overt disease, so a past history of the disease is not required.",
+"k": "",
+"id": "p1-1"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Droplet infection is a direct method of transmission of communicable disease. It needs a proper distance between case and host. The distance should be less than;",
+"o": {
+"A": "60 cm",
+"B": "75 cm",
+"C": "80 cm",
+"D": "90 cm",
+"E": "85 cm"
+},
+"a": "A",
+"e": "Droplet spray is projected directly onto the conjunctiva, nose or mouth of a contact within about 30-60 cm. Beyond this the large droplets fall to the ground; droplet nuclei that travel further count as airborne (indirect) spread.",
+"k": "",
+"id": "p1-2"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "All are attributes of case control study except;",
+"o": {
+"A": "Ethical problem is minimum",
+"B": "It is best for rare diseases",
+"C": "It requires few subjects",
+"D": "It is very expensive",
+"E": "Recall biases"
+},
+"a": "D",
+"e": "Case control studies are relatively quick, cheap, need few subjects, suit rare diseases and raise few ethical issues; recall bias is a known drawback.",
+"k": "",
+"id": "p1-3"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Odds ratio is calculated in ;",
+"o": {
+"A": "Case control study",
+"B": "Cohort study",
+"C": "Cross sectional study",
+"D": "Randomized control trial",
+"E": "Non-Randomized trial"
+},
+"a": "A",
+"e": "The odds ratio is the measure of association in a case control study, where incidence cannot be measured. Cohort studies give relative risk and attributable risk.",
+"k": "",
+"id": "p1-4"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A researcher was interested to investigate relationship between development of \"mesothelioma of lungs\" and industrial exposure to asbestos. An appropriate study design he should prefer among the following would be;",
+"o": {
+"A": "Case control study",
+"B": "Cross-sectional comparative study",
+"C": "Experimental studies without control",
+"D": "Descriptive study",
+"E": "Non-Randomized controlled trials"
+},
+"a": "A",
+"e": "Mesothelioma is a rare disease with a very long latent period after asbestos exposure, so a case control study comparing past exposure in cases and controls is the best choice. A descriptive or cross-sectional study cannot test the cause well, and exposing people to asbestos in a trial would be unethical.",
+"k": "",
+"id": "p1-5"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In Observational Analytical epidemiological studies if \"Confounding factor\" is not controlled, may distort or confound the results of the study. Confounding can be controlled by;",
+"o": {
+"A": "Proper calibration of measuring instruments",
+"B": "Using closed ended questions",
+"C": "Using double blinding technique",
+"D": "Using matching technique",
+"E": "Using purposive sampling technique"
+},
+"a": "D",
+"e": "Matching controls to cases for confounding variables such as age and sex removes their distorting effect. Blinding reduces observer bias, and calibration reduces instrument error, not confounding.",
+"k": "",
+"id": "p1-6"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Following study is NOT included in analytical epidemiological studies:",
+"o": {
+"A": "Historical cohort study",
+"B": "Cohort study",
+"C": "Case control study",
+"D": "Cross sectional study",
+"E": "Experimental study"
+},
+"a": "E",
+"e": "Analytical (observational) studies include ecological, cross-sectional, case control and cohort (including historical cohort) studies. Experimental studies form a separate category because the investigator intervenes.",
+"k": "",
+"id": "p1-7"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The 1st case acquiring a Disease in Study Population is;",
+"o": {
+"A": "Index case",
+"B": "Primary case",
+"C": "Secondary case",
+"D": "Contact case",
+"E": "Carrier"
+},
+"a": "B",
+"e": "The primary case is the first case actually introduced into the population. The index case is the first case to come to the investigator's attention and is not always the primary case.",
+"k": "",
+"id": "p1-8"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The amount of disease that might be eliminated if the Risk Factor under study could be controlled is indicated by:",
+"o": {
+"A": "Odds ratio",
+"B": "Cross product ratio",
+"C": "Relative risk",
+"D": "Attributable risk",
+"E": "Population risk"
+},
+"a": "D",
+"e": "Attributable risk (incidence in exposed minus incidence in unexposed) shows how much disease is due to the exposure and could be prevented by removing it. Relative risk shows strength of association.",
+"k": "",
+"id": "p1-9"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Incidence Rate of a disease is determined from:",
+"o": {
+"A": "Case control study",
+"B": "Cross sectional study",
+"C": "Cohort study",
+"D": "Study proceeds from effect to cause",
+"E": "None of the above"
+},
+"a": "C",
+"e": "Incidence (new cases over time) can be measured directly only by following a disease-free group forward, i.e. a cohort study. A cross-sectional study gives prevalence, and a case control study goes from effect to cause.",
+"k": "",
+"id": "p1-10"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Following are basic steps of cohort study:",
+"o": {
+"A": "Selection of study and comparison groups; matching; obtaining data on exposure; analysis",
+"B": "Selection of study and comparison groups; matching; measurement of exposure; analysis",
+"C": "Selection of cases and controls; matching; measurement of exposure; analysis",
+"D": "Selection of study and comparison groups; obtaining data; follow-up; analysis",
+"E": "Selection of study and comparison groups; matching; obtaining data on exposure; interpretation"
+},
+"a": "D",
+"e": "Cohort study steps: select study subjects and comparison groups, obtain data on exposure, follow up for the outcome, then analyse. Follow-up is the defining step; matching belongs to case control studies.",
+"k": "",
+"id": "p1-11"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "End result of descriptive study will be:",
+"o": {
+"A": "Odd Ratio",
+"B": "Relative risk",
+"C": "Hypothesis",
+"D": "Incidence",
+"E": "Prevalence"
+},
+"a": "C",
+"e": "Descriptive studies describe disease distribution and end by formulating an aetiological hypothesis, which analytical studies then test.",
+"k": "",
+"id": "p1-12"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The infection, which a patient acquires during his stay in a hospital for some other disease, is called;",
+"o": {
+"A": "Clinical infection",
+"B": "Iatrogenic infection",
+"C": "Nosocomial infection",
+"D": "Opportunistic infection",
+"E": "Subclinical infection"
+},
+"a": "C",
+"e": "Nosocomial (hospital acquired) infection is one contracted in hospital that was neither present nor incubating at admission. Iatrogenic infection is specifically caused by a physician's or health worker's procedure or treatment.",
+"k": "",
+"id": "p1-13"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A person, animal, object or substance from which an infectious agent passes or is disseminated to host is called:",
+"o": {
+"A": "Homologous reservoir",
+"B": "Obligate host",
+"C": "Reservoir",
+"D": "Source",
+"E": "Susceptible host"
+},
+"a": "D",
+"e": "Source of infection is where the agent passes directly to the host. Reservoir is where the agent normally lives and multiplies; the two may be the same (typhoid) or different (tetanus: reservoir soil).",
+"k": "",
+"id": "p1-14"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a research process, the objective to minimize bias and allow for comparability is obtainable by:",
+"o": {
+"A": "Manipulation",
+"B": "Pilot studies",
+"C": "Preliminary test runs",
+"D": "Randomization",
+"E": "Triple blinding"
+},
+"a": "D",
+"e": "Randomization allocates participants to groups by chance, which removes selection bias, balances confounders and makes the groups comparable. Manipulation is the intervention itself, and blinding reduces observer and participant bias but does not make groups comparable.",
+"k": "",
+"id": "p1-15"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "High prevalence of diarrhea among children under 5 years was reported. A team was sent for epidemiological studies. After initial collection of data, doctor advised community to drink water after boiling. Before leaving the village. Second data was collected after three months to complete the study. What type of study was this?",
+"o": {
+"A": "Case control study",
+"B": "Case serial studies",
+"C": "Cohort classic study",
+"D": "Descriptive study",
+"E": "Interventional study"
+},
+"a": "E",
+"e": "The team introduced an intervention (drinking boiled water) and then measured its effect three months later, which makes it an interventional (experimental) study.",
+"k": "",
+"id": "p1-16"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Denominator of Crude death rate is;",
+"o": {
+"A": "Average monthly population in denominator",
+"B": "Mid-Year population in denominator",
+"C": "Population at the end of the observation",
+"D": "Population at the start of the observation",
+"E": "Total annual population in denominator"
+},
+"a": "B",
+"e": "CDR = deaths in a year / mid-year population x 1000; the mid-year population estimates the average population at risk over the year.",
+"k": "",
+"id": "p1-17"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "All are Direct Modes of Transmission of Infections but one is Indirect Method of Transmission. That is;:",
+"o": {
+"A": "Droplet Infection",
+"B": "Dog Bite",
+"C": "Droplet Nuclei",
+"D": "Trans placental",
+"E": "From soil"
+},
+"a": "C",
+"e": "Droplet nuclei are tiny (1-10 micron) residues of evaporated droplets that stay suspended in air and carry measles, chickenpox and TB. Contact with soil, bites, transplacental and sexual spread are direct modes.",
+"k": "",
+"id": "p1-18"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Experimental study is similar in approach to Cohort Study except;",
+"o": {
+"A": "Large sample size is required",
+"B": "A forward-looking study",
+"C": "Control group is required",
+"D": "It is expensive",
+"E": "Involves some intervention"
+},
+"a": "E",
+"e": "Both designs are prospective, large, costly and use comparison groups, but in an experimental study the investigator deliberately applies the intervention.",
+"k": "",
+"id": "p1-19"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Out of following steps of an Experimental study, the most important step, given the name \"Heart\" is;",
+"o": {
+"A": "Selection of Reference and Experimental populations",
+"B": "Randomization",
+"C": "Manipulation or Intervention",
+"D": "Follow up",
+"E": "Interpretation/Assessment of Outcome"
+},
+"a": "B",
+"e": "Randomisation is the heart of a controlled trial: it eliminates selection bias and makes study and control groups comparable for known and unknown factors.",
+"k": "",
+"id": "p1-20"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Risk factors of all Health problems are classified into Modifiable and Non-Modifiable. Preventive measures are applicable for Modifiable Risk Factors. All following Risk Factors are Modifiable except;",
+"o": {
+"A": "Smoking",
+"B": "Genetic",
+"C": "Hypertension",
+"D": "Obesity",
+"E": "Inactivity"
+},
+"a": "B",
+"e": "Age, sex and genetic make-up cannot be changed. Smoking, hypertension, obesity and physical inactivity can all be modified.",
+"k": "",
+"id": "p1-21"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Being a Public Health medical officer, you are sent to a village where an epidemic of Cholera has been reported. Your task is to investigate that Epidemic. Your first step will be;",
+"o": {
+"A": "Defining population at risk",
+"B": "Rapid search for all cases",
+"C": "Confirmation of epidemic",
+"D": "Confirmation of diagnosis",
+"E": "Formulation of hypotheses"
+},
+"a": "D",
+"e": "The first step in investigating an epidemic is verification of the diagnosis, followed by confirmation that an epidemic exists, defining the population at risk, rapid search for cases, data analysis and hypothesis formulation and testing.",
+"k": "",
+"id": "p1-22"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Incidence is a very important Epidemiological Tool. It is;",
+"o": {
+"A": "Calculation of number of diseased",
+"B": "Early detection of diseases",
+"C": "Estimation of number of new cases",
+"D": "Evaluating preventive measures",
+"E": "Identification of health problems"
+},
+"a": "C",
+"e": "Incidence is the number of new cases occurring in a defined population during a specified period. Prevalence counts all existing (old plus new) cases.",
+"k": "",
+"id": "p1-23"
+},
+{
+"s": "Health systems and services",
+"q": "Out of the below mentioned points which is not the principle of primary health care?",
+"o": {
+"A": "Cost effectiveness",
+"B": "Appropriate technology",
+"C": "Community participation",
+"D": "Equality",
+"E": "Inter-sectoral coordination"
+},
+"a": "A",
+"e": "The four principles of PHC are equity, community participation, intersectoral coordination and appropriate technology; cost effectiveness is a management concept, not a PHC principle.",
+"k": "Option D is printed as 'Equality'. The PHC principle is equity (equitable distribution), so D is meant as a true principle and A is the answer.",
+"id": "p1-24"
+},
+{
+"s": "Health systems and services",
+"q": "Elements of Primary Health care include all except:",
+"o": {
+"A": "Promotion of food supply",
+"B": "Provision of Basic Sanitation",
+"C": "Adequate supply of safe water",
+"D": "Provision of primary education",
+"E": "Provision of essential drugs"
+},
+"a": "D",
+"e": "The eight elements of PHC include education about prevailing health problems (health education), not formal primary schooling. Food supply, safe water, basic sanitation and essential drugs are all elements.",
+"k": "",
+"id": "p1-25"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Health For All by the year 2000A.D means a Level of Health which enables a person to;",
+"o": {
+"A": "Be free of disease in future",
+"B": "Lead a socially & economically productive life",
+"C": "Have a healthy & happy life with no death and suffering",
+"D": "Lead an economically productive life",
+"E": "Lead a socially productive life"
+},
+"a": "B",
+"e": "The Health for All goal (Alma-Ata, 1978) was a level of health that permits every person to lead a socially and economically productive life. Economic productivity alone leaves out the social part.",
+"k": "",
+"id": "p1-26"
+},
+{
+"s": "Health systems and services",
+"q": "One of the below mentioned statements is not included in the MDGs;",
+"o": {
+"A": "To eradicate extreme poverty and hunger",
+"B": "To achieve universal higher secondary education",
+"C": "To reduce child mortality",
+"D": "To improve maternal health",
+"E": "To ensure environmental sustainability"
+},
+"a": "B",
+"e": "MDG 2 was to achieve universal primary education, not higher secondary education. The other options are MDGs 1, 4, 5 and 7.",
+"k": "",
+"id": "p1-27"
+},
+{
+"s": "Health systems and services",
+"q": "Millennium development goals were to be achieved by the year;",
+"o": {
+"A": "2010",
+"B": "2012",
+"C": "2015",
+"D": "2018",
+"E": "2020"
+},
+"a": "C",
+"e": "The 8 MDGs were adopted at the UN Millennium Summit in 2000 with a target date of 2015; they were followed by the SDGs (2016-2030).",
+"k": "",
+"id": "p1-28"
+},
+{
+"s": "Health systems and services",
+"q": "One of the below mentioned statements is not included in the SDGs;",
+"o": {
+"A": "Decent Work and Economic Growth",
+"B": "Industry, Innovation, and Infrastructure",
+"C": "To achieve universal post graduate level education",
+"D": "Sustainable Cities and Communities",
+"E": "Responsible Consumption and Production"
+},
+"a": "C",
+"e": "SDG 4 is quality education (inclusive, equitable education and lifelong learning); it does not aim at universal postgraduate education. The other options are SDGs 8, 9, 11 and 12.",
+"k": "",
+"id": "p1-29"
+},
+{
+"s": "Health systems and services",
+"q": "Total number of targets of SDGs are;",
+"o": {
+"A": "77",
+"B": "99",
+"C": "176",
+"D": "155",
+"E": "169"
+},
+"a": "E",
+"e": "The 17 SDGs are broken down into 169 targets.",
+"k": "",
+"id": "p1-30"
+},
+{
+"s": "Health systems and services",
+"q": "Total number of Indicators of SDGs are;",
+"o": {
+"A": "232",
+"B": "199",
+"C": "176",
+"D": "155",
+"E": "169"
+},
+"a": "A",
+"e": "The SDG framework has about 232 unique indicators to track the 169 targets (17 goals, 169 targets, 232 indicators).",
+"k": "",
+"id": "p1-31"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A sixty five year old obese man had an attack of stroke. He is a diabetic and hypertensive for the last fifteen years. The most likely cause of stroke in this patient is;",
+"o": {
+"A": "Hypertension",
+"B": "Diabetes",
+"C": "Obesity",
+"D": "Smoking",
+"E": "Physical inactivity"
+},
+"a": "A",
+"e": "Hypertension is the single most important risk factor for both haemorrhagic and ischaemic stroke at any age; diabetes, obesity and smoking contribute less.",
+"k": "",
+"id": "p1-32"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 60-year-old lady is brought in a hospital with a sudden loss of consciousness. She is a diagnosed case of diabetes mellitus and is on insulin treatment. She could not take breakfast because of some unavoidable reasons. The investigation of choice in this patient would be;",
+"o": {
+"A": "Random blood sugar",
+"B": "Glucose tolerance test",
+"C": "Glycosylated Hb",
+"D": "Urinary glucose",
+"E": "Serum ketones"
+},
+"a": "A",
+"e": "A diabetic on insulin who misses a meal and collapses most likely has hypoglycaemia, so an immediate random blood sugar is the first test. HbA1c shows long-term control only, and a glucose tolerance test has no place in an emergency.",
+"k": "",
+"id": "p1-33"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 25- year- old young lady with positive family history of CA breast wants herself to be screened for the said condition. Which investigation will you advise her to get done for immediate diagnosis?",
+"o": {
+"A": "Chest radiography",
+"B": "Mammography",
+"C": "Blood CP & ESR",
+"D": "Blood level of progesterone",
+"E": "Tumor markers"
+},
+"a": "B",
+"e": "Of the options, mammography is the screening test for breast cancer; blood tests and tumour markers are not used for screening.",
+"k": "Mammography is less sensitive in the dense breasts of young women, where ultrasound or MRI is preferred in practice, but it is the only breast screening test offered here.",
+"id": "p1-34"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 10-year-old boy presented with complaint of fever and generalized weakness accompanied by profuse sweating for the last one week, also arrhythmia and anuria. He also complained of multiple joint pains. On investigation serum ASO titer of the boy is 400 Todd Units along with raised ESR and CRP levels. X-ray chest showed presence of fluid in the pleural cavity. What would be the most likely diagnosis;",
+"o": {
+"A": "Malaria",
+"B": "Rickets",
+"C": "Dengue fever",
+"D": "Rheumatic fever",
+"E": "Hepatitis B"
+},
+"a": "D",
+"e": "Fever, migratory joint pains and carditis in a school-age child with a raised ASO titre (evidence of recent streptococcal infection) and acute phase reactants indicate acute rheumatic fever.",
+"k": "",
+"id": "p1-35"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The non-modifiable risk factors for breast cancer include one of the below mentioned parameter which is;",
+"o": {
+"A": "High blood Pressure",
+"B": "Age",
+"C": "Obesity",
+"D": "Hypercholesterolemia",
+"E": "Smoking"
+},
+"a": "B",
+"e": "Increasing age (with female sex and family history) is a fixed risk factor for breast cancer; obesity can be modified, and hypertension and cholesterol are not established risk factors.",
+"k": "",
+"id": "p1-36"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Intentional injuries include one of the below mentioned which is;",
+"o": {
+"A": "Road traffic accidents",
+"B": "Falls",
+"C": "Violent attacks",
+"D": "Burns",
+"E": "Carbon monoxide poisoning"
+},
+"a": "C",
+"e": "Violent attacks are deliberate and so intentional; road accidents, falls, burns and CO poisoning are usually unintentional.",
+"k": "",
+"id": "p1-37"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Road traffic accidents cannot be prevented by;",
+"o": {
+"A": "Over speeding",
+"B": "Provision of traffic signals",
+"C": "Provision of seat belts in the vehicles",
+"D": "Violation of traffic rules",
+"E": "Traffic education programs for public"
+},
+"a": "C",
+"e": "Seat belts reduce the severity of injury once a crash happens but do not prevent the crash; speed control, signals, rule observance and education prevent accidents.",
+"k": "Flawed options: A (over speeding) and D (violation of traffic rules) are causes of accidents, not preventive measures. They are meant as control of speeding and of rule violations, which leaves C as the expected answer.",
+"id": "p1-38"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Every tenth patient was included in the sample in a study conducted on a hospital ward. Which is the design of sampling?",
+"o": {
+"A": "Random sampling",
+"B": "Stratified sampling",
+"C": "Quota sampling",
+"D": "Convenient sampling",
+"E": "Systematic sampling"
+},
+"a": "E",
+"e": "Selecting every kth unit (here every 10th patient) after a random start is systematic sampling. k = population size / sample size.",
+"k": "",
+"id": "p1-39"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The method of non-probability sampling involves:",
+"o": {
+"A": "Lottery",
+"B": "Tippet's table",
+"C": "Deliberately",
+"D": "A table of random digits",
+"E": "Flash table"
+},
+"a": "C",
+"e": "Non-probability samples are chosen deliberately or by convenience, not by chance. Lottery and random number tables (Tippett's) are tools of random sampling.",
+"k": "",
+"id": "p1-40"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Phenomena which can take on quantitatively different values even in decimal points is called:",
+"o": {
+"A": "Discrete variable",
+"B": "Dichotomous variable",
+"C": "Confounder variable",
+"D": "Continuous variable",
+"E": "Extraneous variable"
+},
+"a": "D",
+"e": "A continuous variable is measured on a scale and can take any value within a range, including decimals (e.g. height, weight, blood pressure). Discrete variables take only whole-number counts.",
+"k": "",
+"id": "p1-41"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In order to pursue the research which of the following is priority required:",
+"o": {
+"A": "Developing a research design",
+"B": "Formulating a research question",
+"C": "Deciding about a data analysis",
+"D": "Formulating a research hypothesis",
+"E": "Questionnaire"
+},
+"a": "B",
+"e": "The first component of a research project is selection and formulation of the research problem as a research question; the design, hypothesis, tools and analysis plan all follow from it.",
+"k": "",
+"id": "p1-42"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Independent variable that is not related to the purpose of the study, but may affect the dependent variable called:",
+"o": {
+"A": "Extraneous variable",
+"B": "Confounder",
+"C": "Intervening variable",
+"D": "Control variable",
+"E": "Moderating variable"
+},
+"a": "A",
+"e": "This is the textbook definition of an extraneous variable. A confounder is a particular extraneous variable that is associated with both the exposure and the outcome.",
+"k": "",
+"id": "p1-43"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Member of a family flavi-virus is:",
+"o": {
+"A": "HEV",
+"B": "HDV",
+"C": "HCV",
+"D": "HAV",
+"E": "HIV"
+},
+"a": "C",
+"e": "Hepatitis C virus is an RNA virus of the family Flaviviridae (genus Hepacivirus), the same family as dengue and yellow fever viruses. HAV is a picornavirus and HIV a retrovirus.",
+"k": "",
+"id": "p1-44"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Polio virus is found in Pakistan and Afghanistan causing serious disease. It is eradicable due to following factors except:",
+"o": {
+"A": "Man is the only host",
+"B": "Long-term carrier state is not known to occur",
+"C": "The half-life of excreted virus in the sewage system is about 48 hours",
+"D": "Host susceptibility",
+"E": "OPV is easy to administer and does not need highly trained personnel"
+},
+"a": "D",
+"e": "Polio is eradicable because man is the only reservoir, there are no long-term carriers, virus survives only briefly in the environment, and an easy oral vaccine exists. Host susceptibility is not a factor favouring eradication.",
+"k": "",
+"id": "p1-45"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "\"Typhoid Mary\" who gave rise to more than 1300 cases in her life time is a good example of:",
+"o": {
+"A": "Convalescent carrier",
+"B": "Incubatory carrier",
+"C": "Chronic carrier",
+"D": "Temporary carrier",
+"E": "Contact carrier"
+},
+"a": "C",
+"e": "Chronic carriers excrete the agent for indefinite periods, often for years, as in typhoid (gall bladder) and hepatitis B. Typhoid Mary shed Salmonella Typhi for decades.",
+"k": "",
+"id": "p1-46"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A new strain Vibrio Cholerae type 139 was identified in Chennai in October 1992. It is believed to have originated in:",
+"o": {
+"A": "India",
+"B": "Pakistan",
+"C": "Bangladesh",
+"D": "Egypt",
+"E": "Nepal"
+},
+"a": "A",
+"e": "Vibrio cholerae O139 (Bengal) first appeared in Madras (Chennai), India, in late 1992 and then spread to Bangladesh and neighbouring countries.",
+"k": "",
+"id": "p1-47"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Prophylaxis with HBIG is not recommended for:",
+"o": {
+"A": "Infants born to HBsAg positive mothers",
+"B": "Recipients of needle-stick injuries from a patient with acute hepatitis B.",
+"C": "Non-immune sexual contacts",
+"D": "Blood donors and the staff of blood banks, hemodialysis units, pathology laboratories and operation theatres.",
+"E": "Patients needing multiple blood transfusions."
+},
+"a": "E",
+"e": "HBIG gives immediate passive protection after a specific exposure: newborns of HBsAg positive mothers, needle-stick injury and sexual contact. People at continuing risk, such as those needing multiple transfusions, need active vaccination instead.",
+"k": "Option D (blood bank, dialysis, laboratory and theatre staff) is also a group for vaccination rather than routine HBIG, so it is defensible too. E is the expected answer.",
+"id": "p1-48"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "All are types of mean except;",
+"o": {
+"A": "Arithmetic mean",
+"B": "Geometric mean",
+"C": "Harmonic mean",
+"D": "Semi- arithmetic mean",
+"E": "Weighted mean"
+},
+"a": "D",
+"e": "Arithmetic, geometric, harmonic and weighted means are all recognised types of mean; there is no such measure as a semi-arithmetic mean.",
+"k": "",
+"id": "p1-49"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Pulse rate of a patient is 72 per minute. This is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Cooked data",
+"C": "Discrete data",
+"D": "Nominal data",
+"E": "Ordinal data"
+},
+"a": "A",
+"e": "Pulse rate is a measurement on a scale, and it is usually classed as continuous data in the exam. Discrete data come from simply counting whole items, such as the number of students or births.",
+"k": "Debatable: beats are counted in whole numbers, so some teachers call pulse rate discrete. Excel p.151 lists the pulse rate of a class under continuous data, but counting the students who have a pulse of 72 under discrete data.",
+"id": "p1-50"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Degree of pain (Mild, Moderate, Severe) is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Cooked data",
+"C": "Discrete data",
+"D": "Nominal data",
+"E": "Ordinal data"
+},
+"a": "E",
+"e": "Mild, moderate and severe are categories with a natural rank order but no equal, measurable distance between them, so this is an ordinal scale.",
+"k": "",
+"id": "p1-51"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Blood group (O, A, B, AB) is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Cooked data",
+"C": "Discrete data",
+"D": "Nominal data",
+"E": "Ordinal data"
+},
+"a": "D",
+"e": "Blood groups are named categories with no inherent order, so they are nominal data.",
+"k": "",
+"id": "p1-52"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The sum of all the positive and negative deviations about the mean is;",
+"o": {
+"A": "One",
+"B": "100",
+"C": "180",
+"D": "360",
+"E": "Zero"
+},
+"a": "E",
+"e": "By definition the deviations above and below the mean cancel out, so their algebraic sum is always zero; that is why deviations are squared (SD) or taken as absolute values (mean deviation).",
+"k": "",
+"id": "p1-53"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "There are four children in a family. This is an example of;",
+"o": {
+"A": "Nominal data",
+"B": "Ordinal data",
+"C": "Discrete data",
+"D": "Continuous data",
+"E": "Cooked data"
+},
+"a": "C",
+"e": "Discrete data are obtained by counting and take only whole numbers; a family cannot have 4.5 children.",
+"k": "",
+"id": "p1-54"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Most powerful and popular way of presenting ordinal / ranked data is;",
+"o": {
+"A": "Cumulative frequency table",
+"B": "Multiple bar chart",
+"C": "Relative frequency table",
+"D": "Pie chart",
+"E": "Simple table"
+},
+"a": "B",
+"e": "Categorical data, including ordinal data, are presented with bar diagrams; a multiple bar chart lets ranked categories be compared across groups. Pie charts show the parts of one whole and do not show order.",
+"k": "Poorly worded item. Bar charts are the standard way to show ordinal data, so B is the best choice.",
+"id": "p1-55"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Ogive is the name given to;",
+"o": {
+"A": "Cumulative frequency table",
+"B": "Cumulative frequency polygon",
+"C": "Cumulative relative frequency table",
+"D": "Frequency polygon",
+"E": "Scatter diagram"
+},
+"a": "B",
+"e": "An ogive is a cumulative frequency polygon (curve): cumulative frequencies plotted against the upper class limits, giving an S-shaped curve.",
+"k": "",
+"id": "p1-56"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Measurement of height as short, medium and tall is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Discrete data",
+"C": "Primary data",
+"D": "Ranked data",
+"E": "Secondary data"
+},
+"a": "D",
+"e": "Height measured in centimetres is continuous, but once it is grouped into ranked categories (short, medium, tall) it becomes ordinal or ranked data.",
+"k": "",
+"id": "p1-57"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Discrete data can be presented in any of the following forms except;",
+"o": {
+"A": "Bar chart",
+"B": "Histogram",
+"C": "Ogive",
+"D": "Pie chart",
+"E": "Scatter diagram"
+},
+"a": "B",
+"e": "A histogram, with its touching bars, is reserved for continuous data; discrete counts are shown with separated bars or a pie chart.",
+"k": "Flawed item: an ogive is also normally drawn for continuous data, but the expected exam answer is the histogram.",
+"id": "p1-58"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The ages of five children were recorded as 3, 5, 2, 7 and 8 years. Range of their ages is;",
+"o": {
+"A": "2 to 8 years",
+"B": "5 years",
+"C": "6 years",
+"D": "7 years",
+"E": "8 to 2 years"
+},
+"a": "C",
+"e": "Range = largest value minus smallest value = 8 - 2 = 6 years; it is expressed as a single difference, not as the two limits.",
+"k": "",
+"id": "p1-59"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Future trends of the events over a period of time are best presented by;",
+"o": {
+"A": "Frequency polygon",
+"B": "Line diagram",
+"C": "Ogive",
+"D": "Scatter diagram",
+"E": "Venn diagram"
+},
+"a": "B",
+"e": "A line diagram shows the trend of an event over time and can be extended to show the likely future trend.",
+"k": "",
+"id": "p1-60"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Number of doctors in a hospital is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Cooked data",
+"C": "Discrete data",
+"D": "Nominal data",
+"E": "Ordinal data"
+},
+"a": "C",
+"e": "Counts of whole items (doctors, live births, accidents) are discrete numerical data.",
+"k": "",
+"id": "p1-61"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a lab investigation report form, the column of sex is the example of;",
+"o": {
+"A": "Continuous data",
+"B": "Discrete data",
+"C": "Nominal data",
+"D": "Ordinal data",
+"E": "Ranked data"
+},
+"a": "C",
+"e": "Sex is divided into named categories (male/female) with no natural order, so it is nominal (categorical) data. Ordinal data have a rank order, e.g. mild, moderate, severe.",
+"k": "",
+"id": "p1-62"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which measure of central tendency is distorted by extreme values?",
+"o": {
+"A": "Arithmetic mean",
+"B": "Geometric mean",
+"C": "Harmonic mean",
+"D": "Weighted mean",
+"E": "Truncated mean"
+},
+"a": "A",
+"e": "The arithmetic mean uses the actual value of every observation, so one very large or small value pulls it strongly. A truncated mean removes the extremes before averaging.",
+"k": "",
+"id": "p1-63"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Hospital acquired infection is also called;",
+"o": {
+"A": "Cross infection",
+"B": "Disinfection",
+"C": "Fumigation",
+"D": "Iatrogenic infection",
+"E": "Nosocomial infection"
+},
+"a": "E",
+"e": "Nosocomial (hospital acquired) infection is one contracted in hospital that was neither present nor incubating at admission. Iatrogenic infection is caused specifically by a procedure or treatment, and cross infection means spread from one person to another.",
+"k": "",
+"id": "p1-64"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Single most effective way to prevent nosocomial infection is;",
+"o": {
+"A": "Hand washing",
+"B": "Antibiotics",
+"C": "Barrier between patient and doctor",
+"D": "Culture and sensitivity",
+"E": "Blood tests"
+},
+"a": "A",
+"e": "Hands of health workers are the commonest vehicle of cross infection in hospitals, so hand hygiene is the single most effective preventive measure. Antibiotic misuse actually promotes resistant hospital organisms.",
+"k": "",
+"id": "p1-65"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which of the following does not represent the submerged portion of the iceberg?",
+"o": {
+"A": "Diagnosed cases under treatment.",
+"B": "Undiagnosed cases",
+"C": "Pre symptomatic cases",
+"D": "Carriers",
+"E": "Subclinical cases"
+},
+"a": "A",
+"e": "The visible tip of the iceberg is the clinical cases that the physician sees and treats. Undiagnosed, presymptomatic, subclinical cases and carriers form the hidden submerged part.",
+"k": "",
+"id": "p1-66"
+},
+{
+"s": "Health systems and services",
+"q": "All are socioeconomic indicators except:",
+"o": {
+"A": "Family size adjusted life expectancy",
+"B": "Housing",
+"C": "GNP per capita",
+"D": "Life expectancy at birth",
+"E": "Literacy rate"
+},
+"a": "D",
+"e": "Socioeconomic indicators include per capita GNP, literacy, family size, housing (persons per room), unemployment and dependency ratio. Life expectancy at birth is a mortality indicator.",
+"k": "Option A is printed as 'Family size adjusted life expectancy', which is not a standard indicator. It is meant to be family size, a socioeconomic indicator, so D is the answer.",
+"id": "p1-67"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Prognosis is the prediction of;",
+"o": {
+"A": "Cause of illness",
+"B": "Complication of disease",
+"C": "Course of illness",
+"D": "Onset of illness",
+"E": "Outcome of illness"
+},
+"a": "E",
+"e": "Prognosis is the prediction of the probable outcome of a disease (recovery, disability or death). It takes the course into account, but the outcome is what is being forecast.",
+"k": "",
+"id": "p1-68"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "To control the rising incidence of non communicable diseases, legislation based on tobacco control will be adopted to prevent onset of the risk behavior. This prevention will be;",
+"o": {
+"A": "Primordial prevention",
+"B": "Health promotion",
+"C": "Specific protection",
+"D": "Disability limitation",
+"E": "Rehabilitation"
+},
+"a": "A",
+"e": "Preventing the emergence of a risk behaviour (smoking) in the population is primordial prevention. Specific protection targets a particular disease agent, e.g. immunisation.",
+"k": "",
+"id": "p1-69"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Antenatal service for detection of diseases which may lead to complications in pregnancy is an example of;",
+"o": {
+"A": "Primordial prevention",
+"B": "Primary prevention",
+"C": "Secondary prevention",
+"D": "Disability limitation",
+"E": "Rehabilitation"
+},
+"a": "C",
+"e": "Detecting an existing disease early so that it can be treated before complications develop is early diagnosis and prompt treatment, i.e. secondary prevention.",
+"k": "",
+"id": "p1-70"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "House fly in one setting give how many eggs?",
+"o": {
+"A": "100 to 120",
+"B": "120 to 150",
+"C": "150 to 250",
+"D": "300 to 600",
+"E": "600 to 900"
+},
+"a": "B",
+"e": "A female house fly lays about 120-150 eggs per batch, usually in decaying organic matter and manure, and several batches in her lifetime.",
+"k": "",
+"id": "p1-71"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Dengue can be prevented by;",
+"o": {
+"A": "Use of mosquito net",
+"B": "Fumigation",
+"C": "Both a and b",
+"D": "None of them",
+"E": "Room spray"
+},
+"a": "C",
+"e": "Dengue is prevented by protection from Aedes bites (nets, repellents, covering clothes) and by vector control such as space spraying or fumigation and destroying breeding sites.",
+"k": "",
+"id": "p1-72"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Vaccine preventable hepatitis includes?",
+"o": {
+"A": "Hepatitis A",
+"B": "Hepatitis B",
+"C": "Hepatitis C",
+"D": "Hepatitis D",
+"E": "Hepatitis E"
+},
+"a": "B",
+"e": "Hepatitis B vaccine is part of the EPI schedule (birth dose and in the pentavalent vaccine) and also prevents hepatitis D, which needs HBV to replicate. There is no vaccine for hepatitis C.",
+"k": "Hepatitis A also has an effective vaccine, so A is defensible. Hepatitis B is the expected answer because it is the one in the routine EPI schedule.",
+"id": "p1-73"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Main cause of ozone depletion is?",
+"o": {
+"A": "Air conditioner",
+"B": "Aerosol spray",
+"C": "Chlorofluorocarbon",
+"D": "Refrigerator",
+"E": "O3"
+},
+"a": "C",
+"e": "Chlorofluorocarbons release chlorine in the stratosphere, which destroys ozone. Air conditioners, refrigerators and aerosol sprays harm the ozone layer only because they release CFCs.",
+"k": "",
+"id": "p1-74"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Treatment for rabies exposures includes;",
+"o": {
+"A": "Anti-viral vaccine and rabies immune globulin",
+"B": "Anti-rabies vaccination and rabies immunoglobulin",
+"C": "Rabies antitoxins and tetanus toxoid",
+"D": "Injection of anti-rabies vaccine and Injectable antibiotics",
+"E": "Anti-tetanus injection and rabies immune globulin"
+},
+"a": "B",
+"e": "Post-exposure prophylaxis is wound washing plus anti-rabies vaccine, with rabies immunoglobulin infiltrated into the wound for category III exposures.",
+"k": "",
+"id": "p1-75"
+}
+]
+}
+]
+}

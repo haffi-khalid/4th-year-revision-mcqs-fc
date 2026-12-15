@@ -1,0 +1,1813 @@
+{
+"title": "Cmed Proff 2025",
+"intro": "The questions are in the same order as in the paper, 1 mark each. The answers were checked again for this site, so some differ from the ones marked on the paper. An exam note tells you when that happens.",
+"parts": [
+{
+"id": "p1",
+"t": "",
+"m": 120,
+"d": [
+{
+"s": "Concepts and epidemiology",
+"q": "In an outbreak of cholera in a village of 2,000 populations, 20 cases have occurred and 5 died. What is the case fatality rate?",
+"o": {
+"A": "5%",
+"B": "10%",
+"C": "15%",
+"D": "20%",
+"E": "25%"
+},
+"a": "E",
+"e": "Case fatality rate = 5 deaths / 20 cases x 100 = 25%; the village population is not used. 0.25% is the cause-specific death rate (5/2,000) and 1% is the attack rate (20/2,000).",
+"k": "",
+"id": "p1-1"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "What is the occurrence of measles cases irregularly, haphazardly from time to time and generally infrequently called?",
+"o": {
+"A": "Epidemic",
+"B": "Endemic",
+"C": "Pandemic",
+"D": "Sporadic",
+"E": "Zoonotic"
+},
+"a": "D",
+"e": "Sporadic means scattered: cases occur irregularly, haphazardly from time to time and generally infrequently. Sporadic cases may be the starting point of an epidemic if conditions favour spread.",
+"k": "",
+"id": "p1-2"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Dr. John Snow known as father of Public Health. During 19th century, John Snow:",
+"o": {
+"A": "Proved that malaria is spread by mosquito",
+"B": "Proved that cholera spread through contaminated water",
+"C": "Hypothesized that cholera is mainly due to malnutrition",
+"D": "Was the first to develop vaccine against small pox",
+"E": "Proved that TB is caused by Mycobacterium"
+},
+"a": "B",
+"e": "John Snow showed in London (1854) that cholera was spread by water from the Broad Street pump, long before the vibrio was identified. Ross linked malaria to mosquitoes, Jenner developed smallpox vaccination and Koch identified the tubercle bacillus.",
+"k": "",
+"id": "p1-3"
+},
+{
+"s": "Health systems and services",
+"q": "A farmer aged 35 years living in a village is suffering from chills, high grade fever and vomiting. Which of the following level of health care should he approach?",
+"o": {
+"A": "Basic Health Unit",
+"B": "Rural Health Center",
+"C": "Tehsil Headquarter hospital",
+"D": "District Headquarter hospital",
+"E": "Tertiary care hospital"
+},
+"a": "A",
+"e": "For a common acute illness, a villager should first contact the nearest first level care facility, the BHU in his union council, which refers onwards if needed.",
+"k": "",
+"id": "p1-4"
+},
+{
+"s": "Health systems and services",
+"q": "For rural population in Pakistan health department has introduced a homemade fluid for oral rehydration. This describes which of the principle of primary healthcare?",
+"o": {
+"A": "Community participation",
+"B": "Appropriate technology",
+"C": "Feasibility",
+"D": "Suitability",
+"E": "Equity"
+},
+"a": "B",
+"e": "ORS is cheap, simple, acceptable and scientifically sound, fulfilling the 4 A's of appropriate technology (available, affordable, accessible, acceptable).",
+"k": "",
+"id": "p1-5"
+},
+{
+"s": "Health systems and services",
+"q": "In which WHO region, Pakistan is located?",
+"o": {
+"A": "South East Asian",
+"B": "African",
+"C": "Eastern Mediterranean",
+"D": "American",
+"E": "Western pacific"
+},
+"a": "C",
+"e": "Pakistan belongs to WHO's Eastern Mediterranean Region, whose regional office is in Cairo, Egypt. India and Bangladesh are in SEARO, a common trap.",
+"k": "",
+"id": "p1-6"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Census, registration of vital events, sample registration system, notification of disease, hospital records, disease register, population surveys are sources of:",
+"o": {
+"A": "Health management information system",
+"B": "Health education management system",
+"C": "Health communication system",
+"D": "Health advisory system",
+"E": "Program planning management system"
+},
+"a": "A",
+"e": "These are the standard sources of health information that feed a health management information system (HMIS), used for planning and evaluating health services.",
+"k": "",
+"id": "p1-7"
+},
+{
+"s": "Health systems and services",
+"q": "While conducting a research, Mr. A is very apprehensive about the information and data collected from him. The researcher reassures him that his information will be protected and not shared with anybody else. What is this ethical principle called?",
+"o": {
+"A": "Confidentiality",
+"B": "Beneficence",
+"C": "Non-maleficence",
+"D": "Autonomy",
+"E": "Scientific validity"
+},
+"a": "A",
+"e": "Keeping a participant's personal data protected and undisclosed is confidentiality.",
+"k": "",
+"id": "p1-8"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "What is the best indicator to find out the central value when one or more of the lower or the higher observations in that data is wide apart?",
+"o": {
+"A": "Mean",
+"B": "Median",
+"C": "Mode",
+"D": "Range",
+"E": "Variance"
+},
+"a": "B",
+"e": "The median is the middle value of ordered data and depends only on rank, so extreme values do not affect it, whereas they distort the mean.",
+"k": "",
+"id": "p1-9"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The sampling technique used to filter out hidden population subgroups during research is:",
+"o": {
+"A": "Cluster sampling",
+"B": "Convenience sampling",
+"C": "Snowball sampling",
+"D": "Stratified sampling",
+"E": "Random sampling"
+},
+"a": "C",
+"e": "Hidden groups such as injecting drug users or sex workers have no sampling frame, so members are reached through referrals by other members (snowball sampling).",
+"k": "",
+"id": "p1-10"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A postgraduate resident submitted a proposal of research for approval by College of Physicians and Surgeons as a requirement to appear in FCPS II examination. What is this proposal known as?",
+"o": {
+"A": "Dissertation",
+"B": "Pilot study",
+"C": "Synopsis",
+"D": "Thesis",
+"E": "Preliminary test"
+},
+"a": "C",
+"e": "A synopsis is the brief research proposal submitted for approval before starting; the dissertation or thesis is the completed research report submitted afterwards.",
+"k": "",
+"id": "p1-11"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The sampling technique in which every individual of the population has an equal chance of being selected in a sample, is described through which one of the following terms?",
+"o": {
+"A": "Probability sampling",
+"B": "Convenience sampling",
+"C": "Purposive sampling",
+"D": "Quota sampling",
+"E": "Sequential sampling"
+},
+"a": "A",
+"e": "In probability (random) sampling each unit has a known, equal chance of selection, which allows sampling error to be estimated. The other options are non-probability methods.",
+"k": "",
+"id": "p1-12"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 45-year-old patient is on ventilator for 4 days. Most common hospital acquired infection for a patient on ventilator is:",
+"o": {
+"A": "Urinary Tract infection",
+"B": "Septicaemia",
+"C": "Pneumonia",
+"D": "Inflammation",
+"E": "Meningitis"
+},
+"a": "C",
+"e": "Mechanical ventilation bypasses airway defences, so ventilator-associated pneumonia is the commonest nosocomial infection in ventilated ICU patients. UTI is the commonest hospital acquired infection overall, mainly linked to urinary catheters.",
+"k": "The answer marked on this paper is A.",
+"id": "p1-13"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Both active and passive types of immunization are available for which one of the following diseases?",
+"o": {
+"A": "Tetanus",
+"B": "Measles",
+"C": "Tuberculosis",
+"D": "Meningitis",
+"E": "Mumps"
+},
+"a": "A",
+"e": "Tetanus has tetanus toxoid for active immunization and specific tetanus immunoglobulin (TIG) or antitoxin for passive immunization. Measles has a vaccine but only non-specific normal immunoglobulin.",
+"k": "",
+"id": "p1-14"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A conference is being held for prevention of haemorrhagic fever in our country. The people from South Africa are also invited; your opinion as a health expert is sought regarding transmission of prevalent infection in South Africa to Pakistan. The infection that you should be most concerned about is.",
+"o": {
+"A": "Dengue fever",
+"B": "Typhus",
+"C": "Hay fever",
+"D": "Congo fever",
+"E": "Yellow Fever"
+},
+"a": "E",
+"e": "Yellow fever is endemic in tropical Africa but absent from Asia, while Pakistan has Aedes aegypti, making it a receptive area; hence strict vaccination certificate and quarantine rules for travellers from Africa. Dengue and Congo fever are already endemic in Pakistan.",
+"k": "",
+"id": "p1-15"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 5 years old boy developed fever with typical \"dew drop rash\" over his body. It appeared first on the trunk and spread to arms and legs later; there were no signs of neck stiffness and rigidity. What could be likely diagnosis?",
+"o": {
+"A": "Small pox",
+"B": "Measles",
+"C": "Meningococcal meningitis",
+"D": "Chicken pox",
+"E": "Mumps"
+},
+"a": "D",
+"e": "Chickenpox vesicles are superficial 'dew drops on a rose petal' with a centripetal distribution, starting on the trunk. Smallpox rash is centrifugal and measles rash is maculopapular, starting behind the ears.",
+"k": "",
+"id": "p1-16"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "In order to prevent silicosis among workers of a glass factory, most important control measure recommended is:",
+"o": {
+"A": "Adequate nutrition",
+"B": "Personal hygiene",
+"C": "Replacement",
+"D": "Rigorous dust control",
+"E": "Protective gear"
+},
+"a": "D",
+"e": "Silicosis is irreversible and progresses even after exposure stops, so prevention depends on rigorous dust control at source (wet methods, enclosure, exhaust ventilation). Replacing silica is rarely possible, and protective gear is only a second line of defence.",
+"k": "",
+"id": "p1-17"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A worker from the cement industry presents with complaints of chronic cough along with dyspnoea on exertion and chest pain. Based on these complaints he would be susceptible to which ONE of the following diseases",
+"o": {
+"A": "Asbestosis",
+"B": "Byssinosis",
+"C": "Siderosis",
+"D": "Silicosis",
+"E": "Pneumoconiosis"
+},
+"a": "D",
+"e": "Cement and similar mineral industries expose workers to silica, and cough, exertional dyspnoea and chest pain are the classic features of silicosis. Pneumoconiosis is only the group name, so it is not the single best answer.",
+"k": "",
+"id": "p1-18"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 30-year healthcare worker accidentally sustains a needle-stick injury while treating a patient. The patient later confirmed to be positive for (HBsAg). The worker is not vaccinated against Hepatitis B. What is the most appropriate next step in management?",
+"o": {
+"A": "Administer Hepatitis B immunoglobulin and start Hepatitis B vaccination series",
+"B": "Give antiviral drugs such as interferon immediately",
+"C": "Observe the patient for symptoms and retest after 6 months",
+"D": "Provide hepatitis B vaccine without immunoglobulin",
+"E": "Reassurance to healthcare worker"
+},
+"a": "A",
+"e": "An unvaccinated person exposed to HBsAg positive blood needs HBIG (ideally within 24 hours, at most 7 days) for immediate passive protection plus a full vaccine course at a different site for lasting immunity.",
+"k": "",
+"id": "p1-19"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A hospital reuses delicate laparoscopic instruments. Which method ensures sterilization without damaging instruments?",
+"o": {
+"A": "Moist heat sterilization at 121 C for 15 minutes",
+"B": "Dry heat sterilization at 160 C for one hour",
+"C": "Ethylene oxide gas sterilization at low temperature",
+"D": "Chemical disinfection using 70% alcohol",
+"E": "Boiling water sterilization for 20 minutes"
+},
+"a": "C",
+"e": "Heat-sensitive delicate instruments such as laparoscopes and their optics are sterilised by low temperature methods like ethylene oxide gas. Autoclaving and dry heat can damage them, and alcohol or boiling only disinfect.",
+"k": "The answer marked on this paper is A.",
+"id": "p1-20"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "You are designing a two-step screening protocol for cervical cancer. Which combination would be most appropriate to maximize accuracy and minimize necessary follow-up?",
+"o": {
+"A": "High specificity test followed by another high specificity test",
+"B": "High sensitivity test followed by a high specificity test",
+"C": "High specificity test followed by a high sensitivity test",
+"D": "Low sensitivity test followed by a high specificity test",
+"E": "High sensitivity test followed by a low specificity test"
+},
+"a": "B",
+"e": "In serial testing a highly sensitive first test catches nearly all cases, then a highly specific second test removes the false positives before costly follow-up.",
+"k": "",
+"id": "p1-21"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Several students from a local school develop jaundice, fatigue, and nausea. They had consumed food from the same canteen. What is the most likely mode of transmission of this infection?",
+"o": {
+"A": "Blood transfusion",
+"B": "Insect bite",
+"C": "Fecal-oral route",
+"D": "Sexual contact",
+"E": "Vertical transmission"
+},
+"a": "C",
+"e": "Hepatitis A spreads by the faecal-oral route through food or water contaminated by an infected food handler. Blood, sexual and vertical transmission are typical of hepatitis B, C and D.",
+"k": "",
+"id": "p1-22"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The Food items which contain all the essential amino acids are included among 1st class proteins. The proteins of which of the following food product is termed reference proteins?",
+"o": {
+"A": "Milk",
+"B": "Egg",
+"C": "Meat",
+"D": "Fish",
+"E": "Cereals"
+},
+"a": "B",
+"e": "Egg protein contains all essential amino acids in ideal proportions and is used with near 100% efficiency, so it is taken as the reference protein against which other proteins are compared.",
+"k": "",
+"id": "p1-23"
+},
+{
+"s": "Health systems and services",
+"q": "The Ministry of Health requires accurate data on disease incidence to implement a new program aimed at reducing urban communicable diseases. Which Health Management Information System (HMIS) report should they consult?",
+"o": {
+"A": "Monthly Consolidated Health Report",
+"B": "Demographic and Health Survey",
+"C": "District Health Information System (DHIS) reports",
+"D": "Immunization registry",
+"E": "Population census"
+},
+"a": "C",
+"e": "DHIS is Pakistan's routine facility-based health information system, reporting disease occurrence from all public facilities. An immunization registry covers only vaccination, and DHS and census are periodic surveys.",
+"k": "The answer marked on this paper is D.",
+"id": "p1-24"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "What do you understand by the term Ergonomics?",
+"o": {
+"A": "Fitting the worker to the job",
+"B": "Fitting the job to the worker",
+"C": "Fitting the job to the manager",
+"D": "Fitting the manager to the job",
+"E": "Fitting the worker with the administration"
+},
+"a": "B",
+"e": "Ergonomics is defined as fitting the job to the worker: machines, tools and work methods are designed around human capabilities. Fitting the worker to the job is the aim of pre-placement examination instead.",
+"k": "",
+"id": "p1-25"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "To have a visual study of demography of an area, data is presented in the form of a pyramid. What is the type of statistical presentation?",
+"o": {
+"A": "Bar chart",
+"B": "Histogram",
+"C": "Pictogram",
+"D": "Pie chart",
+"E": "Venn diagram"
+},
+"a": "B",
+"e": "Age is continuous grouped data, so the pyramid is a pair of back-to-back histograms with age class intervals on the vertical axis and population on the horizontal axis.",
+"k": "",
+"id": "p1-26"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "What is the formula of calculating Natural increase in population of any area?",
+"o": {
+"A": "Births - Deaths, excluding migration",
+"B": "Births - Deaths - out migration",
+"C": "Birth + In migration - out migration",
+"D": "In migrations - Out migrations",
+"E": "Previous population + In migrations"
+},
+"a": "A",
+"e": "Natural increase is births minus deaths only; adding net migration (in-migration minus out-migration) gives the total population growth.",
+"k": "",
+"id": "p1-27"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Doubling time of population of a country provides bases for future Planning and implementation of programs. How can the doubling time be calculated?",
+"o": {
+"A": "A Constant divided by Growth Rate",
+"B": "Birth Rate divided by Death Rate",
+"C": "Birth Rate minus Death Rate",
+"D": "Growth Rate divided by the constant",
+"E": "Growth Rate multiplied by a constant"
+},
+"a": "A",
+"e": "Doubling time = 70 / annual growth rate (%), the rule of 70; for example 70 / 2 = 35 years. Birth rate minus death rate gives the natural growth rate.",
+"k": "",
+"id": "p1-28"
+},
+{
+"s": "Health systems and services",
+"q": "The Substance abuse is a global issue. In terms of consumption, which country has been declared clear Drug Capital of the world by WHO Report?",
+"o": {
+"A": "Afghanistan",
+"B": "Indo-Pak",
+"C": "UA Emirates",
+"D": "United Kingdom",
+"E": "United States"
+},
+"a": "E",
+"e": "The United States has the highest per capita consumption of illicit drugs such as cocaine and cannabis, hence the label. Afghanistan is the largest producer of opium, not the largest consumer.",
+"k": "",
+"id": "p1-29"
+},
+{
+"s": "Health systems and services",
+"q": "The Drug Addicts have to be hospitalized for treatment and rehabilitation. What is the Basic Principle to achieve this objective?",
+"o": {
+"A": "Isolate him from relatives/ friends",
+"B": "Keep him away from social Media",
+"C": "Keep him under sedation",
+"D": "Stop abused drug immediately",
+"E": "Treat him as a patient, not criminal"
+},
+"a": "E",
+"e": "The first principle is that the addict is a sick person who needs medical and psychosocial care, not punishment; this wins cooperation. Abrupt withdrawal and isolation can be dangerous and drive him away.",
+"k": "",
+"id": "p1-30"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Statistically speaking, how many chain smokers are killed due to smoking?",
+"o": {
+"A": "One fourth of smokers",
+"B": "One third of smokers",
+"C": "Half of smokers",
+"D": "Three fourth of smokers",
+"E": "Nearly all of them"
+},
+"a": "C",
+"e": "WHO states that tobacco kills up to half of its long-term users.",
+"k": "",
+"id": "p1-31"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "What is the combined effect of immigration and emigration?",
+"o": {
+"A": "Gross migration",
+"B": "Net migration",
+"C": "Population dynamics",
+"D": "Urbanization",
+"E": "Demographic transition"
+},
+"a": "B",
+"e": "Net migration = in-migration minus out-migration, the overall effect of people moving in and out; gross migration is their sum and measures turnover only.",
+"k": "",
+"id": "p1-32"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A HBV positive mother gives birth to a baby. When seroprophylaxis combined with vaccine should be given to the new-born?",
+"o": {
+"A": "Immediately after birth",
+"B": "First hour after birth",
+"C": "Within 12 hours of birth",
+"D": "Within 24 hours after birth",
+"E": "Within a week after birth"
+},
+"a": "C",
+"e": "The baby of an HBsAg positive mother gets HBIG 0.5 ml plus the first dose of hepatitis B vaccine at different sites within 12 hours of birth.",
+"k": "The answer marked on this paper is D.",
+"id": "p1-33"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "If a lady comes at 37th week of pregnancy and has not been immunized for Tetanus previously, what schedule for tetanus immunization will be followed?",
+"o": {
+"A": "Give two doses together immediately",
+"B": "Give one dose, second dose after 1 month of delivery",
+"C": "Give one dose only immediately",
+"D": "She is too late for immunization",
+"E": "Immunization schedule initiated after delivery"
+},
+"a": "B",
+"e": "It is never too late: give TT1 at once, as some protection develops, and TT2 at least 4 weeks later (which falls after delivery), then continue to 5 doses. Two doses cannot be given together.",
+"k": "",
+"id": "p1-34"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "What is the denominator for calculating Age Dependency Ratio?",
+"o": {
+"A": "Population 0-14 years",
+"B": "Population 15-45 years",
+"C": "Population 65+ years",
+"D": "Population 15-64 years",
+"E": "Population 15-49 years"
+},
+"a": "D",
+"e": "The denominator is the economically productive age group, 15-64 years; 0-14 and 65+ together form the numerator.",
+"k": "",
+"id": "p1-35"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A student has planned a quantitative study to collect information regarding smoking among medical students of a medical college. Which data collection will be most suitable?",
+"o": {
+"A": "Focus groups",
+"B": "Interviews",
+"C": "Hospital records",
+"D": "Structured questionnaire",
+"E": "Tape recording"
+},
+"a": "D",
+"e": "A structured (closed ended) questionnaire gives standardised numerical data suited to quantitative research; focus groups, in-depth interviews and recordings are qualitative methods.",
+"k": "",
+"id": "p1-36"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Mr. Noman was diagnosed as having Measles infection. Later His brother, Mr. Akbar, and two younger sisters were also infected. How would you label Mr. Akbar in this scenario?",
+"o": {
+"A": "Convalescent case",
+"B": "Index case",
+"C": "Primary case",
+"D": "Secondary Case",
+"E": "Tertiary case"
+},
+"a": "D",
+"e": "Noman is the primary (and index) case; those who catch the infection from the primary case within one incubation period are secondary cases.",
+"k": "",
+"id": "p1-37"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In Typhoid disease a person can act as a carrier of disease. Which criteria should a person fulfill to be labelled as a carrier?",
+"o": {
+"A": "Agent is absent in excretions",
+"B": "Does not harbor agent",
+"C": "Has obvious symptoms",
+"D": "Infect other people",
+"E": "Show signs of disease"
+},
+"a": "D",
+"e": "A carrier harbours a specific infectious agent without discernible clinical disease and serves as a potential source of infection for others. The other options describe either no infection or a clinical case.",
+"k": "",
+"id": "p1-38"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The Measles has indirect mode of transmission of infection. Which of the following is the source of spread of this disease?",
+"o": {
+"A": "Contact with soil",
+"B": "Dog bite",
+"C": "Droplet nuclei",
+"D": "Trans-placental",
+"E": "Sexually transmitted"
+},
+"a": "C",
+"e": "Droplet nuclei are tiny (1-10 micron) residues of evaporated droplets that stay suspended in air and carry measles, chickenpox and TB. Contact with soil, bites, transplacental and sexual spread are direct modes.",
+"k": "",
+"id": "p1-39"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A student was trying to calculate the crude death rate during COVID pandemic. Which population would he select for such a calculation?",
+"o": {
+"A": "Average monthly population",
+"B": "End of year population",
+"C": "Mean monthly population",
+"D": "Midyear population",
+"E": "Total annual population"
+},
+"a": "D",
+"e": "CDR = deaths in a year / mid-year population x 1000; the mid-year population estimates the average population at risk over the year.",
+"k": "",
+"id": "p1-40"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A study was planned in such a way that the participant is not aware of group allocation (control or study) while the observer and analyzer were aware of it. This is an example of which of the following?",
+"o": {
+"A": "Double blinding",
+"B": "Randomization",
+"C": "Single blinding",
+"D": "Triangulation",
+"E": "Triple blinding"
+},
+"a": "C",
+"e": "Only the participant is blind, so it is single blinding; double blinding also hides allocation from the investigator, and triple blinding from the analyst as well.",
+"k": "",
+"id": "p1-41"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The researcher was interested to get a scientific proof for efficacy of a new drug called Rivaroxaban. Which study design would be most appropriate?",
+"o": {
+"A": "Case control study",
+"B": "Cross-sectional study",
+"C": "Cohort study",
+"D": "Randomized trial",
+"E": "Non-Randomized trials"
+},
+"a": "D",
+"e": "Efficacy of a new drug is established by a randomized trial: random allocation makes the groups comparable, so any difference in outcome is due to the drug. Non-randomized trials are open to selection bias, and the other designs are observational.",
+"k": "",
+"id": "p1-42"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "An epidemic of gastroenteritis broke in a small community. After initial inquiry the community was advised to drink boiling water. After a month, a second set of data was collected to complete the report. What type of study design is this?",
+"o": {
+"A": "Case control",
+"B": "Case series",
+"C": "Cohort classic",
+"D": "Descriptive",
+"E": "Interventional"
+},
+"a": "E",
+"e": "The investigators introduced an intervention (boiling water) and then measured its effect, which makes it an interventional (experimental, community trial) study.",
+"k": "",
+"id": "p1-43"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A woman had treatment for infertility and delivered a full-term baby. But unfortunately, on the sixth day the baby passed away. What is this type of mortality called?",
+"o": {
+"A": "Early neonatal mortality",
+"B": "Late neonatal mortality",
+"C": "Post neonatal mortality",
+"D": "Infant mortality",
+"E": "Perinatal mortality"
+},
+"a": "A",
+"e": "Death within the first 7 days is early neonatal; it is also counted in perinatal and infant mortality, but early neonatal is the most specific category.",
+"k": "",
+"id": "p1-44"
+},
+{
+"s": "Reproductive and child health",
+"q": "The gynecologist usually provides care from onset of labor until the birth of the baby and the delivery of the placenta. This care falls under provision of?",
+"o": {
+"A": "Ante-natal care",
+"B": "Early Post-partum care",
+"C": "Intra-partum care",
+"D": "Late Post-partum care",
+"E": "Post-natal care"
+},
+"a": "C",
+"e": "Intrapartum (intranatal) care covers labour and delivery, from onset of labour to delivery of the placenta; postpartum care starts after that.",
+"k": "",
+"id": "p1-45"
+},
+{
+"s": "Reproductive and child health",
+"q": "A 35-year-old woman had a spontaneous abortion and developed high grade fever. She was diagnosed as having puerperal sepsis. At what period did she acquire infection?",
+"o": {
+"A": "Ante-natal",
+"B": "Early Post-partum",
+"C": "Intra-natal",
+"D": "Late Post-partum",
+"E": "Post-natal"
+},
+"a": "B",
+"e": "Puerperal sepsis after abortion or delivery usually develops in the first days to week afterwards, i.e. the early postpartum period, typically from organisms introduced during an unclean procedure.",
+"k": "The answer marked on this paper is E. Loosely set: \"Post-natal\" also covers this period, but early post-partum is the more specific answer, as sepsis typically sets in within the first week.",
+"id": "p1-46"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A Health authority had planned a study to measure infant mortality rate in a community. What is the denominator of calculating this rate?",
+"o": {
+"A": "Total number of pregnant women in the same year",
+"B": "Total number of deliveries in same year",
+"C": "Total number of live births in same year",
+"D": "Total number of live births weighing over 1kg",
+"E": "Total number of live births and still births"
+},
+"a": "C",
+"e": "IMR uses live births in the same year as denominator; live births plus stillbirths is the denominator for perinatal mortality.",
+"k": "",
+"id": "p1-47"
+},
+{
+"s": "Reproductive and child health",
+"q": "A woman in the first trimester of pregnancy came with symptoms of mild fever, rash, sore throat, and enlarged cervical glands. The doctor, after taking history and conducting necessary examinations, decided to terminate the pregnancy because of the danger of severe congenital malformations. Which is the likely infection?",
+"o": {
+"A": "HIV",
+"B": "HBV",
+"C": "Herpes simplex",
+"D": "Malaria",
+"E": "Rubella"
+},
+"a": "E",
+"e": "Rubella in the first trimester carries a very high risk of congenital rubella syndrome (cataract, deafness, heart defects), so termination is offered.",
+"k": "",
+"id": "p1-48"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The Well is an artificial pit or hole dug in the earth to reach subsoil water. Deep well taps the water from which earth zone?",
+"o": {
+"A": "Below impervious stratum",
+"B": "Above the impervious stratum",
+"C": "Above the mantle",
+"D": "Below the mantle",
+"E": "Below the inner core"
+},
+"a": "A",
+"e": "A deep well taps the water-bearing stratum below the first impervious layer, so its water is purer and its supply more constant. Shallow wells tap subsoil water above the first impervious layer.",
+"k": "",
+"id": "p1-49"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The sanitary landfill is one of the oldest methods to dump solid waste containing organic matter. On being decomposed the organic matter produces a combustible gas. Which gas is produced?",
+"o": {
+"A": "Biogas",
+"B": "Compressed natural gas",
+"C": "Hydrogen gas",
+"D": "Liquified petroleum gas",
+"E": "Natural gas"
+},
+"a": "A",
+"e": "Anaerobic decomposition of organic refuse in a landfill produces biogas (landfill gas), which is mainly methane with carbon dioxide and is combustible.",
+"k": "",
+"id": "p1-50"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The waste water from the washrooms of human dwellings containing solid and liquid excreta. What is this waste water called?",
+"o": {
+"A": "Refuse",
+"B": "Garbage",
+"C": "Sullage",
+"D": "Sewage",
+"E": "Sludge"
+},
+"a": "D",
+"e": "Sewage is waste water containing human excreta (faeces and urine) together with sullage. Sullage is waste water from kitchens and bathrooms without excreta, and sludge is the solids settled during treatment.",
+"k": "",
+"id": "p1-51"
+},
+{
+"s": "Reproductive and child health",
+"q": "What is the best long-term contraceptive for a breastfeeding mother?",
+"o": {
+"A": "Combined oral contraceptive pill",
+"B": "Copper intrauterine device (IUD)",
+"C": "Progestin-only pill (POP)",
+"D": "Contraceptive patch",
+"E": "Emergency contraceptive pill"
+},
+"a": "B",
+"e": "The copper IUD is non-hormonal, does not affect lactation and lasts for years. The progestin-only pill is safe in lactation but is a short-term daily method.",
+"k": "The answer marked on this paper is C.",
+"id": "p1-52"
+},
+{
+"s": "Reproductive and child health",
+"q": "Which contraceptive method would you recommend for a woman who is a chain smoker?",
+"o": {
+"A": "Combined oral contraceptive pill",
+"B": "Copper intrauterine device (IUD)",
+"C": "Hormonal IUD",
+"D": "Progestin-only pill (POP)",
+"E": "Contraceptive patch"
+},
+"a": "B",
+"e": "Oestrogen-containing methods (combined pill, patch) are avoided in heavy smokers because of thrombosis and heart attack risk. The copper IUD is non-hormonal and highly effective.",
+"k": "The answer marked on this paper is D. Loosely set: progestin-only pills and hormonal IUDs are also acceptable in smokers. The copper IUD is the best answer because it contains no hormone.",
+"id": "p1-53"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A condition is classified as 'Mild', 'Moderate', or 'Severe'. What scale of measurement is being used?",
+"o": {
+"A": "Discrete",
+"B": "Interval",
+"C": "Nominal",
+"D": "Ordinal",
+"E": "Ratio"
+},
+"a": "D",
+"e": "Mild, moderate and severe are categories with a natural rank order but no equal, measurable distance between them, so this is an ordinal scale.",
+"k": "",
+"id": "p1-54"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "An investigator divides patients into groups as HIV-positive and HIV-negative. What type of data is this?",
+"o": {
+"A": "Discrete",
+"B": "Interval",
+"C": "Nominal",
+"D": "Ordinal",
+"E": "Ratio"
+},
+"a": "C",
+"e": "HIV-positive and HIV-negative are unordered named categories, so the data are nominal (a two-category, dichotomous nominal variable).",
+"k": "",
+"id": "p1-55"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 10 year boy presents with breathing and respiratory problems along with a grayish membrane in the throat and airway obstruction. Which bacterial infection is most likely?",
+"o": {
+"A": "Tetanus",
+"B": "Pertussis",
+"C": "Diphtheria",
+"D": "Tuberculosis",
+"E": "Meningitis"
+},
+"a": "C",
+"e": "A greyish adherent membrane in the throat is characteristic of diphtheria. The membrane can extend to the larynx and obstruct the airway, causing breathing difficulty.",
+"k": "",
+"id": "p1-56"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A young boy presented with high grade fever and chills. He passes black urine. Which parasite is most likely the causative agent of this illness?",
+"o": {
+"A": "P. falciparum",
+"B": "P. malariae",
+"C": "P. ovale",
+"D": "P. vivax",
+"E": "P. knowlesi"
+},
+"a": "A",
+"e": "Blackwater fever is massive intravascular haemolysis with haemoglobinuria, a severe complication of P. falciparum malaria, often linked to quinine use.",
+"k": "",
+"id": "p1-57"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A child complains of frequent perianal itching, especially at night. What is the most likely cause?",
+"o": {
+"A": "Ascaris lumbricoides",
+"B": "Entamoeba histolytica",
+"C": "Enterobius vermicularis",
+"D": "Giardia lamblia",
+"E": "Strongyloides stercoralis"
+},
+"a": "C",
+"e": "The female pinworm (Enterobius vermicularis) migrates out at night to lay eggs on the perianal skin, causing nocturnal pruritus ani. Scratching leads to autoinfection and spread within families.",
+"k": "",
+"id": "p1-58"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A patient who handled animal hides presents with fever, cough, and respiratory distress and was diagnosed as anthrax. Which form of anthrax is most likely?",
+"o": {
+"A": "Cutaneous anthrax",
+"B": "Gastrointestinal anthrax",
+"C": "Inhalation anthrax",
+"D": "Oropharyngeal anthrax",
+"E": "Contact anthrax"
+},
+"a": "C",
+"e": "Inhaling spores from contaminated hides or wool causes inhalation (pulmonary) anthrax, 'wool-sorters' disease', presenting with fever, cough and severe respiratory distress. Cutaneous anthrax presents with a black eschar.",
+"k": "",
+"id": "p1-59"
+},
+{
+"s": "Health systems and services",
+"q": "A government health worker is explaining a program that focuses on child health, oral rehydration, breastfeeding promotion, immunization, and family planning. What type of health care approach is this?",
+"o": {
+"A": "Basic",
+"B": "Essential",
+"C": "Exclusive",
+"D": "Partial",
+"E": "Selective"
+},
+"a": "E",
+"e": "Oral rehydration, breastfeeding, immunization and family planning belong to UNICEF's GOBI-FFF package, the classic example of selective primary health care: a limited set of targeted child health interventions rather than the full comprehensive package.",
+"k": "The answer marked on this paper is A.",
+"id": "p1-60"
+},
+{
+"s": "Health systems and services",
+"q": "After a major earthquake, rescue teams prioritize helping injured individuals based on \"TRIAGE\" approach towards people for providing them?",
+"o": {
+"A": "Food and shelter",
+"B": "Immunization coverage",
+"C": "Rehabilitation services",
+"D": "Rescue services",
+"E": "Selection of injured"
+},
+"a": "E",
+"e": "Triage means sorting (selecting) the injured according to the urgency of treatment and chance of survival.",
+"k": "",
+"id": "p1-61"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A factory worker frequently inhales dust particles, and a workplace health officer is concerned about potential health effects. What size range of dust particles is most dangerous to inhale?",
+"o": {
+"A": "0.1 to 3 microns",
+"B": "0.2 to 4 microns",
+"C": "0.3 to 5 microns",
+"D": "0.4 to 6 microns",
+"E": "0.5 to 3 microns"
+},
+"a": "E",
+"e": "Particles of 0.5 to 3 microns reach and settle in the alveoli, so they are most effective in producing pneumoconiosis. Smaller particles tend to be breathed out again and larger ones are caught in the upper airways.",
+"k": "",
+"id": "p1-62"
+},
+{
+"s": "Health systems and services",
+"q": "The first and most critical step in the health planning cycle",
+"o": {
+"A": "Identification of objectives",
+"B": "Identification of the problem",
+"C": "Assessment of resources",
+"D": "Programming and implementation",
+"E": "Monitoring and Evaluation"
+},
+"a": "B",
+"e": "Planning starts with analysis of the health situation, which identifies the problem. Only then are objectives set, resources assessed, priorities fixed, and the programme implemented, monitored and evaluated.",
+"k": "",
+"id": "p1-63"
+},
+{
+"s": "Reproductive and child health",
+"q": "The best indicator of quality of MCH services in a community is:",
+"o": {
+"A": "IMR",
+"B": "Perinatal mortality rate",
+"C": "Crude birth rate",
+"D": "Neonatal mortality rate",
+"E": "Under-5 mortality"
+},
+"a": "A",
+"e": "IMR is the most sensitive overall indicator of MCH services and community health. Perinatal mortality rate is the more specific index of obstetric and perinatal care, but for MCH services as a whole IMR is the standard answer.",
+"k": "",
+"id": "p1-64"
+},
+{
+"s": "Health systems and services",
+"q": "In disaster triage, a patient with airway obstruction but with chance of survival if treated is labeled:",
+"o": {
+"A": "Green tag",
+"B": "Black tag",
+"C": "Red tag",
+"D": "Blue tag",
+"E": "Yellow tag"
+},
+"a": "C",
+"e": "Airway obstruction is immediately life threatening but salvageable with prompt treatment, so it is red (highest priority).",
+"k": "",
+"id": "p1-65"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Tobacco cessation is best promoted at primary prevention level by:",
+"o": {
+"A": "Screening for COPD",
+"B": "Health education and behavior change",
+"C": "Nicotine replacement therapy",
+"D": "Spirometry",
+"E": "Palliative care"
+},
+"a": "B",
+"e": "Primary prevention acts before disease develops, mainly through health education and behaviour change; screening and spirometry are secondary, palliative care tertiary.",
+"k": "",
+"id": "p1-66"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The most effective personal protection against malaria in endemic areas is:",
+"o": {
+"A": "Insecticide fogging",
+"B": "Environmental sanitation",
+"C": "Insecticide-treated bed nets",
+"D": "Mass drug prophylaxis",
+"E": "Vaccination"
+},
+"a": "C",
+"e": "Insecticide-treated (long lasting) bed nets protect the individual from night-biting Anopheles and also kill mosquitoes. Fogging and sanitation are community, not personal, measures.",
+"k": "",
+"id": "p1-67"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The condition when a disease is constantly present in a community at a high incidence and prevalence rate and affects all age groups equally is known as:",
+"o": {
+"A": "Hyper-endemic",
+"B": "Epidemic",
+"C": "Pandemic",
+"D": "Endemic",
+"E": "Sporadic"
+},
+"a": "A",
+"e": "Hyperendemic describes a disease that is constantly present at a high incidence and prevalence and affects all age groups equally. Endemic is simply the constant usual presence of a disease, without the high level and uniform age involvement.",
+"k": "",
+"id": "p1-68"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Validity of a screening test includes:",
+"o": {
+"A": "Acceptability",
+"B": "Repeatability",
+"C": "Yield",
+"D": "Specificity and sensitivity",
+"E": "Association"
+},
+"a": "D",
+"e": "Validity is the ability of a test to separate those who have the disease from those who do not; its two components are sensitivity and specificity. Repeatability is reliability, a different criterion.",
+"k": "",
+"id": "p1-69"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In case of normal distribution, proportion of observations that is present (plus minus) 1 time the standard deviation from the mean:",
+"o": {
+"A": "58%",
+"B": "68%",
+"C": "88%",
+"D": "95%",
+"E": "99%"
+},
+"a": "B",
+"e": "In a normal curve, mean plus or minus 1 SD covers 68.3% of observations, plus or minus 2 SD 95.4%, and plus or minus 3 SD 99.7%.",
+"k": "",
+"id": "p1-70"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Out of following, which 'p' value is the most significant?",
+"o": {
+"A": "p < 0.05",
+"B": "p < 0.5",
+"C": "p < 0.1",
+"D": "p < 1.0",
+"E": "p < 1.5"
+},
+"a": "A",
+"e": "The smaller the p value, the less likely the result is due to chance; p < 0.05 is the conventional level of significance, and the others (p < 0.1 and above) are not significant.",
+"k": "",
+"id": "p1-71"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "In order to prevent the complication arising from the measle epidemic we should give the following vitamin in community during polio campaign",
+"o": {
+"A": "vitamin C",
+"B": "vitamin A",
+"C": "vitamin D",
+"D": "vitamin E",
+"E": "vitamin K"
+},
+"a": "B",
+"e": "Vitamin A supplementation reduces complications and deaths from measles, and in Pakistan it is given alongside polio campaigns.",
+"k": "",
+"id": "p1-72"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A young Primi gravida came for antenatal visit having HBV surface antigen positive. The measure doctor would suggest for preventing the HBV transmission in newborn by giving Hepatitis Immunoglobulin within",
+"o": {
+"A": "1 day",
+"B": "3 days",
+"C": "5 days",
+"D": "7 days",
+"E": "9 days"
+},
+"a": "A",
+"e": "HBIG with the birth dose of vaccine should be given as soon as possible, ideally within 12 hours and certainly within the first day of life.",
+"k": "",
+"id": "p1-73"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "During Corona Virus Pandemic, The National Command and Operation Center strictly ordered to follow the Corona standard operating procedures throughout the country by restriction of activities, staying homes and practicing social distancing for maximum incubation period of the disease provides an example of",
+"o": {
+"A": "Control",
+"B": "Isolation",
+"C": "Management",
+"D": "Quarantine",
+"E": "Surveillance"
+},
+"a": "D",
+"e": "Quarantine is the limitation of freedom of movement of well persons exposed to a communicable disease for a period equal to its longest usual incubation period. Isolation applies to the infected case, not to healthy contacts.",
+"k": "",
+"id": "p1-74"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The changes in the size of population are indicated by five stages of demographic transition. Pakistan is currently in the:",
+"o": {
+"A": "First stage",
+"B": "Third stage",
+"C": "Second stage",
+"D": "Fourth stage",
+"E": "Fifth stage"
+},
+"a": "B",
+"e": "Pakistan's birth and death rates are both falling, with births still above deaths, which is the third (late expanding) stage. The stages are 1 high stationary, 2 early expanding, 3 late expanding, 4 low stationary and 5 declining.",
+"k": "",
+"id": "p1-75"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A 20 years old strict vegetarian is having lethargy, easy fatigue and palpitations. He is found to have macrocytic anemia on blood CP. He is suffering from deficiency of vitamin:",
+"o": {
+"A": "A",
+"B": "B1",
+"C": "B6",
+"D": "B12",
+"E": "D"
+},
+"a": "D",
+"e": "Vitamin B12 is found only in animal foods, so strict vegetarians develop B12 deficiency with macrocytic (megaloblastic) anaemia.",
+"k": "",
+"id": "p1-76"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "15 years old boy living in Murree is having swelling in the neck, Apart from weakness and constipation; there are no other complaints at present. He is likely to be suffering from deficiency of:",
+"o": {
+"A": "Calcium",
+"B": "Fluorine",
+"C": "Iodine",
+"D": "Iron",
+"E": "Sodium"
+},
+"a": "C",
+"e": "A neck swelling (goitre) with weakness and constipation (hypothyroidism) in someone from a hilly area such as Murree, where soil iodine is low, indicates iodine deficiency.",
+"k": "",
+"id": "p1-77"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The slimy and gelatinous vital layer is the \"heart\" of the slow sand filter. The formation of vital layer is known as \"ripening\" of the filter. vital layer in a slow sand filter act by:",
+"o": {
+"A": "Controls the growth of algae",
+"B": "Helps in coagulation",
+"C": "Holding back bacteria",
+"D": "Kills pathogenic bacteria",
+"E": "Masking taste and odor"
+},
+"a": "C",
+"e": "The vital layer removes organic matter, holds back bacteria and oxidises ammoniacal nitrogen into nitrates. It is a biological straining layer, not a chemical coagulant or disinfectant.",
+"k": "",
+"id": "p1-78"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A dental surgeon appointed in RHC reports an increased incidence of dental carries in the children of that area. The relevant preventive measure that he should suggest to the health authorities is:",
+"o": {
+"A": "Chlorination of water",
+"B": "Fluoridation of water",
+"C": "Softening of hard water",
+"D": "Use of bacterial filter",
+"E": "Use of boiled water"
+},
+"a": "B",
+"e": "Fluoridation of the public water supply to about 0.5-0.8 mg/L is the community measure for preventing dental caries.",
+"k": "",
+"id": "p1-79"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 12 members family was living in a house consisting of two rooms in slum. Which disease is most likely to be common in the given situation?",
+"o": {
+"A": "Asthma",
+"B": "Tuberculosis",
+"C": "Chronic Bronchitis",
+"D": "Cystic fibrosis",
+"E": "Emphysema"
+},
+"a": "B",
+"e": "Overcrowding with poor ventilation favours airborne droplet-nuclei spread of tuberculosis from an open case to household contacts. Asthma, cystic fibrosis and emphysema are not infectious.",
+"k": "",
+"id": "p1-80"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "An occupational worker presented with complaints of exertional dyspnoea. He gave history of being in an industry dealing with spare parts such as gas kit and brakes, he also gave history of smoking for about five years. His X-ray chest showed a ground glass appearance / honey combing in the lower two thirds of the lung fields. The likely condition that he suffers from is:",
+"o": {
+"A": "Silicosis",
+"B": "Anthracosis",
+"C": "Asbestosis",
+"D": "Siderosis",
+"E": "Byssinosis"
+},
+"a": "C",
+"e": "Brake linings and gaskets contain asbestos, and lower zone ground glass shadowing with honeycombing is asbestosis. Smoking multiplies the asbestos risk of lung cancer.",
+"k": "",
+"id": "p1-81"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A worker of a brick kiln was brought to the emergency department, in an unconscious state. He was hypotensive and sweating profusely with 98.6 F body temperature. The likely condition he suffered from was;",
+"o": {
+"A": "Heat stroke",
+"B": "Heat exhaustion",
+"C": "Erythrocyanosis",
+"D": "Heat Hyperpyrexia",
+"E": "Heat cramps"
+},
+"a": "B",
+"e": "Heat exhaustion is circulatory failure from salt and water loss through profuse sweating: giddiness, low blood pressure and fainting with a normal temperature. Heat stroke would give a very high temperature with dry skin.",
+"k": "",
+"id": "p1-82"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "In prevention of traffic accidents the most effective measure is:",
+"o": {
+"A": "Licensing of drivers",
+"B": "Provision of seat belts",
+"C": "Enforcement of traffic laws",
+"D": "Inspection of vehicles periodically",
+"E": "Medical inspection of drivers every six months"
+},
+"a": "C",
+"e": "Enforcement of traffic laws (speed limits, drink driving, helmets and seat belts) prevents the most accidents; seat belts reduce injury severity rather than preventing the accident.",
+"k": "",
+"id": "p1-83"
+},
+{
+"s": "Health systems and services",
+"q": "A programme of long-term development activities whose goals are to strengthen the overall capacity and capability of a country to manage efficiently all types of emergencies. Such programmes are referred as;",
+"o": {
+"A": "Disaster Mitigation",
+"B": "Disaster Preparedness",
+"C": "Policy Development",
+"D": "Rehabilitation",
+"E": "Epidemiologic Surveillance"
+},
+"a": "B",
+"e": "This is the standard definition of disaster preparedness; it should bring an orderly transition from relief through recovery back to sustained development.",
+"k": "",
+"id": "p1-84"
+},
+{
+"s": "Health systems and services",
+"q": "Persuasive communication was deliberately employed to manipulate feelings, attitudes and beliefs of people regarding smoking, this method is known as:",
+"o": {
+"A": "Counseling",
+"B": "Motivation",
+"C": "Propaganda",
+"D": "Reinforcement",
+"E": "Health Education"
+},
+"a": "C",
+"e": "Persuasion is a conscious attempt to influence beliefs and behaviour; when it is deliberately used to manipulate feelings, attitudes and beliefs it becomes propaganda (brain washing).",
+"k": "",
+"id": "p1-85"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "An epidemiologist wants to study the natural course of a disease as it evolves without any intervention. This is known as:",
+"o": {
+"A": "Spectrum of disease",
+"B": "Natural history of disease",
+"C": "Clinical features of disease",
+"D": "Epidemiology of disease",
+"E": "Surveillance of disease"
+},
+"a": "B",
+"e": "Natural history of disease is the way a disease evolves over time, from the prepathogenesis phase to recovery, disability or death, in the absence of treatment or prevention.",
+"k": "",
+"id": "p1-86"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The time interval between receipts of infection by a host and maximum infectivity of the host is called:",
+"o": {
+"A": "Communicable period",
+"B": "Generation time",
+"C": "Incubation period",
+"D": "Latent period",
+"E": "Period of infectivity"
+},
+"a": "B",
+"e": "Generation time is the interval from receipt of infection to maximal infectivity of the host; it is roughly equal to the incubation period but differs because maximal infectivity may come before or after the onset of symptoms.",
+"k": "",
+"id": "p1-87"
+},
+{
+"s": "Health systems and services",
+"q": "Diarrheal cases among children of an urban slum are on a rise. Almost all the mothers are illiterate and belong to lower socioeconomic class. It seems difficult to make them understand the use of ORS. Method provide the best solution in this scenario will be",
+"o": {
+"A": "Lectures",
+"B": "Poster competition",
+"C": "Radio Programme",
+"D": "Role playing",
+"E": "T.V commercials"
+},
+"a": "D",
+"e": "For illiterate mothers a skill is best taught by role playing, which shows the situation and lets them practise it. Mass media such as radio or TV raise awareness but do not teach the skill.",
+"k": "",
+"id": "p1-88"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A forty years old guard of forestry, presented in emergency with complaint of dog bite on his left leg. On examination a deep transdermal wound was found. He gave history of completing the course of immunization against rabies last year. His serum antibody titre was > 0.5 IU/ml. What would you advise?",
+"o": {
+"A": "Complete course of active immunization & passive immunization",
+"B": "Only passive immunization",
+"C": "Two booster doses of HDC vaccine",
+"D": "Three booster doses of HDC vaccine",
+"E": "Only local treatment of wound and anti-tetanus measures"
+},
+"a": "C",
+"e": "A previously vaccinated person with an adequate antibody titre (above 0.5 IU/ml) needs only two booster doses, on days 0 and 3, and no rabies immunoglobulin (current WHO advice for any re-exposure).",
+"k": "Disputed: Excel advises two doses (days 0 and 3) when the titre is above 0.5 IU/ml and the bite is not severe, but three doses (days 0, 3 and 7) when the bite is severe or the titre is unknown. Current WHO advice is two doses for any re-exposure.",
+"id": "p1-89"
+},
+{
+"s": "Other",
+"q": "A snake bite victim was brought to health facility after 6 hours of bite. Examination shows oozing of blood with swelling at the site of bite. Ecchymosis and serum filled blebs also seen. The most likely snake involved is,",
+"o": {
+"A": "Viper",
+"B": "Cobra",
+"C": "Sea snake",
+"D": "Krait",
+"E": "Anaconda"
+},
+"a": "A",
+"e": "Marked local swelling, blistering and bleeding point to vasculotoxic (haemotoxic) venom of vipers such as Russell's and saw-scaled vipers. Cobra and krait are neurotoxic and sea snakes myotoxic.",
+"k": "",
+"id": "p1-90"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Usually first approach for testing an etiological 'hypothesis' is:",
+"o": {
+"A": "Clinical trials",
+"B": "Cohort study",
+"C": "Case control study",
+"D": "Experimental study",
+"E": "Double blind study"
+},
+"a": "C",
+"e": "A case control study is usually the first approach to testing a causal hypothesis, because it is quick, cheap and suits rare diseases; a cohort study follows if the association is confirmed.",
+"k": "",
+"id": "p1-91"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The time interval between invasions by an infectious agent and the appearance of the first sign and symptom of disease in question is known as:",
+"o": {
+"A": "Communicable period",
+"B": "Generation time",
+"C": "Incubation period",
+"D": "Latent period",
+"E": "Infectious period"
+},
+"a": "C",
+"e": "Incubation period runs from invasion by the agent to the first sign or symptom. Generation time is from receipt of infection to maximal infectivity, and latent period is the corresponding term for non-infectious diseases.",
+"k": "",
+"id": "p1-92"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "According to the traffic safety rules every motor cyclist should wear a helmet. This rule falls in:",
+"o": {
+"A": "Primordial level of prevention",
+"B": "Primary level of prevention",
+"C": "Secondary level of prevention",
+"D": "Tertiary level of prevention",
+"E": "Quaternary level of prevention"
+},
+"a": "B",
+"e": "A helmet is specific protection against head injury given before injury occurs, which is primary prevention. Primordial prevention aims to stop risk factors from arising in the first place.",
+"k": "",
+"id": "p1-93"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "An unusual occurrence of cases of diarrhoea with blood in stool was reported in a city of Sindh. A team of field epidemiologists was called to investigate. Which action will be taken first by the team",
+"o": {
+"A": "Making spot map of the area",
+"B": "Confirmation of existence of epidemic",
+"C": "Verification of diagnosis",
+"D": "Hypothesis testing",
+"E": "Water testing"
+},
+"a": "C",
+"e": "The first step in investigating an epidemic is verification of the diagnosis, followed by confirmation that an epidemic exists, defining the population at risk, rapid search for cases, data analysis and hypothesis formulation and testing.",
+"k": "",
+"id": "p1-94"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "An outbreak of brucellosis in cattle is reported, threatening the health of human population. This outbreak is:",
+"o": {
+"A": "Epizootic",
+"B": "Epornithic",
+"C": "Enzootic",
+"D": "Exotic",
+"E": "Pandemic"
+},
+"a": "A",
+"e": "An epizootic is an outbreak (epidemic) of disease in an animal population, as with brucellosis in cattle. Enzootic is an endemic occurring in animals and epornithic is an outbreak in birds.",
+"k": "",
+"id": "p1-95"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "At Lahore Grammar School a student of class II developed mumps. He was isolated from other children till swelling subsided and his brother of class IV who looked apparently healthy was also advised to be away from school for about a fortnight. His brother's type of carrier state is most likely to be:",
+"o": {
+"A": "Incubatory",
+"B": "Healthy",
+"C": "Convalescent",
+"D": "Temporary",
+"E": "Recovery"
+},
+"a": "A",
+"e": "An incubatory carrier sheds the agent during the incubation period, before symptoms appear; mumps is communicable for some days before the parotid swelling. The healthy-looking exposed brother may already be incubating the infection, hence the exclusion.",
+"k": "",
+"id": "p1-96"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A General Practitioner purchased BCG vaccine for his clinic He should store this vaccine at his clinic in:",
+"o": {
+"A": "A dark place",
+"B": "Deep freezer",
+"C": "Water carrier",
+"D": "Refrigerator",
+"E": "Shelf"
+},
+"a": "D",
+"e": "At health facility level all EPI vaccines, including freeze-dried BCG, are kept in the refrigerator at +2 to +8 degrees C; freezer storage is only for OPV at higher stores.",
+"k": "The answer marked on this paper is B. Excel's older cold chain table lists BCG among freezer vaccines. Current Pakistan EPI practice keeps it at +2 to +8 degrees C at clinic level.",
+"id": "p1-97"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A 55 years old hypertensive patient was admitted in the Medical Ward with cerebral stroke. After treatment he recovered but was unable to move his right lower limb. He was advised physiotherapy. This type of assistance is:",
+"o": {
+"A": "Health promotion",
+"B": "Specific protection",
+"C": "Disability limitation",
+"D": "Rehabilitation",
+"E": "Primary prevention"
+},
+"a": "D",
+"e": "Rehabilitation restores the person with a residual disability to the highest possible level of function, e.g. physiotherapy after a stroke. Disability limitation is treatment during the illness to prevent progression to disability.",
+"k": "",
+"id": "p1-98"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 45 years old male morbidly obese presented with history of polyuria & polydipsia. His blood sugar is 240 mg/dL. Most likely diagnosis is:",
+"o": {
+"A": "Diabetes Mellitus type 1",
+"B": "Diabetes Mellitus type 2",
+"C": "Maturity onset diabetes of young",
+"D": "Diabetes insipidus (neurogenic)",
+"E": "Metabolic syndrome"
+},
+"a": "B",
+"e": "Obesity, middle age and hyperglycaemia with osmotic symptoms point to type 2 diabetes; type 1 and MODY present young, and diabetes insipidus does not raise blood sugar.",
+"k": "",
+"id": "p1-99"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "An 80 kg, 50 years old gentleman is found to have BP of 135/80 mm of Hg. The most important step included in primary prevention of hypertension in this patient is to:",
+"o": {
+"A": "Advise lipid profile",
+"B": "Reduce weight",
+"C": "Ensure patient compliance",
+"D": "Take antihypertensive treatment",
+"E": "Advise an ECG"
+},
+"a": "B",
+"e": "His BP is in the high normal range, so lifestyle change, especially weight reduction, is the primary preventive step; drugs are not indicated.",
+"k": "The paper printed \"Reduce weight\" twice, as options B and E. Option E has been replaced here so that there is only one correct answer.",
+"id": "p1-100"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A pregnant woman presented with pallor, shortness of breath, lethargy and palpitation. Her blood examination revealed haemoglobin level of 9 gm/dl. In your opinion what could be the probable deficiency in the woman?",
+"o": {
+"A": "Iron",
+"B": "Niacin",
+"C": "Vitamin C",
+"D": "Iodine",
+"E": "Zinc"
+},
+"a": "A",
+"e": "Pallor, breathlessness and palpitations with Hb 9 g/dl in pregnancy (below 11 g/dl) is anaemia, most often due to iron deficiency.",
+"k": "",
+"id": "p1-101"
+},
+{
+"s": "Reproductive and child health",
+"q": "A newly married couple visits family planning centre for contraception. Upon investigation the woman has hyperlipidemia. The method of contraception which would be used cautiously in this woman is:",
+"o": {
+"A": "Combined oral contraceptive pill",
+"B": "Second generation IUCD",
+"C": "Mini pill",
+"D": "Nor-plant",
+"E": "Condom"
+},
+"a": "A",
+"e": "Combined pills alter lipid profiles and raise cardiovascular and thrombotic risk, so they need caution in hyperlipidaemia; non-hormonal methods are safe.",
+"k": "",
+"id": "p1-102"
+},
+{
+"s": "Reproductive and child health",
+"q": "A 35 years old woman was brought to hospital with toxic shock syndrome. She was using some method of contraception. The method of contraception which had likely lead to this condition is:",
+"o": {
+"A": "Condom",
+"B": "Diaphragm",
+"C": "Oral pills",
+"D": "Norplant",
+"E": "CopperT"
+},
+"a": "B",
+"e": "Leaving a diaphragm (or sponge) in the vagina for a long time allows staphylococcal toxin production, causing toxic shock syndrome.",
+"k": "",
+"id": "p1-103"
+},
+{
+"s": "Reproductive and child health",
+"q": "A 30 years old lady having two kids wants to plan her family. On examination she is found to be anemia. She also gives history of ectopic pregnancy last year. The best method of contraception for her would be:",
+"o": {
+"A": "Lippe's loop",
+"B": "Injectable contraceptives",
+"C": "Progestasert",
+"D": "Multi-load",
+"E": "Norplant"
+},
+"a": "B",
+"e": "Previous ectopic pregnancy is an absolute contraindication to IUCDs (all the other options), and anaemia is a relative one. Injectable DMPA suppresses ovulation, protecting against ectopic pregnancy, and reduces menstrual blood loss.",
+"k": "",
+"id": "p1-104"
+},
+{
+"s": "Reproductive and child health",
+"q": "A new mother has given birth to a healthy baby girl. She is seeking guidance on breastfeeding and is very keen on optimal nutrition of her neonate. What is the recommended duration of exclusive breastfeeding for her baby?",
+"o": {
+"A": "3 months",
+"B": "6 months",
+"C": "9 months",
+"D": "12 months",
+"E": "15 months"
+},
+"a": "B",
+"e": "WHO recommends exclusive breastfeeding for the first 6 months, then complementary foods with continued breastfeeding up to 2 years or beyond.",
+"k": "",
+"id": "p1-105"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A child of 1 year presents with muscle wasting, loss of subcutaneous fat with no signs of edema and weight below 60% of WHO standard. The mother gives history of not giving enough proteins and other nutrients to the child after six months of age. The likely diagnosis is:",
+"o": {
+"A": "Kwashiorkor",
+"B": "Marasmus",
+"C": "Marasmus & kwashiorkor",
+"D": "Under nutrition",
+"E": "Growth failure"
+},
+"a": "B",
+"e": "Weight below 60% of standard with severe muscle wasting, loss of subcutaneous fat and no oedema is marasmus. Kwashiorkor has oedema with weight 60-80%.",
+"k": "",
+"id": "p1-106"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A lady brought her 8 years old child to a doctor. She complained that her child was unable to see things properly at night; child had been having diarrhea off and on. Which vitamin deficiency is most likely in this child?",
+"o": {
+"A": "A",
+"B": "B",
+"C": "D",
+"D": "E",
+"E": "K"
+},
+"a": "A",
+"e": "Night blindness is the earliest symptom of vitamin A deficiency, and recurrent diarrhoea both precipitates and results from it.",
+"k": "",
+"id": "p1-107"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Calculate the body mass index (BMI) for a patient whose height is 1.75 m and whose weight is 99 kg.",
+"o": {
+"A": "30",
+"B": "31",
+"C": "32",
+"D": "33",
+"E": "34"
+},
+"a": "C",
+"e": "BMI = weight (kg) / height (m) squared = 99 / (1.75 x 1.75) = 99 / 3.0625 = 32.3, which rounds to 32 (obese).",
+"k": "",
+"id": "p1-108"
+},
+{
+"s": "Reproductive and child health",
+"q": "How many calories should a woman eat each day during pregnancy?",
+"o": {
+"A": "Less than 200 kCal",
+"B": "An additional 200-300 kCal in the third trimester only",
+"C": "An additional 200-300 kCal in the second and third trimester",
+"D": "An additional 200-300 kCal throughout pregnancy",
+"E": "No change from prepregnant levels"
+},
+"a": "C",
+"e": "Energy needs barely change in the first trimester; the extra roughly 300 kcal/day is needed in the second and third trimesters when fetal growth is rapid.",
+"k": "The answer marked on this paper is D.",
+"id": "p1-109"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "What is the primary cause of ozone depletion in the Earth's stratosphere?",
+"o": {
+"A": "Volcanic eruptions",
+"B": "Greenhouse gas emissions",
+"C": "Chlorofluorocarbons",
+"D": "Solar radiation",
+"E": "Industrial waste"
+},
+"a": "C",
+"e": "Chlorofluorocarbons release chlorine in the stratosphere, which destroys ozone; the ozone layer normally filters harmful ultraviolet radiation.",
+"k": "",
+"id": "p1-110"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Which of the following gases is the most abundant greenhouse gas in Earth's atmosphere?",
+"o": {
+"A": "Oxygen",
+"B": "Nitrogen",
+"C": "Carbon dioxide",
+"D": "Methane",
+"E": "Ethane"
+},
+"a": "C",
+"e": "Carbon dioxide is the most abundant greenhouse gas among these options and the main man-made one, released by burning fossil fuels. Nitrogen and oxygen are more abundant in air but are not greenhouse gases.",
+"k": "Strictly, water vapour is the most abundant greenhouse gas, but it is not offered; carbon dioxide is the best answer.",
+"id": "p1-111"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The A mother brought her infant to a doctor and told him about the severe itching and restlessness at night. Examination revealed presence of burrows and vesicles especially on sides of fingers and finger webs. What is the most likely diagnosis?",
+"o": {
+"A": "Scabies",
+"B": "Insect bite",
+"C": "Round worm",
+"D": "Ring worm",
+"E": "Onchocerciasis"
+},
+"a": "A",
+"e": "Nocturnal itching with burrows in the finger webs is diagnostic of scabies caused by the itch mite Sarcoptes scabiei. Ringworm is a fungal infection with annular scaly patches.",
+"k": "",
+"id": "p1-112"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A worker who had been in the battery manufacturing unit for the last 20 years, reported to you with complaints of loss of appetite and abdominal colic of 2 weeks duration. You will prefer to investigate him for:",
+"o": {
+"A": "Cholecystitis",
+"B": "Lead poisoning",
+"C": "Appendicitis",
+"D": "Ca stomach",
+"E": "Silicosis"
+},
+"a": "B",
+"e": "Storage battery manufacture is the classic source of inorganic lead exposure, which causes loss of appetite, abdominal colic and constipation, a blue line on the gums, anaemia and wrist drop.",
+"k": "",
+"id": "p1-113"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "An industrial worker reported to you with complaints of cough, history of dyspnoea on exertion and pain in the chest. His X-ray chest showed snow storm appearance. What is the most likely diagnosis?",
+"o": {
+"A": "Asbestosis",
+"B": "Siderosis",
+"C": "Silicosis",
+"D": "Aspergillosis",
+"E": "Byssinosis"
+},
+"a": "C",
+"e": "Silicosis produces dense nodular opacities throughout the lungs, mainly the upper zones, described as a snow storm appearance. Asbestosis gives a ground glass appearance in the lower two thirds.",
+"k": "",
+"id": "p1-114"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A 56 years old male, non-smoker who has worked in the cotton industry for the past 23 years, presented to the local dispensary with fever, malaise, chronic cough and progressive dyspnea for the past 6 months. The chest radiograph showed hyperinflated lung fields. What could be the most probable diagnosis?",
+"o": {
+"A": "Silicosis",
+"B": "Asbestosis",
+"C": "Anthracosis",
+"D": "Byssinosis",
+"E": "Bagassosis"
+},
+"a": "D",
+"e": "Long exposure to cotton dust with chronic cough and progressive breathlessness is byssinosis. Bagassosis is due to sugarcane dust, anthracosis to coal dust and silicosis to silica.",
+"k": "",
+"id": "p1-115"
+},
+{
+"s": "Other",
+"q": "In cobra envenomation, death occurs due to which one of the following reasons?",
+"o": {
+"A": "Respiratory failure",
+"B": "Stroke",
+"C": "Internal hemorrhages",
+"D": "Nephrotoxicity",
+"E": "Cardiac failure"
+},
+"a": "A",
+"e": "Cobra venom is neurotoxic, and death results from paralysis of the respiratory muscles. Internal haemorrhage and renal failure are features of viper bites.",
+"k": "",
+"id": "p1-116"
+},
+{
+"s": "Other",
+"q": "All of the following are the constituents of snake venom except",
+"o": {
+"A": "Hyaluronidase",
+"B": "Phospholipase A2",
+"C": "Transaminase",
+"D": "Endonuclease",
+"E": "Lipase"
+},
+"a": "C",
+"e": "Snake venom is modified saliva containing enzymes such as proteinases, phospholipases, hyaluronidase (spreading factor), nucleases and cholinesterase, plus neurotoxins and haemolysins. Transaminase is not a venom constituent.",
+"k": "",
+"id": "p1-117"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 30-year healthcare worker accidentally sustains a needle-stick injury while treating a patient. The patient later confirmed to be positive for (HBsAg). The worker is not vaccinated against Hepatitis B. What is the most appropriate next step in management?",
+"o": {
+"A": "Administer Hepatitis B immunoglobulin and start Hepatitis B vaccination series",
+"B": "Give antiviral drugs such as interferon immediately",
+"C": "Observe the patient for symptoms and retest after 6 months",
+"D": "Provide hepatitis B vaccine without immunoglobulin",
+"E": "Reassurance to healthcare worker"
+},
+"a": "A",
+"e": "An unvaccinated person exposed to HBsAg positive blood needs HBIG (ideally within 24 hours, at most 7 days) for immediate passive protection plus a full vaccine course at a different site for lasting immunity.",
+"k": "Part of this question was cut off in the paper, so the missing words were filled in as closely as possible.",
+"id": "p1-118"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "An employee is exposed to continuous noise at 70 dB, while working in a call center. He develops sleep disturbance and irritability. Which is the best explanation?",
+"o": {
+"A": "Temporary threshold shift in hearing frequency",
+"B": "Extra-auditory effect involving autonomic nervous system",
+"C": "Permanent cochlear hair cell damage in the ear",
+"D": "Conductive hearing loss due to vibration",
+"E": "Stochastic auditory effect without threshold"
+},
+"a": "B",
+"e": "70 dB is too low to damage hearing, but noise has non-auditory effects such as annoyance, sleep disturbance, irritability and raised blood pressure through autonomic stimulation. Temporary threshold shift needs about 90 dB.",
+"k": "",
+"id": "p1-119"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A medical student suggests replacing an existing screening test with a new one that has higher sensitivity but slightly lower specificity. What would be the best justification?",
+"o": {
+"A": "Reduces the number of people who need treatment",
+"B": "Better for identifying more true positives early",
+"C": "It increases false positives but misses more true cases",
+"D": "The cost of testing will decrease",
+"E": "It will reduce disease prevalence"
+},
+"a": "B",
+"e": "Higher sensitivity means fewer false negatives, so more true cases are picked up early, which is the main aim of screening. The price is more false positives, which a confirmatory test can sort out.",
+"k": "",
+"id": "p1-120"
+}
+]
+}
+]
+}

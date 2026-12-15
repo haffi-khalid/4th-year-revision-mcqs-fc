@@ -1,0 +1,3402 @@
+{
+"title": "Com Med HBS",
+"intro": "The questions are in the same order as in the paper, 1 mark each. The answers were checked again for this site, so some differ from the ones marked on the paper. An exam note tells you when that happens.",
+"parts": [
+{
+"id": "p1",
+"t": "Paper 1",
+"m": 75,
+"d": [
+{
+"s": "Communicable and non-communicable diseases",
+"q": "In human body, HIV acts by;",
+"o": {
+"A": "Disturbing hormonal balance",
+"B": "Breaking down immune system",
+"C": "Paralyzing Sensory nerves",
+"D": "Causing thrombosis",
+"E": "Decreasing platelets"
+},
+"a": "B",
+"e": "HIV infects and destroys CD4 T helper lymphocytes, progressively breaking down cell-mediated immunity and leading to opportunistic infections and cancers.",
+"k": "",
+"id": "p1-1"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "HIV infection is a problem with many serious issues for mankind. The greatest threat of this infection is;",
+"o": {
+"A": "Still no vaccine has been discovered",
+"B": "Still no treatment is available",
+"C": "Once infected, remains infected for life",
+"D": "Opportunistic infections are common",
+"E": "No herd immunity for this infection"
+},
+"a": "C",
+"e": "HIV integrates into the host genome, so an infected person remains infected and potentially infectious for life; antiretroviral therapy controls but does not cure the infection.",
+"k": "",
+"id": "p1-2"
+},
+{
+"s": "Health systems and services",
+"q": "Geriatrics is considered to be very important issue in Preventive Medicine because of global increase in number of senior citizens. It is;",
+"o": {
+"A": "A Science Dealing with the problem and diseases of old age",
+"B": "A Knowledge of Combination of physical and psychological changes of old age",
+"C": "A process of progressive and generalized impairment of function of old people",
+"D": "A social work of helping old people to fulfill their requirements",
+"E": "A demographic study of causes of increasing old population"
+},
+"a": "A",
+"e": "Geriatrics (clinical gerontology) is the branch of medicine concerned with the problems, diseases and care of the aged. The study of physical and psychological changes incident to old age is gerontology, and progressive impairment of function is ageing itself.",
+"k": "The answer marked on this paper is B.",
+"id": "p1-3"
+},
+{
+"s": "Health systems and services",
+"q": "Substance abuse is a medical as well as a social problem. Drug abuser, during the period of his drug intake, passes through different stages to reach final stage of Physical Dependence. One of these phases is Psychological Dependence. Following are the characteristics of it except;",
+"o": {
+"A": "A psychological desire",
+"B": "Little or no tendency to increase the dose",
+"C": "Diminishing effects of same dose",
+"D": "No withdrawal syndrome",
+"E": "Effects the individual only"
+},
+"a": "C",
+"e": "Psychological dependence (habit) is a desire but not a craving, with little or no tendency to increase the dose, no withdrawal syndrome and harm mainly to the individual. Diminishing effect of the same dose is tolerance, a feature of addiction.",
+"k": "The answer marked on this paper is B.",
+"id": "p1-4"
+},
+{
+"s": "Health systems and services",
+"q": "A drug abused in which there is no physical dependence, no tolerance and no withdrawal symptoms is;",
+"o": {
+"A": "Amphetamines",
+"B": "Barbiturates",
+"C": "Caffeine",
+"D": "Cocaine",
+"E": "Cannabis"
+},
+"a": "C",
+"e": "Caffeine (coffee, tea) is the classic habit-forming drug: it causes only psychological, not physical, dependence and harms mainly the individual. Cannabis, cocaine, amphetamines and barbiturates are dependence-producing drugs.",
+"k": "",
+"id": "p1-5"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Pre- Placement Examination is a very important component for Occupational Health. Its purpose is to;",
+"o": {
+"A": "Keep a record of health of workers",
+"B": "Use its findings to notify",
+"C": "Place the right man in right job",
+"D": "Adjust the pay scales for workers",
+"E": "Increase Medical Allowance for him"
+},
+"a": "C",
+"e": "Pre-placement examination at the time of employment aims to put the right man in the right job, matching his health to the demands and hazards of the work. The baseline health record it gives is a secondary benefit.",
+"k": "",
+"id": "p1-6"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "HIV Infection occurs mostly between 20-44 years age group. Highest incidence in which age group occurs?",
+"o": {
+"A": "15-19 years age group",
+"B": "20-24 years age group",
+"C": "25-29 years age group",
+"D": "30- 35 years age group",
+"E": "35 years plus age group"
+},
+"a": "B",
+"e": "Most new HIV infections occur in young sexually active adults, with the highest incidence in the early twenties (20 to 24 years) as given in the standard teaching.",
+"k": "",
+"id": "p1-7"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Workers having healed or active tuberculosis of lungs should not opt occupation where mentioned hazard is present;",
+"o": {
+"A": "Lead",
+"B": "Dyes",
+"C": "Silica",
+"D": "Heat",
+"E": "sugar cane"
+},
+"a": "C",
+"e": "Silica exposure greatly increases the risk of tuberculosis and its reactivation (silicotuberculosis), so people with past or active TB should be kept away from silica dust at pre-placement examination.",
+"k": "",
+"id": "p1-8"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Under Mines Act, the number of Notifiable diseases is;",
+"o": {
+"A": "4",
+"B": "6",
+"C": "8",
+"D": "10",
+"E": "12"
+},
+"a": "C",
+"e": "Eight diseases are notified under the Mines Act (1952, with later notifications): silicosis, pneumoconiosis, manganese poisoning (nervous type), asbestosis, cancer of the lung, stomach or pleura and peritoneum, noise induced hearing loss, contact dermatitis from chemicals and paints, and disease due to radium or other radioactive substances.",
+"k": "The reference book does not cover this; the count of 8 is from the Indian Mines Act list given in Park, and older lists were shorter.",
+"id": "p1-9"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Replacement of a harmful material by a harmless one or of lesser toxicity is recommended for good health of workers. Given substitutions are important except;",
+"o": {
+"A": "White Phosphorus by Phosphorus sesquisulphide",
+"B": "Zinc or iron paints by Lead paints",
+"C": "Mercury salts by Silver salts",
+"D": "Benzene by Acetone",
+"E": "All substitutions are wrong"
+},
+"a": "B",
+"e": "Substitution means replacing the toxic agent with a safer one, for example lead paints are replaced by zinc or iron paints, not the reverse. White phosphorus was replaced by phosphorus sesquisulphide in match making, ending phossy jaw.",
+"k": "",
+"id": "p1-10"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "If a female worker becomes widow, leave with full payment, equal to the pay of the worker, is given to her, for a period of;",
+"o": {
+"A": "2 months",
+"B": "3 months",
+"C": "4 months",
+"D": "5 months",
+"E": "6 months"
+},
+"a": "C",
+"e": "Widows are granted paid iddat leave of about 4 months (130 days), the Islamic waiting period after a husband's death.",
+"k": "",
+"id": "p1-11"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Ergonomics means;",
+"o": {
+"A": "Fitting the job to the workers.",
+"B": "Adjusting the employer to the workers",
+"C": "Adjusting the manager to the workers",
+"D": "Adjusting the worker to the environment",
+"E": "Fitting the worker to the machines"
+},
+"a": "A",
+"e": "Ergonomics is defined as fitting the job to the worker: machines, tools and work methods are designed around human capabilities. Fitting the worker to the job is the aim of pre-placement examination instead.",
+"k": "",
+"id": "p1-12"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Size of respirable dust ranges between;",
+"o": {
+"A": "3 to 3.5 microns",
+"B": "3.5 to 4 microns",
+"C": "4  to 4.5 microns",
+"D": "4.5  to 5 microns",
+"E": "Less than 5 microns"
+},
+"a": "E",
+"e": "Respirable dust is the fraction below 5 microns that can penetrate to the alveoli; within this, 0.5 to 3 microns is most dangerous. Particles above 10 microns are filtered out in the nose and upper airways.",
+"k": "The answer marked on this paper is A.",
+"id": "p1-13"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Inhalation of cotton dust results in;",
+"o": {
+"A": "Asbestosis",
+"B": "Bagassosis",
+"C": "Byssinosis",
+"D": "Siderosis",
+"E": "Silicosis"
+},
+"a": "C",
+"e": "Byssinosis is caused by inhaling cotton fibre dust (also flax and hemp) in textile mills. Bagassosis is due to sugarcane dust and siderosis to iron.",
+"k": "",
+"id": "p1-14"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Snow storm appearance of lungs on x ray is seen in;",
+"o": {
+"A": "Bagassosis",
+"B": "Siderosis",
+"C": "Byssinosis",
+"D": "Anthracosis",
+"E": "Silicosis"
+},
+"a": "E",
+"e": "Silicosis produces dense nodular opacities throughout the lungs, mainly the upper zones, described as a snow storm appearance. Asbestosis gives a ground glass appearance in the lower two thirds.",
+"k": "",
+"id": "p1-15"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Which of the following is true for ergonomics?",
+"o": {
+"A": "Improving agriculture production",
+"B": "Improving environment of industries",
+"C": "Increasing salary of workers",
+"D": "Increasing output of the workers",
+"E": "Acquiring farmer's lung disease"
+},
+"a": "D",
+"e": "By fitting the job to the worker, ergonomics improves human efficiency, so output rises and accidents fall. It does not deal with pay or agriculture.",
+"k": "",
+"id": "p1-16"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "An industrial worker presented with pulmonary TB. On chest x-ray calcification and fibrosis were seen. The most likely industry he has worked in is;",
+"o": {
+"A": "Sand blasting",
+"B": "Poultry",
+"C": "Cotton",
+"D": "Agriculture",
+"E": "Sugar cane"
+},
+"a": "A",
+"e": "Sand blasting exposes workers to free silica, causing nodular fibrosis with egg-shell calcification and a strong tendency to tuberculosis. Cotton and sugar cane cause byssinosis and bagassosis, which do not predispose to TB.",
+"k": "",
+"id": "p1-17"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "World No Tobacco Day is celebrated each year on:",
+"o": {
+"A": "7th March",
+"B": "31st May",
+"C": "10th July",
+"D": "11th September",
+"E": "01st December"
+},
+"a": "B",
+"e": "World No Tobacco Day is observed every year on 31st May.",
+"k": "",
+"id": "p1-18"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Tobacco use is associated with all the following cancers except;",
+"o": {
+"A": "bladder",
+"B": "lungs",
+"C": "nasal septum",
+"D": "oral cavity",
+"E": "pharynx"
+},
+"a": "C",
+"e": "Tobacco causes cancers of the lung, oral cavity, pharynx, larynx, oesophagus, bladder and pancreas; the nasal septum is not a recognised site.",
+"k": "",
+"id": "p1-19"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 40 years old labourer presented in OPD of Fauji Foundation Hospital with cough for 2 months. He is a chain smoker. The commonest disease among smokers is;",
+"o": {
+"A": "Carcinoma of urinary bladder",
+"B": "Carcinoma of lung",
+"C": "Chronic bronchitis",
+"D": "Ischemic Heart Disease",
+"E": "Mouth ulcers"
+},
+"a": "C",
+"e": "Chronic bronchitis is the commonest smoking related illness, and a chronic cough fits it; lung cancer is the most feared but less common.",
+"k": "",
+"id": "p1-20"
+},
+{
+"s": "Health systems and services",
+"q": "Substance abuse is considered a nightmare globally. It needs Science-based services for treatment. The one most important basic principle to start treatment of an addict is;",
+"o": {
+"A": "Isolate him from society",
+"B": "Keep him under strict rules",
+"C": "Treat him like a patient",
+"D": "Strict imprisonment",
+"E": "Continue his working in job"
+},
+"a": "C",
+"e": "The first principle is that the addict is a sick person who needs medical and psychosocial care, not punishment; this wins cooperation. Abrupt withdrawal and isolation can be dangerous and drive him away.",
+"k": "",
+"id": "p1-21"
+},
+{
+"s": "Health systems and services",
+"q": "Substance abuse is a medical as well as a social problem. Drug abuser, during the period of his drug intake, passes through different stages to reach final stage of Physical Dependence. One of these phases is Psychological Dependence. Following are the characteristics of it except;",
+"o": {
+"A": "A psychological desire",
+"B": "Little or no tendency to increase the dose",
+"C": "Diminishing effects of same dose",
+"D": "No withdrawal syndrome",
+"E": "Effects the individual only"
+},
+"a": "C",
+"e": "Psychological dependence (habit) is a desire but not a craving, with little or no tendency to increase the dose, no withdrawal syndrome and harm mainly to the individual. Diminishing effect of the same dose is tolerance, a feature of addiction.",
+"k": "The answer marked on this paper is B.",
+"id": "p1-22"
+},
+{
+"s": "Health systems and services",
+"q": "The study of physical and psychological changes which are incident to old age;",
+"o": {
+"A": "Social gerontology",
+"B": "Clinical gerontology",
+"C": "Geriatric gerontology",
+"D": "Experimental gerontology",
+"E": "Psychiatric gerontology"
+},
+"a": "C",
+"e": "The study of physical and psychological changes incident to old age is gerontology, while its clinical part (care of the aged) is clinical gerontology or geriatrics.",
+"k": "Flawed question: the textbook term is simply gerontology, which is not offered; option C is kept as the intended answer.",
+"id": "p1-23"
+},
+{
+"s": "Reproductive and child health",
+"q": "A 30 years old primigravida from a distant village delivered a baby boy weighing 1.6 kg at term in THQ hospital. Her BP was 120/90 on admission. She used to smoke huqqa throughout her pregnancy. This fetal outcome can be related with:",
+"o": {
+"A": "Maternal age",
+"B": "First pregnancy",
+"C": "Hypertension",
+"D": "Smoking",
+"E": "Residence in remote area"
+},
+"a": "D",
+"e": "Tobacco smoking in pregnancy causes fetal growth restriction through nicotine-induced vasoconstriction and carbon monoxide hypoxia; a 1.6 kg term baby is small for date, and smoking is the dominant risk here.",
+"k": "",
+"id": "p1-24"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Deep well taps the water from;",
+"o": {
+"A": "Below the 1st impervious stratum",
+"B": "Above the 1st impervious stratum",
+"C": "More than 100 feet deep",
+"D": "Springs",
+"E": "Impounding reservoirs"
+},
+"a": "A",
+"e": "A deep well taps the water-bearing stratum below the first impervious layer, so its water is purer and its supply more constant. Shallow wells tap subsoil water above the first impervious layer. Depth in feet does not define a deep well.",
+"k": "",
+"id": "p1-25"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The vital layer is formed in;",
+"o": {
+"A": "Rapid sand filter",
+"B": "Slow sand filter",
+"C": "Berk field filter",
+"D": "Pasteure Chamberland filter",
+"E": "Katadyn filter"
+},
+"a": "B",
+"e": "The vital layer (Schmutzdecke, zoogleal or biological layer) forms on the sand bed of the slow sand filter within a few days; this is called ripening of the filter.",
+"k": "",
+"id": "p1-26"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "All the following are examples of Ground water except;",
+"o": {
+"A": "Rivers",
+"B": "Aquifers",
+"C": "Wells",
+"D": "Springs",
+"E": "Streams"
+},
+"a": "A",
+"e": "Ground water is rain water that has percolated into the ground and is tapped by wells and springs from aquifers. Rivers are surface water.",
+"k": "Flawed question: streams (E) are also surface water, so A and E are both correct; rivers (A) is the expected answer.",
+"id": "p1-27"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Which one of the following is not a water borne disease;",
+"o": {
+"A": "Poliomyelitis",
+"B": "Amoebiasis",
+"C": "Giardiasis",
+"D": "Ascariasis",
+"E": "Hepatitis B"
+},
+"a": "E",
+"e": "Hepatitis B is a blood-borne and sexually transmitted infection. Polio, amoebiasis, giardiasis and ascariasis spread by the faeco-oral route through contaminated water and food.",
+"k": "",
+"id": "p1-28"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Out of the below mentioned diseases the Snail borne parasitic disease is;",
+"o": {
+"A": "Hydatid disease",
+"B": "Thread worm",
+"C": "Fish tape worm",
+"D": "Hook worm",
+"E": "Schistosomiasis"
+},
+"a": "E",
+"e": "Schistosome eggs hatch in fresh water and develop in freshwater snails, which release cercariae that penetrate human skin. Hydatid disease comes from dogs, fish tapeworm uses cyclops and fish, and threadworm and hookworm need no intermediate host.",
+"k": "",
+"id": "p1-29"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Action of slow sand filter depends upon;",
+"o": {
+"A": "Size of the sand particles",
+"B": "Sand compactness",
+"C": "Superficial layer",
+"D": "Zoogleal layer",
+"E": "Water head"
+},
+"a": "D",
+"e": "The zoogleal (vital) layer is the heart of the slow sand filter: it removes organic matter, holds back bacteria and oxidises ammoniacal nitrogen to nitrates. This is why it is called a biological filter.",
+"k": "",
+"id": "p1-30"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "One of the cause of temporary hardness of Water is presence of;",
+"o": {
+"A": "Calcium sulphate",
+"B": "Calcium chloride",
+"C": "Magnesium chloride",
+"D": "Magnesium bicarbonate",
+"E": "Magnesium sulphate"
+},
+"a": "D",
+"e": "Temporary hardness is due to calcium and magnesium bicarbonates and is removed by boiling or Clark's lime method. Sulphates and chlorides of calcium and magnesium cause permanent hardness.",
+"k": "",
+"id": "p1-31"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Permanent hardness of water is due to all except;",
+"o": {
+"A": "Magnesium sulphate",
+"B": "Calcium chloride",
+"C": "Magnesium chloride",
+"D": "Calcium bicarbonate",
+"E": "Calcium sulphate"
+},
+"a": "D",
+"e": "Calcium bicarbonate causes temporary hardness, removed by boiling. Sulphates and chlorides of calcium and magnesium cause permanent hardness, removed by sodium carbonate or the base exchange (permutit) process.",
+"k": "",
+"id": "p1-32"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Break point in Chlorination process means;",
+"o": {
+"A": "Start of chlorination process",
+"B": "End of Chlorination process",
+"C": "When free residual Chlorine begins to appear",
+"D": "Partial saturation of water with Chlorine",
+"E": "Super Chlorination"
+},
+"a": "C",
+"e": "Break point is reached when the chlorine demand of the water is met (ammonia and chloramines destroyed); any chlorine added beyond it appears as free residual chlorine.",
+"k": "",
+"id": "p1-33"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Most effective & cheapest method of disinfecting wells is;",
+"o": {
+"A": "Addition of Bleaching powder",
+"B": "Potassium permanganate",
+"C": "Iodine",
+"D": "Chlorine gas solution",
+"E": "UV light"
+},
+"a": "A",
+"e": "Bleaching powder (about 33% available chlorine) is cheap, easily available and effective for well disinfection. Potassium permanganate is a poor disinfectant and no longer recommended.",
+"k": "",
+"id": "p1-34"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Biochemical Oxygen demand is the amount of Oxygen utilized by;",
+"o": {
+"A": "Organic matter",
+"B": "Aerobic bacteria in the sewage",
+"C": "Chemical pollutants in waters",
+"D": "Pathogenic bacteria",
+"E": "Aquatic life"
+},
+"a": "B",
+"e": "BOD is the oxygen absorbed by a sewage sample over 5 days at 20 C for aerobic breakdown of organic matter by living organisms (aerobic bacteria). It measures the strength of sewage; chemical oxygen demand measures chemically oxidisable matter.",
+"k": "",
+"id": "p1-35"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Solid excreta which settle down in the tanks is called:",
+"o": {
+"A": "Sullage",
+"B": "Sludge",
+"C": "Sewage",
+"D": "Sewer",
+"E": "Garbage"
+},
+"a": "B",
+"e": "Sludge is the solid matter that settles at the bottom of a septic tank or sedimentation tank, where it is digested anaerobically. Scum is the floating layer.",
+"k": "",
+"id": "p1-36"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Waste water containing solid and liquid excreta is;",
+"o": {
+"A": "Refuse",
+"B": "Garbage",
+"C": "Sullage",
+"D": "Sewage",
+"E": "Sludge"
+},
+"a": "D",
+"e": "Sewage is waste water containing human excreta (faeces and urine) together with sullage. Sullage is waste water from kitchens and bathrooms without excreta, and sludge is the solids settled during treatment.",
+"k": "",
+"id": "p1-37"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Toxic Hospital refuse is best disposed off by;",
+"o": {
+"A": "Composting",
+"B": "Dumping",
+"C": "Incineration",
+"D": "Burial",
+"E": "Sanitary Landfill"
+},
+"a": "C",
+"e": "Incineration is the best method for toxic and infectious hospital refuse: high temperature destroys pathogens and greatly reduces the volume. Dumping, burial, composting and landfill can contaminate soil and water.",
+"k": "",
+"id": "p1-38"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Bio chemical Oxygen Demand (BOD) is a standard test which is an indicator of organic content of the sewage. It is the amount of oxygen utilized by;",
+"o": {
+"A": "Aerobic bacteria in sewage",
+"B": "Aquatic life in sewage",
+"C": "Chemical pollutants in sewage",
+"D": "Inorganic matter in sewage",
+"E": "Pathogenic bacteria in sewage"
+},
+"a": "A",
+"e": "BOD is the oxygen absorbed by a sewage sample over 5 days at 20 C for aerobic breakdown of organic matter by living organisms (aerobic bacteria). It measures the strength of sewage; chemical oxygen demand measures chemically oxidisable matter.",
+"k": "",
+"id": "p1-39"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "All are characteristics of a good incinerator except;",
+"o": {
+"A": "Burning should be less than 90%",
+"B": "It should be double chambered",
+"C": "It should have preferably wet filters",
+"D": "The emission must be free of health hazards",
+"E": "Temperature must be 300 to 400 degree Celsius"
+},
+"a": "A",
+"e": "A good incinerator burns waste almost completely, so combustion below 90% is not acceptable. It is preferably double chambered (pyrolytic) with wet filters, and its emissions must be safe.",
+"k": "Flawed question: option E is also incorrect, since incinerators work at about 800 to 1200 degrees Celsius; A is the expected answer.",
+"id": "p1-40"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Excess of nitrates in drinking water in children can lead to;",
+"o": {
+"A": "Nephrotoxicity",
+"B": "Hypothyroidism",
+"C": "Methaemoglobinemia",
+"D": "Encephalopathy",
+"E": "CA Cervix"
+},
+"a": "C",
+"e": "Nitrate is converted to nitrite in the infant gut, which oxidises haemoglobin to methaemoglobin (blue baby syndrome). The WHO guideline value for nitrate in drinking water is 50 mg/L.",
+"k": "",
+"id": "p1-41"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The acceptable standard for number of persons per room of a house unit is;",
+"o": {
+"A": "One",
+"B": "Two",
+"C": "Three",
+"D": "Four",
+"E": "Six"
+},
+"a": "B",
+"e": "Housing standards allow two persons per room (one room for 2, two rooms for 3, three rooms for 5 persons); more than this is overcrowding.",
+"k": "",
+"id": "p1-42"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The acceptable standard for floor space per person in a house is;",
+"o": {
+"A": "30 to 50 Sq. Ft",
+"B": "50 to 70 Sq. Ft",
+"C": "70 to 90 Sq. Ft",
+"D": "90 to 110 Sq. Ft",
+"E": "110 to 130 Sq. Ft"
+},
+"a": "B",
+"e": "The minimum floor area for one person is about 50 sq ft (Excel gives 50-100 sq ft per person), and 120 sq ft for two persons. Less than 50 sq ft per person is overcrowding.",
+"k": "Debatable: Excel gives 50 to 100 sq ft per person, and Park's overcrowding table counts 70 to 90 sq ft as one person. Option B (the minimum standard) is the expected answer.",
+"id": "p1-43"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "\"Set back\" in a house is;",
+"o": {
+"A": "A place that is damp with lots of moisture",
+"B": "A space between floor and roof",
+"C": "An area for dumping of waste material",
+"D": "An open space all around the house",
+"E": "A place to keep the animals"
+},
+"a": "D",
+"e": "Set back is the open space left all around the house for light and ventilation; about one third of the plot may be built in rural areas and two thirds in urban areas.",
+"k": "",
+"id": "p1-44"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The area of a normal distribution curve is taken as;",
+"o": {
+"A": "One",
+"B": "Two",
+"C": "Five",
+"D": "Ten",
+"E": "Fifty"
+},
+"a": "A",
+"e": "The total area under the normal curve represents the total probability (100% of observations), which is taken as 1.",
+"k": "",
+"id": "p1-45"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Normal distribution curve is determined by;",
+"o": {
+"A": "Mean and sample size",
+"B": "Mean and standard deviation",
+"C": "Mean and variance",
+"D": "Sample size and standard deviation",
+"E": "Median and standard deviation"
+},
+"a": "B",
+"e": "A normal curve is fully defined by two parameters: the mean (its centre) and the standard deviation (its spread).",
+"k": "Mean and variance (C) carries the same information, since the standard deviation is the square root of the variance; mean and standard deviation is the textbook wording.",
+"id": "p1-46"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "All are parametric tests except;",
+"o": {
+"A": "ANOVA",
+"B": "Fisher's exact test",
+"C": "Wilcoxon rank test",
+"D": "t-test",
+"E": "z-test"
+},
+"a": "C",
+"e": "Parametric tests (t-test, z-test, ANOVA, Pearson's correlation) assume normally distributed numerical data; the Wilcoxon rank test uses ranks and is non-parametric.",
+"k": "Flawed question: Fisher's exact test (B) is also non-parametric; the Wilcoxon rank test is the expected answer.",
+"id": "p1-47"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "For chi-square test, in a 3x5 contingency table, the degree of freedom equals;",
+"o": {
+"A": "One",
+"B": "Three",
+"C": "Five",
+"D": "Eight",
+"E": "Ten"
+},
+"a": "D",
+"e": "Degrees of freedom = (rows - 1) x (columns - 1) = (3 - 1) x (5 - 1) = 2 x 4 = 8.",
+"k": "",
+"id": "p1-48"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a normal distribution curve;",
+"o": {
+"A": "Mean < Median > Mode",
+"B": "Mean > Median > Mode",
+"C": "Mean < Median < Mode",
+"D": "Mean = Median < Mode",
+"E": "Mean = Median = Mode"
+},
+"a": "E",
+"e": "The normal curve is bell-shaped and perfectly symmetrical, so its mean, median and mode coincide at the centre. Inequality between them means a skewed distribution.",
+"k": "",
+"id": "p1-49"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The immediate surroundings of residential building are often referred to as the;",
+"o": {
+"A": "Human settlement",
+"B": "Residential environment",
+"C": "Set Back",
+"D": "Privy",
+"E": "Micro-district"
+},
+"a": "C",
+"e": "Set back is the open space immediately surrounding the house, kept for light and ventilation. Residential environment is the wider WHO term for the house together with its surroundings and community services.",
+"k": "Ambiguous wording: residential environment (B) also includes the surroundings; set back (C) is the specific term for the open space around the building.",
+"id": "p1-50"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Minimum rural housing standards include all of the following except;",
+"o": {
+"A": "Two living rooms",
+"B": "Sanitary latrine",
+"C": "Separate kitchen with paved sink",
+"D": "Sanitary well within quarter mile from house",
+"E": "Window area thirty percent of floor area"
+},
+"a": "E",
+"e": "Rural housing standards include at least two living rooms, a separate kitchen with a paved sink, a sanitary latrine and a sanitary well within a quarter mile. Window area is required to be about one fifth (20%) of floor area, not 30%.",
+"k": "",
+"id": "p1-51"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which of the following immunity is obtained during a lifetime?",
+"o": {
+"A": "Acquired immunity",
+"B": "Active immunity",
+"C": "Birth immunity",
+"D": "Passive immunity",
+"E": "None of above"
+},
+"a": "A",
+"e": "Acquired immunity is gained after birth during life, either actively (infection, vaccination) or passively (antibodies). Innate immunity is present from birth.",
+"k": "",
+"id": "p1-52"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "How many types of antibodies are there?",
+"o": {
+"A": "Five",
+"B": "Four",
+"C": "Three",
+"D": "Two",
+"E": "Six"
+},
+"a": "A",
+"e": "There are five classes: IgG, IgA, IgM, IgD and IgE.",
+"k": "",
+"id": "p1-53"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A live microbe with reduced virulence that is used for vaccination is considered;",
+"o": {
+"A": "A Toxoid",
+"B": "Dormant",
+"C": "Virulent",
+"D": "Attenuated",
+"E": "Denatured"
+},
+"a": "D",
+"e": "Attenuated organisms are alive and can multiply but have lost their virulence while keeping antigenicity, as in BCG, OPV and measles vaccine.",
+"k": "",
+"id": "p1-54"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which of following does not protect body surfaces?",
+"o": {
+"A": "Skin",
+"B": "Mucus",
+"C": "Gastric acid",
+"D": "Salivary amylase",
+"E": "Gut microflora"
+},
+"a": "D",
+"e": "Skin, mucus, gastric acid and normal gut flora are non-specific surface defences. Salivary amylase is a digestive enzyme with no protective barrier role.",
+"k": "",
+"id": "p1-55"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Blackwater fever is a special manifestation of malaria caused by;",
+"o": {
+"A": "P. falciparum",
+"B": "P. malariae",
+"C": "P. ovale",
+"D": "P. vivax",
+"E": "P. knowlesi"
+},
+"a": "A",
+"e": "Blackwater fever is massive intravascular haemolysis with haemoglobinuria, a severe complication of P. falciparum malaria, often linked to quinine use.",
+"k": "",
+"id": "p1-56"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Regarding malaria all are true except;",
+"o": {
+"A": "Caused by P. falciparum, P. Ovale, P. Malariae, p. Vivax",
+"B": "Transmitted by the bite of male anopheline mosquito",
+"C": "P. Ovale is now resistant to chloroquine",
+"D": "Quinine is the drug of choice",
+"E": "Thick and thin films are required to diagnose"
+},
+"a": "B",
+"e": "Only the female Anopheles mosquito takes blood meals and transmits malaria; male mosquitoes feed on plant juices.",
+"k": "Flawed question: C and D are also inaccurate (chloroquine resistance is a problem of P. falciparum, and artemisinin combination therapy, not quinine, is first line for it). B is the clearly false statement expected.",
+"id": "p1-57"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "All of the following are immunoglobulins except;",
+"o": {
+"A": "IgA",
+"B": "IgB",
+"C": "IgG",
+"D": "IgE",
+"E": "IgM"
+},
+"a": "B",
+"e": "The five immunoglobulins are IgG, IgA, IgM, IgD and IgE. There is no IgB.",
+"k": "",
+"id": "p1-58"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Primary response elicits the antibody of type;",
+"o": {
+"A": "IgA",
+"B": "IgD",
+"C": "IgE",
+"D": "IgG",
+"E": "IgM"
+},
+"a": "E",
+"e": "IgM is the first antibody produced in a primary response; IgG dominates the secondary (booster) response.",
+"k": "",
+"id": "p1-59"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Exotoxins that are detoxicated in such a way that their toxicity is destroyed and antigenicity is retained are called",
+"o": {
+"A": "Anti-sera",
+"B": "Immunoglobulins",
+"C": "Killed vaccines",
+"D": "Live vaccines",
+"E": "Toxoids"
+},
+"a": "E",
+"e": "Toxoids are exotoxins treated with formalin so they are non-toxic but still antigenic, for example diphtheria and tetanus toxoids.",
+"k": "",
+"id": "p1-60"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Passive immunity can be provided through all except;",
+"o": {
+"A": "Antisera",
+"B": "Immunoglobulins",
+"C": "In result of infection",
+"D": "Mother's milk",
+"E": "Vertically through mothers to new born babies"
+},
+"a": "C",
+"e": "Infection makes the host produce antibodies, which is active immunity. Antisera, immunoglobulins, breast milk IgA and transplacental IgG are all passive.",
+"k": "",
+"id": "p1-61"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "All are live attenuated vaccines except;",
+"o": {
+"A": "BCG vaccine",
+"B": "Cholera vaccine",
+"C": "Measles vaccine",
+"D": "Oral polio vaccine",
+"E": "Yellow fever vaccine"
+},
+"a": "B",
+"e": "The standard cholera vaccines (injectable and the WHO-prequalified oral whole-cell vaccines) are killed. BCG, measles, OPV and yellow fever 17D are live.",
+"k": "",
+"id": "p1-62"
+},
+{
+"s": "Health systems and services",
+"q": "All are true about BHU except;",
+"o": {
+"A": "It is a basic health unit",
+"B": "It caters to 5000 to 10000 population",
+"C": "It can only provide outdoor treatment",
+"D": "One medical officer is posted in BHU",
+"E": "Patient is referred to RHC on a vehicle"
+},
+"a": "E",
+"e": "A BHU has one medical officer, serves 5,000 to 10,000 people and has no admission facility, but it has no ambulance of its own; ambulances are available from the RHC upwards.",
+"k": "The answer marked on this paper is B. Loosely worded: option E means that the BHU sends patients to the RHC in its own vehicle, which it does not have. The other statements match the textbook.",
+"id": "p1-63"
+},
+{
+"s": "Health systems and services",
+"q": "All are true about RHC except;",
+"o": {
+"A": "It caters 25,000 to 100,000 population",
+"B": "It has four medical officers and a dental surgeon",
+"C": "It is rural health center",
+"D": "05 to 10 BHUs are attached with an RHC",
+"E": "20 to 25 beds are available in an RHC"
+},
+"a": "B",
+"e": "An RHC serves 50,000-100,000 people, is linked to 5-10 BHUs and has 20-25 beds; its doctors are a senior MO, an MO and a woman MO (three, not four) plus a dentist.",
+"k": "The textbook population for an RHC is 50,000 to 100,000, so option A is not exact either; the number of doctors in B is the expected false statement.",
+"id": "p1-64"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Ozone layer depletion is due to?",
+"o": {
+"A": "Air conditioners",
+"B": "Aerosol spray",
+"C": "Chlorofluorocarbon",
+"D": "Refrigerator",
+"E": "O2"
+},
+"a": "C",
+"e": "Chlorofluorocarbons release chlorine in the stratosphere, which destroys ozone; the ozone layer normally filters harmful ultraviolet radiation.",
+"k": "",
+"id": "p1-65"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Air Pressure can be measured by?",
+"o": {
+"A": "Barometer",
+"B": "Capnometer",
+"C": "Konometer",
+"D": "Nanometer",
+"E": "Thermometer"
+},
+"a": "A",
+"e": "Atmospheric pressure is measured with a barometer (Fortin's mercury or aneroid). A konimeter measures dust in air and a capnometer measures carbon dioxide.",
+"k": "",
+"id": "p1-66"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "At sea level of earth surface the air pressure is?",
+"o": {
+"A": "260 mmHg",
+"B": "460 mmHg",
+"C": "660 mmHg",
+"D": "760 mmHg",
+"E": "700 mmHg"
+},
+"a": "D",
+"e": "Normal atmospheric pressure at sea level is 760 mmHg (1 atmosphere); it falls with altitude.",
+"k": "",
+"id": "p1-67"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "At high attitude which physiological changes occur?",
+"o": {
+"A": "Hemodilution",
+"B": "Hyperthermia",
+"C": "Hemoconcentration",
+"D": "Prickly heat",
+"E": "Acute mountain sickness"
+},
+"a": "C",
+"e": "Low oxygen pressure at altitude causes fluid loss and stimulates erythropoietin, raising haematocrit (haemoconcentration and polycythaemia). Acute mountain sickness is a disease, not a physiological adaptation.",
+"k": "",
+"id": "p1-68"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "First treatment for heat stroke is;",
+"o": {
+"A": "Give Paracetamol",
+"B": "Cooling body in ice bath",
+"C": "Give blood transfusions",
+"D": "Give antibiotics",
+"E": "Give fluids"
+},
+"a": "B",
+"e": "Heat stroke is an emergency of failed heat regulation; the patient must be cooled rapidly in an ice-water bath until rectal temperature falls below about 103 degree F. Antipyretics do not work because the hypothalamic set point is not raised.",
+"k": "",
+"id": "p1-69"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The maximum limit of loudness that human ear can tolerate without substantial damage is?",
+"o": {
+"A": "60 to 65 decibel",
+"B": "70 to 75 decibel",
+"C": "80 to 85 decibel",
+"D": "90 to 95 decibel",
+"E": "100 to105 decibel"
+},
+"a": "C",
+"e": "About 85 dB is well tolerated by most people; auditory fatigue appears around 90 dB and permanent hearing loss with repeated exposure around 100 dB.",
+"k": "",
+"id": "p1-70"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The average range of sound frequency that human ear can hear?",
+"o": {
+"A": "10 to 10,000 Hertz",
+"B": "20 to 20,000 Hertz",
+"C": "30 to 30,000 Hertz",
+"D": "40 to 40,000 Hertz",
+"E": "50 to 50,000 Hertz"
+},
+"a": "B",
+"e": "The human ear hears 20-20,000 Hz; below 20 Hz is infrasound and above 20,000 Hz is ultrasound. The range narrows with age.",
+"k": "",
+"id": "p1-71"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "At which level of noise mechanical damage occur?",
+"o": {
+"A": "110 decibel",
+"B": "120 decibel",
+"C": "130 decibel",
+"D": "140 decibel",
+"E": "150 decibel"
+},
+"a": "D",
+"e": "140 dB is the threshold of pain, at which mechanical damage to the ear begins; noise above 160 dB may rupture the tympanic membrane.",
+"k": "",
+"id": "p1-72"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "King cobra produces which type of venom?",
+"o": {
+"A": "Endotoxin",
+"B": "Exotoxin",
+"C": "Hemotoxic",
+"D": "Pericardiotoxin",
+"E": "Neurotoxin"
+},
+"a": "E",
+"e": "Cobras and kraits (elapids) produce neurotoxic venom causing ptosis and respiratory paralysis; vipers produce haemotoxic venom.",
+"k": "",
+"id": "p1-73"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Insects that cause Leishmaniasis are;",
+"o": {
+"A": "House fly",
+"B": "Sand fly",
+"C": "Mosquito",
+"D": "Plague",
+"E": "Tick"
+},
+"a": "B",
+"e": "Leishmaniasis (kala-azar and oriental sore) is transmitted by the bite of the female Phlebotomus sandfly. Blackflies transmit onchocerciasis and tsetse flies sleeping sickness.",
+"k": "",
+"id": "p1-74"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "How many types of Leishmaniasis is?",
+"o": {
+"A": "One",
+"B": "Two",
+"C": "Three",
+"D": "Four",
+"E": "Five"
+},
+"a": "C",
+"e": "The three main forms are visceral (kala-azar), cutaneous (oriental sore) and mucocutaneous leishmaniasis.",
+"k": "",
+"id": "p1-75"
+}
+]
+},
+{
+"id": "p2",
+"t": "2nd Term Paper, 05 Sept 2022",
+"m": 75,
+"d": [
+{
+"s": "Concepts and epidemiology",
+"q": "High prevalence of diarrhoea among children under 5 Years was reported. A team was sent for epidemiological studies. After initial collection of data, doctor advised community to drink water after boiling. Before leaving the village, final data was collected to complete the report. What type of study was this?",
+"o": {
+"A": "Case control study",
+"B": "Case serial studies",
+"C": "Cohort classic study",
+"D": "Descriptive study",
+"E": "Interventional study"
+},
+"a": "E",
+"e": "The team introduced an intervention (boiling drinking water) and then collected data again to see its effect, which makes it an interventional (experimental, community trial) study.",
+"k": "",
+"id": "p2-1"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A study planned in a way that the participant, the investigator and the person analysing the data are not aware of group allocation (control or study) is called:",
+"o": {
+"A": "Double blinding",
+"B": "Single blinding",
+"C": "Triple blinding",
+"D": "All of above",
+"E": "None of above"
+},
+"a": "C",
+"e": "Single blinding hides allocation from participants, double blinding also from the investigator, and triple blinding also from the person analysing the data.",
+"k": "",
+"id": "p2-2"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Combined effect of immigration and emigration is:",
+"o": {
+"A": "Gross migration",
+"B": "Net migration",
+"C": "Population dynamics",
+"D": "Urbanization",
+"E": "Demographic transition"
+},
+"a": "B",
+"e": "Net migration = in-migration minus out-migration, the overall effect of people moving in and out; gross migration is their sum and measures turnover only.",
+"k": "",
+"id": "p2-3"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Natural Increase in Population is:",
+"o": {
+"A": "Births minus Deaths",
+"B": "In Migrations minus out Migrations",
+"C": "Birth plus in migration",
+"D": "Total population plus birth plus in migration",
+"E": "[In migrations + Births] - [Out migration + Deaths]"
+},
+"a": "A",
+"e": "Natural increase is births minus deaths only. Adding net migration (in-migration minus out-migration), as in option E, gives total population growth.",
+"k": "",
+"id": "p2-4"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Recent demographic statistics of Pakistan show an overall decline in birth and death rates but the birth rate is still higher than the death Rate. Keeping in view the stages of demographic transition, Pakistan is in stage of:",
+"o": {
+"A": "High stationary",
+"B": "Early expanding",
+"C": "Late expanding",
+"D": "Low stationary",
+"E": "Decline phase"
+},
+"a": "C",
+"e": "Both rates falling with births still above deaths defines stage 3, late expanding, which Pakistan has entered.",
+"k": "",
+"id": "p2-5"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Type of presenting Data in a Demographic pyramid is;",
+"o": {
+"A": "Bar chart",
+"B": "Histogram",
+"C": "Pictogram",
+"D": "Pie chart",
+"E": "Venn diagram"
+},
+"a": "B",
+"e": "Age is continuous grouped data, so the pyramid is a pair of back-to-back histograms with age class intervals on the vertical axis and population on the horizontal axis.",
+"k": "",
+"id": "p2-6"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Population of an area X in 2019 is 18,00,000 and annual growth rate is 2%. With this growth rate the population of this area will become double in about:",
+"o": {
+"A": "70 years",
+"B": "35 years",
+"C": "23 years",
+"D": "17 years",
+"E": "14 years"
+},
+"a": "B",
+"e": "Doubling time = 70 / growth rate = 70 / 2 = 35 years; the starting population size does not matter.",
+"k": "",
+"id": "p2-7"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Denominator for infant mortality rate is:",
+"o": {
+"A": "Mid-year population of that year",
+"B": "Number of live births in that year",
+"C": "Number of total births in that year",
+"D": "Number of neonates born in that year",
+"E": "Number of still births in that year"
+},
+"a": "B",
+"e": "IMR uses live births in the same year as denominator; live births plus stillbirths is the denominator for perinatal mortality.",
+"k": "",
+"id": "p2-8"
+},
+{
+"s": "Reproductive and child health",
+"q": "A 16 weeks pregnant lady from a remote area of Punjab comes to the Obstetric OPD for the first antenatal visit. As it is not possible for her to come monthly for antenatal visits, the doctor should advise her to come for the next visit at:",
+"o": {
+"A": "18th week",
+"B": "20th week",
+"C": "24th week",
+"D": "32nd week",
+"E": "38th week"
+},
+"a": "C",
+"e": "In the minimum 4-visit schedule, the second visit is at 24 weeks, followed by 32-34 weeks and 36 weeks.",
+"k": "",
+"id": "p2-9"
+},
+{
+"s": "Reproductive and child health",
+"q": "A woman delivered a dead baby at 30 weeks of gestation. This mortality will be categorized as:",
+"o": {
+"A": "Early neonatal",
+"B": "Late neonatal",
+"C": "Post neonatal",
+"D": "Infant",
+"E": "Perinatal"
+},
+"a": "E",
+"e": "A fetal death after 28 weeks is a stillbirth (late fetal death), and perinatal mortality includes late fetal deaths plus early neonatal deaths (first 7 days). Neonatal and infant deaths apply only to live-born babies.",
+"k": "",
+"id": "p2-10"
+},
+{
+"s": "Reproductive and child health",
+"q": "Low birth weight baby is one who has weight less than -------- at birth.",
+"o": {
+"A": "1.5 kg",
+"B": "2.5 kg",
+"C": "3.5 kg",
+"D": "4.5 kg",
+"E": "1 kg."
+},
+"a": "B",
+"e": "WHO defines low birth weight as less than 2500 g regardless of gestational age; very low birth weight is under 1500 g and extremely low under 1000 g.",
+"k": "",
+"id": "p2-11"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Denominator of Maternal Mortality Ratio is:",
+"o": {
+"A": "Total number of pregnant women in the same year",
+"B": "Total number of deliveries in same year",
+"C": "Total number of live births in same year",
+"D": "Total number of live births weighing over 1000 grams at birth",
+"E": "Total number of live births and still births."
+},
+"a": "C",
+"e": "Maternal mortality ratio = maternal deaths / total live births in the same year x 100,000. Live births are used because the total number of pregnancies is not reliably recorded.",
+"k": "",
+"id": "p2-12"
+},
+{
+"s": "Reproductive and child health",
+"q": "Maternal risk factor which does not result in LBW babies:",
+"o": {
+"A": "Malnutrition",
+"B": "Obesity",
+"C": "Infections",
+"D": "Unregulated fertility",
+"E": "Anaemia"
+},
+"a": "B",
+"e": "Maternal obesity, especially with gestational diabetes, tends to produce large babies (macrosomia), whereas malnutrition, infections, closely spaced pregnancies and anaemia all cause LBW.",
+"k": "",
+"id": "p2-13"
+},
+{
+"s": "Health systems and services",
+"q": "Assessment of achievement of stated objectives of a programme is called;",
+"o": {
+"A": "Monitoring",
+"B": "Evaluation",
+"C": "Management",
+"D": "Analysis",
+"E": "Implementation"
+},
+"a": "B",
+"e": "Evaluation measures the extent to which objectives have been achieved. Monitoring is the day-to-day follow up of activities to ensure they proceed as planned.",
+"k": "",
+"id": "p2-14"
+},
+{
+"s": "Health systems and services",
+"q": "The president of an NGO has given all the responsibilities for decision making and problem solving to his subordinates heading the individual projects of the NGO. This leadership style is termed as:",
+"o": {
+"A": "Coaching",
+"B": "Supportive",
+"C": "Delegating",
+"D": "Directing",
+"E": "Authoritative"
+},
+"a": "C",
+"e": "In the delegating style (situational leadership) the leader hands over decisions and problem solving to competent, committed subordinates. Directing gives close supervision, and coaching and supporting are intermediate styles.",
+"k": "",
+"id": "p2-15"
+},
+{
+"s": "Health systems and services",
+"q": "Principles of Health Education include all except",
+"o": {
+"A": "Interest",
+"B": "Motivation",
+"C": "Good human relationship",
+"D": "Order",
+"E": "Reinforcement"
+},
+"a": "D",
+"e": "Recognised principles include credibility, interest (felt needs), participation, motivation, comprehension, reinforcement, learning by doing, known to unknown, setting an example, good human relationship, feedback and leaders. Order is not one of them.",
+"k": "",
+"id": "p2-16"
+},
+{
+"s": "Health systems and services",
+"q": "Regulatory approach in Health promotion means:",
+"o": {
+"A": "Regular booster doses of knowledge",
+"B": "Regular visit to families for health education",
+"C": "Implementation through legal way",
+"D": "Regular community feedback on outcome",
+"E": "Visits of community members for guidance"
+},
+"a": "C",
+"e": "The regulatory approach protects health by legislation and its enforcement, for example laws on smoking, food adulteration or compulsory masks. It is distinct from the service, health education and primary health care approaches.",
+"k": "The answer marked on this paper is B.",
+"id": "p2-17"
+},
+{
+"s": "Health systems and services",
+"q": "In a Rural set up, to promote use of ORS in children having diarrhoea, the best method of communication is;",
+"o": {
+"A": "Symposium",
+"B": "Lectures",
+"C": "Role Playing",
+"D": "workshops",
+"E": "Seminars"
+},
+"a": "C",
+"e": "Preparing and giving ORS is a skill, and for rural, often illiterate mothers a skill is best taught by role playing, which shows the situation and lets them practise it. Lectures, seminars and symposia suit educated audiences.",
+"k": "",
+"id": "p2-18"
+},
+{
+"s": "Health systems and services",
+"q": "Didactic method of communication includes",
+"o": {
+"A": "Lectures",
+"B": "Seminars",
+"C": "Workshops",
+"D": "Group Discussions",
+"E": "Sociodrama"
+},
+"a": "A",
+"e": "Didactic communication is one-way, from sender to audience, as in a lecture: knowledge is imposed, there is little audience participation and no feedback. The other options all involve audience participation.",
+"k": "",
+"id": "p2-19"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "300 Syrian refugees had arrived in Canada and been granted permanent resident status by September, 2015. This addition to the total population of Canada can be termed as:",
+"o": {
+"A": "Net-migration",
+"B": "Emigration",
+"C": "In-migration",
+"D": "Outmigration",
+"E": "Urbanization"
+},
+"a": "C",
+"e": "People moving into an area for permanent residence are in-migrants (immigrants); emigration and out-migration describe people leaving.",
+"k": "",
+"id": "p2-20"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "We know that proteins are body-building foods and new tissues cannot be synthesized unless all essential amino acids are present in our daily diet. A poor man who cannot afford to eat animal proteins and is constantly using pulses in his daily diet may suffer from deficiency of;",
+"o": {
+"A": "Arginine",
+"B": "Proline",
+"C": "Glycine",
+"D": "Methionine",
+"E": "Threonine"
+},
+"a": "D",
+"e": "Pulses are deficient in methionine (and cystine), while cereals are deficient in lysine; eating cereals and pulses together makes good this deficit (mutual supplementation).",
+"k": "",
+"id": "p2-21"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Ahmed Ali 18 years of age a student of FSc living in a rural area came to the Medical officer of a Basic Health Unit with complaint of Anorexia, weight loss and chronic constipation for consultation and treatment. Which of the below mentioned macronutrient would the Medical officer advise him to use to overcome the problem of constipation.",
+"o": {
+"A": "Protein",
+"B": "Mineral",
+"C": "Vitamin",
+"D": "Cellulose",
+"E": "Fats"
+},
+"a": "D",
+"e": "Cellulose (dietary fibre) absorbs water and adds bulk to the stool, which encourages bowel movements and relieves constipation.",
+"k": "",
+"id": "p2-22"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Which of the following disease is suggestive of Vitamin A deficiency?",
+"o": {
+"A": "Keratomalacia",
+"B": "Anaemia",
+"C": "Diarrhoea",
+"D": "Bone deformities",
+"E": "Phrenoderma"
+},
+"a": "A",
+"e": "Keratomalacia (softening and melting of the cornea) is the most severe eye lesion of vitamin A deficiency. Phrenoderma is linked to essential fatty acid deficiency.",
+"k": "",
+"id": "p2-23"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Anthropometric measurements are:",
+"o": {
+"A": "Nutritional indicators",
+"B": "Social indicators",
+"C": "Morbidity indicators",
+"D": "Utilization rates",
+"E": "Health care delivery indicator"
+},
+"a": "A",
+"e": "Height, weight, mid-arm circumference and skinfold thickness are anthropometric measurements used as nutritional indicators.",
+"k": "",
+"id": "p2-24"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Dental caries occurs due to deficiency of:",
+"o": {
+"A": "Chlorine",
+"B": "Fluorine",
+"C": "Iodine",
+"D": "Copper",
+"E": "None of the above"
+},
+"a": "B",
+"e": "Fluorine (fluoride) deficiency, with drinking water fluoride below 0.5 mg/litre, is associated with dental caries; excess causes fluorosis.",
+"k": "",
+"id": "p2-25"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "One Gram of fat provides an amount of energy equal to;",
+"o": {
+"A": "4 K Cal",
+"B": "6 K Cal",
+"C": "9 K Cal",
+"D": "12 K Cal",
+"E": "7 K Cal"
+},
+"a": "C",
+"e": "Fats and oils yield 9 kcal per gram, more than twice the 4 kcal per gram given by carbohydrates and proteins.",
+"k": "",
+"id": "p2-26"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Out of the following food items which one is taken as Reference Protein;",
+"o": {
+"A": "Red meat",
+"B": "Chicken",
+"C": "Fish",
+"D": "Egg",
+"E": "Mutton"
+},
+"a": "D",
+"e": "Egg protein contains all essential amino acids in ideal proportions and is used with near 100% efficiency, so it is taken as the reference protein against which other proteins are compared.",
+"k": "",
+"id": "p2-27"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "One of the milk borne diseases is;",
+"o": {
+"A": "Tuberculosis",
+"B": "Shigellosis",
+"C": "Malaria",
+"D": "Hepatitis C",
+"E": "Pneumonia"
+},
+"a": "A",
+"e": "Bovine tuberculosis (Mycobacterium bovis) is the classic milk-borne disease, prevented by pasteurisation. Malaria and pneumonia are not food-borne.",
+"k": "Shigellosis (B) can also spread through milk contaminated by handlers; tuberculosis is the classic milk-borne disease and the expected answer.",
+"id": "p2-28"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Term \"Invisible fats\" is used for the fats that are present in:",
+"o": {
+"A": "Butter",
+"B": "Millets",
+"C": "Eggs",
+"D": "Milk",
+"E": "Organ meat"
+},
+"a": "B",
+"e": "Invisible fats cannot be seen with the naked eye and are hidden in foods such as cereals (including millets), pulses and nuts. Butter, ghee and cooking oils are visible fats.",
+"k": "Flawed question: eggs, milk and organ meat also contain invisible fat. Millets is the expected answer because cereals are the textbook example; only butter is clearly wrong.",
+"id": "p2-29"
+},
+{
+"s": "Health systems and services",
+"q": "After a disaster, TRIAGE is an approach for;",
+"o": {
+"A": "Immunization of affected people",
+"B": "Provision of food and shelter to the people",
+"C": "Rehabilitation of the affected people",
+"D": "Removal of dead bodies from the area",
+"E": "Prioritization of helping affected people"
+},
+"a": "E",
+"e": "Triage means sorting (selecting) the injured according to the urgency of treatment and chance of survival.",
+"k": "",
+"id": "p2-30"
+},
+{
+"s": "Health systems and services",
+"q": "If we compare losses both in floods and earthquakes, then in an Earthquake there are;",
+"o": {
+"A": "Equal deaths and injuries",
+"B": "Less damage to civic facilities",
+"C": "Less structural loss",
+"D": "More deaths than injuries",
+"E": "More injuries than deaths"
+},
+"a": "E",
+"e": "Earthquakes cause many deaths but an even larger number of severe injuries from collapsing buildings, with heavy structural damage; floods cause relatively few injuries.",
+"k": "",
+"id": "p2-31"
+},
+{
+"s": "Health systems and services",
+"q": "All are topological disasters except;",
+"o": {
+"A": "Avalanches",
+"B": "Cyclones",
+"C": "Floods",
+"D": "Landslides",
+"E": "Storms"
+},
+"a": "E",
+"e": "Storms (including cyclones and hurricanes) are meteorological disasters; floods, avalanches, landslides and mud flows are topological.",
+"k": "Flawed question: cyclones (B) are also meteorological, so B and E are both correct; storms (E) is the expected answer.",
+"id": "p2-32"
+},
+{
+"s": "Health systems and services",
+"q": "In the component of Triage black colour stands for;",
+"o": {
+"A": "Ambulatory patients",
+"B": "Search and rescue of victims",
+"C": "Highest priority treatment",
+"D": "Medium Priority",
+"E": "Dead (Least priority)"
+},
+"a": "E",
+"e": "Black tags mark the dead or moribund, who get the lowest priority. Green is ambulatory, yellow medium priority and red highest priority.",
+"k": "",
+"id": "p2-33"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A lady health worker was instructed to explain house wives in village about methods generally available for purifying water on an individual or domestic scale (Purification of water on a small scale). Which of the following methods she will not consider to explain?",
+"o": {
+"A": "Boiling of water",
+"B": "Use of Chlorine tablets",
+"C": "Use of Iodine",
+"D": "Use of Potassium permanganate",
+"E": "Use of Slow sand filter"
+},
+"a": "E",
+"e": "Slow sand filtration is a method of large-scale (community) purification. Household methods include boiling, chlorine tablets, bleaching powder, iodine, potassium permanganate and domestic filters.",
+"k": "",
+"id": "p2-34"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Deep well taps the water from;",
+"o": {
+"A": "Below the 1st impervious stratum.",
+"B": "Above the 1st impervious stratum.",
+"C": "More than 100 feet deep.",
+"D": "Springs.",
+"E": "Impounding reservoirs."
+},
+"a": "A",
+"e": "A deep well taps the water-bearing stratum below the first impervious layer, so its water is purer and its supply more constant. Shallow wells tap subsoil water above the first impervious layer.",
+"k": "",
+"id": "p2-35"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "All are considered measures of spread, except:",
+"o": {
+"A": "Coefficient of variance",
+"B": "Mean deviation",
+"C": "Percentile",
+"D": "Range",
+"E": "Standard deviation"
+},
+"a": "C",
+"e": "A single percentile is a measure of position (location) in the data, not of spread; range, mean deviation, SD and coefficient of variation all measure dispersion.",
+"k": "",
+"id": "p2-36"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Denominator for Crude death rate is;",
+"o": {
+"A": "Average monthly population",
+"B": "Mid-Year population",
+"C": "Population at the end of observation",
+"D": "Population at the start of observation",
+"E": "Total annual population"
+},
+"a": "B",
+"e": "CDR = deaths in a year / mid-year population x 1000; the mid-year population estimates the average population at risk over the year.",
+"k": "",
+"id": "p2-37"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Various data measurement tools include the following except;",
+"o": {
+"A": "Count",
+"B": "Rate",
+"C": "Ratio",
+"D": "Range",
+"E": "Proportion"
+},
+"a": "D",
+"e": "Counts, rates, ratios and proportions are the basic tools for expressing and measuring health data (frequency of events); range is a measure of dispersion, not a data measurement tool.",
+"k": "",
+"id": "p2-38"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A toothpaste manufacturing company wanted to conduct a school survey for dental caries. At the end company wanted to distribute small packs of toothpastes along with tooth brushes in sampled population. The best sampling technique would be;",
+"o": {
+"A": "Cluster sampling",
+"B": "Convenience sampling",
+"C": "Purposive sampling",
+"D": "Stratified sampling",
+"E": "Systematic sampling"
+},
+"a": "D",
+"e": "Caries varies with age and class, so stratifying the schoolchildren and sampling randomly from each stratum gives a representative sample.",
+"k": "Cluster sampling of whole schools is also defensible for this loosely worded question; stratified sampling is the expected answer.",
+"id": "p2-39"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a village of 300 population: 70% constitute Muslims, 20% Christians and 10% Hindus. We want to take a sample of 10% of the population to study the eating habits of this population. The best method would be;",
+"o": {
+"A": "Convenience sampling",
+"B": "Stratified random sampling",
+"C": "Systematic random sampling",
+"D": "Simple random sampling",
+"E": "Snowball sampling"
+},
+"a": "B",
+"e": "Eating habits differ by religious group, so the population is divided into these strata and a random sample taken from each, ensuring every group is represented.",
+"k": "",
+"id": "p2-40"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A statistic which describes the interval of scores bounded by the 25th and 75th percentile ranks is:",
+"o": {
+"A": "Mean and mode",
+"B": "Inter quartile range",
+"C": "Confidence interval",
+"D": "Standard deviation",
+"E": "Coefficient of Variance"
+},
+"a": "B",
+"e": "The interquartile range is Q3 - Q1 (75th minus 25th percentile) and contains the middle 50% of observations; extreme values do not affect it.",
+"k": "",
+"id": "p2-41"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a study conducted on 8 patients, their pulse rates were found to be 60, 64, 66, 68, 70, 72, 73, and 75 per minute. Their median pulse rate is:",
+"o": {
+"A": "60",
+"B": "68",
+"C": "69",
+"D": "70",
+"E": "75"
+},
+"a": "C",
+"e": "The values are already in order; with 8 values the median is the average of the 4th and 5th values: (68 + 70) / 2 = 69.",
+"k": "",
+"id": "p2-42"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The measure of central tendency used with nominal scale data is the:",
+"o": {
+"A": "Range",
+"B": "Mean",
+"C": "Variance",
+"D": "Median",
+"E": "Mode"
+},
+"a": "E",
+"e": "Nominal categories cannot be added or ordered, so neither mean nor median can be calculated; only the most frequent category (mode) can be stated.",
+"k": "",
+"id": "p2-43"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A 50 years old person is a permanent resident of house # abc, Johar town, Lahore. Yesterday the census team came to his house and took his data. This type of census was;",
+"o": {
+"A": "Pre- enumeration",
+"B": "Post- enumeration",
+"C": "Just- enumeration",
+"D": "de - facto present address",
+"E": "de - jure permanent address"
+},
+"a": "E",
+"e": "A de jure census counts each person at his usual place of residence, which is what happened here; de facto counts people wherever they are found on census day.",
+"k": "",
+"id": "p2-44"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The last 6th census in Pakistan was carried out in the year;",
+"o": {
+"A": "1998",
+"B": "2007",
+"C": "2013",
+"D": "2017",
+"E": "2019"
+},
+"a": "D",
+"e": "The sixth census was held in 2017 (the fifth was in 1998); the seventh, Pakistan's first digital census, followed in 2023.",
+"k": "",
+"id": "p2-45"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 13-year-old boy was brought to the emergency room with a prolapsed rectum. Examination of the rectum reveals small worms that resemble whips attached to the mucosa. A stool sample reveals eggs that are barrel shaped, with bipolar plugs. Which of the following is the most likely cause?",
+"o": {
+"A": "Enterobius vermicularis",
+"B": "Trichuris trichiura",
+"C": "Echinococcus granulosus",
+"D": "Giardia lamblia",
+"E": "Ascaris lumbricoides"
+},
+"a": "B",
+"e": "Trichuris trichiura (whipworm) has barrel or lemon-shaped eggs with bipolar plugs, and heavy infection in children causes rectal prolapse.",
+"k": "",
+"id": "p2-46"
+},
+{
+"s": "Reproductive and child health",
+"q": "Rashid and Saima are married for last two years. They have one son. They have come to a family planning (FP) centre for information about various methods of contraception. Regarding condom, they are informed that it is:",
+"o": {
+"A": "Most effective contraceptive method",
+"B": "Expensive contraceptive method",
+"C": "Not available without doctor's prescription",
+"D": "Provide protection against STDs",
+"E": "Terminal contraceptive method"
+},
+"a": "D",
+"e": "Condoms are cheap, available without prescription and give protection against sexually transmitted infections, but their failure rate (10-12%) is higher than hormonal methods.",
+"k": "",
+"id": "p2-47"
+},
+{
+"s": "Reproductive and child health",
+"q": "A woman, of 40 years age, wants to have an advice on use of spacing contraceptives. She has a family history of cardiac problems and also two past C-sections. The best choice for her would be:",
+"o": {
+"A": "Progesterone only pill",
+"B": "Combined pill",
+"C": "IUC Device",
+"D": "Once a month pill",
+"E": "Combined injectable contraceptive"
+},
+"a": "C",
+"e": "Oestrogen-containing methods are avoided over 40 with cardiac risk, and the progestogen-only pill has a high failure rate. An IUCD is effective, long-acting and has no systemic effects; previous caesarean sections are not a contraindication.",
+"k": "",
+"id": "p2-48"
+},
+{
+"s": "Reproductive and child health",
+"q": "A 30-year-old woman, having two boys, came from a remote village to an MCH Centre for advice on contraception. Her per vaginal examination showed inflamed cervix; she admitted her inability to visit the facility on regular basis. Which method of contraception would be the best for her?",
+"o": {
+"A": "OCPs",
+"B": "IUCD",
+"C": "Tubal ligation",
+"D": "Condoms",
+"E": "Implant"
+},
+"a": "D",
+"e": "Cervicitis suggests possible infection, so an IUCD is contraindicated; condoms protect against STIs, need no clinic visits and are available from shops.",
+"k": "An implant is also defensible because it needs no regular visits; condoms are the expected answer because of the cervical infection.",
+"id": "p2-49"
+},
+{
+"s": "Reproductive and child health",
+"q": "100% protection is provided by one of the following spacing contraceptive methods;",
+"o": {
+"A": "IUC devices",
+"B": "Condoms",
+"C": "Cervical caps",
+"D": "Hormonal pills",
+"E": "Spermicidal creams"
+},
+"a": "D",
+"e": "Combined oral pills are the most effective spacing method, almost 100% effective if taken regularly. Condoms fail in about 10-12% and spermicides more often.",
+"k": "",
+"id": "p2-50"
+},
+{
+"s": "Reproductive and child health",
+"q": "Which of the following method has an expected failure rate less than 1 pregnancy per 100 women using an IUD over the first year?",
+"o": {
+"A": "Male condom",
+"B": "DMPA (depot medroxy progesterone acetate)",
+"C": "Copper-Bearing Intrauterine Device",
+"D": "OCP (oral contraceptive pills)",
+"E": "Combined patch"
+},
+"a": "C",
+"e": "The copper IUD does not depend on user behaviour, so its typical-use failure is under 1 per 100 women per year. DMPA, pills and the patch fail more often with typical use because doses are missed or late.",
+"k": "The words 'using an IUD' in the stem are a misprint; read it as 'per 100 women over the first year of use'.",
+"id": "p2-51"
+},
+{
+"s": "Reproductive and child health",
+"q": "Which of the following is true regarding tubal sterilization?",
+"o": {
+"A": "The rate of ectopic pregnancy among women after female sterilization is 6 per 10,000 women per year",
+"B": "Increased incidence of dysmenorrhea and menorrhagia",
+"C": "Ovarian cancer risk is increased",
+"D": "Pelvic inflammatory disease risk is increased",
+"E": "Cause hormonal imbalances"
+},
+"a": "A",
+"e": "WHO quotes an ectopic rate of about 6 per 10,000 women per year after sterilisation. Tubal occlusion actually lowers the risk of PID and ovarian cancer and does not alter hormones or periods.",
+"k": "The answer marked on this paper is D.",
+"id": "p2-52"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Where are scabies mites found?",
+"o": {
+"A": "Hair follicles",
+"B": "Sub-epidermal",
+"C": "Stratum corneum",
+"D": "Throughout the skin layers",
+"E": "Skin folds"
+},
+"a": "C",
+"e": "The female Sarcoptes scabiei burrows within the stratum corneum, where she lays her eggs. Skin folds and finger webs describe where lesions are distributed, not the layer the mite inhabits.",
+"k": "The answer marked on this paper is E.",
+"id": "p2-53"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "If you have never been infested with scabies before, how long will it typically begin having symptoms after initial infection?",
+"o": {
+"A": "1 week",
+"B": "3 months",
+"C": "2-6 weeks",
+"D": "4-6 months",
+"E": "A few days to several weeks"
+},
+"a": "C",
+"e": "In a first infestation symptoms appear after 2-6 weeks, the time needed to develop hypersensitivity to the mite. On reinfestation itching starts within 1-4 days because the person is already sensitised.",
+"k": "The answer marked on this paper is E. Option E is loosely true as well; 2 to 6 weeks is the standard figure for a first infestation, while a few days applies to reinfestation.",
+"id": "p2-54"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Each of the following statements concerning Ascaris lumbricoides is correct EXCEPT:",
+"o": {
+"A": "A. lumbricoides can cause pneumonia",
+"B": "A. lumbricoides is one of the largest nematodes",
+"C": "A. lumbricoides is transmitted by ingestion of eggs",
+"D": "Both dogs and cats are intermediate hosts of A. lumbricoides",
+"E": "A. lumbricoides reside in the small intestine"
+},
+"a": "D",
+"e": "Ascaris has no intermediate host; man is infected directly by swallowing eggs. Larval migration through the lungs causes Loeffler's pneumonitis.",
+"k": "",
+"id": "p2-55"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which of the following immunity is obtained during a lifetime?",
+"o": {
+"A": "Acquired immunity",
+"B": "Active immunity",
+"C": "Birth immunity",
+"D": "Passive immunity",
+"E": "None of above"
+},
+"a": "A",
+"e": "Acquired immunity is gained after birth during life, either actively (infection, vaccination) or passively (antibodies). Innate immunity is present from birth.",
+"k": "",
+"id": "p2-56"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A living microbe with reduced virulence that is used for vaccination is considered;",
+"o": {
+"A": "Toxoid",
+"B": "Dormant",
+"C": "Virulent",
+"D": "Attenuated",
+"E": "Dead"
+},
+"a": "D",
+"e": "Attenuated organisms are alive and can multiply but have lost their virulence while keeping antigenicity, as in BCG, OPV and measles vaccine.",
+"k": "",
+"id": "p2-57"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "How many types of antibodies are there?",
+"o": {
+"A": "Five",
+"B": "Four",
+"C": "Three",
+"D": "Two",
+"E": "Six"
+},
+"a": "A",
+"e": "There are five classes: IgG, IgA, IgM, IgD and IgE.",
+"k": "",
+"id": "p2-58"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A Pig, dog or cattle are source of human infection by each of following parasites except :",
+"o": {
+"A": "Echinococcus",
+"B": "Taenia Solium",
+"C": "Taenia Saginata",
+"D": "Ascaris Lumbricoides",
+"E": "None of above"
+},
+"a": "D",
+"e": "Echinococcus comes from dogs, T. solium from pigs and T. saginata from cattle, whereas Ascaris lumbricoides has man as its only host.",
+"k": "",
+"id": "p2-59"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which of following does not protect body surfaces?",
+"o": {
+"A": "Skin",
+"B": "Mucus",
+"C": "Gastric acid",
+"D": "Salivary amylase",
+"E": "Gut micro flora"
+},
+"a": "D",
+"e": "Skin, mucus, gastric acid and normal gut flora are non-specific surface defences. Salivary amylase is a digestive enzyme with no protective barrier role.",
+"k": "",
+"id": "p2-60"
+},
+{
+"s": "Health systems and services",
+"q": "Mental retardation is seen in which of the following;",
+"o": {
+"A": "Down's syndrome",
+"B": "Kwashiorkor",
+"C": "Marasmus",
+"D": "Juvenile diabetes",
+"E": "Congenital HBV infection"
+},
+"a": "A",
+"e": "Down's syndrome (trisomy 21) is the commonest chromosomal cause of mental retardation. Malnutrition, juvenile diabetes and congenital HBV do not characteristically cause it.",
+"k": "",
+"id": "p2-61"
+},
+{
+"s": "Health systems and services",
+"q": "A mentally healthy person has all characteristics except he;",
+"o": {
+"A": "Feels comfortable about himself",
+"B": "Does not accepts his shortcomings",
+"C": "Feels right towards others.",
+"D": "Sets reasonable goals for himself",
+"E": "Has satisfying friendships"
+},
+"a": "B",
+"e": "A mentally healthy person feels comfortable about himself, accepts his own shortcomings, feels right towards others and is able to meet the demands of life. Refusing to accept one's shortcomings is not a feature of mental health.",
+"k": "",
+"id": "p2-62"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Congenitally transmitted parasitic infection is by:",
+"o": {
+"A": "Ascaris Lumbricoides",
+"B": "Toxoplasma Gondi",
+"C": "Trichuris trichiura",
+"D": "Entamoeba Histolytica",
+"E": "Taenia solium"
+},
+"a": "B",
+"e": "Toxoplasma gondii crosses the placenta when a woman acquires primary infection in pregnancy, causing congenital toxoplasmosis. The others are acquired after birth by ingestion.",
+"k": "",
+"id": "p2-63"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Hookworm infection leads to deficiency of;",
+"o": {
+"A": "Vitamin A",
+"B": "Vitamin B12",
+"C": "Iron",
+"D": "Folic acid",
+"E": "Magnesium"
+},
+"a": "C",
+"e": "Hookworms suck blood from the intestinal mucosa (about 0.2 ml per worm per day for Ancylostoma), causing chronic blood loss and iron deficiency anaemia. Vitamin B12 deficiency is linked to the fish tapeworm.",
+"k": "",
+"id": "p2-64"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Parasite transmitted sexually is;",
+"o": {
+"A": "Trichomonas vaginalis",
+"B": "Ascaris Lumbricoides",
+"C": "Giardia lamblia",
+"D": "Entamoeba Histolytica",
+"E": "Taenia solium"
+},
+"a": "A",
+"e": "Trichomonas vaginalis is a flagellate transmitted by sexual intercourse, causing vaginitis with frothy greenish discharge. The others are transmitted by the faecal-oral route or by food.",
+"k": "",
+"id": "p2-65"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The level of temperature at which heat stroke occurs is;",
+"o": {
+"A": "98 to 100 degree Fahrenheit",
+"B": "101 to 103 degree Fahrenheit",
+"C": "104 to 106 degree Fahrenheit",
+"D": "107 to 110 degree Fahrenheit",
+"E": "111 to 113 degree Fahrenheit"
+},
+"a": "D",
+"e": "In heat stroke the heat-regulating mechanism fails and body temperature rises very high (107-110 degree F) with hot dry skin, delirium and coma; in heat hyperpyrexia it is around 106 degree F.",
+"k": "Excel gives 107 to 110 F for heat stroke. Current clinical definitions use a core temperature above 104 F (40 C) with brain dysfunction.",
+"id": "p2-66"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Instrument used to measure atmospheric pressure is;",
+"o": {
+"A": "Anemometer",
+"B": "Barometer",
+"C": "Thermometer",
+"D": "Hygrometer",
+"E": "Rain gauge"
+},
+"a": "B",
+"e": "Atmospheric pressure is measured with a barometer (mercury or aneroid). An anemometer measures wind speed, a hygrometer humidity, a thermometer temperature and a rain gauge rainfall.",
+"k": "",
+"id": "p2-67"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Formula of ozone gases is;",
+"o": {
+"A": "O2",
+"B": "O3",
+"C": "O4",
+"D": "O5",
+"E": "O6"
+},
+"a": "B",
+"e": "Ozone is triatomic oxygen (O3); the stratospheric ozone layer absorbs harmful ultraviolet radiation.",
+"k": "",
+"id": "p2-68"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "The intensity of sound wave that human ear can tolerate normally without any damage is;",
+"o": {
+"A": "85db",
+"B": "95db",
+"C": "100db",
+"D": "140db",
+"E": "150db"
+},
+"a": "A",
+"e": "About 85 dB is well tolerated by most people; auditory fatigue appears around 90 dB and permanent hearing loss with repeated exposure around 100 dB.",
+"k": "",
+"id": "p2-69"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which one of the following is a zoonotic disease?",
+"o": {
+"A": "Anthrax",
+"B": "Chicken pox",
+"C": "Dengue",
+"D": "Typhoid",
+"E": "Syphilis"
+},
+"a": "A",
+"e": "Zoonoses are infections naturally transmitted from vertebrate animals to man; anthrax, rabies, plague and hydatid disease are classic examples. Chickenpox, typhoid and syphilis are purely human infections, and dengue cycles between man and mosquito.",
+"k": "",
+"id": "p2-70"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "How many types of anthrax are there?",
+"o": {
+"A": "1",
+"B": "2",
+"C": "3",
+"D": "4",
+"E": "5"
+},
+"a": "D",
+"e": "Anthrax has four forms: cutaneous (commonest), inhalation (wool-sorters' disease), gastrointestinal and injection anthrax (in injecting drug users). Older texts list only the first three.",
+"k": "",
+"id": "p2-71"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The name of disease in humans that is caused by Yersinia pestis after flea bite is;",
+"o": {
+"A": "Anthrax",
+"B": "Brucellosis",
+"C": "Tetanus",
+"D": "Rabies",
+"E": "Plague"
+},
+"a": "E",
+"e": "Plague is caused by Yersinia pestis and transmitted from rats to man by the rat flea Xenopsylla cheopis.",
+"k": "",
+"id": "p2-72"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Complication of tetanus is;",
+"o": {
+"A": "Air embolism",
+"B": "Bleeding",
+"C": "Cataract",
+"D": "Muscle spasm",
+"E": "Skin cancer"
+},
+"a": "D",
+"e": "Tetanospasmin blocks inhibitory neurotransmitter release, causing generalised muscle rigidity and painful spasms (trismus, risus sardonicus, opisthotonus); spasm of respiratory muscles is the main cause of death.",
+"k": "",
+"id": "p2-73"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Causative agent of Hydatid disease is;",
+"o": {
+"A": "Anthrax",
+"B": "Brucellosis",
+"C": "Tetanus",
+"D": "Echinococcus granulosus",
+"E": "Rabies"
+},
+"a": "D",
+"e": "Hydatid disease is caused by the larval stage of the dog tapeworm Echinococcus granulosus; man is infected by swallowing eggs from dog faeces.",
+"k": "",
+"id": "p2-74"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Lice get their nutrition from;",
+"o": {
+"A": "Human hair",
+"B": "Human body fluids",
+"C": "Human saliva",
+"D": "Blood",
+"E": "Human skin"
+},
+"a": "D",
+"e": "Lice are obligate blood-sucking ectoparasites; both sexes feed on human blood several times a day.",
+"k": "",
+"id": "p2-75"
+}
+]
+},
+{
+"id": "p3",
+"t": "Paper 3",
+"m": 75,
+"d": [
+{
+"s": "Concepts and epidemiology",
+"q": "A person will be labeled as a \"Carrier\" if he has following elements except:",
+"o": {
+"A": "The presence of the disease agent in the body.",
+"B": "The absence of recognizable symptoms and signs of disease.",
+"C": "The shedding of the disease agent in the discharges or excretions.",
+"D": "May not have suffered the concerned disease",
+"E": "Must have recent history of concerned disease"
+},
+"a": "E",
+"e": "The three elements of a carrier state are presence of the agent, absence of clinical illness and shedding of the agent. Healthy carriers never had overt disease, so a past history of the disease is not required.",
+"k": "",
+"id": "p3-1"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Droplet infection is a direct method of transmission of communicable disease. It needs a proper distance between case and host. The distance should be less than;",
+"o": {
+"A": "60 cm",
+"B": "75 cm",
+"C": "80 cm",
+"D": "90 cm",
+"E": "85 cm"
+},
+"a": "A",
+"e": "Droplet spray is projected directly onto the conjunctiva, nose or mouth of a contact within about 30-60 cm. Beyond this the large droplets fall to the ground; droplet nuclei that travel further count as airborne (indirect) spread.",
+"k": "",
+"id": "p3-2"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "All are attributes of case control study except;",
+"o": {
+"A": "Ethical problem is minimum",
+"B": "It is best for rare diseases",
+"C": "It requires few subjects",
+"D": "It is very expensive",
+"E": "Recall biases"
+},
+"a": "D",
+"e": "Case control studies are relatively quick, cheap, need few subjects, suit rare diseases and raise few ethical issues; recall bias is a known drawback.",
+"k": "",
+"id": "p3-3"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Odds ratio is calculated in ;",
+"o": {
+"A": "Case control study",
+"B": "Cohort study",
+"C": "Cross sectional study",
+"D": "Randomized control trial",
+"E": "Non-Randomized trial"
+},
+"a": "A",
+"e": "The odds ratio is the measure of association in a case control study, where incidence cannot be measured. Cohort studies give relative risk and attributable risk.",
+"k": "",
+"id": "p3-4"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A researcher was interested to investigate relationship between development of \"mesothelioma of lungs\" and industrial exposure to asbestos. An appropriate study design he should prefer among the following would be;",
+"o": {
+"A": "Case control study",
+"B": "Cross-sectional comparative study",
+"C": "Experimental studies without control",
+"D": "Descriptive study",
+"E": "Non-Randomized controlled trials"
+},
+"a": "A",
+"e": "Mesothelioma is a rare disease with a very long latent period after asbestos exposure, so a case control study comparing past exposure in cases and controls is the best choice. A descriptive or cross-sectional study cannot test the cause well, and exposing people to asbestos in a trial would be unethical.",
+"k": "",
+"id": "p3-5"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In Observational Analytical epidemiological studies if \"Confounding factor\" is not controlled, may distort or confound the results of the study. Confounding can be controlled by;",
+"o": {
+"A": "Proper calibration of measuring instruments",
+"B": "Using closed ended questions",
+"C": "Using double blinding technique",
+"D": "Using matching technique",
+"E": "Using purposive sampling technique"
+},
+"a": "D",
+"e": "Matching controls to cases for confounding variables such as age and sex removes their distorting effect. Blinding reduces observer bias, and calibration reduces instrument error, not confounding.",
+"k": "",
+"id": "p3-6"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Following study is NOT included in analytical epidemiological studies:",
+"o": {
+"A": "Historical cohort study",
+"B": "Cohort study",
+"C": "Case control study",
+"D": "Cross sectional study",
+"E": "Experimental study"
+},
+"a": "E",
+"e": "Analytical (observational) studies include ecological, cross-sectional, case control and cohort (including historical cohort) studies. Experimental studies form a separate category because the investigator intervenes.",
+"k": "",
+"id": "p3-7"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The 1st case acquiring a Disease in Study Population is;",
+"o": {
+"A": "Index case",
+"B": "Primary case",
+"C": "Secondary case",
+"D": "Contact case",
+"E": "Carrier"
+},
+"a": "B",
+"e": "The primary case is the first case actually introduced into the population. The index case is the first case to come to the investigator's attention and is not always the primary case.",
+"k": "",
+"id": "p3-8"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The amount of disease that might be eliminated if the Risk Factor under study could be controlled is indicated by:",
+"o": {
+"A": "Odds ratio",
+"B": "Cross product ratio",
+"C": "Relative risk",
+"D": "Attributable risk",
+"E": "Population risk"
+},
+"a": "D",
+"e": "Attributable risk (incidence in exposed minus incidence in unexposed) shows how much disease is due to the exposure and could be prevented by removing it. Relative risk shows strength of association.",
+"k": "",
+"id": "p3-9"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Incidence Rate of a disease is determined from:",
+"o": {
+"A": "Case control study",
+"B": "Cross sectional study",
+"C": "Cohort study",
+"D": "Study proceeds from effect to cause",
+"E": "None of the above"
+},
+"a": "C",
+"e": "Incidence (new cases over time) can be measured directly only by following a disease-free group forward, i.e. a cohort study. A cross-sectional study gives prevalence, and a case control study goes from effect to cause.",
+"k": "",
+"id": "p3-10"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Following are basic steps of cohort study:",
+"o": {
+"A": "Selection of study and comparison groups; matching; obtaining data on exposure; analysis",
+"B": "Selection of study and comparison groups; matching; measurement of exposure; analysis",
+"C": "Selection of cases and controls; matching; measurement of exposure; analysis",
+"D": "Selection of study and comparison groups; obtaining data; follow-up; analysis",
+"E": "Selection of study and comparison groups; matching; obtaining data on exposure; interpretation"
+},
+"a": "D",
+"e": "Cohort study steps: select study subjects and comparison groups, obtain data on exposure, follow up for the outcome, then analyse. Follow-up is the defining step; matching belongs to case control studies.",
+"k": "",
+"id": "p3-11"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "End result of descriptive study will be:",
+"o": {
+"A": "Odd Ratio",
+"B": "Relative risk",
+"C": "Hypothesis",
+"D": "Incidence",
+"E": "Prevalence"
+},
+"a": "C",
+"e": "Descriptive studies describe disease distribution and end by formulating an aetiological hypothesis, which analytical studies then test.",
+"k": "",
+"id": "p3-12"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The infection, which a patient acquires during his stay in a hospital for some other disease, is called;",
+"o": {
+"A": "Clinical infection",
+"B": "Iatrogenic infection",
+"C": "Nosocomial infection",
+"D": "Opportunistic infection",
+"E": "Subclinical infection"
+},
+"a": "C",
+"e": "Nosocomial (hospital acquired) infection is one contracted in hospital that was neither present nor incubating at admission. Iatrogenic infection is specifically caused by a physician's or health worker's procedure or treatment.",
+"k": "",
+"id": "p3-13"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A person, animal, object or substance from which an infectious agent passes or is disseminated to host is called:",
+"o": {
+"A": "Homologous reservoir",
+"B": "Obligate host",
+"C": "Reservoir",
+"D": "Source",
+"E": "Susceptible host"
+},
+"a": "D",
+"e": "Source of infection is where the agent passes directly to the host. Reservoir is where the agent normally lives and multiplies; the two may be the same (typhoid) or different (tetanus: reservoir soil).",
+"k": "",
+"id": "p3-14"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a research process, the objective to minimize bias and allow for comparability is obtainable by:",
+"o": {
+"A": "Manipulation",
+"B": "Pilot studies",
+"C": "Preliminary test runs",
+"D": "Randomization",
+"E": "Triple blinding"
+},
+"a": "D",
+"e": "Randomization allocates participants to groups by chance, which removes selection bias, balances confounders and makes the groups comparable. Manipulation is the intervention itself, and blinding reduces observer and participant bias but does not make groups comparable.",
+"k": "",
+"id": "p3-15"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "High prevalence of diarrhea among children under 5 years was reported. A team was sent for epidemiological studies. After initial collection of data, doctor advised community to drink water after boiling. Before leaving the village. Second data was collected after three months to complete the study. What type of study was this?",
+"o": {
+"A": "Case control study",
+"B": "Case serial studies",
+"C": "Cohort classic study",
+"D": "Descriptive study",
+"E": "Interventional study"
+},
+"a": "E",
+"e": "The team introduced an intervention (drinking boiled water) and then measured its effect three months later, which makes it an interventional (experimental) study.",
+"k": "",
+"id": "p3-16"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Denominator for Crude death rate is;",
+"o": {
+"A": "Average monthly population in denominator",
+"B": "Mid-Year population in denominator",
+"C": "Population at the end of the observation",
+"D": "Population at the start of the observation",
+"E": "Total annual population in denominator"
+},
+"a": "B",
+"e": "CDR = deaths in a year / mid-year population x 1000; the mid-year population estimates the average population at risk over the year.",
+"k": "",
+"id": "p3-17"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "All are Direct Modes of Transmission of Infections but one is Indirect Method of Transmission. That is;:",
+"o": {
+"A": "Droplet Infection",
+"B": "Dog Bite",
+"C": "Droplet Nuclei",
+"D": "Trans placental",
+"E": "From soil"
+},
+"a": "C",
+"e": "Droplet nuclei are tiny (1-10 micron) residues of evaporated droplets that stay suspended in air and carry measles, chickenpox and TB. Contact with soil, bites, transplacental and sexual spread are direct modes.",
+"k": "",
+"id": "p3-18"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Experimental study is similar in approach to Cohort Study except;",
+"o": {
+"A": "Large sample size is required",
+"B": "A forward-looking study",
+"C": "Control group is required",
+"D": "It is expensive",
+"E": "Involves some intervention"
+},
+"a": "E",
+"e": "Both designs are prospective, large, costly and use comparison groups, but in an experimental study the investigator deliberately applies the intervention.",
+"k": "",
+"id": "p3-19"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Out of following steps of an Experimental study, the most important step, given the name \"Heart\" is;",
+"o": {
+"A": "Selection of Reference and Experimental populations",
+"B": "Randomization",
+"C": "Manipulation or Intervention",
+"D": "Follow up",
+"E": "Interpretation/Assessment of Outcome"
+},
+"a": "B",
+"e": "Randomisation is the heart of a controlled trial: it eliminates selection bias and makes study and control groups comparable for known and unknown factors.",
+"k": "The answer marked on this paper is C.",
+"id": "p3-20"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Risk factors of all Health problems are classified into Modifiable and Non-Modifiable. Preventive measures are applicable for Modifiable Risk Factors. All following Risk Factors are Modifiable except;",
+"o": {
+"A": "Smoking",
+"B": "Genetic",
+"C": "Hypertension",
+"D": "Obesity",
+"E": "Inactivity"
+},
+"a": "B",
+"e": "Age, sex and genetic make-up cannot be changed. Smoking, hypertension, obesity and physical inactivity can all be modified.",
+"k": "",
+"id": "p3-21"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Being a Public Health medical officer, you are sent to a village where an epidemic of Cholera has been reported. Your task is to investigate that Epidemic. Your first step will be;",
+"o": {
+"A": "Defining population at risk",
+"B": "Rapid search for all cases",
+"C": "Confirmation of epidemic",
+"D": "Confirmation of diagnosis",
+"E": "Formulation of hypotheses"
+},
+"a": "D",
+"e": "The first step in investigating an epidemic is verification of the diagnosis, followed by confirmation that an epidemic exists, defining the population at risk, rapid search for cases, data analysis and hypothesis formulation and testing.",
+"k": "",
+"id": "p3-22"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Incidence is a very important Epidemiological Tool. It is;",
+"o": {
+"A": "Calculation of number of diseased",
+"B": "Early detection of diseases",
+"C": "Estimation of number of new cases",
+"D": "Evaluating preventive measures",
+"E": "Identification of health problems"
+},
+"a": "C",
+"e": "Incidence is the number of new cases occurring in a defined population during a specified period. Prevalence counts all existing (old plus new) cases.",
+"k": "",
+"id": "p3-23"
+},
+{
+"s": "Health systems and services",
+"q": "Out of the below mentioned points which is not the principle of primary health care?",
+"o": {
+"A": "Cost effectiveness",
+"B": "Appropriate technology",
+"C": "Community participation",
+"D": "Equality",
+"E": "Inter-sectoral coordination"
+},
+"a": "A",
+"e": "The four principles of PHC are equity, community participation, intersectoral coordination and appropriate technology; cost effectiveness is a management concept, not a PHC principle.",
+"k": "Option D is printed as 'Equality'. The PHC principle is equity (equitable distribution), so D is meant as a true principle and A is the answer.",
+"id": "p3-24"
+},
+{
+"s": "Health systems and services",
+"q": "Elements of Primary Health care include all except:",
+"o": {
+"A": "Promotion of food supply",
+"B": "Provision of Basic Sanitation",
+"C": "Adequate supply of safe water",
+"D": "Provision of primary education",
+"E": "Provision of essential drugs"
+},
+"a": "D",
+"e": "The eight elements of PHC include education about prevailing health problems (health education), not formal primary schooling. Food supply, safe water, basic sanitation and essential drugs are all elements.",
+"k": "",
+"id": "p3-25"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Health For All by the year 2000A.D means a Level of Health which enables a person to;",
+"o": {
+"A": "Be free of disease in future",
+"B": "Lead a socially & economically productive life",
+"C": "Have a healthy & happy life with no death and suffering",
+"D": "Lead an economically productive life",
+"E": "Lead a socially productive life"
+},
+"a": "B",
+"e": "The Health for All goal (Alma-Ata, 1978) was a level of health that permits every person to lead a socially and economically productive life. Economic productivity alone leaves out the social part.",
+"k": "",
+"id": "p3-26"
+},
+{
+"s": "Health systems and services",
+"q": "One of the below mentioned statements is not included in the MDGs;",
+"o": {
+"A": "To eradicate extreme poverty and hunger",
+"B": "To achieve universal higher secondary education",
+"C": "To reduce child mortality",
+"D": "To improve maternal health",
+"E": "To ensure environmental sustainability"
+},
+"a": "B",
+"e": "MDG 2 was to achieve universal primary education, not higher secondary education. The other options are MDGs 1, 4, 5 and 7.",
+"k": "",
+"id": "p3-27"
+},
+{
+"s": "Health systems and services",
+"q": "Millennium development goals were to be achieved by the year;",
+"o": {
+"A": "2010",
+"B": "2012",
+"C": "2015",
+"D": "2018",
+"E": "2020"
+},
+"a": "C",
+"e": "The 8 MDGs were adopted at the UN Millennium Summit in 2000 with a target date of 2015; they were followed by the SDGs (2016-2030).",
+"k": "",
+"id": "p3-28"
+},
+{
+"s": "Health systems and services",
+"q": "One of the below mentioned statements is not included in the SDGs;",
+"o": {
+"A": "Decent Work and Economic Growth",
+"B": "Industry, Innovation, and Infrastructure",
+"C": "To achieve universal post graduate level education",
+"D": "Sustainable Cities and Communities",
+"E": "Responsible Consumption and Production"
+},
+"a": "C",
+"e": "SDG 4 is quality education (inclusive, equitable education and lifelong learning); it does not aim at universal postgraduate education. The other options are SDGs 8, 9, 11 and 12.",
+"k": "",
+"id": "p3-29"
+},
+{
+"s": "Health systems and services",
+"q": "Total number of targets of SDGs are;",
+"o": {
+"A": "77",
+"B": "99",
+"C": "176",
+"D": "155",
+"E": "169"
+},
+"a": "E",
+"e": "The 17 SDGs are broken down into 169 targets.",
+"k": "",
+"id": "p3-30"
+},
+{
+"s": "Health systems and services",
+"q": "Total number of Indicators of SDGs are;",
+"o": {
+"A": "232",
+"B": "199",
+"C": "176",
+"D": "155",
+"E": "169"
+},
+"a": "A",
+"e": "The SDG framework has about 232 unique indicators to track the 169 targets (17 goals, 169 targets, 232 indicators).",
+"k": "",
+"id": "p3-31"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A sixty five year old obese man had an attack of stroke. He is a diabetic and hypertensive for the last fifteen years. The most likely cause of stroke in this patient is;",
+"o": {
+"A": "Hypertension",
+"B": "Diabetes",
+"C": "Obesity",
+"D": "Smoking",
+"E": "Physical inactivity"
+},
+"a": "A",
+"e": "Hypertension is the single most important risk factor for both haemorrhagic and ischaemic stroke at any age; diabetes, obesity and smoking contribute less.",
+"k": "",
+"id": "p3-32"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 60-year-old lady is brought in a hospital with a sudden loss of consciousness. She is a diagnosed case of diabetes mellitus and is on insulin treatment. She could not take breakfast because of some unavoidable reasons. The investigation of choice in this patient would be;",
+"o": {
+"A": "Random blood sugar",
+"B": "Glucose tolerance test",
+"C": "Glycosylated Hb",
+"D": "Urinary glucose",
+"E": "Serum ketones"
+},
+"a": "A",
+"e": "A diabetic on insulin who misses a meal and collapses most likely has hypoglycaemia, so an immediate random blood sugar is the first test. HbA1c shows long-term control only, and a glucose tolerance test has no place in an emergency.",
+"k": "",
+"id": "p3-33"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 25- year- old young lady with positive family history of CA breast wants herself to be screened for the said condition. Which investigation will you advise her to get done for immediate diagnosis?",
+"o": {
+"A": "Chest radiography",
+"B": "Mammography",
+"C": "Blood CP & ESR",
+"D": "Blood level of progesterone",
+"E": "Tumor markers"
+},
+"a": "B",
+"e": "Of the options, mammography is the screening test for breast cancer; blood tests and tumour markers are not used for screening.",
+"k": "Mammography is less sensitive in the dense breasts of young women, where ultrasound or MRI is preferred in practice, but it is the only breast screening test offered here.",
+"id": "p3-34"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 10-year-old boy presented with complaint of fever and generalized weakness accompanied by profuse sweating for the last one week, arrhythmia and anuria. He also complained of multiple joint pains. On investigation serum ASO titer of the boy is 400 Todd Units along with raised ESR and CRP levels. X-ray chest showed presence of fluid in the pleural cavity. What would be the most likely diagnosis;",
+"o": {
+"A": "Malaria",
+"B": "Rickets",
+"C": "Dengue fever",
+"D": "Rheumatic fever",
+"E": "Hepatitis B"
+},
+"a": "D",
+"e": "Fever, migratory joint pains and carditis in a school-age child with a raised ASO titre (evidence of recent streptococcal infection) and acute phase reactants indicate acute rheumatic fever.",
+"k": "",
+"id": "p3-35"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The non-modifiable risk factors for breast cancer include one of the below mentioned parameter which is;",
+"o": {
+"A": "High blood Pressure",
+"B": "Age",
+"C": "Obesity",
+"D": "Hypercholesterolemia",
+"E": "Smoking"
+},
+"a": "B",
+"e": "Increasing age (with female sex and family history) is a fixed risk factor for breast cancer; obesity can be modified, and hypertension and cholesterol are not established risk factors.",
+"k": "",
+"id": "p3-36"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Intentional injuries include one of the below mentioned which is;",
+"o": {
+"A": "Road traffic accidents",
+"B": "Falls",
+"C": "Violent attacks",
+"D": "Burns",
+"E": "Carbon monoxide poisoning"
+},
+"a": "C",
+"e": "Violent attacks are deliberate and so intentional; road accidents, falls, burns and CO poisoning are usually unintentional.",
+"k": "",
+"id": "p3-37"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Road traffic accidents cannot be prevented by;",
+"o": {
+"A": "Over speeding",
+"B": "Provision of traffic signals",
+"C": "Provision of seat belts in the vehicles",
+"D": "Violation of traffic rules",
+"E": "Traffic education programs for public"
+},
+"a": "C",
+"e": "Seat belts reduce the severity of injury once a crash happens but do not prevent the crash; speed control, signals, rule observance and education prevent accidents.",
+"k": "Flawed options: A (over speeding) and D (violation of traffic rules) are causes of accidents, not preventive measures. They are meant as control of speeding and of rule violations, which leaves C as the expected answer.",
+"id": "p3-38"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Every tenth patient was included in the sample in a study conducted on a hospital ward. Which is the design of sampling?",
+"o": {
+"A": "Random sampling",
+"B": "Stratified sampling",
+"C": "Quota sampling",
+"D": "Convenient sampling",
+"E": "Systematic sampling"
+},
+"a": "E",
+"e": "Selecting every kth unit (here every 10th patient) after a random start is systematic sampling. k = population size / sample size.",
+"k": "",
+"id": "p3-39"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The method of non-probability sampling involves:",
+"o": {
+"A": "Lottery",
+"B": "Tippet's table",
+"C": "Deliberately",
+"D": "A table of random digits",
+"E": "Flash table"
+},
+"a": "C",
+"e": "Non-probability samples are chosen deliberately or by convenience, not by chance. Lottery and random number tables (Tippett's) are tools of random sampling.",
+"k": "",
+"id": "p3-40"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Phenomena which can take on quantitatively different values even in decimal points is called:",
+"o": {
+"A": "Discrete variable",
+"B": "Dichotomous variable",
+"C": "Confounder variable",
+"D": "Continuous variable",
+"E": "Extraneous variable"
+},
+"a": "D",
+"e": "A continuous variable is measured on a scale and can take any value within a range, including decimals (e.g. height, weight, blood pressure). Discrete variables take only whole-number counts.",
+"k": "",
+"id": "p3-41"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In order to pursue the research which of the following is priority required:",
+"o": {
+"A": "Developing a research design",
+"B": "Formulating a research question",
+"C": "Deciding about a data analysis",
+"D": "Formulating a research hypothesis",
+"E": "Questionnaire"
+},
+"a": "B",
+"e": "The first component of a research project is selection and formulation of the research problem as a research question; the design, hypothesis, tools and analysis plan all follow from it.",
+"k": "The answer marked on this paper is A.",
+"id": "p3-42"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Independent variable that is not related to the purpose of the study, but may affect the dependent variable called:",
+"o": {
+"A": "Extraneous variable",
+"B": "Confounder",
+"C": "Intervening variable",
+"D": "Control variable",
+"E": "Moderating variable"
+},
+"a": "A",
+"e": "This is the textbook definition of an extraneous variable. A confounder is a particular extraneous variable that is associated with both the exposure and the outcome.",
+"k": "The answer marked on this paper is B.",
+"id": "p3-43"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Member of a family flavi-virus is:",
+"o": {
+"A": "HEV",
+"B": "HDV",
+"C": "HCV",
+"D": "HAV",
+"E": "HIV"
+},
+"a": "C",
+"e": "Hepatitis C virus is an RNA virus of the family Flaviviridae (genus Hepacivirus), the same family as dengue and yellow fever viruses. HAV is a picornavirus and HIV a retrovirus.",
+"k": "",
+"id": "p3-44"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Polio virus is found in Pakistan and Afghanistan causing serious disease. It is eradicable due to following factors except:",
+"o": {
+"A": "Man is the only host",
+"B": "Long-term carrier state is not known to occur",
+"C": "The half-life of excreted virus in the sewage is about 48 hours",
+"D": "Host susceptibility",
+"E": "OPV is easy to administer and does not need highly trained personnel"
+},
+"a": "D",
+"e": "Polio is eradicable because man is the only reservoir, there are no long-term carriers, virus survives only briefly in the environment, and an easy oral vaccine exists. Host susceptibility is not a factor favouring eradication.",
+"k": "",
+"id": "p3-45"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "\"Typhoid Mary\" who gave rise to more than 1300 cases in her life time is a good example of:",
+"o": {
+"A": "Convalescent carrier",
+"B": "Incubatory carrier",
+"C": "Chronic carrier",
+"D": "Temporary carrier",
+"E": "Contact carrier"
+},
+"a": "C",
+"e": "Chronic carriers excrete the agent for indefinite periods, often for years, as in typhoid (gall bladder) and hepatitis B. Typhoid Mary shed Salmonella Typhi for decades.",
+"k": "",
+"id": "p3-46"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A new strain Vibrio Cholerae type 139 was identified in Chennai in October 1992. It is believed to have originated in:",
+"o": {
+"A": "India",
+"B": "Pakistan",
+"C": "Bangladesh",
+"D": "Egypt",
+"E": "Nepal"
+},
+"a": "A",
+"e": "Vibrio cholerae O139 (Bengal) first appeared in Madras (Chennai), India, in late 1992 and then spread to Bangladesh and neighbouring countries.",
+"k": "",
+"id": "p3-47"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Prophylaxis with HBIG is not recommended for:",
+"o": {
+"A": "Infants born to HBsAg positive mothers",
+"B": "Recipients of needle-stick injuries from a patient with acute hepatitis B.",
+"C": "Non-immune sexual contacts",
+"D": "Blood donors and the staff of blood banks, hemodialysis units, pathology laboratories and operation theatres.",
+"E": "Patients needing multiple blood transfusions."
+},
+"a": "E",
+"e": "HBIG gives immediate passive protection after a specific exposure: newborns of HBsAg positive mothers, needle-stick injury and sexual contact. People at continuing risk, such as those needing multiple transfusions, need active vaccination instead.",
+"k": "Option D (blood bank, dialysis, laboratory and theatre staff) is also a group for vaccination rather than routine HBIG, so it is defensible too. E is the expected answer.",
+"id": "p3-48"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "All are types of mean except;",
+"o": {
+"A": "Arithmetic mean",
+"B": "Geometric mean",
+"C": "Harmonic mean",
+"D": "Semi- arithmetic mean",
+"E": "Weighted mean"
+},
+"a": "D",
+"e": "Arithmetic, geometric, harmonic and weighted means are all recognised types of mean; there is no such measure as a semi-arithmetic mean.",
+"k": "",
+"id": "p3-49"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Pulse rate of a patient is 72 per minute. This is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Cooked data",
+"C": "Discrete data",
+"D": "Nominal data",
+"E": "Ordinal data"
+},
+"a": "A",
+"e": "Pulse rate is a measurement on a scale, and it is usually classed as continuous data in the exam. Discrete data come from simply counting whole items, such as the number of students or births.",
+"k": "Debatable: beats are counted in whole numbers, so some teachers call pulse rate discrete. Excel p.151 lists the pulse rate of a class under continuous data, but counting the students who have a pulse of 72 under discrete data.",
+"id": "p3-50"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Degree of pain (Mild, Moderate, Severe) is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Cooked data",
+"C": "Discrete data",
+"D": "Nominal data",
+"E": "Ordinal data"
+},
+"a": "E",
+"e": "Mild, moderate and severe are categories with a natural rank order but no equal, measurable distance between them, so this is an ordinal scale.",
+"k": "",
+"id": "p3-51"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Blood group (O, A, B, AB) is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Cooked data",
+"C": "Discrete data",
+"D": "Nominal data",
+"E": "Ordinal data"
+},
+"a": "D",
+"e": "Blood groups are named categories with no inherent order, so they are nominal data.",
+"k": "",
+"id": "p3-52"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The sum of all the positive and negative deviations about the mean is;",
+"o": {
+"A": "One",
+"B": "100",
+"C": "180",
+"D": "360",
+"E": "Zero"
+},
+"a": "E",
+"e": "By definition the deviations above and below the mean cancel out, so their algebraic sum is always zero; that is why deviations are squared (SD) or taken as absolute values (mean deviation).",
+"k": "",
+"id": "p3-53"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "There are four children in a family. This is an example of;",
+"o": {
+"A": "Nominal data",
+"B": "Ordinal data",
+"C": "Discrete data",
+"D": "Continuous data",
+"E": "Cooked data"
+},
+"a": "C",
+"e": "Discrete data are obtained by counting and take only whole numbers; a family cannot have 4.5 children.",
+"k": "",
+"id": "p3-54"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Most powerful and popular way of presenting ordinal / ranked data is;",
+"o": {
+"A": "Cumulative frequency table",
+"B": "Multiple bar chart",
+"C": "Relative frequency table",
+"D": "Pie chart",
+"E": "Simple table"
+},
+"a": "B",
+"e": "Categorical data, including ordinal data, are presented with bar diagrams; a multiple bar chart lets ranked categories be compared across groups. Pie charts show the parts of one whole and do not show order.",
+"k": "Poorly worded item. Bar charts are the standard way to show ordinal data, so B is the best choice.",
+"id": "p3-55"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Ogive is the name given to;",
+"o": {
+"A": "Cumulative frequency table",
+"B": "Cumulative frequency polygon",
+"C": "Cumulative relative frequency table",
+"D": "Frequency polygon",
+"E": "Scatter diagram"
+},
+"a": "B",
+"e": "An ogive is a cumulative frequency polygon (curve): cumulative frequencies plotted against the upper class limits, giving an S-shaped curve.",
+"k": "",
+"id": "p3-56"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Measurement of height as short, medium and tall is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Discrete data",
+"C": "Primary data",
+"D": "Ranked data",
+"E": "Secondary data"
+},
+"a": "D",
+"e": "Height measured in centimetres is continuous, but once it is grouped into ranked categories (short, medium, tall) it becomes ordinal or ranked data.",
+"k": "",
+"id": "p3-57"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Discrete data can be presented in any of the following forms except;",
+"o": {
+"A": "Bar chart",
+"B": "Histogram",
+"C": "Ogive",
+"D": "Pie chart",
+"E": "Scatter diagram"
+},
+"a": "B",
+"e": "A histogram, with its touching bars, is reserved for continuous data; discrete counts are shown with separated bars or a pie chart.",
+"k": "Flawed item: an ogive is also normally drawn for continuous data, but the expected exam answer is the histogram.",
+"id": "p3-58"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The ages of five children were recorded as 3, 5, 2, 7 and 8 years. Range of their ages is;",
+"o": {
+"A": "2 to 8 years",
+"B": "5 years",
+"C": "6 years",
+"D": "7 years",
+"E": "8 to 2 years"
+},
+"a": "C",
+"e": "Range = largest value minus smallest value = 8 - 2 = 6 years; it is expressed as a single difference, not as the two limits.",
+"k": "",
+"id": "p3-59"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Future trends of the events over a period of time are best presented by;",
+"o": {
+"A": "Frequency polygon",
+"B": "Line diagram",
+"C": "Ogive",
+"D": "Scatter diagram",
+"E": "Venn diagram"
+},
+"a": "B",
+"e": "A line diagram shows the trend of an event over time and can be extended to show the likely future trend.",
+"k": "",
+"id": "p3-60"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Number of doctors in a hospital is an example of;",
+"o": {
+"A": "Continuous data",
+"B": "Cooked data",
+"C": "Discrete data",
+"D": "Nominal data",
+"E": "Ordinal data"
+},
+"a": "C",
+"e": "Counts of whole items (doctors, live births, accidents) are discrete numerical data.",
+"k": "",
+"id": "p3-61"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a lab investigation report form, the column of sex is the example of;",
+"o": {
+"A": "Continuous data",
+"B": "Discrete data",
+"C": "Nominal data",
+"D": "Ordinal data",
+"E": "Ranked data"
+},
+"a": "C",
+"e": "Sex is divided into named categories (male/female) with no natural order, so it is nominal (categorical) data. Ordinal data have a rank order, e.g. mild, moderate, severe.",
+"k": "",
+"id": "p3-62"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which measure of central tendency is distorted by extreme values?",
+"o": {
+"A": "Arithmetic mean",
+"B": "Geometric mean",
+"C": "Harmonic mean",
+"D": "Weighted mean",
+"E": "Truncated mean"
+},
+"a": "A",
+"e": "The arithmetic mean uses the actual value of every observation, so one very large or small value pulls it strongly. A truncated mean removes the extremes before averaging.",
+"k": "",
+"id": "p3-63"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Hospital acquired infection is also called;",
+"o": {
+"A": "Cross infection",
+"B": "Disinfection",
+"C": "Fumigation",
+"D": "Iatrogenic infection",
+"E": "Nosocomial infection"
+},
+"a": "E",
+"e": "Nosocomial (hospital acquired) infection is one contracted in hospital that was neither present nor incubating at admission. Iatrogenic infection is caused specifically by a procedure or treatment, and cross infection means spread from one person to another.",
+"k": "",
+"id": "p3-64"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Single most effective way to prevent nosocomial infection is;",
+"o": {
+"A": "Hand washing",
+"B": "Antibiotics",
+"C": "Barrier between patient and doctor",
+"D": "Culture and sensitivity",
+"E": "Blood tests"
+},
+"a": "A",
+"e": "Hands of health workers are the commonest vehicle of cross infection in hospitals, so hand hygiene is the single most effective preventive measure. Antibiotic misuse actually promotes resistant hospital organisms.",
+"k": "",
+"id": "p3-65"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which of the following does not represent the submerged portion of the iceberg?",
+"o": {
+"A": "Diagnosed cases under treatment.",
+"B": "Undiagnosed cases",
+"C": "Pre symptomatic cases",
+"D": "Carriers",
+"E": "Subclinical cases"
+},
+"a": "A",
+"e": "The visible tip of the iceberg is the clinical cases that the physician sees and treats. Undiagnosed, presymptomatic, subclinical cases and carriers form the hidden submerged part.",
+"k": "",
+"id": "p3-66"
+},
+{
+"s": "Health systems and services",
+"q": "All are socioeconomic indicators except:",
+"o": {
+"A": "Family size adjusted life expectancy",
+"B": "Housing",
+"C": "GNP per capita",
+"D": "Life expectancy at birth",
+"E": "Literacy rate"
+},
+"a": "D",
+"e": "Socioeconomic indicators include per capita GNP, literacy, family size, housing (persons per room), unemployment and dependency ratio. Life expectancy at birth is a mortality indicator.",
+"k": "Option A is printed as 'Family size adjusted life expectancy', which is not a standard indicator. It is meant to be family size, a socioeconomic indicator, so D is the answer.",
+"id": "p3-67"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Prognosis is the prediction of;",
+"o": {
+"A": "Cause of illness",
+"B": "Complication of disease",
+"C": "Course of illness",
+"D": "Onset of illness",
+"E": "Outcome of illness"
+},
+"a": "E",
+"e": "Prognosis is the prediction of the probable outcome of a disease (recovery, disability or death). It takes the course into account, but the outcome is what is being forecast.",
+"k": "",
+"id": "p3-68"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "To control the rising incidence of non communicable diseases, legislation based on tobacco control will be adopted to prevent onset of the risk behavior. This prevention will be;",
+"o": {
+"A": "Primordial prevention",
+"B": "Health promotion",
+"C": "Specific protection",
+"D": "Disability limitation",
+"E": "Rehabilitation"
+},
+"a": "A",
+"e": "Preventing the emergence of a risk behaviour (smoking) in the population is primordial prevention. Specific protection targets a particular disease agent, e.g. immunisation.",
+"k": "The answer marked on this paper is C.",
+"id": "p3-69"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Antenatal service for detection of diseases which may lead to complications in pregnancy is an example of;",
+"o": {
+"A": "Primordial prevention",
+"B": "Primary prevention",
+"C": "Secondary prevention",
+"D": "Disability limitation",
+"E": "Rehabilitation"
+},
+"a": "C",
+"e": "Detecting an existing disease early so that it can be treated before complications develop is early diagnosis and prompt treatment, i.e. secondary prevention.",
+"k": "The answer marked on this paper is B.",
+"id": "p3-70"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "House fly in one setting give how many eggs?",
+"o": {
+"A": "100 to 120",
+"B": "120 to 150",
+"C": "150 to 250",
+"D": "300 to 600",
+"E": "600 to 900"
+},
+"a": "B",
+"e": "A female house fly lays about 120-150 eggs per batch, usually in decaying organic matter and manure, and several batches in her lifetime.",
+"k": "",
+"id": "p3-71"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Dengue can be prevented by;",
+"o": {
+"A": "Use of mosquito net",
+"B": "Fumigation",
+"C": "Both a and b",
+"D": "None of them",
+"E": "Room spray"
+},
+"a": "C",
+"e": "Dengue is prevented by protection from Aedes bites (nets, repellents, covering clothes) and by vector control such as space spraying or fumigation and destroying breeding sites.",
+"k": "",
+"id": "p3-72"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Vaccine preventable hepatitis includes?",
+"o": {
+"A": "Hepatitis A",
+"B": "Hepatitis B",
+"C": "Hepatitis C",
+"D": "Hepatitis D",
+"E": "Hepatitis E"
+},
+"a": "B",
+"e": "Hepatitis B vaccine is part of the EPI schedule (birth dose and in the pentavalent vaccine) and also prevents hepatitis D, which needs HBV to replicate. There is no vaccine for hepatitis C.",
+"k": "Hepatitis A also has an effective vaccine, so A is defensible. Hepatitis B is the expected answer because it is the one in the routine EPI schedule.",
+"id": "p3-73"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Main cause of ozone depletion is?",
+"o": {
+"A": "Air conditioner",
+"B": "Aerosol spray",
+"C": "Chlorofluorocarbon",
+"D": "Refrigerator",
+"E": "O3"
+},
+"a": "C",
+"e": "Chlorofluorocarbons release chlorine in the stratosphere, which destroys ozone. Air conditioners, refrigerators and aerosol sprays harm the ozone layer only because they release CFCs.",
+"k": "",
+"id": "p3-74"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Treatment for rabies exposures includes;",
+"o": {
+"A": "Anti-viral vaccine and rabies immune globulin",
+"B": "Anti-rabies vaccination and rabies immunoglobulin",
+"C": "Rabies antitoxins and tetanus toxoid",
+"D": "Injection of anti-rabies vaccine and Injectable antibiotics",
+"E": "Anti-tetanus injection and rabies immune globulin"
+},
+"a": "B",
+"e": "Post-exposure prophylaxis is wound washing plus anti-rabies vaccine, with rabies immunoglobulin infiltrated into the wound for category III exposures.",
+"k": "",
+"id": "p3-75"
+}
+]
+}
+]
+}

@@ -1,0 +1,1813 @@
+{
+"title": "Cmed Proff 2024 Solved",
+"intro": "The questions are in the same order as in the paper, 1 mark each. The answers were checked again for this site, so some differ from the ones marked on the paper. An exam note tells you when that happens.",
+"parts": [
+{
+"id": "p1",
+"t": "",
+"m": 120,
+"d": [
+{
+"s": "Concepts and epidemiology",
+"q": "In a clinical trial, the researcher chose to put the wealthy people in one type of treatment group and the poor people in another type of treatment group. This is likely to introduce which one of the following bias in the study?",
+"o": {
+"A": "Referral",
+"B": "Confounding",
+"C": "Classification",
+"D": "Reporting",
+"E": "Selection"
+},
+"a": "E",
+"e": "The groups differ from the start because the researcher chose who went where, which is selection bias: like is not compared with like. Random allocation prevents it. Wealth may then act as a confounder, but the error itself lies in how the groups were selected.",
+"k": "",
+"id": "p1-1"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Suppose you are interested in finding out how a new treatment of osteoporosis among women will work. Which one of the following is the best study design?",
+"o": {
+"A": "Case control study",
+"B": "Cohort study",
+"C": "Cross sectional study",
+"D": "Experimental study",
+"E": "Observational study"
+},
+"a": "D",
+"e": "Whether a new treatment works is best tested by an experimental study (randomized controlled trial), in which the investigator gives the treatment and compares the outcome with a control group. The other designs are observational.",
+"k": "",
+"id": "p1-2"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The relative risk of developing bladder cancer among smokers compared with non-smoker is an example of which one of the following type of variable?",
+"o": {
+"A": "Nominal",
+"B": "Continuous",
+"C": "Discrete",
+"D": "Interval",
+"E": "Ordinal"
+},
+"a": "B",
+"e": "Relative risk is the ratio of two incidence rates. It can take any value from zero upwards, including decimals, so it is a continuous numerical variable.",
+"k": "",
+"id": "p1-3"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In a study used for comparison of the prevalence of hepatitis B surface antigen in medical and dental students, Which one of the following statistical test will be used to analyse the data?",
+"o": {
+"A": "Chi-square test",
+"B": "Student t test",
+"C": "Correlation",
+"D": "Linear regression",
+"E": "Analysis of variance"
+},
+"a": "A",
+"e": "Both variables are qualitative (group and HBV status), so proportions are compared with the chi-square test; t-test and ANOVA compare means of numerical data.",
+"k": "",
+"id": "p1-4"
+},
+{
+"s": "Health systems and services",
+"q": "A researcher tells the persons on whom the research is being conducted that they have the right to withdraw from the study any time during the research. Which one of the following research ethical principles was applied?",
+"o": {
+"A": "Informed consent",
+"B": "Respect for autonomy",
+"C": "Beneficence",
+"D": "Justice",
+"E": "Confidentiality"
+},
+"a": "B",
+"e": "The right to leave a study at any time, without penalty, protects the participant as a person who decides freely: the principle of autonomy (respect for persons). Informed consent is the process by which this principle is put into practice.",
+"k": "",
+"id": "p1-5"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The use of matching as a technique to control for confounding is most appropriate for which one of the following types of study design?",
+"o": {
+"A": "A large scale cohort study",
+"B": "A case control study",
+"C": "A cross- sectional study with multiple variables",
+"D": "A clinical trial with a factorial design",
+"E": "A correlation study with a small number of countries"
+},
+"a": "B",
+"e": "Matching, selecting controls similar to cases for variables such as age and sex, is a basic step of a case control study to remove confounding.",
+"k": "",
+"id": "p1-6"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which one of the following is the definition of a sample?",
+"o": {
+"A": "Population of interest to a researcher",
+"B": "Quota from within the whole population",
+"C": "Subset of a population representative of the population of interest",
+"D": "Criterion used to define eligibility for the research study",
+"E": "Total number of persons of a specific demographic group"
+},
+"a": "C",
+"e": "A sample is a portion of the population that should carry its essential characteristics so that results can be generalised back to it.",
+"k": "The paper did not show all the options, so options were added to make the question answerable.",
+"id": "p1-7"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 30 years old man presented in emergency in POF hospital with complaint of severe headache and vomiting. On examination neck stiffness was found. He has just returned from hajj and gives no history of preceding ailment or injury. The most probable diagnosis is",
+"o": {
+"A": "Meningitis",
+"B": "Tetanus",
+"C": "Brain abscess",
+"D": "Cerebral Malaria",
+"E": "Tuberculosis"
+},
+"a": "A",
+"e": "Severe headache, vomiting and neck stiffness in a returning Hajj pilgrim suggest meningococcal meningitis. Mass gatherings favour its spread, which is why meningococcal vaccination is required for Hajj.",
+"k": "",
+"id": "p1-8"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "An unusual occurrence of cases of diarrhoea with blood in stool was reported in a city of Sindh. A team of field epidemiologists was called to investigate. Which action will be taken first by the team",
+"o": {
+"A": "Making spot map of the area",
+"B": "Confirmation of existence of epidemic",
+"C": "Verification of diagnosis",
+"D": "Hypothesis testing",
+"E": "Water testing"
+},
+"a": "C",
+"e": "The first step in investigating an epidemic is verification of the diagnosis, followed by confirmation that an epidemic exists, defining the population at risk, rapid search for cases, data analysis and hypothesis formulation and testing.",
+"k": "",
+"id": "p1-9"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Twelve members family was living in a house consisting of two rooms. Which disease is most likely to be common in the given situation?",
+"o": {
+"A": "Asthma",
+"B": "Tuberculosis",
+"C": "CA Bronchus",
+"D": "Cystic fibrosis",
+"E": "Pharyngitis"
+},
+"a": "B",
+"e": "Overcrowding with poor ventilation favours airborne spread of tuberculosis from an open case to household contacts. Asthma, bronchial cancer and cystic fibrosis are not infectious, and pharyngitis is a less typical answer for overcrowding.",
+"k": "",
+"id": "p1-10"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 45year old male working as a cook in a restaurant has been diagnosed with Shigellosis. For how long should be the period of isolation?",
+"o": {
+"A": "Until the signs and symptoms subside",
+"B": "Till he completes the 5 days of antibiotic",
+"C": "Until two consecutive stool cultures are negative",
+"D": "Until three consecutive stool cultures are negative",
+"E": "No need for isolation"
+},
+"a": "C",
+"e": "Food handlers with shigellosis are excluded until two consecutive stool cultures, taken at least 24 hours apart and 48 hours after stopping antibiotics, are negative, because they can shed bacilli after symptoms resolve.",
+"k": "The answer marked on this paper is D. Disputed: older textbooks ask for three consecutive negative cultures; two is the current public health rule. Confirm with your teacher.",
+"id": "p1-11"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The suspected cholera cases of the deadly waterborne disease in Yemen in 2017 hit the half a million mark; what is the first step that should be taken to contain the epidemic;",
+"o": {
+"A": "Cholera vaccination to all individuals",
+"B": "Primary chemoprophylaxis",
+"C": "Safe water supply and sanitation",
+"D": "Treat everyone with tetracycline",
+"E": "Treat everyone with third generation antibiotics"
+},
+"a": "C",
+"e": "Cholera is water-borne, so safe water and sanitary disposal of excreta break the chain of transmission and come first. Mass antibiotic treatment is not recommended, and cholera vaccine only supplements safe water and sanitation.",
+"k": "",
+"id": "p1-12"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "To calculate the incidence rate of malaria in children of 1 to 5 years of age group in a village in one year, the denominator should be",
+"o": {
+"A": "Total population of the village in the same year",
+"B": "Total number of infants of village in the same year",
+"C": "Total number of live births in the village in the same year",
+"D": "Total number of children 1 to 5 years of age group in the village in same year",
+"E": "Total children from birth till 18 years of age in the same year"
+},
+"a": "D",
+"e": "The denominator of an incidence rate is the population at risk, here the children aged 1 to 5 years in that village during that year. Using the whole population or other age groups would dilute the rate.",
+"k": "",
+"id": "p1-13"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "At Lahore Grammar School a student of class II developed mumps. He was isolated from other children till swelling subsided and his brother of class-IV who looked apparently healthy was also advised to be away from school for about a fortnight. His brother's type of carrier state is most likely to be:",
+"o": {
+"A": "Incubatory",
+"B": "Healthy",
+"C": "Convalescent",
+"D": "Temporary",
+"E": "Recovery"
+},
+"a": "A",
+"e": "An incubatory carrier sheds the agent during the incubation period, before symptoms appear; mumps is communicable for some days before the parotid swelling. The healthy-looking exposed brother may already be incubating the infection, hence the exclusion.",
+"k": "",
+"id": "p1-14"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 30 years old man went in Benazir Bhutto's rally at Rawalpindi, where in a suicidal attack he got a penetrating injury on his leg. The emergency treatment was given. His immunity status against tetanus is not known. The required anti tetanus measures are",
+"o": {
+"A": "Toxoid one dose",
+"B": "Toxoid one dose + TIG",
+"C": "Toxoid complete course",
+"D": "Toxoid complete course + TIG",
+"E": "Fifteen hundred international units of ATS"
+},
+"a": "D",
+"e": "With unknown or incomplete immunization and a tetanus-prone wound, give TIG (passive) at once plus the first dose of toxoid at another site, and complete the full toxoid course.",
+"k": "",
+"id": "p1-15"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A General Practitioner purchased BCG vaccine for his clinic He should store this vaccine at his clinic in:",
+"o": {
+"A": "A dark place",
+"B": "Deep freezer",
+"C": "Water carrier",
+"D": "Refrigerator",
+"E": "Shelf"
+},
+"a": "D",
+"e": "At health facility level all EPI vaccines, including freeze-dried BCG, are kept in the refrigerator at +2 to +8 degrees C; freezer storage is only for OPV at higher stores.",
+"k": "Excel's older cold chain table lists BCG among freezer vaccines. Current Pakistan EPI practice keeps it at +2 to +8 degrees C at clinic level.",
+"id": "p1-16"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A 55 years old hypertensive patient was admitted in the Medical Ward with cerebral stroke. After treatment he recovered but was unable to move his right lower limb. He was advised physiotherapy. This type of assistance is:",
+"o": {
+"A": "Health promotion",
+"B": "Specific protection",
+"C": "Disability limitation",
+"D": "Rehabilitation",
+"E": "Primary prevention"
+},
+"a": "D",
+"e": "Rehabilitation restores the person with a residual disability to the highest possible level of function, e.g. physiotherapy after a stroke. Disability limitation is treatment during the illness to prevent progression to disability.",
+"k": "",
+"id": "p1-17"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 45 years old male morbidly obese presented with history of polyuria & polydipsia. His blood sugar is 240 mg/dL. Most likely diagnosis is:",
+"o": {
+"A": "Diabetes Mellitus type 1",
+"B": "Diabetes Mellitus type 2",
+"C": "Maturity onset diabetes of young",
+"D": "Diabetes insipidus (neurogenic)",
+"E": "Metabolic syndrome"
+},
+"a": "B",
+"e": "Obesity, middle age and hyperglycaemia with osmotic symptoms point to type 2 diabetes; type 1 and MODY present young, and diabetes insipidus does not raise blood sugar.",
+"k": "",
+"id": "p1-18"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 20 years old gentleman presented to the emergency department with history of abdominal pain an after words loss of consciousness. His mother told that he was having polydipsia, polyphagia for last few days. His blood sugar was 700 mg/dL & urinary ketones were positive. The likely diagnosis is:",
+"o": {
+"A": "Hyperosmolar coma",
+"B": "Diabetic ketoacidosis",
+"C": "Diabetes Mellitus type 2",
+"D": "Diabetes insipidus",
+"E": "Insulin dependent diabetes"
+},
+"a": "B",
+"e": "A young patient with very high sugar, ketonuria, abdominal pain and coma has diabetic ketoacidosis; hyperosmolar state occurs in older type 2 patients without significant ketosis.",
+"k": "",
+"id": "p1-19"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A child of 1 year presents with muscle wasting, loss of subcutaneous fat with no signs of edema and weight below 60% of WHO standard. The mother gives history of not giving enough proteins and other nutrients to the child after six months of age. The likely diagnosis is:",
+"o": {
+"A": "Kwashiorkor",
+"B": "Marasmus",
+"C": "Marasmus & kwashiorkor",
+"D": "Under nutrition",
+"E": "Growth failure"
+},
+"a": "B",
+"e": "Weight below 60% of standard with severe muscle wasting, loss of subcutaneous fat and no oedema is marasmus. Kwashiorkor has oedema with weight 60-80%.",
+"k": "",
+"id": "p1-20"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A strict vegetarian 23 years old foreign student is having lethargy, easy fatigue and palpitations. He is found to have macrocytic anemia on blood CP. He is suffering from deficiency of vitamin:",
+"o": {
+"A": "A",
+"B": "B1",
+"C": "B6",
+"D": "B12",
+"E": "B5"
+},
+"a": "D",
+"e": "Vitamin B12 is found only in animal foods, so strict vegetarians develop B12 deficiency with macrocytic (megaloblastic) anaemia.",
+"k": "",
+"id": "p1-21"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Calculate the body mass index (BMI) for a patient whose height is 1.75 m and whose weight is 99 kg.",
+"o": {
+"A": "30",
+"B": "31",
+"C": "32",
+"D": "33",
+"E": "34"
+},
+"a": "C",
+"e": "BMI = weight (kg) / height (m) squared = 99 / (1.75 x 1.75) = 99 / 3.0625 = 32.3, which rounds to 32 (obese).",
+"k": "",
+"id": "p1-22"
+},
+{
+"s": "Reproductive and child health",
+"q": "How many calories should a woman eat each day during pregnancy?",
+"o": {
+"A": "Less than 200 kCal",
+"B": "An additional 200-300 kCal in the third trimester only",
+"C": "An additional 200-300 kCal in the second and third trimester",
+"D": "An additional 200-300 kCal throughout pregnancy",
+"E": "No change from prepregnant levels"
+},
+"a": "C",
+"e": "Energy needs barely change in the first trimester; the extra roughly 300 kcal/day is needed in the second and third trimesters when fetal growth is rapid.",
+"k": "",
+"id": "p1-23"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "In a region with a high prevalence of iodine deficiency, a public health initiative is launched and the government decides to implement a food fortification program. Which of the following staple foods is most likely to be selected for iodine fortification?",
+"o": {
+"A": "Wheat flour",
+"B": "Fresh fruits",
+"C": "Ground nuts",
+"D": "White rice",
+"E": "Fresh vegetables"
+},
+"a": "A",
+"e": "Iodine fortification needs a staple eaten by everyone in steady amounts; among these options only wheat flour (used for bread) is a processed staple suitable for fortification, while fresh fruits and vegetables cannot be fortified. Salt is the usual vehicle in practice.",
+"k": "",
+"id": "p1-24"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "An epidemic of gastroenteritis affected more than 500 people in a city. Samples of water were taken from different sites of the supply system. Which content is suggestive of water born epidemic",
+"o": {
+"A": "Nitrates",
+"B": "Chlorides",
+"C": "High pH",
+"D": "Coliforms",
+"E": "Fluoride"
+},
+"a": "D",
+"e": "Coliform organisms, especially E. coli, are the indicators of faecal contamination of water and point to a water-borne outbreak. Nitrates only suggest past organic pollution.",
+"k": "",
+"id": "p1-25"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Allahdita was working in textile industry for three years. For the last six days he cannot hear things properly. He went to his local GP who diagnosed him as a case of hearing loss and advised him to seek compensation. The industrial hospital doctors denied his request and diagnosed a case of auditory fatigue. In order to have the permanent loss of hearing one requires continuous exposure to noise above which threshold?",
+"o": {
+"A": "60 db",
+"B": "80 db",
+"C": "100 db",
+"D": "120 db",
+"E": "140 db"
+},
+"a": "C",
+"e": "Auditory fatigue appears around 90 dB and is temporary, while permanent deafness follows repeated or continuous exposure to noise around 100 dB. 140 dB is the threshold of pain and above 160 dB the eardrum may rupture.",
+"k": "",
+"id": "p1-26"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Dr Shahzad is working in radio oncology department. The doctors working in the radiology department should be aware of which of the following?",
+"o": {
+"A": "Alpha rays",
+"B": "Beta rays",
+"C": "Gamma rays",
+"D": "Delta rays",
+"E": "Protons"
+},
+"a": "C",
+"e": "Teletherapy units (e.g. cobalt-60) emit gamma rays, which are highly penetrating and are the main occupational hazard in radiotherapy departments.",
+"k": "",
+"id": "p1-27"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "In a house consisting of two living rooms, the door and windows are facing each other. This will provide which of the following?",
+"o": {
+"A": "Low humidity",
+"B": "Aspiration",
+"C": "Cross ventilation",
+"D": "Diffusion",
+"E": "Acoustic discomfort"
+},
+"a": "C",
+"e": "Openings placed on opposite walls allow air to flow straight through the room, which is cross ventilation, the most effective form of natural ventilation.",
+"k": "",
+"id": "p1-28"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A family of husband, wife and mother-in-law are brought to ER with mental confusion, loss of memory, labored breathing eventually leading to coma. There is history of using coal fire. What is the most probable diagnosis?",
+"o": {
+"A": "CO2 poisoning",
+"B": "CO poisoning",
+"C": "Hydrogen sulphide poisoning",
+"D": "Sulphur dioxide poisoning",
+"E": "Nitrogen dioxide poisoning"
+},
+"a": "B",
+"e": "Incomplete burning of coal in a closed room produces carbon monoxide, which binds haemoglobin over 200 times more strongly than oxygen and causes hypoxic confusion, memory loss and coma.",
+"k": "",
+"id": "p1-29"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "What is the primary cause of ozone depletion in the Earth's stratosphere?",
+"o": {
+"A": "Volcanic eruptions",
+"B": "Greenhouse gas emissions",
+"C": "Chlorofluorocarbons",
+"D": "Solar radiation",
+"E": "Industrial waste"
+},
+"a": "C",
+"e": "Chlorofluorocarbons release chlorine in the stratosphere, which destroys ozone; the ozone layer normally filters harmful ultraviolet radiation.",
+"k": "",
+"id": "p1-30"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Which of the following gases is the most abundant greenhouse gas in Earth's atmosphere?",
+"o": {
+"A": "Oxygen",
+"B": "Nitrogen",
+"C": "Carbon dioxide",
+"D": "Methane",
+"E": "Ethane"
+},
+"a": "C",
+"e": "Carbon dioxide is the most abundant greenhouse gas among these options and the main man-made one, released by burning fossil fuels. Nitrogen and oxygen are more abundant in air but are not greenhouse gases.",
+"k": "Strictly, water vapour is the most abundant greenhouse gas, but it is not offered; carbon dioxide is the best answer.",
+"id": "p1-31"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A mother brought her infant to a doctor and told him about the severe itching and restlessness at night. Examination revealed presence of burrows and vesicles especially on sides of fingers and finger webs. What is the most likely diagnosis?",
+"o": {
+"A": "Scabies",
+"B": "Insect bite",
+"C": "Round worm",
+"D": "Ring worm",
+"E": "Onchocerciasis"
+},
+"a": "A",
+"e": "Nocturnal itching with burrows in the finger webs is diagnostic of scabies caused by the itch mite Sarcoptes scabiei. Ringworm is a fungal infection with annular scaly patches.",
+"k": "",
+"id": "p1-32"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "What is the primary mode of transmission of Zika virus?",
+"o": {
+"A": "Direct person-to-person contact",
+"B": "Consumption of contaminated water",
+"C": "Mosquito bite",
+"D": "Contact with infected animals",
+"E": "Sexual contact"
+},
+"a": "C",
+"e": "Zika is a flavivirus transmitted mainly by the bite of Aedes mosquitoes. Sexual and mother-to-fetus transmission occur but are secondary routes.",
+"k": "",
+"id": "p1-33"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which parasitic worm is commonly transmitted through the ingestion of contaminated food or water and can grow into adult worms in the human intestines?",
+"o": {
+"A": "Hookworm",
+"B": "Schistosome",
+"C": "Ascaris",
+"D": "Trichinella",
+"E": "Tapeworm"
+},
+"a": "C",
+"e": "Ascaris eggs are swallowed with contaminated food or water and the adults live in the small intestine. Hookworm and schistosome larvae penetrate skin, and Trichinella is acquired from meat with its larvae encysting in muscle.",
+"k": "",
+"id": "p1-34"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "What is the term for the process of an organism living inside a host and obtaining nutrients at the host's expense?",
+"o": {
+"A": "Symbiosis",
+"B": "Commensalism",
+"C": "Parasitism",
+"D": "Mutualism",
+"E": "Dependence"
+},
+"a": "C",
+"e": "Parasitism is an association in which one organism benefits at the expense of the host. In commensalism one benefits without harming the other, and in mutualism both benefit.",
+"k": "",
+"id": "p1-35"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A 42 year old coal mine worker since 18 years presented with chronic cough and breathlessness. The most likely diagnosis is:",
+"o": {
+"A": "Asbestosis",
+"B": "Anthracosis",
+"C": "Byssinosis",
+"D": "Bagassosis",
+"E": "Silicosis"
+},
+"a": "B",
+"e": "Anthracosis (coal workers' pneumoconiosis) follows prolonged inhalation of coal dust; it may progress to progressive massive fibrosis in the upper lobes and black sputum (melanoptysis).",
+"k": "",
+"id": "p1-36"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A shipyard worker presents with increasing breathlessness. His X-ray shows ground glass appearance in lower two thirds of lungs. He is likely to be suffering from:",
+"o": {
+"A": "Anthracosis",
+"B": "Silicosis",
+"C": "Asbestosis",
+"D": "Byssinosis",
+"E": "Bagassosis"
+},
+"a": "C",
+"e": "Shipyard workers are exposed to asbestos used for insulation, and ground glass shadowing in the lower two thirds of the lungs is typical of asbestosis. Silicosis mainly affects the upper zones with a snow storm appearance.",
+"k": "",
+"id": "p1-37"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A worker who had been in the battery manufacturing unit for the last 20 years, reported to you with complaints of loss of appetite and abdominal colic of 2 weeks duration. You will prefer to investigate him for:",
+"o": {
+"A": "Cholecystitis",
+"B": "Lead poisoning",
+"C": "Appendicitis",
+"D": "Ca stomach",
+"E": "Silicosis"
+},
+"a": "B",
+"e": "Storage battery manufacture is the classic source of inorganic lead exposure, which causes loss of appetite, abdominal colic and constipation, a blue line on the gums, anaemia and wrist drop.",
+"k": "",
+"id": "p1-38"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A 56 years old male, non-smoker who has worked in the cotton industry for the past 23 years, presented to the local dispensary with fever, malaise, chronic cough and progressive dyspnea for the past 6 months. The chest radiograph showed hyperinflated lung fields. What could be the most probable diagnosis?",
+"o": {
+"A": "Silicosis",
+"B": "Asbestosis",
+"C": "Anthracosis",
+"D": "Byssinosis",
+"E": "Bagassosis"
+},
+"a": "D",
+"e": "Long exposure to cotton dust with chronic cough and progressive breathlessness is byssinosis. Bagassosis is due to sugarcane dust, anthracosis to coal dust and silicosis to silica.",
+"k": "",
+"id": "p1-39"
+},
+{
+"s": "Health systems and services",
+"q": "What are the steps taken to ensure that appropriate systems and resources are in place to provide prompt effective assistance to disaster victims thus facilitating relief measures and rehabilitation of services?",
+"o": {
+"A": "Disaster Preparedness",
+"B": "Disaster Mitigation",
+"C": "Disaster Reporting",
+"D": "Disaster Impact",
+"E": "Disaster Response"
+},
+"a": "A",
+"e": "This is the objective of disaster preparedness: having systems, procedures and resources ready before the disaster. Mitigation instead aims to prevent hazards or lessen their effects.",
+"k": "",
+"id": "p1-40"
+},
+{
+"s": "Health systems and services",
+"q": "The water and power development and public health engineering are the two areas which are working with the health department for control of diarrheal and gastrointestinal diseases in Rawalpindi District, which is an example of which of the following?",
+"o": {
+"A": "Equity in distribution",
+"B": "Equality of resources",
+"C": "Sustainability of program",
+"D": "Appropriate technology",
+"E": "Inter-sectoral collaboration"
+},
+"a": "E",
+"e": "Non-health sectors (water and engineering) cooperating with health to tackle a health problem is intersectoral collaboration, a core PHC principle.",
+"k": "",
+"id": "p1-41"
+},
+{
+"s": "Health systems and services",
+"q": "In Pakistan about 50% population is illiterate and smoking is mostly prevalent among the poor. The Government has started giving pictorial warnings instead of written, to have a greater impact of health education on smokers. This strategy is more focused on which of the following?",
+"o": {
+"A": "Message",
+"B": "Receiver",
+"C": "Sender",
+"D": "Channel",
+"E": "Planning"
+},
+"a": "B",
+"e": "The change from words to pictures is made because the target audience (receiver) is largely illiterate and cannot decode a written message, so the strategy is built around the receiver. Effective communication always starts from the level of understanding of the receiver.",
+"k": "\"Message\" is sometimes argued, since it is the form of the message that changes. The book key is Receiver, because the change is driven by the illiteracy of the audience.",
+"id": "p1-42"
+},
+{
+"s": "Health systems and services",
+"q": "Which step in the health planning cycle involves comparing the actual results with the intended goals and objectives?",
+"o": {
+"A": "Assessment",
+"B": "Monitoring",
+"C": "Evaluation",
+"D": "Planning",
+"E": "Surveillance"
+},
+"a": "C",
+"e": "Evaluation measures the extent to which objectives have been achieved. Monitoring is the day-to-day follow up of activities to ensure they proceed as planned.",
+"k": "",
+"id": "p1-43"
+},
+{
+"s": "Health systems and services",
+"q": "In the context of health planning, what does the term \"needs assessment\" refer to?",
+"o": {
+"A": "Evaluating the success of a program",
+"B": "Identifying health requirements of a population",
+"C": "Allocating financial resources",
+"D": "Allocating human resources",
+"E": "Developing SMART objectives"
+},
+"a": "B",
+"e": "Needs assessment is the systematic identification of a population's health needs and gaps, which forms the basis for setting priorities and objectives.",
+"k": "",
+"id": "p1-44"
+},
+{
+"s": "Other",
+"q": "In cobra envenomation, death occurs due to which one of the following reasons?",
+"o": {
+"A": "Respiratory failure",
+"B": "Stroke",
+"C": "Internal hemorrhages",
+"D": "Nephrotoxicity",
+"E": "Cardiac failure"
+},
+"a": "A",
+"e": "Cobra venom is neurotoxic, and death results from paralysis of the respiratory muscles. Internal haemorrhage and renal failure are features of viper bites.",
+"k": "",
+"id": "p1-45"
+},
+{
+"s": "Other",
+"q": "All of the following are the constituents of snake venom except",
+"o": {
+"A": "Hyaluronidase",
+"B": "Phospholipase A2",
+"C": "Transaminase",
+"D": "Endonuclease",
+"E": "Lipase"
+},
+"a": "C",
+"e": "Snake venom is modified saliva containing enzymes such as proteinases, phospholipases, hyaluronidase (spreading factor), nucleases and cholinesterase, plus neurotoxins and haemolysins. Transaminase is not a venom constituent.",
+"k": "",
+"id": "p1-46"
+},
+{
+"s": "Health systems and services",
+"q": "According to WHO, the secondary level care facility includes:",
+"o": {
+"A": "Basic health unit",
+"B": "Tehsil Headquarter hospital",
+"C": "District Headquarter hospital",
+"D": "Tertiary care hospital",
+"E": "Rural health center"
+},
+"a": "C",
+"e": "In Pakistan, secondary care is provided at THQ and DHQ hospitals, which handle more complex problems and support the primary level. BHUs and RHCs are primary level, teaching hospitals tertiary.",
+"k": "In Pakistan the Tehsil Headquarter hospital is also a secondary level facility, so two options are defensible; the District Headquarter hospital is the standard answer.",
+"id": "p1-47"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A researcher wants to carry out 'screening' to identify the missing cases of disease in a specific community. For this purpose, the subjects to be chosen for screening test should be:",
+"o": {
+"A": "Persons with mild illness",
+"B": "Persons without an apparent illness",
+"C": "Persons with overt disease",
+"D": "Persons with malignant disease",
+"E": "Persons cured from disease"
+},
+"a": "B",
+"e": "Screening is the search for unrecognised disease by rapidly applied tests in apparently healthy people. People with overt illness need diagnosis and treatment, not screening.",
+"k": "",
+"id": "p1-48"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Koplik's spots are diagnostic for:",
+"o": {
+"A": "Small Pox",
+"B": "Measles",
+"C": "Chicken Pox",
+"D": "Mumps",
+"E": "Rubella"
+},
+"a": "B",
+"e": "Koplik's spots are small bluish-white spots on a red base on the buccal mucosa opposite the lower molars, appearing in the prodromal stage of measles before the rash. They are pathognomonic of measles, which spreads by respiratory droplets.",
+"k": "",
+"id": "p1-49"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Global Eradication of small pox in",
+"o": {
+"A": "June 1970",
+"B": "May 1980",
+"C": "Jan 1977",
+"D": "Dec 1999",
+"E": "Oct 1997"
+},
+"a": "B",
+"e": "The last natural case was in Somalia in 1977, the eradication was certified in December 1979, and the World Health Assembly formally declared it in May 1980.",
+"k": "",
+"id": "p1-50"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "44 years middle aged bearded man presented with acute polydipsia. He is obese and has high blood pressure. He has eaten parathas and kebabs for his breakfast today. The gold standard laboratory investigation would be:",
+"o": {
+"A": "BSR",
+"B": "Oral glucose tolerance test",
+"C": "Urine sugar",
+"D": "Serum lipid profile",
+"E": "Stool RE"
+},
+"a": "B",
+"e": "The oral glucose tolerance test (2-hour value after 75 g glucose) is the gold standard for diagnosing diabetes; a random sugar after a heavy meal is only a pointer.",
+"k": "The paper did not show all the options, so options were added to make the question answerable.",
+"id": "p1-51"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The changes in the size of population are indicated by five stages of demographic transition. Pakistan is currently in the:",
+"o": {
+"A": "First stage",
+"B": "Third stage",
+"C": "Second stage",
+"D": "Fourth stage",
+"E": "Fifth stage"
+},
+"a": "B",
+"e": "Pakistan's birth and death rates are both falling, with births still above deaths, which is the third (late expanding) stage. The stages are 1 high stationary, 2 early expanding, 3 late expanding, 4 low stationary and 5 declining.",
+"k": "",
+"id": "p1-52"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Dependency ratio is the proportion of economically dependents to economically independents and is calculated to be 68 for Pakistan. In calculating the dependency ratio numerator is expressed as:",
+"o": {
+"A": "Population under 10 years and 60 years and above",
+"B": "Population under 10 years and 65 years and above",
+"C": "Population under 15 years and 60 years and above",
+"D": "Population under 10 years and 55 years and above",
+"E": "Population under 15 years and 65 years and above"
+},
+"a": "E",
+"e": "The numerator is the dependent population, those under 15 plus those 65 and over; the denominator is the 15-64 year working-age group.",
+"k": "",
+"id": "p1-53"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A child of 1 year presents with muscle wasting, loss of subcutaneous fat without generalized edema and weight below 60% of WHO standard. The likely diagnosis is:",
+"o": {
+"A": "Kwashiorkor",
+"B": "Marasmus",
+"C": "Scurvy",
+"D": "Rickets",
+"E": "Beriberi"
+},
+"a": "B",
+"e": "Weight below 60% of standard with severe muscle wasting, loss of subcutaneous fat and no oedema is marasmus. Kwashiorkor has oedema with weight 60-80%.",
+"k": "",
+"id": "p1-54"
+},
+{
+"s": "Reproductive and child health",
+"q": "A pregnant woman wants information about her requirement of calories per day during pregnancy. You suggest an increase of:",
+"o": {
+"A": "250 kcal",
+"B": "450 kcal",
+"C": "350 kcal",
+"D": "550 kcal",
+"E": "650 kcal"
+},
+"a": "C",
+"e": "An extra 350 kcal/day is recommended during pregnancy (second and third trimesters), compared with about 550-600 kcal/day extra during lactation.",
+"k": "",
+"id": "p1-55"
+},
+{
+"s": "Health systems and services",
+"q": "In order to reduce kyphosis, the public health experts recommend following desk for school children?",
+"o": {
+"A": "Plus desk",
+"B": "Minus desk",
+"C": "Zero desk",
+"D": "Steel desk",
+"E": "Wooden desk"
+},
+"a": "B",
+"e": "In a minus (negative) desk the edge of the desk overhangs the seat, so the child sits erect at a proper distance from the desk, preventing kyphosis and scoliosis; plus desks make the child bend forward.",
+"k": "",
+"id": "p1-56"
+},
+{
+"s": "Reproductive and child health",
+"q": "A 45 years old female wants to use oral contraceptive pills. She is 55 kg of weight and beetle chewer. On general examination she was found to be suffering from mild depression. This contraceptive method should be used cautiously in this woman because of her:",
+"o": {
+"A": "Age",
+"B": "Excess weight",
+"C": "Menorrhagea",
+"D": "Beetle chewing habit",
+"E": "Depression"
+},
+"a": "A",
+"e": "Combined pills should not be used in women over 40 because cardiovascular and thrombotic risks rise with age. Mild depression is a lesser relative caution and her weight is normal.",
+"k": "",
+"id": "p1-57"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Waste water from kitchens and bathroom, which does not contains human excreta, is called",
+"o": {
+"A": "Sullage",
+"B": "Scum",
+"C": "Sewage",
+"D": "Sludge",
+"E": "Sewer"
+},
+"a": "A",
+"e": "Sullage is waste water without human excreta. Sewage contains human excreta, sludge is the settled solid matter and a sewer is the pipe that carries sewage.",
+"k": "",
+"id": "p1-58"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "In Purification of water on a large scale, the optimum period of storage of river water is considered to be as,",
+"o": {
+"A": "7-8 days",
+"B": "10-14 days",
+"C": "13-17 days",
+"D": "19-21 days",
+"E": "22-24 days"
+},
+"a": "B",
+"e": "The optimum storage period for river water is 10-14 days. Longer storage allows algae and other plant growth that gives bad taste and odour.",
+"k": "",
+"id": "p1-59"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A lady health worker was instructed to explain house wives in village about methods generally available for purifying water on an individual or domestic scale. Which of the following methods she will avoid to explain?",
+"o": {
+"A": "Boiling of water",
+"B": "Use of Chlorine tablets",
+"C": "Use of Iodine",
+"D": "Use of Potassium permanganate",
+"E": "Use of Slow sand filter"
+},
+"a": "E",
+"e": "Slow sand filtration is a method of large-scale (community) purification. Household methods include boiling, chlorine tablets, bleaching powder, iodine, potassium permanganate and domestic filters.",
+"k": "",
+"id": "p1-60"
+},
+{
+"s": "Health systems and services",
+"q": "Health equity refers to which of the following?",
+"o": {
+"A": "Right to fair distribution of health services",
+"B": "Disparities in health status among individuals",
+"C": "Discrimination inherent in health care",
+"D": "Statistical differences in health between groups",
+"E": "Right to equal distribution of health services"
+},
+"a": "A",
+"e": "Equity means fair distribution of health services according to need, irrespective of ability to pay. Equal (identical) distribution is equality, which is a different concept.",
+"k": "",
+"id": "p1-61"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In order to provide information about the new and changing trends in the health status of the population a continuous scrutiny of factors that determine the occurrence and distribution of disease and other conditions of ill health in a community is carried out by public health specialists. What this process is known as?",
+"o": {
+"A": "Monitoring",
+"B": "Surveillance",
+"C": "Disease control",
+"D": "System analysis",
+"E": "Evaluation"
+},
+"a": "B",
+"e": "Surveillance is continuous scrutiny of disease occurrence and its determinants, with information fed back for action. Monitoring is the routine checking of performance of an activity against plans.",
+"k": "",
+"id": "p1-62"
+},
+{
+"s": "Health systems and services",
+"q": "For rural population in Pakistan health department has introduced a homemade fluid for oral rehydration. This describes which of the principle of primary healthcare?",
+"o": {
+"A": "Community participation",
+"B": "Appropriate technology",
+"C": "Feasibility",
+"D": "Suitability",
+"E": "Equity"
+},
+"a": "B",
+"e": "ORS is cheap, simple, acceptable and scientifically sound, fulfilling the 4 A's of appropriate technology (available, affordable, accessible, acceptable).",
+"k": "",
+"id": "p1-63"
+},
+{
+"s": "Health systems and services",
+"q": "What is it called if the life expectancy is calculated subtracting probable duration of bed disability and inability to perform major activities?",
+"o": {
+"A": "Disability adjusted life years",
+"B": "Health adjusted life years",
+"C": "Health related quality of life",
+"D": "Physical quality of life index",
+"E": "Sullivan's index"
+},
+"a": "E",
+"e": "Sullivan's index is life expectancy minus the probable duration of bed disability and inability to perform major activities, i.e. expectation of life free of disability.",
+"k": "",
+"id": "p1-64"
+},
+{
+"s": "Health systems and services",
+"q": "In which WHO region, Pakistan is located?",
+"o": {
+"A": "South East Asian",
+"B": "African",
+"C": "Eastern Mediterranean",
+"D": "American",
+"E": "Western pacific"
+},
+"a": "C",
+"e": "Pakistan belongs to WHO's Eastern Mediterranean Region, whose regional office is in Cairo, Egypt. India and Bangladesh are in SEARO, a common trap.",
+"k": "",
+"id": "p1-65"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Census, registration of vital events, sample registration system, notification of disease, hospital records, disease register, population surveys are sources of:",
+"o": {
+"A": "Health management information system",
+"B": "Health education management system",
+"C": "Health communication system",
+"D": "Health advisory system",
+"E": "Program planning management system"
+},
+"a": "A",
+"e": "These are the standard sources of health information that feed a health management information system (HMIS), used for planning and evaluating health services.",
+"k": "",
+"id": "p1-66"
+},
+{
+"s": "Health systems and services",
+"q": "While conducting a research, Mr. A is very apprehensive about the information and data collected from him. The researcher reassures him that his information will be protected and not shared with anybody else. What is this ethical principle called?",
+"o": {
+"A": "Confidentiality",
+"B": "Beneficence",
+"C": "Non-maleficence",
+"D": "Autonomy",
+"E": "Scientific validity"
+},
+"a": "A",
+"e": "Keeping a participant's personal data protected and undisclosed is confidentiality.",
+"k": "",
+"id": "p1-67"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "While investigating a point source epidemic, it was found that 120 teenagers ate five different food items at a birthday party (burgers, pizzas, fried fish, rice and fruit salad). Relative risk was calculated for all these food items. It was concluded that fried fish was not responsible for this epidemic. Which of the following could be the relative risk for fried fish?",
+"o": {
+"A": "1.0",
+"B": "1.7",
+"C": "2.7",
+"D": "3.7",
+"E": "4.7"
+},
+"a": "A",
+"e": "A relative risk of 1 means the attack rate is the same in those who ate and did not eat the item, i.e. no association. Any value above 1 (such as 1.7) implies increased risk.",
+"k": "",
+"id": "p1-68"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "In calculating BMI, we need two variables height and weight. What type of variables these both are?",
+"o": {
+"A": "Discrete",
+"B": "Continuous",
+"C": "Qualitative",
+"D": "Absolute",
+"E": "Binominal"
+},
+"a": "B",
+"e": "Height and weight are measured on a scale and can take any value with decimals, so both are continuous quantitative variables.",
+"k": "",
+"id": "p1-69"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The sampling technique used to filter out hidden population subgroups during research is:",
+"o": {
+"A": "Cluster sampling",
+"B": "Convenience sampling",
+"C": "Snowball sampling",
+"D": "Stratified sampling",
+"E": "Random sampling"
+},
+"a": "C",
+"e": "Hidden groups such as injecting drug users or sex workers have no sampling frame, so members are reached through referrals by other members (snowball sampling).",
+"k": "",
+"id": "p1-70"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A study is conducted on hypertension. The disease status may reduce the likelihood that the sufferer will recall an exposure. This recall bias may be a problem in which type of study?",
+"o": {
+"A": "Cohort",
+"B": "Case control",
+"C": "Experimental",
+"D": "Case report",
+"E": "Randomised controlled trial"
+},
+"a": "B",
+"e": "Case control studies collect exposure history after the disease has occurred, so cases and controls may recall past exposures differently. Cohort and experimental studies record exposure before the outcome.",
+"k": "",
+"id": "p1-71"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The sampling technique in which every individual of the population has an equal chance of being selected in a sample, is described through which one of the following terms?",
+"o": {
+"A": "Probability sampling",
+"B": "Convenience sampling",
+"C": "Purposive sampling",
+"D": "Quota sampling",
+"E": "Sequential sampling"
+},
+"a": "A",
+"e": "In probability (random) sampling each unit has a known, equal chance of selection, which allows sampling error to be estimated. The other options are non-probability methods.",
+"k": "",
+"id": "p1-72"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "You are performing a study of blood pressure readings in patients with chronic kidney disease. Assuming that the results are normally distributed, what percentage of values lie within three standard deviations of the mean blood pressure reading?",
+"o": {
+"A": "95.4%",
+"B": "96.7%",
+"C": "97.5%",
+"D": "98.3%",
+"E": "99.7%"
+},
+"a": "E",
+"e": "Mean plus or minus 3 SD covers 99.7% of a normal distribution, so values beyond 3 SD are very rare (0.3%).",
+"k": "",
+"id": "p1-73"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Study of time, place and person distribution in relation to health related events is carried out through which one of the following study designs?",
+"o": {
+"A": "Descriptive studies",
+"B": "Experimental studies",
+"C": "Analytical studies",
+"D": "Clinical studies",
+"E": "Cohort studies"
+},
+"a": "A",
+"e": "Describing disease by time, place and person is the primary purpose of descriptive epidemiology.",
+"k": "",
+"id": "p1-74"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Ten days after a measles outbreak in Wah Cantt, several elementary school children became symptomatic. Subsequently, additional cases were found among friends and families of the infected students. This epidemic may be known as",
+"o": {
+"A": "Point source",
+"B": "Propagative",
+"C": "Common source",
+"D": "Vector borne",
+"E": "Sporadic"
+},
+"a": "B",
+"e": "Person-to-person spread through successive generations of cases separated by the incubation period gives a propagated epidemic, typical of measles.",
+"k": "",
+"id": "p1-75"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Both active and passive types of immunization are available for which one of the following diseases?",
+"o": {
+"A": "Tetanus",
+"B": "Measles",
+"C": "Tuberculosis",
+"D": "Meningitis",
+"E": "Mumps"
+},
+"a": "A",
+"e": "Tetanus has tetanus toxoid for active immunization and specific tetanus immunoglobulin (TIG) or antitoxin for passive immunization. Measles has a vaccine but only non-specific normal immunoglobulin.",
+"k": "",
+"id": "p1-76"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A conference is being held for prevention of haemorrhagic fever in our country. The people from South Africa are also invited. Your opinion as a health expert is sought regarding transmission of prevalent infection in South Africa to Pakistan. The infection that you should be most concerned about is.",
+"o": {
+"A": "Dengue fever",
+"B": "Typhus",
+"C": "Hay fever",
+"D": "Congo fever",
+"E": "Yellow Fever"
+},
+"a": "E",
+"e": "Yellow fever is endemic in tropical Africa but absent from Asia, while Pakistan has Aedes aegypti, making it a receptive area; hence strict vaccination certificate and quarantine rules for travellers from Africa. Dengue and Congo fever are already endemic in Pakistan.",
+"k": "",
+"id": "p1-77"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Ten cases of food poisoning had been reported in hospital, 2 out of these developed mild gastroenteritis symptoms, 4 developed moderate dehydration but recovered and 2 succumbed to the disease. Which characteristic of the organism of food poisoning that produces the severest form of the disease is:",
+"o": {
+"A": "Infectivity",
+"B": "Pathogenicity",
+"C": "Virulence",
+"D": "Communicability",
+"E": "Toxicity"
+},
+"a": "C",
+"e": "Virulence is the ability to cause severe disease or death, measured by case fatality. Pathogenicity is the ability to cause clinical disease at all, and infectivity is the ability to infect.",
+"k": "",
+"id": "p1-78"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 5 years old boy developed fever with typical \"dew drop rash\" over his body. It appeared first on the trunk and spread to arms and legs later; there were no signs of neck stiffness and rigidity. What could be likely diagnosis?",
+"o": {
+"A": "Small pox",
+"B": "Measles",
+"C": "Meningococcal meningitis",
+"D": "Chicken pox",
+"E": "Mumps"
+},
+"a": "D",
+"e": "Chickenpox vesicles are superficial 'dew drops on a rose petal' with a centripetal distribution, starting on the trunk. Smallpox rash is centrifugal and measles rash is maculopapular, starting behind the ears.",
+"k": "",
+"id": "p1-79"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Most important reason for recommending oral polio vaccine in the polio eradication campaign despite availability of a safe injectable vaccine that it:",
+"o": {
+"A": "Provides 90% immunity in one dose",
+"B": "Does not interfere with vertical immunity",
+"C": "Has been donated by WHO",
+"D": "Provides herd immunity",
+"E": "Has less side effects"
+},
+"a": "D",
+"e": "Vaccine virus is shed in faeces and spreads to contacts, and OPV gives intestinal immunity that blocks wild virus transmission, producing herd immunity. IPV does neither as well.",
+"k": "",
+"id": "p1-80"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 5-year-old child comes to the immunization centre without BCG scar on his arm; what would you prefer?",
+"o": {
+"A": "Give BCG vaccine",
+"B": "Perform Monteux if positive then give BCG",
+"C": "No need of BCG",
+"D": "Chemoprophylaxis",
+"E": "Perform blood test"
+},
+"a": "A",
+"e": "A child with no scar and no record is treated as unvaccinated and given BCG. Giving BCG after a positive Mantoux is wrong, since a positive test means prior infection or vaccination.",
+"k": "Current WHO advice is not to revaccinate merely for an absent scar when vaccination is documented, but giving BCG is the expected exam answer here.",
+"id": "p1-81"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A woman reports for vaccination against tetanus only 25 days before delivery; she has not received the first dose what will you do?",
+"o": {
+"A": "Give anti tetanus immunoglobulin",
+"B": "Give two doses of tetanus toxoid with 2 weeks interval",
+"C": "Advise appropriate antibiotic course during delivery",
+"D": "Give one dose of tetanus toxoid and advice the second dose after delivery",
+"E": "Advise passive immunization after delivery"
+},
+"a": "D",
+"e": "It is never too late: give TT1 at once, as some protection develops, and TT2 at least 4 weeks later (which falls after delivery), then continue to 5 doses. Two doses cannot be given together.",
+"k": "",
+"id": "p1-82"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A doctor was attending a patient suffering from Hepatitis B; he accidentally got a prick from a contaminated syringe for maximum preventive use of Hepatitis B Immunoglobulin (HBIG), it is given as:",
+"o": {
+"A": "0.5 ml / kg body weight within 2 hours",
+"B": "0.5 ml / kg body weight within 24 hours",
+"C": "0.06 ml / kg body weight within 3 days of exposure & repeating after one month",
+"D": "0.06 ml / kg body weight preferably within 3 days",
+"E": "0.05 ml / kg body weight within one month & repeating after 6 months"
+},
+"a": "C",
+"e": "Post-exposure HBIG dose is 0.05-0.07 ml/kg (about 0.06 ml/kg), given as early as possible, preferably within 48 hours, with a second dose about 30 days later in an unvaccinated person. 0.5 ml is the fixed neonatal dose, not per kg.",
+"k": "",
+"id": "p1-83"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A mother brought her six weeks old child to an EPI centre for routine immunization. She was enquired about history of Epilepsy in the family and febrile fits. The doctor took this history to avoid complication with:",
+"o": {
+"A": "Diphtheria toxoid",
+"B": "Tetanus toxoid",
+"C": "Hepatitis B vaccine",
+"D": "Pertussis vaccine",
+"E": "OPV"
+},
+"a": "D",
+"e": "Whole-cell pertussis vaccine can cause febrile convulsions and rarely encephalopathy, so a history of fits or an evolving neurological disorder is asked before giving it.",
+"k": "",
+"id": "p1-84"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which of the following is the most common cause of death in diabetes?",
+"o": {
+"A": "Hyperglycaemia",
+"B": "Hypoglycaemia",
+"C": "Infection",
+"D": "Ketoacidosis",
+"E": "Diabetic Coma"
+},
+"a": "D",
+"e": "Among the acute complications listed, ketoacidosis is the classic killer, especially in type 1 diabetes; overall, most diabetics now die of cardiovascular disease, which is not offered.",
+"k": "Flawed question: the commonest cause of death in diabetics overall is cardiovascular disease, which is not an option. Ketoacidosis is the accepted answer.",
+"id": "p1-85"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "A 45 years old hypertensive bank manager is used to high salt intake in food. Which type of salt would be less harmful for this man?",
+"o": {
+"A": "Fluoride",
+"B": "Potassium",
+"C": "Chromium",
+"D": "Manganese",
+"E": "Zinc"
+},
+"a": "B",
+"e": "Potassium salt substitutes lower blood pressure, while sodium raises it; replacing sodium chloride with potassium chloride is advised for hypertensives.",
+"k": "",
+"id": "p1-86"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "An 80 years old gentleman presented with sudden loss of consciousness. He is diabetic on oral hypoglycaemic drugs. He has skipped his breakfast today. The first laboratory investigation would be:",
+"o": {
+"A": "Blood sugar level",
+"B": "ECG",
+"C": "Glycosylated haemoglobin",
+"D": "Urinary glucose",
+"E": "Urinary ketones"
+},
+"a": "A",
+"e": "A diabetic on treatment who misses a meal and collapses most likely has hypoglycaemia, so an immediate blood glucose is the first test; HbA1c shows long-term control only.",
+"k": "",
+"id": "p1-87"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The dependency ratio is the ratio of which one of the following?",
+"o": {
+"A": "Young to middle aged people",
+"B": "Old to middle aged people",
+"C": "Young to working-aged people",
+"D": "Young to old people",
+"E": "Young and old to working-aged people"
+},
+"a": "E",
+"e": "Both dependent groups, children under 15 and adults 65 and over, form the numerator and the working-age population 15-64 forms the denominator.",
+"k": "",
+"id": "p1-88"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The average number of persons living per square kilometer of land is a measure of which one of the following:",
+"o": {
+"A": "Population growth",
+"B": "Urban growth",
+"C": "Rural growth",
+"D": "Population density",
+"E": "Population change"
+},
+"a": "D",
+"e": "Population density is the number of persons per unit area (square kilometre or square mile).",
+"k": "",
+"id": "p1-89"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which one of the following is most reliable indicator of fertility of a country?",
+"o": {
+"A": "Growth Rate",
+"B": "Total Fertility Rate",
+"C": "General Fertility rate",
+"D": "Natural increase rate",
+"E": "Crude Birth Rate"
+},
+"a": "B",
+"e": "TFR is free of the age-sex structure of the population and gives the completed family size, so it is the best single measure of fertility; CBR is the crudest.",
+"k": "",
+"id": "p1-90"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "The number of daughters a newborn girl will bear during her life time, assuming fixed age specific fertility and mortality rate, refers to which one of the following?",
+"o": {
+"A": "Crude Birth Rate",
+"B": "Gross Reproduction Rate",
+"C": "Net Reproduction Rate",
+"D": "Total Fertility Rate",
+"E": "General Fertility Rate."
+},
+"a": "C",
+"e": "NRR counts daughters and allows for mortality; GRR counts daughters assuming no mortality. NRR of 1 corresponds roughly to the two-child norm.",
+"k": "",
+"id": "p1-91"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "A demographer observed that overall birth and death rates of Pakistan have decreased but birth rate is still more than the death rate. In which demographic stage, Pakistan is currently passing through?",
+"o": {
+"A": "High stationary",
+"B": "Early expanding",
+"C": "Late expanding",
+"D": "Declining",
+"E": "Low stationary"
+},
+"a": "C",
+"e": "Both rates falling with births still above deaths defines stage 3, late expanding, which Pakistan has entered.",
+"k": "",
+"id": "p1-92"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "When a new treatment is developed that delays deaths but does not produce recovery from a chronic disease, which of the following phenomena will occur?",
+"o": {
+"A": "Prevalence of the disease will decrease",
+"B": "Incidence of the disease will increase",
+"C": "Prevalence of the disease will increase",
+"D": "Incidence of the disease will decrease",
+"E": "Both prevalence and incidence will increase"
+},
+"a": "C",
+"e": "Prevalence = incidence x duration. A treatment that delays death without cure lengthens the duration of disease, so prevalence increases, while incidence (new cases) is not changed.",
+"k": "",
+"id": "p1-93"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Two years old child was brought to the emergency department. He was having convulsions. On a rapid general physical examination kyphoscoliosis was discovered X-ray showed swollen lower end of radius. What is the likely diagnosis?",
+"o": {
+"A": "Osteomalacia",
+"B": "Keratomalacia",
+"C": "Rickets",
+"D": "Pellagra",
+"E": "Osteoporosis"
+},
+"a": "C",
+"e": "Convulsions (hypocalcaemic tetany), spinal deformity and a swollen lower end of the radius (widened wrist) in a 2-year-old point to rickets (vitamin D deficiency). Osteomalacia is the adult form.",
+"k": "",
+"id": "p1-94"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A person who subsisted on taking maize only for many years reported to a health facility with the signs of glossitis. His history suggested frequent attacks of diarrhoea and memory loss. The likely condition is:",
+"o": {
+"A": "Pellagra",
+"B": "Riboflavin deficiency",
+"C": "Beri Beri",
+"D": "Iron deficiency",
+"E": "Vit C deficiency"
+},
+"a": "A",
+"e": "Glossitis, diarrhoea and dementia (memory loss), with dermatitis, are the features of pellagra (niacin deficiency), classically in people whose staple is maize.",
+"k": "",
+"id": "p1-95"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "In a health education programme conducted at school about deficiency of micronutrients leading to infections and high mortality. To avoid susceptibility of children to infection the vitamin supplement to be emphasized more is:",
+"o": {
+"A": "B1",
+"B": "B2",
+"C": "A",
+"D": "D",
+"E": "C"
+},
+"a": "C",
+"e": "Vitamin A is called the anti-infective vitamin: it maintains epithelial barriers and immunity, so its supplementation lowers infection and mortality in children.",
+"k": "",
+"id": "p1-96"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "Required amount of chlorine was added to a large body of water after sedimentation. The pH of water was 4.0 and level of sulphides was negligible. A contact period of one hour was ensure. Eventually, it was found that chlorination was not successful. The likely reason was:",
+"o": {
+"A": "Low pH",
+"B": "Less contact time",
+"C": "Less amount of chlorine",
+"D": "Suspended impurities",
+"E": "High pH"
+},
+"a": "A",
+"e": "Chlorine acts best at about pH 7, so a markedly abnormal pH (here 4.0) is the variable singled out in the stem. Contact time (1 hour), dose and sulphides were all adequate.",
+"k": "This follows the textbook rule that chlorination works best near pH 7. Chemically, it is high pH that weakens chlorine most, but pH is the only abnormal finding given here.",
+"id": "p1-97"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "People of a village reported a high prevalence of bacterial gastroenteritis even after proper chlorination of the water supply for the recommended duration. On water analysis, level of chlorine in water was 0.01 mg/L. The pH of water was 6.5. There were no suspended impurities; levels of sulphides and ferrous were low. The reason of increased bacterial gastroenteritis even after chlorination is:",
+"o": {
+"A": "Low residual chlorine",
+"B": "High pH leading to chlorination failure",
+"C": "Presence of sulphides",
+"D": "Low level of ferrous",
+"E": "Improper equipment"
+},
+"a": "A",
+"e": "A free residual chlorine of 0.5 mg/L after one hour is needed to protect against recontamination; 0.01 mg/L is far too low. pH 6.5 is favourable and the other interfering factors were absent.",
+"k": "",
+"id": "p1-98"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "House flies are considered as index of insanitation. The diseases spread by house flies are:",
+"o": {
+"A": "Cholera + yellow fever",
+"B": "Sleeping sickness + malaria",
+"C": "Diarrhea + dysentery",
+"D": "Leishmaniasis + cholera",
+"E": "Sleeping sickness + vomiting"
+},
+"a": "C",
+"e": "House flies mechanically carry faecal pathogens, causing diarrhoea, dysentery, typhoid, cholera and amoebiasis. Each other pair includes a disease spread by a biting vector (mosquito, tsetse or sandfly).",
+"k": "",
+"id": "p1-99"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Which one of the following vectors transmits scrub typhus:",
+"o": {
+"A": "Louse",
+"B": "Flea",
+"C": "Mite",
+"D": "Ticks",
+"E": "Mosquito"
+},
+"a": "C",
+"e": "Scrub typhus (Orientia tsutsugamushi) is transmitted by the larva (chigger) of the trombiculid mite.",
+"k": "",
+"id": "p1-100"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "In order to prevent silicosis among workers of a glass factory, most important control measure recommended is:",
+"o": {
+"A": "Adequate nutrition",
+"B": "Personal hygiene",
+"C": "Replacement",
+"D": "Rigorous dust control",
+"E": "Protective gear"
+},
+"a": "D",
+"e": "Silicosis is irreversible and progresses even after exposure stops, so prevention depends on rigorous dust control at source (wet methods, enclosure, exhaust ventilation). Replacing silica is rarely possible, and protective gear is only a second line of defence.",
+"k": "",
+"id": "p1-101"
+},
+{
+"s": "Environment, occupation and nutrition",
+"q": "A person aged 40 years, working as a laborer in grain market for the last 25 years presented with a history of repeated attacks of respiratory infections in the last 1 year. X-ray showed pulmonary fibrosis. The likely diagnosis was:",
+"o": {
+"A": "Tuberculosis",
+"B": "Silicosis",
+"C": "Silicotuberculosis",
+"D": "Farmers lung",
+"E": "Asbestosis"
+},
+"a": "D",
+"e": "Farmer's lung follows inhalation of mouldy hay or grain dust; repeated attacks lead to pulmonary fibrosis and cor pulmonale. There is no silica exposure in a grain market.",
+"k": "",
+"id": "p1-102"
+},
+{
+"s": "Health systems and services",
+"q": "The approach of rapidly classifying the injured on the basis of severity of their injuries and likelihood of their survival with prompt medical intervention after disaster is called as:",
+"o": {
+"A": "First aid",
+"B": "Field care",
+"C": "Rehabilitation",
+"D": "Triage",
+"E": "Categorisation"
+},
+"a": "D",
+"e": "Triage sorts casualties by severity of injury and chance of survival so that limited resources give the greatest benefit to the greatest number.",
+"k": "",
+"id": "p1-103"
+},
+{
+"s": "Health systems and services",
+"q": "Following an earthquake, a 25 years old unconscious man after massive head injury needs to be transferred to a tertiary care hospital. In an international triage system of emergency care such a patient would be categorized as:",
+"o": {
+"A": "Low priority treatment & transfer",
+"B": "Medium priority treatment & transfer",
+"C": "High priority treatment & transfer",
+"D": "Need not to be transferred",
+"E": "Not applicable for any triage category"
+},
+"a": "C",
+"e": "Red in the international four-colour code means high-priority treatment or transfer, which covers critically injured patients needing urgent specialist care such as an unconscious head injury.",
+"k": "",
+"id": "p1-104"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "The most important factor which makes the smoking cessation program successful is?",
+"o": {
+"A": "Desire of the smoker to quit",
+"B": "Availability of replacement therapy.",
+"C": "A well planned program.",
+"D": "The advice by a competent doctor",
+"E": "Follow-up program."
+},
+"a": "A",
+"e": "No cessation method works unless the smoker is motivated; the smoker's own desire to quit is the single most important factor.",
+"k": "",
+"id": "p1-105"
+},
+{
+"s": "Health systems and services",
+"q": "A 75 year old patient is suffering from forgetfulness. The disease responsible for this is",
+"o": {
+"A": "Depression",
+"B": "Paranoia",
+"C": "Schizophrenia",
+"D": "Dementia",
+"E": "Generalised Anxiety Disorder"
+},
+"a": "D",
+"e": "Dementia, most often Alzheimer's disease, is a progressive decline of memory and intellect and is the classic cause of forgetfulness in the elderly. Depression can mimic it (pseudodementia) but is not the usual cause.",
+"k": "",
+"id": "p1-106"
+},
+{
+"s": "Health systems and services",
+"q": "A doctor wants to tell about the importance of oral rehydration salt in a rural community. The best method for this purpose is:",
+"o": {
+"A": "Lecture",
+"B": "Role play",
+"C": "Group discussion",
+"D": "Workshop",
+"E": "Posters"
+},
+"a": "B",
+"e": "Preparing ORS is a skill, and for a rural, largely illiterate audience a skill is best taught by role play, which acts out the situation and lets people practise it. Lectures and posters raise awareness but do not teach the skill.",
+"k": "",
+"id": "p1-107"
+},
+{
+"s": "Health systems and services",
+"q": "A doctor wants to start a health education programme in a poor community of suburban area. The most important information he/she should take before starting his campaign is",
+"o": {
+"A": "Environmental sanitation conditions",
+"B": "Availability of healthcare facilities in that area",
+"C": "Knowledge of local needs",
+"D": "Knowledge of physiological barriers",
+"E": "Financial condition of residents"
+},
+"a": "C",
+"e": "The principle of interest says people listen only to what concerns them, so health education must be based on the felt needs of the community; knowing local needs comes first.",
+"k": "",
+"id": "p1-108"
+},
+{
+"s": "Health systems and services",
+"q": "The proper sequence of stages in the process of change in behaviour is as follows",
+"o": {
+"A": "Awareness, evaluation, action",
+"B": "Motivation, adoption, action",
+"C": "Awareness, motivation, evaluation",
+"D": "Awareness, motivation, action",
+"E": "Assessment, awareness, plan"
+},
+"a": "D",
+"e": "Sociologists describe three stages of behaviour change: awareness (interest), motivation (evaluation and decision making) and action (adoption and acceptance). Adoption is part of the action stage, so it cannot come before it.",
+"k": "",
+"id": "p1-109"
+},
+{
+"s": "Health systems and services",
+"q": "Phobia is a behavioral disorder. It pertains to:",
+"o": {
+"A": "Cultural disorder",
+"B": "Delinquent behavior",
+"C": "Exaggerated fear",
+"D": "Personality disorder",
+"E": "State of anxiety"
+},
+"a": "C",
+"e": "A phobia is an exaggerated, irrational fear of a specific object or situation, leading to avoidance; generalised anxiety is not tied to a specific trigger.",
+"k": "",
+"id": "p1-110"
+},
+{
+"s": "Health systems and services",
+"q": "Following is characteristic feature of Socratic method of teaching ;",
+"o": {
+"A": "No feed back",
+"B": "Communicates message even if un acceptable",
+"C": "Active audience participation",
+"D": "Misconceptions not removed",
+"E": "No attempt to remove misunderstanding"
+},
+"a": "C",
+"e": "The Socratic (two-way, question and answer) method involves the audience actively, gives feedback and corrects misconceptions; the other options describe one-way didactic communication.",
+"k": "",
+"id": "p1-111"
+},
+{
+"s": "Communicable and non-communicable diseases",
+"q": "Ten years old boy was brought to a rural health centre with probable history of snake bite 12 hours back. On examination of the wound, multiple small punctured lesions with a mild swelling were observed; no other local & systemic signs of envenomation were found, but the patient was very anxious. The management for this emergency is:",
+"o": {
+"A": "Polyvalent anti-snake venom serum",
+"B": "Reassurance",
+"C": "Antibiotics",
+"D": "Tourniquet",
+"E": "I/V fluids"
+},
+"a": "B",
+"e": "No envenomation 12 hours after the bite means a dry or non-venomous bite, so reassurance is the management. Antivenom is given only for signs of envenomation, and a tourniquet is harmful.",
+"k": "",
+"id": "p1-112"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Influenza pandemic occurs after every 7 - 10 years. This kind of disease distribution in time is known as:",
+"o": {
+"A": "Secular trend",
+"B": "Short time fluctuation",
+"C": "Cyclical trend",
+"D": "Seasonal trend",
+"E": "Endemicity"
+},
+"a": "C",
+"e": "Recurrence of a disease in cycles of days to years (measles every 2-3 years, influenza pandemics every 7-10 years) is a cyclic trend, due to build-up of susceptibles. Secular trend is a progressive change over decades.",
+"k": "Part of this question was cut off in the paper, so the missing words were filled in as closely as possible.",
+"id": "p1-113"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Prophylactic administration of vitamin K in breast fed babies is an example of:",
+"o": {
+"A": "Health Promotion",
+"B": "Treatment",
+"C": "Specific protection",
+"D": "Rehabilitation",
+"E": "Primordial prevention"
+},
+"a": "C",
+"e": "Vitamin K at birth protects against one specific condition, haemorrhagic disease of the newborn, so it is specific protection. Health promotion is general and not disease-specific.",
+"k": "",
+"id": "p1-114"
+},
+{
+"s": "Health systems and services",
+"q": "While evaluating a new vaccine, a doctor estimates the number of lives saved in relation to the cost of the vaccine. Which of the following quantitative methods of health management is being used?",
+"o": {
+"A": "Cost benefit analysis",
+"B": "Cost effective analysis",
+"C": "Cost accounting",
+"D": "System analysis",
+"E": "Management analysis"
+},
+"a": "B",
+"e": "Cost effectiveness analysis relates cost to outcomes in natural units (patients cured, lives saved). Cost benefit analysis expresses outcomes in money, and cost utility analysis in QALYs or DALYs.",
+"k": "Part of this question was cut off in the paper, so the missing words were filled in as closely as possible.",
+"id": "p1-115"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "About 2500 deaths were reported in road side accidents during the year 2006 in Pakistan. If the total number of deaths due to accidents is expressed against the mid-year population of Pakistan in that year, this will give:",
+"o": {
+"A": "Crude death rate",
+"B": "Age specific death rate",
+"C": "Cause specific death rate",
+"D": "Case fatality rate",
+"E": "Mortality rate"
+},
+"a": "C",
+"e": "Deaths from one cause per mid-year population (x 1000 or 100,000) is a cause-specific death rate; crude death rate counts deaths from all causes.",
+"k": "Part of this question was cut off in the paper, so the missing words were filled in as closely as possible.",
+"id": "p1-116"
+},
+{
+"s": "Health systems and services",
+"q": "Our rural masses are facing health problems. One of the best approaches to solve these problems is to provide:",
+"o": {
+"A": "Basic health Services.",
+"B": "Health education",
+"C": "Safe water supply and sanitation",
+"D": "Free medical care",
+"E": "Primary Health Care"
+},
+"a": "E",
+"e": "Primary health care is the internationally agreed strategy for providing essential, accessible and affordable care to rural populations. Safe water, sanitation and health education are only elements within PHC.",
+"k": "Part of this question was cut off in the paper, so the missing words were filled in as closely as possible. The answer marked on this paper is C.",
+"id": "p1-117"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which one of the following is the most effective study design to find out the incidence of a disease in a community?",
+"o": {
+"A": "Case control study",
+"B": "Cohort study",
+"C": "Cross sectional study",
+"D": "Case study",
+"E": "Clinical trial"
+},
+"a": "B",
+"e": "Incidence (new cases over time) can be measured directly only by following a disease-free group forward, i.e. a cohort study.",
+"k": "Part of this question was cut off in the paper, so the missing words were filled in as closely as possible.",
+"id": "p1-118"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Which one of the following is an example of ratio?",
+"o": {
+"A": "Prevalence of diabetes in Saudi Arabia",
+"B": "Crude birth rate",
+"C": "Incidence of influenza in Hajj season",
+"D": "Number of men per 100 women",
+"E": "Proportion of elderly in the population"
+},
+"a": "D",
+"e": "A ratio compares two separate quantities where the numerator is not part of the denominator, as in the sex ratio. Prevalence and proportions include the numerator in the denominator, and incidence and birth rates are rates.",
+"k": "",
+"id": "p1-119"
+},
+{
+"s": "Concepts and epidemiology",
+"q": "Coffee consumption has been wrongly associated with higher risk for ischaemic heart disease, because people who drink coffee are usually heavy smokers. In this case coffee consumption is which of the following variable?",
+"o": {
+"A": "Dependent",
+"B": "Confounding",
+"C": "Categorical",
+"D": "Continuous",
+"E": "Independent"
+},
+"a": "B",
+"e": "This is the standard example of confounding: smoking is linked both to coffee drinking and to heart disease, so it produces a false coffee and heart disease association.",
+"k": "Part of this question was cut off in the paper, so the missing words were filled in as closely as possible. Loosely worded: strictly, smoking is the confounding variable and coffee consumption is the exposure (independent variable) being studied. Confounding is the answer the question is looking for.",
+"id": "p1-120"
+}
+]
+}
+]
+}
