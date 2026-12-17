@@ -1,0 +1,66 @@
+[
+ {
+  "stem": "A snake bite victim was brought to health facility after 6 hours of bite. Examination showed oozing of blood with swelling at the site of bite. Ecchymosis and serum filled blebs well also seen. The snake involved is:",
+  "options": {
+   "A": "Viper",
+   "B": "Cobra",
+   "C": "Sea snake",
+   "D": "Krait",
+   "E": "Anaconda"
+  },
+  "answer": "A",
+  "explanation": "Local swelling, oozing of blood, ecchymosis and blebs point to the vasculotoxic (haemotoxic) venom of a viper. Cobra and krait venoms are neurotoxic and sea snake venom is myotoxic.",
+  "key_note": "",
+  "_src": [
+   "p1-73"
+  ]
+ },
+ {
+  "stem": "A 45-year-old man plans to travel to a country where yellow fever is endemic. He visits a clinic for advice on vaccination, disease prevention, and health risks during travel. This field of medicine is known as:",
+  "options": {
+   "A": "Occupational medicine",
+   "B": "Tropical medicine",
+   "C": "Emporiatrics",
+   "D": "Environmental medicine",
+   "E": "Social medicine"
+  },
+  "answer": "C",
+  "explanation": "Emporiatrics is travel medicine: vaccination, prevention and health advice for travellers. Tropical medicine deals with diseases of tropical regions, not with preparing the traveller.",
+  "key_note": "",
+  "_src": [
+   "p2-2"
+  ]
+ },
+ {
+  "stem": "A pregnant woman plans international travel and seeks medical advice. Which factor is most important when assessing her travel-related health risks?",
+  "options": {
+   "A": "Airline ticket price",
+   "B": "Destination, duration, itinerary, and medical condition",
+   "C": "Number of family members travelling",
+   "D": "Type of luggage carried",
+   "E": "Choice of hotel room"
+  },
+  "answer": "B",
+  "explanation": "Travel risk assessment rests on where she is going, for how long, by what route and activities, and her own health, including the stage of pregnancy. The other options do not decide medical risk.",
+  "key_note": "",
+  "_src": [
+   "p2-3"
+  ]
+ },
+ {
+  "stem": "A 35-year-old farmer is bitten on the ankle by a snake while working in a wheat field. Within 2 hours, he presents with severe local edema, oozing bleeding from the bite site, hematuria, and a non-clotting 20- minute whole blood clotting test (20WBCT). Which family of snakes is characterized by causing this vasculotoxic/hemotoxic envenomation profile?",
+  "options": {
+   "A": "Colubridae",
+   "B": "Elapidae (e.g., cobra, krait)",
+   "C": "Hydrophiidae (sea snakes)",
+   "D": "Pythonidae",
+   "E": "Viperidae (e.g., Russell’s viper)"
+  },
+  "answer": "E",
+  "explanation": "Viper venom is vasculotoxic and haemotoxic, causing severe swelling, bleeding, haematuria and blood that does not clot. Cobra and krait (Elapidae) venom is mainly neurotoxic, and sea snake venom is mainly myotoxic.",
+  "key_note": "",
+  "_src": [
+   "p2-120"
+  ]
+ }
+]

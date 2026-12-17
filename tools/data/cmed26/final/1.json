@@ -1,0 +1,194 @@
+[
+ {
+  "stem": "A researcher wants to estimate the status of health and level of living of the people in a community. The indicator suitable for this purpose is:",
+  "options": {
+   "A": "Infant mortality rate",
+   "B": "Maternal mortality rate",
+   "C": "Neonatal mortality rate",
+   "D": "Perinatal mortality rate",
+   "E": "Crude mortality rate"
+  },
+  "answer": "A",
+  "explanation": "Infant mortality rate is the accepted sensitive indicator of both the health status and the level of living of a community. Neonatal and perinatal rates mainly reflect obstetric and newborn care.",
+  "key_note": "",
+  "_src": [
+   "p1-6"
+  ]
+ },
+ {
+  "stem": "When a child 'lost' his hands and unable to do routine work and perform an activity within the normal human range is known as:",
+  "options": {
+   "A": "Handicap",
+   "B": "Disability",
+   "C": "Impairment",
+   "D": "Rehabilitation",
+   "E": "Disease limitation"
+  },
+  "answer": "B",
+  "explanation": "Disability is the inability to perform an activity in the range considered normal. Loss of the hands itself is the impairment, and the resulting social disadvantage is the handicap.",
+  "key_note": "",
+  "_src": [
+   "p1-12"
+  ]
+ },
+ {
+  "stem": "Eradication is 'termination of transmission of infection completely by extermination of the infectious agent'. Globally only one disease (Small pox) has been eradicated till date. WHO declared that small pox has been eradicated in?",
+  "options": {
+   "A": "May 1978",
+   "B": "September 1984",
+   "C": "May 1980",
+   "D": "July 1987",
+   "E": "March 1981"
+  },
+  "answer": "C",
+  "explanation": "The World Health Assembly declared smallpox eradicated in May 1980. The last natural case was in Somalia in 1977.",
+  "key_note": "",
+  "_src": [
+   "p1-62"
+  ]
+ },
+ {
+  "stem": "James Lind gave the concept that Citrus fruits can prevent/cure a disease and is related to the discovery of:",
+  "options": {
+   "A": "Primary Prevention of disease",
+   "B": "Germ theory of disease",
+   "C": "Multi-factorial causation of disease",
+   "D": "Spontaneous generation theory of disease",
+   "E": "Tertiary prevention of disease"
+  },
+  "answer": "A",
+  "explanation": "Giving citrus fruit stops scurvy from developing at all, which is primary prevention by specific protection. Germ theory belongs to Pasteur and Koch, not Lind.",
+  "key_note": "",
+  "_src": [
+   "p1-84"
+  ]
+ },
+ {
+  "stem": "Intervention in the prepathogenesis phase of disease is?",
+  "options": {
+   "A": "Health Promotion",
+   "B": "Primary prevention",
+   "C": "Secondary Prevention",
+   "D": "Specific Protection",
+   "E": "Tertiary Prevention"
+  },
+  "answer": "B",
+  "explanation": "Primary prevention is action taken before disease begins, in the prepathogenesis phase. Health promotion and specific protection are only its two parts, so the complete answer is primary prevention.",
+  "key_note": "",
+  "_src": [
+   "p1-91"
+  ]
+ },
+ {
+  "stem": "First True Epidemiologist in history of medicine, who is known as Father of Medicine and wrote book \"Air, Water and Places\" is?",
+  "options": {
+   "A": "John Snow",
+   "B": "Hippocrates",
+   "C": "James Lind",
+   "D": "Joseph Lister",
+   "E": "William Farr"
+  },
+  "answer": "B",
+  "explanation": "Hippocrates related disease to environment in Airs, Waters and Places and is called the Father of Medicine and the first true epidemiologist. John Snow, known for the London cholera studies, is the father of modern epidemiology.",
+  "key_note": "",
+  "_src": [
+   "p1-93"
+  ]
+ },
+ {
+  "stem": "According to the iceberg phenomenon, the tip is represented by:",
+  "options": {
+   "A": "Clinical cases",
+   "B": "Latent cases",
+   "C": "Presymptomatic cases",
+   "D": "Carriers",
+   "E": "Subclinical cases"
+  },
+  "answer": "A",
+  "explanation": "The visible tip of the iceberg is the clinical cases seen by the physician. Latent, presymptomatic and subclinical cases and carriers form the hidden part under the water.",
+  "key_note": "",
+  "_src": [
+   "p1-108"
+  ]
+ },
+ {
+  "stem": "A school introduces stress-management, life-skills training, and anti-bullying programmes for all students before mental health problems arise. This intervention represents:",
+  "options": {
+   "A": "Primary prevention",
+   "B": "Secondary prevention",
+   "C": "Tertiary prevention",
+   "D": "Disability limitation",
+   "E": "Rehabilitation"
+  },
+  "answer": "A",
+  "explanation": "Action taken in healthy students before any problem arises is primary prevention (health promotion and specific protection). Secondary prevention would be early detection and treatment of students who already have symptoms.",
+  "key_note": "",
+  "_src": [
+   "p2-5"
+  ]
+ },
+ {
+  "stem": "Any restriction or lack of ability to perform an activity within the range considered normal for an individual is called:",
+  "options": {
+   "A": "Death",
+   "B": "Disability",
+   "C": "Handicap",
+   "D": "Impairment",
+   "E": "Injury"
+  },
+  "answer": "B",
+  "explanation": "Disability is restriction or lack of ability to perform an activity within the normal range. Impairment is the loss or abnormality of a structure or function, and handicap is the resulting social disadvantage.",
+  "key_note": "",
+  "_src": [
+   "p2-9"
+  ]
+ },
+ {
+  "stem": "A community medicine student is asked to explain the concept of health according to the broad public health approach. Which statement is MOST consistent with the classical WHO definition?",
+  "options": {
+   "A": "Health includes physical, mental and social well-being, not merely absence of disease",
+   "B": "Health means complete physical fitness without any psychological or social component",
+   "C": "Health means absence of diagnosed disease and absence of disability",
+   "D": "Health means the ability to perform occupational duties without interruption",
+   "E": "Health means freedom from infectious diseases and preventable conditions"
+  },
+  "answer": "A",
+  "explanation": "WHO (1948) defines health as a state of complete physical, mental and social well-being, and not merely the absence of disease or infirmity. Option C is the older, narrow biomedical idea.",
+  "key_note": "",
+  "_src": [
+   "p2-11"
+  ]
+ },
+ {
+  "stem": "During a cholera outbreak in London, a physician mapped cases and linked them to a contaminated public water pump. Who was this physician?",
+  "options": {
+   "A": "Edward Jenner",
+   "B": "John Snow",
+   "C": "Robert Koch",
+   "D": "Louis Pasteur",
+   "E": "William Farr"
+  },
+  "answer": "B",
+  "explanation": "John Snow mapped the 1854 London cholera cases and traced them to the Broad Street pump. Robert Koch later identified Vibrio cholerae, and William Farr is known for vital statistics.",
+  "key_note": "",
+  "_src": [
+   "p2-17"
+  ]
+ },
+ {
+  "stem": "A 55 years old hypertensive patient was admitted in the Medical Ward with cerebral stroke. After treatment he recovered but was unable to move his right lower limb. He was advised physiotherapy. What is this type of prevention called?",
+  "options": {
+   "A": "Health promotion",
+   "B": "Specific protection",
+   "C": "Prompt treatment",
+   "D": "Disability limitation",
+   "E": "Rehabilitation"
+  },
+  "answer": "E",
+  "explanation": "Physiotherapy for a disability that remains after recovery is rehabilitation, which restores the highest possible function. Disability limitation is treatment during the illness to stop it progressing to disability.",
+  "key_note": "",
+  "_src": [
+   "p6-9"
+  ]
+ }
+]

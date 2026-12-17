@@ -1,0 +1,163 @@
+[
+ {
+  "stem": "A newly married couple visits family planning center for contraception. Upon investigation the woman has hyperlipidemia. The method of contraception which would be used cautiously in this woman is:",
+  "options": {
+   "A": "Condom",
+   "B": "Combined oral contraceptive pill",
+   "C": "Second generation IUCD",
+   "D": "Mini pill",
+   "E": "Nor-plant"
+  },
+  "answer": "B",
+  "explanation": "The oestrogen in combined pills can alter blood lipids and raises the risk of thrombosis, so they need caution in hyperlipidaemia. Condoms and copper IUCDs have no effect on lipids.",
+  "key_note": "",
+  "_src": [
+   "p1-125"
+  ]
+ },
+ {
+  "stem": "A 35 years old woman was brought to hospital with toxic shock syndrome. She was using some method of contraception. The method of contraception leading to her condition is:",
+  "options": {
+   "A": "Condom",
+   "B": "Diaphragm",
+   "C": "Vaginal douching",
+   "D": "Oral pills",
+   "E": "Norplant"
+  },
+  "answer": "B",
+  "explanation": "A diaphragm left in the vagina too long lets staphylococci multiply and produce toxin, causing toxic shock syndrome. A condom is removed straight after use, so it does not carry this risk.",
+  "key_note": "",
+  "_src": [
+   "p1-126"
+  ]
+ },
+ {
+  "stem": "A 30 years old lady having two kids wants to plan her family. On examination she is found to be anemia. She also gives history of ectopic pregnancy last year. The method of contraception suitable for her would be:",
+  "options": {
+   "A": "Lippe's loop",
+   "B": "Injectable contraceptives",
+   "C": "Progestasert",
+   "D": "Multi-load",
+   "E": "Cu-T"
+  },
+  "answer": "B",
+  "explanation": "All the other options are IUCDs, which are contraindicated after an ectopic pregnancy and unsuitable in anaemia. Injectables stop ovulation and reduce menstrual loss. Progestasert is the trap, as it has a higher ectopic risk.",
+  "key_note": "",
+  "_src": [
+   "p1-127"
+  ]
+ },
+ {
+  "stem": "A 42 years old female wants to use oral contraceptive pills. She is 55 kg of weight and beetle chewer. On general examination she was found to be suffering from mild depression. This contraceptive method should be used cautiously in this woman because of her:",
+  "options": {
+   "A": "Age",
+   "B": "Excess weight",
+   "C": "Low weight",
+   "D": "Beetle chewing habit",
+   "E": "Depression"
+  },
+  "answer": "A",
+  "explanation": "Combined pills are best avoided after the age of 40 because the risk of thrombosis and heart disease rises with age. Mild depression is only a lesser caution, and 55 kg is not excess weight.",
+  "key_note": "",
+  "_src": [
+   "p1-128"
+  ]
+ },
+ {
+  "stem": "For long term contraception, a sub-dermal implant known as \"nor-plant\" is being used now a days. The main disadvantage of Norplant is:",
+  "options": {
+   "A": "Spontaneous expulsion",
+   "B": "Irregular menstrual bleeding",
+   "C": "Pelvic inflammatory disease",
+   "D": "Ectopic pregnancy",
+   "E": "Venous thrombosis"
+  },
+  "answer": "B",
+  "explanation": "Norplant releases only a progestogen, so irregular bleeding and spotting are common and are the main reason for removal. Expulsion and pelvic infection are problems of IUCDs.",
+  "key_note": "",
+  "_src": [
+   "p1-129"
+  ]
+ },
+ {
+  "stem": "A 25 years old para 2 delivered a baby boy last month. She went to a family planning center to seek advice for contraception. The frequency of breast feeding at night is more, the best way to avoid conception in the first four months after delivery is the use of:",
+  "options": {
+   "A": "Oral contraceptive",
+   "B": "Male pills",
+   "C": "Injectable contraceptive",
+   "D": "3rd generation IUCD",
+   "E": "No contraception"
+  },
+  "answer": "E",
+  "explanation": "Frequent full breastfeeding, including at night, with no return of periods suppresses ovulation and protects for up to 6 months (lactational amenorrhoea). She therefore needs no other method in the first four months.",
+  "key_note": "",
+  "_src": [
+   "p1-132"
+  ]
+ },
+ {
+  "stem": "A nulliparous woman is presented in the OPD with severe bleeding after taking some contraceptive method the gynecologist assessed that cause of bleeding was:",
+  "options": {
+   "A": "Copper T",
+   "B": "Oral contraceptive",
+   "C": "lippes loop",
+   "D": "Norplant",
+   "E": "Vaginal sponge"
+  },
+  "answer": "C",
+  "explanation": "The Lippes loop is a large first generation device that causes more bleeding and pain, especially in nulliparous women. The reference book says T devices cause less bleeding and are better tolerated by nulliparous women.",
+  "key_note": "One paper marked \"Copper T\" instead. Disputed: Copper T (A) can also cause heavy bleeding, so it is an arguable choice. The reference book supports the Lippes loop. Confirm with your teacher.",
+  "_src": [
+   "p1-133",
+   "p3-65"
+  ]
+ },
+ {
+  "stem": "Use of oral contraceptives by women smokers over 35 years of age is associated with increased risk of:",
+  "options": {
+   "A": "Cervical cancer",
+   "B": "Breast carcinoma",
+   "C": "Chronic bronchitis",
+   "D": "Coronary heart disease",
+   "E": "Peripheral neuropathy"
+  },
+  "answer": "D",
+  "explanation": "Oestrogen in the pill promotes clotting, and with smoking after the age of 35 the risk of coronary heart disease rises sharply. Combined pills are therefore contraindicated in these women.",
+  "key_note": "",
+  "_src": [
+   "p3-68"
+  ]
+ },
+ {
+  "stem": "Absolute contraindication of IUCD is?",
+  "options": {
+   "A": "Pelvic inflammatory disease",
+   "B": "Anemia",
+   "C": "Cervical discharge",
+   "D": "Menorrhagia",
+   "E": "Pain"
+  },
+  "answer": "A",
+  "explanation": "Pelvic inflammatory disease is an absolute contraindication, as are suspected pregnancy, undiagnosed vaginal bleeding, cancer of the cervix or uterus and previous ectopic pregnancy. Anaemia, cervical discharge and menorrhagia are relative contraindications.",
+  "key_note": "",
+  "_src": [
+   "p3-69"
+  ]
+ },
+ {
+  "stem": "Which contraceptive method is safest for women who cannot use estrogen?",
+  "options": {
+   "A": "Combined oral contraceptive pills",
+   "B": "Hormonal IUD",
+   "C": "Progestin-only-pill",
+   "D": "Vaginal ring",
+   "E": "Birth control skin patches"
+  },
+  "answer": "C",
+  "explanation": "The progestin-only pill contains no oestrogen, so it suits women who cannot take it, such as those with a thrombosis risk. The combined pill, the vaginal ring and the skin patch all contain oestrogen.",
+  "key_note": "The hormonal IUD also contains only a progestin and is equally acceptable for these women. The progestin-only pill is the usual expected answer. Confirm with your teacher.",
+  "_src": [
+   "p6-19"
+  ]
+ }
+]

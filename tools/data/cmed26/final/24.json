@@ -1,0 +1,181 @@
+[
+ {
+  "stem": "A mother noticed that her 3-year-old boy recently admitted in play group class at Lahore grammar school was scratching his scalp for the last one week. While combing his hair she noticed small white ovoid nits. The effective treatment for this condition is use of topical solution containing:",
+  "options": {
+   "A": "0.5 % Malathion",
+   "B": "DDT",
+   "C": "HCH",
+   "D": "Mineral oil",
+   "E": "Paris green"
+  },
+  "answer": "A",
+  "explanation": "White ovoid nits on the hair mean head lice, treated with 0.5% malathion lotion, which kills lice and eggs. DDT and HCH are no longer preferred because of resistance and toxicity.",
+  "key_note": "",
+  "_src": [
+   "p1-51"
+  ]
+ },
+ {
+  "stem": "A mother brings her four year old child to a doctor with a complaint of intense perianal itching. Despite being fed properly, he has not gained weight for the last few months. The condition responsible is:",
+  "options": {
+   "A": "Entrobiasis",
+   "B": "Ascariasis",
+   "C": "Scabies",
+   "D": "Ancylostomiasis",
+   "E": "Filariasis"
+  },
+  "answer": "A",
+  "explanation": "The female pinworm (Enterobius vermicularis) lays eggs on the perianal skin, causing intense itching, mostly at night. Scabies also itches at night but typically affects the finger webs and skin folds.",
+  "key_note": "",
+  "_src": [
+   "p1-87",
+   "p3-37"
+  ]
+ },
+ {
+  "stem": "An old German man presented to hospital with recent complain of nausea, vomiting and abdominal pain for 1 day. He gave the past history of a worm in stool with segmented body and epilepsy. Detailed history showed that he is a non-vegetarian and pork is the main source of protein, the parasite passed in stool is:",
+  "options": {
+   "A": "Ancylostoma duodenale",
+   "B": "Ascaris lumbricoides",
+   "C": "T. solium",
+   "D": "T. saginata",
+   "E": "Enterobius vermicularis"
+  },
+  "answer": "C",
+  "explanation": "A segmented worm in a pork eater is Taenia solium, and its larvae in the brain (neurocysticercosis) cause epilepsy. Taenia saginata is also segmented but comes from beef and does not cause cysticercosis.",
+  "key_note": "",
+  "_src": [
+   "p1-113",
+   "p3-35"
+  ]
+ },
+ {
+  "stem": "Ascaris lumbricoides is the \"large roundworm\" growing to a length of up to 35 cm (14 in). The only reservoir of Ascaris lumbricoides (round worm) is:",
+  "options": {
+   "A": "Dogs",
+   "B": "Cattle",
+   "C": "Man",
+   "D": "Birds",
+   "E": "Fish"
+  },
+  "answer": "C",
+  "explanation": "Man is the only reservoir of Ascaris lumbricoides. Infection follows swallowing embryonated eggs from soil or food contaminated with human faeces, with no animal intermediate host.",
+  "key_note": "",
+  "_src": [
+   "p1-118",
+   "p3-36"
+  ]
+ },
+ {
+  "stem": "Which of the following is a snail-borne parasitic disease?",
+  "options": {
+   "A": "Hydatid disease",
+   "B": "Threadworm",
+   "C": "Fish tapeworm",
+   "D": "Hookworm",
+   "E": "Schistosomiasis"
+  },
+  "answer": "E",
+  "explanation": "Schistosomes develop in freshwater snails, which release cercariae that penetrate the skin. Fish tapeworm uses cyclops and fish, hydatid disease comes from dogs, and threadworm and hookworm need no intermediate host.",
+  "key_note": "",
+  "_src": [
+   "p2-94"
+  ]
+ },
+ {
+  "stem": "A 30-year-old shepherd presents with a slowly growing abdominal mass, which on imaging reveals a cystic lesion in the liver. Serology is positive for Echinococcus granulosus. What is the most likely content of the cyst?",
+  "options": {
+   "A": "Purulent fluid with pus",
+   "B": "Clear fluid with multiple daughter cysts",
+   "C": "Solid mass with necrosis",
+   "D": "Blood-filled cyst with clots",
+   "E": "Calcified mass with caseous material"
+  },
+  "answer": "B",
+  "explanation": "A hydatid cyst contains clear fluid with daughter cysts and hydatid sand (scolices and brood capsules). Pus suggests a pyogenic abscess, and leakage of hydatid fluid can cause anaphylaxis.",
+  "key_note": "",
+  "_src": [
+   "p2-96"
+  ]
+ },
+ {
+  "stem": "A surveillance team assesses bubonic plague risk by calculating the average number of all species of fleas per rodent. Which epidemiological measure are they using?",
+  "options": {
+   "A": "General flea index",
+   "B": "Percentage incidence of flea species",
+   "C": "Rodent infestation rate",
+   "D": "Specific flea index",
+   "E": "Total flea index"
+  },
+  "answer": "E",
+  "explanation": "The total flea index is the average number of fleas of all species per rodent. The specific flea index counts one species only, such as the cheopis index for Xenopsylla cheopis.",
+  "key_note": "Some sources call the same measure the general flea index (option A). Total flea index is the term in the standard textbooks.",
+  "_src": [
+   "p2-98"
+  ]
+ },
+ {
+  "stem": "A patient is diagnosed with hydatid disease after presenting with a liver cyst. Which of the following is the most appropriate treatment option?",
+  "options": {
+   "A": "Antibiotics",
+   "B": "Surgical removal of the cyst",
+   "C": "Radiation therapy",
+   "D": "Watchful waiting",
+   "E": "Corticosteroids"
+  },
+  "answer": "B",
+  "explanation": "Surgical removal of the cyst is the standard treatment, taking care not to spill the fluid, with albendazole given alongside. Antibiotics do not act on this tapeworm larva.",
+  "key_note": "",
+  "_src": [
+   "p2-99"
+  ]
+ },
+ {
+  "stem": "The primary vector responsible for transmitting the Dengue virus to humans is",
+  "options": {
+   "A": "Anopheles mosquitoes",
+   "B": "Culex mosquitoes",
+   "C": "Aedes aegypti and Aedes albopictus mosquitoes",
+   "D": "Houseflies (Musca domestica)",
+   "E": "Ticks (Ixodes species)"
+  },
+  "answer": "C",
+  "explanation": "Dengue is spread by the day-biting female Aedes mosquito, mainly Aedes aegypti, with Aedes albopictus as the secondary vector. Anopheles spreads malaria and Culex spreads filariasis.",
+  "key_note": "",
+  "_src": [
+   "p3-50"
+  ]
+ },
+ {
+  "stem": "The Anopheles species considered the primary vector of malaria in rural and peri-domestic areas of Pakistan is:",
+  "options": {
+   "A": "Anopheles stephensi",
+   "B": "Anopheles culicifacies",
+   "C": "Anopheles fluviatilis",
+   "D": "Anopheles arabiensis",
+   "E": "Anopheles annularis"
+  },
+  "answer": "B",
+  "explanation": "Anopheles culicifacies is the main malaria vector in rural Pakistan. Anopheles stephensi is the vector in urban areas and is the usual trap.",
+  "key_note": "",
+  "_src": [
+   "p3-54"
+  ]
+ },
+ {
+  "stem": "The intermediate host for Dracunculus medinensis is",
+  "options": {
+   "A": "Certain species of snails",
+   "B": "Small freshwater fish",
+   "C": "Copepods (water fleas)",
+   "D": "Larval stages of mosquitoes",
+   "E": "Aquatic plants"
+  },
+  "answer": "C",
+  "explanation": "Copepods (water fleas, cyclops) are the intermediate host of Dracunculus medinensis, the guinea worm. Man is infected by drinking water that contains infected cyclops. Snails are the intermediate host of schistosomes.",
+  "key_note": "",
+  "_src": [
+   "p3-57"
+  ]
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "stem": "The type of desk recommended for school children is:",
+  "options": {
+   "A": "Plus desk",
+   "B": "Minus desk",
+   "C": "Zero desk",
+   "D": "Steel desk",
+   "E": "Wooden desk"
+  },
+  "answer": "B",
+  "explanation": "In a minus desk the edge of the desk overlaps the seat, so the child sits upright close to the work and kyphosis is prevented. A plus desk leaves a gap and makes the child bend forward.",
+  "key_note": "",
+  "_src": [
+   "p1-71"
+  ]
+ }
+]

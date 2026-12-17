@@ -1,0 +1,244 @@
+[
+ {
+  "stem": "Low birth weight means that the weight is less than:",
+  "options": {
+   "A": "1.5 kg",
+   "B": "2.0 kg",
+   "C": "2.5 kg",
+   "D": "3.0 kg",
+   "E": "3.5 kg"
+  },
+  "answer": "C",
+  "explanation": "Low birth weight is a birth weight below 2.5 kg (2500 g), whatever the gestational age. Below 1.5 kg is very low birth weight.",
+  "key_note": "",
+  "_src": [
+   "p1-47"
+  ]
+ },
+ {
+  "stem": "Recommended time for commencement of breastfeeding is within:",
+  "options": {
+   "A": "1 hour of birth",
+   "B": "6 hours of birth",
+   "C": "12 hours of birth",
+   "D": "24 hours of birth",
+   "E": "48 hours of birth"
+  },
+  "answer": "A",
+  "explanation": "WHO recommends starting breastfeeding within the first hour of birth, so the baby gets colostrum early and survival improves.",
+  "key_note": "",
+  "_src": [
+   "p1-82"
+  ]
+ },
+ {
+  "stem": "A weight conscious pregnant woman wants information about her requirement of calories per day during pregnancy. You suggest an increase of:",
+  "options": {
+   "A": "250 kcal",
+   "B": "450 kcal",
+   "C": "350 kcal",
+   "D": "550 kcal",
+   "E": "650 kcal"
+  },
+  "answer": "C",
+  "explanation": "The expected increase in pregnancy is 350 kcal a day. The 550 kcal option is the trap, because that is the extra need during lactation.",
+  "key_note": "Figures differ: the reference book text gives 300 kcal extra in pregnancy, which is not offered here, while 350 kcal is the figure expected for these options.",
+  "_src": [
+   "p1-114",
+   "p3-76"
+  ]
+ },
+ {
+  "stem": "A primary Gravida with O-ve blood group comes to labour room with labour pains. Her husband's blood group is O+v In order to avoid Rh incompatibility in pregnancy, the measure to be taken is:",
+  "options": {
+   "A": "Administer Anti-Rh immunoglobulins at delivery",
+   "B": "Serial ultrasonography",
+   "C": "Chorionic villous biopsy",
+   "D": "Amniocentesis",
+   "E": "Beta HCG monitoring"
+  },
+  "answer": "A",
+  "explanation": "Anti-D immunoglobulin, given to an Rh negative mother within 72 hours of delivering an Rh positive baby, destroys fetal red cells before she becomes sensitised. This protects her next pregnancy.",
+  "key_note": "",
+  "_src": [
+   "p1-130"
+  ]
+ },
+ {
+  "stem": "An 8 weeks pregnant lady comes to gynae OPD for antenatal visit for the first time. She told the doctor that she has come from far off area and it's not possible to come for her monthly antenatal visits. The doctor advised the minimum number of essential antenatal visits is:",
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "6",
+   "E": "8"
+  },
+  "answer": "B",
+  "explanation": "The textbook minimum is 4 antenatal visits for an uncomplicated pregnancy. The trap is 8, which comes from the newer WHO model.",
+  "key_note": "WHO's 2016 model recommends at least 8 contacts, so 8 is the current WHO figure; 4 is the textbook minimum that this question tests.",
+  "_src": [
+   "p1-131"
+  ]
+ },
+ {
+  "stem": "A primigravida with 30 weeks of gestation visit OPD for routine checkup. Her BP was found to be 160/90 mm Hg. The doctor advised to report immediately if she develops:",
+  "options": {
+   "A": "Abdominal pain",
+   "B": "Vaginal bleeding",
+   "C": "Tinnitus",
+   "D": "Swelling of the feet",
+   "E": "Fever"
+  },
+  "answer": "A",
+  "explanation": "With a BP of 160/90 mmHg, upper abdominal pain warns of severe pre-eclampsia, HELLP syndrome or abruption, so she must report at once. Swelling of the feet is common in normal pregnancy.",
+  "key_note": "Vaginal bleeding in pregnancy should also always be reported; abdominal pain is the best answer because it signals severe pre-eclampsia.",
+  "_src": [
+   "p1-134",
+   "p3-66"
+  ]
+ },
+ {
+  "stem": "The parameter for assessing physical growth in children is:",
+  "options": {
+   "A": "Height for age",
+   "B": "Weight for age",
+   "C": "Mid Arm circumference",
+   "D": "Chest circumference",
+   "E": "Head circumference"
+  },
+  "answer": "B",
+  "explanation": "Weight for age, plotted on the growth chart, is the most sensitive routine measure of physical growth in children. Height for age changes slowly and shows long-standing undernutrition (stunting).",
+  "key_note": "",
+  "_src": [
+   "p1-140"
+  ]
+ },
+ {
+  "stem": "What is the commonest cause of death in a baby with birth weight less than 1.5 kg?",
+  "options": {
+   "A": "Atelectasis",
+   "B": "Diarrhea",
+   "C": "Hypotension",
+   "D": "Pneumonia",
+   "E": "Haemorrhage"
+  },
+  "answer": "A",
+  "explanation": "Very low birth weight babies are usually very premature and lack surfactant, so the lungs collapse (atelectasis) with respiratory distress. Pulmonary haemorrhage, intracranial bleeding and pneumonia come after it.",
+  "key_note": "",
+  "_src": [
+   "p2-77"
+  ]
+ },
+ {
+  "stem": "What is the routine starting time for breastfeeding by the Baby Friendly Initiative for a newborn after normal delivery?",
+  "options": {
+   "A": "Within half an hour",
+   "B": "Within 06 hours",
+   "C": "Within 12 hours",
+   "D": "Within 24 hours",
+   "E": "Within 48 hours"
+  },
+  "answer": "A",
+  "explanation": "The Baby Friendly Hospital Initiative originally asked staff to help mothers start breastfeeding within half an hour of a normal birth. Early feeding gives colostrum and helps the uterus contract.",
+  "key_note": "WHO now advises starting within the first hour after birth. Half an hour is the original wording and the only option that fits.",
+  "_src": [
+   "p2-78"
+  ]
+ },
+ {
+  "stem": "Which hormone causes the milk ejection reflex?",
+  "options": {
+   "A": "Adrenaline",
+   "B": "Estrogen",
+   "C": "Oxytocin",
+   "D": "Prolactin",
+   "E": "Thyroxin"
+  },
+  "answer": "C",
+  "explanation": "Suckling releases oxytocin from the posterior pituitary, which contracts the myoepithelial cells and ejects milk. Prolactin is the trap: it makes milk but does not eject it.",
+  "key_note": "",
+  "_src": [
+   "p2-79"
+  ]
+ },
+ {
+  "stem": "What is the minimum required number of visits during the antenatal period, according to the World Health Organization?",
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "6",
+   "D": "8",
+   "E": "10"
+  },
+  "answer": "D",
+  "explanation": "The current WHO model (2016) recommends at least 8 antenatal contacts. The older focused antenatal care model had 4 visits.",
+  "key_note": "Excel still gives a minimum of 4 visits (option B), which was the older WHO advice. Choose 8 for current WHO guidance and 4 if the question asks for the minimum essential visits in the textbook. Confirm with your teacher.",
+  "_src": [
+   "p2-81"
+  ]
+ },
+ {
+  "stem": "What is the Apgar score of a newborn with a pink body, slow irregular respiration, heart rate below 100/min, good muscle tone and good response to external stimuli?",
+  "options": {
+   "A": "5",
+   "B": "6",
+   "C": "7",
+   "D": "8",
+   "E": "10"
+  },
+  "answer": "D",
+  "explanation": "Pink body 2, slow irregular respiration 1, heart rate below 100 per minute 1, good muscle tone 2 and good response to stimuli 2 add up to 8.",
+  "key_note": "",
+  "_src": [
+   "p2-82"
+  ]
+ },
+ {
+  "stem": "A pregnant lady is conscious about her weight after delivery. What average weight gain will the doctor advise during pregnancy to avoid obesity after delivery?",
+  "options": {
+   "A": "03 kg",
+   "B": "05 kg",
+   "C": "07 kg",
+   "D": "12 kg",
+   "E": "18 kg"
+  },
+  "answer": "D",
+  "explanation": "A healthy woman gains about 10 to 12 kg during pregnancy, so 12 kg is the right advice. A gain of 18 kg is excessive for a woman of normal weight.",
+  "key_note": "",
+  "_src": [
+   "p2-84"
+  ]
+ },
+ {
+  "stem": "An 8 weeks pregnant lady comes to gynae OPD for antenatal visit for the first time from far off area. The minimum number of essential antenatal visits recommended by WHO for this lady is:",
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "6",
+   "E": "7"
+  },
+  "answer": "B",
+  "explanation": "The standard teaching is a minimum of 4 antenatal visits for a normal pregnancy.",
+  "key_note": "This figure is outdated: since 2016 WHO recommends at least 8 contacts. As 8 is not among the options, 4 is the answer.",
+  "_src": [
+   "p3-67"
+  ]
+ },
+ {
+  "stem": "The World Health Organization (WHO) recommends a minimum of how many antenatal care visits for a healthy pregnancy?",
+  "options": {
+   "A": "2",
+   "B": "4",
+   "C": "6",
+   "D": "8",
+   "E": "10"
+  },
+  "answer": "D",
+  "explanation": "WHO's 2016 model recommends at least 8 antenatal contacts. The older focused antenatal care model had 4 visits.",
+  "key_note": "Excel Community Medicine still gives a minimum of 4 visits. If a question does not mention WHO's current recommendation, 4 may be the expected answer. Confirm with your teacher.",
+  "_src": [
+   "p6-17"
+  ]
+ }
+]

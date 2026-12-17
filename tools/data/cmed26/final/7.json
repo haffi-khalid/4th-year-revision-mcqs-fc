@@ -1,0 +1,246 @@
+[
+ {
+  "stem": "The ability of a test to rule out false negative is:",
+  "options": {
+   "A": "Specificity",
+   "B": "Sensitivity",
+   "C": "Accuracy",
+   "D": "Prevalence",
+   "E": "Standard deviation"
+  },
+  "answer": "B",
+  "explanation": "Sensitivity is the ability to pick up true cases, so a highly sensitive test gives few false negatives. Specificity is about avoiding false positives.",
+  "key_note": "",
+  "_src": [
+   "p1-8"
+  ]
+ },
+ {
+  "stem": "The type of sampling technique recommended by WHO for EPI coverage in children is:",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Stratified sampling",
+   "C": "Quota sampling",
+   "D": "Cluster sampling",
+   "E": "Snowball sampling"
+  },
+  "answer": "D",
+  "explanation": "The WHO method for EPI coverage surveys is cluster sampling, classically 30 clusters of 7 children. It needs no complete list of all children.",
+  "key_note": "",
+  "_src": [
+   "p1-11",
+   "p4-29",
+   "p5-17"
+  ]
+ },
+ {
+  "stem": "In a village of 300 population, 60% constitute Hindus, 20% Muslims, 10% Sikhs and 10% Christians. We want to take a sample of 10% of the population to study the eating habits of this population. The method of sampling would be:",
+  "options": {
+   "A": "Simple random",
+   "B": "Stratified random",
+   "C": "Systematic random",
+   "D": "Snow-ball",
+   "E": "Cluster"
+  },
+  "answer": "B",
+  "explanation": "Eating habits differ between religious groups, so the population is divided into these strata and a random sample is taken from each. Simple random sampling could miss the small groups.",
+  "key_note": "",
+  "_src": [
+   "p1-39",
+   "p4-39",
+   "p5-27"
+  ]
+ },
+ {
+  "stem": "For screening of tuberculosis, Monteux test, chest X-ray and sputum analysis were used on the same occasion in Rawalpindi district. This screening is an example of:",
+  "options": {
+   "A": "Multi-phase screening",
+   "B": "High risk screening",
+   "C": "Selective screening",
+   "D": "Mass screening",
+   "E": "Opportunistic screening"
+  },
+  "answer": "A",
+  "explanation": "Multiphasic screening means applying two or more screening tests together on one occasion. Mass screening describes who is screened (the whole population), not the number of tests.",
+  "key_note": "",
+  "_src": [
+   "p1-100"
+  ]
+ },
+ {
+  "stem": "Validity of a screening test includes:",
+  "options": {
+   "A": "Acceptability",
+   "B": "Repeatability",
+   "C": "Yield",
+   "D": "Specificity and sensitivity",
+   "E": "Association"
+  },
+  "answer": "D",
+  "explanation": "Validity is how well a test separates people with the disease from those without it, and its components are sensitivity and specificity. Repeatability is reliability, which is a different quality.",
+  "key_note": "",
+  "_src": [
+   "p1-105"
+  ]
+ },
+ {
+  "stem": "A researcher proposes conducting in-depth interviews to explore why mothers refuse childhood vaccination. Which sampling approach would be most appropriate for this qualitative study?",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Systematic sampling",
+   "C": "Cluster sampling",
+   "D": "Purposive sampling",
+   "E": "Stratified random sampling"
+  },
+  "answer": "D",
+  "explanation": "Qualitative studies deliberately select people who can give rich information, here mothers who refused vaccination. This is purposive sampling. The other four are probability methods used for quantitative surveys.",
+  "key_note": "",
+  "_src": [
+   "p2-16"
+  ]
+ },
+ {
+  "stem": "To study nutritional status, a researcher divides a district into urban slum, urban non-slum and rural areas, then draws a random sample from each. This is:",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Systematic sampling",
+   "C": "Multistage sampling",
+   "D": "Stratified random sampling",
+   "E": "Snowball sampling"
+  },
+  "answer": "D",
+  "explanation": "The population is divided into strata (urban slum, urban non-slum, rural) and a random sample is drawn from every stratum, so it is stratified random sampling. In cluster sampling only some groups are selected.",
+  "key_note": "",
+  "_src": [
+   "p2-23"
+  ]
+ },
+ {
+  "stem": "A researcher wants to study HIV risk behaviour among intravenous drug users, for whom no sampling frame exists. Each participant introduces other users to the study. This is:",
+  "options": {
+   "A": "Simple random sampling",
+   "B": "Cluster sampling",
+   "C": "Stratified sampling",
+   "D": "Systematic sampling",
+   "E": "Snowball sampling"
+  },
+  "answer": "E",
+  "explanation": "In snowball sampling each participant brings in others. It is used for hidden groups with no sampling frame, such as people who inject drugs.",
+  "key_note": "",
+  "_src": [
+   "p2-24"
+  ]
+ },
+ {
+  "stem": "An interviewer is told to interview 50 men and 50 women at a market, choosing whoever is convenient and willing. This is:",
+  "options": {
+   "A": "Stratified random sampling",
+   "B": "Cluster sampling",
+   "C": "Systematic sampling",
+   "D": "Quota sampling",
+   "E": "Multistage sampling"
+  },
+  "answer": "D",
+  "explanation": "Fixed numbers from each group (50 men, 50 women) filled by convenience is quota sampling, a non-probability method. Stratified sampling would select people randomly within each group.",
+  "key_note": "",
+  "_src": [
+   "p2-25"
+  ]
+ },
+ {
+  "stem": "From a list of villages in a block, five villages are randomly selected and all households in them are surveyed. This is:",
+  "options": {
+   "A": "Cluster sampling",
+   "B": "Stratified sampling",
+   "C": "Systematic sampling",
+   "D": "Quota sampling",
+   "E": "Simple random sampling"
+  },
+  "answer": "A",
+  "explanation": "Villages are natural groups (clusters). Some are chosen at random and every household in them is studied, so it is cluster sampling. In stratified sampling, units are drawn from every group.",
+  "key_note": "",
+  "_src": [
+   "p2-26"
+  ]
+ },
+ {
+  "stem": "A health team measures blood glucose levels in apparently healthy adults to identify individuals who may have undiagnosed diabetes. This activity is best described as:",
+  "options": {
+   "A": "Diagnosis",
+   "B": "Screening",
+   "C": "Surveillance",
+   "D": "Case management",
+   "E": "Rehabilitation"
+  },
+  "answer": "B",
+  "explanation": "Screening is the search for unrecognised disease in apparently healthy people by a rapid test. Diagnosis is the confirmation of disease in a person who has symptoms or a positive screening test.",
+  "key_note": "",
+  "_src": [
+   "p2-27"
+  ]
+ },
+ {
+  "stem": "A screening test correctly identifies 950 of 1,000 disease-free individuals as negative. What is the test’s specificity?",
+  "options": {
+   "A": "5%",
+   "B": "50%",
+   "C": "90%",
+   "D": "95%",
+   "E": "100%"
+  },
+  "answer": "D",
+  "explanation": "Specificity = true negatives / all disease-free people = 950/1,000 = 95%. The remaining 5% are false positives.",
+  "key_note": "",
+  "_src": [
+   "p2-28"
+  ]
+ },
+ {
+  "stem": "The same screening test is used in two populations. The disease is much more prevalent in Population A than in Population B. Which test characteristic is most likely to be higher in Population A?",
+  "options": {
+   "A": "Sensitivity",
+   "B": "Specificity",
+   "C": "Reliability",
+   "D": "Positive predictive value",
+   "E": "Reproducibility"
+  },
+  "answer": "D",
+  "explanation": "Positive predictive value rises as prevalence rises, because more of the positive results are true positives. Sensitivity and specificity belong to the test itself and do not depend on prevalence.",
+  "key_note": "",
+  "_src": [
+   "p2-29"
+  ]
+ },
+ {
+  "stem": "The cut-off value of blood glucose used to label a person “screen-positive” for diabetes is lowered. The likely effect is:",
+  "options": {
+   "A": "Sensitivity increases, specificity decreases",
+   "B": "Sensitivity decreases, specificity increases",
+   "C": "Both increase",
+   "D": "Both decrease",
+   "E": "Predictive value of a positive test increases"
+  },
+  "answer": "A",
+  "explanation": "A lower cut-off labels more people positive, so fewer diabetics are missed (sensitivity rises) but more healthy people are wrongly labelled (specificity falls). The extra false positives lower the positive predictive value.",
+  "key_note": "",
+  "_src": [
+   "p2-30"
+  ]
+ },
+ {
+  "stem": "Sampling is the process of selecting a part from the whole it should be representative of the whole population. If we select every 3rd house in a village like 3, 6, 9 etc. Which type of sampling technique it is?",
+  "options": {
+   "A": "simple random sampling",
+   "B": "systematic sampling",
+   "C": "stratified sampling",
+   "D": "convenience sampling",
+   "E": "cluster sampling"
+  },
+  "answer": "B",
+  "explanation": "Selecting every nth unit, here every 3rd house, is systematic sampling. In simple random sampling each house is picked by lottery or random numbers.",
+  "key_note": "",
+  "_src": [
+   "p6-11"
+  ]
+ }
+]

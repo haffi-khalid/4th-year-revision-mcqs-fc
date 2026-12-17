@@ -1,0 +1,130 @@
+[
+ {
+  "stem": "Health education is the responsibility of:",
+  "options": {
+   "A": "Health educationalist",
+   "B": "Doctor",
+   "C": "Paramedical staff",
+   "D": "Every health worker",
+   "E": "Community Nurse"
+  },
+  "answer": "D",
+  "explanation": "Health education is part of all health care, so it is the duty of every health worker, not only of specialist health educators.",
+  "key_note": "",
+  "_src": [
+   "p1-40"
+  ]
+ },
+ {
+  "stem": "Government had started giving pictorial warnings on cigarette packets instead of written, to have a greater impact of health education on smokers. This method of communication is focusing mainly on:",
+  "options": {
+   "A": "Channel",
+   "B": "Message",
+   "C": "Planning",
+   "D": "Receiver",
+   "E": "Sender"
+  },
+  "answer": "D",
+  "explanation": "Pictures replace words because many smokers cannot read, so the method is chosen to suit the receiver. Good communication starts from the level of understanding of the receiver.",
+  "key_note": "One paper marked \"Message\" instead. Message (B) is arguable, because it is the form of the message that changed. The Excel question on the same strategy states that half the population is illiterate, which points to the receiver. Confirm with your teacher.",
+  "_src": [
+   "p1-43"
+  ]
+ },
+ {
+  "stem": "Persuasive communication was deliberately employed to manipulate feelings, attitudes and beliefs of people regarding smoking, this method is known as:",
+  "options": {
+   "A": "Counselling",
+   "B": "Motivation",
+   "C": "Propaganda",
+   "D": "Advising",
+   "E": "Education"
+  },
+  "answer": "C",
+  "explanation": "Propaganda deliberately manipulates feelings, attitudes and beliefs. Health education instead helps people to think and decide for themselves.",
+  "key_note": "",
+  "_src": [
+   "p1-46"
+  ]
+ },
+ {
+  "stem": "Diarrheal cases among children of an urban slum are on a rise. Almost all the mothers are illiterate and belong to lower socioeconomic class. It seems difficult to make them understand the use of ORS. The method that provides the best solution in this scenario is:",
+  "options": {
+   "A": "Lectures",
+   "B": "Poster competition",
+   "C": "Radio Programme",
+   "D": "Role playing",
+   "E": "T.V commercials"
+  },
+  "answer": "D",
+  "explanation": "Role playing lets illiterate mothers see and practise how ORS is prepared and given. Radio and television raise awareness but do not teach the skill.",
+  "key_note": "",
+  "_src": [
+   "p1-58"
+  ]
+ },
+ {
+  "stem": "To impart health education regarding child care to large number of mothers visiting MCH center it is decided to resort to method of group discussions. The strength of each group for this purpose is:",
+  "options": {
+   "A": "3-5",
+   "B": "4-6",
+   "C": "6-12",
+   "D": "20-25",
+   "E": "20-30"
+  },
+  "answer": "C",
+  "explanation": "A group discussion works best with 6 to 12 members, so that everyone can take part. With fewer than 6 there is little exchange of ideas, and with more than 12 some members stay silent.",
+  "key_note": "",
+  "_src": [
+   "p1-94"
+  ]
+ },
+ {
+  "stem": "To develop effective AIDS control strategy for Pakistan, the concerned experts from public health sector are invited to devise the plan. This strategy is known as:",
+  "options": {
+   "A": "Seminar",
+   "B": "Group discussion",
+   "C": "Symposium",
+   "D": "Panel discussion",
+   "E": "Workshop"
+  },
+  "answer": "E",
+  "explanation": "In a workshop, experts work together in a series of meetings to solve a problem and produce a plan. In a panel discussion 4 to 8 experts only discuss a topic in front of an audience.",
+  "key_note": "",
+  "_src": [
+   "p1-116"
+  ]
+ },
+ {
+  "stem": "Communication, a tool for delivery of health education, is a two-way process of exchanging or shaping ideas, feelings and information. Out of the following methods of dispersing knowledge, which is a one-way method of communication?",
+  "options": {
+   "A": "Socratic method",
+   "B": "Didactic method",
+   "C": "Verbal communication",
+   "D": "Visual communication",
+   "E": "Internet"
+  },
+  "answer": "B",
+  "explanation": "The didactic method, such as a lecture, is one-way because the audience listens without giving feedback. The Socratic method is two-way, with discussion and questions.",
+  "key_note": "",
+  "_src": [
+   "p2-114"
+  ]
+ },
+ {
+  "stem": "In the current scenario of COVID-19 pandemic, wearing mask and keeping social distance has been made mandatory by the Government for all public and private places and institutions. Frequently lockdown has also been observed. Identify the public health approach used in this scenario.",
+  "options": {
+   "A": "Service approach",
+   "B": "Regulatory approach",
+   "C": "Primary care approach",
+   "D": "Educational approach",
+   "E": "Grass root approach"
+  },
+  "answer": "B",
+  "explanation": "Making masks and distancing compulsory by law is the regulatory approach. The educational approach informs people and leaves them free to choose, and the service approach provides facilities.",
+  "key_note": "",
+  "_src": [
+   "p6-5"
+  ]
+ }
+]

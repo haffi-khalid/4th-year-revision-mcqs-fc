@@ -1,0 +1,325 @@
+[
+ {
+  "stem": "Keeping in mind the population pyramid of Pakistan. An important feature regarding it is:",
+  "options": {
+   "A": "Population momentum",
+   "B": "Low migration",
+   "C": "Higher female mortality",
+   "D": "High literacy",
+   "E": "Increased life expectancy"
+  },
+  "answer": "A",
+  "explanation": "Pakistan has a broad based pyramid with a very large young population. These future parents keep the population growing even if fertility falls, which is population momentum.",
+  "key_note": "",
+  "_src": [
+   "p1-13"
+  ]
+ },
+ {
+  "stem": "When the number of males are expressed in relation with 100 females this is:",
+  "options": {
+   "A": "Sex ratio",
+   "B": "Sex rate",
+   "C": "Dependency ratio",
+   "D": "Literacy rate",
+   "E": "Working women ratio"
+  },
+  "answer": "A",
+  "explanation": "Sex ratio here is the number of males per 100 females. Dependency ratio compares the dependent age groups with the working age group.",
+  "key_note": "",
+  "_src": [
+   "p1-18"
+  ]
+ },
+ {
+  "stem": "The total number of people in a completed family can be estimated from:",
+  "options": {
+   "A": "Net reproduction rate",
+   "B": "Gross reproduction rate",
+   "C": "Contraception prevalence rate",
+   "D": "Eligible couple rate",
+   "E": "Total fertility rate"
+  },
+  "answer": "E",
+  "explanation": "Total fertility rate is the average number of children a woman would have by the end of her reproductive years, so it approximates completed family size. Gross and net reproduction rates count daughters only.",
+  "key_note": "",
+  "_src": [
+   "p1-20"
+  ]
+ },
+ {
+  "stem": "The number of daughters a new born girl will bear during her life time assuming fixed age specific fertility and mortality rate. This refers to:",
+  "options": {
+   "A": "Age specific fertility rate",
+   "B": "Gross reproduction rate",
+   "C": "Net reproduction rate",
+   "D": "Total fertility rate",
+   "E": "General fertility rate"
+  },
+  "answer": "C",
+  "explanation": "Net reproduction rate counts the daughters a newborn girl will bear, allowing for both fertility and mortality. Gross reproduction rate also counts daughters but ignores mortality.",
+  "key_note": "",
+  "_src": [
+   "p1-59"
+  ]
+ },
+ {
+  "stem": "When total number of live births are expressed against the total population at a given place and during a given period. We are referring:",
+  "options": {
+   "A": "General fertility rate",
+   "B": "Crude birth rate",
+   "C": "Total fertility rate",
+   "D": "Specific birth rate",
+   "E": "Gross reproductive rate"
+  },
+  "answer": "B",
+  "explanation": "Crude birth rate is live births in a year divided by the mid-year total population, times 1000. General fertility rate uses only women of reproductive age as the denominator.",
+  "key_note": "",
+  "_src": [
+   "p1-81"
+  ]
+ },
+ {
+  "stem": "The changes in the size of population are indicated by five stages of demographic transition. Pakistan is currently in the:",
+  "options": {
+   "A": "First stage",
+   "B": "Third stage",
+   "C": "Second stage",
+   "D": "Fourth stage",
+   "E": "Fifth stage"
+  },
+  "answer": "B",
+  "explanation": "Pakistan is in the third (late expanding) stage: the death rate has fallen and the birth rate is now falling too, but births still exceed deaths. In the second (early expanding) stage only the death rate is falling.",
+  "key_note": "",
+  "_src": [
+   "p1-83",
+   "p3-73"
+  ]
+ },
+ {
+  "stem": "In 2005, Pakistan crude birth rate was 36 births per 1000 population and the crude death rate was 9 deaths per 1000 population. What was the population growth rate of the country in that year assuming no in and out migrations?",
+  "options": {
+   "A": "2.9 %",
+   "B": "2.8 %",
+   "C": "2.7 %",
+   "D": "2.6 %",
+   "E": "2.5 %"
+  },
+  "answer": "C",
+  "explanation": "Growth rate = crude birth rate minus crude death rate = 36 - 9 = 27 per 1000, which is 2.7%. Remember to divide the per 1000 figure by 10 to get a percentage.",
+  "key_note": "",
+  "_src": [
+   "p1-88",
+   "p3-74"
+  ]
+ },
+ {
+  "stem": "A district with a mid-year population of 200,000 recorded 1,600 deaths in one year. Which measure best describes the overall mortality experience of this population?",
+  "options": {
+   "A": "Case fatality rate",
+   "B": "Proportional mortality ratio",
+   "C": "Crude death rate",
+   "D": "Age-specific death rate",
+   "E": "Standardized mortality ratio"
+  },
+  "answer": "C",
+  "explanation": "Crude death rate = total deaths / mid-year population x 1,000 = 1,600/200,000 x 1,000 = 8 per 1,000. Case fatality rate uses the number of cases as its denominator.",
+  "key_note": "",
+  "_src": [
+   "p2-56"
+  ]
+ },
+ {
+  "stem": "A researcher wants to compare mortality rates among people aged 65 to 74 years in two cities. Which measure is most appropriate?",
+  "options": {
+   "A": "Crude death rate",
+   "B": "Age-specific death rate",
+   "C": "Infant mortality rate",
+   "D": "Proportional mortality ratio",
+   "E": "Standardized mortality ratio"
+  },
+  "answer": "B",
+  "explanation": "Only one age group (65 to 74 years) is being compared, so the age-specific death rate is the right measure. Standardised rates are needed when whole populations with different age structures are compared.",
+  "key_note": "",
+  "_src": [
+   "p2-57"
+  ]
+ },
+ {
+  "stem": "A population grows at a steady annual rate of 2.5%. Its approximate doubling time is:",
+  "options": {
+   "A": "20 years",
+   "B": "25 years",
+   "C": "28 years",
+   "D": "35 years",
+   "E": "70 years"
+  },
+  "answer": "C",
+  "explanation": "Doubling time = 70 / annual growth rate in per cent = 70/2.5 = 28 years.",
+  "key_note": "",
+  "_src": [
+   "p2-58"
+  ]
+ },
+ {
+  "stem": "A population pyramid with a broad base and a rapidly narrowing apex is typical of:",
+  "options": {
+   "A": "A country with low fertility and high mortality",
+   "B": "A country with high fertility and high mortality",
+   "C": "A country with a declining population",
+   "D": "A country with a stationary population",
+   "E": "A country with large immigrant population"
+  },
+  "answer": "B",
+  "explanation": "A broad base means many births (high fertility), and a rapidly narrowing top means many deaths and few old people (high mortality). A stationary population gives a nearly rectangular shape, and a declining one has a narrow base.",
+  "key_note": "",
+  "_src": [
+   "p2-59"
+  ]
+ },
+ {
+  "stem": "In calculating the General Fertility Rate, the denominator is:",
+  "options": {
+   "A": "Mid-year total population",
+   "B": "All female population",
+   "C": "Married women",
+   "D": "Women aged 15 to 49 years",
+   "E": "Total live births"
+  },
+  "answer": "D",
+  "explanation": "General fertility rate = live births in a year / women aged 15 to 49 years x 1,000. If only married women are used, it is the general marital fertility rate, and the crude birth rate uses the total population.",
+  "key_note": "",
+  "_src": [
+   "p2-60"
+  ]
+ },
+ {
+  "stem": "Replacement-level fertility, at which the Net Reproduction Rate is about 1, corresponds to a Total Fertility Rate of about:",
+  "options": {
+   "A": "1.0",
+   "B": "1.5",
+   "C": "2.1",
+   "D": "3.0",
+   "E": "4.2"
+  },
+  "answer": "C",
+  "explanation": "A total fertility rate of about 2.1 children per woman replaces the mother and her partner, the extra 0.1 covering girls who die before completing reproductive age. This matches a net reproduction rate of 1, meaning one daughter per woman, so do not choose 1.0.",
+  "key_note": "",
+  "_src": [
+   "p2-61"
+  ]
+ },
+ {
+  "stem": "If a child dies on the 9th day after birth, what is this death labelled as?",
+  "options": {
+   "A": "Early neonatal death",
+   "B": "Late neonatal death",
+   "C": "Post neonatal death",
+   "D": "Still birth",
+   "E": "Perinatal death"
+  },
+  "answer": "B",
+  "explanation": "Late neonatal death is from day 7 to before 28 completed days, so day 9 fits. Early neonatal death is within the first 7 days, and post neonatal death is from 28 days to 1 year.",
+  "key_note": "",
+  "_src": [
+   "p2-80"
+  ]
+ },
+ {
+  "stem": "To compare the death rate in India with the death rate in Pakistan, the most appropriate measure is a comparison between:",
+  "options": {
+   "A": "Age specific mortality rates",
+   "B": "Crude death rates",
+   "C": "Maternal mortality rates",
+   "D": "Standardized mortality rates",
+   "E": "Vital Index"
+  },
+  "answer": "D",
+  "explanation": "Standardised rates remove the effect of different age structures, so two countries can be compared fairly with one figure. Crude death rates mislead when one population is younger than the other.",
+  "key_note": "",
+  "_src": [
+   "p3-70",
+   "p4-10"
+  ]
+ },
+ {
+  "stem": "Old balance in demographic transition indicates:",
+  "options": {
+   "A": "High fertility, Low mortality",
+   "B": "Low mortality, Low fertility",
+   "C": "Low fertility, High mortality",
+   "D": "High fertility, High mortality",
+   "E": "Only high birth rate"
+  },
+  "answer": "D",
+  "explanation": "In the old balance many births replace many deaths, so both fertility and mortality are high. Low fertility with low mortality is the new balance, and high fertility with low mortality is the stage of imbalance.",
+  "key_note": "",
+  "_src": [
+   "p3-71"
+  ]
+ },
+ {
+  "stem": "The shape which represents Pakistan in a population pyramid is:",
+  "options": {
+   "A": "Bee hive",
+   "B": "Broad centered",
+   "C": "Broad based",
+   "D": "Rectangular",
+   "E": "Stationary"
+  },
+  "answer": "C",
+  "explanation": "High fertility gives Pakistan a large child population, so its pyramid is broad based with a narrow top. Bee hive and rectangular shapes belong to countries with low birth rates.",
+  "key_note": "",
+  "_src": [
+   "p3-72"
+  ]
+ },
+ {
+  "stem": "Many industrialized countries of the world are having low birth rate and low death rate. According to the demographic transition, this phase belongs to:",
+  "options": {
+   "A": "High stationary",
+   "B": "Early expanding",
+   "C": "Late expanding",
+   "D": "Low stationary",
+   "E": "Declining"
+  },
+  "answer": "D",
+  "explanation": "Low birth rate with low death rate is the low stationary stage (stage 4), and the population stays steady. In the late expanding stage the birth rate has started to fall but is still above the death rate. In the declining stage it is below the death rate.",
+  "key_note": "",
+  "_src": [
+   "p6-10"
+  ]
+ },
+ {
+  "stem": "The tendency for population growth to continue beyond the time that replacement level of fertility has been achieved due to high concentration of people in childbearing age is known as population:",
+  "options": {
+   "A": "Transition",
+   "B": "Dynamics",
+   "C": "Momentum",
+   "D": "Biometrics",
+   "E": "Trend"
+  },
+  "answer": "C",
+  "explanation": "Population momentum is continued growth after replacement-level fertility is reached, because many young people are still entering childbearing age. Demographic transition is the shift from high to low birth and death rates.",
+  "key_note": "",
+  "_src": [
+   "p6-13"
+  ]
+ },
+ {
+  "stem": "A rural hospital recorded 850 live births in a year. Among these 18 babies died within the first 28 days of life. What is the neonatal mortality rate.",
+  "options": {
+   "A": "21/1000 live births",
+   "B": "21/1000 population",
+   "C": "21/1000 Stillbirths",
+   "D": "21/1000 infants",
+   "E": "21/1000 children under 5"
+  },
+  "answer": "A",
+  "explanation": "Neonatal mortality rate = deaths in the first 28 days / live births x 1,000 = 18/850 x 1,000 = 21 per 1,000 live births. The denominator is always live births.",
+  "key_note": "",
+  "_src": [
+   "p6-14"
+  ]
+ }
+]

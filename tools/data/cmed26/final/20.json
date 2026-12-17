@@ -1,0 +1,98 @@
+[
+ {
+  "stem": "The principle of \"first come first treated\" is not followed in mass emergencies. Rapidly classifying the injured on the basis of the severity of their injuries and the likelihood of their survival with prompt medical intervention is considered as:",
+  "options": {
+   "A": "Preparedness",
+   "B": "First Aid",
+   "C": "Triage",
+   "D": "Tagging",
+   "E": "Surveillance"
+  },
+  "answer": "C",
+  "explanation": "Triage sorts casualties by severity of injury and chance of survival, so that limited resources save the most lives. Tagging is only the labelling of patients after sorting.",
+  "key_note": "",
+  "_src": [
+   "p1-7"
+  ]
+ },
+ {
+  "stem": "October 2005 earthquake caused countless deaths. Several NGOs participated to combat the post disaster phase. An important point they considered in order of preference was:",
+  "options": {
+   "A": "Vaccination against infectious diseases",
+   "B": "Provision of safe water and food",
+   "C": "Disposal of dead bodies",
+   "D": "Disposal of solid wastes",
+   "E": "Vector control"
+  },
+  "answer": "B",
+  "explanation": "In the post-disaster phase, safe water and food come first because contaminated supplies cause outbreaks. Dead bodies carry little epidemic risk, and mass vaccination is not a first step.",
+  "key_note": "",
+  "_src": [
+   "p1-136"
+  ]
+ },
+ {
+  "stem": "After an earth quake disaster in \"Bala Kot\" many camps were laid for the effected people. The latrine of choice for camps of short duration is:",
+  "options": {
+   "A": "Aqua privy",
+   "B": "Trench hole",
+   "C": "Pit latrine",
+   "D": "Chemical closet",
+   "E": "RCA latrine"
+  },
+  "answer": "B",
+  "explanation": "Shallow trench latrines are quick to dig and suit camps of short duration. Aqua privy and RCA latrines are permanent types, and the pit latrine is for longer use.",
+  "key_note": "",
+  "_src": [
+   "p1-137"
+  ]
+ },
+ {
+  "stem": "After the earthquake of 2019 in Mirpur several health-related NGOs rushed to combat the immediate post disaster phase. The first step to be taken is:",
+  "options": {
+   "A": "Provision of safe drinking water and food",
+   "B": "Provision of communication measures",
+   "C": "Vaccination against diseases",
+   "D": "Providing immediate care to casualties",
+   "E": "Disposal of Solid Waste"
+  },
+  "answer": "D",
+  "explanation": "In the immediate phase the first need is rescue, first aid and care of casualties, because most deaths and injuries occur at impact. Safe water and food follow in the later relief phase.",
+  "key_note": "",
+  "_src": [
+   "p1-139"
+  ]
+ },
+ {
+  "stem": "During disasters, rapidly classifying the injured on the basis of severity of injuries and chances of survival with prompt medical intervention is a part of:",
+  "options": {
+   "A": "Disaster mitigation",
+   "B": "Field care",
+   "C": "Provision of first aid",
+   "D": "Triage",
+   "E": "Tagging"
+  },
+  "answer": "D",
+  "explanation": "Triage is rapid sorting of casualties by severity of injury and chance of survival with prompt care. Tagging is the trap: it is the labelling done after triage.",
+  "key_note": "",
+  "_src": [
+   "p2-106"
+  ]
+ },
+ {
+  "stem": "In disaster management, the planning process is divided into how many steps?",
+  "options": {
+   "A": "Seven",
+   "B": "Six",
+   "C": "Three",
+   "D": "Four",
+   "E": "Eleven"
+  },
+  "answer": "C",
+  "explanation": "The planning process has three steps: determine the situation and available resources, define the objectives, and decide the policy and action during a disaster. Seven is the trap: it is the number of steps in pre-disaster management as a whole.",
+  "key_note": "",
+  "_src": [
+   "p2-107"
+  ]
+ }
+]

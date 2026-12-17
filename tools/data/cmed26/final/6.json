@@ -1,0 +1,162 @@
+[
+ {
+  "stem": "The immunoglobulin that can cross the placenta is:",
+  "options": {
+   "A": "IgA",
+   "B": "IgE",
+   "C": "IgD",
+   "D": "IgG",
+   "E": "IgM"
+  },
+  "answer": "D",
+  "explanation": "IgG is the only immunoglobulin that crosses the placenta, giving the newborn passive immunity. IgM is too large to cross, and IgA is passed in breast milk.",
+  "key_note": "",
+  "_src": [
+   "p1-45"
+  ]
+ },
+ {
+  "stem": "A primigravida delivered a baby boy in the obstetric ward of Tertiary care hospital. The doctor referred the baby on the same day to the EPI centre for vaccination. The baby Need to get the first dose of:",
+  "options": {
+   "A": "IPV",
+   "B": "Measles",
+   "C": "OPV",
+   "D": "PCV 10",
+   "E": "Rota Virus"
+  },
+  "answer": "C",
+  "explanation": "At birth the EPI schedule gives BCG, the zero dose of OPV and the hepatitis B birth dose. PCV and rotavirus start at 6 weeks, IPV comes at 14 weeks and measles at 9 months.",
+  "key_note": "",
+  "_src": [
+   "p1-76"
+  ]
+ },
+ {
+  "stem": "A nursing student suffers a needle-stick injury while drawing blood from an HBsAg-positive patient. The student has never received the hepatitis B vaccine. Which immediate post-exposure prophylaxis protocol should be administered to this unvaccinated student?",
+  "options": {
+   "A": "Administration of hepatitis B vaccine alone within 1 month",
+   "B": "Administration of hepatitis B immunoglobulin (HBIG) alone",
+   "C": "Administration of HBIG and hepatitis B vaccine dose 1 at separate sites within 24 hours",
+   "D": "Oral Ribavirin therapy for 14 days",
+   "E": "Reassurance with repeat serology in 6 months without intervention"
+  },
+  "answer": "C",
+  "explanation": "An unvaccinated person exposed to HBsAg-positive blood needs both HBIG (immediate passive protection) and hepatitis B vaccine (lasting active protection), at separate sites, preferably within 24 hours. The vaccine series is then completed. Either one alone gives less protection.",
+  "key_note": "",
+  "_src": [
+   "p2-41"
+  ]
+ },
+ {
+  "stem": "During an inspection of a Basic Health Unit (BHU) vaccine refrigerator, the district health officer reviews the storage positions of various EPI vaccines. Which vaccine is most freeze-sensitive and must NEVER be allowed to freeze or come into direct contact with ice packs?",
+  "options": {
+   "A": "BCG vaccine",
+   "B": "Oral polio vaccine (OPV)",
+   "C": "Measles vaccine",
+   "D": "Rotavirus vaccine",
+   "E": "Tetanus toxoid / pentavalent vaccine"
+  },
+  "answer": "E",
+  "explanation": "Tetanus toxoid and pentavalent vaccine are adsorbed on an aluminium salt, and freezing destroys their potency, so they must never be frozen. OPV, measles and BCG tolerate freezing and are mainly damaged by heat.",
+  "key_note": "Rotavirus vaccine should not be frozen either, but tetanus toxoid and pentavalent are the standard freeze-sensitive vaccines.",
+  "_src": [
+   "p2-43"
+  ]
+ },
+ {
+  "stem": "A lady comes at the 37th week of pregnancy and has not previously been immunized against tetanus. Which schedule for tetanus immunization will be followed?",
+  "options": {
+   "A": "Give two doses together immediately",
+   "B": "Give one dose, second dose after 1 month of delivery",
+   "C": "Give one dose only immediately",
+   "D": "She is too late for immunization",
+   "E": "Immunization schedule initiated after delivery"
+  },
+  "answer": "B",
+  "explanation": "It is never too late: give the first dose of tetanus toxoid at once and the second at least 4 weeks later, which falls after delivery. Two doses cannot be given together.",
+  "key_note": "",
+  "_src": [
+   "p2-75"
+  ]
+ },
+ {
+  "stem": "An HBV-positive mother gives birth to a baby. When should immunoprophylaxis combined with the vaccine be administered to the newborn?",
+  "options": {
+   "A": "Immediately after birth",
+   "B": "First hour after birth",
+   "C": "Within 12 hours of birth",
+   "D": "Within 24 hours after birth",
+   "E": "Within a week after birth"
+  },
+  "answer": "C",
+  "explanation": "The newborn of an HBV-positive mother should receive hepatitis B immunoglobulin and the first vaccine dose, at different sites, within 12 hours of birth. Within 24 hours is the trap: it is the timing for the routine birth dose of vaccine.",
+  "key_note": "",
+  "_src": [
+   "p2-76"
+  ]
+ },
+ {
+  "stem": "Rare complication of killed influenza vaccine is:",
+  "options": {
+   "A": "Seizures",
+   "B": "Encephalitis",
+   "C": "Gullian-Barre Syndrome",
+   "D": "Anaphylactic Shock",
+   "E": "Thrombocytopenia"
+  },
+  "answer": "C",
+  "explanation": "Guillain-Barre syndrome is the rare complication linked to killed influenza vaccine, first noted with the swine influenza vaccine. Anaphylaxis can follow any vaccine, usually in people allergic to a component such as egg.",
+  "key_note": "",
+  "_src": [
+   "p3-12"
+  ]
+ },
+ {
+  "stem": "Post exposure vaccine is used in",
+  "options": {
+   "A": "Pertussis",
+   "B": "Tuberculosis",
+   "C": "Rabies",
+   "D": "Mumps",
+   "E": "Measles"
+  },
+  "answer": "C",
+  "explanation": "Rabies vaccine is the classic post-exposure vaccine, because the long incubation period gives time for antibodies to form before the virus reaches the brain. Measles vaccine can help if given within 3 days of contact, but it is mainly used before exposure.",
+  "key_note": "",
+  "_src": [
+   "p3-19"
+  ]
+ },
+ {
+  "stem": "The type of vaccine used in the prevention of meningococcal meningitis is a:",
+  "options": {
+   "A": "Conjugate",
+   "B": "Killed",
+   "C": "Live attenuated",
+   "D": "Toxoid",
+   "E": "Recombinant"
+  },
+  "answer": "A",
+  "explanation": "Meningococcal conjugate vaccines (capsular polysaccharide joined to a protein carrier) are used, giving stronger and longer immunity even in young children. Older vaccines used plain polysaccharide; none is live attenuated or a toxoid.",
+  "key_note": "",
+  "_src": [
+   "p3-24"
+  ]
+ },
+ {
+  "stem": "Neonatal tetanus in newborns of unvaccinated mothers is best prevented by",
+  "options": {
+   "A": "Antibiotics to the mothers",
+   "B": "ATS serum to the mother",
+   "C": "Immunoglobulins to the newborn",
+   "D": "Tetanus toxoids to the mothers",
+   "E": "Tetanus toxoid to the new born"
+  },
+  "answer": "D",
+  "explanation": "Tetanus toxoid given to the mother makes antibodies that cross the placenta and protect the newborn. Immunoglobulin for the baby is only a stop-gap after an unclean birth, and toxoid given to the newborn acts too late.",
+  "key_note": "",
+  "_src": [
+   "p3-33"
+  ]
+ }
+]

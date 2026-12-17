@@ -1,0 +1,66 @@
+[
+ {
+  "stem": "A 40-year-old man loses his job and subsequently develops persistent anxiety, poor sleep, and social withdrawal. Which determinant most directly contributes to his mental health problem?",
+  "options": {
+   "A": "Genetic determinant",
+   "B": "Socioeconomic determinant",
+   "C": "Biological ageing",
+   "D": "Infectious exposure",
+   "E": "Nutritional deficiency"
+  },
+  "answer": "B",
+  "explanation": "Loss of job and income is a socioeconomic determinant of health, and it came just before his symptoms. Nothing in the stem points to a genetic, ageing, infectious or nutritional cause.",
+  "key_note": "",
+  "_src": [
+   "p2-4"
+  ]
+ },
+ {
+  "stem": "Drug addiction is becoming a nightmare globally, and multiple treatment and rehabilitation centers should be established on an emergency basis. While training the staff of such centers, the most important principle of treatment that must be emphasized is:",
+  "options": {
+   "A": "Treat the addict like a patient, not like a criminal",
+   "B": "Immediately stop the drug being abused",
+   "C": "Stop all visitors from visiting him",
+   "D": "Keep the person in complete isolation",
+   "E": "His daily food intake must be monitored"
+  },
+  "answer": "A",
+  "explanation": "An addict is a sick person who needs care and rehabilitation, not punishment, and this attitude wins cooperation. Stopping the drug abruptly is the trap, as it can cause dangerous withdrawal.",
+  "key_note": "",
+  "_src": [
+   "p2-116"
+  ]
+ },
+ {
+  "stem": "“Addict” is a specific phase of substance abuse. A person is labelled an addict only when:",
+  "options": {
+   "A": "A person likes a substance to enjoy it",
+   "B": "A person is psychologically dependent",
+   "C": "Tolerance is developed for the substance",
+   "D": "A person develops physical dependence",
+   "E": "A person starts having repulsion for his drug"
+  },
+  "answer": "D",
+  "explanation": "Physical dependence, shown by a withdrawal syndrome when the drug is stopped, is the stage at which a person is labelled an addict. Psychological dependence and tolerance are part of the process but do not settle the label alone.",
+  "key_note": "",
+  "_src": [
+   "p2-117"
+  ]
+ },
+ {
+  "stem": "A 14-year-old boy is brought to the clinic by his parents due to frequent vandalism and petty theft. Social history reveals chronic domestic turmoil and lack of parental supervision. Which social evil is best illustrated by this adolescent’s behavior, and what is its primary predisposing determinant?",
+  "options": {
+   "A": "Child sexual abuse due to poverty",
+   "B": "Drug addiction due to low I.Q.",
+   "C": "Juvenile delinquency due to disturbed home",
+   "D": "Prostitution due to rapid urbanization",
+   "E": "Sectarian violence due to lack of moral education"
+  },
+  "answer": "C",
+  "explanation": "Repeated vandalism and theft by a minor is juvenile delinquency, and a disturbed home with poor parental supervision is its main predisposing factor here. Nothing in the history suggests drug use or sexual abuse.",
+  "key_note": "",
+  "_src": [
+   "p2-118"
+  ]
+ }
+]

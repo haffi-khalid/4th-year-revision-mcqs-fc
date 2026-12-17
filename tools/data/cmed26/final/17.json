@@ -1,0 +1,50 @@
+[
+ {
+  "stem": "A radiation safety officer classifies different electromagnetic waves used in medical imaging and physiotherapy based on their ionizing capacity. Which of the following forms of radiation is classified as non- ionizing radiation?",
+  "options": {
+   "A": "Alpha particles",
+   "B": "Beta particles",
+   "C": "Gamma rays",
+   "D": "Infrared rays",
+   "E": "X-rays"
+  },
+  "answer": "D",
+  "explanation": "Infrared rays have too little energy to ionise atoms, like visible light, microwaves and radio waves. Alpha particles, beta particles, gamma rays and X-rays are all ionising.",
+  "key_note": "",
+  "_src": [
+   "p2-103"
+  ]
+ },
+ {
+  "stem": "A radiation worker in a radio-diagnostic laboratory is monitored using a personal film badge dosimeter to restrict cumulative occupational exposure. Which long-term somatic effect is a classic late hazard of exposure to low doses of ionizing radiation?",
+  "options": {
+   "A": "Acute radiation sickness",
+   "B": "Acute skin erythema",
+   "C": "Leukemia and solid organ malignancies",
+   "D": "Radiation burns",
+   "E": "Thermal cataracts within 24 hours"
+  },
+  "answer": "C",
+  "explanation": "Leukaemia and solid cancers are late somatic effects that can follow long-term low-dose exposure. Acute radiation sickness, erythema and burns are early effects of high doses.",
+  "key_note": "",
+  "_src": [
+   "p2-104"
+  ]
+ },
+ {
+  "stem": "An X-ray technician designs a safety protocol to minimize radiation dose to hospital personnel during fluoroscopic procedures. Which trio of fundamental principles constitutes the cornerstone of operational radiation protection for individuals?",
+  "options": {
+   "A": "Hydration, ventilation and filtration",
+   "B": "Isolation, sterilization and disinfection",
+   "C": "Time, distance and shielding",
+   "D": "Triage, quarantining and immunization",
+   "E": "Washing, heating and irradiation"
+  },
+  "answer": "C",
+  "explanation": "Radiation protection rests on less time near the source, more distance from it and shielding such as lead aprons. Dose falls with the square of the distance.",
+  "key_note": "",
+  "_src": [
+   "p2-105"
+  ]
+ }
+]

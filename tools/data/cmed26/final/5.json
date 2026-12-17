@@ -1,0 +1,261 @@
+[
+ {
+  "stem": "The serious clinical manifestation of rheumatic fever is:",
+  "options": {
+   "A": "Carditis",
+   "B": "Chorea",
+   "C": "Migratory polyarthritis",
+   "D": "Subcutaneous nodules",
+   "E": "Erythema marginatum"
+  },
+  "answer": "A",
+  "explanation": "Carditis is the most serious manifestation because it can cause death and permanent valve damage. Migratory polyarthritis is the most common one but heals completely.",
+  "key_note": "",
+  "_src": [
+   "p1-27"
+  ]
+ },
+ {
+  "stem": "A 40 years old woman taking oral anti-diabetics for last 5 years, with poor control of blood sugar presented to physician for routine checkup. The test which provides a long-term index of glucose control in this case would be:",
+  "options": {
+   "A": "Standard oral glucose test",
+   "B": "Random blood sugar",
+   "C": "Glycosylated hemoglobin",
+   "D": "Urine sugar examination",
+   "E": "Fasting blood sugar examination"
+  },
+  "answer": "C",
+  "explanation": "Glycosylated haemoglobin (HbA1c) reflects the average blood glucose over the previous 2 to 3 months. Fasting and random sugars show only the level at that moment, and the glucose tolerance test is for diagnosis.",
+  "key_note": "",
+  "_src": [
+   "p1-86",
+   "p3-88"
+  ]
+ },
+ {
+  "stem": "A 40 years old executive who smokes three packs of cigarettes a day comes to your office for his routine health maintenance assessment. He states that he would like to quit smoking but he is having great difficulty. He has tried three times before, but he says \"pressure at work mounted up and I just had to go back to smoking\". The method applied to increase long-term smoking abstinence is:",
+  "options": {
+   "A": "Nicotine chewing gum",
+   "B": "Counselling",
+   "C": "Reassurance",
+   "D": "Behavior Modification",
+   "E": "Motivation"
+  },
+  "answer": "D",
+  "explanation": "He is already motivated but relapses when work stress triggers smoking, so changing his triggers and habits (behaviour modification) gives long-term abstinence. Nicotine gum mainly relieves withdrawal symptoms.",
+  "key_note": "",
+  "_src": [
+   "p1-115"
+  ]
+ },
+ {
+  "stem": "5 students of 4th year of RIHS are doing research on risk factors and their perception among patients of coronary heart disease. They have observed that risk factor which is significantly associated with the incidence of CHD is:",
+  "options": {
+   "A": "Hypertension",
+   "B": "High serum cholesterol",
+   "C": "Alcoholism",
+   "D": "Decreased physical activity",
+   "E": "Cigarette smoking"
+  },
+  "answer": "B",
+  "explanation": "The reference book singles out raised plasma cholesterol as the risk factor with very high statistical significance for the incidence of CHD. Smoking and hypertension are the other major modifiable risk factors and the usual traps.",
+  "key_note": "One paper marked \"Cigarette smoking\" instead. Cigarette smoking (E) is also a major independent risk factor, so it is arguable; cholesterol is the reference book answer. Confirm with your teacher.",
+  "_src": [
+   "p1-122",
+   "p3-85"
+  ]
+ },
+ {
+  "stem": "20 years old gentleman presented to the emergency department with history of abdominal pain and after words loss of consciousness. His mother told that he was having polydipsia, polyphagia for last few days. His blood sugar was 700 mg/dl. The diagnosis is:",
+  "options": {
+   "A": "Hyperosmolar coma",
+   "B": "Diabetic ketoacidosis",
+   "C": "Diabetes Mellitus type 2",
+   "D": "Diabetes insipidus",
+   "E": "Vasovagal syncope"
+  },
+  "answer": "B",
+  "explanation": "A young patient with polydipsia, polyphagia, abdominal pain, coma and a sugar of 700 mg/dl has diabetic ketoacidosis, usually from type 1 diabetes. Hyperosmolar coma is typical of older type 2 patients and has little ketosis.",
+  "key_note": "",
+  "_src": [
+   "p1-123",
+   "p3-89"
+  ]
+ },
+ {
+  "stem": "In prevention of traffic accidents, an effective measure is:",
+  "options": {
+   "A": "Licensing of drivers",
+   "B": "Provision of seat belts",
+   "C": "Enforcement of traffic laws",
+   "D": "Inspection of vehicles periodically",
+   "E": "Medical inspection of drivers every six months"
+  },
+  "answer": "C",
+  "explanation": "Enforcing traffic laws on speed, drink driving, helmets and seat belts prevents the most accidents. Seat belts alone reduce the severity of injury rather than prevent the accident.",
+  "key_note": "",
+  "_src": [
+   "p1-135"
+  ]
+ },
+ {
+  "stem": "A 10-year-old boy presents with fever and profuse sweating for the last one week. He has tachycardia with a resting heart rate of 130 per minute and multiple joint pains for the last three months. Labs show elevated ESR and CRP with a serum ASO titre of 500 Todd units. What is the most likely diagnosis?",
+  "options": {
+   "A": "Malaria",
+   "B": "Rickets",
+   "C": "Dengue fever",
+   "D": "Hepatitis B",
+   "E": "Rheumatic fever"
+  },
+  "answer": "E",
+  "explanation": "Fever, joint pains and marked tachycardia (suggesting carditis) in a school-age child with raised ESR, CRP and ASO titre point to acute rheumatic fever after streptococcal infection. None of the other options raises the ASO titre.",
+  "key_note": "",
+  "_src": [
+   "p2-53"
+  ]
+ },
+ {
+  "stem": "There is enough evidence that high dietary consumption of fats is a risk factor for:",
+  "options": {
+   "A": "Ca-breast",
+   "B": "Ca-oesophagus",
+   "C": "Ca-stomach",
+   "D": "Ca-liver",
+   "E": "Ca-oral cavity"
+  },
+  "answer": "A",
+  "explanation": "High fat intake is linked with cancers of the breast and colon. Oral and oesophageal cancers relate to tobacco and alcohol, and liver cancer to hepatitis B and C and aflatoxin.",
+  "key_note": "",
+  "_src": [
+   "p2-54"
+  ]
+ },
+ {
+  "stem": "Included among the intentional injuries are:",
+  "options": {
+   "A": "Violent attacks",
+   "B": "Road traffic accidents",
+   "C": "Falls",
+   "D": "Burns",
+   "E": "Carbon monoxide poisoning"
+  },
+  "answer": "A",
+  "explanation": "Intentional injuries are deliberate, such as violent attacks, homicide and suicide. Road traffic accidents, falls, burns and carbon monoxide poisoning are usually unintentional.",
+  "key_note": "",
+  "_src": [
+   "p2-108"
+  ]
+ },
+ {
+  "stem": "World No Tobacco Day is celebrated each year on:",
+  "options": {
+   "A": "7th of March",
+   "B": "31st of May",
+   "C": "10th of July",
+   "D": "11th of September",
+   "E": "1st of December"
+  },
+  "answer": "B",
+  "explanation": "World No Tobacco Day is observed every year on 31 May. 1 December is World AIDS Day.",
+  "key_note": "",
+  "_src": [
+   "p2-115"
+  ]
+ },
+ {
+  "stem": "Which lifestyle modification is considered the first-line approach for management of obesity?",
+  "options": {
+   "A": "Surgical intervention",
+   "B": "Pharmacotherapy",
+   "C": "Dietary changes and increased physical activity",
+   "D": "Hormonal replacement therapy",
+   "E": "Bed rest"
+  },
+  "answer": "C",
+  "explanation": "Dietary changes with more physical activity are the first step in managing obesity. Drugs and surgery are added only when lifestyle change fails or obesity is severe.",
+  "key_note": "",
+  "_src": [
+   "p3-22"
+  ]
+ },
+ {
+  "stem": "A common manifestation of rheumatic fever is:",
+  "options": {
+   "A": "Carditis",
+   "B": "Chorea",
+   "C": "Migratory polyarthritis",
+   "D": "Subcutaneous nodules",
+   "E": "Erythema marginatum"
+  },
+  "answer": "C",
+  "explanation": "Migratory polyarthritis of the large joints is the commonest major manifestation of rheumatic fever. Carditis is the most serious one, because it leaves permanent valve damage.",
+  "key_note": "",
+  "_src": [
+   "p3-26"
+  ]
+ },
+ {
+  "stem": "A key strategy for preventing a large percentage of non-communicable diseases involves:",
+  "options": {
+   "A": "Focusing solely on advanced medical treatments.",
+   "B": "Implementing widespread screening programs for all adults.",
+   "C": "Primarily addressing genetic risk factors through counseling.",
+   "D": "Reducing modifiable risk factors such as tobacco use, unhealthy diets, and physical inactivity.",
+   "E": "Isolating individuals diagnosed with chronic conditions to prevent further spread."
+  },
+  "answer": "D",
+  "explanation": "Most non-communicable diseases share modifiable risk factors: tobacco, unhealthy diet, inactivity and harmful alcohol use. Reducing them is primary prevention, whereas screening only finds disease early and genes cannot be changed.",
+  "key_note": "",
+  "_src": [
+   "p3-53"
+  ]
+ },
+ {
+  "stem": "A 45 years old man has weight of 70 kg and height of 1.5m. He is:",
+  "options": {
+   "A": "Normal weight",
+   "B": "Pre obese",
+   "C": "Obese class I",
+   "D": "Obese class II",
+   "E": "Obese class III"
+  },
+  "answer": "C",
+  "explanation": "BMI = weight / height squared = 70 / (1.5 x 1.5) = 31.1, which is obese class I (30 to 34.9). Pre-obese is 25 to 29.9 and class II starts at 35.",
+  "key_note": "",
+  "_src": [
+   "p3-86"
+  ]
+ },
+ {
+  "stem": "Cigarette smoking increases the risk of acquiring cancer of:",
+  "options": {
+   "A": "Bones",
+   "B": "Ovaries",
+   "C": "Uterus",
+   "D": "Esophagus",
+   "E": "Stomach"
+  },
+  "answer": "D",
+  "explanation": "Cancer of the oesophagus is a classic tobacco related cancer, along with lung, mouth, larynx, bladder and pancreas. Cancers of the bone and uterus are not typical smoking cancers.",
+  "key_note": "Smoking also raises the risk of stomach cancer, but the link with the oesophagus is stronger and it is the expected answer.",
+  "_src": [
+   "p3-87"
+  ]
+ },
+ {
+  "stem": "A 10 years old boy presented with complaints of fever, accompanied by profuse sweating for the last 1 week. He also complained of multiple joint pains. Serum ASO titre was increased. The likely diagnosis is:",
+  "options": {
+   "A": "Malaria",
+   "B": "Dengue",
+   "C": "Hepatitis B",
+   "D": "Rheumatic fever",
+   "E": "Ricketts"
+  },
+  "answer": "D",
+  "explanation": "Fever and multiple joint pains in a school age child with a raised ASO titre, which shows recent streptococcal infection, suggest acute rheumatic fever. Malaria and dengue do not raise the ASO titre.",
+  "key_note": "",
+  "_src": [
+   "p5-48"
+  ]
+ }
+]

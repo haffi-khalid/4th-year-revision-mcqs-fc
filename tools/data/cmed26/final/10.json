@@ -1,0 +1,322 @@
+[
+ {
+  "stem": "A public health expert was given the task of measuring the data of community life quality. The indicators he used were: infant mortality rate, life expectancy at age one year and literacy rate. The combination of these three indicators is known as:",
+  "options": {
+   "A": "Quality Adjusted Life Year (QALY)",
+   "B": "Disability Adjusted Life Year (DALY)",
+   "C": "Gross national product (GNP)",
+   "D": "Physical Quality of Life Index (PQLI)",
+   "E": "Human Development Index (HDI)"
+  },
+  "answer": "D",
+  "explanation": "PQLI combines infant mortality, life expectancy at age one and literacy. The trap is HDI, which uses life expectancy at birth, education and income.",
+  "key_note": "",
+  "_src": [
+   "p1-50"
+  ]
+ },
+ {
+  "stem": "The WHO regional office EMRO has Head Office in:",
+  "options": {
+   "A": "Egypt",
+   "B": "India",
+   "C": "Lebanon",
+   "D": "Pakistan",
+   "E": "Sudan"
+  },
+  "answer": "A",
+  "explanation": "The WHO Eastern Mediterranean Regional Office is in Cairo, Egypt. Pakistan is a member of this region but does not host the office.",
+  "key_note": "",
+  "_src": [
+   "p1-52"
+  ]
+ },
+ {
+  "stem": "The service offered by a super tertiary care hospital is:",
+  "options": {
+   "A": "Diarrheal disease control",
+   "B": "Malaria control",
+   "C": "Family planning",
+   "D": "Cardiac bypass surgery",
+   "E": "Immunization through EPI"
+  },
+  "answer": "D",
+  "explanation": "Cardiac bypass surgery needs highly specialised staff and equipment, so it belongs to tertiary care. The other options are primary health care services.",
+  "key_note": "",
+  "_src": [
+   "p1-53"
+  ]
+ },
+ {
+  "stem": "World Health Day is celebrated on:",
+  "options": {
+   "A": "1st February",
+   "B": "7th April",
+   "C": "14th June",
+   "D": "21st August",
+   "E": "28th October"
+  },
+  "answer": "B",
+  "explanation": "World Health Day is 7 April, the date the WHO constitution came into force in 1948.",
+  "key_note": "",
+  "_src": [
+   "p1-56"
+  ]
+ },
+ {
+  "stem": "'Health for all by 2000 AD' means a level of health which enables a person to:",
+  "options": {
+   "A": "Be devoid of disease in future",
+   "B": "Lead socially and economically productive life",
+   "C": "Have healthy and happy life",
+   "D": "Lead economically productive life",
+   "E": "To decrease the mortality of infants and mother"
+  },
+  "answer": "B",
+  "explanation": "Health for All meant a level of health that permits people to lead a socially and economically productive life. Option D leaves out the social part.",
+  "key_note": "",
+  "_src": [
+   "p1-95"
+  ]
+ },
+ {
+  "stem": "The appropriate parameter for setting up priorities, in general dealing with health problems in an area is:",
+  "options": {
+   "A": "Feasibility to control",
+   "B": "Prevalence of the health problem",
+   "C": "Seriousness of the problem",
+   "D": "People demand and attitude",
+   "E": "Considering the government objectives"
+  },
+  "answer": "B",
+  "explanation": "Priorities are set first by the size of the problem, that is how many people are affected (prevalence). Seriousness and feasibility of control are then weighed.",
+  "key_note": "One paper marked \"Feasibility to control\" instead. Disputed: seriousness and feasibility of control (A) are also recognised criteria, and the question does not say which is decisive. Confirm with your teacher.",
+  "_src": [
+   "p1-120"
+  ]
+ },
+ {
+  "stem": "Two diseases affect a community. Disease A causes 2,000 DALYs, while Disease B causes 500 DALYs in the same population and over the same period. What does this indicate?",
+  "options": {
+   "A": "Disease A has a greater overall health burden",
+   "B": "Disease B causes more premature deaths",
+   "C": "Disease B has a higher incidence",
+   "D": "Disease A has a lower prevalence",
+   "E": "Both diseases have an equal health burden"
+  },
+  "answer": "A",
+  "explanation": "DALY = years of life lost + years lived with disability, so it measures the total burden of a disease. 2,000 DALYs against 500 means Disease A has four times the burden. DALYs alone do not tell you incidence, prevalence or deaths separately.",
+  "key_note": "",
+  "_src": [
+   "p2-1"
+  ]
+ },
+ {
+  "stem": "The concept of Primary Health Care (PHC) was introduced in 1978 at an international conference at Alma Ata (USSR), where WHO and UNICEF called for acceptance of the goal of “Health for All” (HFA). HFA by the year 2000 A.D. means:",
+  "options": {
+   "A": "Being free of disease in the future",
+   "B": "Leading a socially and economically productive life",
+   "C": "Having a healthy and happy life with no death or suffering",
+   "D": "Leading an economically productive life",
+   "E": "Leading a socially productive life"
+  },
+  "answer": "B",
+  "explanation": "Health for All by 2000 meant a level of health that lets all people lead a socially and economically productive life. Options D and E each give only half of the definition, and it never promised freedom from all disease or death.",
+  "key_note": "",
+  "_src": [
+   "p2-6"
+  ]
+ },
+ {
+  "stem": "In 1978 the Alma-Ata declaration called on governments to formulate policies to launch Primary Health Care. By which year were the Millennium Development Goals to be achieved, according to the United Nations?",
+  "options": {
+   "A": "2010",
+   "B": "2012",
+   "C": "2015",
+   "D": "2018",
+   "E": "2020"
+  },
+  "answer": "C",
+  "explanation": "The Millennium Development Goals were adopted in 2000 with a target date of 2015. They were followed by the SDGs, which run from 2016 to 2030.",
+  "key_note": "",
+  "_src": [
+   "p2-7"
+  ]
+ },
+ {
+  "stem": "On January 1, 2016, the 17 Sustainable Development Goals (SDGs) officially came into force. What is the total number of targets for the SDGs?",
+  "options": {
+   "A": "77",
+   "B": "99",
+   "C": "176",
+   "D": "155",
+   "E": "169"
+  },
+  "answer": "E",
+  "explanation": "The 17 SDGs have 169 targets. Do not confuse the targets with the number of indicators, which is about 232.",
+  "key_note": "",
+  "_src": [
+   "p2-8"
+  ]
+ },
+ {
+  "stem": "A Basic Health Unit routinely records information on outpatient visits, maternal health, immunization, and communicable diseases, and submits a monthly report to the district health authorities. This activity is primarily part of:",
+  "options": {
+   "A": "Hospital accreditation",
+   "B": "Health Management Information System",
+   "C": "Population census",
+   "D": "Clinical audit",
+   "E": "Disease screening"
+  },
+  "answer": "B",
+  "explanation": "Routine recording and monthly reporting of service data from health facilities to the district is the Health Management Information System. Clinical audit compares care with set standards, and a census counts the population.",
+  "key_note": "",
+  "_src": [
+   "p2-109"
+  ]
+ },
+ {
+  "stem": "A health department compares two hypertension programmes by calculating the cost per additional patient who achieves controlled blood pressure. Which economic evaluation is being conducted?",
+  "options": {
+   "A": "Cost-benefit analysis",
+   "B": "Cost-effectiveness analysis",
+   "C": "Cost-utility analysis",
+   "D": "Cost-minimization analysis",
+   "E": "Cost-of-illness analysis"
+  },
+  "answer": "B",
+  "explanation": "Cost-effectiveness analysis relates cost to a natural health outcome, here each additional patient with controlled blood pressure. Cost-benefit analysis expresses the outcome in money, and cost-utility analysis uses QALYs.",
+  "key_note": "",
+  "_src": [
+   "p2-110"
+  ]
+ },
+ {
+  "stem": "Two treatments for depression are compared using their costs and outcomes measured in quality- adjusted life years (QALYs). Which type of economic evaluation is this?",
+  "options": {
+   "A": "Cost-benefit analysis",
+   "B": "Cost-effectiveness analysis",
+   "C": "Cost-utility analysis",
+   "D": "Cost-minimization analysis",
+   "E": "Cost-of-illness analysis"
+  },
+  "answer": "C",
+  "explanation": "Cost-utility analysis measures outcomes in QALYs or DALYs, combining length and quality of life. Cost-effectiveness analysis uses natural units such as cases cured or lives saved.",
+  "key_note": "",
+  "_src": [
+   "p2-111"
+  ]
+ },
+ {
+  "stem": "A district has limited funds and chooses to establish a mental health clinic rather than purchase a new ambulance. The benefit that could have been obtained from the ambulance represents:",
+  "options": {
+   "A": "Marginal cost",
+   "B": "Direct cost",
+   "C": "Indirect cost",
+   "D": "Opportunity cost",
+   "E": "Fixed cost"
+  },
+  "answer": "D",
+  "explanation": "Opportunity cost is the benefit given up from the next best alternative when resources are used for something else. Marginal cost is the trap: it is the cost of producing one extra unit.",
+  "key_note": "",
+  "_src": [
+   "p2-112"
+  ]
+ },
+ {
+  "stem": "There are four different approaches in health education for prevention of disease. What is the basis of a radically new approach, starting from the people with their full participation and active involvement in the planning and delivery of health services?",
+  "options": {
+   "A": "Regular booster doses of knowledge and practice",
+   "B": "Regular visits to families for health education delivery",
+   "C": "Implementation of principles of primary health care",
+   "D": "Regular community feedback on outcome and results",
+   "E": "Visits of community members for guidance and motivation"
+  },
+  "answer": "C",
+  "explanation": "The primary health care approach starts from the people, with their full participation in planning and delivering health services. The other three are the regulatory, service and health education approaches.",
+  "key_note": "",
+  "_src": [
+   "p2-113"
+  ]
+ },
+ {
+  "stem": "Which of the following is a characteristic of autocratic style of leadership?",
+  "options": {
+   "A": "A leader relies less on authority and more on themselves.",
+   "B": "A leader accepts the power and knowledge of the team members.",
+   "C": "A leader tells others what to do.",
+   "D": "The team members tell the leader what to do.",
+   "E": "A leader gives opinion only when asked"
+  },
+  "answer": "C",
+  "explanation": "An autocratic leader makes decisions alone and tells others what to do. Accepting the knowledge of team members is democratic, and giving an opinion only when asked is laissez-faire.",
+  "key_note": "",
+  "_src": [
+   "p6-7"
+  ]
+ },
+ {
+  "stem": "What does physical quality of life index mean?",
+  "options": {
+   "A": "Infant mortality rate + life expectancy at age one + Literacy",
+   "B": "Life expectancy + Adult literacy index + real income per capita",
+   "C": "Adult literacy index + life expectancy at birth + maternal mortality",
+   "D": "Maternal mortality + infant mortality + literacy index",
+   "E": "Life expectancy at birth + infant mortality + literacy index"
+  },
+  "answer": "A",
+  "explanation": "PQLI combines infant mortality rate, life expectancy at age one and literacy. Option E is the trap because it says life expectancy at birth, which belongs to the Human Development Index. PQLI does not include income or maternal mortality.",
+  "key_note": "One paper marked \"Life expectancy at birth + infant mortality + literacy index\" instead.",
+  "_src": [
+   "p6-16"
+  ]
+ },
+ {
+  "stem": "Pakistan is situated in which WHO region?",
+  "options": {
+   "A": "Western Pacific",
+   "B": "South East Asian",
+   "C": "Eastern Mediterranean",
+   "D": "European",
+   "E": "African"
+  },
+  "answer": "C",
+  "explanation": "Pakistan belongs to WHO's Eastern Mediterranean Region (EMRO), with its regional office in Cairo. The trap is South East Asia, which includes India and Bangladesh.",
+  "key_note": "",
+  "_src": [
+   "p6-18"
+  ]
+ },
+ {
+  "stem": "While setting up a health plan which is the most logical arrangement of events, keeping in mind the Donabedian's Model approach?",
+  "options": {
+   "A": "Input, Structure, budget",
+   "B": "Output, outcome, impact",
+   "C": "Material, output, feedback",
+   "D": "Input, process, output",
+   "E": "Money, structure, input"
+  },
+  "answer": "D",
+  "explanation": "Donabedian's model is structure, process, outcome, which corresponds to input, process, output: resources are put in, activities are carried out and results follow.",
+  "key_note": "",
+  "_src": [
+   "p6-23"
+  ]
+ },
+ {
+  "stem": "What is the main function of BHU?",
+  "options": {
+   "A": "10% preventive and 90% curative",
+   "B": "30% preventive and 70% curative",
+   "C": "50% preventive and 50% curative",
+   "D": "80% preventive and 20% curative",
+   "E": "100% preventive and no curative"
+  },
+  "answer": "D",
+  "explanation": "The BHU gives mainly preventive and promotive care (immunisation, mother and child care, family planning, health education), with a smaller curative share, so 80% preventive and 20% curative.",
+  "key_note": "",
+  "_src": [
+   "p6-24"
+  ]
+ }
+]

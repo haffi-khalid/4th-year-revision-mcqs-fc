@@ -1,0 +1,278 @@
+[
+ {
+  "stem": "In Purification of water on a large scale, it is found that when river water is stored the total bacterial count drops by as much as 90 per cent in the first 5-7 days. The optimum period of storage of river water is considered to be as:",
+  "options": {
+   "A": "7-8",
+   "B": "10-14",
+   "C": "13-17",
+   "D": "19-21",
+   "E": "22-24"
+  },
+  "answer": "B",
+  "explanation": "The optimum storage period for river water is about 10 to 14 days. Longer storage encourages algae, which give bad taste, odour and colour.",
+  "key_note": "",
+  "_src": [
+   "p1-36"
+  ]
+ },
+ {
+  "stem": "First step in the purification of water by rapid sand filters is coagulation. The raw water is first treated with a chemical coagulant such as:",
+  "options": {
+   "A": "Iodine",
+   "B": "Nitrite",
+   "C": "Zinc",
+   "D": "Alum",
+   "E": "Chlorine"
+  },
+  "answer": "D",
+  "explanation": "Alum forms a floc that traps suspended matter and bacteria, so it is the usual coagulant. Chlorine is added later for disinfection.",
+  "key_note": "",
+  "_src": [
+   "p1-48"
+  ]
+ },
+ {
+  "stem": "A dental surgeon appointed in a rural health center reports an increased incidence of dental caries in the people of that area. Research team confirmed that water supply of that area is deficient in:",
+  "options": {
+   "A": "Chloride",
+   "B": "Sodium",
+   "C": "Calcium",
+   "D": "Fluoride",
+   "E": "Zinc"
+  },
+  "answer": "D",
+  "explanation": "Low fluoride in drinking water is associated with dental caries. Excess fluoride causes dental and skeletal fluorosis.",
+  "key_note": "",
+  "_src": [
+   "p1-49"
+  ]
+ },
+ {
+  "stem": "The slimy and gelatinous vital layer is the \"heart\" of the slow sand filter. The formation of vital layer is known as \"ripening\" of the filter. Vital layer in a slow sand filter act by:",
+  "options": {
+   "A": "Controls the growth of algae",
+   "B": "Helps in coagulation",
+   "C": "Holding back bacteria",
+   "D": "Kills pathogenic bacteria",
+   "E": "Masking taste and odor"
+  },
+  "answer": "C",
+  "explanation": "The vital layer removes organic matter, holds back bacteria and oxidises ammoniacal nitrogen into nitrates. It strains and holds bacteria and is not a disinfectant, so killing pathogens is the trap.",
+  "key_note": "",
+  "_src": [
+   "p1-60",
+   "p1-63",
+   "p3-84"
+  ]
+ },
+ {
+  "stem": "A lady health worker was instructed to explain house wives in village about methods generally available for purifying water on an individual or domestic scale. The method she will consider to explain is:",
+  "options": {
+   "A": "Boiling of water",
+   "B": "Use of UV radiation",
+   "C": "Use of reverse osmosis",
+   "D": "Use of Rapid sand filter",
+   "E": "Use of Slow sand filter"
+  },
+  "answer": "A",
+  "explanation": "Boiling is the simple and reliable household method and kills bacteria, viruses, cysts and ova. Rapid and slow sand filters are for large scale purification.",
+  "key_note": "",
+  "_src": [
+   "p1-106",
+   "p3-81"
+  ]
+ },
+ {
+  "stem": "A water sample was taken from a source where catchment area included a large agricultural land. It was declared unfit for human consumption on account of raised concentration of:",
+  "options": {
+   "A": "Calcium",
+   "B": "Chlorides",
+   "C": "Iodine",
+   "D": "Nitrite",
+   "E": "Zinc"
+  },
+  "answer": "D",
+  "explanation": "Fertiliser and manure washed off farmland raise nitrates and nitrites in water, which can cause methaemoglobinaemia in infants. Chlorides rise mainly with sewage or salt water contamination.",
+  "key_note": "",
+  "_src": [
+   "p1-117",
+   "p3-79"
+  ]
+ },
+ {
+  "stem": "Two types of filters are used universally for large-scale filtration of water. In which type of filter is the zoogleal layer formed?",
+  "options": {
+   "A": "Rapid sand filter",
+   "B": "Slow sand filter",
+   "C": "Berkefeld filter",
+   "D": "Pasteur-Chamberland filter",
+   "E": "Katadyn filter"
+  },
+  "answer": "B",
+  "explanation": "The zoogleal layer (vital layer or Schmutzdecke) forms on the sand surface of the slow sand filter and removes organic matter and bacteria. The rapid sand filter relies on coagulation with alum instead.",
+  "key_note": "",
+  "_src": [
+   "p2-85"
+  ]
+ },
+ {
+  "stem": "Which one of the following compounds leads to temporary hardness of water?",
+  "options": {
+   "A": "Calcium sulphate",
+   "B": "Magnesium nitrate",
+   "C": "Magnesium chloride",
+   "D": "Magnesium sulphate",
+   "E": "Magnesium bicarbonate"
+  },
+  "answer": "E",
+  "explanation": "Temporary hardness is due to bicarbonates of calcium and magnesium and is removed by boiling. Sulphates, chlorides and nitrates cause permanent hardness.",
+  "key_note": "",
+  "_src": [
+   "p2-86"
+  ]
+ },
+ {
+  "stem": "Which of the following is indicated by the presence of nitrates in water?",
+  "options": {
+   "A": "Hardness of water",
+   "B": "Chemical pollution of water",
+   "C": "Recent faecal contamination of water",
+   "D": "Parasitic contamination of water",
+   "E": "Remote faecal contamination of water"
+  },
+  "answer": "E",
+  "explanation": "Nitrates are the final product of oxidation of organic matter, so they point to old or remote faecal contamination. Ammonia and nitrites suggest recent contamination.",
+  "key_note": "",
+  "_src": [
+   "p2-87"
+  ]
+ },
+ {
+  "stem": "Biochemical oxygen demand is the amount of oxygen utilized by:",
+  "options": {
+   "A": "Organic matter",
+   "B": "Aerobic bacteria in the sewage",
+   "C": "Chemical pollutants in waters",
+   "D": "Pathogenic bacteria",
+   "E": "Aquatic life"
+  },
+  "answer": "B",
+  "explanation": "Biochemical oxygen demand is the oxygen used by aerobic bacteria to break down the organic matter in sewage, usually measured over 5 days at 20 C. Organic matter is what gets broken down, not what uses the oxygen.",
+  "key_note": "",
+  "_src": [
+   "p2-88"
+  ]
+ },
+ {
+  "stem": "The break point in the chlorination process means:",
+  "options": {
+   "A": "Start of the chlorination process",
+   "B": "End of the chlorination process",
+   "C": "Super chlorination",
+   "D": "Partial saturation of water with chlorine",
+   "E": "Appearance of free residual chlorine in water"
+  },
+  "answer": "E",
+  "explanation": "At the break point the chlorine demand of the water has been met, so any chlorine added after it appears as free residual chlorine. Superchlorination is different: it is the addition of a large dose of chlorine followed by removal of the excess.",
+  "key_note": "",
+  "_src": [
+   "p2-89"
+  ]
+ },
+ {
+  "stem": "A water quality laboratory tests municipal drinking water samples to ensure compliance with WHO bacteriological standards. What is the WHO standard requirement for coliform organisms per 100 mL of treated drinking water entering the distribution system?",
+  "options": {
+   "A": "Zero coliform counts per 100 mL",
+   "B": "Less than 5 coliform counts per 100 mL",
+   "C": "Less than 10 coliform counts per 100 mL",
+   "D": "Less than 50 coliform counts per 100 mL",
+   "E": "Variable count depending on water temperature"
+  },
+  "answer": "A",
+  "explanation": "Treated water entering the distribution system should have no coliforms, and no E. coli, in any 100 ml sample. Their presence means treatment has failed or water was contaminated afterwards.",
+  "key_note": "Older standards, quoted in Excel, allow an occasional sample with up to 3 coliforms per 100 ml, but never in two consecutive samples and never E. coli. That does not change the answer here.",
+  "_src": [
+   "p2-90"
+  ]
+ },
+ {
+  "stem": "An environmental health officer monitors ambient air quality in an industrial metropolis during winter smog episodes. Which particulate matter fraction is considered most dangerous to human respiratory health due to its ability to penetrate deep into the pulmonary alveoli?",
+  "options": {
+   "A": "Coarse dust particles (>50 micrometers)",
+   "B": "Particulate matter PM100",
+   "C": "Particulate matter PM50",
+   "D": "Particulate matter PM10",
+   "E": "Fine particulate matter PM2.5"
+  },
+  "answer": "E",
+  "explanation": "PM2.5 particles are small enough to reach the alveoli and even enter the blood, so they harm health the most. PM10 is the trap: it is inhaled but settles mostly in the larger airways.",
+  "key_note": "",
+  "_src": [
+   "p2-91"
+  ]
+ },
+ {
+  "stem": "A municipal health authority is selecting an environmentally safe method for disposing of large volumes of urban non-hazardous municipal solid waste. Which method is considered the most satisfactory and sanitary long-term solution for municipal solid waste disposal when properly engineered?",
+  "options": {
+   "A": "Composting in open heaps",
+   "B": "Dumping into rivers and lakes",
+   "C": "Open backyard burning",
+   "D": "Sanitary landfilling",
+   "E": "Uncontrolled ocean tipping"
+  },
+  "answer": "D",
+  "explanation": "Sanitary landfilling (controlled tipping) is the most satisfactory method where suitable land is available, because the refuse is compacted and covered with earth daily. Open dumping, open burning and tipping into water pollute the environment.",
+  "key_note": "",
+  "_src": [
+   "p2-92"
+  ]
+ },
+ {
+  "stem": "A municipality burns large quantities of fossil fuel and releases increasing amounts of carbon dioxide. Which environmental change is MOST directly associated with this emission?",
+  "options": {
+   "A": "Enhanced greenhouse effect and long-term climate warming",
+   "B": "Immediate destruction of stratospheric ozone by carbon dioxide",
+   "C": "Permanent elimination of atmospheric water vapour",
+   "D": "Reduced absorption of infrared radiation by greenhouse gases",
+   "E": "Reduced atmospheric temperature caused by increased carbon dioxide"
+  },
+  "answer": "A",
+  "explanation": "Carbon dioxide is a greenhouse gas that traps infrared heat, so more of it warms the climate over time. Ozone destruction is the trap: that is caused mainly by chlorofluorocarbons.",
+  "key_note": "",
+  "_src": [
+   "p2-93"
+  ]
+ },
+ {
+  "stem": "The method which decreases hardness of water to zero is:",
+  "options": {
+   "A": "Boiling",
+   "B": "Addition of lime",
+   "C": "Addition of sodium carbonate",
+   "D": "Addition of sodium bicarbonate",
+   "E": "Base exchange process"
+  },
+  "answer": "E",
+  "explanation": "In the base exchange (Permutit) process calcium and magnesium are exchanged for sodium, removing both temporary and permanent hardness down to zero. Boiling and lime remove only temporary hardness.",
+  "key_note": "",
+  "_src": [
+   "p3-61"
+  ]
+ },
+ {
+  "stem": "A dental surgeon appointed in RHC reports an increased incidence of dental carries in the children of that area. The relevant preventive measure that he should suggest to the health authorities is:",
+  "options": {
+   "A": "Chlorination of water",
+   "B": "Fluoridation of water",
+   "C": "Softening of hard water",
+   "D": "Use of bacterial filter",
+   "E": "Use of boiled water"
+  },
+  "answer": "B",
+  "explanation": "Adding fluoride to the water supply, where it is low, is the community measure to prevent dental caries. Chlorination kills germs but does not protect teeth.",
+  "key_note": "",
+  "_src": [
+   "p3-83"
+  ]
+ }
+]

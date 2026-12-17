@@ -62,6 +62,8 @@ main{max-width:720px;margin:0 auto;padding:14px 12px 110px}
 .tog{border:none;background:none;padding:4px 8px;color:var(--mute);font-size:14px}
 .pf{padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:flex;gap:6px}
 .pf button{flex:1;padding:12px;font-weight:600}
+/* a bank without years has no year filter */
+#ypick[hidden]{display:none!important} .row.two:has(#ypick[hidden]){display:block} .row.two:has(#ypick[hidden]) #pick{width:100%}
 </style>
 </head>
 <body>
@@ -163,7 +165,7 @@ $('yall').onclick=()=>{ysel.clear();store(YKEY,[]);renderY()};
 $('ynone').onclick=()=>{ysel=new Set(['__none__']);renderY()};
 $('ydone').onclick=()=>{if(ysel.has('__none__')){ysel.clear();store(YKEY,[])}$('ysheet').hidden=true;label();build()};
 $('ysheet').addEventListener('click',e=>{if(e.target.id==='ysheet')$('ydone').click()});
-if(years.length)$('ypick').hidden=false;
+if(years.length)$('ypick').hidden=false;else $('empty').textContent='No questions match. Change the topics or filters.';
 
 function build(){const q=$('q').value.trim().toLowerCase();
  list=DATA.filter(d=>inSel(d)&&(!fNB||d.n)&&(!fNew||!res[d.id])&&(!fWrong||(res[d.id]&&res[d.id].r==='w'))&&

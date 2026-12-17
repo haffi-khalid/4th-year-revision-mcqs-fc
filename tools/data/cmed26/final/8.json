@@ -1,0 +1,506 @@
+[
+ {
+  "stem": "The standard normal distribution curve is an important concept in statistical calculations. The appropriate statement regarding it is:",
+  "options": {
+   "A": "Area under curve is 10",
+   "B": "It is an asymmetrical curve",
+   "C": "Its mean is 10",
+   "D": "Its standard deviation is (plus) 10",
+   "E": "Its mean, median, and mode coincide"
+  },
+  "answer": "E",
+  "explanation": "The normal curve is bell shaped and symmetrical, so mean, median and mode coincide. The standard normal curve has mean 0, standard deviation 1 and total area 1.",
+  "key_note": "",
+  "_src": [
+   "p1-22",
+   "p4-23",
+   "p5-11"
+  ]
+ },
+ {
+  "stem": "In a series of data, if the sum of squared differences is divided by total number of values then the value we get is known as:",
+  "options": {
+   "A": "Standard deviation",
+   "B": "Mean deviation",
+   "C": "Standard error",
+   "D": "Variance",
+   "E": "Coefficient of variance"
+  },
+  "answer": "D",
+  "explanation": "Sum of squared deviations from the mean divided by the number of values is the variance. The trap is standard deviation, which is the square root of the variance.",
+  "key_note": "",
+  "_src": [
+   "p1-23",
+   "p4-33",
+   "p5-21"
+  ]
+ },
+ {
+  "stem": "Eight patient have entered a trial, their age are 20, 30, 20, 35, 40, 25, 25, and 30. The median value in their case is:",
+  "options": {
+   "A": "25.5",
+   "B": "26.5",
+   "C": "27.5",
+   "D": "28.5",
+   "E": "29.5"
+  },
+  "answer": "C",
+  "explanation": "In order: 20, 20, 25, 25, 30, 30, 35, 40. With 8 values the median is the average of the 4th and 5th: (25 + 30) / 2 = 27.5.",
+  "key_note": "",
+  "_src": [
+   "p1-30"
+  ]
+ },
+ {
+  "stem": "Level of knowledge (good, average, poor) can be classified as:",
+  "options": {
+   "A": "Nominal",
+   "B": "Numerical",
+   "C": "Ordinal",
+   "D": "Discrete",
+   "E": "Continuous"
+  },
+  "answer": "C",
+  "explanation": "Good, average and poor have a natural order but no equal intervals, so the data are ordinal. Nominal data have names only, with no order.",
+  "key_note": "",
+  "_src": [
+   "p1-33",
+   "p4-19"
+  ]
+ },
+ {
+  "stem": "If 'variance' is 16 'standard deviation' will be:",
+  "options": {
+   "A": "2",
+   "B": "4",
+   "C": "6",
+   "D": "8",
+   "E": "10"
+  },
+  "answer": "B",
+  "explanation": "Standard deviation is the square root of variance: square root of 16 = 4.",
+  "key_note": "",
+  "_src": [
+   "p1-41",
+   "p4-32",
+   "p5-20"
+  ]
+ },
+ {
+  "stem": "Most repeated value in statistical Data is known as:",
+  "options": {
+   "A": "Mode",
+   "B": "Mean",
+   "C": "Median",
+   "D": "Standard deviation.",
+   "E": "Range"
+  },
+  "answer": "A",
+  "explanation": "The mode is the value that occurs most often. The median is the middle value after arranging the data in order.",
+  "key_note": "",
+  "_src": [
+   "p1-54"
+  ]
+ },
+ {
+  "stem": "A researcher wants to estimate 'population mean' with 95% confidence from sample mean. For this purpose, the required values are:",
+  "options": {
+   "A": "Mean and range",
+   "B": "Mean and median",
+   "C": "Standard deviation and mean",
+   "D": "Variance and standard deviation",
+   "E": "Range and standard deviation"
+  },
+  "answer": "C",
+  "explanation": "The 95% confidence interval is mean plus or minus 1.96 x standard error, and standard error = SD / square root of n. So the sample mean and standard deviation are needed, along with the sample size.",
+  "key_note": "",
+  "_src": [
+   "p1-68",
+   "p4-34",
+   "p5-22"
+  ]
+ },
+ {
+  "stem": "If the mean cholesterol level of a group of normal subjects is 230 mg with a standard deviation of 10, the 95% confidence limit for the population is:",
+  "options": {
+   "A": "200 and 250",
+   "B": "200 and 260",
+   "C": "210 and 240",
+   "D": "210 and 250",
+   "E": "220 and 240"
+  },
+  "answer": "D",
+  "explanation": "95% limits are the mean plus or minus 2 SD: 230 - 20 = 210 and 230 + 20 = 250. The limits must be equally far from the mean, which rules out 210 and 240.",
+  "key_note": "",
+  "_src": [
+   "p1-69",
+   "p4-37",
+   "p5-25"
+  ]
+ },
+ {
+  "stem": "A study involving Post-menopausal women treatment plan Result showed that 40% needed Hormonal Replacement therapy while 20% only need Counselling and the rest were okay. The best way to Plot this would be:",
+  "options": {
+   "A": "Frequency Polygon",
+   "B": "Histogram",
+   "C": "Bar chart",
+   "D": "Pie chart",
+   "E": "Line graph"
+  },
+  "answer": "D",
+  "explanation": "The three groups (40%, 20% and the remaining 40%) are parts of one whole adding up to 100%, which is best shown as sectors of a pie chart. A histogram is for continuous data in class intervals.",
+  "key_note": "",
+  "_src": [
+   "p1-72"
+  ]
+ },
+ {
+  "stem": "The significant 'p' value is:",
+  "options": {
+   "A": "< 0.05",
+   "B": "< 0.5",
+   "C": "< 0.1",
+   "D": "< 1.0",
+   "E": "< 1.5"
+  },
+  "answer": "A",
+  "explanation": "A p value below 0.05 means a result this extreme would be expected less than 5 times in 100 if there were no real difference, and this is the usual cut-off for significance. A value such as 0.1 or 0.5 is not significant.",
+  "key_note": "",
+  "_src": [
+   "p1-103"
+  ]
+ },
+ {
+  "stem": "The temperature of a patient suffering from typhoid fever is 100.2 F. what type of data is it?",
+  "options": {
+   "A": "Categorical data",
+   "B": "Ordinal data",
+   "C": "Nominal data",
+   "D": "Continuous data",
+   "E": "Numerical data"
+  },
+  "answer": "D",
+  "explanation": "Temperature is measured on a scale and can take any value, including decimals such as 100.2, so it is continuous data. Numerical data is the broader group that also includes discrete counts, so it is less specific.",
+  "key_note": "",
+  "_src": [
+   "p1-112",
+   "p4-30",
+   "p5-18"
+  ]
+ },
+ {
+  "stem": "A researcher plans a study to determine the prevalence of smoking among medical students and to identify factors associated with smoking. Which component states what the study aims to achieve?",
+  "options": {
+   "A": "Research objective",
+   "B": "Study limitation",
+   "C": "Data analysis",
+   "D": "Ethical approval",
+   "E": "Study conclusion"
+  },
+  "answer": "A",
+  "explanation": "The research objective states what the study aims to achieve, here to find the prevalence of smoking and its associated factors. The conclusion comes at the end and states what was found.",
+  "key_note": "",
+  "_src": [
+   "p2-13"
+  ]
+ },
+ {
+  "stem": "A researcher wants to determine the trend in maternal deaths over the past five years using existing hospital records. Which data collection method is most appropriate?",
+  "options": {
+   "A": "Focus group discussion",
+   "B": "In-depth interview",
+   "C": "Participant observation",
+   "D": "Record review",
+   "E": "Household survey"
+  },
+  "answer": "D",
+  "explanation": "Existing hospital records are secondary data, so record review is the method to use. Interviews, group discussions and household surveys collect new primary data.",
+  "key_note": "",
+  "_src": [
+   "p2-14"
+  ]
+ },
+ {
+  "stem": "A literature review shows that several studies have examined depression among university students, but very few have examined students at rural medical colleges. This finding primarily helps the researcher to:",
+  "options": {
+   "A": "Calculate the sample size",
+   "B": "Identify a research gap",
+   "C": "Formulate a research hypothesis",
+   "D": "Enter research data",
+   "E": "Select a statistical test"
+  },
+  "answer": "B",
+  "explanation": "Finding what has not been studied enough, here rural medical colleges, identifies a research gap. The hypothesis is framed later, once the gap and the research question are clear.",
+  "key_note": "",
+  "_src": [
+   "p2-15"
+  ]
+ },
+ {
+  "stem": "Serum triglyceride levels of 150 adults show a markedly right-skewed distribution with a few extremely high values. Which measure of central tendency best represents this data?",
+  "options": {
+   "A": "Arithmetic mean",
+   "B": "Median",
+   "C": "Geometric mean",
+   "D": "Range",
+   "E": "Standard deviation"
+  },
+  "answer": "B",
+  "explanation": "The median is the middle value and is hardly affected by a few extreme values, so it best represents skewed data. The arithmetic mean is pulled towards the high values.",
+  "key_note": "The geometric mean is sometimes used for right-skewed laboratory values after log transformation, but the standard exam answer for skewed data with extreme values is the median.",
+  "_src": [
+   "p2-22"
+  ]
+ },
+ {
+  "stem": "In case of normal distribution, proportion of observations that is present (plus minus) 1 time the standard deviation from the mean:",
+  "options": {
+   "A": "58%",
+   "B": "68%",
+   "C": "88%",
+   "D": "95%",
+   "E": "99%"
+  },
+  "answer": "B",
+  "explanation": "In a normal distribution about 68% of values lie within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD.",
+  "key_note": "",
+  "_src": [
+   "p4-20"
+  ]
+ },
+ {
+  "stem": "Out of following, which ‘p’ value is the most significant?",
+  "options": {
+   "A": "p < 0.05",
+   "B": "p < 0.5",
+   "C": "p < 0.1",
+   "D": "p < 1.0",
+   "E": "p < 1.5"
+  },
+  "answer": "A",
+  "explanation": "The smaller the p value, the less likely the result is due to chance. Only p < 0.05 reaches the usual level of significance here. A p value can never be more than 1.",
+  "key_note": "",
+  "_src": [
+   "p4-21",
+   "p5-10"
+  ]
+ },
+ {
+  "stem": "Line diagrams are used to show:",
+  "options": {
+   "A": "Trend of events with passage of time",
+   "B": "Relationship between two variables",
+   "C": "Most commonly occurring values",
+   "D": "Frequency distribution",
+   "E": "Measures of dispersion"
+  },
+  "answer": "A",
+  "explanation": "A line diagram has time on the x axis and shows the trend of events over time. The relationship between two variables is shown by a scatter diagram.",
+  "key_note": "",
+  "_src": [
+   "p4-22"
+  ]
+ },
+ {
+  "stem": "Frequency distribution is the arrangement of the data:",
+  "options": {
+   "A": "Individually according to their magnitude",
+   "B": "In ascending order or descending order",
+   "C": "Into groups along with their frequencies",
+   "D": "It is the measurements according to their importance",
+   "E": "It is a pie chart"
+  },
+  "answer": "C",
+  "explanation": "A frequency distribution arranges data into groups (classes) and shows the number of observations in each. Simply putting values in ascending or descending order is an array.",
+  "key_note": "",
+  "_src": [
+   "p4-24",
+   "p5-12"
+  ]
+ },
+ {
+  "stem": "A line joining the mid points of histogram blocks is known as:",
+  "options": {
+   "A": "Bar diagram",
+   "B": "Frequency polygon",
+   "C": "Line diagram/graph",
+   "D": "Pie chart",
+   "E": "Pictogram"
+  },
+  "answer": "B",
+  "explanation": "Joining the mid points of the tops of the histogram blocks gives a frequency polygon. A line diagram instead plots events against time.",
+  "key_note": "",
+  "_src": [
+   "p4-25",
+   "p5-13"
+  ]
+ },
+ {
+  "stem": "According to normal distribution curve, the probability of a value falling outside the 95% confidence interval is:",
+  "options": {
+   "A": "1 in 10",
+   "B": "1 in 20",
+   "C": "1 in 30",
+   "D": "1 in 40",
+   "E": "1 in 50"
+  },
+  "answer": "B",
+  "explanation": "The interval contains 95% of values, so 5% fall outside it, which is 5 in 100 or 1 in 20.",
+  "key_note": "",
+  "_src": [
+   "p4-26",
+   "p5-14"
+  ]
+ },
+ {
+  "stem": "It can be used for constructing a frequency polygon:",
+  "options": {
+   "A": "Line diagram",
+   "B": "Normal distribution curve",
+   "C": "Component bar chart",
+   "D": "Scatter diagram",
+   "E": "Histogram"
+  },
+  "answer": "E",
+  "explanation": "A frequency polygon is drawn by joining the mid points of the tops of the histogram blocks. The normal curve is the smooth shape seen with large numbers, not the diagram it is constructed from.",
+  "key_note": "",
+  "_src": [
+   "p4-27",
+   "p5-15"
+  ]
+ },
+ {
+  "stem": "The true statement regarding ‘standard error’ is :",
+  "options": {
+   "A": "It will decrease if the sample size is increased",
+   "B": "It will increase if the sample size is increased",
+   "C": "There will be no effect upon changing the sample size",
+   "D": "It is a measure of central tendency",
+   "E": "It can be corrected by increasing the sensitivity of test"
+  },
+  "answer": "A",
+  "explanation": "Standard error = standard deviation / square root of sample size, so it falls as the sample size rises. It measures sampling error, not central tendency.",
+  "key_note": "",
+  "_src": [
+   "p4-28",
+   "p5-16"
+  ]
+ },
+ {
+  "stem": "A better indicator for finding the ‘central value’, when one or more of the lower or the higher observations is wide apart is?",
+  "options": {
+   "A": "Mean",
+   "B": "Median",
+   "C": "Mode",
+   "D": "Mean deviation",
+   "E": "Standard deviation"
+  },
+  "answer": "B",
+  "explanation": "The median depends on the middle position of the ordered data, so extreme values do not affect it. The mean is pulled towards extreme values.",
+  "key_note": "",
+  "_src": [
+   "p4-31",
+   "p5-19"
+  ]
+ },
+ {
+  "stem": "If, in one of the groups of premature infants, the maximum value for hexosaminidase A was substituted with a much higher value, which of the given values remains unchanged:",
+  "options": {
+   "A": "Mean",
+   "B": "Median",
+   "C": "Range",
+   "D": "Standard deviation",
+   "E": "Variance"
+  },
+  "answer": "B",
+  "explanation": "The median depends only on the middle value, so making the highest value even higher does not change it. The mean, range, variance and standard deviation all use the highest value and will increase.",
+  "key_note": "",
+  "_src": [
+   "p4-36",
+   "p5-24"
+  ]
+ },
+ {
+  "stem": "An analysis of the race of patients who visit an emergency room reveals that 40% are white, 25% are black, 20% are Native American, and 15% are Asian. These data would best be depicted graphically with a:",
+  "options": {
+   "A": "Line diagram",
+   "B": "Scattered diagram",
+   "C": "Pictogram",
+   "D": "Histogram",
+   "E": "Pie chart"
+  },
+  "answer": "E",
+  "explanation": "The percentages are parts of one whole and add up to 100%, which a pie chart shows best. A histogram is for continuous data, and race is nominal.",
+  "key_note": "",
+  "_src": [
+   "p4-38",
+   "p5-26",
+   "p6-15"
+  ]
+ },
+ {
+  "stem": "The qualitative variable having a specific arrangement is called:",
+  "options": {
+   "A": "Discrete variable",
+   "B": "Continuous variable",
+   "C": "Ordinal variable",
+   "D": "Nominal variable",
+   "E": "Quantitative variable"
+  },
+  "answer": "C",
+  "explanation": "Qualitative data with a definite order are ordinal, for example mild, moderate and severe. Nominal data are qualitative but have no order, while discrete and continuous data are quantitative.",
+  "key_note": "",
+  "_src": [
+   "p4-46",
+   "p5-34"
+  ]
+ },
+ {
+  "stem": "In calculating BMI, we need two variables height and weight. What type of variables there both are?",
+  "options": {
+   "A": "Discrete variable",
+   "B": "Continuous variable",
+   "C": "Qualitative variable",
+   "D": "Absolute variable",
+   "E": "Ordinal variable"
+  },
+  "answer": "B",
+  "explanation": "Height and weight are measured on a scale and can take any value, including decimals, so both are continuous quantitative variables. Discrete variables are whole-number counts, such as number of children.",
+  "key_note": "",
+  "_src": [
+   "p6-8"
+  ]
+ },
+ {
+  "stem": "A researcher wanted to find out the mean difference between the birth weights of newborn babies amongst mothers who had normal BP as compare to those who had high BP during the pregnancy. Which of the following statistical test he will apply?",
+  "options": {
+   "A": "Chi-square",
+   "B": "Correlation",
+   "C": "Regression",
+   "D": "T-test",
+   "E": "ANOVA"
+  },
+  "answer": "D",
+  "explanation": "Comparing the means of a continuous variable (birth weight) between two independent groups needs the t-test. ANOVA is for three or more groups, and chi-square is for categorical data.",
+  "key_note": "",
+  "_src": [
+   "p6-20"
+  ]
+ },
+ {
+  "stem": "What is the relationship of one part of the population to the total population called?",
+  "options": {
+   "A": "Count",
+   "B": "Proportion",
+   "C": "Percentile",
+   "D": "Frequency",
+   "E": "Co-relation"
+  },
+  "answer": "B",
+  "explanation": "A proportion relates a part to the whole, and the numerator is included in the denominator. It is usually given as a percentage. A count or frequency is only a number, with no denominator.",
+  "key_note": "",
+  "_src": [
+   "p6-21"
+  ]
+ }
+]

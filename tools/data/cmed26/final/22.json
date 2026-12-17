@@ -1,0 +1,34 @@
+[
+ {
+  "stem": "A 45-year-old patient diagnosed with active infectious tuberculosis refuses directly observed treatment (DOTS) due to social stigma, despite being educated on transmission risks to family members. Which ethical conflict is primarily presented here between the physician’s duties?",
+  "options": {
+   "A": "Autonomy versus non-maleficence / public health duty",
+   "B": "Autonomy versus public health duty and beneficence",
+   "C": "Beneficence versus justice",
+   "D": "Fidelity versus veracity",
+   "E": "Justice versus confidentiality"
+  },
+  "answer": "B",
+  "explanation": "The patient's right to refuse treatment (autonomy) conflicts with the doctor's duty to treat him for his own good (beneficence) and to protect his family and the public (public health duty). Non-maleficence mainly means that the doctor must not cause harm.",
+  "key_note": "Option A is also defensible, because some teachers count preventing harm to the family under non-maleficence. Confirm with your teacher.",
+  "_src": [
+   "p2-10"
+  ]
+ },
+ {
+  "stem": "A pharmaceutical company funds a research study on a new drug. The lead researcher owns stock in the company but does not disclose this in the published paper. Which ethical issue is present?",
+  "options": {
+   "A": "Plagiarism",
+   "B": "Conflict of interest",
+   "C": "Informed consent",
+   "D": "Data confidentiality",
+   "E": "Beneficence"
+  },
+  "answer": "B",
+  "explanation": "The researcher has a financial interest in the result and has not disclosed it, which is a conflict of interest. Plagiarism is using someone else's work as one's own.",
+  "key_note": "",
+  "_src": [
+   "p6-22"
+  ]
+ }
+]

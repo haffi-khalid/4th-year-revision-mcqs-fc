@@ -1,0 +1,390 @@
+[
+ {
+  "stem": "Your opinion is sought as a Public Health specialist by the employers of a glass factory in which some workers have developed Silicosis. An important control measure that you recommend is:",
+  "options": {
+   "A": "Periodic examination",
+   "B": "Adequate personal hygiene",
+   "C": "Substitution",
+   "D": "Periodic X-ray chest",
+   "E": "Rigorous dust control"
+  },
+  "answer": "E",
+  "explanation": "Silicosis is irreversible, so prevention depends on rigorous dust control at source by wet methods, enclosure and exhaust ventilation. Substitution is a good principle but silica can rarely be replaced in glass making, and X-rays only detect disease already present.",
+  "key_note": "",
+  "_src": [
+   "p1-3",
+   "p3-38"
+  ]
+ },
+ {
+  "stem": "A research team conducted a nationwide survey of industries and factories. While arranging the data, they observed that the occupational cancer having the highest prevalence is:",
+  "options": {
+   "A": "Lung cancer",
+   "B": "Bladder cancer",
+   "C": "Skin cancer",
+   "D": "Renal cancer",
+   "E": "Stomach cancer"
+  },
+  "answer": "C",
+  "explanation": "Skin cancer is the standard textbook answer for the most common occupational cancer, caused by tar, pitch, soot, mineral oils, arsenic and radiation. Lung cancer is the nearest trap.",
+  "key_note": "Recent WHO figures show that lung cancer causes the most occupational cancer deaths, but skin cancer is the expected exam answer for frequency.",
+  "_src": [
+   "p1-31"
+  ]
+ },
+ {
+  "stem": "An occupational worker presented with complaints of exertional dyspnoea. He gave history of being in an industry dealing with spare parts such as gas kit and brakes, he also gave history of smoking for about five years. His X-ray chest showed a ground glass appearance / honey combing in the lower two thirds of the lung fields. The condition that he suffers from is:",
+  "options": {
+   "A": "Silicosis",
+   "B": "Anthracosis",
+   "C": "Asbestosis",
+   "D": "Siderosis",
+   "E": "Byssinosis"
+  },
+  "answer": "C",
+  "explanation": "Brake linings and gaskets contain asbestos, and ground glass shadowing with honeycombing in the lower lung fields is asbestosis. Silicosis mainly affects the upper zones and gives a snow storm appearance.",
+  "key_note": "",
+  "_src": [
+   "p1-38"
+  ]
+ },
+ {
+  "stem": "Twenty workers of a chemical factory located in an industrial area near Lahore, are handling irritant chemicals (dichromates) as part of their job. Such workers require periodic medical examination. What should be the frequency of such examinations in your opinion?",
+  "options": {
+   "A": "Once a year",
+   "B": "Twice a year",
+   "C": "Monthly",
+   "D": "Weekly",
+   "E": "Daily"
+  },
+  "answer": "E",
+  "explanation": "Workers are ordinarily examined once a year, and monthly for hazards such as lead. Even daily examination may be needed when irritant chemicals such as dichromates are handled, to catch chrome ulcers and dermatitis early.",
+  "key_note": "One paper marked \"Weekly\" instead. The Excel book gives no interval. Daily is the teaching usually quoted from Park, and papers have also been marked twice a year or weekly. Confirm with your teacher.",
+  "_src": [
+   "p1-44",
+   "p3-40"
+  ]
+ },
+ {
+  "stem": "In a lead pipe factory, you want to carry out a screening programme to exclude lead poisoning. Your choice of the screening test will be measurement of:",
+  "options": {
+   "A": "Lead in blood",
+   "B": "Lead in urine",
+   "C": "Coproporphyrin in urine",
+   "D": "Aminolaevulinic acid in urine",
+   "E": "Basophillic stippling of RBCs"
+  },
+  "answer": "C",
+  "explanation": "Coproporphyrin in urine is the simple textbook screening test for lead workers, because lead blocks haem synthesis. Blood lead is the best measure of actual exposure and is used to confirm it.",
+  "key_note": "One paper marked \"Lead in blood\" instead. Disputed: blood lead (A) is preferred in modern practice and is sometimes given as the answer. Coproporphyrin in urine is the textbook (Park) screening test. Confirm with your teacher.",
+  "_src": [
+   "p1-90",
+   "p3-80"
+  ]
+ },
+ {
+  "stem": "A worker of a brick kiln was brought to the emergency department, in an unconscious state He was hypotensive and sweating profusely with 98.6 F body temperature. The condition he suffered from was:",
+  "options": {
+   "A": "Heat stroke",
+   "B": "Heat exhaustion",
+   "C": "Erythrocyanosis",
+   "D": "Heat Hyperpyrexia",
+   "E": "Heat cramps"
+  },
+  "answer": "B",
+  "explanation": "Profuse sweating, low blood pressure and a normal temperature (98.6 F) fit heat exhaustion, which is circulatory failure from loss of water and salt. Heat stroke gives a very high temperature with hot dry skin.",
+  "key_note": "",
+  "_src": [
+   "p1-96",
+   "p3-39"
+  ]
+ },
+ {
+  "stem": "The commonest physical health hazard in most industries is:",
+  "options": {
+   "A": "Heat",
+   "B": "Noise",
+   "C": "Humidity",
+   "D": "Ionizing radiation",
+   "E": "Light"
+  },
+  "answer": "A",
+  "explanation": "Park names heat as the common physical hazard in most industries, causing burns, heat exhaustion, heat stroke and cramps. Noise is the nearest trap.",
+  "key_note": "Noise is often argued as the commonest hazard today; heat is the textbook (Park) answer.",
+  "_src": [
+   "p1-98"
+  ]
+ },
+ {
+  "stem": "An industrial worker reported to ER department with complaints of cough, history of dyspnea on exertion and pain in the chest. His X-ray chest showed snow storm appearance. The diagnosis is:",
+  "options": {
+   "A": "Asbestosis",
+   "B": "Siderosis",
+   "C": "Silicosis",
+   "D": "Aspergillosis",
+   "E": "Byssinosis"
+  },
+  "answer": "C",
+  "explanation": "A snow storm appearance from dense nodular opacities is typical of silicosis. Asbestosis gives a ground glass appearance in the lower lung fields.",
+  "key_note": "",
+  "_src": [
+   "p1-107"
+  ]
+ },
+ {
+  "stem": "An athlete 18yrs old boy after marathon race is in condition of delirium and very has high body temperature of 107-110F. He complete loss of consciousness and dry hot skin. This condition is called as:",
+  "options": {
+   "A": "Heat Stroke",
+   "B": "Heat hyperpyrexia",
+   "C": "Heat exhaustion",
+   "D": "Heat cramps",
+   "E": "Heat Syncope"
+  },
+  "answer": "A",
+  "explanation": "Temperature of 107 to 110 F, delirium, loss of consciousness and hot dry skin mean heat stroke, a failure of heat regulation. Heat exhaustion has sweating and a normal or only slightly raised temperature.",
+  "key_note": "",
+  "_src": [
+   "p1-119"
+  ]
+ },
+ {
+  "stem": "A cotton mill worker develops chest tightness and breathlessness on the first day of the working week, which improves as the week progresses. The most likely diagnosis is:",
+  "options": {
+   "A": "Silicosis",
+   "B": "Bagassosis",
+   "C": "Byssinosis",
+   "D": "Asbestosis",
+   "E": "Farmer’s lung"
+  },
+  "answer": "C",
+  "explanation": "Byssinosis is caused by cotton dust, and chest tightness on the first day back at work (Monday fever) that eases through the week is typical. Bagassosis is from sugarcane dust and farmer's lung from mouldy hay.",
+  "key_note": "",
+  "_src": [
+   "p2-100"
+  ]
+ },
+ {
+  "stem": "A worker in a sugar factory handling sugarcane residue develops cough, dyspnoea and fever. The condition is:",
+  "options": {
+   "A": "Byssinosis",
+   "B": "Anthracosis",
+   "C": "Siderosis",
+   "D": "Bagassosis",
+   "E": "Silicosis"
+  },
+  "answer": "D",
+  "explanation": "Bagassosis is a hypersensitivity pneumonitis caused by inhaling dust from mouldy sugarcane residue (bagasse). Byssinosis is the trap: that is caused by cotton dust.",
+  "key_note": "",
+  "_src": [
+   "p2-101"
+  ]
+ },
+ {
+  "stem": "A battery-factory worker presents with abdominal colic, constipation, a blue line on the gums and wrist drop. The likely diagnosis is:",
+  "options": {
+   "A": "Arsenic poisoning",
+   "B": "Mercury poisoning",
+   "C": "Lead poisoning",
+   "D": "Cadmium poisoning",
+   "E": "Manganese poisoning"
+  },
+  "answer": "C",
+  "explanation": "Abdominal colic, constipation, a blue line on the gums (Burton's line) and wrist drop are classic lead poisoning, and battery making is a typical exposure. Mercury causes tremor and gingivitis, and arsenic causes skin changes and Mees' lines.",
+  "key_note": "",
+  "_src": [
+   "p2-102"
+  ]
+ },
+ {
+  "stem": "Exam done at time of employment of worker is:",
+  "options": {
+   "A": "Periodic examination",
+   "B": "Pre-placement examination",
+   "C": "Primary examination",
+   "D": "Secondary examination",
+   "E": "Disability assessment"
+  },
+  "answer": "B",
+  "explanation": "Pre-placement examination is done at the time of employment, to fit the worker to the job and give a baseline record. Periodic examination is done later, at intervals during the job.",
+  "key_note": "",
+  "_src": [
+   "p3-7"
+  ]
+ },
+ {
+  "stem": "Regarding engineering measures, which precaution focuses more on individual protection:",
+  "options": {
+   "A": "Local exhaust ventilation",
+   "B": "Substitution of harmful materials",
+   "C": "Personal protective equipment",
+   "D": "Isolation of harmful processes",
+   "E": "Mechanization"
+  },
+  "answer": "C",
+  "explanation": "Personal protective equipment (masks, gloves, goggles, ear plugs) protects only the individual who wears it. Exhaust ventilation, substitution, isolation and mechanisation control the hazard for everyone and are preferred.",
+  "key_note": "",
+  "_src": [
+   "p3-8"
+  ]
+ },
+ {
+  "stem": "The following legislative measure ensures a worker receives a stipend during an illness that results in absence from work:",
+  "options": {
+   "A": "Medical benefit",
+   "B": "Sickness benefit",
+   "C": "Dependent's benefit",
+   "D": "Disability benefit",
+   "E": "Maternity benefit"
+  },
+  "answer": "B",
+  "explanation": "Sickness benefit is the cash paid to an insured worker who is absent from work because of certified illness. Medical benefit is free treatment, not money, and disability benefit follows an employment injury.",
+  "key_note": "",
+  "_src": [
+   "p3-9"
+  ]
+ },
+ {
+  "stem": "The usual frequency of periodic examination of workers is:",
+  "options": {
+   "A": "Daily",
+   "B": "Weekly",
+   "C": "Monthly",
+   "D": "Every 6 months",
+   "E": "Annually"
+  },
+  "answer": "E",
+  "explanation": "Periodic examination of workers is usually done once a year. It is done more often, even monthly or daily, when the exposure is more dangerous.",
+  "key_note": "Ideally the interval depends on the type of exposure. Choose that option if it is given; here annually is the usual frequency.",
+  "_src": [
+   "p3-10"
+  ]
+ },
+ {
+  "stem": "Main purpose of a pre-placement examination is:",
+  "options": {
+   "A": "Detect early occupational diseases",
+   "B": "Assess productivity levels",
+   "C": "certify retirement fitness",
+   "D": "Find the right person for the right job",
+   "E": "Provide health education"
+  },
+  "answer": "D",
+  "explanation": "Pre-placement examination aims to put the right person in the right job, matching health and ability to the work. Detecting early occupational disease is the purpose of periodic examination.",
+  "key_note": "",
+  "_src": [
+   "p3-11"
+  ]
+ },
+ {
+  "stem": "Prolonged exposure to which agent is most commonly linked with mesothelioma among occupational groups?",
+  "options": {
+   "A": "Asbestos",
+   "B": "Lead",
+   "C": "Benzene",
+   "D": "Silica",
+   "E": "Mercury"
+  },
+  "answer": "A",
+  "explanation": "Asbestos, especially blue asbestos (crocidolite), causes mesothelioma of the pleura, often decades after exposure. Silica causes silicosis and benzene causes leukaemia.",
+  "key_note": "",
+  "_src": [
+   "p3-23"
+  ]
+ },
+ {
+  "stem": "A 52-year-old man presents to the outpatient clinic with complaints of progressive shortness of breath and a persistent dry cough over the past 2 years. He has worked for over 25 years in a stone quarry. A chest X-ray shows snow-storm appearance .The most probable diagnosis is:",
+  "options": {
+   "A": "Anthracosis",
+   "B": "Byssinosis",
+   "C": "Asbestosis",
+   "D": "Bagassosis",
+   "E": "Silicosis"
+  },
+  "answer": "E",
+  "explanation": "Stone quarry work exposes the lungs to silica dust, and the snow storm appearance on X-ray is typical of silicosis. Asbestosis gives a ground glass appearance in the lower lungs.",
+  "key_note": "",
+  "_src": [
+   "p3-28"
+  ]
+ },
+ {
+  "stem": "A 68-year-old man, retired as shipyard worker presents with progressive dyspnea and a persistent dry cough for the past year. He reports working with insulation materials for over 30 years. A chest X-ray reveals ground glass appearance in the lower lobes. The most probable diagnosis is:",
+  "options": {
+   "A": "Anthracosis",
+   "B": "Byssinosis",
+   "C": "Asbestosis",
+   "D": "Bagassosis",
+   "E": "Silicosis"
+  },
+  "answer": "C",
+  "explanation": "Shipyard work with insulation material means asbestos exposure, and ground glass appearance in the lower lungs is typical of asbestosis. Silicosis shows a snow storm appearance instead.",
+  "key_note": "",
+  "_src": [
+   "p3-29"
+  ]
+ },
+ {
+  "stem": "A characteristic sign of chronic inorganic lead poisoning is",
+  "options": {
+   "A": "Rapid onset of severe neurological symptoms",
+   "B": "Blue line on the gums (Burton's line)",
+   "C": "Significant increase in appetite",
+   "D": "Profuse sweating and dehydration",
+   "E": "Elevated blood glucose levels"
+  },
+  "answer": "B",
+  "explanation": "A blue line on the gums (Burton's line) is a characteristic sign of chronic inorganic lead poisoning, along with abdominal colic, constipation, anaemia and wrist drop. Appetite is lost, not increased.",
+  "key_note": "",
+  "_src": [
+   "p3-56"
+  ]
+ },
+ {
+  "stem": "A significant non-occupational source of lead exposure, particularly for children is",
+  "options": {
+   "A": "Consumption of undercooked meat",
+   "B": "Inhalation of volcanic ash",
+   "C": "Ingestion of lead paint from old buildings or toys",
+   "D": "Drinking naturally carbonated water",
+   "E": "Exposure to ultraviolet radiation"
+  },
+  "answer": "C",
+  "explanation": "Children take in lead by chewing or swallowing flakes of lead paint from old buildings and toys. Other non-occupational sources are lead water pipes and fumes of leaded petrol.",
+  "key_note": "",
+  "_src": [
+   "p3-60"
+  ]
+ },
+ {
+  "stem": "A worker in the ceramic industry developed a progressive cough with dyspnea. The total lung capacity was reduced. The X-ray chest showed snow-storm appearance; but there was no fever. Which disease is the most likely?",
+  "options": {
+   "A": "Anthracosis",
+   "B": "Asbestosis",
+   "C": "Bagassosis",
+   "D": "Tuberculosis",
+   "E": "Silicosis"
+  },
+  "answer": "E",
+  "explanation": "Ceramic and pottery work exposes workers to silica dust. Progressive breathlessness, reduced lung capacity and a snow-storm chest X-ray are typical of silicosis. Absence of fever goes against tuberculosis.",
+  "key_note": "",
+  "_src": [
+   "p6-6"
+  ]
+ },
+ {
+  "stem": "A 35-year-old textile mill worker presents with chest tightness and shortness of breath that worsens on the first day of the workweek and improves by the end of the week. What is the most likely diagnosis?",
+  "options": {
+   "A": "Occupational asthma",
+   "B": "Byssinosis",
+   "C": "Hypersensitivity pneumonitis",
+   "D": "Silicosis",
+   "E": "Asbestosis"
+  },
+  "answer": "B",
+  "explanation": "Chest tightness in a textile worker that is worst on the first day of the working week (Monday fever) is byssinosis, due to cotton dust. Occupational asthma usually gets worse as the working week goes on.",
+  "key_note": "",
+  "_src": [
+   "p6-25"
+  ]
+ }
+]

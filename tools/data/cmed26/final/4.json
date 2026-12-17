@@ -1,0 +1,1174 @@
+[
+ {
+  "stem": "In Pediatric OPD the physician examined a 3 years old child with low grade fever, mild erythema in the throat, difficulty in swallowing and whitish membrane on the left side tonsil. The cervical lymph node was palpable. The doctor advised the mother to isolate the child for 7 days from other contacts of less than 5 years old. The diagnosis is:",
+  "options": {
+   "A": "Pharyngitis",
+   "B": "Tonsillitis",
+   "C": "Diphtheria",
+   "D": "Acute Laryngitis",
+   "E": "Whooping cough"
+  },
+  "answer": "C",
+  "explanation": "A whitish membrane on the tonsil with low grade fever and enlarged cervical nodes in a young child points to faucial diphtheria. Simple tonsillitis gives patchy exudate without a true membrane.",
+  "key_note": "",
+  "_src": [
+   "p1-9"
+  ]
+ },
+ {
+  "stem": "A 12 member's family was living in a house consisting of two rooms in slum area of Karachi. The disease common to arise in the given situation is:",
+  "options": {
+   "A": "Asthma",
+   "B": "Tuberculosis",
+   "C": "Chronic Bronchitis",
+   "D": "Cystic fibrosis",
+   "E": "Emphysema"
+  },
+  "answer": "B",
+  "explanation": "Twelve people in two rooms is overcrowding with poor ventilation, which favours airborne spread of tuberculosis. The other options are not infectious diseases.",
+  "key_note": "",
+  "_src": [
+   "p1-17"
+  ]
+ },
+ {
+  "stem": "In Pakistan Ministry of health in collaboration with WHO has been working to eradicate polio since 1992. But still a few cases of polio are identified each year and most of the time the reservoir, which transmits polio to children is the:",
+  "options": {
+   "A": "Chronic carrier",
+   "B": "Clinical Case",
+   "C": "Convalescent carrier",
+   "D": "Healthy carrier",
+   "E": "Subclinical case"
+  },
+  "answer": "E",
+  "explanation": "Most poliovirus infections are subclinical, and these children shed the virus in faeces and spread it unnoticed. Clinical cases are only a tiny fraction, and there is no known chronic carrier state in healthy people.",
+  "key_note": "",
+  "_src": [
+   "p1-19"
+  ]
+ },
+ {
+  "stem": "In an Urban community, there is high prevalence of measles cases. The method of preventing this health problem is:",
+  "options": {
+   "A": "Use of antibiotics",
+   "B": "Provision of vaccination",
+   "C": "Provision of vit A",
+   "D": "Use of boiled water",
+   "E": "Promoting Personal hygiene"
+  },
+  "answer": "B",
+  "explanation": "Measles is prevented by live attenuated measles vaccine with high coverage. Vitamin A reduces complications and deaths in cases but does not prevent infection.",
+  "key_note": "",
+  "_src": [
+   "p1-24"
+  ]
+ },
+ {
+  "stem": "A patient presents with fever, rigors and chills. He complains of severe weakness and lethargy. His blood film is positive for ring forms of protozoa. The diagnosis is:",
+  "options": {
+   "A": "Malaria",
+   "B": "Amoebiasis",
+   "C": "Filariasis",
+   "D": "Toxoplasmosis",
+   "E": "Leishmaniasis"
+  },
+  "answer": "A",
+  "explanation": "Ring forms inside red cells on a blood film are early trophozoites of Plasmodium, and fever with rigors and chills is the typical malarial paroxysm.",
+  "key_note": "",
+  "_src": [
+   "p1-26",
+   "p5-44"
+  ]
+ },
+ {
+  "stem": "An anatomy teacher brought her 3 years old child to university clinic presenting with fever, coryza, sneezing, nasal discharge, cough, redness of the eyes, lacrimation and spots like table salt crystals appear on the buccal mucosa opposite the first and second lower molars. Their presence is pathognomonic of measles. Child is at which stage in the natural history of disease:",
+  "options": {
+   "A": "Post-measles",
+   "B": "Catarrhal",
+   "C": "Pre-eruptive",
+   "D": "Eruptive",
+   "E": "Convalescent"
+  },
+  "answer": "C",
+  "explanation": "Koplik's spots with fever, coryza and red eyes appear a day or two before the rash, so the child is in the prodromal (pre-eruptive) stage. The eruptive stage starts only when the rash appears.",
+  "key_note": "One paper marked \"Catarrhal\" instead. Catarrhal stage (B) is another name for this same prodromal stage, so B is also defensible. Confirm with your teacher.",
+  "_src": [
+   "p1-35"
+  ]
+ },
+ {
+  "stem": "A sexually active female of age 23 years presented to a lady doctor with complaints of tenderness around the external genitals and high-grade fever for the last 2 to 3 days. On examination it revealed small tender ulcers around urethra, vagina and perianal are inguinal lymph nodes were enlarged and tender. The diagnosis is:",
+  "options": {
+   "A": "Anogenital warts",
+   "B": "Genital herpes simplex",
+   "C": "Genital molluscum contagiosum",
+   "D": "HIV",
+   "E": "Syphilis"
+  },
+  "answer": "B",
+  "explanation": "Multiple small tender ulcers with fever and tender inguinal nodes are typical of primary genital herpes. The syphilitic chancre is usually single and painless.",
+  "key_note": "",
+  "_src": [
+   "p1-61"
+  ]
+ },
+ {
+  "stem": "Hepatitis having a lethal effect during pregnancy is?",
+  "options": {
+   "A": "Hep A",
+   "B": "Hep B",
+   "C": "Hep C",
+   "D": "Hep D",
+   "E": "Hep E"
+  },
+  "answer": "E",
+  "explanation": "Hepatitis E can cause fulminant liver failure in pregnancy, especially in the third trimester, with a case fatality of about 20%. Hepatitis A is also faeco-oral but is usually mild.",
+  "key_note": "",
+  "_src": [
+   "p1-75"
+  ]
+ },
+ {
+  "stem": "A 34 years old woman presented in the emergency department to a lady doctor with painful vulvar ulceration. On examination the ulcer had irregular margins with undermined edges. The ipsilateral inguinal lymph nodes were swollen and tender. The diagnosis is:",
+  "options": {
+   "A": "Syphilis",
+   "B": "Herpes",
+   "C": "Chancroid",
+   "D": "Lymphogranuloma venereum",
+   "E": "HIV"
+  },
+  "answer": "C",
+  "explanation": "Chancroid (Haemophilus ducreyi) gives a painful ulcer with ragged undermined edges and tender inguinal nodes on the same side. The syphilitic chancre is painless and indurated.",
+  "key_note": "",
+  "_src": [
+   "p1-89"
+  ]
+ },
+ {
+  "stem": "The malignancy commonly associated with AIDS is:",
+  "options": {
+   "A": "Non-Hodgkin's lymphoma",
+   "B": "Kaposi sarcoma",
+   "C": "Adult T cell leukemia",
+   "D": "Hepatocellular carcinoma",
+   "E": "Burkett's lymphoma"
+  },
+  "answer": "B",
+  "explanation": "Kaposi sarcoma, caused by human herpesvirus 8, is the classic malignancy of AIDS. Non-Hodgkin's lymphoma also occurs, while adult T cell leukaemia is linked to HTLV-1, not HIV.",
+  "key_note": "",
+  "_src": [
+   "p1-92",
+   "p3-31"
+  ]
+ },
+ {
+  "stem": "Chronic carriers of typhoid are those whose excrete typhoid bacilli after clinical attack for the following:",
+  "options": {
+   "A": "4 months",
+   "B": "6 months",
+   "C": "8 months",
+   "D": "10 months",
+   "E": "12 months"
+  },
+  "answer": "E",
+  "explanation": "A chronic typhoid carrier excretes the bacilli for more than a year after the attack, usually from the gall bladder. Convalescent carriers excrete them only for weeks to a few months.",
+  "key_note": "",
+  "_src": [
+   "p1-97"
+  ]
+ },
+ {
+  "stem": "Quarantine is a restriction on the movement of people used in connection to disease and illness, those who may have been exposed to a communicable disease, but do not have a confirmed medical diagnosis. It was first applied for:",
+  "options": {
+   "A": "HIV/AIDS",
+   "B": "Tuberculosis",
+   "C": "Leprosy",
+   "D": "Plague",
+   "E": "Malaria"
+  },
+  "answer": "D",
+  "explanation": "Quarantine (forty days) began in the 14th century, when ships from plague affected ports were detained before landing. Quarantine is for exposed healthy contacts, while isolation is for infected persons.",
+  "key_note": "",
+  "_src": [
+   "p1-99"
+  ]
+ },
+ {
+  "stem": "The Black Death was the deadliest pandemic recorded in human history. The Black Death resulted in the deaths of up to 75 to 200 million people in Eurasia and North Africa, peaking in Europe from 1347 to 1351. Black Death is the name given to:",
+  "options": {
+   "A": "Plague",
+   "B": "Dengue",
+   "C": "Tuberculosis",
+   "D": "Cholera",
+   "E": "Malaria"
+  },
+  "answer": "A",
+  "explanation": "The Black Death was the 14th century pandemic of plague, caused by Yersinia pestis. The name comes from the dark haemorrhages and gangrene of the skin.",
+  "key_note": "",
+  "_src": [
+   "p1-102"
+  ]
+ },
+ {
+  "stem": "A forty years old guard of forestry, presented in emergency with complaint of dog bite on his left leg. On examination a deep transdermal wound was found. He gave history of completing the course of immunization against rabies last year. His serum antibody titre was > 0.5 IU/ml. What would you advise?",
+  "options": {
+   "A": "Complete course of active immunization & passive immunization",
+   "B": "Only passive immunization",
+   "C": "Two booster doses of HDC vaccine",
+   "D": "Three booster doses of HDC vaccine",
+   "E": "Only local treatment of wound and anti-tetanus measures"
+  },
+  "answer": "C",
+  "explanation": "A person already fully vaccinated with a titre above 0.5 IU/ml needs two booster doses, on days 0 and 3, along with wound care. Rabies immunoglobulin is not given to someone previously vaccinated.",
+  "key_note": "Disputed: the reference book advises three doses (days 0, 3 and 7) if the bite is severe or the titre is unknown, and this wound is deep. Current WHO advice is two doses for a previously vaccinated person. Confirm with your teacher.",
+  "_src": [
+   "p1-104"
+  ]
+ },
+ {
+  "stem": "In a hospital, isolation rooms are reserved for the person who are:",
+  "options": {
+   "A": "Contacts",
+   "B": "Immunocompromised",
+   "C": "Infectious",
+   "D": "Cured",
+   "E": "Healthy"
+  },
+  "answer": "C",
+  "explanation": "Isolation separates infectious patients from others during the period of communicability. Contacts are quarantined, and immunocompromised patients need protective (reverse) isolation.",
+  "key_note": "",
+  "_src": [
+   "p1-110"
+  ]
+ },
+ {
+  "stem": "A pregnant lady reported to ante natal clinic with signs and symptoms of Rubella during 28th Week of gestation. She was insisting for the induction of labor because of fear of congenital Malformations of fetus. She was told by the doctor that Rubella does not cause major abnormalities of fetus after following weeks of pregnancy:",
+  "options": {
+   "A": "8th",
+   "B": "12th",
+   "C": "16th",
+   "D": "20th",
+   "E": "24th"
+  },
+  "answer": "D",
+  "explanation": "The reference book states that no defect occurs in the baby if the mother is infected after 20 weeks, so at 28 weeks she can be reassured. The greatest danger is in the first trimester (cataract, deafness, heart defects).",
+  "key_note": "One paper marked \"16th\" instead. Figures differ between books: the reference book says no defect after 20 weeks, while Park says no major abnormalities after about 16 weeks (option C). Confirm with your teacher.",
+  "_src": [
+   "p1-121",
+   "p3-32"
+  ]
+ },
+ {
+  "stem": "A TB patient is prescribed anti TB drugs. When he started the medication, he noticed orange coloured urine. This is the side effect of:",
+  "options": {
+   "A": "Streptomycin",
+   "B": "Isoniazid",
+   "C": "Rifampicin",
+   "D": "Ethambutol",
+   "E": "Pyrazinamide"
+  },
+  "answer": "C",
+  "explanation": "Rifampicin colours urine, sweat and tears orange-red, which is harmless. Isoniazid causes peripheral neuropathy and ethambutol causes optic neuritis.",
+  "key_note": "",
+  "_src": [
+   "p1-138"
+  ]
+ },
+ {
+  "stem": "Several wedding guests develop gastroenteritis after eating food contaminated with Salmonella. Which mode of transmission is most likely?",
+  "options": {
+   "A": "Direct contact",
+   "B": "Vector-borne",
+   "C": "Vehicle-borne",
+   "D": "Droplet spread",
+   "E": "Vertical transmission"
+  },
+  "answer": "C",
+  "explanation": "Food, water, milk and blood are vehicles, so an infection from contaminated food is vehicle-borne. Vector-borne means carried by an arthropod or other living carrier.",
+  "key_note": "",
+  "_src": [
+   "p2-34"
+  ]
+ },
+ {
+  "stem": "A new influenza A strain emerges through genetic reassortment between human and avian viruses and causes a pandemic. This phenomenon is:",
+  "options": {
+   "A": "Antigenic drift",
+   "B": "Antigenic shift",
+   "C": "Point mutation",
+   "D": "Herd immunity",
+   "E": "Vector adaptation"
+  },
+  "answer": "B",
+  "explanation": "Antigenic shift is a sudden major change due to genetic reassortment in influenza A, and it causes pandemics. Antigenic drift is a gradual change due to point mutations.",
+  "key_note": "",
+  "_src": [
+   "p2-35"
+  ]
+ },
+ {
+  "stem": "Recurrent yearly seasonal epidemics of influenza are mainly due to:",
+  "options": {
+   "A": "Antigenic drift",
+   "B": "Antigenic shift",
+   "C": "Vector spread",
+   "D": "Decline in herd immunity",
+   "E": "Bacterial superinfection"
+  },
+  "answer": "A",
+  "explanation": "Antigenic drift is the gradual change by point mutations that lets the virus partly escape immunity, so epidemics recur every season. Antigenic shift is a sudden major change that causes pandemics.",
+  "key_note": "",
+  "_src": [
+   "p2-36"
+  ]
+ },
+ {
+  "stem": "A 45-year-old farmer presents to the clinic with fever, chills, cough and difficulty breathing. He reports recent exposure to sick livestock on his farm, including handling animal hides. On examination, he appears acutely ill with signs of respiratory distress. He is diagnosed as having anthrax with a high mortality. Which form of the disease is this?",
+  "options": {
+   "A": "Cutaneous",
+   "B": "Gastrointestinal",
+   "C": "Inhalation",
+   "D": "Oropharyngeal",
+   "E": "Contact"
+  },
+  "answer": "C",
+  "explanation": "Breathing in spores from animal hides causes inhalation (pulmonary) anthrax, or wool-sorters' disease, with fever, respiratory distress and high mortality. Cutaneous anthrax shows a painless black eschar.",
+  "key_note": "",
+  "_src": [
+   "p2-37"
+  ]
+ },
+ {
+  "stem": "A 40-year-old male from a refugee camp presents with massive watery diarrhea resembling “rice water.” He is lethargic, with sunken eyes and a weak pulse. What is the best immediate management?",
+  "options": {
+   "A": "Start oral antibiotics and send stool culture",
+   "B": "Administer antidiarrheal and fluids orally",
+   "C": "Begin IV fluids and monitor for hypovolemia",
+   "D": "Send Widal test and await results before treatment",
+   "E": "Give zinc supplementation and reassess in 24 hours"
+  },
+  "answer": "C",
+  "explanation": "Rice-water stools with lethargy, sunken eyes and a weak pulse mean severe dehydration from suspected cholera, so rapid IV fluids (Ringer's lactate) are needed at once. Antibiotics come after rehydration, and oral treatment is not enough in shock.",
+  "key_note": "",
+  "_src": [
+   "p2-39"
+  ]
+ },
+ {
+  "stem": "A 2-year-old child develops acute flaccid paralysis (AFP) in an endemic area. What should be your immediate next step as a public health officer?",
+  "options": {
+   "A": "Give oral antibiotics",
+   "B": "Do a lumbar puncture",
+   "C": "Examine stool samples",
+   "D": "Start IV fluids",
+   "E": "Order a CT scan"
+  },
+  "answer": "C",
+  "explanation": "Every case of AFP is treated as suspected polio until proved otherwise. It is notified, and two stool samples are collected 24 to 48 hours apart within 14 days of onset for virus isolation.",
+  "key_note": "",
+  "_src": [
+   "p2-40"
+  ]
+ },
+ {
+  "stem": "A previously controlled infectious disease returns. Which combination BEST represents recognized drivers of re-emergence?",
+  "options": {
+   "A": "Improved sanitation and increasing vaccination coverage",
+   "B": "Antimicrobial resistance and declining population immunity",
+   "C": "Reduced travel and stronger infection-control practices",
+   "D": "Successful vector control and improved case detection",
+   "E": "Universal treatment adherence and improved surveillance"
+  },
+  "answer": "B",
+  "explanation": "Drug resistance and falling population immunity both help a controlled infection to return. Every other option contains measures that control disease.",
+  "key_note": "",
+  "_src": [
+   "p2-42"
+  ]
+ },
+ {
+  "stem": "A hospital needs to sterilize heat-sensitive equipment that may be damaged by steam. Which method is MOST appropriate when a validated cycle is available?",
+  "options": {
+   "A": "Ethylene oxide sterilization",
+   "B": "Flaming of the equipment surface",
+   "C": "Hot-air oven sterilization",
+   "D": "Moist-heat autoclaving",
+   "E": "Simple boiling in water"
+  },
+  "answer": "A",
+  "explanation": "Ethylene oxide gas sterilises at low temperature, so it suits heat-sensitive equipment. Flaming, hot air and autoclaving all use heat that would damage it, and boiling does not reliably kill spores.",
+  "key_note": "",
+  "_src": [
+   "p2-44"
+  ]
+ },
+ {
+  "stem": "A public health team disinfects a water supply using a chlorine-releasing compound. Which property BEST explains the usefulness of chlorine in this setting?",
+  "options": {
+   "A": "It has broad antimicrobial activity and can be applied to water",
+   "B": "It completely sterilizes every contaminated object regardless of dose",
+   "C": "It remains equally active in all water conditions and organic loads",
+   "D": "It specifically destroys bacterial spores better than all other agents",
+   "E": "It acts instantly, so no contact time is needed"
+  },
+  "answer": "A",
+  "explanation": "Chlorine kills a wide range of organisms, is cheap and can be added directly to water. It needs an adequate dose and contact time (about 30 to 60 minutes), and organic matter and high pH reduce its action.",
+  "key_note": "",
+  "_src": [
+   "p2-45"
+  ]
+ },
+ {
+  "stem": "A hospital infection-control officer is selecting an agent for routine environmental surface disinfection. Which classification includes benzalkonium chloride?",
+  "options": {
+   "A": "Alcohols",
+   "B": "Aldehydes",
+   "C": "Halogens",
+   "D": "Phenolic compounds",
+   "E": "Quaternary ammonium compounds"
+  },
+  "answer": "E",
+  "explanation": "Benzalkonium chloride is a quaternary ammonium compound (cationic detergent) used on surfaces. Chlorine and iodine are the halogens, and glutaraldehyde is an aldehyde.",
+  "key_note": "",
+  "_src": [
+   "p2-46"
+  ]
+ },
+ {
+  "stem": "A postoperative patient develops a wound infection 5 days after surgery. The organism was not present or incubating at admission, and the infection is associated with the hospital stay. What is the BEST classification?",
+  "options": {
+   "A": "Vector-borne infection",
+   "B": "Occupational infection",
+   "C": "Primary community infection",
+   "D": "Re-emerging infection",
+   "E": "Hospital-acquired infection"
+  },
+  "answer": "E",
+  "explanation": "An infection acquired in hospital that was neither present nor incubating at admission is a hospital-acquired (nosocomial) infection. It usually appears 48 hours or more after admission.",
+  "key_note": "",
+  "_src": [
+   "p2-47"
+  ]
+ },
+ {
+  "stem": "A patient develops an infection after insertion of a urinary catheter. Which factor is MOST directly relevant to prevention of this healthcare-associated infection?",
+  "options": {
+   "A": "Avoiding unnecessary catheterization and maintaining aseptic catheter care",
+   "B": "Administering antibiotics to every patient before catheter insertion",
+   "C": "Changing all catheters daily regardless of clinical indication",
+   "D": "Keeping the drainage system open to improve urinary flow",
+   "E": "Using the same catheter-care equipment for multiple patients"
+  },
+  "answer": "A",
+  "explanation": "Most catheter infections are prevented by catheterising only when needed, inserting and caring for the catheter aseptically, and removing it early. The drainage system must stay closed, and routine antibiotics or daily changes are not advised.",
+  "key_note": "",
+  "_src": [
+   "p2-48"
+  ]
+ },
+ {
+  "stem": "A hospital compares infection rates between wards. Ward A reports 8 infections among 1,000 patient- days, while Ward B reports 8 infections among 400 patient-days. Which conclusion is MOST appropriate?",
+  "options": {
+   "A": "The comparison requires only the number of infected patients",
+   "B": "Ward A has the higher infection incidence density",
+   "C": "Both wards have identical infection incidence density",
+   "D": "The rates cannot be compared because infections are hospital acquired",
+   "E": "Ward B has the higher infection incidence density"
+  },
+  "answer": "E",
+  "explanation": "Incidence density = infections / patient-days. Ward A: 8/1,000 = 8 per 1,000 patient-days. Ward B: 8/400 = 20 per 1,000 patient-days, so Ward B is higher although the number of cases is the same.",
+  "key_note": "",
+  "_src": [
+   "p2-49"
+  ]
+ },
+ {
+  "stem": "A woman in the 8th week of pregnancy is infected with rubella. The infant is at highest risk of:",
+  "options": {
+   "A": "Neonatal tetanus",
+   "B": "Cleft lip and palate",
+   "C": "Cataract, deafness, PDA",
+   "D": "Down syndrome",
+   "E": "Neural tube defect"
+  },
+  "answer": "C",
+  "explanation": "Rubella in the first trimester causes congenital rubella syndrome, whose classic triad is cataract, sensorineural deafness and heart defects such as PDA. The risk is greatest in the first 12 weeks.",
+  "key_note": "",
+  "_src": [
+   "p2-72"
+  ]
+ },
+ {
+  "stem": "A child has fever, cough, coryza, conjunctivitis and bluish-white spots on the buccal mucosa. The diagnosis is:",
+  "options": {
+   "A": "Rubella",
+   "B": "Mumps",
+   "C": "Roseola",
+   "D": "Measles",
+   "E": "Diphtheria"
+  },
+  "answer": "D",
+  "explanation": "Bluish-white spots on the buccal mucosa are Koplik spots, which are pathognomonic of measles and appear before the rash. Rubella is milder and has no Koplik spots.",
+  "key_note": "",
+  "_src": [
+   "p2-73"
+  ]
+ },
+ {
+  "stem": "A child has a vesicular rash, more on the trunk than the limbs, with lesions in different stages at the same time. This suggests:",
+  "options": {
+   "A": "Smallpox",
+   "B": "Chickenpox",
+   "C": "Meningococcemia",
+   "D": "Measles",
+   "E": "Rubella"
+  },
+  "answer": "B",
+  "explanation": "Chickenpox rash is centripetal (more on the trunk) and pleomorphic, with papules, vesicles and crusts present together. Smallpox is the trap: its rash is centrifugal and all lesions are at the same stage.",
+  "key_note": "",
+  "_src": [
+   "p2-74"
+  ]
+ },
+ {
+  "stem": "A 9-month-old infant is brought with poor sucking, weak cry and floppy limbs. The parents report giving the child honey recently. What is the most probable diagnosis?",
+  "options": {
+   "A": "Infantile tetanus",
+   "B": "Infant botulism",
+   "C": "Neonatal sepsis",
+   "D": "Poliomyelitis",
+   "E": "Guillain-Barré syndrome"
+  },
+  "answer": "B",
+  "explanation": "Honey can carry Clostridium botulinum spores, which grow in the infant gut and release toxin, causing poor sucking, weak cry and floppiness. Tetanus causes stiffness and spasms, not floppy limbs.",
+  "key_note": "",
+  "_src": [
+   "p2-83"
+  ]
+ },
+ {
+  "stem": "Which of the following zoonotic diseases is characterized by flu-like symptoms and pneumonia? It is often associated with contact with animals infected with fleas and rodents, and is common in veterinarians and farmers.",
+  "options": {
+   "A": "Rabies",
+   "B": "Tetanus",
+   "C": "Plague",
+   "D": "Anthrax",
+   "E": "Psittacosis"
+  },
+  "answer": "C",
+  "explanation": "Plague is an infection of rodents spread by their fleas, and it can cause a flu-like illness and severe pneumonia. Psittacosis also causes pneumonia, but it is caught from birds.",
+  "key_note": "",
+  "_src": [
+   "p2-95"
+  ]
+ },
+ {
+  "stem": "A primary school in a rural area experiences frequent outbreaks of scabies and head lice among students. What is the most appropriate public health intervention?",
+  "options": {
+   "A": "Distributing antibiotics to all students",
+   "B": "Isolating affected students at home until symptoms resolve",
+   "C": "Conducting health education sessions on personal hygiene",
+   "D": "Closing the school until the outbreak is controlled",
+   "E": "Providing routine vaccinations to students"
+  },
+  "answer": "C",
+  "explanation": "Scabies and head lice spread by close contact and poor hygiene, so health education on personal hygiene is the best school measure among these options. Antibiotics and vaccines do not work against mites or lice, and closing the school is unnecessary. If treating cases and their contacts is offered as an option, choose that.",
+  "key_note": "",
+  "_src": [
+   "p2-97"
+  ]
+ },
+ {
+  "stem": "A 30-year-old male presents with a dog bite on his left hand and is unsure of the dog’s vaccination status. He has no allergies and is up to date on tetanus vaccination. What is the most appropriate next step in management?",
+  "options": {
+   "A": "Administer immunoglobulin and anti-rabies vaccine",
+   "B": "Wash the wound with soap and water and give anti-rabies vaccine",
+   "C": "Immediately suture the wound to prevent infection",
+   "D": "Prescribe oral antibiotics and recommend follow-up in 2 days",
+   "E": "Apply a local antiseptic and observe the dog for 10 days before any treatment"
+  },
+  "answer": "B",
+  "explanation": "Immediate washing with plenty of soap and water is the first and most important step, and the vaccine should start without waiting because the dog's status is unknown. Suturing at once is contraindicated, and treatment should not be delayed while the dog is observed.",
+  "key_note": "A bite that breaks the skin, especially on the hand, also needs rabies immunoglobulin, so option A is partly right. It leaves out wound washing, which comes first; full care is washing, vaccine and immunoglobulin. Confirm with your teacher.",
+  "_src": [
+   "p2-119"
+  ]
+ },
+ {
+  "stem": "How often should CD4 T cell count be repeated in patients with HIV infection?",
+  "options": {
+   "A": "1 month",
+   "B": "2 months",
+   "C": "3 months",
+   "D": "4 months",
+   "E": "5 months"
+  },
+  "answer": "C",
+  "explanation": "CD4 count is repeated about every 3 months in HIV infection to follow the fall in immunity and the response to treatment. One month is too soon to show a real trend.",
+  "key_note": "Current guidelines allow 3 to 6 monthly counts, and less often once the patient is stable on treatment.",
+  "_src": [
+   "p3-1"
+  ]
+ },
+ {
+  "stem": "Lethal dose of tetanus toxin in a 70 kg man is:",
+  "options": {
+   "A": "0.01 mg",
+   "B": "0.05 mg",
+   "C": "0.1 mg",
+   "D": "0.15 mg",
+   "E": "2 mg"
+  },
+  "answer": "C",
+  "explanation": "The lethal dose of tetanus exotoxin (tetanospasmin) for a 70 kg adult is about 0.1 mg, which makes it one of the most powerful toxins known.",
+  "key_note": "",
+  "_src": [
+   "p3-2"
+  ]
+ },
+ {
+  "stem": "A 5 year old girl presented with acute onset of low grade fever and lymphadenopathy. She had a maculopapular rash that began on the face and quickly spread to the trunk and limbs but disappeared after 3 days. The likely diagnosis is:",
+  "options": {
+   "A": "Measles",
+   "B": "Mumps",
+   "C": "Rubella",
+   "D": "Scarlet fever",
+   "E": "Yellow fever"
+  },
+  "answer": "C",
+  "explanation": "Low grade fever, enlarged lymph nodes and a rash that starts on the face, spreads fast and clears by the third day is rubella (German measles). Measles has high fever, cough, coryza and Koplik's spots, and its rash lasts longer.",
+  "key_note": "",
+  "_src": [
+   "p3-3"
+  ]
+ },
+ {
+  "stem": "Subacute sclerosing panencephalitis is a rare complication of:",
+  "options": {
+   "A": "Measles",
+   "B": "Mumps",
+   "C": "Rubella",
+   "D": "Scarlet fever",
+   "E": "Yellow fever"
+  },
+  "answer": "A",
+  "explanation": "Subacute sclerosing panencephalitis is a rare, fatal brain degeneration caused by persistent measles virus, appearing years after the attack. Rubella can very rarely cause a similar illness, but measles is the classic cause.",
+  "key_note": "",
+  "_src": [
+   "p3-4"
+  ]
+ },
+ {
+  "stem": "Secondary attack rate regarding mumps is estimated to be about:",
+  "options": {
+   "A": "84%",
+   "B": "86%",
+   "C": "88%",
+   "D": "90%",
+   "E": "92%"
+  },
+  "answer": "B",
+  "explanation": "The secondary attack rate of mumps in susceptible contacts is estimated at about 86%. The options are very close, so learn the exact figure.",
+  "key_note": "",
+  "_src": [
+   "p3-5"
+  ]
+ },
+ {
+  "stem": "A 7-year-old boy is brought to the ER with high-grade fever, cough, coryza, and conjunctivitis for 3 days. His mother reports a red, blotchy rash that started on his face and behind the ears, and has now spread to his trunk and limbs. On oral examination, you observe small white lesions with a red base on the buccal mucosa. The likely diagnosis is:",
+  "options": {
+   "A": "Measles",
+   "B": "Mumps",
+   "C": "Rubella",
+   "D": "Scarlet fever",
+   "E": "Roseola infantum"
+  },
+  "answer": "A",
+  "explanation": "High fever with cough, coryza and conjunctivitis, then a rash starting behind the ears and on the face, is measles. The white spots on the buccal mucosa are Koplik's spots, which are pathognomonic. Rubella is milder and has no Koplik's spots.",
+  "key_note": "",
+  "_src": [
+   "p3-6"
+  ]
+ },
+ {
+  "stem": "Regarding HIV, antiviral therapy should be initiated when CD4 cell count is under:",
+  "options": {
+   "A": "600",
+   "B": "500",
+   "C": "400",
+   "D": "300",
+   "E": "200"
+  },
+  "answer": "B",
+  "explanation": "WHO guidelines of 2013 advised starting antiretroviral therapy when the CD4 count is 500 or below. A count under 200 marks AIDS and high risk of opportunistic infection, so waiting for it is too late.",
+  "key_note": "The cut-off has changed: older guidance used 200, then 350, then 500. WHO now advises treatment for all HIV patients at any CD4 count. Confirm with your teacher.",
+  "_src": [
+   "p3-13"
+  ]
+ },
+ {
+  "stem": "A 5 Years old boy is bitten by a stray dog. the correct management plan is?",
+  "options": {
+   "A": "Antirabies serum, suturing of wound, TT",
+   "B": "Antirabies serum, suturing of wound, Vaccine",
+   "C": "Antirabies Vaccine, leave wound open,TT, Antirabies serum",
+   "D": "Vaccine, leave wound open",
+   "E": "Wound cleansing & watchful waiting"
+  },
+  "answer": "C",
+  "explanation": "A stray dog bite needs thorough washing, anti-rabies vaccine, anti-rabies serum and tetanus toxoid, with the wound left open. Immediate suturing is contraindicated because it can drive virus into the nerves.",
+  "key_note": "",
+  "_src": [
+   "p3-14"
+  ]
+ },
+ {
+  "stem": "Average number of ARI in a child/year",
+  "options": {
+   "A": "1-3",
+   "B": "5-8",
+   "C": "8-12",
+   "D": "12-15",
+   "E": "15-18"
+  },
+  "answer": "B",
+  "explanation": "A child under 5 years has on average about 5 to 8 episodes of acute respiratory infection a year, mostly mild upper respiratory infections.",
+  "key_note": "Excel gives 4 to 6 episodes a year for Pakistani children. 5 to 8 is the usual textbook figure and the closest option.",
+  "_src": [
+   "p3-15"
+  ]
+ },
+ {
+  "stem": "Bronchopneumonia secondary to influenza is usually caused by",
+  "options": {
+   "A": "Streptococcus pyogenes",
+   "B": "Staphylococcus pyogenes",
+   "C": "Klebsiella pneumoniae",
+   "D": "Legionella pneumophuillia",
+   "E": "Pseudomonas aeruginosa"
+  },
+  "answer": "B",
+  "explanation": "Secondary pneumonia after influenza is classically caused by Staphylococcus aureus, whose old name is Staphylococcus pyogenes. Do not confuse it with Streptococcus pyogenes in option A.",
+  "key_note": "",
+  "_src": [
+   "p3-16"
+  ]
+ },
+ {
+  "stem": "Prevalence of tuberculosis in a community can be confirmed by",
+  "options": {
+   "A": "X-ray chest",
+   "B": "Sputum microscopy",
+   "C": "Sputum culture",
+   "D": "Tuberculin test",
+   "E": "Blood picture"
+  },
+  "answer": "D",
+  "explanation": "The tuberculin test is the standard community tool for measuring how common tuberculosis infection is, including latent infection. Sputum microscopy finds infectious cases, so it measures prevalence of disease.",
+  "key_note": "The question does not say infection or disease. For prevalence of infection the answer is tuberculin test; for prevalence of disease (cases) it is sputum examination. Confirm with your teacher.",
+  "_src": [
+   "p3-17"
+  ]
+ },
+ {
+  "stem": "According to WHO, a case of TB is defined as",
+  "options": {
+   "A": "Tuberculosis test positive",
+   "B": "Sputum positive for AFB",
+   "C": "X-ray positive",
+   "D": "Tuberculine +ve",
+   "E": "Mantoux test +ve"
+  },
+  "answer": "B",
+  "explanation": "By the WHO criterion, a case of tuberculosis is a person whose sputum is positive for acid-fast bacilli. A positive tuberculin or Mantoux test shows only infection, and X-ray shadows are not specific.",
+  "key_note": "",
+  "_src": [
+   "p3-18"
+  ]
+ },
+ {
+  "stem": "Which of the following measures is MOST effective in controlling an outbreak of cholera in a community?",
+  "options": {
+   "A": "Providing vaccination to all age groups",
+   "B": "Advising the use of antibiotics to all contacts",
+   "C": "Ensuring supply of safe drinking water and proper sanitation",
+   "D": "Isolating all patients in a hospital setting",
+   "E": "Providing oral rehydration therapy to symptomatic individuals"
+  },
+  "answer": "C",
+  "explanation": "Cholera spreads by water and food contaminated with faeces, so safe water and proper sanitation stop the outbreak. Oral rehydration saves the patient's life but does not stop transmission, and mass antibiotics are not recommended.",
+  "key_note": "",
+  "_src": [
+   "p3-20"
+  ]
+ },
+ {
+  "stem": "What is the recommended post-exposure prophylaxis for rabies following a suspected rabid animal bite?",
+  "options": {
+   "A": "Oral antiviral drugs",
+   "B": "Immediate wound washing and rabies vaccination",
+   "C": "Intravenous antibiotics only",
+   "D": "Isolation for 21 days",
+   "E": "Vitamin supplementation"
+  },
+  "answer": "B",
+  "explanation": "Wash the wound at once with soap and running water, then start rabies vaccine, adding immunoglobulin for severe bites. Antiviral drugs and antibiotics do not prevent rabies.",
+  "key_note": "",
+  "_src": [
+   "p3-21"
+  ]
+ },
+ {
+  "stem": "Choleric stool is best disinfected by:",
+  "options": {
+   "A": "Phenol",
+   "B": "Formaldehyde",
+   "C": "Cetrimide",
+   "D": "Bleaching powder",
+   "E": "Hexachlorophene"
+  },
+  "answer": "D",
+  "explanation": "Bleaching powder mixed with the stool and left to stand is the standard disinfectant for cholera stools, as chlorine readily kills Vibrio cholerae. Formaldehyde is mainly used for rooms, and cetrimide and hexachlorophene are skin antiseptics.",
+  "key_note": "",
+  "_src": [
+   "p3-25"
+  ]
+ },
+ {
+  "stem": "The key preventive measure for meningococcal meningitis in high-risk populations is?",
+  "options": {
+   "A": "Regular hand washing",
+   "B": "Prophylactic antibiotics",
+   "C": "Wearing mask",
+   "D": "Avoiding outdoor activities",
+   "E": "Isolation of cases"
+  },
+  "answer": "B",
+  "explanation": "Prophylactic antibiotics such as rifampicin, ciprofloxacin or ceftriaxone protect close contacts and others at high risk quickly. Isolating cases helps little because most spread is from healthy carriers. Vaccination is also important but is not an option here.",
+  "key_note": "",
+  "_src": [
+   "p3-27"
+  ]
+ },
+ {
+  "stem": "The composition of sodium chloride in ORS is:",
+  "options": {
+   "A": "1.6 gram/liter",
+   "B": "2.6 gram/liter",
+   "C": "3.6 gram/liter",
+   "D": "4.6 gram/liter",
+   "E": "5.6 gram/liter"
+  },
+  "answer": "B",
+  "explanation": "WHO reduced osmolarity ORS contains 2.6 g sodium chloride, 13.5 g glucose, 1.5 g potassium chloride and 2.9 g trisodium citrate per litre. The older formula had 3.5 g sodium chloride, so 3.6 g is the trap.",
+  "key_note": "",
+  "_src": [
+   "p3-30"
+  ]
+ },
+ {
+  "stem": "Globally the infective agent of leading cause of acute dehydrating diarrhea among children under five years is:",
+  "options": {
+   "A": "Vibrio Cholera",
+   "B": "Rota Virus",
+   "C": "Salmonella Typhii",
+   "D": "Shigella",
+   "E": "E.coli"
+  },
+  "answer": "B",
+  "explanation": "Rotavirus is the leading cause of acute dehydrating diarrhoea in children under 5 years worldwide. E. coli is a common bacterial cause, and cholera causes severe dehydration mainly in outbreaks.",
+  "key_note": "",
+  "_src": [
+   "p3-34"
+  ]
+ },
+ {
+  "stem": "The MOST significant mode of transmission for Hepatitis A is",
+  "options": {
+   "A": "Blood contact",
+   "B": "Sexual contact",
+   "C": "Contaminated feces/water",
+   "D": "Vertical transmission",
+   "E": "Contaminated needles"
+  },
+  "answer": "C",
+  "explanation": "Hepatitis A spreads by the faecal-oral route, through water and food contaminated with faeces. Blood, needles, sexual contact and vertical spread are typical of hepatitis B.",
+  "key_note": "",
+  "_src": [
+   "p3-41"
+  ]
+ },
+ {
+  "stem": "The typical incubation period for Hepatitis A is considered to be",
+  "options": {
+   "A": "2-7 days",
+   "B": "10-50 days",
+   "C": "30-75 days",
+   "D": "60-90 days",
+   "E": "100-150 days"
+  },
+  "answer": "B",
+  "explanation": "The incubation period of hepatitis A is about 10 to 50 days, usually 25 to 30 days. Hepatitis B is much longer, 45 to 180 days.",
+  "key_note": "",
+  "_src": [
+   "p3-42"
+  ]
+ },
+ {
+  "stem": "The MOST effective disinfectant against HAV is",
+  "options": {
+   "A": "Standard concentrations of chlorine used in water purification",
+   "B": "Exposure to ultraviolet (UV) radiation for a short duration",
+   "C": "Treatment with Formalin",
+   "D": "Boiling water for a period of 1 minute",
+   "E": "Common alcohol-based hand sanitizers"
+  },
+  "answer": "C",
+  "explanation": "Formalin is an effective disinfectant against hepatitis A virus. The virus resists the chlorine levels normally used in water purification, boiling needs about 5 minutes rather than 1, and alcohol hand rubs act poorly on it.",
+  "key_note": "",
+  "_src": [
+   "p3-43"
+  ]
+ },
+ {
+  "stem": "The primary reservoir of Hepatitis B virus (HBV) infection that sustains its spread is",
+  "options": {
+   "A": "Untreated and contaminated drinking water sources in endemic areas",
+   "B": "Various animal populations that can carry and transmit the virus",
+   "C": "Humans who are chronic carriers of the Hepatitis B virus",
+   "D": "Contaminated food products that have been handled by infected individuals",
+   "E": "Environmental surfaces where the virus can survive for extended periods"
+  },
+  "answer": "C",
+  "explanation": "Man is the only reservoir of hepatitis B, and chronic carriers keep the infection going in the community. It is not spread by water or food, and there is no animal reservoir.",
+  "key_note": "",
+  "_src": [
+   "p3-44"
+  ]
+ },
+ {
+  "stem": "The causative agent of Chickenpox (Varicella) is",
+  "options": {
+   "A": "Herpes simplex virus type 1 (HSV-1)",
+   "B": "Variola major virus",
+   "C": "Varicella-zoster virus (VZV)",
+   "D": "Measles morbillivirus",
+   "E": "Rubella virus"
+  },
+  "answer": "C",
+  "explanation": "Varicella-zoster virus causes chickenpox, and its later reactivation causes herpes zoster (shingles). Variola virus caused smallpox.",
+  "key_note": "",
+  "_src": [
+   "p3-45"
+  ]
+ },
+ {
+  "stem": "The typical period during which an individual with Chickenpox is considered contagious is",
+  "options": {
+   "A": "From the complete healing of all skin lesions until the resolution of fever.",
+   "B": "Starting 5 to 7 days after the appearance of the rash and continuing until all blisters have scabbed over.",
+   "C": "Beginning 1 to 2 days before the onset of the rash and lasting until all vesicular lesions have crusted.",
+   "D": "Only during the period when the characteristic itchy, fluid-filled vesicles are actively present on the skin.",
+   "E": "For the entire duration of the illness, encompassing the initial prodromal symptoms and the full evolution of the rash."
+  },
+  "answer": "C",
+  "explanation": "Chickenpox is infectious from 1 to 2 days before the rash until all the vesicles have crusted, usually about 5 days after the rash appears. The scabs are not infectious.",
+  "key_note": "",
+  "_src": [
+   "p3-46"
+  ]
+ },
+ {
+  "stem": "The primary route of transmission for the Varicella-zoster virus, leading to Chickenpox is via",
+  "options": {
+   "A": "Ingestion of contaminated food or water containing viral particles.",
+   "B": "Direct physical contact with the intact skin of an infected individual.",
+   "C": "Inhalation of respiratory droplets expelled by an infected person through coughing or sneezing.",
+   "D": "Transmission through the bite of infected arthropod vectors such as mosquitoes or ticks.",
+   "E": "Fecal-oral transmission due to poor hygiene practices."
+  },
+  "answer": "C",
+  "explanation": "Chickenpox spreads mainly by inhaling droplets from an infected person. Contact with fluid from the vesicles can also spread it, but contact with intact skin does not.",
+  "key_note": "",
+  "_src": [
+   "p3-47"
+  ]
+ },
+ {
+  "stem": "The most frequently reported complication of Chickenpox in otherwise healthy individuals, is",
+  "options": {
+   "A": "Primary Varicella pneumonia",
+   "B": "Encephalitis leading to long-term neurological deficits",
+   "C": "Secondary bacterial infections of the skin lesions",
+   "D": "The development of Reye's syndrome, particularly with aspirin use",
+   "E": "Acute cerebellar ataxia causing coordination problems"
+  },
+  "answer": "C",
+  "explanation": "Secondary bacterial infection of scratched skin lesions is the commonest complication in otherwise healthy children. Pneumonia is more serious and is seen mainly in adults, while encephalitis, cerebellar ataxia and Reye's syndrome are uncommon.",
+  "key_note": "",
+  "_src": [
+   "p3-48"
+  ]
+ },
+ {
+  "stem": "The most commonly implicated bacterial organism in secondary skin infections complicating Chickenpox is",
+  "options": {
+   "A": "Staphylococcus aureus",
+   "B": "Streptococcus pyogenes",
+   "C": "Haemophilus influenzae",
+   "D": "Escherichia coli",
+   "E": "Pseudomonas aeruginosa"
+  },
+  "answer": "A",
+  "explanation": "Staphylococcus aureus is the organism most often found in infected chickenpox lesions. Streptococcus pyogenes is the next most important and can cause severe invasive disease.",
+  "key_note": "",
+  "_src": [
+   "p3-49"
+  ]
+ },
+ {
+  "stem": "The geographical regions most severely affected by Dengue fever (DF) and Dengue Hemorrhagic Fever (DHF) globally are",
+  "options": {
+   "A": "North America and Europe",
+   "B": "Africa and the Eastern Mediterranean",
+   "C": "South-East Asia and Western Pacific",
+   "D": "South America and the Caribbean",
+   "E": "Australia and Oceania"
+  },
+  "answer": "C",
+  "explanation": "South-East Asia and the Western Pacific carry the heaviest burden of dengue and dengue haemorrhagic fever; Asia has about 70% of the world burden. The Americas are also seriously affected and are the nearest trap.",
+  "key_note": "",
+  "_src": [
+   "p3-51"
+  ]
+ },
+ {
+  "stem": "The number of distinct serotypes of the Dengue virus known to infect humans, influencing the severity and potential for Dengue Hemorrhagic Fever (DHF) are",
+  "options": {
+   "A": "One",
+   "B": "Two",
+   "C": "Three",
+   "D": "Four",
+   "E": "Five"
+  },
+  "answer": "D",
+  "explanation": "Dengue virus has four serotypes, DEN-1 to DEN-4. Infection with one gives lasting immunity only to that type, and a second infection with a different type raises the risk of dengue haemorrhagic fever.",
+  "key_note": "",
+  "_src": [
+   "p3-52"
+  ]
+ },
+ {
+  "stem": "A key focus of malaria control efforts in urban metropolitan areas is",
+  "options": {
+   "A": "Mass drug administration to the entire population regardless of symptoms.",
+   "B": "Targeting larval breeding sites due to poor sanitary conditions and unplanned settlements.",
+   "C": "Primarily relying on the distribution of long-lasting insecticidal nets (LLINs) to households.",
+   "D": "Focusing solely on the diagnosis and treatment of clinically ill individuals.",
+   "E": "Implementing large-scale indoor residual spraying (IRS) campaigns in all residential areas."
+  },
+  "answer": "B",
+  "explanation": "In cities malaria is controlled mainly by removing or treating larval breeding places, which multiply with poor sanitation and unplanned settlements. Nets and indoor spraying are used more in rural areas.",
+  "key_note": "This question is repeated as question 58.",
+  "_src": [
+   "p3-55",
+   "p3-58"
+  ]
+ },
+ {
+  "stem": "Plasmodium species having the widest geographic distribution globally and considered responsible for a significant proportion of malaria infections is",
+  "options": {
+   "A": "Plasmodium malariae",
+   "B": "Plasmodium ovale",
+   "C": "Plasmodium falciparum",
+   "D": "Plasmodium vivax",
+   "E": "Plasmodium knowlesi"
+  },
+  "answer": "D",
+  "explanation": "Plasmodium vivax has the widest geographic distribution, because it can develop in mosquitoes at lower temperatures. Plasmodium falciparum causes the most severe disease and the most deaths.",
+  "key_note": "",
+  "_src": [
+   "p3-59"
+  ]
+ },
+ {
+  "stem": "First step in the control of spread of a communicable disease is:",
+  "options": {
+   "A": "Isolation",
+   "B": "Quarantine",
+   "C": "Early diagnosis and notification",
+   "D": "Treatment",
+   "E": "Disinfection"
+  },
+  "answer": "C",
+  "explanation": "Control starts with recognising the case early and notifying it, as isolation, treatment and disinfection can follow only after that. Isolation is the nearest trap. Quarantine applies to healthy contacts.",
+  "key_note": "One paper marked \"Isolation\" instead.",
+  "_src": [
+   "p5-40"
+  ]
+ },
+ {
+  "stem": "Most common site of nosocomial infections is:",
+  "options": {
+   "A": "Skin",
+   "B": "Soft tissues",
+   "C": "Surgical site",
+   "D": "Respiratory tract",
+   "E": "Urinary tract"
+  },
+  "answer": "E",
+  "explanation": "Urinary tract infection is the most common hospital acquired infection, about one third or more of the total, mostly due to urinary catheters. Respiratory and surgical site infections come after it in the textbook order.",
+  "key_note": "One paper marked \"Respiratory tract\" instead.",
+  "_src": [
+   "p5-41"
+  ]
+ },
+ {
+  "stem": "In developing countries with poor sanitary conditions 90% of children before the age of 10 are affected with:",
+  "options": {
+   "A": "Hepatitis A",
+   "B": "Hepatitis B",
+   "C": "Hepatitis C",
+   "D": "Hepatitis D",
+   "E": "Hepatitis E"
+  },
+  "answer": "A",
+  "explanation": "Hepatitis A spreads by the faecal-oral route, so with poor sanitation about 90% of children are infected before the age of 10, mostly without symptoms. Hepatitis E is also faecal-oral but mainly affects young adults.",
+  "key_note": "The scan did not show all the options, so options were added to make the question answerable.",
+  "_src": [
+   "p5-42"
+  ]
+ },
+ {
+  "stem": "Most common manifestation of salmonellosis is:",
+  "options": {
+   "A": "Gastroenteritis",
+   "B": "Pyelonephritis",
+   "C": "Arthritis",
+   "D": "Endocarditis",
+   "E": "Hepatitis"
+  },
+  "answer": "A",
+  "explanation": "Salmonellosis most often presents as acute gastroenteritis after eating contaminated food such as eggs, meat or milk. Arthritis, endocarditis and pyelonephritis are uncommon complications.",
+  "key_note": "",
+  "_src": [
+   "p5-47"
+  ]
+ },
+ {
+  "stem": "What is the primary source of infection in the transmission of Hepatitis B?",
+  "options": {
+   "A": "Contaminated water",
+   "B": "Airborne droplets",
+   "C": "Blood and body fluids",
+   "D": "Infected food",
+   "E": "Soil and dust"
+  },
+  "answer": "C",
+  "explanation": "Hepatitis B is carried in blood and body fluids and spreads by unsafe injections, transfusion, sexual contact and from mother to child. Contaminated water and food spread hepatitis A and E.",
+  "key_note": "",
+  "_src": [
+   "p5-49"
+  ]
+ }
+]

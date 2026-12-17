@@ -1,0 +1,423 @@
+[
+ {
+  "stem": "A sensitive tool for evaluating iron status is:",
+  "options": {
+   "A": "Hemoglobin concentration",
+   "B": "Serum iron concentration",
+   "C": "Serum ferritin",
+   "D": "Serum transferrin saturation",
+   "E": "Total iron binding capacity"
+  },
+  "answer": "C",
+  "explanation": "Serum ferritin reflects the body iron stores and falls first, before anaemia develops, so it is the most sensitive test. Haemoglobin falls only late.",
+  "key_note": "",
+  "_src": [
+   "p1-4",
+   "p3-90"
+  ]
+ },
+ {
+  "stem": "The process in which nutrients are added to food to maintain or improve the quality of diet of a population is called:",
+  "options": {
+   "A": "Food adulteration",
+   "B": "Food supplementation",
+   "C": "Food mixing",
+   "D": "Food enrichment",
+   "E": "Food fortification"
+  },
+  "answer": "E",
+  "explanation": "WHO defines food fortification as adding nutrients to food to maintain or improve the quality of the diet of a population, for example iodised salt. Adulteration is adding harmful or inferior substances.",
+  "key_note": "",
+  "_src": [
+   "p1-5"
+  ]
+ },
+ {
+  "stem": "A patient of pulmonary tuberculosis was put on anti-tuberculosis therapy. He was given Rifampicin, INH, Ethambutol and Pyrazinamide. He should be advised to have a supplement of:",
+  "options": {
+   "A": "Niacin",
+   "B": "Pyridoxine",
+   "C": "Riboflavin",
+   "D": "Thiamine",
+   "E": "Pantothenic acid"
+  },
+  "answer": "B",
+  "explanation": "Isoniazid interferes with pyridoxine (vitamin B6), so B6 is given to prevent peripheral neuropathy. Niacin (B3) deficiency causes pellagra.",
+  "key_note": "",
+  "_src": [
+   "p1-10"
+  ]
+ },
+ {
+  "stem": "The disease characterized by dementia, dermatitis and diarrhea occurs due to deficiency of the vitamin:",
+  "options": {
+   "A": "B1",
+   "B": "B2",
+   "C": "B3",
+   "D": "B6",
+   "E": "B7"
+  },
+  "answer": "C",
+  "explanation": "Dermatitis, diarrhoea and dementia (the 3 Ds) are pellagra, due to deficiency of niacin, which is vitamin B3.",
+  "key_note": "",
+  "_src": [
+   "p1-15",
+   "p3-63"
+  ]
+ },
+ {
+  "stem": "Beri Beri is caused by deficiency of vitamin:",
+  "options": {
+   "A": "B1",
+   "B": "B2",
+   "C": "B6",
+   "D": "B9",
+   "E": "B12"
+  },
+  "answer": "A",
+  "explanation": "Beriberi is due to deficiency of thiamine (vitamin B1), classically where polished rice is the staple food.",
+  "key_note": "",
+  "_src": [
+   "p1-28",
+   "p3-64"
+  ]
+ },
+ {
+  "stem": "A lady brought her 8 years old child to a doctor. She complained that her child was unable to see things properly at night: child had been having diarrhea off and on. The vitamin deficiency he is suffering from is:",
+  "options": {
+   "A": "Vit A",
+   "B": "Vit B",
+   "C": "Vit D",
+   "D": "Vit E",
+   "E": "Vit K"
+  },
+  "answer": "A",
+  "explanation": "Night blindness is an early symptom of vitamin A deficiency, and repeated diarrhoea reduces absorption of the vitamin.",
+  "key_note": "",
+  "_src": [
+   "p1-29"
+  ]
+ },
+ {
+  "stem": "A 15 years old boy living in Murree is having swelling in the neck. Apart from weakness and constipation; there are no other complaints at present. He has deficiency of:",
+  "options": {
+   "A": "Calcium",
+   "B": "Fluorine",
+   "C": "Iodine",
+   "D": "Iron",
+   "E": "Sodium"
+  },
+  "answer": "C",
+  "explanation": "A neck swelling (goitre) with weakness and constipation (hypothyroidism) in a hilly area such as Murree, where soil iodine is low, indicates iodine deficiency.",
+  "key_note": "",
+  "_src": [
+   "p1-42"
+  ]
+ },
+ {
+  "stem": "A 5 years old child complains of poor vision at night with no other refractive error. He will be benefited by:",
+  "options": {
+   "A": "Cod liver oil capsules",
+   "B": "Oral antibiotics",
+   "C": "Eye drops containing antibiotics",
+   "D": "Suitable eyeglasses",
+   "E": "Intra ocular lens replacement"
+  },
+  "answer": "A",
+  "explanation": "Poor night vision without a refractive error is an early sign of vitamin A deficiency, and cod liver oil is a rich source of vitamin A. Glasses help only if there is a refractive error.",
+  "key_note": "",
+  "_src": [
+   "p1-77"
+  ]
+ },
+ {
+  "stem": "A Pakistani physician went to work in South Africa. A woman reported with diarrhea on examination she was found to have glossitis and stomatitis. Her detailed investigations revealed presence of anemia. She was diagnosed as a case of Niacin deficiency. The food to have caused this deficiency state is:",
+  "options": {
+   "A": "Legumes",
+   "B": "Maize",
+   "C": "Whole wheat",
+   "D": "Raw rice",
+   "E": "Pearl millets"
+  },
+  "answer": "B",
+  "explanation": "Niacin in maize is bound and poorly absorbed, and its excess leucine interferes with niacin use, so maize eaters develop pellagra. Polished rice is linked with thiamine deficiency (beriberi) instead.",
+  "key_note": "",
+  "_src": [
+   "p1-78"
+  ]
+ },
+ {
+  "stem": "The common source of Vit K is:",
+  "options": {
+   "A": "Green vegetables",
+   "B": "Pulses",
+   "C": "Cereals",
+   "D": "Fruits",
+   "E": "Tubers"
+  },
+  "answer": "A",
+  "explanation": "Fresh dark green leafy vegetables are the main dietary source of vitamin K, and gut bacteria also make some. Fruits, cereals and tubers contain little.",
+  "key_note": "",
+  "_src": [
+   "p1-85"
+  ]
+ },
+ {
+  "stem": "A chronic alcoholic was complaining of loss of appetite and pain in lower legs. On examination his gate was ataxic. He is suffering from deficiency of:",
+  "options": {
+   "A": "Niacin",
+   "B": "Thiamine",
+   "C": "Riboflavin",
+   "D": "Folate",
+   "E": "Pantothenic acid"
+  },
+  "answer": "B",
+  "explanation": "Chronic alcoholics develop thiamine (B1) deficiency, giving loss of appetite, painful neuropathy in the legs and ataxia. Niacin deficiency would give diarrhoea, dermatitis and dementia.",
+  "key_note": "",
+  "_src": [
+   "p1-111",
+   "p3-82"
+  ]
+ },
+ {
+  "stem": "A pregnant woman presented with pallor, shortness of breath, lethargy and palpitation. Her clinical examination revealed hemoglobin level of 7 gm/dl. The woman is suffering from the deficiency of:",
+  "options": {
+   "A": "Iron",
+   "B": "Niacin",
+   "C": "Vitamin C",
+   "D": "Iodine",
+   "E": "Globin"
+  },
+  "answer": "A",
+  "explanation": "Iron deficiency is the commonest cause of anaemia in pregnancy, where haemoglobin below 11 g/dl is anaemia. Her level of 7 g/dl explains the pallor, breathlessness and palpitations.",
+  "key_note": "",
+  "_src": [
+   "p1-124",
+   "p3-77"
+  ]
+ },
+ {
+  "stem": "Obesity is one of the non-communicable diseases and the most prevalent form of malnutrition in the world, expressed in terms of BMI. What is the healthy range of BMI in an adult?",
+  "options": {
+   "A": "14.50 to 18.49",
+   "B": "18.50 to 24.99",
+   "C": "25.00 to 29.99",
+   "D": "30.00 to 34.99",
+   "E": "35.00 to 39.99"
+  },
+  "answer": "B",
+  "explanation": "The normal adult BMI is 18.50 to 24.99 kg/m2. Below 18.5 is underweight, 25 to 29.99 is overweight and 30 or more is obese.",
+  "key_note": "",
+  "_src": [
+   "p2-52"
+  ]
+ },
+ {
+  "stem": "Amino acids are the building blocks of proteins and are classified into essential and non-essential amino acids. Which of the following is a non-essential amino acid?",
+  "options": {
+   "A": "Lysine",
+   "B": "Tryptophan",
+   "C": "Histidine",
+   "D": "Serine",
+   "E": "Phenylalanine"
+  },
+  "answer": "D",
+  "explanation": "Serine can be made in the body, so it is non-essential. Lysine, tryptophan and phenylalanine must come from the diet, and histidine is also essential, especially for children.",
+  "key_note": "",
+  "_src": [
+   "p2-62"
+  ]
+ },
+ {
+  "stem": "What is the daily recommended allowance of protein for a normal healthy human being?",
+  "options": {
+   "A": "0.2 grams per kg body weight per day",
+   "B": "0.5 grams per kg body weight per day",
+   "C": "0.6 grams per kg body weight per day",
+   "D": "0.9 grams per kg body weight per day",
+   "E": "1 gram per kg body weight per day"
+  },
+  "answer": "E",
+  "explanation": "The textbook allowance of protein for a healthy adult is about 1 g per kg body weight per day. Needs rise in pregnancy, lactation and growth.",
+  "key_note": "Newer WHO and ICMR figures are about 0.83 g per kg per day, but 1 g per kg is the textbook answer. The first four options were printed without their decimal points (02, 05, 06, 09) and have been corrected.",
+  "_src": [
+   "p2-63"
+  ]
+ },
+ {
+  "stem": "Vitamins are organic substances which do not yield energy. They are classified into two main groups, fat- soluble and water-soluble. Which of the following is a fat-soluble vitamin?",
+  "options": {
+   "A": "Niacin",
+   "B": "Pyridoxine",
+   "C": "Biotin",
+   "D": "Calciferol",
+   "E": "Pantothenic acid"
+  },
+  "answer": "D",
+  "explanation": "Calciferol is vitamin D, and the fat-soluble vitamins are A, D, E and K. Niacin, pyridoxine, biotin and pantothenic acid are water-soluble B vitamins.",
+  "key_note": "",
+  "_src": [
+   "p2-64"
+  ]
+ },
+ {
+  "stem": "Which one of the following vitamins is present in foods of animal origin only?",
+  "options": {
+   "A": "Vitamin B5",
+   "B": "Vitamin B6",
+   "C": "Vitamin B7",
+   "D": "Vitamin B9",
+   "E": "Vitamin B12"
+  },
+  "answer": "E",
+  "explanation": "Vitamin B12 (cobalamin) is found naturally only in animal foods such as liver, meat, fish, eggs and milk, so strict vegans are at risk of deficiency. Vitamin B9 (folate) is the trap, as it is plentiful in green leafy vegetables.",
+  "key_note": "",
+  "_src": [
+   "p2-65"
+  ]
+ },
+ {
+  "stem": "Complications of vitamin A deficiency are classified into ocular and extra-ocular manifestations. Which one of the following diseases is suggestive of vitamin A deficiency?",
+  "options": {
+   "A": "Keratomalacia",
+   "B": "Anaemia",
+   "C": "Diarrhoea",
+   "D": "Bone deformities",
+   "E": "Phrenoderma"
+  },
+  "answer": "A",
+  "explanation": "Keratomalacia, softening and melting of the cornea, is the most severe eye lesion of vitamin A deficiency and can cause blindness. Phrenoderma is the trap, as it is classically linked to lack of essential fatty acids.",
+  "key_note": "",
+  "_src": [
+   "p2-66"
+  ]
+ },
+ {
+  "stem": "In nutritional science, dietary fats are classified as visible or invisible based on their physical presentation in foods. Which of the following food categories best represents the primary source of “invisible fats” in human nutrition?",
+  "options": {
+   "A": "Dairy spreads (e.g., butter)",
+   "B": "Avian ova (egg yolk)",
+   "C": "Visceral organ tissues (e.g., liver)",
+   "D": "Mammary gland secretions (milk)",
+   "E": "Graminaceous seeds (cereals)"
+  },
+  "answer": "E",
+  "explanation": "Invisible fats are not visible to the naked eye and are hidden in everyday foods, with cereals and pulses as the classic example. Butter is a visible fat because it has been separated from its natural source.",
+  "key_note": "Eggs, milk and organ meat also contain invisible fat, so the question is not clean. Cereals is the expected answer because they are eaten in large amounts every day.",
+  "_src": [
+   "p2-67"
+  ]
+ },
+ {
+  "stem": "The carbohydrate reserve of an adult human being is approximately:",
+  "options": {
+   "A": "500 gm",
+   "B": "1000 gm",
+   "C": "1500 gm",
+   "D": "2000 gm",
+   "E": "2500 gm"
+  },
+  "answer": "A",
+  "explanation": "Carbohydrate is stored as glycogen, about 100 g in the liver and 400 g in muscle, roughly 500 g in total. It is used up quickly during fasting.",
+  "key_note": "",
+  "_src": [
+   "p2-68"
+  ]
+ },
+ {
+  "stem": "Phrenoderma is associated with deficiency of:",
+  "options": {
+   "A": "Essential amino acids",
+   "B": "Carbohydrates",
+   "C": "Minerals",
+   "D": "Essential fatty acids",
+   "E": "Vitamins"
+  },
+  "answer": "D",
+  "explanation": "Phrenoderma (toad skin, rough horny eruptions around hair follicles) is classically due to lack of essential fatty acids. Vitamins is the trap, because vitamin A and B complex deficiency can accompany it.",
+  "key_note": "",
+  "_src": [
+   "p2-69"
+  ]
+ },
+ {
+  "stem": "Blindness in early childhood remains a significant public health challenge in Pakistan. Based on epidemiological data, which of the following is the most common preventable cause of paediatric blindness in this population?",
+  "options": {
+   "A": "Retinal detachment (e.g., due to trauma or retinopathy of prematurity)",
+   "B": "Vitamin A deficiency (leading to xerophthalmia and corneal ulceration)",
+   "C": "Congenital cataract (isolated or syndromic)",
+   "D": "Developmental glaucoma (primary or secondary)",
+   "E": "Corneal opacity (post-infectious or nutritional)"
+  },
+  "answer": "B",
+  "explanation": "Vitamin A deficiency is the textbook answer for the commonest preventable cause of blindness in children in Pakistan. For the whole population, the commonest cause of blindness is cataract.",
+  "key_note": "Corneal opacity (E) overlaps, because it is often the end result of vitamin A deficiency. Vitamin A deficiency is the underlying preventable cause.",
+  "_src": [
+   "p2-70"
+  ]
+ },
+ {
+  "stem": "A child with measles is brought to a primary health centre. Apart from supportive care, which supplement should be given?",
+  "options": {
+   "A": "Vitamin D",
+   "B": "Vitamin K",
+   "C": "Vitamin A",
+   "D": "Vitamin B12",
+   "E": "Vitamin C"
+  },
+  "answer": "C",
+  "explanation": "Measles depletes vitamin A, and giving it reduces blindness, pneumonia, diarrhoea and deaths. WHO advises vitamin A on two consecutive days for every child with measles.",
+  "key_note": "",
+  "_src": [
+   "p2-71"
+  ]
+ },
+ {
+  "stem": "Important clinical diagnostic feature of Kwashiorkor is:",
+  "options": {
+   "A": "Hair changes",
+   "B": "Weight loss",
+   "C": "Edema",
+   "D": "Neurologic dysfunction",
+   "E": "Skin changes"
+  },
+  "answer": "C",
+  "explanation": "Oedema is the main diagnostic sign of kwashiorkor and is absent in marasmus. Hair and skin changes are common but not always present, and weight loss is greater in marasmus.",
+  "key_note": "",
+  "_src": [
+   "p3-62"
+  ]
+ },
+ {
+  "stem": "The non-clinical Vit-A deficiency is more common as compared to the clinical, threatening the health of as many as one third of the world's children. The best proxy indicator of this is:",
+  "options": {
+   "A": "Infant mortality rate",
+   "B": "Maternal mortality rate",
+   "C": "Literacy rate",
+   "D": "Proportion of the rural population",
+   "E": "Specialized medical care"
+  },
+  "answer": "A",
+  "explanation": "Vitamin A deficiency lowers resistance to infections such as measles and diarrhoea and raises child deaths. A high infant mortality rate therefore points indirectly to the deficiency in a community.",
+  "key_note": "",
+  "_src": [
+   "p3-75"
+  ]
+ },
+ {
+  "stem": "How many extra calories are required by a lactating mother?",
+  "options": {
+   "A": "250",
+   "B": "350",
+   "C": "450",
+   "D": "550",
+   "E": "650"
+  },
+  "answer": "D",
+  "explanation": "A lactating mother needs about 550 kcal extra a day. The trap is 350 kcal, which is the extra need in pregnancy.",
+  "key_note": "",
+  "_src": [
+   "p3-78"
+  ]
+ }
+]
