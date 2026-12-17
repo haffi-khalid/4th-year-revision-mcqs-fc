@@ -103,12 +103,13 @@
  {
   "id": "13-f11",
   "f": "How often should workers handling irritant chemicals such as dichromates be examined?",
-  "a": "Twice a year",
-  "w": "They need more frequent checks than the routine annual one.",
+  "a": "Daily",
+  "w": "Ordinary workers: yearly. Lead and similar hazards: monthly. Irritants such as dichromates: even daily.",
   "covers": [
    "13-12"
   ],
-  "r": ""
+  "r": "",
+  "c": "Teaching quoted from Park; the Excel book gives no interval."
  },
  {
   "id": "13-f12",

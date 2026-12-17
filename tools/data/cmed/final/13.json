@@ -252,10 +252,10 @@
    "D": "Weekly",
    "E": "Daily"
   },
-  "answer": "B",
+  "answer": "E",
   "answer_text": "",
-  "explanation": "Workers handling irritant chemicals such as dichromates need more frequent checks than routine annual examination, looking for chrome ulcers, dermatitis and nasal septum damage. Frequency is decided by the hazard.",
-  "key_note": "Paper key B kept; the reference book does not give a fixed interval for dichromate workers, so learn that frequency depends on the hazard.",
+  "explanation": "Workers are ordinarily examined once a year, and monthly for hazards such as lead. Even daily examination may be needed when irritant chemicals such as dichromates are handled, to catch chrome ulcers and dermatitis early.",
+  "key_note": "The Excel book gives no interval. Daily is the teaching usually quoted from Park, and papers have also been marked twice a year or weekly. Confirm with your teacher.",
   "figure": "",
   "years": [
    "2024",
